@@ -52,7 +52,7 @@ If White tries to escape with 1, Black will exchange 2 for White 3, before break
 
 Black can play D in sente at any time, and he can even play A to E to capture the marked stones, if he’s prepared to fight a ko.
 
-If White blocks at D, Black can cut at F in sente and go back to attacking White in the center with G
+If White blocks at D, Black can cut at F in sente and go back to attacking White in the center with G.
 
 ## Wait for the Opportune Moment
 

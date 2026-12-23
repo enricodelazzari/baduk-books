@@ -1,0 +1,345 @@
+# Agosto (4): Proteggere porta a proteggere ancora
+
+**Diagramma 14** (mosse 97–106)
+
+[d7-14]
+
+Bloccare con Nero 97 era molto grosso. Non era soltanto una mossa di finale: rafforzava anche il gruppo di Nero in alto e conservava lo spessore di Nero.
+
+Bianco 98 era una riduzione appropriata, e Nero non poteva rassegnarsi a proteggere il suo territorio in A.
+
+Come ammonisce Tucidide in *La guerra del Peloponneso*, “. . . le concessioni agli avversari finiscono soltanto in rimproveri verso se stessi, e quanto più rigorosamente si evitano, tanto maggiore sarà la probabilità di essere al sicuro.”
+
+In termini di go, se ripiegate e proteggete il vostro territorio una volta, l'avversario potrà ridurlo e giocare mosse di finale in sente da tutti i lati. Il motivo è che, quante più pietre impegnate in una zona, tanto meno potete permettervi di rinunciarvi. Così proteggere porta a proteggere ancora.
+
+Pensate che il vostro territorio diventa pesante. Quando avete giocato soltanto poche pietre in una zona, potete permettervi di fare uno scambio e di giocare in modo flessibile, ma una volta che ne avete giocate molte è difficile accettare che diventino inutili: tutto il vostro corpo si irrigidisce. Sotto questo aspetto, gruppi e territori si somigliano.
+
+Resistere con Nero 99 fu naturale e, anche se ora il territorio di Nero al centro poteva essere distrutto, la sua strategia era scambiarlo con un compenso altrove, attaccando.
+
+Bianco uscì lentamente ma con sicurezza con 100, e le mosse di Nero da 101 a 103 prepararono un attacco d'appoggio in combinazione con 105.
+
+Allontanarsi dalla forza di Nero in basso con Bianco 106, riducendo allo stesso tempo la zona di Nero al centro, fu una strategia sensata.
+
+**Variante 76** (per Nero 97)
+
+[v7-76]
+
+Se Nero cerca di sviluppare il centro fino a 7, invece di difendere in A (97), Bianco può giocare a contatto in 8 per distruggere la zona in alto a sinistra di Nero e destabilizzare il suo gruppo.
+
+Nella partita la posizione era ancora leggermente migliore per Bianco: Bianco aveva più territorio, ma Nero aveva più forza. In questo genere di partita dovete conservare la vostra forza e impedire che si formino crepe in superficie.
+
+Se Bianco riesce ad attaccare Nero con Bianco 8, potrà prendere l'iniziativa e la partita diventerà troppo facile per lui. Per Nero sarà poi ancora più difficile recuperare.
+
+**Variante 77** (per Nero 99)
+
+[v7-77]
+
+Proteggere il territorio di Nero con 1 permette a Bianco di tormentare Nero con Bianco 2 e 4. Nero 1 impegna Nero a proteggere ripetutamente il suo territorio con 3 e 5.
+
+Dopo Nero 5, Bianco può tagliare con 6 e 8, e il gruppo contrassegnato di Nero si sente abbandonato fino a Bianco 12.
+
+Invece di Nero 5, tirarsi indietro in 9 è spesso più tenace, ma Nero sarà ancora nei guai dopo Bianco in Nero 5, Nero A, Bianco 6, Nero 7 e Bianco 8. Per soddisfare i lettori curiosi...
+
+Dopo quanto sopra, Nero può combattere con Nero B, Bianco 10 e le mosse da C a I; ma Bianco contrattacca con le mosse da J a N, catturando le pietre di taglio in una scala allentata. Anche se sembra precario, scoprirete che non c'è modo di catturare il gruppo di Bianco segnato con il quadrato, grazie a L.
+
+Nessuna delle due sequenze funziona per Nero, quindi Nero non dovrebbe proteggere passivamente il suo territorio con 1.
+
+**Variante 78** (per Bianco 106)
+
+[v7-78]
+
+Se Bianco cerca di fuggire con 1, Nero scambierà 2 con Bianco 3, prima di sfondare la forma di Bianco fino a Nero 8.
+
+Nero può giocare D in sente in qualsiasi momento, e può perfino giocare le mosse da A a E per catturare le pietre contrassegnate, se è disposto a combattere un ko.
+
+Se Bianco blocca in D, Nero può tagliare in F in sente e tornare ad attaccare Bianco al centro con G.
+
+## Aspetta il momento opportuno
+
+**Diagramma 15** (mosse 107–117) – 113 in a
+
+[d7-15]
+
+Una risposta diretta a Bianco A (106) non sembrava promettente, così con Nero 107 Nero spostò il campo di battaglia verso l'alto, in attesa di un'occasione migliore. *L'arte della guerra* di Sun Zi vi insegna: “Agisci soltanto se è a tuo vantaggio. Altrimenti non farlo. Perché un uomo in collera può ritrovare la calma e una persona piena di risentimento la felicità, ma uno stato che è andato in rovina non si può ricostruire, né i morti si possono riportare in vita.”
+
+Le mosse da Bianco 110 a 114 furono una tecnica evasiva, che aiutò Bianco a evitare il grosso dell'attacco. Quando Nero tagliò in 115, il triangolo vuoto di Bianco 116 protesse simultaneamente tutte le debolezze di Bianco.
+
+**Variante 79** (per Bianco 110)
+
+[v7-79]
+
+Rispondere in Bianco 1 sembra normale, ma è quello che Nero vuole.
+
+Le pietre contrassegnate di Bianco resteranno isolate fino a Nero 4.
+
+Se Bianco esce con 5, Nero può scambiare in sente 6 e 8, prima di tornare a tagliare con 10.
+
+Il drago di Bianco in basso a destra sarà tormentato, e Bianco perderà il suo territorio in basso fino a Nero 14.
+
+In questa variante Nero passa in vantaggio.
+
+**Variante 80** (per Bianco 116)
+
+[v7-80]
+
+Invece di Bianco 116 della partita (qui 5), Bianco può anche pensare di salvare la sua pietra di taglio con 1.
+
+Se Nero reagisce con le mosse da 2 a 8, Bianco 9 è un tesuji micidiale e le pietre contrassegnate di Nero vengono catturate all'improvviso.
+
+Invece di Nero 8, se Nero estende in A, Bianco scambierà B con Nero in Bianco 9 e poi connetterà in C.
+
+Dopo che Bianco ha connesso in C, Nero non può tagliare in D, perché le mosse da E a G creano una rete. Bianco mira anche a una rete in H, quindi questa variante è senza speranza per Nero.
+
+**Variante 81** (per Bianco 116)
+
+[v7-81]
+
+Perciò, dopo che Bianco ha esteso in 1, Nero dovrebbe giocare subito atari in 2.
+
+Bianco non può permettersi di connettere in Nero 4, perché lasciare che Nero catturi Bianco A renderebbe 1 inutile.
+
+Lo scambio fino a Nero 12 è leggermente migliore per Nero, quindi in questo caso la partita tornerebbe equilibrata.
+
+Per Bianco è difficile catturare le pietre contrassegnate, e Nero ha un aji utile intorno a B e C, quindi Gu non scelse questa variante.
+
+**Variante 82** (per Bianco 116)
+
+[v7-82]
+
+Connettere in Bianco 1 è lento.
+
+Nero diventerà forte con le mosse da 2 a 4 in sente, e potrà prendere un punto grosso in 6.
+
+In questo caso la partita si capovolgerebbe.
+
+## Cerca di difenderti con efficienza
+
+**Diagramma 16** (mosse 118–128)
+
+[d7-16]
+
+L'estensione di Bianco in 118 era necessaria, e la spinta di Nero 119 riempì delle libertà di Bianco prima del salto in Nero 121.
+
+Quando difendete, dovreste cercare di farlo con efficienza. Per esempio, il salto di Bianco 122 difese e allo stesso tempo isolò le pietre contrassegnate di Nero, e la partita procedeva ancora senza intoppi per Bianco.
+
+Rinforzare con Nero 123 fu interessante ed efficiente, e rese necessario il cattivo scambio di Bianco 126 con Nero 127 per conservare il sente. Se Bianco avesse ignorato Nero 123, Nero avrebbe salvato la sua pietra di taglio con A.
+
+Anche l'attacco a contatto di Bianco 128 era efficiente, poiché mirava a vivere in alto invece di vivere soltanto in piccolo con B.
+
+**Variante 83** (per Bianco 122)
+
+[v7-83]
+
+È un po' troppo tardi per salvare la pietra di taglio con Bianco 1, perché gli attacchi a contatto di Nero 2 e 6 sono risposte forti.
+
+Nero può gestire facilmente il suo gruppo al centro con le mosse fino a 10, e A e B sono miai.
+
+**Variante 84** (per Nero 125) – 10 in 4
+
+[v7-84]
+
+Dopo che Bianco è saltato in Bianco A, Nero potrebbe pensare di catturare il gruppo di Bianco in alto con Nero 1. È una mossa potente, ma è troppo presto per giocare così.
+
+Gli attacchi a contatto di Bianco in 2 e 4 formano un'affilata combinazione di tesuji, e Nero sarà nei guai fino a Bianco 10.
+
+È un ko, ma Nero non ha abbastanza minacce di ko sufficientemente grosse, e Bianco prende il ko per primo con 10.
+
+Nero può ancora catturare le pietre contrassegnate di Bianco con le mosse da B a D, ma così facendo Bianco diventerà incredibilmente potente e le pietre contrassegnate di Nero moriranno.
+
+Se contate il numero di pietre scambiate, vedete che nello scambio dei gruppi contrassegnati è chiaramente Bianco a uscirne meglio.
+
+**Variante 85** (per Nero 125)
+
+[v7-85]
+
+Si può pensare anche di estendere in Nero 3, ma le mosse di Bianco da 2 a 8 vengono naturali, e il gruppo contrassegnato di Nero morirà ancora una volta.
+
+Dopo Bianco 8 Nero non ha modo né di fuggire né di fare due occhi.
+
+**Variante 86** (per Bianco 128)
+
+[v7-86]
+
+Se Bianco fa semplicemente due occhi con 1, invece di giocare a contatto in A (128), Nero forzerà con 2, per poi prendere il sente e giocare la mossa del cavallo in B.
+
+Bianco vive comunque in questa variante, ma è troppo passivo e lento.
+
+In questo caso Nero recupererebbe, quindi Bianco dovrebbe puntare a qualcosa di più che vivere soltanto.
+
+## Unisci rapidità e segretezza
+
+**Diagramma 17** (mosse 129–131)
+
+[d7-17]
+
+La mossa del cavallo di Nero 129 era una buona riduzione. Sembrava abbastanza innocente, ma nascondeva la possibilità di un attacco affilato come un rasoio.
+
+Anche l'hane di Bianco in 130 sembrava naturale, e forse fu dettato dallo spirito combattivo dopo che Nero aveva ignorato Bianco A (128), ma fu un errore decisivo, che fece cambiare bruscamente il corso del gioco.
+
+Nero colpì come un fulmine in 131, e la partita si capovolse con un solo colpo. Bianco fu colto di sorpresa e da quel momento in poi per lui tutto diventò difficile. Gli attacchi a sorpresa come Nero 131 possono avere una potenza travolgente, ma le occasioni di eseguire manovre del genere si presentano di rado e sono fugaci.
+
+Carl von Clausewitz afferma che “i due fattori che producono la sorpresa sono la segretezza e la rapidità”, e sottolinea l'efficacia delle tattiche di sorpresa. Ciò implica che gli ingredienti essenziali sono un avversario ignaro del vostro piano e una reazione pronta, per approfittare della sua svista.
+
+Tuttavia, in *Della guerra* Clausewitz si dà anche gran pena di spiegare che, se “. . . la sorpresa è alla base di tutte le operazioni senza eccezione . . . è altrettanto vero che per sua stessa natura la sorpresa può raramente avere un successo *straordinario*.” Perciò non potete fare affidamento sull'elemento sorpresa come parte fondamentale della vostra strategia. È una forza presente in ogni battaglia, ma non si lascia domare.
+
+In altre parole, una sorpresa devastante di solito non si pianifica, ma si coglie in un momento di fortuna. I vostri piani non devono dipendere da un errore dell'avversario. È una cosa inaffidabile e pericolosa.
+
+In questa partita, quando giocò 129 Lee sapeva che Nero 131 era un seguito potente, ma giocò 129 perché era una buona mossa, non perché si aspettasse di tagliare in 131. Anzi, Lee si aspettava che Gu difendesse in B, e aveva in programma di tornare poi in alto per giocare in Bianco 130.
+
+Gu, naturalmente, sapeva che Nero poteva tagliare in 131. Il suo errore non fu trascurare questa possibilità, ma sottovalutarne l'efficacia.
+
+Quando nelle vostre partite si presenta un'occasione fugace di questo genere, dovete pianificare con cura e poi muovervi rapidamente per approfittarne. Se dovete scambiare qualche mossa forzante per prepararvi, fatelo, ma non ritardate l'attacco più del necessario.
+
+Se ritardate l'attacco, l'avversario potrebbe giocare mosse che riparano la debolezza, a volte senza volerlo, senza nemmeno rendersi conto della natura del problema.
+
+Per esempio, se Nero avesse protetto il suo territorio d'angolo in C, Bianco avrebbe rinforzato in B e l'unica occasione di Nero sarebbe svanita.
+
+Bianco 130 diventò la mossa perdente.
+
+**Variante 87** (per Bianco 130)
+
+[v7-87]
+
+Difendere in Bianco 1 è essenziale, e anche Nero poi deve tornare a difendere in 2.
+
+Dopodiché, Bianco può occuparsi del suo gruppo debole con 3 e 5. Questa variante è la migliore per Bianco, che fino a 5 mantiene un piccolo vantaggio.
+
+Tuttavia, lo scambio di Nero A con Bianco 1 è comunque redditizio per Nero, quindi Nero recupera a poco a poco.
+
+**Variante 88** (per Nero 131) – 6 in a; 16 in 10
+
+[v7-88]
+
+Se Nero strizza con le mosse da 1 a Bianco 6, prima di tagliare in Nero 7, poi gli sarà difficile combattere al centro.
+
+Bianco risponderà a Nero 7 e 9 con le mosse da Bianco 10 a 14.
+
+Fino a Bianco 26, le pietre di taglio contrassegnate di Nero vengono catturate.
+
+Ecco perché nella partita Nero tagliò subito con 131 (7 in questa variante).
+
+## Divide et impera
+
+**Diagramma 18** (mosse 132–146)
+
+[d7-18]
+
+Quando attaccate direttamente un solo gruppo, per l'avversario diventa relativamente facile difenderlo, perché può concentrare tutte le sue energie in questo. In genere difendere è molto più facile che attaccare.
+
+La vera arte dell'attacco consiste nel giocare mosse che creano più minacce simultanee. Mosse di questo genere sono molto efficienti, perché l'avversario può difendere soltanto in un punto alla volta.
+
+Abbiamo parlato prima degli attacchi indiretti, ma quando si può sferrare un attacco diretto contro più gruppi contemporaneamente, si parla di attacco che divide. In questi casi può essere possibile catturare un gruppo.
+
+Le mosse di Nero da 135 a 143 attaccarono entrambi i gruppi contrassegnati. La partita era praticamente finita quando Nero colpì in 145.
+
+**Variante 89** (per Bianco 132)
+
+[v7-89]
+
+Neanche estendere in Bianco 1 funziona.
+
+Nero può comunque tagliare con 2 e 4, e per Bianco è impossibile gestire entrambi i suoi gruppi contrassegnati.
+
+Se poi Bianco gioca in A, Nero può continuare il suo attacco che divide con le mosse da B a F, e il risultato sarà piuttosto simile a quello della partita.
+
+Il gruppo di Nero al centro è salvo, perché collegarsi con G o con H è miai.
+
+Se poi Bianco gioca in I, per Nero va bene stringere in H.
+
+In generale, dovreste cercare di evitare di avere contemporaneamente due gruppi deboli sul goban, a causa della formidabile potenza degli attacchi che dividono.
+
+**Variante 90** (per Bianco 134)
+
+[v7-90]
+
+La migliore speranza di sopravvivenza di Bianco è 1, perché impedisce a Nero di tagliare da dietro in Bianco 5.
+
+Nero 2 e Bianco 3 sono naturali, e forzare con Nero 4 prima di difendere in 6 è di solito una buona tecnica. In questa posizione è l'ordine di mosse giusto.
+
+Bianco può complicare la partita con 7 e 9, ma Nero 10 è una mossa solida che cerca di semplificarla di nuovo.
+
+Incunearsi con Nero 12 rende miai A e 14, e Bianco è nei guai sul lato destro fino a Nero 16.
+
+Bianco cerca di reagire con le mosse da 17 a 21, ma le pietre contrassegnate di Bianco vengono tutte catturate fino a Nero 24, perché B e C sono miai per Nero.
+
+Se poi Bianco gioca atari in D, Nero cattura comunque tutto con le mosse da E a I.
+
+Invece di Bianco 11, se Bianco connette in 13, Nero taglia in Bianco 11 ed è in vantaggio di circa 15 punti sul goban.
+
+**Variante 91** (per Bianco 134)
+
+[v7-91]
+
+Se Bianco connette in 17, Nero spingerà attraverso con 18 e 20.
+
+Nero 22 toglie il fiato a Bianco; poi A e B sono miai, e C e D sono miai, quindi le pietre contrassegnate vengono comunque catturate.
+
+Invece di Bianco 21, Bianco può anche pensare di giocare in Nero 22, ma avrà soltanto un falso occhio dopo Nero in Bianco 21, Bianco E, Nero F e Bianco B.
+
+Se in qualsiasi momento Bianco gioca atari in G, Nero sacrificherà con le mosse da H a J e le pietre contrassegnate saranno comunque catturate.
+
+**Variante 92** (per Bianco 134)
+
+[v7-92]
+
+Bloccare con Bianco 21 è una mossa interessante, ma Nero spingerà in 22 e Bianco non può connettere.
+
+Se poi Bianco fa un occhio con 23, Nero 24 arriva al momento giusto e A e 26 sono miai. Anche in questa variante il gruppo contrassegnato di Bianco viene catturato.
+
+Se Bianco gioca 25 in Nero 26, può salvare le pietre contrassegnate, ma Nero giocherà atari in A e le pietre di Bianco in basso saranno catturate. In questo caso il territorio di Bianco diventerà territorio di Nero, quindi per Bianco è un'alternativa senza speranza.
+
+Invece di Bianco 25, se Bianco gioca atari in B, Nero catturerà comunque le pietre contrassegnate con 26 e potrà giocare doppio atari in C in qualsiasi momento.
+
+**Variante 93** (per Bianco 134)
+
+[v7-93]
+
+Come abbiamo visto nelle varianti precedenti, giocare atari in A non è promettente, quindi Bianco dovrebbe invece prendere in considerazione 13.
+
+Tuttavia Nero 14 è piuttosto grosso e, dopo 16, la forma di Nero in alto diventa solida.
+
+Il throw-in di Bianco 17 è un tesuji ingegnoso, ma Nero 18 è una risposta calma e determinata.
+
+Se Nero gioca 18 in B, Bianco comincerà un ko in Nero 18 e i suoi gruppi deboli diventeranno più resistenti.
+
+Con le mosse fino a Nero 20, Nero ha ottenuto in alto a destra un profitto sufficiente per vincere la partita. Nero è in vantaggio di circa 15 punti sul goban.
+
+Bianco può ancora salvare il suo drago al centro con C, ma non ha alcun senso.
+
+Invece di Bianco 17, se Bianco cattura in Nero 18, Nero dovrebbe connettere in Bianco 17, rendendo ancora una volta miai D ed E.
+
+**Variante 94** (per Bianco 134) – 17 in a
+
+[v7-94]
+
+Bianco può salvare le sue pietre al centro tagliando in 9, ma questo lascia il suo gruppo contrassegnato alla mercé di Nero.
+
+La strizzata con le mosse da Nero 10 a 16 è serrata, e le mosse da 18 a Bianco 21 lasciano Bianco con un solo occhio e mezzo.
+
+L'attacco a contatto di Nero 22 è un tesuji sorprendente, che rende miai A e B. In questo caso ci sono altri modi di catturare, ma Nero 22 è la tecnica più pulita.
+
+Anche se Bianco 23 fosse una minaccia (in questo caso non lo è), Nero può semplicemente bloccare in 24 e A e B restano miai.
+
+Confrontate Nero 22 con la mossa in B. In questo caso entrambe le mosse catturano Bianco, ma se sceglie la seconda tattica Nero dovrà rispondere a Bianco 23 in C.
+
+**Variante 95** (per Bianco 134)
+
+[v7-95]
+
+Se Bianco gioca atari in 1 ed esce fino a 5, Nero 6 e 8 formano una combinazione potente.
+
+Nero può strizzare Bianco fino a 17 e rinchiuderlo con Nero 18.
+
+Bianco può salvare il gruppo sul lato destro con 19 e 21, ma le sue pietre contrassegnate moriranno dopo Nero 22.
+
+A e B sono miai al centro, e C è sente, quindi Bianco non ha modo di continuare.
+
+**Variante 96** (per Nero 135)
+
+[v7-96]
+
+Tagliare da dietro con Nero 135, come nella partita, era la mossa migliore (9 in questa variante).
+
+Nero non dovrebbe salvare la sua pietra di taglio con 1, perché Bianco estenderà in 6 dopo aver scambiato in sente le mosse da 2 a Nero 5.
+
+Nero può connettere in 7 e catturare le pietre contrassegnate con 9, ma alla fine Bianco bloccherà in 10. I gruppi di Bianco sono già vivi da entrambi i lati, perché Bianco ha potuto giocare 6 e 8 in sente.

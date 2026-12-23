@@ -1,0 +1,205 @@
+# Luglio (1): Lu'an
+
+**27 luglio 2014, Lu'an, Anhui, Cina:** *Gu Li 9d (Nero) contro Lee Sedol 9d*
+
+**Diagramma 1** (mosse 1–178)
+
+[d6-1]
+
+## Lu'an
+
+La sesta partita del Jubango si giocò a Lu'an, nell'Anhui, in Cina, il 27 luglio 2014. Gu Li ebbe il nero.
+
+La partita si giocò sui monti Dabie, un parco nazionale e una meta di vacanze molto frequentata alla periferia di Lu'an. Per fortuna di entrambi i giocatori, l'altitudine non era neanche lontanamente quella di Shangri-La!
+
+Tra la quinta e la sesta partita ci fu una pausa di due mesi, per via della Coppa del Mondo FIFA 2014. Ai cinesi il calcio piace quanto il go, quindi lo sponsor decise di non mettere in programma nessuna partita a giugno. Senza dubbio Gu fu grato di potersi dedicare a un'altra delle sue grandi passioni.
+
+Lee Sedol conduceva la sfida per 3–2, dopo una partita molto sofferta tra le montagne di Shangri-La.
+
+Poiché Gu aveva appena perso una partita “vinta”, era sotto grande pressione da parte dei media e dei tifosi cinesi.
+
+Abbiamo visto in precedenza che Lee non giocò molto bene la quarta partita, quella disputata in casa sua, in Corea. Il peso delle aspettative in Corea mise Lee sotto una pressione considerevole, perché lì tutti si aspettavano che Lee vincesse.
+
+Questa partita era più importante per Gu, perché vincendola avrebbe pareggiato la serie sul 3–3.
+
+All'inizio di una lunga sfida perdere ovviamente non è l'ideale, ma ci si può permettere di lasciare una o due partite. Quando la sfida si avvicina alla fine, invece, la situazione si fa sempre più tesa a ogni nuova sconfitta. Dal punto di vista psicologico ci sono meno occasioni di rimontare, quindi la posta in gioco sale.
+
+## L'apertura parallela
+
+**Diagramma 2** (mosse 1–5)
+
+[d6-2]
+
+Gu scelse di combinare il punto stella di Nero 1 con la chiusura d'angolo di 3 e 5. Quest'apertura popolare e ben equilibrata ha superato la prova del tempo; tanto che si chiama semplicemente “apertura parallela”.
+
+Nel capitolo 5 (maggio) abbiamo parlato della chiusura dal punto stella, ma non abbiamo ancora dedicato molta attenzione a questa chiusura standard, imperniata sui punti 3-4 e 5-3 (Nero 3 e 5).
+
+A differenza della chiusura dal punto stella, la chiusura dal punto 3-4 si assicura il territorio d'angolo in due mosse.
+
+Questa chiusura d'angolo di solito porta a una partita stabile e basata sul territorio. È meno attiva delle aperture in stile cinese o del Sanrensei, e quando Nero gioca quest'apertura si aspetta una partita più lunga e più lenta.
+
+Quando la chiusura standard si accompagna al punto stella di Nero 1, l'insieme unisce gli aspetti migliori di entrambe le formazioni: la flessibilità del punto stella e la stabilità della chiusura d'angolo. Per questo diciamo che l'apertura parallela è ben equilibrata.
+
+La direzione principale di sviluppo della chiusura standard è verso il lato destro (intorno ad A o B) piuttosto che verso il lato inferiore. Questo perché la chiusura è “più alta” sul lato destro di quanto non lo sia in basso.
+
+Lo si vede immaginando una scatola abbozzata da Nero 3, 5, A e C. La scatola che ne risulta è nel complesso più alta di quella abbozzata da Nero 3, 5, D ed E. Questo significa che in questo caso Nero ha più potenziale sul lato destro, ma se 3 e 5 fossero spostate in F e G, la direzione principale diventerebbe il lato inferiore.
+
+Anche se questa chiusura ha più potenziale sul lato destro, è più potente verso il lato inferiore. Questo perché la formazione è solida e compatta nel suo orientamento verso il basso.
+
+Pensate alla chiusura come a una spada. La punta è rivolta, affilata, verso il lato inferiore, mentre l'impugnatura è in Nero 3. È pericoloso avvicinarsi troppo alla punta ed è più facile entrare in contatto con l'impugnatura intorno a G o H. Quest'analogia vale anche per la chiusura dal punto stella.
+
+Questo significa che, dopo Nero 5, il lato inferiore diventa per Bianco meno interessante degli altri tre, perché non è bene giocare troppo vicino alla forza, e il potenziale in basso è già limitato da 5.
+
+## Controlla le opzioni
+
+**Diagramma 3** (mossa 6)
+
+[d6-3]
+
+Fino al 2006 circa, molti giocatori consideravano dividere il lato destro in A praticamente l'unica mossa in questa formazione. Cosa sorprendente, prima di allora questa dottrina aveva dominato per decenni.
+
+Dal 2008 circa, però, l'avvicinamento in Bianco 6 è diventato più comune di A.
+
+Quando Bianco gioca 6, cerca di conservare l'iniziativa e di controllare le opzioni di Nero sul lato destro. Questo porta a un'apertura più attiva e complicata per entrambi i giocatori (rispetto a Bianco 6 in A).
+
+Nero può scegliere la carta che vuole, ma sta giocando la mano che gli ha servito Bianco.
+
+**Variante 1** (per Bianco 6)
+
+[v6-1]
+
+Dividere il lato destro con Bianco 1 è ancora possibile, e rende miai le estensioni da una parte e dall'altra.
+
+Così si va verso un'altra partita.
+
+Il motivo per cui giocare in Bianco 1 è diventato meno comune è che, più avanti, Nero può scegliere tra mosse come A, B e C, a seconda di come si sviluppa la partita.
+
+Per il momento Nero si avvicinerà intorno a 2, contando di tornare più tardi sul lato destro, dopo aver visto come Bianco risponde in alto a sinistra.
+
+Quest'idea diventerà più chiara nelle varianti che seguono.
+
+**Variante 2** (per Bianco 6)
+
+[v6-2]
+
+Per esempio, una possibilità è prendersi il territorio d'angolo con Bianco 3. È una risposta naturale in alto a sinistra, ma Nero conta di scambiare le mosse iniziali del joseki della valanga, da 4 a Bianco 7, e poi fare tenuki per mettere Bianco sotto pressione con Nero 8.
+
+Anche estendere in Bianco 9 è naturale, ma schiacciare Bianco verso il bordo con Nero 10 e 12 è una tecnica che Nero aveva già previsto di impiegare.
+
+Ci si può aspettare la continuazione fino a Nero 18, e Nero ha buoni seguiti intorno ad A, B e C. Bianco vorrebbe continuare in B, C, D o E, ma può scegliere una sola mossa.
+
+Poiché Nero ha molte opzioni e un grandissimo potenziale in alto e fino al centro, la posizione è come la definizione da manuale di *ampio*.
+
+Più ancora che ampia, però, questa variante è semplicemente migliore per Nero.
+
+**Variante 3** (per Bianco 6)
+
+[v6-3]
+
+Giocare a contatto in Bianco 9 è una soluzione improvvisata, che punta a contrastare la strategia di Nero della variante precedente.
+
+Nero 10 è un buon modo di resistere, ma Bianco riesce comunque a gestire la situazione fino a 15.
+
+Poiché Nero può ancora giocare a contatto in A più avanti (e rispondere a B con le mosse da C a E), qui per Bianco c'è una sequenza migliore.
+
+**Variante 4** (per Bianco 6)
+
+[v6-4]
+
+Vediamo prima come funziona Bianco 13.
+
+Se Nero estende in modo solido in 14, Bianco mira a tagliare in 15. Il risultato fino a Bianco 17 è migliore per Bianco, perché la pietra contrassegnata e Nero 16 vengono catturate.
+
+In altre parole, Bianco 13 è un tesuji che rende miai Nero 14 e Bianco 15.
+
+**Variante 5** (per Bianco 6)
+
+[v6-5]
+
+Giocare a contatto in Bianco 13 è più leggero, ed è un'espressione più raffinata dell'idea che sta dietro a 13 della variante precedente.
+
+Se Nero scende lo stesso in 14, il risultato fino a Bianco 15 è leggermente migliore per Bianco, perché qui non c'è l'aji che abbiamo visto nella Variante 3.
+
+Se Nero continua con le mosse da A a C, Bianco difenderà in D e il suo gruppo sarà più forte di prima.
+
+Una volta che Bianco si sarà sistemato in basso a destra, la sottigliezza di Nero intorno a E rimarrà scoperta.
+
+**Variante 6** (per Bianco 6)
+
+[v6-6]
+
+Se Nero sa qual è il piano di Bianco, deve resistere con Nero 14 e forzare in sente con 16, prima di difendere l'angolo in 18.
+
+Fino a Bianco 19 il risultato locale è equilibrato. È un esempio di come i joseki si evolvono.
+
+Se più avanti Nero gioca le mosse da A a C, Bianco può giocare un contro-atari in D e stroncare l'incursione.
+
+La maggior parte dei professionisti, però, preferisce ancora avvicinarsi in E, come nel Diagramma 3, per evitare del tutto questa situazione.
+
+**Variante 7** (per Bianco 6)
+
+[v6-7]
+
+In questa situazione, estendere saldamente in Nero 10 è lento.
+
+Bianco sarà contento di fare forma con 11, e per Nero è più difficile di prima schiacciarlo verso il bordo.
+
+Se più avanti Nero gioca hane in A, Bianco adotterà una politica di terra bruciata con le mosse da Bianco B a Nero E, dopo di che può giocare altrove.
+
+Potete prendere in considerazione questa tattica quando l'avversario attacca pietre leggere con mosse premature come A.
+
+Se Nero gioca atari in F (dopo la sequenza che va da Nero A a E e il tenuki di Bianco), lo spirito combattivo impone che Bianco bruci ancora di più la terra con G e faccia di nuovo tenuki.
+
+Invece di F, Nero G è un seguito più forte, ma Bianco è pronto ad affrontarlo in modo flessibile con H. Questo rende miai F e I.
+
+**Variante 8** (per Bianco 6)
+
+[v6-8]
+
+Anche l'hane e la connessione di Nero 10 e 12 sono troppo teneri con Bianco.
+
+Fino a Bianco 13, Bianco si sistema con una forma ideale sul lato destro ed è molto più spesso e potente che nelle varianti precedenti.
+
+Poiché il gruppo di Bianco in basso a destra è spesso, per Nero sarà più difficile gestire la struttura che sta sviluppando in alto.
+
+**Variante 9** (per Bianco 6)
+
+[v6-9]
+
+Chiudere l'angolo in alto a sinistra con Bianco 1 porta a un'altra partita.
+
+Un tempo, in questa situazione, era comune che Nero sviluppasse il lato destro intorno a Bianco 3, ma Nero 2 è più in linea con lo stile di gioco contemporaneo.
+
+Se Nero gioca in Bianco 3 (invece di Nero 2), Bianco può avvicinarsi dal lato più ampio in Nero 2; e se seguono Nero A e Bianco B, Bianco costruirà in alto una posizione che sfida il lato destro di Nero.
+
+È un altro esempio di come il baricentro del gioco si sia spostato: ci si concentra di più su tutto il goban e meno sugli sviluppi locali ideali. Ne parleremo in modo più dettagliato nel capitolo 7 (agosto).
+
+Continuando...
+
+**Variante 10** (per Bianco 6)
+
+[v6-10]
+
+Se Nero gioca per sviluppare il quadrante in basso a destra con le mosse da 4 a 8, Bianco scivolerà nell'angolo con 9 e si sistemerà comodamente.
+
+Un tempo era molto comune che Nero si avvicinasse con Nero 6 a Bianco A, la mossa che divide il lato, dalla parte della propria chiusura contrassegnata.
+
+Questo modo di pensare cerca di sviluppare il potenziale della chiusura d'angolo, ma non è necessariamente il migliore, perché il potenziale di Nero sul lato destro è già stato ridotto da Bianco A.
+
+Bianco riesce a sistemare le sue pietre sul lato destro, prendendo territorio e minando un po' il gruppo di Nero in alto a destra con Bianco 9.
+
+Nero non può completare facilmente il suo moyo in basso, perché più avanti Bianco può invadere in B o in C.
+
+**Variante 11** (per Bianco 6)
+
+[v6-11]
+
+Le chiusure d'angolo non si limitano a creare potenziale: accumulano anche forza, stabilendo una base compatta e solida.
+
+Quando Nero si avvicina in 4, pensa più a usare la forza accumulata nelle pietre contrassegnate che a svilupparne il potenziale sul lato destro.
+
+Bianco 5 non minaccia la chiusura d'angolo di Nero, perché è già forte, quindi Nero svilupperà il quadrante in alto a destra con 6. Poiché poi Nero mira a mettere Bianco sotto pressione con le mosse da A a C, è naturale saltare in 7.
+
+Rispetto a Bianco 9 della variante precedente, 7 di questa variante è più piccolo e più compresso. Questo perché la chiusura standard tiene l'angolo più saldamente della chiusura dal punto stella (entrambe le pietre sono sulla terza linea), quindi per Bianco è difficile sistemarsi comodamente sul lato destro.
+
+Invece di Bianco 5, Bianco dovrebbe giocare a contatto in D, ma la direzione di gioco richiede comunque Nero 4.

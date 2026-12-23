@@ -1,0 +1,405 @@
+# Luglio (2): Ai punti stella piace una pinza stretta
+
+**Diagramma 4** (mossa 7)
+
+[d6-4]
+
+Gu scelse la pinza alta a due punti di Nero 7. Nero poteva anche prendere in considerazione di giocare in A, B o C.
+
+Le strade sono sempre molte, specialmente in apertura, quindi è utile sviluppare una sensibilità per ciò che le pietre vorrebbero fare quando si sviluppano in modo naturale.
+
+Il fattore più importante da considerare è tutto il goban e ciò che vi chiede. È un argomento profondo, ma lo tocchiamo molte volte in questo libro. I fattori che vengono subito dopo, per importanza, sono i punti di forza, le debolezze e le proprietà delle pietre nella posizione locale.
+
+Le pietre sul punto stella non sono radicate nell'angolo profondamente come le pietre sul punto 3-4 o 3-3. Galleggiano un po' più leggere verso il centro, ed è questo che dà loro flessibilità e influenza.
+
+Il rovescio della medaglia è che non offrono una base altrettanto salda per attaccare con una pinza. Dal punto di vista locale, l'avversario ha sempre la possibilità di fare uno scambio con Bianco D, come abbiamo visto nel capitolo 2 (febbraio).
+
+A causa di queste debolezze, ciò che il punto stella preferisce di gran lunga è rispondere all'avvicinamento in Bianco E con la chiusura d'angolo in A. Questo dà al punto stella una base più forte e prepara ad attaccare un po' più tardi (invece che subito con una pinza). È un altro esempio di come si controllano le opzioni.
+
+Se decidete di giocare una pinza per ragioni strategiche più generali, il punto stella preferisce che giochiate una pinza stretta (a uno o due punti di distanza da Bianco E) invece di una pinza larga a tre punti. Questo perché il punto stella è di suo già un po' largo, e le pinze a tre punti di solito lasciano all'avversario più margine di manovra tattica.
+
+La preferenza per una pinza più stretta quando si gioca il punto stella è un ulteriore esempio di come si controllano le opzioni. Se lasciate a Bianco troppo margine, potrà prendere l'iniziativa con tattiche ingegnose.
+
+Non è affatto una regola ferrea, e ci saranno molte eccezioni, ma se ricordate che al punto stella piace chiudere l'angolo o giocare una pinza stretta, vi sarà molto utile.
+
+Questi concetti a volte sono difficili da afferrare, quindi guardiamo qualche esempio pratico.
+
+**Variante 12** (per Nero 7)
+
+[v6-12]
+
+Chiudere l'angolo con Nero 1 è la mossa più comune in quest'apertura, e ci si può aspettare il joseki fino a 11.
+
+È però meno desiderabile quando la pietra d'angolo di Bianco in alto a sinistra è in Bianco A (e non in B).
+
+Questo perché in quest'apertura Bianco può stabilire sul lato sinistro (con 12) una formazione in stile cinese.
+
+Questa posizione è più efficiente per Bianco che se avesse cominciato con un'apertura a due stelle (Bianco A in B), perché Bianco otterrà una forma migliore se Nero si avvicina intorno a C o D per espandere il suo moyo.
+
+Per questo nella partita Gu Li giocò la pinza in E (Nero 7).
+
+Se Bianco A fosse in B, Nero potrebbe giocare in C (invece di 3) una mossa che interroga l'avversario.
+
+**Variante 13** (per Nero 7)
+
+[v6-13]
+
+La pinza bassa a due punti e il joseki che segue (da Nero 1 a 17) erano popolari tra il 2008 e il 2009.
+
+Bianco 2, 4 e 6 sono tattiche flessibili, che mirano a deformare la forma di Nero e a resistere alla sua pinza in 1.
+
+Spingere in Bianco 16 è la mossa chiave, che rende miai Nero 17 e Bianco 20. Se Nero gioca 17 in Bianco 20, Bianco può estendere in Nero 17, e la scala in A e il taglio in B saranno miai.
+
+Lee (Nero) e Gu giocarono le mosse fino a Bianco 20 nella finale della 13ª Coppa LG, nel 2009 (vedi il capitolo 25).
+
+La pietra Bianco C si trovava in D, ma le mosse sul lato destro furono le stesse.
+
+In quella partita Bianco giocò 18 e 20. All'epoca, la sonda di Gu in Bianco 18 era una mossa nuova in quest'apertura.
+
+Dopo Bianco 20, E ed F erano miai, e i professionisti conclusero che l'apertura fino a 18 è migliore per Bianco.
+
+**Variante 14** (per Nero 7)
+
+[v6-14]
+
+Se Nero risponde alla sonda di Bianco con Nero 19, Bianco giocherà in alto con 20, perché il lato destro è diventato più piccolo per entrambi i giocatori.
+
+Nero uscirà con 21 e 23, ma Bianco sarà soddisfatto di uscire verso il centro fino a 24.
+
+Più avanti Bianco può ancora tornare e vivere dentro l'angolo con le mosse da A a E. Per questo Bianco gioca 18 prima di decidere se fare tenuki.
+
+Bianco però non deve avere fretta di vivere nell'angolo con A, perché nel quadro generale delle cose l'angolo è piccolo e spendere lì un'altra mossa è gote per entrambi i giocatori.
+
+Ci aspettiamo che A venga molto più tardi nella partita.
+
+**Variante 15** (per Nero 7)
+
+[v6-15]
+
+Tentare di salvare la pietra di taglio con Bianco 16 è una mossa eccessiva.
+
+Nero attaccherà con 19 e 21, dopo aver scambiato in sente 17 con Bianco 18.
+
+Il contatto di Nero in 23 è un utile tesuji, e le quattro pietre di Bianco sono paralizzate, perché A e B sono miai.
+
+Per questo, come nella Variante 13, Bianco propone lo scambio giocando in 18 invece che in 16.
+
+**Variante 16** (per Nero 7)
+
+[v6-16]
+
+Si può anche estendere in Nero 7.
+
+Bianco mira a collegare Bianco A e 4 con 8, e tagliare in Nero 9 è la continuazione giusta per Nero.
+
+Il risultato fino a Bianco 14 è equilibrato.
+
+**Variante 17** (per Nero 7)
+
+[v6-17]
+
+Il cuneo di Nero 9 non si coordina bene con la pinza bassa di Nero in 1.
+
+Come vedete, Nero non riesce a rinchiudere Bianco, e le pietre di Nero (1 e 13) sono state divise in due da Bianco 14.
+
+Se Nero 1 è in A, le mosse fino a 13 sono giocabili, perché dopo Bianco 14 Nero può bloccare in B e A diventa un potente hane.
+
+**Variante 18** (per Nero 7)
+
+[v6-18]
+
+La pinza bassa a un punto era un tempo la mossa più comune per Nero in quest'apertura, ed è ancora giocabile.
+
+La maggior parte dei professionisti, però, in quest'apertura non ama più Nero 1, perché Bianco può fare uno scambio prendendosi il territorio d'angolo fino a 10 e più avanti ridurre il lato destro in 14.
+
+Per esempio, se Nero ingrandisce il suo moyo con 11 e 13, per Bianco è un buon momento per ridurre in 14.
+
+Nero spinge con 15 e 17 per impedire a Bianco di giocare in quei punti e di sfruttare Bianco A.
+
+Dopo Bianco 18, Nero 19 è il punto vitale, e Bianco può andarsene con un salto leggero con 20. Quando riduce in questo modo, Bianco non ha bisogno di salvare tutte le sue pietre. Gli basta mantenere in questa zona un gruppo in grado di sopravvivere.
+
+**Variante 19** (per Nero 7)
+
+[v6-19]
+
+Un tempo Bianco a volte resisteva alla pinza di Nero saltando in Bianco 2 e premendo in 4.
+
+Quando Bianco gioca così, il suo piano è impedire a Nero di trasformare il lato destro in un grande moyo, ma fare uno scambio in A, come nella variante precedente, è migliore per Bianco, e la maggior parte dei giocatori non ama più giocare 2 e 4, se non in circostanze particolari.
+
+Con le mosse fino a 7 Nero sta sviluppando un grande angolo, e può prendere il sente con 9, quindi è più che soddisfatto.
+
+**Variante 20** (per Nero 7)
+
+[v6-20]
+
+Quando giocate una pinza stretta come Nero 1, giocare a contatto in 3 e rinchiudere Bianco A è in genere la risposta migliore a una contropinza come 2.
+
+C'è un proverbio del go che consiglia: “Gioca a contatto con la pietra più forte”, il che in questo caso significherebbe giocare a contatto con Bianco 2 in B (l'idea è accumulare forza per poter poi attaccare Bianco A), ma qui non è la cosa migliore.
+
+In sostanza, è più importante collegare Nero 1 e C dall'esterno con 3 e rinchiudere Bianco A. Accerchia l'avversario e resta collegato.
+
+**Variante 21** (per Nero 7)
+
+[v6-21]
+
+La pinza bassa a tre punti di Nero 1 sembra efficiente per sviluppare la chiusura d'angolo contrassegnata di Nero.
+
+Come abbiamo detto prima, però, le pinze a tre punti come Nero 1 non esercitano su Bianco una pressione sufficiente quando sono abbinate al punto stella.
+
+Bianco può tormentare l'angolo di Nero con tattiche muscolari, e 3 non è una buona mossa, perché Nero non può collegarsi a 1 e Bianco diventa più forte con le mosse fino a 10.
+
+Per di più, Nero non può catturare facilmente Bianco 2, e c'è ancora un punto di taglio in B. Bianco può giocare così anche quando Nero 1 è in A.
+
+In circostanze particolari Nero 1 potrebbe comunque essere la mossa migliore. Per esempio, se la posizione sul lato superiore è già definita, ed è piccola. Sono però situazioni rare, e in genere questa pinza è troppo larga.
+
+**Variante 22** (per Nero 7)
+
+[v6-22]
+
+Poiché Nero 1 è lontano, per Nero non è davvero possibile collegare Nero A e 1 giocando a contatto in B.
+
+Per questo, mirare ad attaccare Bianco C con l'attacco d'appoggio di Nero 3 è una strategia migliore che cercare di collegarsi con B (fingi a est, attacca a ovest).
+
+Entrare nell'angolo in Bianco 6 rende miai Nero 7 e Bianco 8, quindi è la continuazione più facile per Bianco. Bloccare in Nero 7 funziona bene nelle partite con handicap, ma nelle partite alla pari è lento, perché Bianco guadagna troppo territorio.
+
+Girare in Nero 13 e volare in 15 sono entrambe mosse importanti, che occupano i punti cardine per l'influenza.
+
+Per Nero è però difficile usare efficacemente questo muro, e Bianco può anche giocare subito in 16.
+
+Se Nero gioca 13 o 15 in D, Bianco si impadronirà immediatamente del punto cardine in Nero 13 o, rispettivamente, in Nero 15.
+
+**Variante 23** (per Nero 7)
+
+[v6-23]
+
+Invece di bloccare in Bianco 8 (Nero 7 della variante precedente), è di stile migliore formare una bocca di tigre con 7. Questo rende miai Bianco 8 e Nero 9.
+
+Collegarsi con Bianco 8 è naturale, e Nero può sistemare il suo gruppo con 9.
+
+Bianco prende il sente e Nero 1 finisce nel posto sbagliato. Sarebbe meglio se Nero 1 fosse in A (mirando poi a B).
+
+Questo significa che il risultato fino a Nero 9 è leggermente migliore per Bianco. Bianco ha anche un'opzione più severa per Bianco 8...
+
+**Variante 24** (per Nero 7)
+
+[v6-24]
+
+La variante precedente era buona per Bianco, ma collegare in 8 è una mossa energica e orientata al combattimento. Bianco mira poi a collegare in Nero 9 o Bianco 14.
+
+Se Nero blocca in 9, Bianco farà uno scambio con le mosse da 10 a 14.
+
+Nero 15 è il punto cardine per l'influenza, ma Bianco ha costruito in sente un grande territorio d'angolo e ora può giocare sul lato inferiore.
+
+Questo risultato è di poco migliore per Bianco.
+
+**Variante 25** (per Nero 7)
+
+[v6-25]
+
+Resistere con Nero 11 è attivo.
+
+Collegare con Bianco 12 è una risposta elegante, e Nero 13 è un seguito importante.
+
+Se Bianco fa forma con 14, Nero 15 colpisce il punto vitale e 17 è un eccellente tesuji per strizzare Bianco.
+
+Il gruppo di Nero al centro diventa potente e non può essere attaccato facilmente. Questo risultato è un po' migliore per Nero, perché Bianco 14 non era la mossa migliore.
+
+Se Bianco gioca 12 in Nero 13, Nero giocherà hane in A.
+
+**Variante 26** (per Nero 7)
+
+[v6-26]
+
+Dopo Nero 13, il punto vitale di Bianco è in realtà in 14, quindi Bianco deve giocare lì senza indugio.
+
+L'hane in Nero 15, all'apparenza semplice, è una mossa sorprendentemente buona, che mira a rendere pesante Bianco. Se Bianco collega in A, Nero si sistemerà con le mosse da B a G in sente.
+
+Bianco non vuole perdere il sente in apertura, quindi ora deve fare tenuki per giocare sul lato inferiore.
+
+I libri di joseki consigliano Nero 15 in B, ma allora Bianco può fare un sacrificio leggero con D, Nero in 15 e Bianco C. Nero 15 è più interessante, ma Bianco sta comunque leggermente meglio.
+
+**Variante 27** (per Nero 7)
+
+[v6-27]
+
+Quando Nero ha una pinza in 1, deve cercare una strada che la faccia lavorare in modo efficiente.
+
+Il peep di Nero 11 è un tesuji interessante, e Nero può collegarsi e sistemarsi con 13, anche se la posizione sembra sottile.
+
+Se Bianco cerca di tagliare con le mosse da A a C, Nero D rende miai E ed F.
+
+Dopo Bianco 16, Nero 1 frena bene il gruppo di Bianco e il risultato è equilibrato. Per ora entrambi i gruppi sono stabili.
+
+Se non ci fosse la pinza di Nero in 1, Bianco giocherebbe 16 in G e il risultato sarebbe migliore per Bianco.
+
+**Variante 28** (per Nero 7)
+
+[v6-28]
+
+Il kosumi di Nero 3 è di solito considerato lento, tranne quando serve a prendere il sente dopo Bianco 4.
+
+Prendere il sente dopo Bianco 4, però, non ha senso quando Nero ha giocato la pinza in 1, perché il piano iniziale di Nero era attaccare Bianco A.
+
+L'angolo di Bianco è già vivo con le mosse fino a 8, quindi Bianco non ha bisogno di giocare in B, a meno che il potenziale in alto non sia molto grande.
+
+Bianco può prendere il sente dopo Nero 9, e Bianco 10 è un punto grosso in quest'apertura. Questa mossa riduce il moyo di Nero sul lato destro e sviluppa allo stesso tempo la zona in basso a sinistra.
+
+Dopo Bianco 10, se Nero gioca in C, Bianco può giocare hane e collegarsi con le mosse da D a F. Se Nero gioca in D, Bianco può svilupparsi con B. Questi punti sono miai per Bianco.
+
+**Variante 29** (per Nero 7)
+
+[v6-29]
+
+Nero 7 è un tentativo più energico di schiacciare Bianco verso il bordo.
+
+Bianco non deve scambiare A con B (e così via), perché questo dà a Nero la forza che vuole sviluppare.
+
+Se la scala dopo Bianco C è favorevole a Nero, Bianco può invece giocare hane e collegarsi con 10 e 12.
+
+Poi Nero deve scegliere tra D ed E. Nero D protegge il punto di taglio in C (con una rete), ma lascia a Bianco una grossa mossa di finale in F.
+
+Nero E è più compatto quanto a territorio, ma lascia un cattivo aji in C. Ai professionisti questa variante per Nero non piace, perché 5 e la pietra contrassegnata diventano inutili.
+
+**Variante 30** (per Nero 7)
+
+[v6-30]
+
+Quando la scala è favorevole a Bianco, può anche giocare hane e combattere con 10.
+
+È naturale premere con Nero 13 ed estendere in Bianco 14. Nero gioca in 15 per impedire a Bianco di premere lì.
+
+L'hane di Bianco in 16 sembra innocente, ma è una mossa pericolosa, che mira a intrappolare Nero in una corsa alle libertà.
+
+Fare forma con Nero 17 e catturare le pietre di taglio con 19 è corretto, ma Bianco è comunque soddisfatto con 18 e 20.
+
+Nero è a corto di territorio e l'angolo di Bianco è piuttosto grande. In genere, catturare le due pietre di Bianco non è abbastanza nella prima parte dell'apertura, ma è una strategia plausibile in uno stile cosmico o in una partita con handicap.
+
+**Variante 31** (per Nero 7) – 24, 27 in 16; 25 in 20
+
+[v6-31]
+
+Nero vorrebbe bloccare in 17, ma è una mossa eccessiva. Bianco controlla le opzioni con 18 e Nero è in guai seri.
+
+Scendere in Bianco 20 avvia la strizzata della pietra tombale, e il throw-in in 24 (16) è un tocco importante.
+
+Fino a Bianco 32 Nero è schiacciato e le sue pietre d'angolo sono morte.
+
+**Variante 32** (per Nero 7)
+
+[v6-32]
+
+Anche la pinza alta a tre punti di Nero 1 è un po' larga quando è abbinata a un angolo con il punto stella. Può però essere efficace se ridurre il potenziale di Bianco sul lato destro è il fattore più importante.
+
+Le varianti sono simili a quelle che abbiamo passato in rassegna per la pinza bassa a tre punti in A, e abbiamo visto questa pinza nel capitolo 3 (marzo), quindi non la riprendiamo.
+
+Come potrete capire dalle ultime varianti, di solito Nero non fa tenuki e non gioca una pinza larga (per esempio 1) quando Bianco si avvicina al punto stella in Bianco B, perché la contropinza in 2 è piuttosto energica.
+
+## Giocare a contatto con la pietra più debole?
+
+**Diagramma 5** (mosse 8–11)
+
+[d6-5]
+
+Di solito “Gioca a contatto con la pietra più forte” è il principio giusto per attaccare, ma in questo caso le pietre di Bianco erano entrambe deboli, e le considerazioni tattiche locali erano più importanti (quindi Nero 9 era ragionevole). Se Bianco spende molte mosse per impedire a Nero di collegarsi, Nero otterrà altrove un profitto maggiore.
+
+**Variante 33** (per Bianco 8)
+
+[v6-33]
+
+È possibile anche la contropinza di Bianco 1, e se Bianco si concentra sul separare Nero 2 e A, Nero ne ricaverà lo slancio per premere in 10.
+
+La variante fino a Bianco 11 è giocabile per entrambi, ma la continuazione è piuttosto complicata.
+
+Se pensate che questa variante sembri troppo instabile per Nero, potete giocare 6 come cuneo in Bianco 7 e seguire invece le mosse della variante successiva.
+
+**Variante 34** (per Bianco 8)
+
+[v6-34]
+
+Incunearsi in Nero 6 è un joseki di vecchia scuola, che permette a Nero di collegarsi fino a 12.
+
+L'atari di Nero 14 dà spessore, e se Bianco collega in Nero 16, Nero salterà in A. Lo scambio sarà favorevole a Nero dopo che Bianco sarà stato costretto a tagliare in 15.
+
+Nero cattura in 16 perché vuole costringere Bianco a collegare in Nero 18 prima di giocare lui stesso nel punto di Bianco 17 e poi in B, ma Bianco resiste ancora collegando in 17.
+
+Localmente il risultato è un po' migliore per Bianco, ma Nero prende il sente e la partita è ben equilibrata.
+
+**Variante 35** (per Bianco 8)
+
+[v6-35]
+
+Scambiare Bianco 3 con Nero 4 prima di Bianco 5 non è una buona idea.
+
+Lo schema fino a Nero 8 è un joseki superato e, anche se abbiamo visto queste mosse nella Variante 25 del capitolo 3 (marzo), quelle erano circostanze particolari.
+
+Dopo Nero 8, Bianco 3 e Nero 4 diventano un cattivo scambio per Bianco, perché Nero A minaccia poi di colpire in B. Se Nero 4 non fosse sul goban, Bianco potrebbe rispondere a B con C, ma dato che c'è, dopo B i punti C e D sono miai.
+
+Di solito Bianco preferisce giocare 3 in 5 per vedere come risponde Nero.
+
+**Variante 36** (per Bianco 8)
+
+[v6-36]
+
+È possibile anche fare uno scambio con Bianco 1, ed è in genere giocabile, a patto che il lato destro di Nero non diventi troppo soverchiante dopo 8.
+
+L'apertura fino a Nero 12 è attiva e vivace per Nero, ma Bianco conserva dell'aji intorno ad A per più avanti.
+
+Per esempio, se Nero risponde a Bianco A con B, Bianco può saltare leggero in C. Questo rende miai D ed E.
+
+**Variante 37** (per Nero 9)
+
+[v6-37]
+
+Se Nero vuole seguire il proverbio “Gioca a contatto con la pietra più forte”, allora 1 sembrerebbe la mossa indicata.
+
+Bianco però scambierà 2 con Nero 3 (per lasciarsi alle spalle un po' di aji), prima di entrare nell'angolo in Bianco 4.
+
+Costruire un muro con le mosse da Nero 5 a 11 attacca Bianco A con un solo pensiero in testa, ma il risultato è già migliore per Bianco.
+
+Più avanti Bianco può tormentare Nero in B e, se Nero difende intorno a C, più tardi ancora può scambiare le mosse da D a G. Il territorio di Nero finisce per essere più piccolo di quanto si aspettasse.
+
+**Variante 38** (per Nero 9)
+
+[v6-38]
+
+Tagliare in Nero 5 è più forte che bloccare in Bianco 6.
+
+Anche se Bianco si collega a Bianco A con 6, Nero può estendere in 7 e la posizione diventa ampia.
+
+Questa variante è equilibrata, ma per Nero la partita è più difficile da gestire. Per questo la maggior parte dei professionisti preferisce non giocare questo schema con il nero.
+
+**Variante 39** (per Bianco 10)
+
+[v6-39]
+
+Invece di entrare nell'angolo in A (Bianco 10 nella partita), si può pensare anche all'hane in 1.
+
+Quando Bianco estende in 3, che è un punto vitale, Nero deve collegarsi con il giunto di bambù in 4. Questo permette a Bianco di scivolare nell'angolo con 5.
+
+Ciononostante, la posizione di Nero dopo aver girato in 6 è molto solida e potente.
+
+Questo risultato è favorevole a Nero. Vale la pena di confrontarlo con la Variante 35, dove Bianco B era in C.
+
+**Variante 40** (per Bianco 10)
+
+[v6-40]
+
+Quando Bianco gioca la contropinza alta in Bianco A, Nero deve formare il giunto di bambù in Bianco 7 (come sopra).
+
+Se Nero blocca in 4, Bianco può tagliare con 5 e 7. Notate che, se Bianco A fosse in B, Nero potrebbe schivare Bianco 5 con Nero in Bianco 7, Bianco in Nero 6 e Nero in Bianco A.
+
+Tagliare in Nero 8 è rendere pan per focaccia, ma Bianco 9 è una mossa discreta che rende miai Nero 12 e Bianco 13.
+
+Se invece di Nero 12 Nero scende in 14, Bianco in Nero 12 è un tesuji che impacchetta l'angolo con un buon aji (per Bianco va abbastanza bene anche tagliare in C).
+
+**Variante 41** (per Nero 11)
+
+[v6-41]
+
+Dopo che Bianco ha giocato in Bianco A, Nero può anche soffocare Bianco B con Nero 1.
+
+Se poi Nero conta di spendere un'altra mossa in C, la sua forma diventerà troppo concentrata e il suo sviluppo sarà troppo lento a questo punto dell'apertura.
+
+Nero deve giocare 1 solo quando conta di prendere il sente dopo Bianco 2, altrimenti non otterrà un risultato equo.
+
+È un'altra partita, ma più avanti Bianco potrà scambiare le mosse da C a F. Ad alcuni giocatori questa prospettiva non piace.

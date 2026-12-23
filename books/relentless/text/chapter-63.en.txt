@@ -22,7 +22,7 @@ Extending to Black 1 is the normal technique for this shape, and the shoulder hi
 
 It appears to be a busy fight, with weak groups for both players, but the natural flow through to White 8 leads to an easy game for White.
 
-It’s difficult for Black to save the marked cutting stones, because he already has a weak group on the left side and another at the bottom. If he pulls the marked stones out he will have three weak groups.
+It’s difficult for Black to save the marked cutting stone, because he already has a weak group on the left side and another at the bottom. If he pulls the marked stone out he will have three weak groups.
 
 **Variation 74** (for Black 53)
 
@@ -126,7 +126,7 @@ It has become difficult for Black to invade White’s top left area so Black can
 
 Instead of Black 1, if Black tries to cut immediately with 5, his marked stones will be captured after White 6, Black 7 and White at Black 9.
 
-After Black exchanges 1 for White 2; Black 7 makes miai of the atari at 9, and capturing White B with Black at White 8, White C and Black D. That’s why Black probes at 1 first in this variation.
+After Black exchanges 1 for White 2, Black 7 makes miai of the atari at 9, and capturing White B with Black at White 8, White C and Black D. That’s why Black probes at 1 first in this variation.
 
 **Variation 82** (for Black 65)
 
@@ -310,7 +310,7 @@ If White already has a stone at A, he can capture the corner with B to D. Howeve
 
 [v6-97]
 
-Stepping out with at Black 1 is gentle and flexible.
+Stepping out with Black 1 is gentle and flexible.
 
 If White pushes through and cuts with 2 and 4, Black can simply extend at 5.
 

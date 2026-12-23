@@ -108,7 +108,7 @@ Since Black can still attach at A later—and respond to B with C to E—there�
 
 First, we should see how White 13 works.
 
-If Black extends solidly to 14, White is aiming to cut at 15. The result up to White 17 is better for White because the marked stones are captured.
+If Black extends solidly to 14, White is aiming to cut at 15. The result up to White 17 is better for White because the marked stone and Black 16 are captured.
 
 In other words, White 13 is a tesuji which makes miai of Black 14 and White 15.
 

@@ -1,0 +1,279 @@
+# Agosto (1): Lhasa
+
+**31 agosto 2014, Lhasa, Tibet:** *Lee Sedol 9d (Nero) contro Gu Li 9d*
+
+**Diagramma 1** (mosse 1–237) – 113 in 96; 219 in 170
+
+[d7-1]
+
+## Lhasa
+
+La settima partita del Jubango MLily Gu vs Lee si giocò a Lhasa, in Tibet, il 31 agosto 2014. Lee Sedol giocò con nero.
+
+Lee Sedol arrivava a questa partita in vantaggio per 4–2, quindi per Gu Li era molto importante vincere. Se avesse perso, Lee avrebbe portato il vantaggio a 5–2, e Gu avrebbe potuto sperare al massimo in un pareggio.
+
+Nella sesta partita Gu aveva avuto una buona occasione proprio verso la fine, dopo che Lee gli aveva permesso di complicare il gioco. Purtroppo non riuscì a sfruttarla fino in fondo, e le sue prospettive passarono da un possibile 3–3 a uno svantaggio di due partite.
+
+Come Shangri-La, Lhasa si trova a più di 3.000 metri sul livello del mare, quindi i giocatori furono ancora una volta sottoposti a condizioni estreme. In un'intervista dopo la partita precedente, a Lee fu chiesto come si sarebbe preparato all'alta quota. Rinfrancato dalla vittoria, Lee rispose scherzando che nei giorni prima della partita avrebbe fumato di meno.
+
+Alcuni giornalisti e appassionati di go temevano che i giocatori soffrissero di nuovo di mal di montagna, e misero in dubbio la scelta della sede, ma entrambi avevano imparato dalla quinta partita e si recarono sul posto diversi giorni prima per acclimatarsi.
+
+## La chiusura alta
+
+**Diagramma 2** (mosse 1–7)
+
+[d7-2]
+
+Nero scambiò 5 con Bianco 6 e formò una chiusura alta d'angolo con Nero 3 e 7. Rispetto alla chiusura normale, con Nero 7 in A, la chiusura alta è più spessa e più orientata verso il centro.
+
+Quando invece Nero chiude con A, Bianco può schiacciare l'angolo con il colpo di spalla in B, mentre premere Nero 7 in C dà a Nero più territorio (dopo Nero B) e di solito è un male per Bianco.
+
+Questa chiusura concentra più forza verso il lato destro, perché la forma è più compatta, e meno forza verso il lato inferiore, perché l'angolo è aperto e Bianco può avvicinarsi in D. Il potenziale di Nero sul lato destro è simile, ma dopo 7 il suo potenziale in basso è più grande.
+
+**Variante 1** (per Nero 5)
+
+[v7-1]
+
+Lee Sedol giocò le mosse fino a Bianco 14 nella finale della 26ª Coppa TV Asiatica, contro Kono Rin 9 dan. La partita si disputò circa due settimane prima di questa, il 19 agosto 2014.
+
+È un'altra partita, ma poiché Lee aveva giocato in questo modo con bianco, Gu probabilmente non voleva seguire questa strada. Poteva aspettarsi che dopo quella partita Lee avesse studiato l'apertura e preparato qualche mossa nuova.
+
+Sembra che Lee ritenesse un bene per Nero scambiare A con B prima di giocare le mosse in alto a destra. Probabilmente temeva che, se si fosse avvicinato in A più tardi, Bianco potesse fare una pinza in C o in D.
+
+Nel capitolo 6 (luglio) abbiamo criticato la pinza in D quando è abbinata al punto stella, ma questa situazione è diversa, perché Bianco vuole soprattutto dividere il lato inferiore e ridurre il potenziale dell'angolo di Nero.
+
+## La pinza larga scoraggia il sacrificio
+
+**Diagramma 3** (mosse 8–9)
+
+[d7-3]
+
+Con Bianco 8, Bianco ridusse subito il potenziale di Nero in basso. Dopo aver stretto il pugno con Bianco A, la pinza larga in 8 metteva in realtà più pressione a Nero di quanto avrebbe fatto C, perché rendeva più difficile sacrificare Nero B e riduceva il potenziale della chiusura contrassegnata di Nero. Se Bianco 8 fosse in C, Nero farebbe una contropinza in Bianco 8 e svilupperebbe su scala più grande il potenziale della sua chiusura alta.
+
+**Variante 2** (per Bianco 8)
+
+[v7-2]
+
+In questa posizione fa una bella impressione anche la pinza alta a tre punti di Bianco 1.
+
+Rispetto alla pinza bassa in A (Bianco 8 nella partita), 1 è più leggero e va verso il centro più rapidamente.
+
+D'altra parte non attacca Nero B con la stessa severità, e per Bianco è più difficile mirare più avanti a mosse come C o D.
+
+La sequenza fino a Nero 10 è naturale, ed E e F sono entrambe buone continuazioni per Bianco.
+
+**Variante 3** (per Bianco 8)
+
+[v7-3]
+
+Dopo Bianco 1 è naturale scivolare in Nero 2, e questa variante mostra la continuazione più comune.
+
+Se Bianco difende docilmente l'angolo in A, Nero intende completare la sua base con B. Sarebbe un buon risultato per Nero, perché renderebbe Bianco 1 debole e fuori posto.
+
+Bianco 3 e 5 sono tesuji che permettono a Bianco di collegare le sue pietre e intanto schiacciare Nero in basso. Il risultato fino a Bianco 9 è accettabile per entrambi i giocatori.
+
+**Variante 4** (per Bianco 8)
+
+[v7-4]
+
+Poiché il tesuji del taglio incrociato (Bianco 5) della variante precedente aiuta Nero a fare forma d'occhio, nel 2012 i professionisti cominciarono a sperimentare questo Bianco 5.
+
+Questa mossa prima non era praticamente mai stata giocata, perché in termini di forma elementare lo scambio di Bianco 3 con Nero 4 diventa cattivo per Bianco dopo che Nero ha esteso in 6.
+
+Le mosse di Bianco da 7 a 13, però, costituiscono una continuazione forte, e il risultato è ragionevole per entrambi i giocatori.
+
+In seguito Bianco può giocare A (o, in rari casi, B) in sente.
+
+**Variante 5** (per Bianco 8)
+
+[v7-5]
+
+Jiang Weijie 9 dan giocò Bianco 5 contro Lee Sedol nella 1ª Coppa Bailing, nel 2012.
+
+In quell'occasione Lee cercò di resistere spingendo verso il centro con Nero 6, ma Bianco 7 e 9 erano forti.
+
+Nero 12 era una mossa dall'aria creativa e flessibile, ma si rivelò troppo sottile dopo il taglio di Bianco in 13.
+
+Quando Jiang provò di nuovo Bianco 5 contro Lee nel giugno 2014, Lee giocò invece come nella variante precedente.
+
+**Variante 6** (per Bianco 8)
+
+[v7-6]
+
+Invece della pinza di Bianco 8 nella partita, è possibile anche dividere il lato destro con 1. In risposta, molto probabilmente Nero giocherà 2, con l'idea di avvicinarsi più avanti in A.
+
+Questa strategia di apertura è stata discussa in dettaglio nel capitolo 6 (luglio), quindi qui non la ripeteremo.
+
+**Variante 7** (per Nero 9)
+
+[v7-7]
+
+Se Nero risponde con la contropinza in 1, Bianco può dare un calcio in 2 per rendere Nero pesante, e le mosse fino a Bianco 6 si susseguono in modo naturale. Ne nasce un'altra partita.
+
+Al posto di Bianco 2 è possibile anche il pilastro di ferro in A, che evita di aiutare Nero a uscire verso il centro, ma dà a Nero il tempo di giocare il colpo di spalla in B.
+
+Usare Bianco 2 per premere in C è un po' lento, soprattutto perché più avanti non è facile invadere in basso a destra.
+
+## Sviluppati verso il lato ampio
+
+**Diagramma 4** (mosse 10–15)
+
+[d7-4]
+
+Bianco attaccò a contatto con 10 per ingrandire il suo territorio nell'angolo, e Nero, avviando il joseki della valanga con Nero 11 e 13, seguì la direzione di gioco. Questa forma si chiama “valanga” perché la prima volta che fu giocata i colori erano invertiti, e Nero 11 e 13 (allora pietre bianche) ricordano la neve che rotola giù dalla montagna.
+
+In questa apertura il lato superiore vale più del lato sinistro, perché a sinistra Nero ha già scambiato Nero A con la chiusura bassa di Bianco in B, mentre il lato superiore è del tutto aperto e intatto. In altre parole, in alto c'è più potenziale che sul lato sinistro.
+
+Il tenuki con la chiusura di Nero 15 era tipico dello stile di gioco moderno. Nero considerava le sue mosse in alto a sinistra come scambi forzanti e le trattava (per il momento) con leggerezza, rendendo al tempo stesso miai D ed E.
+
+Dei pregi della chiusura d'angolo dal punto stella (Nero 15 e C) abbiamo parlato nel capitolo 5 (maggio).
+
+Quanto al lato destro, Nero D (invece di 15) formerebbe con le pietre contrassegnate una forma ideale. Tuttavia, come abbiamo già detto, il go moderno si preoccupa di più di creare equilibrio su tutto il goban.
+
+Più sotto esamineremo che cosa succede se Nero gioca 15 in D.
+
+**Variante 8** (per Bianco 10)
+
+[v7-8]
+
+La pinza di Bianco in 1 (o in A) sembra funzionare bene con l'angolo in basso a sinistra di Bianco, ma per Bianco non è particolarmente interessante.
+
+La pressione con la grande mossa del cavallo di Nero 2 è elastica, e ci si possono aspettare le mosse di Bianco da 3 a 5.
+
+Attaccare a contatto in Nero 6 è una tecnica flessibile che mira a vivere nell'angolo e prendere il sente.
+
+Anche se il risultato è equilibrato, fino a 16 Nero è agile e la sua posizione dà l'impressione di essere più attiva.
+
+**Variante 9** (per Bianco 10)
+
+[v7-9]
+
+È concepibile anche il contro-hane di Bianco 9, ma in generale si ritiene migliore il taglio in 9 della variante precedente.
+
+In ultima analisi Bianco ha scambiato 9 con Nero 12, il che è leggermente migliore per Nero.
+
+Nero conserva ancora una volta il sente e prende il punto grosso in 16, quindi questa apertura favorisce Nero.
+
+**Variante 10** (per Nero 11)
+
+[v7-10]
+
+In questa apertura l'hane di Nero 1 non è l'ideale.
+
+Bianco ha già chiuso il lato sinistro con Bianco H, quindi a sinistra il potenziale è piccolo.
+
+Le mosse di Nero da 1 a 5, comunque, sono ragionevoli dal punto di vista locale: i problemi principali sono che Nero non sta sviluppando il suo potenziale sul lato destro e non fa lavorare in modo efficiente la sua insolita chiusura con Nero J.
+
+Bianco può dare un calcio in 6 ed estendere in 8, che è una mossa eccellente. Bianco si sistema in basso e si sviluppa rapidamente, riducendo allo stesso tempo il potenziale di Nero nell'angolo e a destra.
+
+È come se l'apertura fosse stata giocata così: Nero A, Bianco B, Nero C, Bianco D, Nero E, Bianco F, Nero 1, Bianco 2, Nero G, Bianco H, Nero 3, Bianco 4, Nero 5, Bianco I e Nero J. In questa sequenza tutte le mosse sono buone tranne Nero J, che diventa cattivo dopo le mosse di Bianco da 6 a 8.
+
+**Variante 11** (per Nero 15)
+
+[v7-11]
+
+È giocabile anche il punto chiave di Nero 1, e segue Bianco 2.
+
+Anche se la posizione di Nero sul lato destro è ideale, si ha la vaga sensazione che non abbia un modo particolarmente efficace di far pesare la sua forza su Bianco 2.
+
+Fare una pinza con Nero 3 e schivare nell'angolo con Bianco 4 sono tattiche che ormai conosciamo bene. Quando Nero ha già una pietra in 1 può svilupparsi verso il lato ampio con 5, ma ci si può aspettare Bianco 8.
+
+Abbiamo discusso questa forma per la prima volta nel capitolo 3 (marzo), e forse ricorderete che Bianco prende l'angolo in sente, lasciando nel moyo di Nero dei difetti nelle zone di A e B.
+
+È importante estendere in Bianco 20, perché limita il moyo di Nero sul lato destro. Bianco può aspettare più avanti nella partita per invadere in A o in B.
+
+**Variante 12** (per Nero 15) – 32 in 26
+
+[v7-12]
+
+Esaminiamo l'aji di Bianco sul lato destro.
+
+Bianco 22 colpisce il punto vitale e rende miai 24 e A. Dopo Nero 23, Bianco scatena una feroce combinazione di tesuji con le mosse da 24 a 28.
+
+Bianco non giocherà queste mosse in questa fase della partita, perché danno a Nero molto spessore, ma la tattica sarà disponibile più avanti.
+
+Se Nero gioca 27 in B, Bianco schiaccerà la sua resistenza con C, Nero D, Bianco in Nero 27, Nero in Bianco 24 e infine Bianco 28.
+
+Se invece di Nero 29 Nero scende in Bianco 30, Bianco avvierà un ko giocando in Nero 33. Nella maggior parte dei casi il ko è troppo pesante perché Nero possa combatterlo, quindi Bianco può ridurre il lato destro in sente con le mosse di questa variante.
+
+**Variante 13** (per Nero 15)
+
+[v7-13]
+
+Se Nero gioca il kosumi di 23 per impedire a Bianco di collegarsi lungo il bordo, Bianco può sacrificare e sistemarsi sul lato destro con le mosse da 24 a 28.
+
+In questa variante, estendere in Bianco 26 rende miai Nero 27 e Bianco 28, quindi le pietre di Bianco sono flessibili.
+
+**Variante 14** (per Nero 15)
+
+[v7-14]
+
+Se la posizione di Nero in basso a destra è troppo spessa, Bianco può anche fare un taglio incrociato in 26 e spingersi verso il centro sacrificando 24.
+
+Fino a Bianco 32 il moyo di Nero sul lato destro si è ridotto drasticamente, e in 24 resta ancora un po' di aji.
+
+Il tesuji di Bianco in 22 è molto efficace e, come vedete, queste tattiche sono flessibili e fastidiose per Nero.
+
+È per questo che molti professionisti, Lee Sedol compreso, ci pensano due volte prima di impostare questo tipo di formazione con Nero A e B (al momento in cui scriviamo).
+
+**Variante 15** (per Nero 15)
+
+[v7-15]
+
+È possibile anche rispondere a Bianco 2 in Nero 3, ma Bianco sarà contento di prendere il punto chiave in 4.
+
+Con le mosse da 5 a 7 Nero mette insieme alla bell'e meglio una posizione in alto a sinistra, ma Bianco 8 è una mossa calma che chiude a Nero la porta verso lo spazio per gli occhi di Bianco e mira in seguito ad attaccare a contatto in A.
+
+Rinforzare con Nero 9 prepara a resistere a Bianco A con le mosse da B a D. Dopo Nero 9 Bianco può fare un peep in E, ma Nero farà forma con Nero B, Bianco F e Nero A. Se invece di Nero 9 gioca C, lascia esposto un punto vitale in E.
+
+Bianco prende il sente e occupa il punto grosso in 10. Se guardate tutto il goban, Bianco ha potenziale in diversi posti, mentre Nero è concentrato sul lato destro e Bianco può ancora invadere più avanti in G o in H.
+
+**Variante 16** (per Nero 15)
+
+[v7-16]
+
+Se Nero cerca di fare forma con le mosse da 5 a 7, Bianco 8 colpisce il punto vitale e il gruppo di Nero è un po' pesante.
+
+Se ripassate le varianti di esempio del joseki della grande valanga (riportate sotto), potrete vedere che Bianco 4 finirà per essere una pinza utile nel caso in cui Nero cerchi di continuare con quegli schemi.
+
+Perciò non è una buona idea nemmeno continuare con Nero 5 in A, dopo che Bianco ha giocato nei dintorni di 4.
+
+**Variante 17** (per Nero 15)
+
+[v7-17]
+
+Continuare il joseki della grande valanga con Nero 1, invece di giocare in A, non è interessante in questa apertura.
+
+Il risultato fino a Bianco 26 è leggermente migliore per Bianco, perché può facilmente togliere a Nero la forma d'occhio a sinistra con le mosse da B a D.
+
+Per questo a Nero non piace giocare la valanga quando Bianco ha una pietra nei dintorni di E.
+
+È un altro esempio del perché dovreste tenere conto di tutte le vostre pietre e sforzarvi di farle lavorare insieme con efficienza, invece di attraversare un joseki come sonnambuli.
+
+In questa sequenza Nero comincia sviluppandosi verso il lato ampio, ma si lascia prendere dalla tattica e finisce per giocare sul lato stretto con 17, 19 e 23.
+
+**Variante 18** (per Nero 15)
+
+[v7-18]
+
+Anche la variante fino a Bianco 24 è leggermente migliore per Bianco.
+
+Poiché Bianco A è già sul goban, Bianco può preparare 24 scambiando 22 con Nero 23, e Nero si ritrova con due gruppi deboli.
+
+Il joseki della grande valanga era molto popolare alla fine degli anni '90 e all'inizio degli anni 2000, ma da allora la sua popolarità è diminuita.
+
+Questo genere di joseki su vasta scala copre troppa parte del goban. È come se fossero passati due elefanti a calpestare tutto il lato sinistro, schiacciando i germogli dell'apertura prima che avessero la possibilità di fiorire.
+
+I giocatori contemporanei preferiscono aperture più ampie e flessibili, e non amano questo tipo di forma grande e definita.
+
+**Variante 19** (per Nero 15)
+
+[v7-19]
+
+È possibile anche fare forma con Nero 1 e 3, ed è un buon modo di semplificare la posizione in alto a sinistra.
+
+Se Bianco si avvicina in 4, la pinza di Nero 5 è una mossa ben equilibrata, ed è naturale lo scambio a partire da Bianco 6. Fino a Bianco 14 è un'altra partita.
+
+Se Bianco gioca 4 in Nero 5, allora Nero A, Bianco 4, Nero 13, Bianco B e Nero C sono un'altra strada. Se invece Bianco 4 fa una pinza nei dintorni di A, Nero risponde con una contropinza nei dintorni di 5 e combatte.
+
+Nella partita, Nero 15 mirava a giocare poi 1 e 3.
