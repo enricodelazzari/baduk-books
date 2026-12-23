@@ -1,0 +1,361 @@
+# Settembre (1): Chongqing
+
+**28 settembre 2014, Chongqing, Cina:** *Gu Li 9d (Nero) contro Lee Sedol 9d*
+
+**Diagramma 1** (mosse 1–350) – 226 in 174; 227 in 188; 229, 235, 241, 247 in 223; 232, 238, 244, 258, 320 in 224; 250 in 92; 253, 332 in 1; 260 in 138; 261 in 212; 271, 277, 283, 289, 295, 301, 307, 313, 339 in 137; 274, 280, 286, 292, 298, 304, 310, 336, 341 in 252; 306 in 21; 314 in 135; 316 in 134; 317, 322 in 219; 329 in 12; 331 in 40; 334 in 239; 335 in 78; 337 in 230; 338 in 249; 340 in 299; 343 in 296
+
+[d8-1]
+
+## Chongqing
+
+L'ottava partita del Jubango MLily Gu vs Lee si giocò il 28 settembre 2014 a Chongqing, in Cina. Gu Li giocò con nero.
+
+Chongqing, città natale di Gu, era una delle due località scelte dagli organizzatori per il legame personale con i giocatori. L'altra era Jeung-do (capitolo 4, aprile).
+
+Da giocatore di casa, Gu milita nella squadra di Chongqing, nella Lega A cinese, da quando nel 1999 nacque la formula attuale. La squadra di Chongqing ha dominato la lega, vincendo finora nove volte. Nessun'altra squadra è arrivata prima in classifica più di tre volte.
+
+Chongqing è un grande polo economico vicino al centro della Cina. La zona è fortemente industrializzata, con un ampio settore manifatturiero. La regione è cresciuta e si è urbanizzata rapidamente da quando, alla fine degli anni '90, fu designata come una delle quattro “municipalità sotto il controllo diretto del governo” della Cina (città equiparate a una provincia).
+
+Prima di questa partita il punteggio era di 5–2 a favore di Lee Sedol: era quindi un kadoban, e Gu doveva vincere per restare in corsa.
+
+Nella settima partita Gu aveva giocato un'apertura splendida e aveva condotto il gioco senza intoppi fino al mediogioco. Tragicamente, fece una mossa disattenta e Lee ribaltò la partita con un solo colpo.
+
+Dopo la sconfitta di Gu nella settima partita l'atmosfera della sfida cambiò sensibilmente e, purtroppo, molti giornalisti e appassionati di go cinesi persero interesse per il Jubango. Il motivo è che, anche vincendo tutte e tre le partite rimanenti, il miglior risultato che Gu poteva ottenere era un pareggio.
+
+Gu Li, però, non aveva intenzione di arrendersi così facilmente.
+
+## L'apertura cinese alta
+
+**Diagramma 2** (mosse 1–6)
+
+[d8-2]
+
+Gu Li cominciò con l'apertura cinese alta di Nero 1, 3 e 5 (“alta” perché 5 è in quarta linea).
+
+Lee Sedol rispose all'apertura di Nero con una flessibile formazione a due stelle, Bianco 2 e 4, e poi giocò “alla Gu Li” con la chiusura d'angolo in 6. Abbiamo esaminato insieme questa mossa nel capitolo 5 (maggio).
+
+Se Bianco 6 fosse invece nei pressi di D, Nero potrebbe poi ampliare la formazione cinese nei pressi di E, F o G. Potrebbe anche ridurre il moyo di Bianco nei pressi di H. Abbiamo esplorato l'apertura cinese (bassa) nel capitolo 3 (marzo), e alcune continuazioni sono simili. Più avanti vedremo alcune varianti che non avevamo trattato.
+
+Oggi l'apertura cinese alta si vede di rado nelle partite dei professionisti di vertice, perché la disposizione è meno flessibile e più difficile da gestire della formazione cinese normale (in cui Nero 5 è in A).
+
+Avere tre pietre in quarta linea, rispetto al centro, rende la cinese alta simile all'apertura a tre stelle (Sanrensei), ma la prima ha un equilibrio più fine tra territorio e influenza. Rispetto all'apertura cinese normale, mette l'accento maggiormente sul centro.
+
+La formazione alta è più difficile da gestire perché, con Nero 5 in quarta linea, in seguito è più arduo trasformare in territorio il moyo di Nero.
+
+Per esempio, se a un certo punto Bianco invade nei pressi di B o di C (non necessariamente buone mosse adesso), Nero rimpiangerà di non avere 5 in A.
+
+Il piano di gioco di Nero, però, è creare un moyo profondo estendendo nei pressi di D o di E, per indurre prima o poi Bianco a invadere. Quando questo accadrà, Nero attaccherà.
+
+Attaccando Bianco, Nero spera di mantenere l'iniziativa e di fare territorio in modo naturale, mentre Bianco fatica a sistemare le pietre con cui ha invaso.
+
+Questa strategia sfrutta i punti di forza dell'apertura di Nero, che cercherà di mascherare le debolezze della cinese alta giocando su spazi ampi ed esercitando su Bianco quanta più pressione possibile.
+
+**Variante 1** (per Bianco 6)
+
+[v8-1]
+
+Abbiamo parlato di Bianco 1 e 3 nel capitolo 3 (marzo), suggerendo che Nero poteva fare tenuki per giocare 4 e 6.
+
+Una volta che Nero ha sviluppato una grande struttura su entrambi i lati, con Nero A e 6, i tempi sono maturi perché Bianco si avvicini in 7. Questo impedisce a Nero di dare corpo al suo moyo giocando lui stesso in Bianco 7.
+
+La mossa del cavallo di Nero 8 è una continuazione tipica nell'apertura cinese normale, ma è un po' lenta se abbinata alla cinese alta.
+
+Il motivo è che Bianco 13 rende miai B e C, e in seguito Nero non ha alcuna continuazione particolarmente efficace.
+
+Più avanti Bianco può invadere in D, quindi per Nero questa variante non è buona come quando Nero A è in B.
+
+**Variante 2** (per Bianco 6)
+
+[v8-2]
+
+Quando Nero ha una pietra alta in Nero A, il kosumi in 8 è più efficace.
+
+Se Bianco blocca in B, Nero attaccherà in Bianco 9 e Bianco sarà troppo pesante. Abbiamo visto una variante simile nel capitolo 3 (marzo).
+
+Per questo Bianco 9 è una mossa astuta, che mira a ridurre con leggerezza il moyo di Nero evitando un attacco severo.
+
+Le mosse da Nero 10 a 16 sono naturali e mostrano una possibile continuazione. Il risultato è equilibrato.
+
+Difendere il punto di taglio per mezzo di una scala, con Bianco 13, è leggero e flessibile.
+
+Se Bianco connette in C invece di giocare 13, Nero scambierà 14 con Bianco 15 e farà peep con D ed E prima di saltare in F. In questo caso Bianco diventerà pesante.
+
+**Variante 3** (per Bianco 6)
+
+[v8-3]
+
+Estendere fino al punto chiave con Bianco 1 è il modo più semplice di affrontare le aperture cinesi.
+
+Avvicinarsi con Nero 2 per limitare il moyo nascente di Bianco è naturale, ma fare pinza in 3 non è una buona idea.
+
+Dopo 9 Bianco perde il sente e Nero ridurrà il potenziale di Bianco con Nero 10, quindi Nero è soddisfatto.
+
+Nel capitolo 7 (agosto) abbiamo parlato di A al posto di Nero 8, ma, dato che in questo caso Nero può ridurre con 10, non vuole rendere più spessa la posizione di Bianco spingendo in A.
+
+**Variante 4** (per Bianco 6)
+
+[v8-4]
+
+Se Bianco vuole davvero fare pinza in 9, dovrebbe prima fare gli scambi da 3 a Nero 8.
+
+Nero attacca a contatto in 4 invece di chiudere l'angolo in A, perché Bianco ha già una pietra in 1 e questa sequenza lo rende leggermente troppo concentrato.
+
+Per completare il territorio di Nero in basso a destra, Nero B non funziona bene quanto C (più avanti Bianco D sarà fastidioso), ma aiuta di più a ridurre il potenziale del moyo centrale di Bianco.
+
+Questa è un'apertura ben equilibrata per entrambi i giocatori.
+
+**Variante 5** (per Bianco 6)
+
+[v8-5]
+
+La mossa del cavallo in Bianco 3 è più calma e più flessibile.
+
+Scivolare in Nero 4 di solito è buono, e si può anche pensare di estendere nei pressi di A o di avvicinarsi all'angolo in alto a sinistra.
+
+In questo caso Bianco ha già un'estensione in 1, quindi può fare tenuki se vuole, ma Nero 4 va comunque bene.
+
+Bianco può poi scegliere tra continuazioni come B, C e D, ma forse preferirà rimandare la scelta.
+
+Se Nero gioca in B dopo che Bianco ha fatto tenuki, Bianco si avvicinerà in E e cercherà di prendere di nuovo il sente.
+
+**Variante 6** (per Bianco 6)
+
+[v8-6]
+
+Fare pinza in Bianco 5 è una buona continuazione per Bianco.
+
+Nero entrerà nell'angolo con 6, ma Bianco può rinchiuderlo con 7 e 9.
+
+Il doppio hane in Nero 10 è un tesuji per lasciare una debolezza nella forma di Bianco, ma Bianco si limiterà a estendere in 13.
+
+Poiché Bianco ha un'estensione in Bianco A, il suo gruppo in basso è già forte. Di conseguenza non ha bisogno di catturare Nero 10 in scala con B: farlo permetterebbe solo a Nero di giocare più avanti un rompiscala.
+
+**Variante 7** (per Bianco 6)
+
+[v8-7]
+
+Si può anche pensare di resistere alla chiusura di Bianco con Nero 8, ma di solito questa tattica non dà frutti.
+
+Bianco dovrebbe reagire con 9 e 11 e, se Nero cattura Bianco A in una rete con Nero 14, le mosse da Bianco 15 a 19 formano una splendida combinazione per rinchiudere Nero e collegarsi.
+
+L'ordine di Bianco 15 e 17 è importante. Se Bianco 15 è in 17, Nero giocherà il rigonfiamento in Bianco 15 e 19 non funzionerà più.
+
+Qui giocare Nero 14 in Bianco 15 è sconsigliabile, perché Bianco estenderà in Nero 14 e Bianco B lo aiuterà a combattere.
+
+**Variante 8** (per Bianco 6)
+
+[v8-8]
+
+Dopo Nero 8, connettere in Bianco 11 significa cadere nella trappola di Nero.
+
+Nero si collegherà lungo il bordo con 12, e diventa necessario girare in Bianco 13. Poi l'urto di Nero 14 mira a estendere in A, quindi è sensato tagliare in Bianco 15.
+
+Le mosse da Nero 16 a 20, però, sono potenti e Bianco deve preoccuparsi di Nero A, oltre che di una pinza sul lato sinistro.
+
+Se, invece di giocare 13, Bianco gioca atari in B, Nero C è devastante.
+
+**Variante 9** (per Bianco 6)
+
+[v8-9]
+
+Bianco non deve preoccuparsi se Nero salta in 6, perché difendere l'angolo con Bianco 7 è più che sufficiente.
+
+Premere in Nero 8 è naturale dopo il salto in 6, ma Bianco si sviluppa senza difficoltà con le mosse da 9 a 15.
+
+Di solito Nero può prendere il sente dopo Bianco 15 (per esempio con Nero 16), ma qui il problema è che ha di fatto scambiato Nero A con Bianco 7, e questo rende il suo gruppo rigido e pesante.
+
+Tagliare con le mosse da Bianco 17 a 21 è potente, e Nero è nei guai. In assenza di Bianco B, 21 può invece tagliare in C.
+
+Se Nero non avesse scambiato Nero A con Bianco 7, ora potrebbe fare uno scambio giocando Nero in Bianco 7, ma in questo caso il gruppo contrassegnato di Nero è praticamente morto.
+
+Nero dovrebbe usare 16 per rinforzare in Bianco 17, ma chiudere l'angolo in D dà a Bianco una partita comoda.
+
+**Variante 10** (per Bianco 6)
+
+[v8-10]
+
+Saltare in Nero 6 (dopo aver scambiato Nero A con Bianco 7) merita di essere preso in considerazione solo quando la pinza in Nero 8 è una mossa potente, cosa che di solito non è.
+
+In questa partita Nero 6 e 8 riescono particolarmente male per Nero, perché Bianco B controlla l'angolo in alto a sinistra.
+
+Dopo Nero 8, Bianco 9 è un haengma paziente, che esce lentamente impedendo allo stesso tempo a Nero di collegarsi in C.
+
+Nero ha due gruppi deboli, mentre Bianco ne ha soltanto uno, quindi questo combattimento sarà difficile per Nero. Attaccare in D o in E è poi miai per Bianco.
+
+Se Nero avesse una posizione forte in alto a sinistra, nei pressi di Bianco B, questa variante sarebbe forse concepibile, perché in quel caso Nero 8 non sarebbe particolarmente debole.
+
+In questa posizione, però, Nero 6 e 8 sono mosse eccessive.
+
+**Variante 11** (per Bianco 6)
+
+[v8-11]
+
+Attaccare a contatto in Bianco 5 è un modo di giocare tagliente, ma passò di moda verso il 2012.
+
+In passato Nero 8 si giocava di rado, perché l'opinione comune era che, dopo 9 e 11, Bianco A sarebbe diventato un tesuji che ruba l'occhio.
+
+Nero 12 e 14, però, costituiscono un brillante contrattacco!
+
+Dopo Nero 16, Bianco 17 e Nero 18 sono miai. Poi Nero 20 rende miai Bianco 21 e Nero 22. Finché la scala in B è favorevole a Nero, 8 è sorprendentemente potente. Se Bianco gioca C, basta D.
+
+**Variante 12** (per Bianco 6)
+
+[v8-12]
+
+A causa delle mosse della variante precedente, Bianco difende invece l'angolo in 9.
+
+Spingere semplicemente in Nero 10 è un modo forte di approfittare del tenuki di Bianco sul lato sinistro e, se Bianco salta con leggerezza in 11, Nero può sistemarsi con le mosse da 12 a 20.
+
+Se invece di giocare Bianco 15 Bianco si accovaccia con 19, Nero volerà fuori in A e controllerà il centro. In quel caso la posizione di Bianco è molto bassa.
+
+Se Bianco 19 è in B: Nero C, Bianco D, Nero in Bianco 19 cattura.
+
+**Variante 13** (per Bianco 6)
+
+[v8-13]
+
+Si può pensare di ripiegare con l'hane in Bianco 15, ma Nero 16 mette Bianco alle strette.
+
+Fare uno scambio con Bianco 17 e 19 è la cosa migliore, ma Nero è comunque soddisfatto di catturare Bianco 11 in scala.
+
+Quando si è in vantaggio, è buon stile portare a termine la cattura della pietra in scala il prima possibile, con Nero 20.
+
+Questa variante è migliore per Nero, perché la sua forza al centro è magnifica.
+
+**Variante 14** (per Bianco 6)
+
+[v8-14]
+
+Se Bianco vuole rovinare la forma d'occhio di Nero con Bianco 11, il momento migliore per farlo è dopo Nero 10.
+
+Nero, però, non si scomporrà e farà uno scambio con l'hane in 12.
+
+Rispetto alla variante precedente, questa non è altrettanto cattiva per Bianco. È comunque considerata leggermente migliore per Nero, ma nella partita giusta queste mosse potrebbero essere giocabili per Bianco.
+
+Giocare Bianco 11 in Nero 12 è pesante; Nero premerà in A.
+
+## Anche l'interno può essere il lato ampio
+
+**Diagramma 3** (mosse 7–10)
+
+[d8-3]
+
+Dopo che Bianco A aveva ridotto il potenziale in basso, con Nero 7 Nero sviluppò in alto la sua formazione cinese alta.
+
+Bianco rispose con la chiusura alta in 8, perché aveva presente l'influenza delle pietre contrassegnate di Nero e voleva contendergli il centro.
+
+L'estensione di tre in Nero 9 era insolita (B e C sono più comuni). Questa mossa era una delle preferite di Kobayashi Koichi 9 dan nel suo periodo d'oro in Giappone, ma da allora si è vista di rado.
+
+Bianco 10 si avvicinò dall'“interno”, ma, poiché Nero aveva già estensioni su entrambi i lati, quello di Bianco 10 era anche il lato ampio. D sarebbe stata una mossa ancora più costretta e, dopo Nero 9, era il momento di giocare Bianco 10.
+
+**Variante 15** (per Bianco 10)
+
+[v8-15]
+
+Nero non deve preoccuparsi dell'invasione di Bianco in 1, perché è troppo presto per giocare mosse così piccole.
+
+Rinforzare il moyo di Nero con la chiusura alta in 2 vale di più: per questo, nella partita, per Bianco era il momento di avvicinarsi in A. Nero gioca 2 (e non B) in parte perché conta di ampliarsi in C più avanti.
+
+Nel capitolo 3 (marzo) abbiamo detto che avvicinarsi dall'interno in A era cattivo per Bianco, ma la situazione è diversa una volta che Nero ha sviluppato il lato superiore.
+
+Se Bianco consolida il suo profitto in 3, Nero 4 rende poi miai D ed E, e il moyo di Nero sta diventando grande e solido.
+
+Per Bianco è già difficile invadere nei pressi di F, perché dopo Nero 4 Nero risponderà severamente con G.
+
+## Comprimi le pietre che si avvicinano dall'interno
+
+**Diagramma 4** (mosse 11–16)
+
+[d8-4]
+
+Poiché Nero aveva una pinza (molto) larga in Nero A, possiamo considerare Bianco B un avvicinamento dall'interno.
+
+Per usare in modo efficiente Nero A, il modo corretto di attaccare era dare un calcio con 11 e saltare in 13.
+
+Dopo che Bianco ebbe formato una piccola base con 14, la spazzata in Nero 15 fu una mossa forte. Le mosse da Nero 11 a 15 sono una combinazione d'attacco da manuale per quando Bianco entra nella formazione cinese alta di Nero in Bianco B.
+
+Quando delle pietre si avvicinano dall'interno, dovete comprimerle così, da entrambi i lati.
+
+La grande mossa del cavallo di Bianco 16 era leggera e flessibile. Omettendo mosse come C, Bianco evitò di aiutare Nero a consolidare il suo moyo in basso a destra.
+
+**Variante 16** (per Nero 11)
+
+[v8-16]
+
+Fare pinza in Nero 1 punta troppo a togliere la base a Bianco e non usa Nero A in modo efficiente.
+
+Come abbiamo già visto più volte, con Bianco 2 Bianco può imporre uno scambio che Nero non vorrebbe accettare, e vivrà nell'angolo in sente fino a Nero 7.
+
+Bianco può allora ridurre subito il potenziale di Nero in alto con Bianco 8, e il risultato fino a 10 è soddisfacente per Bianco.
+
+Nero A sembra fuori posto in questa variante, e Nero preferirebbe averlo giocato invece nei pressi di B.
+
+Se Nero trascura di connettere con 7, spingere in C sarà una mossa potente per Bianco.
+
+**Variante 17** (per Nero 11)
+
+[v8-17]
+
+Come sapete dai capitoli precedenti, bloccare in Nero 3 non migliora il risultato per Nero.
+
+Dopo Bianco 10, Nero A è piazzato male.
+
+Se Nero avesse già impegnato molte pietre in basso a destra e 1 completasse il suo territorio, oppure se Bianco avesse già una posizione piatta in alto, questa variante potrebbe essere giocabile per Nero.
+
+Situazioni del genere, però, sono piuttosto insolite.
+
+**Variante 18** (per Nero 15)
+
+[v8-18]
+
+È troppo presto per giocare il cappello in Nero 1, perché Bianco può scivolare in 2 e stabilire una comoda base con le mosse fino a 8.
+
+L'attacco di Nero perde slancio troppo in fretta una volta che Bianco ha sistemato il suo gruppo.
+
+Questo significa che Nero non ha in vista altre possibilità di attacco, e non è ancora chiaro se 1, 3 e 5 saranno usati in modo efficiente.
+
+Quando attaccate, conviene farlo con calma e con fermezza, per lasciare le pietre dell'avversario non sistemate il più a lungo possibile.
+
+Così facendo vi creerete più possibilità per il seguito della partita. Limiterete anche le scelte future dell'avversario, che dovrà vivere nel timore costante di un attacco che divide.
+
+**Variante 19** (per Nero 15)
+
+[v8-19]
+
+Si può pensare anche al pilastro di ferro in Nero 1, ma attaccare con 1 e 3 mette meno pressione a Bianco di quanta ne metta la spazzata in A.
+
+Bianco 2 e 4 sono un buon haengma e Bianco è già quasi vivo.
+
+**Variante 20** (per Nero 15)
+
+[v8-20]
+
+Neanche dare un calcio con Nero 1 è buono quanto la spazzata in A, ma è comunque giocabile.
+
+Ci si può aspettare la continuazione fino a Bianco 4, e Nero può rinforzare il suo moyo con 5.
+
+Se più avanti Bianco gioca in B, per Nero sarà piuttosto irritante, ed è per questo che la maggior parte dei giocatori preferisce invece giocare 1 in A.
+
+**Variante 21** (per Bianco 16)
+
+[v8-21]
+
+Dopo Nero A (15 nella partita), bloccare in Bianco 1 è un po' lento.
+
+Nero può fare gli scambi di 2 e 4 in sente e sviluppare il suo angolo in basso a destra con le mosse fino a 6.
+
+Nero sarà soddisfatto di questo risultato.
+
+Il moyo in basso a destra non è ancora completo, ma rispetto alla variante precedente non ci sono debolezze nei pressi di B, quindi è molto più solido.
+
+**Variante 22** (per Bianco 16)
+
+[v8-22]
+
+Se Bianco ignora Nero 4, Nero può accerchiarlo con 6, creando buone relazioni tra 4, 6 e A.
+
+Se Bianco non si libera, Nero B sarà sente.
+
+Il rapido haengma di Bianco in C riesce a fuggire, e Nero non può tagliare con D perché le mosse da E a K rendono miai L e M.
+
+Dopo Bianco C, tuttavia, Nero B è ancora sente, perché mira poi a tagliare con I. Perciò, come per magia, Nero 6 rende grande e sicuro l'angolo di Nero in un caso come nell'altro.

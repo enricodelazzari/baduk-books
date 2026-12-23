@@ -1,0 +1,277 @@
+# Settembre (6): La mossa fantasma di Lee Sedol
+
+**Diagramma 20** (mosse 191–198)
+
+[d8-20]
+
+Nero diede tutto, e 195 parve una mossa brillante. La maggior parte degli osservatori pensava che Lee fosse crollato, ma, quando Nero tagliò in 197, la spinta in prima linea di Bianco 198 fu una stupefacente “mossa fantasma”. È una tecnica incredibilmente rara, e quasi nessuno la vide prima che fosse giocata. Pare che Lee avesse già trovato questa mossa quando giocò Bianco 188 (o anche prima), il che è notevole.
+
+**Variante 115** (per Bianco 196)
+
+[v8-115]
+
+Se Bianco connette in 1, cadrà nella trappola di Nero.
+
+Il taglio di Nero 2 è un tesuji, e con le mosse fino a 12 Nero può creare un ko con una mossa di avvicinamento a lui favorevole.
+
+**Variante 116** (per Bianco 198)
+
+[v8-116]
+
+Minacciare il taglio con Bianco 1 non funziona.
+
+Anche se Bianco toglie a Nero la forma per gli occhi con Bianco 3 e 5, Nero può fare un altro occhio nell'angolo con le mosse da 6 a 10.
+
+Se Bianco, invece di giocare 1, gioca in A, Nero giocherà atari in B e dopo la sequenza è praticamente la stessa.
+
+## Dopo la vittoria, allaccia l'elmo
+
+**Diagramma 21** (mosse 199–214)
+
+[d8-21]
+
+Bianco 200 fu il colpo di grazia. Quando Nero giocò hane in 203, Bianco 204 catturò le pietre contrassegnate senza combattere un ko. Il risultato fino a Bianco 212 era eccellente per Bianco e il Jubango era praticamente finito.
+
+Anche se Nero fece una piccola vita nell'angolo, nelle trattative perse quasi 10 punti.
+
+Dopo Nero 213, però, Bianco avrebbe dovuto difendere in A. Se lo avesse fatto, avrebbe vinto senza discussioni, e questa partita sarebbe diventata il capolavoro di Lee Sedol.
+
+Bianco 214 fu un'enorme svista. Una situazione di questo genere, in cui una partita importante è praticamente finita, è il momento più critico per mantenere l'attenzione. Questo vale per i professionisti come per i dilettanti.
+
+Al termine della battaglia di Sekigahara, in Giappone, mentre osservava ciò che restava del campo di battaglia, il futuro shogun Tokugawa Ieyasu chiese che gli portassero l'elmo. Parve una richiesta strana, perché non lo aveva indossato nel vivo dello scontro, ma si dice che Tokugawa abbia pronunciato una frase destinata a diventare famosa in tutto il Giappone: “Dopo la vittoria, stringi i lacci dell'elmo”.
+
+**Variante 117** (per Nero 199)
+
+[v8-117]
+
+Se Nero gioca a contatto in 1 (al posto di 199), Bianco estende in 2.
+
+Dopo Bianco 10 Nero non può fare un altro occhio nell'angolo, perché Bianco A fa sì che in B abbia soltanto un falso occhio.
+
+**Variante 118** (per Nero 199)
+
+[v8-118]
+
+Nero può anche pensare di tagliare in 1 e 3, ma dopo che Bianco 8 lo ha schiacciato non restano più mosse.
+
+**Variante 119** (per Bianco 202)
+
+[v8-119]
+
+Estendere in Bianco 1 prima di giocare l'hane in 7 (202) è goffo.
+
+L'hane di Nero in 2 è diabolico, e con 4 e 8 Nero riesce a strappare un ko.
+
+Per Bianco è un disastro totale.
+
+**Variante 120** (per Bianco 202) – 11 in a
+
+[v8-120]
+
+Se Bianco invece taglia in 3, Nero tornerà in 4 per allungare le sue libertà.
+
+Bianco porta via a Nero il secondo occhio con Bianco 5 e 7, ma Nero può strizzare con le mosse da 8 a Bianco 11 e dopo Nero 12 Bianco sarà in guai seri.
+
+Ci si può aspettare un ko diretto dopo le mosse da A a C, ma Nero ha alcune buone minacce di ko intorno a D, quindi è un altro disastro per Bianco.
+
+**Variante 121** (per Bianco 204)
+
+[v8-121]
+
+Se Bianco connette in 1, invece di estendere in A, Nero può spingere e tagliare in sente con 4 e 6.
+
+Dopo Nero 8 il gruppo contrassegnato di Bianco è in grossa difficoltà, e Bianco dovrà combattere in B un ko molto svantaggioso.
+
+**Variante 122** (per Bianco 204)
+
+[v8-122]
+
+Bianco può cercare di allungare le sue libertà con 7, ma Nero non si scomporrà.
+
+Nero 8 e 10 formano una severa combinazione di tesuji e fino a Nero 14 le pietre contrassegnate di Bianco sono catturate (ricordate che A e B sono miai).
+
+Se Bianco, invece di giocare 9, cattura subito in 11, Nero giocherà comunque hane con 12 e la situazione è più o meno la stessa.
+
+**Variante 123** (per Bianco 206) – 5 in a
+
+[v8-123]
+
+Bianco potrebbe pensare di estendere in 1 nel tentativo di catturare tutto, ma è una mossa eccessiva.
+
+Nero può strizzare in sente con 2 e 4, e fino a Nero 8 le pietre contrassegnate di Bianco sono catturate.
+
+Se Bianco gioca 7 in A, Nero farà in sente lo scambio di Nero in Bianco 7 con Bianco B, e poi giocherà le mosse da C a G come nella variante precedente.
+
+**Variante 124** (per Bianco 214)
+
+[v8-124]
+
+Bianco avrebbe dovuto giocare in 1 la mossa 214 della partita.
+
+Contiamo insieme un'ultima volta...
+
+**Nero:**
+
+In alto: 27, lato sinistro: 32, in basso: 10, in basso a destra: 3 e prigionieri in A, B e C: 3.
+
+Totale: *75 punti*.
+
+**Bianco:**
+
+In alto a sinistra: 16, in basso a destra: 50, in basso a sinistra: 5, in alto a destra: 8 e komi: 7,5.
+
+Totale: *86,5 punti*.
+
+Bianco è chiaramente in vantaggio sul goban, quindi la partita sarebbe stata finita.
+
+## Quando sei in svantaggio, fruga il goban in cerca di aji
+
+**Diagramma 22** (mosse 215–232) – 229 in 223; 232 in 224
+
+[d8-22]
+
+Gu Li frugava il goban alla ricerca di un modo per recuperare, e quando Bianco estese in Bianco A colse al volo l'occasione.
+
+Nero 215 era affilato come un rasoio, e 217 fu un seguito stringente. Nero sfruttò senza pietà il cattivo aji di Bianco, e la partita tornò di colpo tesa.
+
+La connessione di Bianco 218 era una buona mossa, ma la forma di Bianco era ormai diventata fragile. Con Nero 219 e 221, Nero separò le pietre contrassegnate di Bianco dal lato destro, e Bianco 222 diventò necessario per collegarsi.
+
+Con Nero 223 cominciò un ko improbabile, che offriva a Nero una resistenza praticabile. È molto difficile trovare qui una mossa del genere, ma, poiché Bianco non aveva molte libertà in basso, funzionò sorprendentemente bene.
+
+Nero cercava di complicare la partita, e fin lì ci stava riuscendo. Bianco non aveva abbastanza minacce di ko, quindi connesse in 230, ma Nero mantenne la pressione in 231.
+
+**Variante 125** (per Bianco 218)
+
+[v8-125]
+
+Invece di connettere in Bianco 218 qui sopra, è concepibile anche rispondere in 1.
+
+Se Nero gioca in 2, Bianco gestirà volentieri il centro fino a 7, ma Nero ha un piano migliore...
+
+**Variante 126** (per Bianco 218)
+
+[v8-126]
+
+Il clamp di Nero 2 riduce le libertà di Bianco, e alla fine Bianco si ritrova nei guai.
+
+Nero può tornare in 6 dopo aver fatto lo scambio con le mosse da 2 a Bianco 5, e Bianco dovrebbe stare attento alla sua scarsità di libertà.
+
+Se Bianco gioca comunque atari in 7, Nero risusciterà il suo gruppo morto con uno snapback in 18.
+
+**Variante 127** (per Bianco 218) – 24 in a
+
+[v8-127]
+
+Se invece Bianco connette in 15, Nero salverà le sue pietre di taglio con 16.
+
+Bianco dovrebbe collegare il suo gruppo al centro con 17 e 19, ma Nero può bloccare in 20 mentre Bianco collega le sue pietre.
+
+Come vedete, fino a Nero 24 (che prende il ko in a) l'enorme drago di Bianco in basso è in guai seri.
+
+Per Bianco non ci sono minacce di ko, mentre Nero ne ha ancora alcune in A e in B.
+
+**Variante 128** (per Bianco 218)
+
+[v8-128]
+
+Bianco dovrebbe rinforzare la sua debolezza con 5, ma Nero taglierà in 6 e le pietre contrassegnate andranno sprecate.
+
+Sarebbe una grossa perdita per Bianco, che però può ancora giocare così, perché prima era in vantaggio di più di 10 punti.
+
+**Variante 129** (per Bianco 222)
+
+[v8-129]
+
+Se Bianco taglia con 1 e 3, invece di connettere in A (222), Nero giocherà il clamp in 4, minacciando di tagliare.
+
+Anche se Bianco connette in 5, Nero può ancora creare problemi con la sequenza fino allo snapback in 14.
+
+Alla fine il risultato è lo stesso della Variante 126.
+
+**Variante 130** (per Bianco 222)
+
+[v8-130]
+
+È concepibile anche la connessione di Bianco 3, e il risultato, fino a 14, sarà un ko con una mossa di avvicinamento per Nero.
+
+Lee però pensò che le mosse della partita fossero più sicure di questa variante, e aveva ragione.
+
+**Variante 131** (per Nero 223)
+
+[v8-131]
+
+Spingere e tagliare con Nero 1 e 3 è prematuro. Bianco può connettere in 6 in sente, e collegare il suo gruppo al centro con 8.
+
+In questa sequenza Bianco 6 risolve il problema di libertà di Bianco in basso e rende miai Nero 7 e Bianco 8.
+
+Dopo Bianco 8, A e B sono miai.
+
+Se Nero omette 7 per connettere in B, Bianco in Nero 7 cattura le pietre contrassegnate. Se mai le libertà diventassero un problema, girare in C le cattura più rapidamente.
+
+**Variante 132** (per Bianco 232) – 8 in a; 10 in 5
+
+[v8-132]
+
+Dopo che Nero ha spinto in Nero A (231), Bianco vorrebbe tanto estendere in 1, ma non funziona.
+
+Nero può isolare il gruppo di Bianco al centro con Nero 2 e 4, e Bianco non può vincere il ko in 5, perché Nero ha più minacce di ko.
+
+Come vedete, B e C sono miai per Nero, quindi dopo Nero 16 le pietre contrassegnate di Bianco muoiono.
+
+## Le battaglie non si vincono solo con la forza
+
+**Diagramma 23** (mosse 233–270) – 238, 244, 258 in a; 241, 247 in 235; 260 in b; 261 in c
+
+[d8-23]
+
+La partita si era complicata di nuovo, a causa della mossa eccessiva di Bianco in Bianco A (214). L'atari di Bianco 248 era la mossa giusta, ma qui Bianco aveva già perso molti punti.
+
+Lee però rimase calmo, anche se la partita aveva preso una piega deludente, e l'eliminazione del ko con Bianco 252 gli assicurò il vantaggio. Le battaglie non si vincono solo con la forza; conta anche il vostro stato d'animo.
+
+**Variante 133** (per Bianco 248) – 4 in a
+
+[v8-133]
+
+Se Bianco connette in 1, Nero potrà creare un ko più serio con le mosse fino a 6.
+
+È un ko con una mossa di avvicinamento, ed è un peso gravoso per Bianco.
+
+Nero ha ancora alcune grosse minacce di ko, come A, B e C, mentre Bianco ne ha soltanto una in D.
+
+## Un finale senza tregua
+
+**Diagramma 24** (mosse 271–314) – 274, 280, 286, 292, 298, 304, 310 in a; 277, 283, 289, 295, 301, 307, 313 in 271
+
+[d8-24]
+
+Gu Li continuò a lottare senza tregua, anche se la sua fiamma si andava affievolendo. Data l'importanza della partita, il suo spirito combattivo era comprensibile. La cultura cinese attribuisce un grande valore alla perseveranza.
+
+**Diagramma 25** (mosse 315–349) – 320 in a; 322 in 317; 332 in b; 339 in c; 341 in 336
+
+[d8-25]
+
+La partita continuò fino in fondo, come in questo diagramma.
+
+## Lee Sedol vince la sfida
+
+**Diagramma 26** (mossa 350)
+
+[d8-26]
+
+**350 mosse: Bianco vinse di 2,5 punti.**
+
+Lee Sedol vinse il Jubango MLily Gu vs Lee con il punteggio di 6–2! Poiché Lee vinse dopo otto partite, le ultime due in programma non furono giocate, il che fu un po' deludente per gli appassionati di go. Queste erano le regole concordate all'inizio della sfida.
+
+Lee Sedol ricevette un premio di 5.000.000 RMB, che all'epoca valevano più di 800.000 dollari statunitensi. Era il premio più alto mai assegnato fino ad allora per una sfida di go nel mondo.
+
+Lee commise un piccolo errore con Bianco 120 (A), ma riuscì a conservare il vantaggio, e il suo gioco in questa partita fu quasi impeccabile fino a 214 (B). Se avesse giocato B in Bianco C, la partita sarebbe finita molto prima e sarebbe stata il suo capolavoro.
+
+A questo punto l'intera sfida doveva essere stata molto deludente per Gu Li, che però mantenne il suo spirito combattivo fino alla fine e non diede mai tregua a Lee.
+
+L'ospite diventò padrone di casa con Bianco 30 (D) e dopo 34 (E) Bianco era in vantaggio. Nero 51 (F) era una mossa eccellente e Bianco 52 (G) una risposta molto ingegnosa, che provocò uno scambio complicato. Bianco non sacrificò in modo perfetto, ma con 66 (H) conservò il vantaggio.
+
+Bianco 92 e 94 (I e J) formarono una combinazione affilata come un rasoio e con le mosse fino a 98 (K) Bianco prese il largo. Nero 107 (L) era un brillante tesuji, e con le mosse fino a 125 (M) Nero guadagnò terreno, ma Bianco era ancora in vantaggio.
+
+Nero 131 (N) fu un piccolo errore: avrebbe dovuto essere in Bianco O. Bianco 174 (P) era un'astuta stoccata e Bianco si assicurò un netto vantaggio. Nero resistette con 183 e 185 (Q e R), com'era giusto, dato che era in svantaggio. Tuttavia Bianco 188 (in Nero S) fu potente e inatteso, e diventò la mossa vincente. La mossa fantasma di Bianco in 198 (T) diede il colpo di grazia.
+
+La partita avrebbe dovuto essere finita dopo che Bianco aveva giocato in 212 (in Nero U), ma Bianco ebbe un momentaneo cedimento con 214 (B) e Gu riuscì a complicare di nuovo la partita con il suo gioco tagliente ed energico. In seguito Nero recuperò quasi 10 punti, ma non bastò a cambiare il risultato.

@@ -1,0 +1,311 @@
+# Settembre (4): I principi si possono violare
+
+**Diagramma 13** (mosse 79–93)
+
+[d8-13]
+
+Lo scambio con le mosse di Nero da 81 a 89 fu notevole. La maggior parte dei giocatori non prenderebbe in considerazione questa sequenza, perché i principi fondamentali della forma reclamano a gran voce che Nero 87 tagli in Bianco 88. Localmente, Bianco 88 era una mossa eccezionale per Bianco.
+
+Tuttavia Nero catturò Bianco 80, 82 e la pietra contrassegnata, e il risultato locale fu pari, il che mostra la forza dell'intuito e del giudizio di Gu.
+
+In tutto questo libro abbiamo insistito sui principi generali di gioco e sui concetti strategici, per offrirvi una gamma varia di modelli pratici che potete applicare nelle vostre partite.
+
+Vogliamo però ribadire ancora una volta che sono principi, non leggi. Come osserva Carl von Clausewitz in *Della guerra*, “. . . i principi e le regole servono a fornire a chi pensa un quadro di riferimento”.
+
+Aggiunge però che “. . . il talento e il genio operano al di fuori delle regole, e la teoria entra in conflitto con la pratica”.
+
+In altre parole, i principi sono soltanto una guida e non si può permettere che diventino dogmi. Ci saranno sempre situazioni che non rientrano negli schemi, in cui dovrete affidarvi alla lettura, all'intuito e all'esperienza.
+
+Giocatori come Gu Li e Lee Sedol possono uscire dalle regole più facilmente della maggior parte degli altri, ma tutti i giocatori devono farlo di tanto in tanto. Non fidatevi mai di chi sostiene di avere un “sistema” completo per il go.
+
+Nero recuperò ancora un po' con 89, ma Bianco conservò un leggero vantaggio con 90. Poiché Bianco aveva giocato in 90 una grossa mossa di finale, con Nero 91 Nero mantenne l'equilibrio territoriale e indebolì l'angolo di Bianco.
+
+La mossa a contatto di Bianco 92 era tipica dello stile di gioco di Lee, e Gu resistette con Nero 93. Mentre una battaglia volgeva al termine, ne cominciava un'altra.
+
+**Variante 68** (per Nero 81)
+
+[v8-68]
+
+Scendere subito in Nero 1 denota scarso senso del momento.
+
+Bianco può contrattaccare con 2, 4 e 6, e le pietre contrassegnate di Nero sono in pericolo.
+
+**Variante 69** (per Nero 81)
+
+[v8-69]
+
+Nero non ha il tempo di uscire con 5, perché la combinazione di tesuji di Bianco in 6 e 8 è severa.
+
+Nero 9 e Bianco 10 sono miai, quindi le pietre contrassegnate di Nero vengono catturate.
+
+**Variante 70** (per Nero 81)
+
+[v8-70]
+
+Nero può ancora ritrovare l'equilibrio facendo forma in 3, ma Bianco connetterà in 4 e per lui il risultato è migliore di quello della partita.
+
+In questa variante Nero cattura soltanto due pietre (contrassegnate) e la sua forma è più sottile, perché Bianco non ha scambiato A con B.
+
+Più avanti Bianco potrebbe fare lo scambio da C a E, e la debolezza di Nero in B diventerà fastidiosa.
+
+**Variante 71** (per Bianco 84)
+
+[v8-71]
+
+Quando Nero gioca il clamp in Nero A (83), tagliare con Bianco 1 è in genere un po' avido.
+
+La mossa a contatto di Nero 2 agisce di concerto con Nero A, e scendere in Bianco 3 è la risposta migliore.
+
+Questo scambio è vantaggioso per Nero, perché più avanti può continuare con mosse come B, C o D.
+
+**Variante 72** (per Bianco 84)
+
+[v8-72]
+
+L'hane da sotto di Bianco 3 è una mossa eccessiva, e la mossa a contatto di Nero in 4 è una risposta tagliente.
+
+Dopo Nero 6 Bianco è nei guai, perché A e B sono miai. Se Bianco gioca le mosse da A a C, Nero spingerà in D.
+
+**Variante 73** (per Bianco 84)
+
+[v8-73]
+
+Accovacciarsi con Bianco 5 non migliora le prospettive di Bianco.
+
+Nero continuerà fino a 10, dopodiché il suo gruppo è diventato molto spesso.
+
+Questo perché Nero può ancora giocare le mosse da A a C e strizzare Bianco dall'esterno più avanti. Man mano che Nero lo fa, il territorio d'angolo di Bianco si sgretolerà.
+
+Se Bianco, invece di giocare 9, estende in C, Nero può tagliare in B. Questo rende miai A e Bianco 9.
+
+**Variante 74** (per Bianco 86)
+
+[v8-74]
+
+Prima di spingere con Bianco 5 (86 nella partita), Bianco avrebbe dovuto incunearsi in 1.
+
+Se Nero difende con 2 e 4, Bianco può scambiare in sente 5 con Nero 6 e poi prendere un punto grosso come Bianco 7.
+
+Dopo Nero 6 le pietre contrassegnate di Bianco sono salve, perché A e B sono miai. Inoltre, poiché più avanti B è sente per Bianco, le pietre contrassegnate di Nero sono di fatto catturate.
+
+Se Nero taglia da dietro giocando 2 in 3, ci si può aspettare Bianco in Nero 2 e Nero C. Dopodiché Bianco potrà giocare atari in A e collegarsi lungo il bordo in sente.
+
+Se nella partita Nero 87 fosse stato il taglio in 6, Bianco si sarebbe incuneato in 1 e si sarebbe arrivati alla stessa posizione.
+
+Ecco perché con Nero 87 Gu giocò il giunto di bambù in Bianco 1.
+
+**Variante 75** (per Nero 91)
+
+[v8-75]
+
+Se Nero prova a separare Bianco con Nero 1, Bianco stringerà in 2 e taglierà in 4.
+
+Le pietre contrassegnate di Nero vengono catturate, quindi Nero 1 è irragionevole.
+
+**Variante 76** (per Bianco 92)
+
+[v8-76]
+
+È concepibile anche giocare Bianco 92 in 1. Contiamo insieme e vediamo chi è in vantaggio se qui Bianco difende.
+
+**Nero:**
+
+In alto: 28, lato sinistro: 20 e in basso: 8.
+
+Totale: *56 punti*.
+
+**Bianco:**
+
+In alto a sinistra: 22, in basso a destra: 13, in basso a sinistra: 11, in alto a destra: 7 e komi: 7,5.
+
+Totale: *60,5 punti*.
+
+Bianco ha più territorio, ma Nero ha il sente e più potenziale nella zona centrale. Dopo Bianco 1 la partita è quasi in equilibrio.
+
+Si vede quindi che Bianco 1 è un po' lento, e anche che 92 e Nero 93 nella partita erano del tutto normali.
+
+**Variante 77** (per Nero 93)
+
+[v8-77]
+
+Ora che avete contato, potete vedere che ripiegare in Nero 1 è troppo passivo.
+
+Con Bianco 2 e 4, Bianco naviga senza intoppi verso la vittoria.
+
+Ecco perché nella partita Nero resistette con 93.
+
+## I campi di gelsi diventano mare azzurro
+
+**Diagramma 14** (mosse 94–106)
+
+[d8-14]
+
+*Secoli di esistenza umana, prodigio e destino intrecciati nei conflitti, i campi di gelsi mutati in mare aperto: si è visto abbastanza da far struggere il cuore.*
+
+—Nguyen Du, *La storia di Kieu*
+
+Il contro-hane di Bianco in 94 era molto severo, e per Nero diventò difficile gestire la situazione. Contrattaccare con le mosse di Nero da 95 a 99 fu saggio: Nero 99 era il punto vitale per lo spazio per gli occhi di Bianco.
+
+Bianco gestì con leggerezza il suo gruppo debole con l'hane in 100. Aveva già catturato tre pietre nere in basso a destra, quindi non aveva bisogno di salvare tutte le sue pietre contrassegnate.
+
+Il fluire del gioco, mentre i gruppi contrassegnati passavano di mano, fu mozzafiato. I giocatori di go descrivono una situazione di questo genere come *campi di gelsi che diventano mare azzurro*.
+
+L'espressione si riferisce a una leggenda asiatica in cui un immortale dice a un altro: “Tre volte ho visto il Mare Orientale mutarsi in campi di gelsi. . . . Temo che presto tornerà a essere campi di gelsi”. La storia allude alla fugacità della vita e all'inesorabile scorrere del tempo. I mari diventano campi di gelsi e i campi di gelsi mari. Le pietre del go vivono, muoiono e tornano a vivere. Nulla è al sicuro, nulla è permanente.
+
+Nel go questa espressione si usa per descrivere uno scambio su vasta scala, come quello appena avvenuto nella partita. Di solito sottintende che entrambi i giocatori possono continuare a giocare.
+
+Questa partita (così come la settima) contiene molti esempi di gioco leggero e flessibile, che vale la pena di studiare. Quando vi trovate dentro la sfera d'influenza dell'avversario, la cosa più importante è costruirvi una posizione praticabile, anziché cercare di salvare tutte le pietre.
+
+Restando aperti a ogni genere di scambio, anche ai più clamorosi, i professionisti mantengono il loro equilibrio. Se aprite la mente alle possibilità, le strade sono più di quante potreste mai immaginare.
+
+**Variante 78** (per Bianco 94) – 6 in a
+
+[v8-78]
+
+Tagliare in Bianco 1 è normale, ma poco ispirato.
+
+Come vedete, fino a Nero 8 Bianco ottiene poco.
+
+**Variante 79** (per Nero 95) – 7 in 1; 10 in A
+
+[v8-79]
+
+Se Nero taglia in 1 dopo Bianco A, Bianco giocherà atari in 2.
+
+Nero può creare un ko con 3 e 5, ma Bianco 8 è un'ottima minaccia di ko.
+
+Nero deve rispondere in 9, ma dopo Bianco 10 (in Bianco A) non ha a sua volta una minaccia sufficiente.
+
+**Variante 80** (per Nero 95)
+
+[v8-80]
+
+Se Nero si limita a prendere la pietra di Bianco con Nero 3, Bianco sarà contento di catturare le pietre contrassegnate fino a 6.
+
+In questa sequenza Bianco 4 rende miai A e Nero 5, e dopo Bianco 6, Bianco risponderà ad A con B.
+
+Rispetto alla partita, per Nero è difficile attaccare il gruppo contrassegnato di Bianco in basso a sinistra.
+
+**Variante 81** (per Nero 97)
+
+[v8-81]
+
+È difficile per Nero portare subito fuori le pietre contrassegnate.
+
+Bianco preme con scioltezza con 2 e 4, e 6 rende miai Nero 7 e Bianco 8.
+
+Se Nero, invece di giocare 3, spinge e taglia cominciando da A, Bianco può rispondere con B, Nero C, Bianco 6, Nero D e Bianco E, rendendo miai Nero 3 e 7.
+
+**Variante 82** (per Nero 99)
+
+[v8-82]
+
+Se Nero attacca le pietre contrassegnate di Bianco con Nero 1, Bianco scambierà 2 con Nero 3, farà un throw-in in Bianco 4 e bloccherà in 6.
+
+Il gruppo di Bianco è già praticamente vivo, perché dopo essere sceso in B, Bianco può catturare Nero A e 5.
+
+Ecco perché Nero spinse in Bianco 6 (Nero 99 nella partita).
+
+**Variante 83** (per Nero 99)
+
+[v8-83]
+
+Se Nero prova ad attaccare con 7, Bianco può scendere in 10 e Nero non può impedirgli di catturare alcune pietre.
+
+Se Nero si ostina fino a 13, il tesuji al naso di Bianco 14 cattura tutte le pietre contrassegnate.
+
+Notate quanto sia importante aver scambiato Bianco A con Nero B in precedenza in questa sequenza.
+
+**Variante 84** (per Bianco 100)
+
+[v8-84]
+
+Se Bianco protegge pedissequamente il suo spazio per gli occhi con 1, Nero attaccherà con 2 e 4.
+
+Bianco non ha abbastanza spazio per fare due occhi, quindi in questo caso bloccare in 1 è pesante.
+
+**Variante 85** (per Bianco 106)
+
+[v8-85]
+
+Nella partita Bianco usò 106 per estendere in Nero 2.
+
+Estendere in Bianco 1 sembra più sicuro, ma è lento e pesante.
+
+Nero 2 e 6 tagliano fuori Bianco da ogni aiuto, e Nero 4 gli porta via la forma per gli occhi.
+
+Dopo Nero 8 il gruppo di Bianco è disperatamente alla deriva.
+
+## Per vie indirette si trova la via
+
+**Diagramma 15** (mosse 107–117)
+
+[d8-15]
+
+Il cuneo di Nero in 107 fu un'incredibile tattica indiretta, che mirava alle pietre contrassegnate di Bianco. A seconda di come avrebbe risposto Bianco, Nero contava di scegliere tra 111 e Bianco 112. In questo senso era una mossa che interroga l'avversario.
+
+“Per vie indirette, scoprire la via.” —William Shakespeare, *Amleto, atto 2, scena 1*
+
+**Variante 86** (per Nero 107)
+
+[v8-86]
+
+L'atari e la spinta di Nero 1 e 3 sono troppo banali.
+
+Bianco sacrificherà volentieri due pietre e si collegherà con le mosse fino a 10.
+
+Nero guadagna più punti che nella partita, ma la posizione di Bianco diventa collegata e potente.
+
+Se Nero, invece di giocare 3, connette in Bianco 4, Bianco può collegarsi elegantemente con A.
+
+**Variante 87** (per Nero 107)
+
+[v8-87]
+
+D'altra parte, se Nero si limita a tagliare in 1, mettere Nero sotto pressione con Bianco 4 è sente.
+
+Bianco può sistemare il suo gruppo con 8, perché può giocare A e B in sente.
+
+**Variante 88** (per Bianco 108)
+
+[v8-88]
+
+Tagliare da dietro con Bianco 1 sembra il modo naturale di punire Nero A, ma 2 è sente e nasconde una mira segreta.
+
+Nero farà gli scambi da 4 a Bianco 7 prima di tagliare con Nero 8 e 10, e Bianco non può catturare le pietre di taglio!
+
+Se non fosse per Nero 2, Bianco potrebbe catturarle in rete con B o in scala con C.
+
+Per Bianco è un disastro.
+
+**Variante 89** (per Nero 117)
+
+[v8-89]
+
+Bianco A (116) nella partita era una mossa piena di risorse.
+
+Se Nero risponde in 1, Bianco fa in sente gli scambi da 2 a Nero 7, e proseguire con il kosumi di Bianco 8 è ingegnoso.
+
+Nero può portare via a Bianco la forma per gli occhi con Nero 9, ma Bianco può contrattaccare con 10 e le pietre contrassegnate di Nero saranno in grave pericolo.
+
+Dopo 14 Bianco vincerà la corsa alle libertà, e sarà felicissimo che Nero abbia accettato questo affare a senso unico.
+
+**Variante 90** (per Nero 117)
+
+[v8-90]
+
+Nero dovrebbe tenere conto delle proprie debolezze prima di attaccare, e difendere in 9.
+
+Bianco, però, sarà contento di vivere con 12.
+
+Ora per Nero la partita è senza speranza, perché Bianco ha troppi punti.
+
+**Variante 91** (per Nero 117)
+
+[v8-91]
+
+È concepibile anche giocare prima, nella sequenza, la mossa a contatto di Nero 5, ma Bianco non difenderà in Nero 7.
+
+Bianco connetterà invece in 6 e vivrà nell'angolo.
+
+Localmente lo scambio fino a Nero 9 è equo, ma Bianco prende il sente e la partita è ancora a suo favore.

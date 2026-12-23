@@ -114,7 +114,7 @@ Instead of Black 1, if Black plays the knight’s move at A, White will lean and
 
 [v8-30]
 
-The usual tactic is sketch out the beginnings of a base with the attachment at White 1 and extension to 5.
+The usual tactic is to sketch out the beginnings of a base with the attachment at White 1 and extension to 5.
 
 This is possible, but White doesn’t want to exchange 5 for Black 6 in this case, because that helps Black to escape into the center and weakens the group above.
 

@@ -44,7 +44,7 @@ The reason why the high formation is more difficult to manage is that placing Bl
 
 For example, if White invades around B or C at some point (not necessarily good moves right now), Black will wish that 5 were at A.
 
-However, Black’s game plan is to create a deep moyo by extending around D or E, eventually provoking Black into invading. When that happens, Black will attack.
+However, Black’s game plan is to create a deep moyo by extending around D or E, eventually provoking White into invading. When that happens, Black will attack.
 
 By attacking White, Black hopes to hold the initiative and create territory naturally, while White struggles to settle his invading stones.
 

@@ -1,0 +1,283 @@
+# Settembre (5): Le cose più semplici sono difficili
+
+**Diagramma 16** (mosse 118–131)
+
+[d8-16]
+
+Giocare il clamp con Bianco 120 fu un passo falso, che permise a Nero di giocare 125 in sente. Bianco dovette giocare ancora una volta, in 126, per vivere. La connessione di Nero 131 era grossa, ma giocare in A sarebbe stato leggermente meglio.
+
+Come lamenta Clausewitz in *Della guerra*: “In guerra tutto è molto semplice, ma la cosa più semplice è difficile”.
+
+**Variante 92** (per Bianco 120)
+
+[v8-92]
+
+Bianco avrebbe dovuto sacrificare una pietra con le mosse da 1 a 3, e poi fare forma con 5.
+
+Ora Bianco è vivo del tutto, perché ha già un occhio in A e può farne un altro in B o in C.
+
+In questa variante, se Nero taglia in D, Bianco può fare tenuki. Per Bianco è meglio della sequenza della partita.
+
+**Variante 93** (per Nero 125)
+
+[v8-93]
+
+Invece di tagliare in A (Nero 125 qui sopra), 1 e 3 sono una combinazione di tesuji per portare via a Bianco la forma per gli occhi.
+
+Bianco vorrebbe proteggere il suo occhio rispondendo a Nero 5 con Bianco 6, ma non può farlo, perché Nero metterà in atari le pietre contrassegnate con 7.
+
+**Variante 94** (per Nero 125) – 13, 19 in a; 16, 22 in 10
+
+[v8-94]
+
+Di conseguenza Bianco dovrebbe scambiare 6 con Nero 7 e creare un ko con Bianco 8.
+
+Una volta che i giocatori si sono avviati su questa strada, il combattimento di ko è inevitabile, ma Nero non ha abbastanza minacce di ko per vincere.
+
+Anche se Nero cattura le pietre contrassegnate di Bianco fino a Nero 23, il risultato è favorevole a Bianco, perché le pietre contrassegnate di Nero valgono di più.
+
+**Variante 95** (per Nero 125) – 13, 19 in a; 16, 22 in 10; 24 in b
+
+[v8-95]
+
+Se Nero ripiega in 23, Bianco riprende il ko con 24 (in b) e Nero rimane senza fiato.
+
+Se Nero gioca altrove, Bianco catturerà le pietre nell'angolo con A; e se Nero connette in B, Bianco può vivere con C.
+
+**Variante 96** (per Nero 125) – 13, 19 in a; 16 in 10
+
+[v8-96]
+
+Se Nero elimina il ko con 21, Bianco catturerà le pietre nell'angolo con 22.
+
+Anche se più avanti Nero cattura le pietre bianche contrassegnate con A, non guadagna abbastanza per recuperare.
+
+**Variante 97** (per Nero 125)
+
+[v8-97]
+
+L'hane di Nero 3 non funziona.
+
+Bianco può vivere del tutto con 4 e 6.
+
+**Variante 98** (per Bianco 126)
+
+[v8-98]
+
+Tentare di salvare le pietre di taglio di Bianco con 1 è troppo avido.
+
+Nero può semplicemente estendere con le mosse da 2 a 8, e la sua pietra già presente in Nero A rinchiude Bianco alla perfezione.
+
+Bianco non può scappare, e non può nemmeno vincere la corsa alle libertà tra i gruppi contrassegnati.
+
+Se necessario, Nero può allungare le sue libertà con mosse come B e C.
+
+**Variante 99** (per Nero 131)
+
+[v8-99]
+
+Nero 1 sarebbe stato leggermente migliore di 131 nella partita. Valutiamo la posizione dopo la sequenza da Nero 1 a Bianco 10.
+
+**Nero:**
+
+In alto: 37, lato sinistro: 27 e in basso: 6.
+
+Totale: *70 punti*.
+
+**Bianco:**
+
+In alto a sinistra: 22, in basso a destra: 34, in basso a sinistra: 5, in alto a destra: 7 e komi: 7,5.
+
+Totale: *75,5 punti*.
+
+Tocca a Nero, che ha più potenziale al centro, quindi la partita è più combattuta di quanto sembri, ma Bianco ha ancora un piccolissimo vantaggio.
+
+## Evitare le complicazioni costa caro
+
+**Diagramma 17** (mosse 132–156)
+
+[d8-17]
+
+Il finale procedette da Bianco 132 a 144, e la connessione di Nero 145 mirava a sfruttare la debolezza di Bianco in Nero 149. La mossa a contatto di Bianco 150 era flessibile, ma il peep di Nero 151 e la continuazione fino a 155 furono taglienti.
+
+Bianco avrebbe voluto connettere in A, ma farlo era rischioso. L'hane di Bianco 156 era il modo migliore di gestire la situazione (rinunciando ad A), ma procurò solo una tregua temporanea, al costo di circa quattro punti.
+
+Evitare le complicazioni è raramente gratis. Come osserva Niccolò Machiavelli nel *Principe*: “I Romani, dunque, prevedendo i mali quando erano ancora lontani, vi posero sempre rimedio . . . poiché sapevano che la guerra non si evita in questo modo, ma si rimanda soltanto a vantaggio dell'altra parte”.
+
+**Variante 100** (per Nero 133)
+
+[v8-100]
+
+Sul lato destro c'è del cattivo aji.
+
+Se Nero non difende (per esempio in 133 nella partita), Bianco può cominciare un ko con le mosse da 4 a 8.
+
+Se Nero connette in Bianco 4, Bianco taglierà in A e le pietre contrassegnate saranno catturate.
+
+**Variante 101** (per Nero 135)
+
+[v8-101]
+
+Invece di giocare Nero 135 (in 5 in questa variante), Nero avrebbe dovuto fare in sente gli scambi da 1 a Bianco 4.
+
+Se Bianco gioca hane in Nero 3, invece di giocare Bianco 2, Nero può giocare un taglio incrociato in Bianco 2, e il combattimento che ne segue andrà benissimo a Nero.
+
+Se Bianco gioca 2 e 4, come ci si aspetta, Nero può tornare in basso per catturare in 5.
+
+**Variante 102** (per Nero 141)
+
+[v8-102]
+
+Nero potrebbe anche giocare 141 in 1.
+
+In quel caso Bianco 2 e 4 sono sente, e Bianco semplificherà la partita fino a 6.
+
+Permettere a Bianco di semplificare la posizione è un male per Nero, perché è in svantaggio.
+
+**Variante 103** (per Nero 145)
+
+[v8-103]
+
+Nella partita Nero 145 connesse in Bianco 12, ma Nero può anche pensare di ingrandire il suo territorio al centro con le mosse da 1 a 7.
+
+Tuttavia il taglio in Bianco 12 frutta a Bianco un compenso adeguato, e più avanti l'hane di Bianco in A sarà sente.
+
+Se Nero, invece di giocare 5, torna indietro a connettere in Bianco 12, Bianco catturerà Nero 3 in scala con le mosse da B a D.
+
+Se invece Nero 3 è in B, Bianco taglia ancora in 12.
+
+**Variante 104** (per Nero 149)
+
+[v8-104]
+
+È concepibile anche tagliare in Nero 1, ma è pericoloso.
+
+Anche se la scala che comincia con Bianco 2 non gli riesce del tutto, Bianco può comunque gestire la situazione fino a 12.
+
+Le pietre contrassegnate di Nero si ritroveranno di colpo sotto attacco.
+
+**Variante 105** (per Bianco 150)
+
+[v8-105]
+
+Se Bianco prova a salvare tutte le sue pietre con 1 e 3, Nero 4 e 6 scatenano un attacco severo.
+
+Dopo Nero 10 l'intero gruppo di Bianco è in pericolo, quindi per Bianco questa variante è troppo rischiosa da prendere in considerazione.
+
+**Variante 106** (per Nero 155) – 13 in a
+
+[v8-106]
+
+Se Nero punzecchia in 1, invece di connettere in 3 (155 nella partita), Bianco si collegherà con 2 e 4.
+
+Nero vuole ancora tagliare con 9 e 15, ma Bianco può sacrificare con le mosse da 6 a 16.
+
+Dopo che Bianco ha connesso in 18, le pietre contrassegnate di Nero sono ancora una volta in pericolo.
+
+## Portare via la capra di passaggio
+
+**Diagramma 18** (mosse 157–174)
+
+[d8-18]
+
+Estendere con le mosse di Nero da 157 a 163 era inevitabile, e Bianco si collegò con 164 e 166. Nero catturò infine le pietre contrassegnate, separando Bianco con Nero 173. Questo rese miai A e B, quindi Bianco non poteva collegarsi.
+
+Bianco 174 fu un esempio di difesa indiretta: arraffare un rapido profitto prima di tornare a difendere il centro in modo più solido. Era difficile per Nero resistere, a causa della sua debolezza intorno a C e D.
+
+I *Trentasei Stratagemmi* ci consigliano di “portare via la capra di passaggio”. Può suonare strano a orecchie moderne, ma significa che dovremmo essere sempre attenti alle occasioni di ricavare piccoli profitti, mentre gestiamo la nostra strategia complessiva. Bianco 174 ne fu un eccellente esempio.
+
+**Variante 107** (per Bianco 174)
+
+[v8-107]
+
+Se Bianco spinge da dietro in 1, Nero giocherà a contatto in 4 per ingrandire la sua zona al centro.
+
+Prima di farlo, però, può scambiare in sente Nero 2 con Bianco 3, e Bianco non voleva che succedesse.
+
+Ecco perché nella partita Bianco inserì una rapida stoccata in A (174).
+
+## Chi cavalca la tigre fatica a scendere
+
+**Diagramma 19** (mosse 175–190)
+
+[d8-19]
+
+A questo punto Gu Li era in byo-yomi: aveva quindi cinque periodi supplementari di un minuto ciascuno. A Lee Sedol restava ancora circa mezz'ora sull'orologio. Gu fece in sente gli scambi con le mosse di Nero da 175 a 181, per concedersi più tempo per pensare. La mossa successiva era importante, quindi comprare tempo con mosse di finale in sente era sensato.
+
+Gu stava leggendo con attenzione l'hane di Nero 183, perché, se avesse giocato altrove, per Nero sarebbe stato molto difficile recuperare dopo che Bianco avesse rinforzato in 184.
+
+L'estensione di Bianco 188 fu una mossa sorprendente ma potente. I professionisti coreani che seguivano la partita furono sorpresi e preoccupati quando Lee giocò qui, perché non erano ancora arrivati a leggere in profondità quanto lui.
+
+Poiché Bianco aveva giocato in 188 invece che in A, Nero doveva far succedere qualcosa dentro la zona di Bianco in basso a destra. Il suo piano cominciò con Nero 189.
+
+Un proverbio cinese ci avverte che, quando si è in groppa a una tigre, è difficile scendere. A volte, una volta che vi siete impegnati in un'azione, non potete permettervi di fermarvi a metà. A questo punto della partita entrambi i giocatori, sul dorso della tigre, si tenevano aggrappati con tutte le forze, con le nocche bianche.
+
+**Variante 108** (per Bianco 186) – 12 in a
+
+[v8-108]
+
+Giocare a contatto in Bianco 1, invece di spingere in 3 (186), è una tecnica rozza.
+
+Nero taglierà in 8, e la forma di Bianco è crivellata di debolezze.
+
+Se Bianco rinforza con 11 e 13, Nero giocherà a contatto in 18 per catturare le pietre di taglio contrassegnate di Bianco.
+
+**Variante 109** (per Bianco 186) – 12 in a
+
+[v8-109]
+
+Se Bianco si occupa delle sue pietre al centro con 13, Nero spingerà in 14.
+
+Connettere in Bianco 15 non ha senso, perché Nero 16 e 18 catturano comunque tutte le pietre contrassegnate.
+
+Se Bianco gioca in Nero 16, invece di giocare Bianco 15, Nero si accontenterà di tagliare in Bianco 15 e catturare le quattro pietre di Bianco in basso.
+
+**Variante 110** (per Bianco 186)
+
+[v8-110]
+
+Anche se Bianco non scambia A con Nero in Bianco B, Nero può comunque tagliare in 14 e catturare le pietre contrassegnate di Bianco.
+
+**Variante 111** (per Bianco 188)
+
+[v8-111]
+
+Piuttosto che giocare l'audace mossa di Lee in Bianco 3 (188 nella partita), la maggior parte dei professionisti taglierebbe in 1 per semplificare la partita.
+
+L'atari di Nero 2 è l'unica mossa e Bianco può salvare Bianco A con 3 e 5.
+
+Anche se Nero cattura le pietre contrassegnate di Bianco, dopo 11 Bianco ha un comodo vantaggio di mezzo punto.
+
+Poiché le partite di questa sfida furono giocate con le regole cinesi, si usò il conteggio dell'area. Con questo metodo il calcolo è un po' diverso, e a questo punto sembra probabile che Bianco vinca di 0,5 o di 2,5.
+
+La differenza dipende da chi giocherà l'ultima mossa, perché ogni pietra giocata vale un punto.
+
+Perciò, anche se consideriamo Bianco in vantaggio di 1,5 punti, potrebbe comunque vincere soltanto di mezzo punto, ma è una situazione più comoda di un vantaggio di appena mezzo punto.
+
+**Variante 112** (per Bianco 188) – 5 in a
+
+[v8-112]
+
+Giocare atari in Bianco 1 è un errore.
+
+Nero può collegarsi al suo gruppo principale con le mosse da 2 a 6, e le sorti della partita si ribaltano.
+
+Invece di giocare Bianco 3, potrebbe sembrare che Bianco possa ancora tagliare giocando in Nero 4, ma finirà in uno snapback dopo che Nero avrà giocato atari in 6.
+
+**Variante 113** (per Nero 189)
+
+[v8-113]
+
+Dopo Bianco A (188), se Nero gioca comunque in 1, Bianco seguirà la stessa sequenza della Variante 111 qui sopra.
+
+Bianco risparmia due punti rispetto alla variante precedente, perché evita di scambiare B con C.
+
+Se succedesse questo, Bianco vincerebbe sicuramente la partita.
+
+**Variante 114** (per Bianco 190)
+
+[v8-114]
+
+Bianco non ha il tempo di catturare le pietre contrassegnate con 1 dopo Nero A (189), perché Nero può fare uno scambio con le mosse fino a 4.
+
+Nero è soddisfatto di questo risultato e le sorti della partita si ribaltano.
