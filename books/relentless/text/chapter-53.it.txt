@@ -1,0 +1,313 @@
+# Maggio (4): Esegui il tuo piano con decisione
+
+**Diagramma 15** (mosse 67–76)
+
+[d5-15]
+
+Una volta che Gu ebbe scelto di abbandonare le pietre contrassegnate, spingere fino a Bianco 72 era inevitabile e gli assicurò di spremere il più possibile dal sacrificio. Quando il dado è tratto, non si può cambiare idea.
+
+Bianco voleva tagliare in 76, quindi il suo piano era risolvere in sente la situazione in basso a sinistra e poi tagliare. In questo diagramma Bianco giocò con decisione, e 76 valeva più di 25 punti.
+
+Lee aveva giocato in modo davvero squisito nell'angolo in basso a sinistra, e fino a Bianco 76 la partita era di nuovo in equilibrio.
+
+**Variante 78** (per Nero 73)
+
+[v5-78]
+
+Se Nero non difende in A e va invece a giocare, per esempio, in 1, Bianco 2 è un tesuji.
+
+Dopo Bianco 2, A e B sono miai, quindi la posizione di Nero sul lato sinistro va in pezzi.
+
+Stringere con Nero C può sembrare duro, ma non ottiene nulla, perché Bianco D mantiene A ed E miai per Bianco.
+
+**Variante 79** (per Bianco 74)
+
+[v5-79]
+
+Gli occhi di qualche lettore potrebbero essere ancora attirati da Bianco 1, ma Nero 2 è una risposta forte che rende miai A e B.
+
+Invece di perdere punti con questo scambio, Bianco dovrebbe conservare questo aji per più tardi e giocare hane in Nero 2 nel finale.
+
+**Variante 80** (per Bianco 76)
+
+[v5-80]
+
+Dopo 1 la posizione di Bianco in basso diventa molto spessa e forte, ma la mossa è un po' lenta.
+
+Nero prende il sente e lo usa per difendere in 2, che come sappiamo è una mossa enorme.
+
+**Variante 81** (per Bianco 76)
+
+[v5-81]
+
+Bianco può anche pensare di catturare le pietre contrassegnate su vasta scala con 1.
+
+Nero difenderà comunque il lato sinistro con 2 e più avanti può mirare a ridurre il lato inferiore di Bianco con A o B.
+
+## Valuta forza e debolezza con obiettività
+
+**Diagramma 16** (mosse 77–78)
+
+[d5-16]
+
+*Esagerare le capacità delle proprie forze è pericoloso quanto sottovalutare la potenza del nemico.*
+
+—Georgi Zhukov, *Marshal Zhukov’s Greatest Battles*
+
+Poiché Bianco si era preso il taglio di Bianco A, Nero mise in moto le sue pietre con 77. Difendere con Bianco 78 era inevitabile, perché Bianco non era abbastanza forte per attaccare in B. È importante non sopravvalutare la propria forza.
+
+**Variante 82** (per Bianco 78)
+
+[v5-82]
+
+Se Bianco cerca di catturare Nero con Bianco 1, Nero giocherà le mosse da 2 a 12.
+
+Diciamo subito la conclusione: Bianco è nei guai, perché catturare le pietre contrassegnate è incredibilmente difficile.
+
+Per dimostrarlo serviranno molti diagrammi, ma qui sotto cercheremo di soddisfare la curiosità dei lettori.
+
+Sarà una lunga digressione (ma ricca di tesuji): se vi fidate degli autori e volete tornare alla partita, potete saltare al prossimo titolo!
+
+Gu Li passò molto tempo a leggere prima di giocare Bianco 78, e le varianti che seguono vi daranno un'idea di ciò che i giocatori vedono sotto la punta dell'iceberg.
+
+**Variante 83** (per Bianco 78)
+
+[v5-83]
+
+La prima mossa da considerare è Bianco 13.
+
+Il salto di Nero in 14 preme con forza sulle pietre di taglio contrassegnate di Bianco, e a volte questa tecnica può essere considerata una forma avanzata di rete.
+
+Nero ha cinque libertà in basso, quindi deve limitare Bianco a quattro.
+
+Dopo Nero 24, il gruppo di Bianco è in trappola e non ha abbastanza libertà per vincere una corsa alle libertà.
+
+Le mosse fino a Nero 30 mostrano che cercare di scappare è inutile.
+
+**Variante 84** (per Bianco 78)
+
+[v5-84]
+
+Se Bianco gioca hane in 17, Nero può semplicemente tagliare in 18 e le pietre di Bianco sono catturate.
+
+**Variante 85** (per Bianco 78)
+
+[v5-85]
+
+Poiché il salto di Bianco in A non ha funzionato, vale la pena di considerare l'avanzata pesante di 13, un passo alla volta.
+
+È una tecnica brutta, ma il triangolo vuoto riduce le libertà di Nero e impedisce alla variante precedente di funzionare. È anche un punto cieco per molti giocatori.
+
+Anche se Bianco 13 a volte è una mossa potente, qui non funziona.
+
+Nero può allungare in sente le proprie libertà con 14 e 16, e 18 è un'interessante mossa che interroga l'avversario.
+
+Se Bianco taglia in 19, Nero A sarà sente, quindi Nero può premere di nuovo in 20 anche se Bianco 13 gli riduce le libertà.
+
+Il gruppo di Bianco sarà catturato con le mosse fino a Nero 30. Come vedete, dopo Nero 34 Bianco perde la corsa alle libertà.
+
+**Variante 86** (per Bianco 78)
+
+[v5-86]
+
+In realtà Bianco può scappare con le mosse fino a 35, ma solo a spese delle sue pietre contrassegnate in basso.
+
+Dato che Bianco stava cercando di catturare Nero, questo si può considerare un fallimento per Bianco.
+
+Dopo Nero 36, il gruppo di Bianco in basso a destra è molto debole e il suo gruppo al centro è ancora nei guai.
+
+Nero intanto non ha debolezze serie e può contare di prendere il punto grosso in A, dopo aver tormentato i gruppi deboli di Bianco.
+
+Nero 36 è una libertà importante, quindi Nero non deve giocare 34 troppo presto, per non indurre Bianco a giocare in Nero 36. Ecco perché in questa variante Nero fa uno scambio.
+
+**Variante 87** (per Bianco 78)
+
+[v5-87]
+
+Bianco potrebbe cercare di resistere e impostare una scala con 35 (la scala comincia con Bianco in A).
+
+Nero può difendersi indirettamente dalla scala con 36 e 38, quindi la tattica di Bianco non funziona.
+
+Fino a Nero 40, Bianco resta comunque catturato.
+
+**Variante 88** (per Bianco 78)
+
+[v5-88]
+
+Neanche la mossa diagonale di Bianco 19 funziona.
+
+Nero 20 colpisce il punto vitale e Bianco deve uscire con 21 per evitare di essere catturato da Nero in Bianco 21.
+
+Dopo Nero 22, la forma di Bianco è troppo debole per continuare l'attacco.
+
+Le mosse fino a Nero 28 sono a senso unico, e A e B sono miai per Nero. Questa variante è buona per Nero.
+
+**Variante 89** (per Bianco 78)
+
+[v5-89]
+
+Se Bianco cerca di catturare Nero con Bianco 29, Nero contrattaccherà con 30 e 32.
+
+Bianco deve spingere in 31 verso il centro, altrimenti Nero catturerà le sue pietre giocando in Bianco 31 (funziona anche la rete in A). Tuttavia Bianco non ha modo di salvare le pietre contrassegnate.
+
+Fino a Nero 32, è Bianco a essere catturato.
+
+Al posto di Bianco 29, è indispensabile formare una rete in B.
+
+**Variante 90** (per Bianco 78)
+
+[v5-90]
+
+Se Bianco non risponde a Nero 16, Nero può creare un ko in basso con le mosse fino a 24.
+
+Bianco non può vincere questo ko, perché in questa zona Nero ha tantissime minacce di ko (a cominciare da A e B, per esempio).
+
+**Variante 91** (per Bianco 78)
+
+[v5-91]
+
+Se Bianco gioca hane in 15, invece di saltare in 17 come nella variante precedente, Nero inserirà il taglio in 16 ed estenderà in 18.
+
+Nero 18 rende miai Bianco 19 e Nero 20, quindi la posizione è già piuttosto semplice per Nero.
+
+Se Bianco difende in 19, le mosse da Nero 20 a 24 catturano senza intoppi le pietre contrassegnate. Se Bianco si ostina a combattere fino a 27, dopo Nero 28 viene catturato con uno snapback.
+
+**Variante 92** (per Bianco 78)
+
+[v5-92]
+
+Se Bianco si occupa del suo gruppo al centro con 13 (dopo che Nero ha esteso con Nero A), Nero può uscire con 14.
+
+Dopo Nero 18, Bianco non ha modo di tenere rinchiuso Nero e le pietre contrassegnate di Bianco sono sotto attacco.
+
+**Variante 93** (per Bianco 78)
+
+[v5-93]
+
+Neanche avanzare tenendosi davanti a Nero con Bianco 15 funziona.
+
+Fino a Nero 20, le pietre contrassegnate di Bianco sono state catturate e le pietre di Bianco al centro sono ancora molto deboli.
+
+**Variante 94** (per Bianco 78)
+
+[v5-94]
+
+Se Bianco blocca subito in 7, la spinta di Nero 8 arriva con il tempismo giusto.
+
+Le pietre di Bianco sono catturate in scala con le mosse fino a Nero 12 (se Bianco gioca in A, Nero B è una scala).
+
+**Variante 95** (per Bianco 78)
+
+[v5-95]
+
+Se Bianco estende in 9, Nero può comunque spingere attraverso e tagliare con 12.
+
+Fino a Nero 18 Bianco è ancora in guai seri, perché A e B sono miai.
+
+**Variante 96** (per Bianco 78)
+
+[v5-96]
+
+Se Bianco si collega in 13, Nero può catturare le pietre contrassegnate di Bianco con Nero 14 e 16.
+
+**Variante 97** (per Bianco 78)
+
+[v5-97]
+
+Se Bianco blocca in 5 dopo che Nero ha spinto in 4, Nero può scambiare in sente le mosse fino a Bianco 11.
+
+Tagliare attraverso la mossa del cavallo con Nero 12 è un potente tesuji, e Bianco 13 non funziona, perché dopo 14 A e B sono miai per Nero.
+
+**Variante 98** (per Bianco 78)
+
+[v5-98]
+
+Bianco 13 sembra un haengma affilato, ma non funziona comunque.
+
+Il peep di Nero 14 è uno scambio tempestivo, e fino a Nero 26 Bianco non può salvare tutte le sue pietre.
+
+L'atari in A è sente per Nero in qualsiasi momento.
+
+**Variante 99** (per Bianco 78)
+
+[v5-99]
+
+Se Bianco si collega in 19, Nero 20 cattura ancora una volta le quattro pietre di Bianco.
+
+L'ordine delle mosse è molto diverso, ma questo risultato è molto simile alla Variante 96.
+
+**Variante 100** (per Bianco 78)
+
+[v5-100]
+
+Se Bianco resiste al peep di Nero con Bianco 15, Nero può tranquillamente catturare Bianco 5 e vivere.
+
+A questo punto A e B sono miai per Nero, quindi Nero ha già due occhi in basso.
+
+Come si vede dalla miriade di varianti qui sopra, cercare di catturare Nero con Bianco 1 è una mossa eccessiva.
+
+Uff!
+
+## Attacca da lontano le pietre compatte
+
+**Diagramma 17** (mosse 79–80)
+
+[d5-17]
+
+Fino a Bianco 78, i giocatori avevano tenuto il pugno di ferro nel guanto di velluto, ma Nero 79 calò sul goban con fragore. Fu una mossa smorta e un po' pesante, del tutto insolita rispetto alla velocità e alla forza tipiche di Lee.
+
+Fu il primo segno di mal di montagna nel gioco di Lee, e l'attacco da lontano di Bianco in 80 pareva perfetto.
+
+**Variante 101** (per Nero 79)
+
+[v5-101]
+
+Al posto del Nero 79 della partita, 1 e 3 formano una bella combinazione che tratta con leggerezza le pietre contrassegnate. Subito dopo, Bianco 4 e Nero 5 sono miai.
+
+Volare leggero in Nero 1 è più flessibile che giocare il kosumi in A, e il profitto di Nero al centro è sufficiente.
+
+Nella partita Nero avrebbe dovuto giocare così.
+
+**Variante 102** (per Nero 79)
+
+[v5-102]
+
+Se Bianco difende in 4, Nero può salvare le sue pietre di taglio con le mosse da 5 a 9.
+
+Riuscire in questa tattica e volare fuori ad attaccare con Nero 11 è esaltante, perché il gruppo di Bianco al centro diventa di colpo pesante e assediato.
+
+**Variante 103** (per Nero 79)
+
+[v5-103]
+
+Nero deve preparare il terreno prima di salvare le sue pietre di taglio con 3.
+
+Se non lo fa, Bianco rinchiuderà il suo gruppo con 8.
+
+Dopo la sequenza fino a Bianco 18, le pietre contrassegnate di Nero sono catturate.
+
+Se al posto di Nero 11 Nero salta in A, a Bianco basta collegarsi con calma in Nero 11 per catturare comunque le pietre di Nero.
+
+**Variante 104** (per Bianco 80)
+
+[v5-104]
+
+Rinchiudere Nero con Bianco 1 significa attaccarlo troppo da vicino, e Nero può farsi strada a forza verso l'esterno con le mosse da 2 a 8.
+
+Anche se il gioco di Nero in questo diagramma è di cattivo stile (cioè spingere da dietro), non ha altro modo di uscire.
+
+A volte bisogna semplicemente fare ciò che è necessario, quindi ricordate di non fissarvi sulla forma.
+
+Dopo Nero 10, le due pietre di Bianco al centro sono nei guai.
+
+Giocare Nero 2 in 10 sembra a prima vista di stile migliore, ma Bianco bloccherà in Nero 4 in buona forma e mirerà poi a stringere in A.
+
+**Variante 105** (per Bianco 80)
+
+[v5-105]
+
+Se Nero cerca di tagliare e combattere direttamente, con 2 e 4, Bianco parerà il colpo con le mosse fino a 7.
+
+Nero potrebbe provare un momento di esultanza per aver costretto Bianco alla cattiva forma di 5 e 7, ma presto si renderà conto di quanto è nei guai e sarà riportato con i piedi per terra.
+
+Saltare in Nero 8 è l'haengma che a Nero piacerebbe giocare, ma Bianco 9 rende miai A e 11, quindi le pietre di taglio di Nero sono catturate. Nero 8 in A è l'unica scelta, ma questa variante è comunque cattiva per Nero.

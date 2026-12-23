@@ -266,7 +266,9 @@ Eventually White needs to go back to defend at 29, allowing Black to wrap up the
 
 White loses the capturing race yet again.
 
-As we can see from the foregoing analysis, White A ends in failure, which means Black can live in the corner.
+As we can see from the foregoing analysis, White 1 in Variation 68 ends in failure, which means Black can live in the corner.
+
+*Note of this edition: the book says “White A”, but there is no A in this diagram. The text probably means White 1 in Variation 68, the answer to Black 83 from which all these variations start.*
 
 **Variation 76** (for White 86)
 
@@ -282,7 +284,7 @@ Black will fight back with 4 and 6, and will capture White’s marked stones up 
 
 If White doesn’t defend his group at the top after Black extends to Black A (87), Black can cut at 2 and destroy White’s shape up to 5.
 
-White has only one eye, and Black will even be able to save his marked stones by playing at B later.
+White has only one eye, and Black will even be able to save his marked stone and Black 2 by playing at B later.
 
 **Variation 78** (for White 88)
 

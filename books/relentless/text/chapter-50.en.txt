@@ -222,7 +222,7 @@ White can also think about the hane at 3.
 
 Sacrificing with Black 12 is reminiscent of a 3-4 point joseki, and makes A or B sente for Black later. The problem is that White’s profit with a star point corner is large.
 
-Black might consider playing like this if he were significantly outnumbered and the ladder at C favored White, but this tactic is usually reserved for the three space extension from the smaller the 3-4 point corner.
+Black might consider playing like this if he were significantly outnumbered and the ladder at C favored White, but this tactic is usually reserved for the three space extension from the smaller 3-4 point corner.
 
 Black still has weaknesses at C and D to worry about.
 
@@ -282,7 +282,7 @@ Up to White 7, it’s another game. However, continuing in the bottom right with
 
 If Black plays elsewhere after White 14 in the game (at Black 1 for example), White plans to attack with 2 and 4.
 
-Attaching at Black 5 is the simplest way keep Black’s stones connected, but it also allows White to carve out his base with 6 to 10.
+Attaching at Black 5 is the simplest way to keep Black’s stones connected, but it also allows White to carve out his base with 6 to 10.
 
 Sometimes enclosing White with Black 5 as the diagonal move at 7 can be a rigorous counter to White’s invasion at 4, but in this case it will be met by White at Black 5, Black B, White C; leaving D and 8 as miai.
 

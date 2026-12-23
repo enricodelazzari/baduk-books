@@ -10,7 +10,7 @@ The combination of White 110 and 112 was another small mistake. Jumping to Black
 
 The razor sharp edge of Black 113 caught the light as it hit the board. Lee had not expected this move and was forced to parry frantically. White 114 was the best response, but it didn’t greatly help White.
 
-Black’s masterstroke at 113 forced White defend at 120, so Black kept sente. All of this flowed from the wonderful probe at Black B. With some patience, Black was able to enjoy the fruits of his earlier labor.
+Black’s masterstroke at 113 forced White to defend at 120, so Black kept sente. All of this flowed from the wonderful probe at Black B. With some patience, Black was able to enjoy the fruits of his earlier labor.
 
 **Variation 84** (for White 110)
 
@@ -68,7 +68,7 @@ Instead of White 15, if White saves the left side with White at Black 16, Black 
 
 If White uses 7 to fall back at Black 10, Black still cuts at 8 and White can’t capture any black stones.
 
-If White 9 connects at Black 10, Black will push at C and White’s marked cutting stones will be in danger.
+If White 9 connects at Black 10, Black will push at C and White’s cutting stones (the marked one and White 1) will be in danger.
 
 **Variation 90** (for White 120)
 
@@ -256,7 +256,7 @@ White can resist at 9 and start a ko, but this is a picnic ko for Black.
 
 Instead of White 170 in the game, if White saves the three stones with 1, Black will squeeze up to White 9 in sente.
 
-White will still have to capture the two marked cutting stones later (at A and B), so his territory will collapse like a paper bag.
+White will still have to capture the two cutting stones, the marked one and Black 2, later (at A and B), so his territory will collapse like a paper bag.
 
 Black is winning by about 2.5 points at this stage.
 

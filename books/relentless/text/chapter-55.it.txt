@@ -1,0 +1,231 @@
+# Maggio (6): Anche un buon tiratore può mancare il bersaglio
+
+**Diagramma 23** (mosse 119–123)
+
+[d5-23]
+
+Il taglio incrociato di Bianco 122 era una minaccia severa, ma non era la mossa migliore. La concentrazione di Gu Li aveva cominciato a vacillare. Bianco perse qui l'occasione di chiudere la partita, e dopo Nero 123 tutto diventò più complicato.
+
+**Variante 131** (per Bianco 122) – 7 in a
+
+[v5-131]
+
+La sequenza da Bianco 1 a 7 (in a) è la via più sicura verso la vittoria.
+
+Nero cattura le tre pietre di Bianco, ma Bianco si collega lungo il bordo e riduce il territorio di Nero: questo risolve il ko e basta per vincere.
+
+In questa variante, Bianco 3 è un tesuji brillante che entrambi i giocatori si lasciarono sfuggire.
+
+**Variante 132** (per Bianco 122) – 7 in a
+
+[v5-132]
+
+Neanche catturare con Nero 6 funziona, perché Bianco cattura le pietre contrassegnate con 7 in a.
+
+**Variante 133** (per Bianco 122) – 7 in a
+
+[v5-133]
+
+Non ci sono minacce di ko abbastanza grosse per Nero.
+
+Nero 6 e 8 non ottengono un compenso sufficiente e le pietre contrassegnate di Nero diventano molto deboli quando Bianco cattura in a (7).
+
+Prendere la pietra di Bianco con Nero 8 è gote e Bianco attacca le pietre contrassegnate con 9.
+
+Se invece di Nero 4 Nero cattura in A, Bianco prenderà l'altro ko con a. Ci si può aspettare che seguano Nero 6, Bianco 5, Nero 8 e Bianco 9, e il risultato sarà praticamente uguale a quello di questa variante.
+
+Dopo 9 Bianco ha una posizione vincente.
+
+**Variante 134** (per Bianco 122) – 7 in a
+
+[v5-134]
+
+Neanche lo scambio con Nero 6 e 8 è abbastanza grosso.
+
+Bianco può comunque salvare il suo gruppo giocando più avanti le mosse da A a C, e 9 attacca il gruppo debole di Nero ancora più severamente che nella variante precedente.
+
+Qui Bianco può giocare in modo più aggressivo con 9, perché in questa variante Nero D ed E non hanno indebolito le pietre di Bianco in basso.
+
+**Variante 135** (per Bianco 122) – 7 in a; 10 in b
+
+[v5-135]
+
+Nero può pensare di aiutare il suo gruppo contrassegnato con 6 e 8, ma fino a Bianco 11 non è ancora abbastanza.
+
+**Variante 136** (per Nero 123) – 5 in a; 8 in 2
+
+[v5-136]
+
+Rispondere con Nero 1 al taglio incrociato di Bianco in Bianco A permette a Bianco di continuare il combattimento di ko con 2 e 4.
+
+Lo scambio fino a Bianco 12 è eccellente per Bianco.
+
+Ricordate che più avanti Bianco può ancora vivere sul lato destro con le mosse da B a D.
+
+Se i giocatori avessero seguito una qualsiasi delle varianti di questa sezione, la partita sarebbe finita e avrebbe vinto Bianco.
+
+## Costringi l'avversario a consumare minacce di ko
+
+**Diagramma 24** (mosse 124–128)
+
+[d5-24]
+
+Collegarsi con Bianco 128 era un po' troppo presto. Bianco avrebbe invece dovuto giocare in A o in B.
+
+Se Bianco avesse preso il ko in A, Nero sarebbe stato costretto a giocare la sua successiva minaccia di ko in C. Catturare il ko non si limita a far consumare una minaccia di ko: in molti casi fa anche sì che l'avversario consumi aji o perda punti.
+
+In questo caso, C riempie le libertà di Nero in un modo che più avanti mette a nudo il punto di taglio in D.
+
+**Variante 137** (per Bianco 128) – 4, 10 in a; 7 in 1
+
+[v5-137]
+
+Come abbiamo detto sopra, Bianco avrebbe dovuto prima prendere il ko in 1, costringendo Nero a scambiare 2 con Bianco 3.
+
+Se alla fine Nero deve collegarsi in 8, Bianco può risparmiare una mossa.
+
+Può essere difficile da capire, ma se confrontate questa variante con il risultato della partita vedrete che, se Nero avesse avuto una pietra in 8, alla fine sarebbe risultata una mossa sprecata.
+
+**Variante 138** (per Bianco 128) – 5 in a; 8 in 2
+
+[v5-138]
+
+Sarebbe stato giocabile anche chiudere semplicemente la bocca di tigre con Bianco 1.
+
+In questo caso Nero deve di nuovo scambiare 6 con Bianco 7 (come minaccia di ko), e questo mette a nudo il punto di taglio di Nero in A.
+
+Continuando...
+
+**Variante 139** (per Bianco 128)
+
+[v5-139]
+
+Dopo che Nero ha perso una libertà in A, diventa possibile tagliare in Bianco 17.
+
+Per esempio, se Nero difende l'angolo in alto a destra con 14, Bianco può scambiare 15 con Nero 16, prima di tagliare in Bianco 17.
+
+Cercare di catturare con le mosse da Nero 18 a 22 non funziona più, perché Bianco 23 è doppio atari.
+
+Questa variante dovrebbe rendere più chiaro il vero costo di Nero A.
+
+Se poi Nero scambia B con C, Bianco è forte quasi dappertutto, mentre le pietre contrassegnate di Nero sono sparse senza scopo, come sabbia nella brezza.
+
+**Variante 140** (per Bianco 128)
+
+[v5-140]
+
+Se Nero taglia in 4 invece di scendere in 6, Bianco può semplicemente catturare Nero A con Bianco 5 e 7.
+
+**Variante 141** (per Bianco 128)
+
+[v5-141]
+
+Se Nero ignora Bianco 3 per eliminare il ko con Nero 4, Bianco può catturare Nero A in sente con le mosse fino a 10.
+
+Questo lascia per più tardi un punto di taglio in B.
+
+## La vittoria non si può forzare
+
+**Diagramma 25** (mosse 129–140)
+
+[d5-25]
+
+*I condottieri esperti del passato prima si rendevano invulnerabili, poi aspettavano che il nemico fosse vulnerabile. L'invulnerabilità dipende dai propri sforzi, mentre la vittoria sul nemico dipende dalla negligenza di quest'ultimo. . . . Perciò si dice che la vittoria si può prevedere, ma non si può forzare.*
+
+—Sun Zi, *L'arte della guerra*
+
+Quando Nero giocò Nero A, Gu si lasciò sfuggire un'occasione d'oro per decidere la partita. Lee aveva scoperto il fianco solo per un momento, ma Gu non aveva saputo colpire in modo decisivo, e ora poteva succedere di tutto.
+
+La mossa del cavallo di Bianco 132 era troppo blanda. Bianco avrebbe invece dovuto scambiare una minaccia di ko in 134 e poi riprendere in Bianco B dopo Nero 135. Forse Gu pensava di essere già in vantaggio, e lo era, ma la posizione stava diventando a poco a poco caotica e difficile da risolvere.
+
+Nel caos c'è opportunità, soprattutto per il giocatore in svantaggio. Tuttavia, come Sun Zi chiarisce, contro un giocatore di pari abilità non si possono forzare le cose. Si può solo fare in modo che le proprie posizioni siano forti e aspettare il momento buono. È così che in realtà si vincono le partite, e richiede una grande pazienza.
+
+Nero tirò un sospiro di sollievo quando vinse il ko con 133. Rispetto alla Variante 131, in cui era Bianco a vincere il ko, la differenza era di circa 65 punti, e le mosse da 130 a 136 non diedero a Bianco un compenso adeguato.
+
+In verità, la mossa rischiosa di Nero in Nero A aveva funzionato molto meglio di quanto meritasse, e ora Nero poteva permettersi di aspettare un varco nella posizione di Bianco.
+
+Bianco 138 era una sonda con un buon tempismo, ma 140 fu un errore. Bianco avrebbe dovuto continuare subito in C.
+
+Nell'aria rarefatta di montagna, una nebbia di incertezza avvolgeva entrambi i giocatori e ne offuscava il giudizio.
+
+**Variante 142** (per Nero 135) – 6 in 1
+
+[v5-142]
+
+Si può pensare anche di strizzare con Nero 1, ma Bianco alla fine può colpire il punto vitale con 10.
+
+Poiché Bianco 10 è prevedibile, per Nero è meglio non riempirsi le proprie libertà in questo modo.
+
+**Variante 143** (per Bianco 140)
+
+[v5-143]
+
+Al posto di Bianco 140 (in Nero 2 in questa variante), Bianco avrebbe dovuto giocare al centro con 1.
+
+A questo punto Nero 2 e Bianco 3 sono miai, e la partita è ancora favorevole a Gu.
+
+Ricordate che Bianco può anche mirare a tagliare in A dopo aver riempito le libertà di Nero con Bianco 3.
+
+## Anche una mossa brillante può andare a male
+
+**Diagramma 26** (mosse 141–146)
+
+[d5-26]
+
+Il kosumi di Nero 141 era un'eccellente mossa a più scopi, e Bianco 142 fu una risposta sublime. Gu però non continuò nel modo giusto, e Bianco 146 sciupò 142. Senza il seguito corretto, Bianco 142 non era che un miraggio.
+
+**Variante 144** (per Bianco 142) – 11 in 4
+
+[v5-144]
+
+Nero A sbircia in due direzioni allo stesso tempo.
+
+Se Bianco rinforza in 1, Nero può strizzare in sente con le mosse da 2 a 10.
+
+Dopodiché Nero può vivere con 12 e 14, e Bianco si dispererà.
+
+Le pietre contrassegnate di Nero hanno completato il loro lavoro dopo Bianco 11 (in Nero 4), quindi diventano leggere e sacrificabili.
+
+**Variante 145** (per Bianco 142) – 17 in 4
+
+[v5-145]
+
+Se Bianco cerca di irrompere nel centro con 1, le mosse da Nero 2 a 6 compongono una combinazione brillante.
+
+Nero riesce miracolosamente a salvare entrambi i suoi gruppi in alto con le mosse fino a 18, e Bianco 1 si rivela piccolo. Se succede questo, Nero avrà la strada spianata verso la vittoria.
+
+Quando fu giocato, A (Bianco 142) parve una risposta brillante che impediva a questa sequenza di funzionare, ma Gu seguì un'altra strada.
+
+**Variante 146** (per Bianco 146) – 22 in a
+
+[v5-146]
+
+Dopo aver giocato in Bianco A, Bianco può giocare atari in 1.
+
+Se Nero cerca comunque di salvare i suoi gruppi in alto, con le mosse da 2 a 12, tutto il suo gruppo morirà con le mosse fino a Bianco 29.
+
+Vale la pena di notare l'importanza di Bianco 17 in questa sequenza.
+
+Purtroppo sembra che nella partita Gu non abbia visto questa possibilità.
+
+**Variante 147** (per Bianco 146)
+
+[v5-147]
+
+Collegarsi in Nero 16 non aiuta Nero, perché Bianco 17 fa un occhio e Nero non può catturare nessuna pietra di Bianco.
+
+**Variante 148** (per Bianco 146) – 20 in a
+
+[v5-148]
+
+Neanche Nero 14 migliora la situazione.
+
+Fino a Bianco 21, Nero è schiacciato.
+
+**Variante 149** (per Bianco 146)
+
+[v5-149]
+
+Perciò, se Bianco gioca atari in 1, Nero dovrà cambiare rotta.
+
+In questo caso Nero può bloccare in sente in 2 e svilupparsi con 6, ma per Bianco è comunque molto meglio che nella partita.

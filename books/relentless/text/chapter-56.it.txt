@@ -1,0 +1,307 @@
+# Maggio (7): Dubita della tua capacità di catturare
+
+**Diagramma 27** (mosse 147–154)
+
+[d5-27]
+
+Bloccare con Bianco 148 era la scelta migliore di Bianco per attaccare il gruppo d'angolo di Nero, ma nell'angolo rimaneva del cattivo aji.
+
+Né Bianco 150 né il collegamento solido in A potevano eliminare del tutto l'aji nell'angolo, anche se erano entrambi giocabili. Poiché Nero poteva vivere in piccolo dopo aver tagliato in B, a questo punto era in vantaggio.
+
+Dovreste sempre dubitare della vostra capacità di catturare e controllare tre volte che non ci siano scappatoie, soprattutto in una trattativa complicata. Se accettate uno scambio per poi scoprire che vi è rimasto addosso del cattivo aji, nel go non c'è alcun rimedio.
+
+Vivere con B sarebbe stato gote, ed era troppo piccolo da giocare in questo momento. Nero portò fuori il suo gruppo contrassegnato con le mosse da 151 a 153, contando di tornare su B più avanti.
+
+Il peep di Bianco 154 fu un'altra mossa affilata.
+
+**Variante 150** (per Bianco 148)
+
+[v5-150]
+
+Invece di A (Bianco 148), tagliare in 1 non funziona.
+
+Nero può catturare le pietre di taglio con le mosse fino a 8. Se Bianco si collega in Nero 6, Nero B è uno snapback.
+
+**Variante 151** (per Bianco 150) – 11 in 8
+
+[v5-151]
+
+Come detto sopra, si può pensare anche di difendere in Bianco 1, ma allora Nero 12 è sente.
+
+Per questo, Nero può giocare in sente anche le mosse da 14 a 18, prima di uscire con 20.
+
+Nero è contento di questo sviluppo.
+
+**Variante 152** (per Bianco 150) – 11 in 8
+
+[v5-152]
+
+Se Bianco resiste con 13, Nero può creare un combattimento di ko con le mosse fino a Bianco 17.
+
+Per Nero è un ko da picnic, e ha alcune minacce di ko intorno ad A.
+
+**Variante 153** (per Bianco 150)
+
+[v5-153]
+
+Se Bianco cerca di cambiare il momento di 3, Nero può comunque creare un ko da picnic nell'angolo con le mosse fino a 12.
+
+In questa variante Bianco 9 e 11 si possono invertire.
+
+**Variante 154** (per Bianco 150) – 13 in 10
+
+[v5-154]
+
+Neanche estendere in Bianco 9 funziona, perché Nero può fare un throw-in in 10 e vincere la corsa alle libertà con 14.
+
+**Variante 155** (per Bianco 150)
+
+[v5-155]
+
+Tagliare subito in Nero 2 è un'imprudenza.
+
+Bianco può catturare l'intero gruppo di Nero dopo aver tagliato in Bianco 3 e attaccato con 9.
+
+**Variante 156** (per Bianco 150)
+
+[v5-156]
+
+Se Bianco si limita a collegarsi in 1, Nero può catturare le pietre contrassegnate di Bianco con uno snapback, con le mosse fino a Nero 6.
+
+Se Bianco cattura Nero 4 in A, Nero giocherà di nuovo in 4 per catturare a sua volta sei pietre.
+
+**Variante 157** (per Nero 151)
+
+[v5-157]
+
+Dopo Bianco A (150 nella partita), Nero può vivere nell'angolo con le mosse fino a 9 quando vuole.
+
+Questo è frustrante per Bianco, perché ha già speso diverse mosse per rinforzare questa zona.
+
+**Variante 158** (per Nero 151)
+
+[v5-158]
+
+Anche se Bianco omette l'atari in Nero 5, Nero può comunque vivere con le mosse fino a 11, perché difendere in Bianco 8 è necessario.
+
+Se Bianco gioca 8 in Nero 9, le mosse da Nero A a E rendono miai A e F, quindi Bianco finisce per dover difendere in 8 comunque.
+
+**Variante 159** (per Nero 151)
+
+[v5-159]
+
+Bianco non può collegarsi in 2, perché Nero può catturare le pietre di taglio contrassegnate con le mosse fino a 7.
+
+**Variante 160** (per Bianco 154)
+
+[v5-160]
+
+Dopo che Nero è saltato in Nero A (153 nella partita), Bianco potrebbe giocare per catturare le pietre contrassegnate con 1.
+
+Nero però sarà contento di sacrificarle in sente, e può ancora tornare indietro e vivere con 8.
+
+Al posto di Nero 8, anche B e C sono buone continuazioni.
+
+## Prima i punti urgenti, poi i punti grossi
+
+**Diagramma 28** (mosse 155–158)
+
+[d5-28]
+
+Nero 155 fu un altro errore. Lee voleva riempire le libertà di Bianco, ma era troppo. Gu aveva ora un'ottima occasione per rimontare di nuovo, ma se la lasciò sfuggire.
+
+Il taglio di Bianco in 158 era molto grosso, perché catturava del tutto le pietre contrassegnate di Nero, ma era urgente continuare al centro. Alla fine Bianco 158 si rivelò la mossa che gli costò la partita.
+
+La differenza tra punti urgenti e punti grossi dipende di solito dalle possibilità di attacco e difesa. In questa fase in alto a destra è solo questione di territorio, mentre al centro la forza e la debolezza relative dei gruppi sono ancora da decidere. Questo significa che prendere l'iniziativa al centro è urgente.
+
+**Variante 161** (per Nero 155)
+
+[v5-161]
+
+Nero dovrebbe semplicemente collegarsi in 1. Così non dovrà difendere di nuovo in A più avanti, e potrà giocare Nero 3 e 5.
+
+La partita è già ribaltata, e Nero sta vincendo. In questa fase non ha bisogno di fare niente di elaborato, deve solo andare avanti in modo solido.
+
+**Variante 162** (per Nero 155)
+
+[v5-162]
+
+Se invece Nero spinge in 1, Bianco può giocare atari in 2.
+
+A questo punto A e B sono miai, quindi questa variante è un fallimento per Nero.
+
+**Variante 163** (per Bianco 158)
+
+[v5-163]
+
+Invece di catturare il gruppo di Nero in alto a destra, Bianco dovrebbe salvare le pietre di taglio contrassegnate con 1.
+
+Le pietre di taglio di Bianco sono di importanza vitale al centro, perché incidono sulla forza e sulla debolezza relative dei gruppi.
+
+Se Nero gioca le mosse da 2 a 8, Bianco tiene il sente e può tornare in alto a destra con 9.
+
+Dopo questa variante la partita è molto tirata.
+
+**Variante 164** (per Bianco 158)
+
+[v5-164]
+
+Tagliare con Nero 2 non funziona, perché Bianco può sfondare con le mosse da 3 a 7.
+
+Questo risultato è abbastanza buono per Bianco.
+
+**Variante 165** (per Bianco 158)
+
+[v5-165]
+
+Neanche bloccare in Nero 4 funziona.
+
+Bianco 7 cattura le pietre di taglio di Nero in una rete.
+
+Anche se la posizione può sembrare sottile, scoprirete che le pietre contrassegnate di Nero non hanno modo di scappare dalla rete di Bianco.
+
+**Variante 166** (per Bianco 158)
+
+[v5-166]
+
+Tagliare con Nero 2 e 4 non è affatto meglio che nelle varianti precedenti.
+
+Il taglio e il contro-atari di Bianco 5 e 7 annodano Nero, e Bianco può vivere all'interno con le mosse fino a 13.
+
+Questa variante è un grande successo per Bianco.
+
+## Quando stai vincendo, gioca con spessore
+
+**Diagramma 29** (mosse 159–164)
+
+[d5-29]
+
+Nero provò un senso di euforia quando catturò le pietre di taglio con 161 e 163.
+
+Dopo questo, i gruppi di Nero erano tutti forti e non c'erano debolezze di cui preoccuparsi. Nero aveva finalmente tracciato una rotta chiara verso la vittoria e spiegato le vele.
+
+Difendere in gote con Bianco 164 era doloroso, ma necessario. Era una brutta notizia per Bianco.
+
+**Variante 167** (per Bianco 164)
+
+[v5-167]
+
+Bianco non può collegare le sue pietre al centro dopo che lì Nero ha ottenuto spessore e potenza.
+
+Bianco 1 e 3 sono il suo tentativo migliore, ma Nero contrattacca con forza con le mosse da 2 a 8. Dopo Nero 8, A e B sono miai (notate che A è anche sente, perché è atari).
+
+Se invece di Bianco 5 Bianco blocca in Nero 6, Nero può giocare doppio atari con il throw-in in Bianco 5 (Bianco non può catturare in C perché è uno snapback).
+
+## Minaccia da lontano
+
+**Diagramma 30** (mosse 165–182)
+
+[d5-30]
+
+Il kosumi di Nero 165 gettò un salvagente al gruppo di Nero in alto, ma il suo scopo principale era attaccare le pietre contrassegnate di Bianco. Quando un gruppo non si può catturare, è più efficiente minacciarlo da lontano. Nero completò il suo territorio al centro con 169, e dopo Bianco 172 Nero era in vantaggio di 13–14 punti sul goban. Per Bianco era troppo tardi per ribaltare la partita, perché Nero aveva spessore ovunque.
+
+**Variante 168** (per Bianco 168)
+
+[v5-168]
+
+Se Bianco cerca di salvare le sue pietre al centro con 1, Nero le cattura comunque con 2 e 4.
+
+Ecco perché Bianco difese in Nero 2 (Bianco 168 nella partita).
+
+**Variante 169** (per Bianco 182)
+
+[v5-169]
+
+Se Bianco risponde a Nero A (181) in Bianco 1, Nero gioca le mosse da 2 a 6.
+
+Ora Nero è in vantaggio di circa 15 punti sul goban.
+
+## Non dire quattro se non l'hai nel sacco
+
+**Diagramma 31** (mosse 183–196) – 188, 194 in a; 191 in 185
+
+[d5-31]
+
+Anche se stava vincendo, Nero non poteva ancora permettersi di rilassarsi. Il fatto che la partita sia praticamente finita non significa che il vostro avversario se la prenderà comoda. Fate attenzione! Nero doveva resistere con 185.
+
+**Variante 170** (per Nero 185)
+
+[v5-170]
+
+Nero non può ripiegare in 1.
+
+Bianco contrattaccherà con le mosse fino a 6 e le pietre contrassegnate di Nero saranno catturate.
+
+Per Nero sarebbe un modo tragico di perdere la partita.
+
+**Variante 171** (per Bianco 196)
+
+[v5-171]
+
+Se Bianco cerca di chiudere il ko con 1, Nero 4 rende miai 6 e A, e con le mosse fino a Nero 6 l'angolo di Bianco è raso al suolo.
+
+## Senza fiato
+
+**Diagramma 32** (mosse 197–222) – 200, 206, 212 in a; 203, 209 in 197
+
+[d5-32]
+
+In questa fase, Gu stava cercando un buon momento per abbandonare. Le pietre bianche non avevano più voglia di combattere, e nemmeno Gu.
+
+Sapeva già che il taglio di Bianco in 214 non era una minaccia di ko, ma in ogni caso non poteva vincere il ko.
+
+Quando stanno per abbandonare, i professionisti spesso preferiscono aspettare un momento in cui la questione in corso sia chiusa in modo pulito. Questa usanza mette alla prova la lettura dell'avversario e aiuta i giocatori a calmare la mente, ma serve anche all'istruzione dei giocatori di go che in seguito potrebbero ripercorrere la partita. Immaginate che i giocatori stiano rispondendo a una domanda rimasta in sospeso.
+
+**Variante 172** (per Nero 205)
+
+[v5-172]
+
+Se Nero elimina il ko con 1, invece di collegarsi in Bianco 2 (Nero 205 nella partita), Bianco ribalterà la partita con 2 e 4, catturando le pietre contrassegnate.
+
+Per Nero sarebbe un disastro.
+
+**Variante 173** (per Bianco 222) – 6 in 3; 14 in a; 15 in b
+
+[v5-173]
+
+Anche se Bianco fa un throw-in e strizza con le mosse fino a 7, non funziona comunque.
+
+Dopo Bianco 9, Nero può tagliare con 10 e vincere la corsa alle libertà, quindi nella partita Gu abbandonò dopo 223.
+
+Se invece di Bianco 3 Bianco si limita a catturare in 13, Nero può difendere in Bianco 5 e Bianco non riesce a fare due occhi.
+
+**Variante 174** (per Bianco 222)
+
+[v5-174]
+
+Se Nero difende in 2 (invece che in Bianco 3), Bianco può vincere la corsa alle libertà dopo essersi collegato in 3.
+
+Ricordate che un occhio batte zero occhi (quasi sempre).
+
+## Lee Sedol interrompe la serie di sconfitte
+
+**Diagramma 33** (mossa 223)
+
+[d5-33]
+
+**223 mosse: Nero vinse per abbandono.**
+
+Fu una partita difficile per entrambi i giocatori, ma per Gu fu tragica.
+
+L'apertura fino a Bianco 32 (A) scorse liscia per entrambi, e Gu si portò presto in vantaggio con 38 (B).
+
+Mantenne il vantaggio per un po' con un gioco affilato, ma le tattiche di Nero in basso a sinistra furono squisite e fino a 73 (C) la partita tornò in equilibrio.
+
+Nero 79 (D) fu una mossa smorta, e si poté vedere che Lee cominciava a risentire dell'altitudine.
+
+L'atari di Nero in 117 (E) fu una disperata mossa eccessiva, anche se la situazione non era così brutta da giustificare una mossa da o la va o la spacca. Dopo Nero E Gu ebbe diverse occasioni d'oro, ma se le lasciò scivolare tra le dita.
+
+Sembra che la concentrazione di Gu Li sia davvero svanita intorno a Bianco 140 (F), e giocò una serie di altre mosse discutibili. Soffrì chiaramente l'altitudine di Shangri-La, e fu un vero peccato.
+
+Nero 141 (G) fu una mossa eccellente, e il gioco di Lee nella seconda metà della partita fu duro e potente, nonostante le condizioni avverse.
+
+Lee doveva sentire una grande pressione nell'affrontare questo incontro, perché il mese precedente aveva già perso quattro partite consecutive contro Gu. Con questa vittoria tornò in testa, con un punteggio per il momento di 3–2 nel match.
+
+D'altra parte, il risultato fu molto sfortunato per Gu. All'inizio di questa partita il suo gioco fu incredibile, e combatté con forza finché non cominciò a commettere errori verso il momento di Nero E.
+
+Alcune parti di questa partita possono essere difficili da seguire. Le pietre non scorrevano lisce e chiare come di solito quando Lee e Gu giocano insieme. Entrambi i giocatori lottarono con le difficoltà fisiche del luogo, ma analizzando i loro errori possiamo comunque imparare molte cose.

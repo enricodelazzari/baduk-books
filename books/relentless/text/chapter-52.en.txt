@@ -182,7 +182,7 @@ Strategy trumps tactics, so White can’t play 11.
 
 [v5-67]
 
-Connecting at Black 1 is slack because it gives White time to capture with 2
+Connecting at Black 1 is slack because it gives White time to capture with 2.
 
 This nullifies Black’s aji in the cutting point at A, while simultaneously capturing the marked stones. White will now answer A at B, rather than C.
 
