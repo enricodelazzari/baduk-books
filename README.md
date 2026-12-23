@@ -7,7 +7,7 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 |---|---|---|---|
 | [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian | Public domain |
-| [Relentless: Lee Sedol vs Gu Li](https://gogameguru.com/relentless/) | Younggil An, David Ormerod, Josh Hoak | English, Italian (in progress) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| [Relentless: Lee Sedol vs Gu Li](https://gogameguru.com/relentless/) | Younggil An, David Ormerod, Josh Hoak | English, Italian | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
 ## Shape Up!
 
@@ -45,8 +45,7 @@ Changes to the original:
 ## Relentless
 
 The whole book, published by Go Game Guru in 2016, but for the lists of contents and principles and the dedications.
-Each game is divided into some chapters. The Italian translation is made one game at a time: the other
-chapters are in English until then.
+Each game is divided into some chapters.
 
 Changes to the original:
 
