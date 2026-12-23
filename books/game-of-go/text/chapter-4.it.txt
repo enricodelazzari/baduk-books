@@ -1,0 +1,99 @@
+# Metodi generali di gioco e terminologia
+
+Come si mostrerà più in dettaglio nel capitolo sulle aperture, o “Joseki”, la partita comincia giocando negli angoli del goban, e in genere su una delle caselle adiacenti al punto di handicap. La ragione è che gli angoli del goban sono fortezze naturali, e si possono difendere più facilmente dagli attacchi. Negli angoli del goban è anche più facile formare territorio. Dopo gli angoli, le parti del goban più facili da difendere sono i lati, e lungo i lati si forma territorio più facilmente che al centro, e in una partita normale il gioco procede in genere dagli angoli e dai bordi verso il centro. L'importanza che i giapponesi attribuiscono agli angoli è mostrata dal loro detto “Yo sumi torarete go wo utsu na”, cioè “se i quattro angoli sono presi, smetti di giocare”. Contro un buon giocatore è quasi impossibile formare territorio al centro del goban, se non è basato su uno dei lati o degli angoli.
+
+C'è però un'antica regola di etichetta che non si accorda con questa teoria dell'apertura; un tempo era considerato estremamente scortese e offensivo giocare la prima pietra sul punto di handicap al centro del goban, chiamato “Ten gen”. Mi è stato spiegato che la ragione di questa regola è che si supponeva che una tale mossa assicurasse la vittoria al primo giocatore, e si racconta che una volta, quando Murase Shuho aveva sconfitto un rivale molte volte di seguito, quest'ultimo, ormai disperato, si scusò per la sua scortesia e pose la sua pietra in questo punto, e che Murase riuscì ciò nonostante a vincere la partita, cosa che fu considerata una prova della sua grande abilità. È stato però dimostrato da Honinbo Dosaku che questa mossa non dà al primo giocatore alcun vantaggio decisivo, e alcuni giapponesi mi hanno anche detto che la ragione per cui questa mossa è considerata scortese è che si tratta di una mossa sprecata, e implica una mancanza di rispetto per l'abilità dell'avversario, e in base all'esperienza che ho del gioco penso che quest'ultima spiegazione sia più plausibile. In ogni caso una tale mossa è quanto mai insolita, e può essere sfruttata solo da un giocatore della massima abilità.
+
+Quando i buoni giocatori cominciano la partita, hanno in mente fin dall'inizio l'intero goban, e in genere giocano una pietra in ciascuno dei quattro angoli e una o due lungo i bordi del goban, abbozzando, per così dire, il territorio che sperano infine di ottenere. Non attaccano subito l'uno le pietre dell'altro, e solo quando la partita è molto avanzata avviene qualcosa di simile a un corpo a corpo. I principianti tendono a impegnarsi subito in una lotta ravvicinata. La loro mente sembra occupata da un intenso desiderio di circondare e catturare le prime pietre che l'avversario mette sul goban, e spesso i loro gruppi di pietre contrapposti, partendo da un angolo, si allargano da quel punto a tutto il goban in una massa che si dibatte. Non c'è indizio più sicuro del gioco di un novizio. È proprio come se una battaglia dovesse cominciare senza la guida di un ufficiale comandante, con una scazzottata generale fra i soldati semplici. Dell'altro estremo, o “Ji dori Go”, abbiamo già parlato. Un altro modo in cui si può riconoscere il gioco degli esperti è che tutte le pietre di un buon giocatore sono di solito collegate in uno o al massimo due gruppi, mentre i giocatori più scarsi si ritrovano con le pietre divise in piccoli gruppi, ciascuno dei quali deve lottare per formare i due “Me” necessari ad assicurarsi la sopravvivenza.
+
+Supponendo di aver fatto abbastanza progressi da evitare gli scontri prematuri e il “Ji dori Go”, e di porre le nostre pietre in posizioni vantaggiose, con decoro e con ordine, sorge la domanda: quanti spazi si possono saltare senza pericolo da una pietra all'altra nell'avanzare i nostri confini; vale a dire, quanto possono essere distanti le pietre restando potenzialmente collegate, e quindi al sicuro dagli attacchi? La risposta è che si possono lasciare senza pericolo due spazi, se nelle immediate vicinanze non ci sono pietre dell'avversario. Per dimostrarlo, supponiamo che Nero abbia delle pietre in R 13 e R 16, e che Bianco cerchi di separarle l'una dall'altra. La migliore linea d'attacco di Bianco sarebbe la seguente:
+
+[ch4-1]
+
+Nero ha assicurato il suo collegamento. Oppure Nero, alla sua quarta mossa, potrebbe giocare in Q 14:
+
+[ch4-2]
+
+Qui Bianco 11 prende la pietra in Q 14. Ci sono altre continuazioni, ma sono ancora peggiori per Bianco. Se però le pietre dell'avversario sono già appostate sulla linea di avanzata, a volte è sicuro saltare un solo punto, e naturalmente nelle posizioni ravvicinate le pietre vanno giocate in modo da essere effettivamente collegate.
+
+[pl13-1]
+
+[pl13-2]
+
+[pl13-3]
+
+I giapponesi chiamano questo saltare dei “Me” con i termini “Ikken tobi”, “Nikken tobi”, “Sangen tobi”, ecc., che significano letteralmente “volare di uno, due o tre spazi”. Benché la cosa sia abbastanza chiara, queste relazioni sono comunque mostrate in questi tre diagrammi.
+
+[pl13-4]
+
+Quando pietre di colore opposto sulla stessa linea sono separate da spazio vuoto in modo simile, come in questo diagramma, si usano i termini “Ikken kakari”, “Nikken kakari”, ecc. “Kakari” significa in realtà “pendere” o “essere in relazione”, ma usato in questo senso si potrebbe tradurre “attaccare”.
+
+[pl13-5]
+
+[pl13-6]
+
+[pl13-7]
+
+A volte le pietre sono poste l'una rispetto all'altra come nella mossa del cavallo degli scacchi. Il cavallo in giapponese si chiama “Keima”, cioè “l'onorevole cavallo”, e se le pietre sono dello stesso colore la relazione si chiama “Keima” o “Kogeima”, dove “Ko” è il diminutivo. Se le pietre sono di colore opposto, si usa l'espressione “Keima” o “Kogeima kakari”, come nel caso precedente. I giapponesi designano con parole speciali anche una relazione simile alla mossa del cavallo, ma più distante; così, se le pietre sono più distanti di uno spazio, si chiama “Ogeima”, cioè “la grande mossa del cavallo”, e se la pietra è avanzata di un altro passo ancora si chiama “Daidaigeima”, cioè “la grande grande mossa del cavallo”. In questi tre diagrammi sono mostrati “Kogeima”, “Ogeima” e “Daidaigeima”.
+
+La domanda successiva che metterà in difficoltà il principiante è dove porre le sue pietre quando l'avversario avanza nel suo territorio, e i principianti tendono a giocare le loro pietre direttamente a contatto con le forze che avanzano. Il solo risultato è che esse vengono inghiottite dalla linea d'attacco, e si perdono sia le pietre sia il territorio. Se volete fermare l'avanzata del vostro avversario, giocate le vostre pietre a uno o due spazi dalle sue, in modo da avere la possibilità di rafforzare la vostra linea prima che il suo attacco vi sia addosso.
+
+La prossima cosa di cui parleremo è ciò che i giapponesi chiamano il “Sente”. Questa parola significa letteralmente “la mano che guida”, ma si traduce meglio con le parole “avere l'offensiva”. Corrisponde molto da vicino alla parola “attacco” come si usa negli scacchi, ma nel descrivere una partita di Go è meglio riservare la parola “attacco” a una dimostrazione più forte di quella indicata dalla parola “Sente”. Il “Sente” significa soltanto che il giocatore che lo ha può costringere il suo avversario a rispondere alle sue mosse, oppure a subire un danno peggiore, e a volte un giocatore ha il “Sente” in una parte del goban, e il suo avversario può ignorare l'attacco e, giocando in qualche altra zona, prendere lì il “Sente”. A volte il giocatore che si difende, con le sue mosse ingegnose, può rovesciare la situazione a danno dell'avversario e strappargli il “Sente”. In ogni caso avere il “Sente” è un vantaggio, e le annotazioni alle partite illustrative abbondano di riferimenti ad esso, e gli autori prudenti consigliano di abbandonare una pietra o due allo scopo di prendere il “Sente”.
+
+[pl13-8]
+
+A volte un giocatore ha tre pietre che circondano uno spazio vuoto, come mostra questo diagramma, e ci si chiede come attaccare questo gruppo. Lo si fa giocando sulla quarta intersezione. I giapponesi chiamano questo “Nozoku”, cioè “sbirciare dentro”, e quando una pietra viene giocata in questo modo costringe in genere l'avversario a riempire quel “Me”. Si può qui ricordare anche che quando il vostro avversario cerca di formare un “Me” in un territorio conteso, il modo per ostacolarlo è giocare le vostre pietre su uno dei quattro punti di cui avrà ovviamente bisogno per completare il suo “Me”, e a volte lo si fa prima che egli abbia sul goban tre delle pietre necessarie. Il termine “Nozoku” si applica anche a qualunque pietra giocata come mossa preliminare per tagliare il collegamento fra due pietre o gruppi di pietre dell'avversario.
+
+[pl13-9]
+
+A volte si presenta una situazione come quella mostrata in questo diagramma. Qui si suppone che tocchi a Bianco, e naturalmente egli deve giocare in K 8, al che Nero giocherebbe in K 7 (“Osaeru”), e Bianco dovrebbe giocare in L 8 (“Nobiru”), e così via finché, se si insistesse con queste mosse, la formazione si estenderebbe a zigzag fino al bordo del goban.
+
+[pl13-9b]
+
+Questa situazione si chiama “Shicho”, che in realtà significa “un attacco in corsa”. Porta alla cattura delle pietre bianche quando si raggiunge il bordo del goban, a meno che esse non trovino per caso una compagna appostata sulla linea della ritirata, per esempio in P 4, nel qual caso si possono salvare. Naturalmente fra buoni giocatori lo “Shicho” non viene mai giocato fino in fondo, perché essi vedono subito se le pietre vivranno o no, e spesso una pietra posta in apparenza a caso in una parte lontana del goban è giocata in parte con lo scopo di sostenere una linea in ritirata, qualora si presentasse uno “Shicho”.
+
+[pl13-10]
+
+Questo diagramma mostra una situazione che si presenta spesso, in cui Bianco, mettendo la sua pietra in M 1, sul bordo del goban, può unire i suoi due gruppi di pietre. È così perché se Nero gioca in L 1 o in N 1 Bianco può immediatamente uccidere la pietra. Questo unirsi sul bordo del goban è chiamato con il termine speciale “Watari”, che significa “attraversare”. A volte troviamo la parola “Watari” usata quando il collegamento fra due gruppi avviene in modo simile, anche se non all'estremo bordo del goban.
+
+[pl13-11]
+
+Una situazione molto più frequente è mostrata in questo diagramma. Non merita particolare attenzione, se non perché le si applica una parola speciale. Se Nero gioca in S 1, la mossa si chiama “Haneru”, che in realtà indica lo svolazzo che si fa nel terminare un ideogramma.
+
+Affronteremo ora alcune delle altre parole che i giapponesi usano mentre giocano. Di gran lunga le più frequenti sono “Tsugu”, “Kiru”, “Nobiru” e “Osaeru”.
+
+[pl13-12]
+
+“Tsugu” significa “collegare”, e quando due pietre sono adiacenti ma in diagonale, come mostra questo diagramma, è necessario collegarle se c'è la minaccia di un attacco. Lo si può fare giocando da una parte o dall'altra, cioè in Q 17 o in R 16. Se invece Nero giocasse su entrambi questi punti, le pietre bianche sarebbero separate per sempre, e questo tagliare fuori si chiama “Kiru”, anche se, di regola, quando una situazione simile merita un commento, una delle intersezioni è già stata riempita dal giocatore che attacca.
+
+[pl13-13]
+
+Questo diagramma illustra il “Kiru”: se una pietra nera viene giocata in Q 12, le pietre bianche sono separate. “Kiru” significa “tagliare”, e si riconosce come una delle parti che compongono quella parola tanto maltrattata e mal pronunciata che è “Harakiri”.
+
+[pl13-14]
+
+“Nobiru” significa “estendere”, e quando c'è una linea di pietre significa aggiungerne un'altra all'estremità, non saltando uno spazio come nel caso di “Ikken tobi”, ma estendendosi con le pietre assolutamente collegate. In questo diagramma, se Nero gioca in Q 9, la mossa si chiamerebbe “Nobiru”.
+
+[pl13-15]
+
+“Osaeru” significa “premere verso il basso”, ed è ciò che facciamo quando vogliamo impedire al nostro avversario di estendere la sua linea, come si è visto nel diagramma precedente. Lo si fa giocando direttamente all'estremità della linea dell'avversario, come mostra questo diagramma, dove si suppone che Nero giochi in Q 6. Qui Bianco deve giocare da un lato della pietra nera, ma bisogna far notare che, se nelle vicinanze non c'è un sostegno per la pietra usata in “Osaeru”, la pietra così giocata corre il rischio di essere catturata. Nel diagramma che spiega lo “Shicho” avevamo anche un esempio di “Nobiru” e di “Osaeru”.
+
+Se una pietra viene giocata sull'intersezione adiacente in diagonale a un'altra pietra, la mossa si chiama “Kosumu”, ma questa parola non è usata neanche lontanamente quanto le altre quattro.
+
+[pl13-13b]
+
+A volte, inoltre, quando è necessario collegare due gruppi di pietre, invece di porre la pietra in modo da collegarli effettivamente, come nel caso di “Tsugu”, la pietra viene giocata in modo da proteggere efficacemente il punto di collegamento, impedendo così alla pietra dell'avversario di separare i due gruppi. Questa mossa si chiama “Kake tsugu”, cioè “connessione pendente”; *per esempio*, nel diagramma del “Kiru”, se, come qui, una pietra bianca fosse giocata in Q 11, sarebbe un caso di “Kake tsugu” e avrebbe impedito alla pietra nera di tagliare il collegamento di Bianco in Q 12, perché, se la pietra nera vi fosse giocata dopo che una pietra bianca è stata posta in Q 11, Bianco potrebbe catturarla con la mossa successiva.
+
+Passando oltre queste parole che descrivono le mosse più comuni del gioco, menzioneremo l'espressione “Te okure”, letteralmente “una mano lenta” o “una mossa lenta”, che indica una mossa inutile o sprecata. Molte mosse di un principiante sono di questo tipo, specialmente quando ha un territorio recintato abbastanza bene e non sa decidersi se sia o no necessario rafforzare il gruppo prima di passare a un altro campo di battaglia. Anche nel commentare le partite migliori la si usa per indicare una mossa che non è la migliore possibile, e la sentiamo usare spesso dai giapponesi quando criticano il gioco.
+
+“Semeai” è un'altra parola che dobbiamo conoscere bene. Significa “attaccarsi a vicenda”, da “Semeru”, “attaccare”, e “Au”, “incontrare”; vale a dire che se Bianco attacca un gruppo di pietre nere, Nero risponde cercando di circondare le pietre che lo circondano, e così via. Nella nostra Partita illustrativa numero I, il gioco nell'angolo superiore destro del goban è un esempio di “Semeai”. È in posizioni di questo tipo che spesso si crea lo stato di cose chiamato “Seki”.
+
+[pl13-16]
+
+Questo diagramma mostra una posizione che viene illustrata solo perché le si applica un nome speciale. I giapponesi chiamano una tale relazione di pietre “Cho tsugai”, letteralmente “il cardine di una porta”.
+
+*Nota di questa edizione: il libro ha questa figura sul bordo del goban, dove la pietra bianca in basso sarebbe già presa.*
+
+L'ultima espressione che daremo è “Naka oshi gatchi”, che è il termine applicato a una vittoria con largo margine nella prima parte della partita. Queste parole giapponesi significano “vincere spingendo il centro”. I principianti desiderano in genere ottenere una vittoria in questo modo, e non si rassegnano a lasciare al loro avversario alcuna parte del goban. Una delle prime cose da ricordare è che, per quanto abile sia un giocatore, il suo avversario riuscirà sempre ad acquisire un po' di territorio, e una delle massime del gioco è di non tentare di ottenere una vittoria troppo grande.
+
+Prima di procedere con i capitoli tecnici sulle partite illustrative, sulle aperture, ecc., può essere bene dire una parola sul metodo adottato per registrare la partita. I giapponesi lo fanno mostrando semplicemente un'immagine della partita finita, in cui ogni pietra è numerata nell'ordine in cui è stata giocata. Se una pietra viene presa e un'altra pietra è messa al suo posto, si fa un'annotazione sopra il diagramma del goban con un riferimento a quell'intersezione, dicendo che la tale pietra è stata presa in “Ko”. Un simile metodo, con le necessarie annotazioni a margine, è abbastanza buono, ma è molto difficile da seguire, perché non c'è modo di sapere dove si trovi una pietra senza cercarla per tutto il goban; e mentre i giapponesi sono molto bravi in questo, gli studiosi occidentali del gioco non lo trovano così facile. Perciò ho adottato il metodo suggerito da Korschelt, che a sua volta si fonda sull'uso dell'annotazione scacchistica in vigore in tutto il mondo. Le linee in basso sul goban sono contrassegnate con le lettere da A a T, omettendo la lettera I, e ai lati del goban sono numerate dal basso in alto da 1 a 19. Così è sempre facile individuare qualunque pietra. Negli ultimi anni i giapponesi hanno cominciato ad adottare un metodo di annotazione analogo.

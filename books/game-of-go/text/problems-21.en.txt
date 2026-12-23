@@ -1,0 +1,43 @@
+# Exercises: Cutting
+
+## Problem 1
+
+[pl46-a]
+
+White to play.
+
+[right]
+
+[pl46-a-1]
+
+## Problem 2
+
+[pl46-b]
+
+White to play.
+
+[right]
+
+[pl46-b-1]
+
+## Problem 3
+
+[pr20-3]
+
+White to play.
+
+[right]
+
+[pr20-3-1]
+
+## Problem 4
+
+[pr20-4]
+
+Black to play.
+
+[right]
+
+[pr20-4-1]
+
+*Note of this edition: the book has F 4 for move 5, but then White connects at J 5. J 4 cuts off the five white stones from J 3 to M 2, which are lost.*

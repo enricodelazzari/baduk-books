@@ -1,0 +1,517 @@
+# “Joseki” e aperture
+
+I giapponesi studiano l'apertura della partita fin dai tempi più antichi. Soprattutto dalla fondazione dell'Accademia del Go esistono trattati sistematici sull'argomento, che per acutezza e profondità di analisi non hanno nulla da temere dal confronto con le opere analoghe sulle aperture degli scacchi. C'è però una differenza tra l'apertura della partita negli scacchi e l'apertura nel Go, perché in quest'ultimo il gioco può cominciare in ciascuno dei quattro angoli, uno dopo l'altro; e quindi, invece di una sola apertura, si potrebbe dire che ce ne sono quattro.
+
+I maestri giapponesi di solito superano questa difficoltà trattando un angolo separatamente, come se non subisse l'influenza della posizione negli angoli vicini o della possibilità di giocarvi, e nei loro trattati hanno indicato dove si possono giocare con vantaggio le prime pietre in un angolo così isolato. Queste pietre si chiamano “Joseki”. In realtà queste analisi separate, o “Joseki”, differiscono un poco dall'apertura della partita come la si gioca davvero, perché nell'aprire la partita si usa saltare da un angolo all'altro, e appena in un angolo si giocano alcune pietre la situazione negli angoli vicini ne risente. A questo si deve anche il fatto che nei loro trattati sui “Joseki” gli autori giapponesi non proseguono l'analisi fin dove siamo abituati nelle nostre opere sugli scacchi. Questo metodo di studiare le aperture dura ancora oggi, ma uno dei più grandi maestri giapponesi, Murase Shuho, ha compilato una serie di aperture che corrispondono più da vicino alle nostre aperture degli scacchi: la partita, cioè, comincia su tutto il goban, come nel gioco reale, e non si limita allo studio di un solo angolo, come nei “Joseki” convenzionali. Korschelt, nella sua opera sul gioco, inserisce una cinquantina di queste aperture di Murase Shuho, con note che il maestro giapponese preparò apposta per gli stranieri, e io ne ho scelte alcune da aggiungere alla raccolta di “Joseki” che considereremo per prima.
+
+L'opera da cui sono stati scelti i miei “Joseki” fu compilata da Inouye Hoshin e pubblicata nel novembre del 1905. In origine era stata scritta per il “Nippon Shimbun”, un giornale pubblicato a Tokio. Naturalmente le annotazioni che accompagnano questi “Joseki” non sono quelle originali del testo giapponese. Molte delle cose che faccio notare sembrerebbero banali e ovvie a un buon giocatore: le mie annotazioni vogliono soltanto aiutare i principianti a capire alcune delle ragioni delle mosse date. Bisogna anche tener presente che la serie di “Joseki” che ho inserito è ben lontana dall'essere completa. In un'opera giapponese sul gioco ce ne sarebbero almeno cinque volte tanti.
+
+I maestri giapponesi studiano i “Joseki” fin dai tempi più antichi, ma questo non vuol dire che il giocatore comune in Giappone li conosca bene; come nel nostro paese la maggior parte degli scacchisti ha una conoscenza molto limitata delle aperture degli scacchi, così in Giappone molti giocatori raggiungono una discreta abilità senza conoscere a fondo i “Joseki”. Al principiante che vuole diventare abile sarebbe certamente di grandissimo aiuto studiare questi esempi e seguirli il più possibile nel gioco reale.
+
+A noi sembrerebbe naturale, nel compilare un'opera sui “Joseki”, o aperture, cominciare dalle aperture senza handicap e studiare più tardi quelle con handicap; è un altro esempio di come i giapponesi facciano le cose in modo diverso dal nostro il fatto che procedano proprio al contrario, e comincino i loro trattati con lo studio delle aperture in cui si dà un handicap. Poiché questo è un libro su un argomento giapponese, seguirò il loro esempio e comincerò lo studio dei “Joseki” dalle partite in cui Nero ha un handicap.
+
+Come abbiamo già visto, la pietra di handicap si mette sempre su un certo punto fisso, che è la quarta intersezione dal bordo del goban in ciascuna direzione, e Bianco ha cinque modi riconosciuti di giocare la sua prima pietra in rapporto a questa pietra di handicap. Si chiamano “Kogeima kakari”, “Ogeima kakari”, “Daidaigeima kakari”, “Ikken taka kakari”, “Nikken taka kakari”. Ne vedremo degli esempi in quest'ordine.
+
+## I. Con handicap
+
+[pl19-a1]
+
+**1.** Bianco R 14. “Kogeima kakari”. È la mossa più comune per attaccare l'angolo. Lo scopo della prima mossa di Bianco è porre una base per aggressioni future; naturalmente non può giocare subito nell'angolo, né può giocare con vantaggio più vicino alla pietra nera.
+
+**2.** Nero N 17. Questa mossa sostiene la pietra di handicap e intanto guadagna a Nero quanto più terreno possibile. I principianti in genere troverebbero O 17 più sicura e prudente.
+
+**3.** Bianco R 17. È un attacco diretto all'angolo. Bianco può collegarsi con la sua prima pietra oppure formare un gruppo vivo nell'angolo.
+
+**4.** Nero R 16. Nero gioca per impedire il collegamento delle pietre bianche.
+
+**5.** Bianco S 16. Bianco minaccia di collegarsi.
+
+**6.** Nero S 15. Con questa mossa Nero interrompe il collegamento.
+
+**7.** Bianco S 17. Bianco non può giocare ora in R 15, perché perderebbe la pietra in S 16.
+
+**8.** Nero R 15. Anche Nero deve connettere. I principianti tendono a trascurare queste mosse di connessione necessarie.
+
+[pl19-a2]
+
+**9.** Bianco P 18. Bianco non può collegarsi, e quindi deve giocare per formare due “Me” nell'angolo.
+
+**10.** Nero P 17. Nero gioca per collegare le sue pietre e nello stesso tempo confina Bianco nell'angolo.
+
+**11.** Bianco Q 17. Bianco rende il suo angolo il più grande possibile. Questa mossa è anche “Sente”, perché minaccia di sfondare la linea di Nero.
+
+**12.** Nero O 17. Nero deve connettere per impedire la fuga di Bianco.
+
+**13.** Bianco S 14. Bianco minaccia “Watari”, e di nuovo Nero deve rispondere subito. (“Sente”.)
+
+**14.** Nero T 14. Impedisce il “Watari”.
+
+**15.** Bianco Q 14. Per confinare il gruppo di Nero e preparare un territorio sul lato destro del goban.
+
+**16.** Nero P 15. Un'importante mossa difensiva. Altrimenti Bianco potrebbe quasi avvolgere le pietre nere.
+
+Partita alla pari. Bianco ha un piccolo territorio nell'angolo, ma Nero ha maggiori possibilità di espansione.
+
+## II. Con handicap
+
+[h2-1]
+
+**5.** Bianco Q 17. Invece di cercare di collegarsi come prima, Bianco minaccia di estendersi nell'altra direzione.
+
+**6.** Nero P 16. Nero impedisce a Bianco di uscire.
+
+**7.** Bianco S 16. Minaccia di nuovo di collegarsi.
+
+**8.** Nero S 15. Nero lo impedisce di nuovo.
+
+[h2-2]
+
+**11.** Bianco O 18. Di nuovo Bianco deve formare “Me” nell'angolo.
+
+**13.** Bianco N 18. Bianco si estende il più possibile.
+
+**14.** Nero M 18. Nero ferma l'avanzata.
+
+**15.** Bianco P 17. Bianco deve badare alla sicurezza delle pietre in N e O 18.
+
+**16.** Nero M 17. Nero deve connettere.
+
+**17.** Bianco P 14. Per impedire l'estensione di Nero e formare una base per un territorio sul lato destro.
+
+**18.** Nero O 14. Nero si estende più che può.
+
+Ancora una volta Bianco ha l'angolo e Nero ha migliori possibilità di espansione.
+
+## III. Con handicap
+
+[pl19-b1]
+
+**3.** Bianco Q 3. Questa variante si chiama “Kiri Kaeshi”. Questa mossa non attacca l'angolo in modo così aggressivo come gli esempi precedenti.
+
+**5.** Bianco R 4. È la mossa caratteristica di questa variante.
+
+**6.** Nero Q 5. È una mossa importante per Nero; se gioca altrove, si troverà in una cattiva posizione.
+
+[pl19-b2]
+
+**7.** Bianco R 2. Bianco minaccia la pietra nera. Se Nero difende, Bianco può dividere l'angolo.
+
+**9.** Bianco P 2. “Kake tsugu”. Se Bianco non fa questa mossa, Nero otterrà il “Sente” con una posizione superiore.
+
+**10.** Nero S 2. Un tempo come mossa di Nero si dava S 4, ma non è altrettanto buona, perché Bianco risponde in R 8 con un ottimo attacco.
+
+**11.** Bianco S 1. Bianco non può trascurare questa mossa. Se Nero potesse giocare in R 1, avrebbe la partita migliore.
+
+In questa apertura l'angolo è diviso più o meno in parti uguali.
+
+## IV. Con handicap
+
+[h4-1]
+
+**3.** Bianco P 14. Prepara il “Kiri Kaeshi” dall'altra parte della pietra di handicap.
+
+**4.** Nero R 11. Si chiama “Tenuki”. Non si gioca necessariamente in R 11. La parola significa che Nero “si tira fuori” e gioca in un'altra parte del goban.
+
+**7.** Bianco Q 17. “Kiri Kaeshi”. L'effetto di questa mossa è in genere quello di dividere il territorio.
+
+[h4-2]
+
+Bianco ha l'angolo, ma Nero ha migliori possibilità di fare territorio più tardi.
+
+## V. Con handicap
+
+Si suppone che Nero abbia un'altra pietra di handicap in D 4.
+
+[pl19-c1]
+
+**1.** Bianco C 14. “Kogeima”.
+
+**2.** Nero F 16. “Ikken taka hiraki”. Questo “Joseki” fu un'invenzione di Murase Shuho.
+
+**3.** Bianco H 17. Bianco limita l'avanzata di Nero.
+
+**4.** Nero C 11. Nero si prepara a ottenere territorio sul lato sinistro del goban.
+
+**5.** Bianco B 16. Bianco gioca per prendere l'angolo.
+
+**8.** Nero D 13. Meglio di D 15, perché confina Bianco in modo più efficace.
+
+[pl19-c2]
+
+**16.** Nero C 13. Un'ottima mossa: chiude Bianco nell'angolo e assicura a Nero un grande territorio sul lato sinistro del goban.
+
+*Nota di questa edizione: nella figura del libro i colori delle pietre numerate sono scambiati per errore.*
+
+Questa apertura potrebbe continuare così:
+
+[pl19-c-v]
+
+**19.** Bianco C 19. Cattura.
+
+oppure
+
+[pl19-c-w]
+
+## VI. Con handicap
+
+Si suppone che Nero abbia pietre anche in O 4 e Q 4; queste si chiamano “Shiki ishi”.
+
+[h6-1]
+
+**1.** Bianco F 3. “Kogeima”.
+
+**2.** Nero H 3. Con questa mossa Nero attacca subito la pietra bianca e si prepara anche a collegarsi con la pietra in O 4.
+
+**3.** Bianco F 5. Bianco deve uscire verso il centro del goban.
+
+**4.** Nero L 3. “Tenuki”; cioè non ha nulla a che fare con l'angolo conteso; Nero ritiene di avere l'occasione di prendere territorio. È interessante notare che se lo “Shiki ishi” in O 4 fosse in N 3, allora Nero giocherebbe la mossa 4 in H 5.
+
+**5.** Bianco D 6. Bianco attacca la pietra di handicap.
+
+**6.** Nero D 2. È un'importante mossa difensiva.
+
+**8.** Nero B 5. Nero cerca di fuggire.
+
+[h6-2]
+
+**11.** Bianco C 5. Anche C 7 sarebbe buona.
+
+**19.** Bianco E 6. Bianco deve sostenere la pietra in D 6.
+
+**20.** Nero A 5. È una mossa di Nero molto ben meditata.
+
+[h6-3]
+
+**23.** Bianco A 6. Cattura due pietre.
+
+**25.** Bianco A 3. Ora l'angolo è un esempio di “Semeai”; la questione è quale delle due parti riesce a uccidere l'altra per prima.
+
+**30.** Nero A 8. Se Nero gioca in C 1, l'angolo diventerà “Seki”; così com'è, il gruppo bianco è morto.
+
+In questa variante Nero ha nettamente la meglio.
+
+## VII. Con handicap
+
+Si suppone che Nero abbia una pietra di handicap anche in Q 4.
+
+[pl19-d]
+
+**2.** Nero F 4. “Tsuke te”. Di nuovo Nero prende l'offensiva fin dall'inizio.
+
+**9.** Bianco J 5. La mossa migliore di Bianco.
+
+Nero ha la posizione migliore.
+
+## VIII. Con handicap
+
+[pl20-a1]
+
+**1.** Bianco O 17. “Kogeima”.
+
+**2.** Nero O 16. “Tsuke te”.
+
+[pl20-a2]
+
+**14.** Nero R 10. Nero abbandona la pietra in R 17 per ottenere territorio; un dilettante potrebbe essere tentato di giocare la mossa 14 in R 18, ma in quel caso Bianco potrebbe rovinare a Nero la possibilità di ottenere spazio sul lato destro del goban.
+
+Bianco ha l'angolo, ma Nero si è praticamente assicurato un grande territorio a destra.
+
+## IX. Con handicap
+
+[h9]
+
+**2.** Nero Q 14. “Tsuke te”.
+
+**5.** Bianco O 17. Bianco attacca anche dall'altra parte.
+
+Nero ha l'angolo. Bianco ha possibilità su entrambi i lati.
+
+## X. Con handicap
+
+[h10-1]
+
+**1.** Bianco R 14. “Kogeima”.
+
+**2.** Nero Q 14. “Tsuke te”.
+
+**5.** Bianco O 17. Bianco attacca dall'altra parte, come prima.
+
+**6.** Nero O 16. Nero risponde dall'esterno, come nel caso della mossa 2.
+
+[h10-2]
+
+Nero ha l'angolo e anche uno sbocco verso il centro. Bianco ha la possibilità di formare territorio su entrambi i lati. La posizione di Nero è preferibile.
+
+## XI. Con handicap
+
+Si suppone che Nero abbia una pietra anche in D 4.
+
+[pl20-b1]
+
+**2.** Nero K 3. Questa mossa è un'invenzione di Murase Shuho; non si giocherebbe se Nero non avesse una pietra in D 4. L'intenzione di Nero è sviluppare territorio nell'uno o nell'altro angolo, a seconda di come attacca Bianco.
+
+**3.** Bianco O 3. Bianco attacca l'angolo destro da entrambe le parti.
+
+**7.** Bianco R 3. È un attacco diretto all'angolo.
+
+**8.** Nero R 5. Nero deve giocare qui prima di giocare in Q 3. Questa mossa gli dà anche il “Sente”.
+
+[pl20-b2]
+
+**9.** Bianco R 7. Bianco deve connettere.
+
+**12.** Nero S 2. È una mossa astuta. I dilettanti sarebbero tentati di giocare in P 2, il che sarebbe pessimo per Nero, perché allora Bianco otterrebbe tutto il lato destro.
+
+**14.** Nero S 3. Assicura il collegamento di Nero con R 5.
+
+**15.** Bianco M 3. Bianco deve estendere i suoi confini, o le sue pietre moriranno.
+
+**16.** Nero K 5. Nero gioca per rinchiudere Bianco il più possibile; sostiene anche la sua pietra in D 4.
+
+Nero ha la partita migliore.
+
+## XII. Con handicap
+
+[pl20-c]
+
+**1.** Bianco C 13. “Ogeima Kakari”. È un altro modo di cominciare l'attacco; non attacca l'angolo altrettanto direttamente, ma dà a Bianco migliori possibilità sui lati o al centro.
+
+**2.** Nero C 15. Serve a impedire a Bianco di giocare in B 16.
+
+**3.** Bianco G 17. Bianco attacca dall'altra parte allo stesso modo.
+
+**4.** Nero E 17. Impedisce a Bianco di entrare in D 18; questo assicura l'angolo a Nero.
+
+**5.** Bianco C 17. È un “Sute ishi”, o pietra sacrificata. Bianco minaccia di collegarla da una parte o dall'altra.
+
+La partita è più o meno alla pari; se alla quinta mossa Bianco non gioca in C 17, Nero ha nettamente la meglio.
+
+## XIII. Con handicap
+
+[h13]
+
+**1.** Bianco N 17. “Ogeima Kakari”.
+
+**2.** Nero P 17. Impedisce l'ingresso in Q 18.
+
+**3.** Bianco R 14. Bianco attacca l'altra parte con “Kogeima”.
+
+**4.** Nero S 15. Mossa molto importante per Nero; se a questo punto Nero gioca altrove (“Tenuki”), Bianco ha nettamente la meglio.
+
+## XIV. Con handicap
+
+[pl20-d]
+
+**3.** Bianco G 4. “Nikken taka kakari”. È un altro modo di attaccare dall'altra parte.
+
+**4.** Nero E 2. Una mossa molto importante; se Nero gioca “Tenuki”, Bianco può entrare subito nell'angolo.
+
+Supponiamo che Nero non giochi la mossa 4 in E 2, ma giochi altrove; potrebbe allora esserci questa continuazione:
+
+[pl20-d-v1]
+
+**4.** Nero “Tenuki”.
+
+[pl20-d-v2]
+
+**16.** Nero D 6. Nero deve uscire verso il centro.
+
+**17.** Bianco B 6. Minaccia “Watari”.
+
+**21.** Bianco B 1. Grazie a questa mossa le pietre bianche nell'angolo vivono.
+
+Bianco ha la meglio.
+
+## XV. Con handicap
+
+[h15-1]
+
+**3.** Bianco Q 14. È un altro modo di attaccare, chiamato “Ikken taka kakari”; non dà a Bianco una base per attaccare subito l'angolo.
+
+**4.** Nero O 15. Nero gioca per uscire verso il centro, perché la terza mossa di Bianco non minaccia l'angolo.
+
+**5.** Bianco N 15. Anche Bianco esce verso il centro, altrimenti Nero lo rinchiuderebbe in M 16.
+
+**8.** Nero P 13. I dilettanti potrebbero giocare in O 14; la mossa del testo protegge il collegamento e intanto si estende.
+
+[h15-2]
+
+**11.** Bianco R 11. I principianti potrebbero giocare in Q 12: è sempre una cattiva mossa.
+
+**14.** Nero S 15. Protegge l'angolo dalla pietra bianca in Q 13.
+
+Partita alla pari.
+
+## XVI. Con handicap
+
+[pl21-a1]
+
+**1.** Bianco M 17. “Daidaigeima”; non si usa quanto gli altri attacchi.
+
+**2.** Nero O 17. Nero difende l'angolo da quella parte.
+
+**3.** Bianco R 14. “Kogeima”. Bianco attacca dall'altra parte.
+
+**4.** Nero S 16. Di nuovo Nero impedisce l'avanzata nell'angolo.
+
+**5.** Bianco P 16. Bianco minaccia il collegamento tra la pietra di handicap e la pietra 2; altrimenti Nero giocherebbe in R 12, con vantaggio.
+
+**6.** Nero P 15. P 17 sembra la difesa ovvia, ma chiuderebbe Nero nell'angolo e darebbe a Bianco la partita migliore.
+
+[pl21-a2]
+
+**13.** Bianco N 16. Molto meglio che catturare subito la singola pietra nera.
+
+**14.** Nero Q 13. Attacca la pietra bianca in R 14 e difende anche il collegamento in Q 15.
+
+**15.** Bianco R 12. Molto meglio di R 13: in quel caso Bianco perderebbe entrambe le pietre.
+
+Nero ha la meglio.
+
+## XVII. Con handicap
+
+[h17-1]
+
+**4.** Nero C 5. È un altro modo di difendere l'angolo.
+
+**6.** Nero F 5. Nero gioca per non farsi rinchiudere nell'angolo; inoltre si può dimostrare che, se trascura questa mossa, le sue pietre saranno uccise.
+
+[h17-2]
+
+**12.** Nero F 2. È una buona mossa. F 4 sarebbe debole. La mossa del testo difende e nello stesso tempo minaccia le pietre di Bianco sulla linea 3. F 4 darebbe a Bianco la possibilità di giocare altrove (“Tenuki”), che è un grande vantaggio.
+
+**14.** Nero E 5. Nero non può trascurare questa mossa, o Bianco può irrompere con un attacco vincente.
+
+Di nuovo Nero ha la meglio. Alla prossima mossa ha la possibilità di giocare in J 1. Il rapporto tra questa pietra e la pietra in F 2, quando è sul bordo del goban, si chiama “Ozaru”, o la “grande scimmia”, e in genere guadagna circa otto spazi. Lo si mostra anche tra gli esempi di posizioni di finale.
+
+## XVIII. Con handicap
+
+[h18-1]
+
+**3.** Bianco E 2. È un altro modo di cercare di entrare nell'angolo.
+
+**6.** Nero E 3. È la mossa cruciale di questa variante; se Nero gioca la mossa 6 in C 3, ottiene l'angolo, ma Bianco ottiene la partita migliore.
+
+[h18-2]
+
+Nero ha la meglio.
+
+## XIX. Con handicap
+
+[pl21-b1]
+
+**1.** Bianco O 4. “Ikken taka kakari”. È il quarto modo di cominciare l'attacco.
+
+**2.** Nero Q 6. È la risposta migliore di Nero.
+
+**4.** Nero P 7. Nero intende far seguire a questa mossa un'altra da una parte o dall'altra: i due punti sono Q 9 e M 3. Questo si chiama “Hibiku”, cioè “fare eco”.
+
+**5.** Bianco Q 10. Bianco difende da una parte.
+
+**7.** Bianco N 5. Bianco deve uscire.
+
+[pl21-b2]
+
+**22.** Nero S 2. Nero si prepara a formare “Me” nell'angolo.
+
+Ora Bianco deve giocare in O 6 per salvare le sue pietre sulla sinistra.
+
+Questo “Joseki” è molto esteso; è difficile dire chi abbia la meglio.
+
+## XX. Con handicap
+
+[h20-1]
+
+**2.** Nero C 14. Non buona quanto F 16.
+
+**3.** Bianco C 15. Non è la mossa migliore di Bianco; si fa per confondere Nero, e vince se Nero non sa come rispondere.
+
+**8.** Nero B 13. D 13 sarebbe una cattiva mossa.
+
+[h20-2]
+
+**19.** Bianco A 17. A 16 non andrebbe bene.
+
+**22.** Nero F 18. “Kake tsugu”. Nero deve proteggere il suo collegamento; questa situazione si presenta spesso.
+
+[h20-3]
+
+**23.** Bianco B 18. Bianco gioca nell'unico punto che salva l'angolo.
+
+Nero ha la partita migliore.
+
+## XXI. Con handicap
+
+[pl21-c]
+
+**1.** Bianco D 13. “Nikken taka kakari”; è il quinto modo di aprire l'attacco.
+
+**2.** Nero F 16. Nero ha a disposizione varie mosse; quella del testo è probabilmente la migliore.
+
+**4.** Nero C 10. In realtà è “Tenuki”. Nero può giocare altrettanto bene in C 7.
+
+Nero ha l'angolo e Bianco ha cominciato ad avvolgere le sue pietre. Potrebbe esserci questa continuazione:
+
+[pl21-c-v]
+
+L'ultima mossa di Nero in questa continuazione è interessante, perché farà “Kake tsugu” in qualunque modo Bianco cerchi di sfondare. Se Nero giocasse in D 17, Bianco potrebbe passare in E 16.
+
+## XXII. Con handicap
+
+[h22]
+
+**2.** Nero O 17. È una difesa alternativa.
+
+**6.** Nero N 18. È la mossa migliore di Nero. Se gioca in P 15, Bianco risponde in O 18 con un buon attacco.
+
+**10.** Nero N 14. Questa pietra sarà sacrificata, ma mentre Bianco la uccide Nero ottiene un vantaggio altrove.
+
+**11.** Bianco N 15. Bianco deve connettere.
+
+Nero ha la meglio.
+
+## XXIII. Con handicap
+
+[h23-1]
+
+**2.** Nero D 7. È un'altra mossa difensiva.
+
+**4.** Nero E 3. È meglio di C 3: in quel caso Nero ha la peggio.
+
+[h23-2]
+
+**10.** Nero C 4. C 2 non è altrettanto buona.
+
+**13.** Bianco E 2. Bianco deve badare alle sue tre pietre. B 1 sarebbe una cattiva mossa.
+
+L'angolo è diviso, ma Nero ha prospettive migliori.
+
+## XXIV. Con handicap
+
+[h24-1]
+
+**4.** Nero D 3. Le tre pietre di Nero si chiamano ora “Ogeima shimari”; sono considerate una formazione forte che protegge l'angolo.
+
+**5.** Bianco C 5. Lo scopo di questa variante è mostrare che Bianco può irrompere con questa mossa e tuttavia vivere.
+
+[h24-2]
+
+**15.** Bianco E 7. Bianco minaccia dall'esterno.
+
+**18.** Nero E 8. Nero non può arrischiare A 8, perché allora le sue quattro pietre morirebbero.
+
+**19.** Bianco A 8. “Watari”.
+
+**20.** Nero F 7. Cattura.
+
+Bianco è entrato nell'angolo e tuttavia le sue pietre vivranno.
+
+## XXV. Con handicap
+
+[pl21-d]
+
+**5.** Bianco E 6. Invece di entrare nell'angolo, Bianco attacca da entrambe le parti.
+
+**6.** Nero G 5. Nero cerca di uscire verso il centro; questa mossa impedisce anche a Bianco di giocare in E 3.
+
+Nero ha una buona partita.

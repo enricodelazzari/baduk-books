@@ -1,0 +1,22 @@
+{
+"ch4-1": "(;SZ[19]AB[qg][qd]VW[la:sj]BADUKCO[1];W[qf];B[rf];W[qe];B[re];W[pd];B[qc];W[pg];B[qh];W[ph])",
+"ch4-2": "(;SZ[19]AB[qg][qd][qc][rf][re]AW[pg][pd][qf][qe]VW[la:sj]BADUKCO[1];B[pf]MN[8];W[pe];B[qh];W[of])",
+"pl13-1": "(;SZ[19]AB[cc][ec]VW[aa:he])",
+"pl13-2": "(;SZ[19]AB[ce][fe]VW[ab:hg])",
+"pl13-3": "(;SZ[19]AB[cg][gg]VW[ad:hi])",
+"pl13-4": "(;SZ[19]AB[hb]AW[jb]VW[fa:le])",
+"pl13-5": "(;SZ[19]AW[cj][ek]VW[ah:gm])",
+"pl13-6": "(;SZ[19]AW[cm][fn]VW[ak:hp])",
+"pl13-7": "(;SZ[19]AW[cp][gq]VW[an:is])",
+"pl13-8": "(;SZ[19]AB[je][kf][kd]VW[hb:nh];W[le])",
+"pl13-9": "(;SZ[19]AB[gj][hk][hi][il][ii][jj][kk]AW[hj][ik][ij][jk]TR[op]VW[eg:qs]BADUKCO[1];W[jl];B[jm];W[kl])",
+"pl13-9b": "(;SZ[19]AB[gj][hk][hi][il][ii][jm][jj][kk]AW[hj][ik][ij][jl][jk][kl]VW[eg:ss]BADUKCO[1];B[ll]MN[4];W[km];B[kn];W[lm];B[mm];W[ln];B[lo];W[mn];B[nn];W[mo];B[mp];W[no];B[oo];W[np];B[nq];W[op];B[pp];W[oq];B[or];W[pq];B[qq];W[pr];B[ps];W[qr];B[rr];W[qs];B[rs])",
+"pl13-10": "(;SZ[19]AB[kq][lr][lq][mq]AW[jr][kr][mr][nr]VW[ho:ps]BADUKCO[1];W[ls])",
+"pl13-11": "(;SZ[19]AB[qr][qq]AW[rr][rq][sr]VW[oo:ss]BADUKCO[1];B[rs])",
+"pl13-12": "(;SZ[19]AW[pd][qc]TR[pc][qd]VW[ma:sg]BADUKCO[1])",
+"pl13-13": "(;SZ[19]AB[ng][og]AW[nh][oh][pg][qg]VW[le:sk]BADUKCO[1];B[ph])",
+"pl13-13b": "(;SZ[19]AB[ng][og]AW[nh][oh][pg][qg]VW[le:sk]BADUKCO[1];W[pi];B[ph];W[qh])",
+"pl13-14": "(;SZ[19]AB[mk][nk][ok]VW[kh:rn]BADUKCO[1];B[pk])",
+"pl13-15": "(;SZ[19]AW[mn][nn][on]VW[kk:rq]BADUKCO[1];B[pn])",
+"pl13-16": "(;SZ[19]AB[ij][ji][kj]AW[ii][jj][ki]VW[gg:ml])"
+}

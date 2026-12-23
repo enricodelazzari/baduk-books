@@ -1,0 +1,517 @@
+# “Joseki” and Openings
+
+From the earliest times the Japanese have studied the opening of the game. Especially since the foundation of the Go Academy there have been systematic treatises on this subject, and for keen and thorough analysis, these treatises have nothing to fear from a comparison with the analogous works on Chess openings. There is, however, a difference between the opening of the game in Chess and the opening in Go, because in the latter case the play can commence in each of the four corners successively, and therefore, instead of having one opening, it might be said that there are four.
+
+The Japanese masters usually overcome this difficulty by treating a corner separately, as if it were uninfluenced by the position or the possibility of playing in the adjacent corners, and in their treatises they have indicated where the first stones in such an isolated corner can advantageously be played. These stones are called “Joseki.” As a matter of fact, these separate analyses or “Joseki” differ slightly from the opening of the game as actually played, because it is customary in opening the game to skip from one corner to another, and the moment a few stones are played in any corner the situation in the adjacent corners is thereby influenced. It is due to this fact also that in their treatises on the “Joseki” the Japanese writers do not continue the analysis as far as we are accustomed to in our works on Chess. While this method of studying the openings persists to the present time, one of the greatest of the Japanese masters, Murase Shuho, compiled a series of openings which correspond more closely to our Chess openings; that is to say, the game is commenced, as in actual play, all over the board, and is not confined to the study of one corner as in the case of the conventional “Joseki.” Korschelt, in his work on the game, inserts about fifty of these openings by Murase Shuho, with notes that were prepared by the Japanese master especially for the use of foreigners, and I have selected a few of these in addition to the collection of “Joseki” which we will first consider.
+
+The work from which my “Joseki” have been selected was compiled by Inouye Hoshin, and published in November, 1905. It was originally written for the “Nippon Shimbun,” a newspaper published in Tokio. Of course, the annotations accompanying these “Joseki” are not the original ones from the Japanese text. Many of the things which I point out would be regarded as trite and obvious to a good player, and my annotations are intended solely to aid beginners in understanding some of the reasons for the moves given. It must also be understood that the series of “Joseki” which I have inserted falls far short of completeness. In a Japanese work on the game there would be at least five times as many.
+
+Although the “Joseki” have been studied by the Japanese masters from the earliest times, it does not mean that the ordinary player in Japan is familiar with them; just as in this country we find a majority of Chess players have a very limited acquaintance with the Chess openings, so in Japan many players attain a fair degree of skill without a thorough acquaintance with the “Joseki.” It would certainly very greatly aid the beginner in attaining proficiency if he were to study these examples, and follow them as nearly as possible in actual play.
+
+It would seem to us that in compiling a work on “Joseki,” or openings, we would commence with the openings where no handicap is given, and later study those where there were handicaps; it is another instance of the divergent way in which the Japanese do things that they do just the opposite, and commence their treatises with the study of openings where handicaps are given. Inasmuch as this is a book on a Japanese subject, I shall follow their example and shall commence the study of “Joseki” in games where Black has a handicap.
+
+As we have already seen, the handicap stone is always placed on a certain fixed point, which is the fourth intersection from the edge of the board in each direction, and White has five recognized methods of playing his first stone in relation to such handicap stone. These are called “Kogeima kakari,” “Ogeima kakari,” “Daidaigeima kakari,” “Ikken taka kakari,” “Nikken taka kakari.” We shall take up examples of these in their order.
+
+## I. Handicap
+
+[pl19-a1]
+
+**1.** White R 14. “Kogeima kakari.” This is the most usual move for attacking the corner. The purpose of White’s first move is to lay a basis for future aggression; he cannot, of course, play in the corner immediately, neither can he play nearer the black stone with advantage.
+
+**2.** Black N 17. This move supports the handicap stone and also gains as much ground as possible for Black. Beginners would generally find O 17 more safe and conservative.
+
+**3.** White R 17. This is a direct attack on the corner. White can either connect with his first stone or form a living group in the corner.
+
+**4.** Black R 16. Black plays to prevent the connection of the white stones.
+
+**5.** White S 16. White threatens to connect.
+
+**6.** Black S 15. Black breaks the connection by this move.
+
+**7.** White S 17. White cannot play at R 15 at this time because he would lose the stone at S 16.
+
+**8.** Black R 15. Black also must connect. Beginners are prone to neglect these necessary connecting moves.
+
+[pl19-a2]
+
+**9.** White P 18. Since White cannot connect, he must play to form two “Me” in the corner.
+
+**10.** Black P 17. Black plays to connect his stones, and at the same time confines White to the corner.
+
+**11.** White Q 17. White makes his corner as large as possible. This move is also “Sente,” because it threatens to break through Black’s line.
+
+**12.** Black O 17. Black must connect to prevent White’s escape.
+
+**13.** White S 14. White threatens “Watari,” and again Black must reply at once. (“Sente.”)
+
+**14.** Black T 14. Prevents “Watari.”
+
+**15.** White Q 14. To confine Black’s group and prepare for territory on the right side of the board.
+
+**16.** Black P 15. An important defensive move. Otherwise White could almost envelop the black stones.
+
+Even game. White has a small territory in the corner, but Black has greater possibility of expansion.
+
+## II. Handicap
+
+[h2-1]
+
+**5.** White Q 17. In place of trying to connect as before, White threatens to extend in the other direction.
+
+**6.** Black P 16. Black prevents White from getting out.
+
+**7.** White S 16. Threatens to connect again.
+
+**8.** Black S 15. Black stops it again.
+
+[h2-2]
+
+**11.** White O 18. White again must form “Me” in the corner.
+
+**13.** White N 18. White extends as far as possible.
+
+**14.** Black M 18. Black stops the advance.
+
+**15.** White P 17. White must look out for the safety of the stones at N and O 18.
+
+**16.** Black M 17. Black must connect.
+
+**17.** White P 14. To prevent Black’s extension and form a basis for territory on right side.
+
+**18.** Black O 14. Black extends as far as he can.
+
+Again White has the corner and Black has better opportunities for expansion.
+
+## III. Handicap
+
+[pl19-b1]
+
+**3.** White Q 3. This variation is called “Kiri Kaeshi.” This move does not attack the corner so aggressively as the preceding examples.
+
+**5.** White R 4. This is the characteristic move of this variation.
+
+**6.** Black Q 5. This is an important move for Black; if he plays elsewhere, he will get a bad position.
+
+[pl19-b2]
+
+**7.** White R 2. White threatens the black stone. If Black defends White can divide the corner.
+
+**9.** White P 2. “Kake tsugu.” If White does not make this move, Black will get the “Sente” with a superior position.
+
+**10.** Black S 2. Formerly S 4 was given as Black’s move, but it is not so good, because White replies at R 8 with a fine attack.
+
+**11.** White S 1. White cannot neglect this move. If Black were allowed to play at R 1, he would get the better game.
+
+In this opening the corner is about evenly divided.
+
+## IV. Handicap
+
+[h4-1]
+
+**3.** White P 14. Preparing for “Kiri Kaeshi” on the other side of handicap stone.
+
+**4.** Black R 11. Called “Tenuki.” Not necessarily played at R 11. The word means that Black “draws out” and plays in another part of the board.
+
+**7.** White Q 17. “Kiri Kaeshi.” The effect of this move is generally to divide the territory.
+
+[h4-2]
+
+White has the corner, but Black has better chances to make territory later.
+
+## V. Handicap
+
+Black is supposed to have another handicap stone at D 4.
+
+[pl19-c1]
+
+**1.** White C 14. “Kogeima.”
+
+**2.** Black F 16. “Ikken taka hiraki.” This “Joseki” was an invention of Murase Shuho.
+
+**3.** White H 17. White confines Black’s advances.
+
+**4.** Black C 11. Black prepares to get territory on left side of the board.
+
+**5.** White B 16. White plays to take the corner.
+
+**8.** Black D 13. Better than D 15, as it confines White more effectively.
+
+[pl19-c2]
+
+**16.** Black C 13. A very good move; it shuts White in the corner and assures Black a large territory on the left side of the board.
+
+*Note of this edition: in the picture of the book the colours of the numbered stones are exchanged by mistake.*
+
+This opening might be continued as follows:
+
+[pl19-c-v]
+
+**19.** White C 19. Takes.
+
+or
+
+[pl19-c-w]
+
+## VI. Handicap
+
+Black is supposed to have stones at O 4 and Q 4 also; these are called “Shiki ishi.”
+
+[h6-1]
+
+**1.** White F 3. “Kogeima.”
+
+**2.** Black H 3. By this move Black at once attacks the white stone and also prepares to connect with the stone at O 4.
+
+**3.** White F 5. White must get out towards the middle of the board.
+
+**4.** Black L 3. “Tenuki”; that is, it has nothing to do with the corner in dispute; Black feels he has an opportunity to take territory. It is interesting to note that if the “Shiki ishi” at O 4 were at N 3, then Black would play No. 4 at H 5.
+
+**5.** White D 6. White attacks the handicap stone.
+
+**6.** Black D 2. This is an important defensive move.
+
+**8.** Black B 5. Black tries to escape.
+
+[h6-2]
+
+**11.** White C 5. C 7 would be good also.
+
+**19.** White E 6. White must support stone at D 6.
+
+**20.** Black A 5. This is a very well considered move for Black.
+
+[h6-3]
+
+**23.** White A 6. Takes two.
+
+**25.** White A 3. The corner is now an example of “Semeai”; the question is which side can kill the other first.
+
+**30.** Black A 8. If Black plays at C 1, the corner will become “Seki,” as it is, the white group is dead.
+
+Black has much the best of this variation.
+
+## VII. Handicap
+
+Black is supposed to have a handicap stone at Q 4 also.
+
+[pl19-d]
+
+**2.** Black F 4. “Tsuke te.” Again Black takes the aggressive from the start.
+
+**9.** White J 5. White’s best move.
+
+Black has the better position.
+
+## VIII. Handicap
+
+[pl20-a1]
+
+**1.** White O 17. “Kogeima.”
+
+**2.** Black O 16. “Tsuke te.”
+
+[pl20-a2]
+
+**14.** Black R 10. Black abandons stone at R 17 in order to get territory; an amateur might be tempted to play No. 14 at R 18, but in that case White could spoil Black’s chance to get space on the right side of the board.
+
+White has the corner, but Black has practically secured a large territory on the right.
+
+## IX. Handicap
+
+[h9]
+
+**2.** Black Q 14. “Tsuke te.”
+
+**5.** White O 17. White attacks from the other side also.
+
+Black has the corner. White has a chance on both sides.
+
+## X. Handicap
+
+[h10-1]
+
+**1.** White R 14. “Kogeima.”
+
+**2.** Black Q 14. “Tsuke te.”
+
+**5.** White O 17. White attacks from the other side as before.
+
+**6.** Black O 16. Black responds from the outside as in the case of move No. 2.
+
+[h10-2]
+
+Black has the corner and also an outlet to the center. White has a chance to form territory on both sides. Black’s position is preferable.
+
+## XI. Handicap
+
+Black is supposed to have a stone at D 4 also.
+
+[pl20-b1]
+
+**2.** Black K 3. This move is an invention of Murase Shuho; it would not be played unless Black had a stone at D 4. Black’s intention is to develop territory in either corner depending on the nature of White’s attack.
+
+**3.** White O 3. White attacks the right-hand corner from both sides.
+
+**7.** White R 3. This is a direct attack on the corner.
+
+**8.** Black R 5. Black must play here before playing at Q 3. It also gives Black the “Sente.”
+
+[pl20-b2]
+
+**9.** White R 7. White must connect.
+
+**12.** Black S 2. This is a clever move. Amateurs would be tempted to play at P 2, which would be very bad for Black, as White would then get the entire right side.
+
+**14.** Black S 3. Secures Black’s connection with R 5.
+
+**15.** White M 3. White must extend his boundaries or his stones will die.
+
+**16.** Black K 5. Black plays to shut in White as much as possible; he also supports his stone at D 4.
+
+Black has the better game.
+
+## XII. Handicap
+
+[pl20-c]
+
+**1.** White C 13. “Ogeima Kakari.” This is another method of commencing the attack; it does not attack the corner so directly, but it gives White a better chance on the sides or center.
+
+**2.** Black C 15. This is to prevent White from playing at B 16.
+
+**3.** White G 17. White attacks from the other side in the same way.
+
+**4.** Black E 17. Preventing White from entering at D 18; this secures the corner for Black.
+
+**5.** White C 17. This is a “Sute ishi” or sacrificed stone. White threatens to connect it with one side or the other.
+
+The game is about even; if White does not play at C 17 on the fifth move, Black gets much the better of it.
+
+## XIII. Handicap
+
+[h13]
+
+**1.** White N 17. “Ogeima Kakari.”
+
+**2.** Black P 17. Preventing the entry at Q 18.
+
+**3.** White R 14. White attacks the other side with “Kogeima.”
+
+**4.** Black S 15. Very important move for Black; if Black makes a move elsewhere at this point (“Tenuki,”) White gets much the better of it.
+
+## XIV. Handicap
+
+[pl20-d]
+
+**3.** White G 4. “Nikken taka kakari.” This is another method of attacking from the other side.
+
+**4.** Black E 2. A very important move; if Black plays “Tenuki,” White can at once enter the corner.
+
+Suppose Black does not play No. 4, E 2, but plays elsewhere, then the following continuation might occur:
+
+[pl20-d-v1]
+
+**4.** Black “Tenuki.”
+
+[pl20-d-v2]
+
+**16.** Black D 6. Black must get out toward the center.
+
+**17.** White B 6. Threatening “Watari.”
+
+**21.** White B 1. By means of this move the white stones in the corner live.
+
+White has the better of it.
+
+## XV. Handicap
+
+[h15-1]
+
+**3.** White Q 14. This is another method of attack, called “Ikken taka kakari”; it does not give White a base for attacking the corner immediately.
+
+**4.** Black O 15. Black plays to get out toward the center, as White’s third move does not menace the corner.
+
+**5.** White N 15. White also plays out toward the center, otherwise Black would shut him in at M 16.
+
+**8.** Black P 13. Amateurs might play at O 14; the text move protects the connection and extends also.
+
+[h15-2]
+
+**11.** White R 11. Beginners might play at Q 12; this is always bad play.
+
+**14.** Black S 15. Protecting the corner against the white stone at Q 13.
+
+Even game.
+
+## XVI. Handicap
+
+[pl21-a1]
+
+**1.** White M 17. “Daidaigeima”; not so much used as the other attacks.
+
+**2.** Black O 17. Black defends the corner from that side.
+
+**3.** White R 14. “Kogeima.” White attacks from the other side.
+
+**4.** Black S 16. Black again prevents the advance into the corner.
+
+**5.** White P 16. White threatens the connection between the handicap stone and No. 2, otherwise Black would play at R 12, with the advantage.
+
+**6.** Black P 15. P 17 looks like the obvious defense, but this would shut Black in the corner and give White the better game.
+
+[pl21-a2]
+
+**13.** White N 16. Much better than immediately taking the single black stone.
+
+**14.** Black Q 13. This attacks the white stone at R 14; it also defends the connection at Q 15.
+
+**15.** White R 12. Much better than R 13; in that case White would lose both stones.
+
+Black has the better of it.
+
+## XVII. Handicap
+
+[h17-1]
+
+**4.** Black C 5. This is an alternative method of defending the corner.
+
+**6.** Black F 5. Black plays to avoid being shut in the corner, also it can be demonstrated if he neglects this move his stones will be killed.
+
+[h17-2]
+
+**12.** Black F 2. This is a good move. F 4 would be weak. The text move defends and at the same time threatens White’s stones on line 3. F 4 would give White a chance to play elsewhere (“Tenuki”) which is a great advantage.
+
+**14.** Black E 5. Black cannot neglect this move, or White can break in with a winning attack.
+
+Again Black has the better of it. He has a chance to play at J 1 on the next move. The relation of this stone to the stone at F 2 when at the edge of the board is called “Ozaru,” or the “great monkey,” and it generally gains about eight spaces. This is also shown among the examples of end positions.
+
+## XVIII. Handicap
+
+[h18-1]
+
+**3.** White E 2. This is another method of trying to get in the corner.
+
+**6.** Black E 3. This is the crucial move of this variation; if Black plays No. 6 at C 3, he gets the corner, but White gets the better game.
+
+[h18-2]
+
+Black has the better of it.
+
+## XIX. Handicap
+
+[pl21-b1]
+
+**1.** White O 4. “Ikken taka kakari.” This is the fourth method of commencing the attack.
+
+**2.** Black Q 6. This is Black’s best answer.
+
+**4.** Black P 7. Black intends to follow up this move on one side or the other, the two points being Q 9 and M 3. This is called “Hibiku,” or “to echo.”
+
+**5.** White Q 10. White defends on one side.
+
+**7.** White N 5. White must get out.
+
+[pl21-b2]
+
+**22.** Black S 2. Black prepares to form “Me” in the corner.
+
+White must now play at O 6 to save his stones on the left side.
+
+This “Joseki” is very much spread out; it is difficult to say who has the better of it.
+
+## XX. Handicap
+
+[h20-1]
+
+**2.** Black C 14. Not so good as F 16.
+
+**3.** White C 15. This is not White’s best move; it is done to confuse Black, and will win if Black does not know how to reply.
+
+**8.** Black B 13. D 13 would be bad.
+
+[h20-2]
+
+**19.** White A 17. A 16 would not do.
+
+**22.** Black F 18. “Kake tsugu.” Black must protect his connection; this situation arises frequently.
+
+[h20-3]
+
+**23.** White B 18. White plays on the only point to save the corner.
+
+Black has the better game.
+
+## XXI. Handicap
+
+[pl21-c]
+
+**1.** White D 13. “Nikken taka kakari”; this is the fifth method of opening the attack.
+
+**2.** Black F 16. Black has a variety of moves at his command; the text move is probably best.
+
+**4.** Black C 10. Really “Tenuki.” Black can play equally well at C 7.
+
+Black has the corner and White has commenced to envelop his stones. The following continuation might occur:
+
+[pl21-c-v]
+
+Black’s last move in this continuation is interesting, because it will make “Kake tsugu” no matter which way White tries to break through. If he should play at D 17, White could get through at E 16.
+
+## XXII. Handicap
+
+[h22]
+
+**2.** Black O 17. This is an alternative defense.
+
+**6.** Black N 18. This is Black’s best move. If he plays at P 15, White replies at O 18 with a good attack.
+
+**10.** Black N 14. This stone will be sacrificed, but while White is killing it Black gets advantage elsewhere.
+
+**11.** White N 15. White must connect.
+
+Black has the better of it.
+
+## XXIII. Handicap
+
+[h23-1]
+
+**2.** Black D 7. This is another defensive move.
+
+**4.** Black E 3. This is better than C 3; in that case Black gets the worst of it.
+
+[h23-2]
+
+**10.** Black C 4. C 2 is not so good.
+
+**13.** White E 2. White must look out for his three stones. B 1 would be a bad move.
+
+The corner is divided, but Black has better prospects.
+
+## XXIV. Handicap
+
+[h24-1]
+
+**4.** Black D 3. Black’s three stones are now called “Ogeima shimari”; they are supposed to be a strong formation protecting the corner.
+
+**5.** White C 5. The point of this variation is to show that White can strike in on this move and yet live.
+
+[h24-2]
+
+**15.** White E 7. White threatens from the outside.
+
+**18.** Black E 8. Black cannot venture A 8, as his four stones would then die.
+
+**19.** White A 8. “Watari.”
+
+**20.** Black F 7. Takes.
+
+White has entered the corner and still his stones will live.
+
+## XXV. Handicap
+
+[pl21-d]
+
+**5.** White E 6. Instead of entering the corner, White attacks from both sides.
+
+**6.** Black G 5. Black tries to get out toward the center; this move also prevents White from playing at E 3.
+
+Black has a good game.

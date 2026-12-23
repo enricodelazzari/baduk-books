@@ -6,6 +6,7 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 | Book | Authors | Languages | Licence |
 |---|---|---|---|
 | [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian | Public domain |
 
 ## Shape Up!
 
@@ -25,11 +26,27 @@ Changes to the original:
 
 The authors of the book did not take part in this edition and have not approved it.
 
+## The Game of Go
+
+The whole book of 1908, from the edition of Project Gutenberg, but for the lists of contents and plates. The six
+illustrative games can be followed on the board, and the problems are also exercises in the app.
+
+Changes to the original:
+
+- the diagrams are SGF files, with the coordinates of the book around the board. Each game is divided into some
+  diagrams, with the comments next to the moves they speak of;
+- the illustrations are left out;
+- some misprints in the moves were corrected. Notes, which start with "Note of this edition", tell which ones, and
+  explain what is different today in the rules and in the words;
+- the Japanese words are written as the author does, also in the translation;
+- the Italian text is an automatic translation, checked against the English but not by a professional translator.
+
 ## Corrections
 
 Mistakes in a translation or in a diagram can be reported in the
 [issues](https://github.com/enricodelazzari/baduk-books/issues). [FORMAT.md](FORMAT.md) describes the files,
-the [glossary](books/shape-up/glossary.md) has the terms of the translation, and `python3 check.py` checks
+each book has a glossary with the terms of the translation ([Shape Up!](books/shape-up/glossary.md),
+[The Game of Go](books/game-of-go/glossary.md)), and `python3 check.py` checks
 that the languages and the diagrams agree.
 
 The app downloads the books from here, and offers an update when their version in `books/index.json` changes:
@@ -37,5 +54,7 @@ run `python3 check.py --update` after every change to a book.
 
 ## Licence
 
-The books here, their translations and the other files are under the licence
-[CC BY-SA 4.0](LICENSE).
+Shape Up!, its translation and the other files are under the licence [CC BY-SA 4.0](LICENSE).
+
+The Game of Go is in the public domain. What this edition adds to it (translation, diagrams and notes) can be used
+freely too, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

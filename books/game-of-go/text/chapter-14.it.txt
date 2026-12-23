@@ -1,0 +1,193 @@
+# Il finale
+
+Un'opera sul gioco del Go non sarebbe completa senza un capitolo dedicato espressamente al finale.
+
+In media una partita di Go è fatta di circa duecentocinquanta mosse, e potremmo dire che circa venti di queste appartengono all'apertura, circa centocinquanta alla parte principale della partita e le restanti ottanta al finale. Le mosse che si possono considerare del finale sono quelle che collegano i vari gruppi di pietre con il margine, e che riempiono lo spazio fra i gruppi avversari. Naturalmente non c'è una distinzione netta fra la parte principale e il finale. Molto prima che la parte principale sia finita capitano mosse che hanno le caratteristiche del finale, e con il procedere della partita mosse di questo tipo diventano sempre più frequenti, finché alla fine tutte le mosse fanno parte del finale vero e proprio.
+
+Verso la fine della partita diventa possibile calcolare il valore di una mossa con maggiore precisione che a metà partita, e in molti casi il numero di punti che si possono guadagnare con una certa mossa si può stabilire con assoluta esattezza. Perciò, quando la parte principale della partita si avvicina alla conclusione, i giocatori esaminano il goban per trovare le mosse di finale più vantaggiose, cioè le posizioni in cui possono guadagnare il maggior numero di “Me”. Nel calcolare il valore di una posizione di finale, un giocatore deve considerare con attenzione se alla sua conclusione conserverà o perderà il “Sente”. Conservare il “Sente” è un vantaggio, e in genere è buon gioco scegliere una posizione di finale in cui il “Sente” si conserva piuttosto che una in cui si perde, anche se quest'ultima farebbe guadagnare qualche “Me” in più.
+
+Il giocatore che ha il “Sente” completerebbe quindi una dopo l'altra le posizioni di finale che gli permettono di conservarlo, cominciando naturalmente da quelle in cui è in gioco il maggior numero di “Me”. Arriverebbe però infine a un punto in cui gli converrebbe di più giocare una posizione di finale che gli fa guadagnare un buon numero di punti, anche se alla sua conclusione il “Sente” andrebbe perduto. A quel punto il suo avversario, ottenuto il “Sente”, giocherebbe a sua volta la propria serie di posizioni di finale, finché non gli convenisse cederlo. Con questo procedimento il valore delle posizioni di finale contese diventerebbe sempre più piccolo, finché non resterebbero da riempire che intersezioni isolate e vuote fra le linee avversarie, la cui occupazione non dà alcun vantaggio a nessuno dei due giocatori. Queste mosse si chiamano “Dame”, come abbiamo già visto.
+
+Questo è lo schema generale di un finale, ma naturalmente nel gioco reale ci sarebbero molte deviazioni. A volte si può ottenere un vantaggio con una mossa scorretta ma pericolosa, nella speranza che l'avversario sbagli nel rispondere. E ancora, quando si gioca contro qualcuno che manca di iniziativa, non è così necessario considerare la certezza di conservare il “Sente” come quando si ha di fronte un avversario più aggressivo. Spesso inoltre i giocatori valutano in modo diverso le varie posizioni di finale, e quindi non rispondono l'uno agli attacchi dell'altro. Così durante il finale il “Sente” passa in genere di mano più spesso di quanto sarebbe logicamente necessario.
+
+Il processo di collegare i vari gruppi con il bordo del goban dà origine a posizioni di finale che in tutte le partite sono più o meno simili, e la maggior parte delle illustrazioni che diamo ora sono esempi di questo tipo. Le posizioni di finale che capitano in mezzo al goban possono variare tanto da una partita all'altra che è praticamente impossibile darne esempi tipici.
+
+Naturalmente in un'opera introduttiva come questa non è possibile dare moltissimi esempi di posizioni di finale, e ne ho preparati soltanto dodici, scelti dall'opera di Inouye Hoshin e annotati in modo che i principianti possano capire le ragioni delle mosse. In ogni caso è indicato il numero di “Me” guadagnati, e anche se il “Sente” si perde o si conserva. A questi dodici esempi ho aggiunto otto posizioni dall'opera di Korschelt.
+
+## I
+
+[pl35-a]
+
+Se Bianco ha il “Sente”, guadagna otto “Me”, contando insieme ciò che vince lui e ciò che perde Nero.
+
+**1.** Bianco S 17. Questa è l'unica buona mossa di Bianco; S 16 non sfrutta l'occasione, e non può rischiare S 18.
+
+**2.** Nero S 16. Se Nero avesse avuto la mossa, cioè il “Sente”, avrebbe potuto evitare l'invasione di Bianco giocando qui.
+
+**3.** Bianco T 16. Un esempio di “Watari”.
+
+**5.** Bianco S 18. Bianco non può arrischiarsi a giocare in R 18.
+
+**6.** Nero R 18. Se Nero la trascurasse, Bianco salterebbe in Q 18.
+
+Bianco conserva il “Sente”.
+
+## II
+
+[pl35-b]
+
+Se Bianco ha la prima mossa, la differenza è di sei “Me”.
+
+**6.** Nero S 2. Nero non può trascurare questa mossa.
+
+Bianco conserva il “Sente”.
+
+[pl35-b2]
+
+Se Nero avesse avuto la prima mossa, il gioco sarebbe stato quello di questo diagramma.
+
+E Nero ha il “Sente”.
+
+## III
+
+[pl35-c]
+
+Se tocca a Bianco, la differenza è di sette “Me”.
+
+**1.** Bianco B 17. Bianco non osa andare in B 18, perché alla fine sarebbe tagliato fuori in B 15.
+
+Bianco conserva il “Sente”.
+
+## IV
+
+[pl35-d]
+
+Se tocca a Bianco, la differenza è di quattro “Me”.
+
+**1.** Bianco B 4. Questa pietra è sacrificata, ma non c'è perdita, perché è così minacciosa che Nero deve giocare due volte per rendere sicura la sua posizione; intanto Bianco avanza sulla linea A.
+
+**2.** Nero B 3. La mossa migliore di Nero, perché difende il collegamento in C 5 e impedisce anche a Bianco di cercare di collegarsi in D 1.
+
+**3.** Bianco A 7. Con questa mossa Bianco guadagna un “Me”.
+
+**6.** Nero C 4. Necessaria, perché ora il collegamento in C 5 è in pericolo immediato; ma così Nero riempie un altro dei suoi “Me”, e Bianco conserva il “Sente”.
+
+## V
+
+[pl36-a]
+
+Se Bianco ha il “Sente”, la differenza è di sei “Me”.
+
+**2.** Nero O 18. Nero non può fermare l'invasione in O 19, perché allora Bianco giocherebbe in O 18 e ucciderebbe le pietre nere sulla linea N.
+
+**3.** Bianco O 19. Bianco spinge più avanti la sua invasione.
+
+**4.** Nero P 19. Ora Nero può arrestare l'avanzata.
+
+Bianco conserva il “Sente”.
+
+## VI
+
+[pl36-b]
+
+*Nota di questa edizione: l'elenco delle pietre nel libro omette Nero P 4, che è nella sua figura e qui è necessaria.*
+
+Nero ha il “Sente” e guadagna nove “Me”.
+
+**2.** Bianco Q 2. La risposta ovvia è in T 2, ma se Bianco gioca lì, Nero risponde in Q 2 e Bianco perde tutte le sue pietre, a meno che non riesca a vincere con il “Ko”. Gioca in Q 2 per formare i due “Me” necessari.
+
+**3.** Nero S 2. Nero continua la sua invasione.
+
+**4.** Bianco P 1. Se Bianco cerca di salvare la sua pietra giocando in R 3, Nero risponde in P 1, e il gruppo bianco è morto.
+
+Nero conserva il “Sente”.
+
+## VII
+
+[pl36-c]
+
+**1.** Nero B 14. Questa mossa è in realtà “Go te”; cioè Bianco non è costretto a rispondere, ma è molto vantaggiosa per Nero, perché separa efficacemente le due pietre di Bianco.
+
+**2.** Bianco C 14. C 15 non è altrettanto buona.
+
+**3.** Nero B 15. La pietra bianca in B 16 è ormai senza speranza.
+
+Nero ha ceduto il “Sente”, ma ha guadagnato parecchio terreno.
+
+## VIII
+
+[pl36-d]
+
+Tocca a Nero.
+
+Queste mosse sembrano ovvie, ma è facile sottovalutare l'importanza dell'occasione di Nero, che con questo gioco guadagna circa undici “Me”. Se le linee avversarie si estendono di uno spazio in più verso il bordo del goban, il territorio guadagnato con un attacco simile è di gran lunga minore.
+
+## IX
+
+[pl37-a]
+
+Tocca a Bianco.
+
+Bianco ha ceduto il “Sente”, ma queste mosse fanno a suo favore una differenza di circa quattordici “Me”.
+
+## X
+
+[pl37-b]
+
+Tocca a Bianco.
+
+Questa mossa è in realtà “Go te”, ma se Nero trascura di rispondere, Bianco può poi saltare in T 5. Questo salto ha un nome speciale, “O zaru”, cioè la “grande scimmia”, e farebbe guadagnare a Bianco circa otto “Me”.
+
+## XI
+
+[pl37-c]
+
+Tocca a Bianco.
+
+Bianco ha ceduto il “Sente” e ha guadagnato qualcosa, ma se ora Nero trascura di difendere e gioca altrove, Bianco può saltare in B 18, e guadagnare in tutto circa diciassette “Me”.
+
+## XII
+
+[pl37-d]
+
+Tocca a Bianco.
+
+**3.** Bianco A 7. Cattura.
+
+Bianco ha ceduto il “Sente”, ma questo modo di giocare fa guadagnare circa quattordici “Me”, perché ora non è più necessario proteggere il collegamento in C 8.
+
+## Posizioni dall'opera di Korschelt
+
+Inseriamo ora otto posizioni dal libro di Korschelt. Le note sotto i diagrammi sono sue.
+
+[pl38-a]
+
+Vale sei “Me” (S 17, 18, 19; T 17, 18, 19); il “Sente” si conserva.
+
+[pl38-b]
+
+Vale cinque “Me”; il “Sente” si conserva.
+
+[pl38-c]
+
+Vale tredici “Me”; il “Sente” si conserva.
+
+[pl38-d]
+
+Vale otto “Me”; il “Sente” si conserva.
+
+[pl39-a]
+
+Vale 29 “Me”; il “Sente” si perde.
+
+[pl39-b]
+
+Vale circa 8 “Me”; il “Sente” si conserva.
+
+[pl39-c]
+
+Vale 12 “Me”; il “Sente” si conserva.
+
+[pl39-d]
+
+Vale 18 “Me”; il “Sente” si perde.

@@ -1,0 +1,173 @@
+# Exercises: Playing for “Ko”
+
+## Problem 1
+
+[pl42-a]
+
+Black to play.
+
+[right]
+
+[pl42-a-1]
+
+## Problem 2
+
+[pl42-b]
+
+Black to play.
+
+[right]
+
+[pl42-b-1]
+
+[pl42-b-2]
+
+[pl42-b-3]
+
+## Problem 3
+
+[pl42-c]
+
+White to play.
+
+[right]
+
+[pl42-c-1]
+
+## Problem 4
+
+[pl42-d]
+
+Black to play.
+
+[right]
+
+[pl42-d-1]
+
+## Problem 5
+
+[pr16-5]
+
+White to play.
+
+[right]
+
+[pr16-5-1]
+
+## Problem 6
+
+[pr16-6]
+
+White to play.
+
+[right]
+
+[pr16-6-1]
+
+## Problem 7
+
+[pr16-7]
+
+White to play.
+
+[right]
+
+[pr16-7-1]
+
+## Problem 8
+
+[pr16-8]
+
+White to play.
+
+[right]
+
+[pr16-8-1]
+
+## Problem 9
+
+[pr16-9]
+
+White to play.
+
+[right]
+
+[pr16-9-1]
+
+## Problem 10
+
+[pr16-10]
+
+White to play.
+
+[right]
+
+[pr16-10-1]
+
+## Problem 11
+
+[pr16-11]
+
+Black to play.
+
+[right]
+
+[pr16-11-1]
+
+[pr16-11-2]
+
+*Note of this edition: the book has T 19 for move 5, but White would take the two stones by playing at T 18. With T 18 the position is a “Ko”, as in the other two sequences.*
+
+[pr16-11-3]
+
+## Problem 12
+
+[pr16-12]
+
+White to play.
+
+[right]
+
+[pr16-12-1]
+
+*Note of this edition: the book has S 3 for move 2, where there is already a black stone. S 1 is the move that makes the “Ko”.*
+
+## Problem 13
+
+[pr16-13]
+
+Black to play.
+
+[right]
+
+[pr16-13-1]
+
+## Problem 14
+
+[pr16-14]
+
+White to play.
+
+[right]
+
+[pr16-14-1]
+
+## Problem 15
+
+[pr16-15]
+
+Black to play.
+
+[right]
+
+[pr16-15-1]
+
+## Problem 16
+
+[pr16-16]
+
+White to play.
+
+[right]
+
+[pr16-16-1]

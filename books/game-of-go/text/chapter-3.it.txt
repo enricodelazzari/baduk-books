@@ -1,0 +1,239 @@
+# Regole del gioco
+
+I giocatori giocano a turno, e il giocatore più debole ha le pietre nere e gioca per primo, a meno che non sia stato dato un handicap, nel qual caso è il giocatore con le pietre bianche ad avere la prima mossa. (Nei tempi antichi era esattamente il contrario.) Essi pongono le pietre sui punti d'intersezione vuoti del goban, o “Me”, e possono metterle dove vogliono, con la sola eccezione del caso chiamato “Ko”, che sarà spiegato più avanti. Una volta giocate, le pietre non si spostano più.
+
+Lo scopo del gioco del Go è assicurarsi territorio. Come lo scopo degli scacchi non è catturare i pezzi, ma dare scacco matto al re avversario, così nel Go il fine ultimo non è catturare le pietre dell'avversario, ma disporre le cose in modo che alla fine della partita le pietre di un giocatore circondino quanto più spazio vuoto possibile. Alla fine della partita, però, prima di calcolare la quantità di spazio vuoto, le pietre che sono state prese si usano per riempire gli spazi vuoti rivendicati dall'avversario; vale a dire che le pietre nere catturate si usano per riempire gli spazi circondati dal giocatore che ha i pezzi bianchi, e viceversa, e il vincitore della partita è il giocatore che ha la maggior quantità di territorio dopo che le pietre catturate sono state usate in questo modo. Se però i giocatori, temendosi a vicenda, si limitano a recintare parti del goban senza curarsi del gioco dell'altro, ne risulta una partita quanto mai priva d'interesse, e i giapponesi la chiamano con l'epiteto sprezzante di “Ji dori go”, cioè “Go che prende terreno”. Ho notato che i principianti di questo paese a volte cominciano a giocare in questo modo, ed è uno dei tanti modi in cui si può riconoscere il gioco di un semplice novizio. Le partite migliori nascono quando i giocatori, nei loro sforzi per assicurarsi territorio, attaccano l'uno le pietre o i gruppi di pietre dell'altro, e dobbiamo quindi sapere come si può prendere una pietra.
+
+[pl02-1]
+
+Una pietra è presa quando è circondata su quattro lati opposti, come mostra questo diagramma. Quando è presa viene tolta dal goban.
+
+*Nota di questa edizione: nei diagrammi le pietre con un numero sono mosse, nell'ordine in cui vengono giocate. Qui Bianco 1 è l'ultima delle quattro pietre bianche, quella che cattura; la pietra nera resta nella figura, come sulla carta. Con i pulsanti sotto il diagramma si può tornare indietro e vedere la posizione prima della mossa.*
+
+[pl02-4]
+
+Non è necessario che una pietra sia circondata anche in diagonale, il che renderebbe necessarie otto pietre per prenderne una; e nemmeno quattro pietre poste sulle intersezioni adiacenti in diagonale fanno sì che una pietra sia presa: non attaccano affatto direttamente la pietra al centro. Questo diagramma mostra questa situazione.
+
+[pl02-2]
+
+[pl02-3]
+
+Una pietra posta sul bordo del goban può essere circondata e catturata da tre pietre, come mostra il primo di questi diagrammi, e se una pietra è posta nell'estremo angolo del goban può essere circondata e presa da due pietre, come mostra il secondo.
+
+[pl02-5]
+
+[pl02-6]
+
+Nella pratica accade raramente, o mai, che una pietra o un gruppo di pietre sia circondato dal numero minimo richiesto dalla regola, perché in quel caso il giocatore le cui pietre sono minacciate riuscirebbe in genere a sfondare la linea dell'avversario. Per completare la cattura è quasi sempre necessario aggiungere delle pietre di aiuto a quelle strettamente necessarie. Il primo di questi diagrammi mostra quattro pietre circondate dal numero minimo di pietre. Il secondo mostra lo stesso gruppo con l'aggiunta di un paio di pietre di aiuto, che probabilmente risulterebbero necessarie in una partita vera.
+
+[pl02-7]
+
+[pl02-8]
+
+Da questa regola segue che le pietre che si trovano sulla stessa linea parallela ai bordi del goban sono collegate, e si sostengono a vicenda, come nel primo di questi diagrammi, mentre le pietre che si trovano sulla stessa linea *diagonale* non sono collegate, e non si sostengono a vicenda, come nel secondo. Per prendere pietre che sono sulla stessa linea, e quindi collegate, è necessario circondarle tutte, mentre le pietre disposte su una linea diagonale, e quindi non collegate, si possono prendere una alla volta.
+
+[pl02-3b]
+
+In questo diagramma, se ci fosse una pietra in S 18, essa non sarebbe collegata con la pietra nell'angolo, e non la aiuterebbe in alcun modo. D'altra parte, come si è detto, non è necessario mettere una pietra bianca in quel punto per completare la cattura della pietra nell'angolo.
+
+[pl02-9]
+
+Per catturare un gruppo o una catena di pietre che contiene spazio vuoto, bisogna circondarlo completamente, dentro e fuori; per esempio, il gruppo nero mostrato in questo diagramma, benché non abbia speranza di vita se tocca a Bianco, non è tuttavia completamente circondato. Per circondarlo è necessario giocare sulle tre intersezioni vuote in M 11, N 11 e O 11.
+
+[pl02-10]
+
+Lo stesso gruppo di pietre è mostrato qui completamente circondato. (Si può dire di passaggio che Bianco deve giocare per prima cosa in N 11, nel diagramma qui sopra, altrimenti le pietre nere possono difendersi; lo capiremo meglio fra un momento.)
+
+Nella pratica accade spesso che una pietra o un gruppo di pietre sia considerato morto prima di essere completamente circondato, perché quando si vede che la situazione è senza speranza il giocatore che sta perdendo lo abbandona, e rivolge le sue energie a qualche altra parte del goban. Al giocatore che perde conviene abbandonare un tale gruppo il più presto possibile, perché, se continua ad aggiungere pietre al gruppo, perde non solo il territorio ma anche le pietre aggiunte. Se le circostanze sono tali che il suo avversario deve rispondere alle sue mosse nel territorio senza speranza, la perdita non è così grande, perché nel frattempo l'avversario riempie spazi che altrimenti resterebbero vuoti, e contro un giocatore inferiore c'è la possibilità che l'avversario commetta una svista e permetta alle pietre minacciate di salvarsi. Se però la situazione è così chiaramente senza speranza che l'avversario non risponde mossa per mossa, allora ogni pietra aggiunta a un tale gruppo significa una perdita di due punti.
+
+Alla fine della partita questi gruppi di pietre abbandonati vengono tolti dal goban proprio come se fossero stati completamente circondati e uccisi, e non è necessario che il giocatore in vantaggio circondi e uccida effettivamente un tale gruppo. Basta che sia evidente che lo si può uccidere. Il principio su cui si fonda questa regola è che, se i giocatori giocano a turno, nessuna delle due parti otterrebbe un vantaggio dal processo di circondare effettivamente un tale gruppo, e il suo completamento sarebbe solo una perdita di tempo. Ma supponiamo che alla fine della partita un gruppo nero risulti senza speranza e anche completamente circondato, tranne che in un punto. Sorge la domanda: può Nero pretendere che il suo avversario giochi sullo spazio vuoto per uccidere questo gruppo? Perché, se potesse, è ovvio che così guadagnerebbe un “Me”. La risposta è che non può pretenderlo, e il suo avversario non è obbligato a giocare in quel punto, e le pietre senza speranza o abbandonate vengono tolte senza ulteriori mosse. Potremmo chiamare “morti” questi gruppi. Si possono distinguere dalle pietre che sono “prese”, perché queste ultime vengono tolte subito, mentre le pietre “morte” vengono tolte solo alla fine della partita.
+
+Come corollario della regola per circondare e prendere le pietre, segue che un gruppo di pietre che contiene due intersezioni vuote separate, o “Me”, non può essere preso. Questa non è una regola a parte. Deriva necessariamente dal modo in cui si prendono le pietre. Tuttavia nella pratica è *il principio più importante del gioco*.
+
+[pl03-1]
+
+Per capire la regola, o principio, dei due “Me”, dobbiamo prima guardare la situazione mostrata in questo diagramma. Qui, se una pietra nera viene giocata in F 15, benché sia giocata su un'intersezione interamente circondata da pietre bianche, tuttavia vive, perché nel momento in cui è giocata ha l'effetto di uccidere l'intero gruppo bianco; vale a dire che una pietra può essere giocata su un'intersezione in cui è completamente circondata, se nel momento in cui è giocata ha l'effetto di circondare completamente le pietre dell'avversario già sul goban.
+
+[pl03-2]
+
+Se invece abbiamo una situazione come quella mostrata in questo diagramma, una pietra nera può sì essere giocata su una delle intersezioni vuote, ma quando vi è giocata il gruppo bianco non è completamente circondato, perché rimane ancora uno spazio da riempire, e la pietra nera stessa è morta appena tocca il goban, e quindi sarebbe impossibile circondare questo gruppo di pietre bianche se non giocando due pietre insieme. Le pietre bianche, perciò, non possono mai essere circondate, e formano una posizione inespugnabile.
+
+Questo è il principio dei due “Me”, e quando il gruppo di pietre di un giocatore è messo alle strette, e il suo avversario cerca di circondarlo, se il giocatore riesce a disporre le pietre in modo che restino due “Me” completi e separati, esse sono al sicuro per sempre. Non fa alcuna differenza che i “Me” vuoti siano sui bordi o negli angoli del goban, né quanto siano lontani l'uno dall'altro.
+
+[pl03-6]
+
+Questo diagramma mostra un gruppo di pietre che contiene due “Me” vuoti sul bordo del goban. Questo gruppo è perfettamente al sicuro da ogni attacco.
+
+[pl03-5]
+
+Un principiante potrebbe chiedere perché il gruppo bianco mostrato in questo diagramma non è al sicuro. La difficoltà di quel gruppo è che, quando Nero ha giocato in S 9, non contiene alcun “Me” nel senso in cui la parola è usata in questo contesto, nemmeno un “Kageme” come quello mostrato nel prossimo diagramma, perché un “Me”, per servire allo scopo della difesa, deve essere un'intersezione vuota circondata su quattro lati, proprio come deve essere circondata una pietra catturata, e quindi sui lati del goban può essere formato da tre pietre, e nell'angolo del goban da due pietre, ma è assolutamente necessario, oltre al numero minimo di pietre circostanti, avere delle pietre di aiuto che proteggano le pietre circostanti dall'attacco. Questo ci porta a ciò che i giapponesi chiamano “Kageme”.
+
+[pl03-3]
+
+Nel gioco reale ci sono molti gruppi di pietre che a prima vista sembrano contenere due “Me” vuoti, ma che, analizzati, si rivelano vulnerabili all'attacco. Un “Me” che ha più o meno l'aspetto di essere completo, ma che è tuttavia distruttibile, si chiama “Kageme”. “Kage” significa “scheggiato” o “incompleto”. Questo diagramma ne è un esempio. Un principiante potrebbe pensare che il gruppo bianco sia al sicuro, ma Nero può uccidere le sei pietre bianche superiori giocando in E 3, e poi con la mossa successiva può uccidere le restanti giocando in G 2. Perciò E 3 non è un “Me” perfetto, ma è un “Kageme”. G 2 è un “Me” perfetto, ma uno solo non basta a salvare il gruppo. In questo gruppo, se la pietra in F 4 o in D 2 fosse bianca, ci sarebbero due “Me” perfetti, e il gruppo sarebbe al sicuro. In una partita serrata i principianti trovano spesso difficile distinguere fra un “Me” perfetto e un “Kageme”.
+
+I gruppi di pietre che contengono spazi vuoti si possono perdere o salvare a seconda che in quegli spazi si possano o non si possano formare due “Me” separati, e il gioco più interessante della partita si svolge lungo i lati e specialmente negli angoli del goban, nel tentativo di formare questi “Me” o di impedirne la formazione. Il giocatore che attacca gioca spesso dentro lo spazio vuoto e sacrifica diverse pietre, con lo scopo ultimo di ridurre lo spazio a un solo “Me”; e, d'altra parte, il giocatore che si difende, scegliendo un'intersezione felice, può rendere impossibile l'uccisione delle pietre. L'attacco e la difesa di queste posizioni offrono occasioni di meravigliosa ingegnosità.
+
+[pl03-4]
+
+Un semplice esempio di difesa è mostrato in questo diagramma, dove, se tocca a Bianco, ed egli gioca nell'angolo del goban in T 19, può salvare le sue pietre. Se invece gioca in qualunque altro punto, i due “Me” non si potranno mai formare. Il principiante farebbe bene a studiare da sé questa situazione.
+
+[pl03-5b]
+
+La serie di diagrammi che comincia qui mostra il metodo teorico per ridurre gli spazi vuoti con il sacrificio di pietre. Questa serie è tratta da Korschelt, e la posizione, come si presentò in una partita vera, è mostrata verso la fine di questo capitolo, nel diagramma che raffigura la seconda partita completa. In questo diagramma il gruppo bianco è mostrato circondato dall'esterno, e la pietra nera è stata appena giocata in S 9, rendendo il gruppo senza speranza.
+
+[pl04-1]
+
+Lo stesso gruppo è mostrato qui sul lato opposto del goban, ma Nero ha aggiunto altre tre pietre e potrebbe uccidere il gruppo bianco con la mossa successiva. Perciò Bianco gioca in A 12.
+
+[pl04-2]
+
+Si arriva alla situazione mostrata in questo diagramma, dove lo stesso gruppo appare sul bordo inferiore del goban. Ora, se toccasse a Bianco, potrebbe salvare il suo gruppo giocando in J 2.
+
+[pl04-3]
+
+La situazione che si presenterebbe allora è mostrata qui, sul bordo superiore del goban, dove Bianco ha tre “Me” perfetti, uno più del necessario.
+
+[pl04-4]
+
+Tuttavia non tocca a Bianco, e Nero gioca sull'intersezione ambita, e poi aggiunge altre due pietre, finché si arriva alla situazione mostrata in questo diagramma. Allora Bianco deve giocare di nuovo, in S 8, per salvare le sue pietre dalla cattura immediata.
+
+[pl05-1]
+
+Ne risulta la situazione mostrata in questo diagramma. Nero gioca di nuovo, in J 18, e aggiunge un'altra pietra.
+
+[pl05-2]
+
+Abbiamo la situazione mostrata in questo diagramma, dove è evidente che Bianco deve giocare in C 11 per salvare il suo gruppo dalla cattura immediata, lasciando così solo due spazi vuoti. Non è necessario proseguire oltre l'analisi ma, a rischio di spiegare ciò che è evidente, si potrebbe far notare che Nero giocherebbe su uno di questi spazi vuoti, e se Bianco uccidesse la pietra (cosa che a Bianco non converrebbe fare) Nero giocherebbe di nuovo sullo spazio così liberato, e circonderebbe completamente e ucciderebbe l'intero gruppo bianco.
+
+Un gruppo con cinque “Me” vuoti, come quello mostrato nei diagrammi precedenti, è una situazione ben nota ai giapponesi, tanto che hanno una frase o un detto speciale che vi si applica, cioè “Go moku naka de wa ju san te”, che significa che ci vogliono tredici turni per ridurre un gruppo che ha cinque di questi “Me” al centro.
+
+Come abbiamo visto in precedenza, nel gioco reale questo gruppo bianco sarebbe considerato “morto”, in quanto distinto da “preso”, e questa serie di mosse non verrebbe giocata. Bianco ovviamente non giocherebbe in quello spazio, e non potrebbe pretendere che Nero vi giochi per completare l'effettivo accerchiamento delle pietre, e l'unico scopo di questa serie di diagrammi è mostrare come le pietre bianche possano, in teoria, essere uccise. Uccidere queste pietre sarebbe però necessario se la linea nera che le circonda fosse a sua volta attaccata (“Semeai”), nel qual caso potrebbe esserci una corsa per vedere se le pietre bianche interne possono essere completamente circondate e uccise prima che il gruppo bianco esterno riesca a mettersi in contatto completo con la linea nera.
+
+Le pietre che vengono sacrificate per uccidere un gruppo più grande sono chiamate dai giapponesi “Sute ishi”, da “Suteru”, che significa “gettare o buttare via”, e “Ishi”, “pietra”.
+
+[pl05-3]
+
+Si può notare che se un gruppo contiene quattro intersezioni vuote collegate in linea è al sicuro, perché se l'avversario tenta di ridurlo si possono formare due “Me” separati nello spazio semplicemente giocando una pietra adiacente alla pietra dell'avversario, come mostra questo diagramma, dove, se per esempio Nero gioca in K 11, Bianco risponde in L 11 e si assicura i due “Me”.
+
+[pl05-4]
+
+[pl05-5]
+
+Anche se queste quattro intersezioni vuote collegate non sono in linea retta, sono comunque sufficienti allo scopo, purché il quarto “Me” sia collegato all'estremità dei tre, e i giapponesi lo esprimono con il detto “Magari shimoku wa me”, cioè quattro “Me” che girano un angolo. Non fa nemmeno alcuna differenza che i quattro “Me” collegati siano al centro del goban o lungo il bordo. Questi due diagrammi sono esempi di “Magari shimoku wa me”, ed entrambi i gruppi sono al sicuro.
+
+[pl04-2b]
+
+È però interessante confrontare queste situazioni con quella mostrata in questo diagramma, che abbiamo già incontrato, dove la quarta intersezione non è collegata all'estremità della linea, e dove Nero può uccidere il gruppo se tocca a lui, come abbiamo già visto.
+
+[pl02-9b]
+
+Se però un gruppo simile contiene solo tre intersezioni vuote collegate, e tocca all'avversario, può essere ucciso, perché l'avversario, giocando sull'intersezione di mezzo, può impedire la formazione di due “Me” separati. Abbiamo già visto un gruppo di questo tipo, mostrato qui di nuovo, che può essere ucciso giocando in N 11. Ovviamente, se in questo caso tocca a Nero, il gruppo si può salvare giocando in N 11; e ovviamente, anche, se Bianco, essendo un semplice novizio, gioca altrove che in N 11, Nero salva le pietre giocando lì e uccidendo la pietra bianca.
+
+[pl05-6]
+
+Questo diagramma mostra un altro gruppo che contiene solo tre intersezioni vuote. Queste pietre possono essere uccise, se tocca a Nero, giocando in A 1. Se invece tocca a Bianco, può salvarle giocando nello stesso punto.
+
+Naturalmente, se un gruppo di pietre contiene un gran numero di intersezioni vuote, è perfettamente al sicuro, a meno che lo spazio vuoto non sia così grande che l'avversario possa avere la possibilità di formarvi un intero nuovo gruppo di pietre vivo.
+
+[pl06-1]
+
+Veniamo ora all'unica eccezione alla regola secondo cui i giocatori possono porre le loro pietre a volontà su qualunque intersezione vuota del goban. Questa regola si chiama regola del “Ko”, ed è mostrata in questo diagramma. Supponendo che tocchi a Bianco, egli può giocare in D 17 e prendere la pietra nera in C 17, che è già circondata su tre lati.
+
+[pl06-2]
+
+Si avrebbe allora la posizione mostrata in questo diagramma. Ora tocca a Nero, e se gioca in C 13 la pietra bianca che è stata appena messa sarà circondata allo stesso modo, e potrebbe essere subito tolta dal goban. A Nero, però, non è permesso farlo immediatamente: deve prima giocare da qualche altra parte, e questo dà a Bianco la scelta fra riempire questo spazio (C 13) e difendere la sua pietra, oppure seguire l'avversario in qualche altra parte del goban.
+
+*Nota di questa edizione: il libro ha “It is now White's turn to play” (“Ora tocca a Bianco”), un errore di stampa, dato che è Nero che giocherebbe in C 13.*
+
+La ragione di questa regola sul “Ko” è molto chiara. Se ai giocatori fosse permesso di prendere e riprendere le pietre come mostrato nel diagramma, la serie di mosse sarebbe infinita, e la partita non potrebbe mai finire. È qualcosa di simile allo scacco perpetuo negli scacchi, ma i giapponesi, invece di dichiarare la partita patta, costringono il secondo giocatore a muovere altrove, permettendo così alla partita di continuare. In una partita vera, quando la regola del “Ko” impedisce a un giocatore di riprendere una pietra, egli cerca sempre di giocare in qualche altra parte del goban dove minaccia un gruppo di pietre più grande di quello coinvolto nella situazione in cui si presenta il “Ko”, e così spesso può costringere l'avversario a seguirlo in quest'altra parte del campo, e poi tornare a riprendere in “Ko”. Il suo avversario allora giocherà in qualche parte del campo, se possibile, dove si può minacciare un altro gruppo, e così via. A volte, in una partita combattuta accanitamente, la battaglia infuria intorno a un luogo in cui si presenta il “Ko”, e lo spazio viene preso e ripreso parecchie volte.
+
+Korschelt afferma che l'ideogramma di “Ko” significa “talento” o “abilità”, nel che molto probabilmente si sbaglia, poiché si traduce più precisamente con la nostra parola “minaccia”; ma, comunque stiano le cose, è certamente vero che la regola del “Ko” offre l'occasione di mostrare grande abilità, e poiché i giocatori migliori sfruttano questa regola con molta maggiore ingegnosità, è una buona idea per il giocatore più debole evitare per quanto possibile le situazioni in cui essa si applica.
+
+[pl06-3]
+
+[pl06-4]
+
+[pl06-5]
+
+C'è una situazione che a volte si presenta e che si potrebbe scambiare per “Ko”. È quella in cui un giocatore prende più di una pietra e la pietra che attacca è minacciata su tre lati, oppure in cui viene presa una sola pietra, ma l'avversario rispondendo può prendere non solo l'ultima pietra giocata, ma anche altre. In questi casi l'avversario può riprendere immediatamente, perché si vede subito che non si avrebbe uno scambio infinito di mosse (che è ciò che rende necessaria la regola del “Ko”). Una situazione di questo tipo è mostrata in questi tre diagrammi, dove Bianco, giocando in C 8 (il primo diagramma), prende le tre pietre nere, producendo la situazione mostrata nel secondo diagramma, e a Nero è permesso di riprendere immediatamente la pietra bianca, producendo lo stato di cose mostrato nel terzo. I giapponesi chiamano una situazione simile “Ute kaeshi”, che significa “restituire un colpo”. Non costituisce un'eccezione alle regole ordinarie del gioco, e va segnalata solo perché un principiante potrebbe pensare che vi si applichi la regola del “Ko”.
+
+Affronteremo ora la situazione chiamata “Seki”. “Seki” significa “barriera” o “vicolo cieco”: è una parola diversa dal “Seki” dell'espressione “Jo seki”. Anche il “Seki” è in qualche modo analogo allo scacco perpetuo. Si presenta quando uno spazio vuoto è circondato in parte da pietre bianche e in parte da pietre nere, in modo tale che, se uno dei due giocatori vi mette una pietra, il suo avversario può subito catturare l'intero gruppo. In queste circostanze, naturalmente, nessuno dei due giocatori desidera mettere una pietra in quella parte del goban, e le regole del gioco non lo obbligano a farlo. Quella parte del goban è considerata territorio neutro, e alla fine della partita i “Me” vuoti non vengono contati a favore di nessuno dei due giocatori.
+
+[pl06-6]
+
+Questo diagramma dà un esempio di “Seki”: si vede che se Nero gioca in S 16 o in T 16 Bianco può uccidere le pietre nere nell'angolo giocando sull'altro punto, e se Bianco gioca su uno dei due punti Nero può uccidere le pietre bianche riempiendo il punto rimasto vuoto.
+
+[pl06-7]
+
+Qui è mostrato lo stesso gruppo, nell'angolo inferiore, ma la pietra nera nell'angolo è stata tolta. La posizione ora non è più “Seki”, ma è chiamata dai giapponesi “Me ari me nashi”, cioè letteralmente “avere ‘Me’, non avere ‘Me’”. Qui le pietre bianche sono morte, perché se Nero gioca, per esempio, in T 4 Bianco non può uccidere le pietre nere giocando in S 4, per la ragione che rimane ancora il “Me” vuoto in T 1. Il principiante potrebbe confondere “Seki” con “Me ari me nashi”, e mentre un buon giocatore non ha difficoltà a riconoscere la differenza quando la situazione si presenta, a volte ci vuole una notevole previdenza per giocare in modo da produrre una situazione o l'altra.
+
+[pl06-8]
+
+Questo diagramma mostra un altro gruppo che si potrebbe scambiare per “Seki”, ma qui, se Bianco gioca in J 19, le pietre nere possono essere uccise, e il seguito è in qualche modo simile a quello che abbiamo visto nell'esempio di “Go moku naka de wa ju san te”.
+
+[pl07-1]
+
+Questo diagramma mostra un grande gruppo di pietre da cui risulterà inevitabilmente un “Seki”. Lo studioso farebbe bene a studiarlo da sé. Il “Seki” non si presenta quasi mai nelle partite fra buoni giocatori, e si presenta raramente in qualunque partita.
+
+È una regola del gioco avvertire quando una pietra o un gruppo di pietre sta per essere completamente circondato. A questo scopo i giapponesi usano la parola “Atari” (da “ataru”, toccare leggermente), che corrisponde molto da vicino all'espressione “gardez” negli scacchi. Se questo avviso fosse omesso, il giocatore le cui pietre stanno per essere prese dovrebbe avere il diritto di rifare la sua ultima mossa e di salvare, se può, la posizione in pericolo. Questa regola non è osservata così rigorosamente come un tempo; appartiene più che altro all'etichetta del vecchio Giappone.
+
+La partita finisce quando i confini dei gruppi avversari sono in contatto. Questo non significa che il goban sia interamente coperto, per l'ovvia ragione che lo spazio all'interno dei gruppi o delle catene di pietre viene lasciato vuoto di proposito, perché è l'unica parte del goban che conta; ma finché resta qualche spazio vuoto *fra* i gruppi avversari, bisogna sistemarlo in qualche modo, e quando è sistemato si troverà che i gruppi bianchi e neri sono in contatto completo.
+
+Proprio alla fine della partita si troveranno intersezioni vuote isolate, o “Me”, sulle linee di confine, e non fa alcuna differenza quale giocatore le riempia. I giapponesi le chiamano “Dame”, che significa “inutile”. (La parola “Dame” può confondere quando la si sente per la prima volta, perché il principiante salta alla conclusione che sia qualche nuovo tipo di “Me”. Questo nasce solo da una coincidenza. Tutto ciò che è inutile o senza profitto si chiama “Dame” in giapponese, ma etimologicamente la parola significa in realtà “occhio di cavallo”, perché i giapponesi, che non ammirano lo sguardo vacuo di quel nobile animale, hanno usato questa parola come sinonimo di tutto ciò che è inutile. Perciò la sillaba “Me” significa davvero occhio, ed è la stessa parola usata per designare le intersezioni, ma il suo ripresentarsi in questo contesto è un puro caso.)
+
+All'inizio è difficile per il principiante capire perché riempire questi “Dame” non dia vantaggio a nessuno dei due giocatori, e i principianti riempiono spesso questi spazi anche prima della fine della partita, con la sensazione di guadagnare terreno lentamente ma sicuramente; e i giapponesi hanno un detto, “Heta go ni dame nashi”, che significa che nel Go dei principianti non ci sono “Dame”, poiché i principianti non ne riconoscono l'inutilità. D'altra parte, a volte una mossa necessaria può sembrare un “Dame”. Le mosse che più facilmente vengono confuse così sono le mosse finali di collegamento, o “Tsugu”, dove un collegamento potenziale è stato fatto all'inizio della partita, ma deve essere riempito per completare la catena. Nella Partita illustrativa numero I i “Dame” sono dati tutti, ma ci vuole un po' di pratica prima di poterli riconoscere sempre.
+
+Quando i “Dame” sono stati riempiti, e le pietre morte sono state tolte dal goban, non c'è ragione per cui i giocatori non debbano procedere subito a contare chi di loro ha la maggior quantità di spazio vuoto, meno, naturalmente, il numero di pietre che ha perso, e a stabilire così chi è il vincitore. In pratica, però, i giapponesi non lo fanno immediatamente ma, al solo scopo di facilitare il conteggio, il giocatore che ha i pezzi bianchi riempie il territorio del suo avversario con le pietre nere che ha catturato, fin dove bastano, e il giocatore che ha le pietre nere riempie il territorio del suo avversario con le pietre bianche che ha catturato; dopodiché l'intero goban viene ricostruito, in modo che gli spazi vuoti formino file di cinque e di dieci e siano così più facili da contare. Questo in realtà non ha nulla a che fare con il gioco, ed è soltanto un espediente per rendere più facile il conteggio degli spazi, ma a un novizio sembra un processo misterioso, e aggiunge non poco al mistero generale che sembra circondare la fine della partita quando un occidentale la vede giocare per la prima volta. Questo processo di sistemazione si chiama “Me wo tsukuru”. Si può aggiungere che se una parte del goban contiene la situazione chiamata “Seki”, quella parte viene lasciata stare, e non viene ricostruita come il resto del goban.
+
+[pl08-1]
+
+Questo diagramma mostra una partita completa in cui i “Dame” sono stati tutti riempiti, ma le pietre morte non sono ancora state tolte dal goban. Vediamo prima quali pietre sono morte. È facile vedere che la pietra bianca in N 11 è senza speranza, poiché è tagliata fuori in ogni direzione. Lo stesso vale per la pietra bianca in B 18. Non è così facile vedere che le pietre nere in L e M 18, N, O, P, Q e R 17, N 16, e M e N 15 sono morte, ma contro un buon giocatore non avrebbero alcuna speranza di formare i due “Me” necessari, e perciò si ammette che sono morte; ma un buon giocatore riuscirebbe probabilmente a difenderle contro un novizio. È ancora più difficile vedere perché sia stato abbandonato il gruppo bianco irregolare di diciotto pietre sulla parte sinistra del goban, ma anche lì Bianco non ha alcuna possibilità di fare i due “Me” necessari. A rischio di ripetermi, faccio notare di nuovo che questi gruppi di pietre morte possono essere tolti dal goban senza ulteriori mosse.
+
+[pl09-1]
+
+Questo diagramma mostra la stessa partita dopo che le pietre morte sono state tolte e usate per riempire i rispettivi territori, e dopo che il goban è stato ricostruito secondo il metodo giapponese, e si vedrà che in questo caso Nero ha vinto di una pietra. A questo risultato si può arrivare altrettanto bene contando gli spazi nel diagramma precedente, ma sono più facili da contare in questo, dopo che è stato fatto il “Me wo tsukuru”.
+
+[pl10-1]
+
+Questo diagramma mostra un'altra partita completa. È tratto da Korschelt, ed è interessante perché contiene un errore istruttivo. Si suppone che la partita sia completa, e si dice che la pietra nera in C 18 sia morta. Questo non è vero, perché Nero, giocando in C 17, potrebbe non solo salvare la sua pietra, ma uccidere le quattro pietre bianche sul lato sinistro. Perciò, prima che questa partita sia completa, Bianco deve giocare in C 17 per difendersi. Questo si chiama “Tsugu”. Sulla parte sinistra del goban è mostrato un gruppo bianco che è morto, e del quale abbiamo già studiato in dettaglio il metodo di riduzione. Sulla parte destra del goban ci sono alcune pietre nere sparse che sono morte, perché non hanno alcuna possibilità di formare un gruppo con i due “Me” necessari. Ci si può chiedere se sia necessario che Bianco giochi in C 1 o in E 1 per completare il collegamento del gruppo nell'angolo, ma non è obbligato a farlo, a meno che Nero non scelga di giocare in B 1 o in F 1, cosa che naturalmente Nero non farebbe.
+
+[pl11-1]
+
+In questo diagramma anche questa partita è mostrata ricostruita per il conteggio, e si vedrà che Bianco ha vinto di due pietre. In realtà c'è un errore di una pietra, poiché Bianco avrebbe dovuto giocare in C 17, come abbiamo già fatto notare.
+
+*Nota di questa edizione: in questo diagramma il libro ha una pietra nera in G 11, dove nella partita completa ce n'è una bianca. Il conteggio non cambia.*
+
+A volte, alla fine della partita, giocatori di abilità modesta possono essere in disaccordo sul fatto che resti ancora qualcosa da fare, e quando uno pensa che nessuna delle due parti possa più ottenere alcun vantaggio dice: “Mo arimasen, aru naraba o yuki nasai”, cioè “Penso che non ci sia più nulla da fare; se pensi di poter guadagnare qualcosa, puoi giocare”, e a volte permetterà al suo avversario di giocare due o tre volte di seguito, riservandosi il diritto di intervenire se pensa che ci sia la possibilità che l'avversario faccia rivivere un gruppo apparentemente morto.
+
+Nessuna parte delle regole del gioco è stata per me più difficile da capire dei metodi usati alla fine, e specialmente della regola che riguarda la rimozione delle pietre morte senza circondarle effettivamente, ma confido che negli esempi precedenti io abbia reso questa regola sufficientemente chiara. Inoltre non è sempre facile dire se delle pietre siano morte o vive. C'è una piccola poesia, o “Hokku”, in giapponese, che dice così:
+
+“Iki shini wo / Shiranu nonki no / Go uchi kana”,
+
+che si potrebbe tradurre: “Oh! che razza di giocatore di Go è colui che non sa se le sue pietre sono vive o morte!” Ma mentre l'autore giapponese di questo “Hokku” può averla considerata una cosa semplice, è improbabile che lo studioso occidentale del gioco condivida la sua opinione. Ne sono un esempio le possibilità della pietra nera ritenuta morta in C 18 nella seconda delle partite complete, e penso che sarebbe più giusto affermare che l'abilità di un buon giocatore di Go si mostra nel modo più chiaro nella sua capacità di riconoscere immediatamente se un gruppo è morto o si può salvare; lo studio del nostro capitolo sui problemi darà altri esempi della difficoltà e della finezza di tali decisioni.
+
+[pl12-1]
+
+Veniamo ora alla questione degli handicap. Il giocatore più forte dà un handicap permettendo al giocatore più debole di porre un certo numero di pietre sul goban prima che la partita cominci, e abbiamo visto nel capitolo sulla descrizione del tavoliere che queste pietre si pongono sulle nove intersezioni segnate da un punto. Se si dà una pietra, di solito la si pone nell'angolo superiore destro. Se si dà una seconda pietra, la si pone nell'angolo inferiore sinistro. Se si dà una terza pietra, la si pone nell'angolo inferiore destro. La quarta si pone nell'angolo superiore sinistro. La quinta si pone al centro, o “Ten gen”. Quando se ne danno sei, quella centrale viene tolta, e la quinta e la sesta si pongono sui bordi sinistro e destro del goban, sulla linea 10. Se se ne danno sette, queste pietre rimangono, e la settima si pone al centro. Se se ne danno otto, la pietra centrale viene tolta di nuovo, e la settima e l'ottava pietra si pongono sui “Seimoku” della linea K. Se si dà la nona, la si pone di nuovo al centro del goban.
+
+*Nota di questa edizione: nel diagramma i numeri mostrano l'ordine delle pietre; la quinta, e poi la settima, sono poste dapprima al centro, dove si trova il 9. I triangoli vicino agli angoli sono i “Furin”, nell'ordine R 17, C 3, R 3, C 17, e quelli intorno al centro sono i “Naka yotsu”. Il libro ha il terzo “Furin” in Q 3, un errore di stampa.*
+
+Fra giocatori di discreta abilità non si danno mai più di nove pietre, ma quando la disparità fra i giocatori è troppo grande si danno a volte altre quattro pietre. Si pongono appena all'esterno dei “Seimoku” d'angolo, come mostra il diagramma, e queste pietre in più si chiamano handicap “Furin”. “Furin” significa “campanella”, perché queste pietre ricordano ai giapponesi le campanelle che pendono dalle gronde agli angoli di un tempio giapponese. Quando la disparità fra i giocatori è davvero grandissima, a volte si danno ancora quattro pietre, e quando si danno si pongono sulla diagonale, a metà strada fra i “Seimoku” d'angolo e il centro. Queste quattro pietre si chiamano “Naka yotsu”, cioè “le quattro pietre di mezzo”, ma un simile handicap si potrebbe dare solo al più inesperto dei novizi.
+
+Abbiamo ora completato una rassegna di tutte le regole vere e proprie del gioco, e può essere bene riassumerle, perché si possa vedere chiaramente la loro reale semplicità; in breve, sono le seguenti:
+
+1. Lo scopo del gioco è ottenere territorio vuoto.
+
+2. Le pietre si pongono sulle intersezioni, e su qualunque intersezione vuota il giocatore scelga (tranne nel caso del “Ko”). Dopo essere state giocate non si spostano più.
+
+3. (*a*) Una o più pietre che sono circondate in modo compatto dalle pietre dell'altra parte si dicono prese e vengono subito tolte dal goban.
+
+(*b*) Le pietre che, pur non essendo effettivamente circondate, possono inevitabilmente esserlo, sono morte, e possono essere tolte dal goban alla fine della partita senza ulteriori mosse.
+
+(*c*) Le pietre prese o morte si usano per riempire il territorio dell'avversario.
+
+4. La partita è finita quando i gruppi di pietre avversari sono in contatto assoluto (il caso del “Seki” è l'unica eccezione).
+
+Non è possibile immaginare un gioco con regole più semplici, o i cui elementi siano più facili da acquisire.
+
+Rivolgeremo ora la nostra attenzione ad alcune considerazioni sui migliori metodi di gioco, e su certe mosse e formazioni che si presentano in ogni partita, e anche ai nomi che in giapponese si usano per designare queste cose.

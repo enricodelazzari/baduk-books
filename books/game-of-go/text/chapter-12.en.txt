@@ -1,0 +1,425 @@
+# “Joseki” Without Handicap
+
+We now come to the “Joseki” where no handicaps are given. In such cases, of course, Black has the first move. The first stone is generally played on an intersection adjacent to the point on which the handicap stone is placed when given. There are, therefore, eight intersections on which the first stone might be played. In the lower left-hand corner, for instance, these would be C 3, C 4, C 5, D 3, D 5, E 3, E 4, E 5. By common consent C 3 has been rejected as disadvantageous for the first player, because the territory obtained thereby is too small. E 5 has been rejected because it allows the adversary to play behind it and take the corner. D 4, or the handicap point, is also not used. The other six points may be divided into duplicate sets of three each, and, therefore, there are only three well-recognized methods of playing the first stone. These are: in the lower left-hand corner, C 4 or D 3, the most usual and conservative, which is called “Komoku,” or the “little ‘Me’”; E 4 or D 5 which is bolder, called “Takamoku,” or the “high ‘Me’”; and E 3 or C 5 which is not so much used as either of the others, called “Moku hadzushi,” or the “detached ‘Me.’” We shall give about an equal number of examples of each of these methods of opening the game, commencing, as is customary in the Japanese works, with “Takamoku.”
+
+## I. No Handicap
+
+[pl22-d]
+
+**1.** Black D 5. “Takamoku.” This is the most aggressive of the three methods of opening.
+
+**2.** White D 3. This is White’s best answer. E 3 is also good. C 3 is bad.
+
+**3.** Black C 3. Black plays to get territory on the left; he attacks from inside.
+
+**4.** White C 2. Best; if he attempts to cut off at C 4 he gets a bad game.
+
+**5.** Black C 4. Black extends.
+
+**6.** White E 2. Necessary to secure the connection at D 2.
+
+**7.** Black C 9. Black takes territory on left side.
+
+**8.** White G 4. White takes space to the right.
+
+Even game.
+
+## II. No Handicap
+
+[n2-1]
+
+**1.** Black Q 15. “Takamoku.”
+
+**3.** Black P 17. Black attacks from the outside.
+
+**6.** White O 17. White plays to get territory on one side or the other; he will sacrifice one of his stones on line 17.
+
+**7.** Black O 18. This stone is intended as a sacrifice to aid Black in getting the corner. It is better than Q 18.
+
+**8.** White N 18. White plays to secure the left-hand side.
+
+[n2-2]
+
+**9.** Black Q 18. Black now secures the corner.
+
+**10.** White O 19. Takes.
+
+**12.** White O 16. An important stone; it is played to secure White territory on the left, also to aid in an attack on the right-hand side.
+
+**13.** Black P 14. This is also important as it extends Black’s territory; he cannot neglect it.
+
+**14.** White K 16. White returns to his original plan and secures territory to the left.
+
+Even game.
+
+Suppose Black neglects P 14 on his thirteenth move, we would then have the following continuation:
+
+[n2-v1]
+
+**13.** Black “Tenuki.”
+
+[n2-v2]
+
+White has the better of it.
+
+## III. No Handicap
+
+[pl22-a1]
+
+**1.** Black P 16. “Takamoku.”
+
+**3.** Black Q 14. The purpose of this move is to confine White to the corner.
+
+**4.** White P 17. White tries to get out on the left.
+
+**5.** Black O 17. Black prevents this.
+
+[pl22-a2]
+
+**8.** White R 14. White tries the other side.
+
+**9.** Black R 13. Black stops him.
+
+**11.** Black Q 16. If Black wishes “Tenuki,” this is good, otherwise S 13 would be better.
+
+**13.** Black E 17. “Tenuki,” but, nevertheless, played with reference to the stones on line O.
+
+Even game. White has the corner, but Black has better possibilities.
+
+## IV. No Handicap
+
+[n4-1]
+
+**1.** Black E 16. “Takamoku.”
+
+**5.** Black D 16. Black threatens to break into the corner.
+
+**7.** Black C 17. Black repeats his threat; in reality it is a sacrificed stone.
+
+[n4-2]
+
+**9.** Black C 18. This stone may be lost, but it aids Black in attacking from the outside.
+
+**10.** White B 18. White must play here to save his stones.
+
+**16.** White C 19. Takes two.
+
+This is an old “Joseki” which used to be popular; it fell into disuse and was revived by Murase Shuho. It is good enough for White if he has an outlying stone or two in the neighborhood, otherwise it is bad play for White.
+
+## V. No Handicap
+
+The following stones are supposed to be on the board: Black, Q 13, R 13, R 15; White, Q 14, P 16, Q 17.
+
+[n5-1]
+
+**1.** Black Q 5. Black plays “Takamoku,” thinking to connect with stones on line 13.
+
+**2.** White R 3. White plans to prevent Black’s connection and reduce the Black territory.
+
+**3.** Black P 3. This is an error; if Black wishes to frustrate White’s plan, R 4 is the correct play.
+
+[n5-2]
+
+**12.** White S 8. White has now made a formidable attack on the Black territory.
+
+**14.** White P 5. If Black gets this point, his line would be too strong.
+
+**16.** White Q 2. Important; not merely to attack Black on line P, but it prevents Black from coming to R 2, which would mean 10 “Me”; it also prepares for O 2.
+
+White has the better of it.
+
+Variation commencing at White’s sixteenth move:
+
+[n5-v]
+
+**16.** White O 5. Not so good as No. 16, Q 2.
+
+**20.** White S 4. White secures the necessary two “Me.”
+
+Black now has secured territory at the bottom of the board and confined White to the corner with the better game.
+
+## VI. No Handicap
+
+[pl22-b]
+
+**9.** Black “Tenuki” at Q 15.
+
+White has the corner; Black can afford “Tenuki” at move nine because if White cuts at Q 6 Black can still get a good game. In fact Q 15 indirectly defends the connection at Q 6.
+
+## VII. No Handicap
+
+[pl22-c1]
+
+**3.** Black G 16. Old “Joseki,” originated by Konno Genko in the Middle Ages.
+
+[pl22-c2]
+
+**19.** Black A 16. This gives Black two “Me.”
+
+[pl22-c3]
+
+**28.** White F 18. Important move for defense.
+
+Black has the better of it.
+
+## VIII. No Handicap
+
+[pl23-a]
+
+**1.** Black P 17. “Moku hadzushi”; not so much used as the other two openings. It is more conservative than “Takamoku.”
+
+**2.** White Q 15. This is called “Takamoku kakari”; it is one of the two general methods of replying to “Moku hadzushi.”
+
+**3.** Black R 16. Black plays to secure the corner.
+
+**5.** Black S 16. The corner is now safe.
+
+**6.** White R 11. S 15 would be good also.
+
+Even game.
+
+## IX. No Handicap
+
+[n9-1]
+
+**1.** Black R 15. “Moku hadzushi.”
+
+**3.** Black P 15. Black plays to confine White.
+
+**5.** Black P 14. Necessary to prevent White breaking in.
+
+**6.** White Q 16. White plays to get the corner.
+
+**8.** White N 16. Very important; if neglected, Black gets the corner, and also destroys White’s adjacent territory.
+
+[n9-2]
+
+The corner is evenly divided, and neither side has an advantage.
+
+## X. No Handicap
+
+[n10-1]
+
+**2.** White Q 15. “Takamoku kakari.”
+
+**4.** White P 16. This is an invention of Murase Shuho.
+
+**5.** Black O 16. Black cannot play at Q 16 without getting a very bad position.
+
+[n10-2]
+
+**16.** White N 18. This and the two preceding stones are sacrificed; Black naturally expects White to cut at O 15. The text move is a brilliant invention of Murase Shuho.
+
+**17.** Black M 17. Black cannot neglect this move.
+
+**20.** White P 14. Takes.
+
+**21.** Black K 17. Defensive; Black loses the “Sente.”
+
+White has much the better game.
+
+## XI. No Handicap
+
+[pl23-b1]
+
+**1.** Black P 3. “Moku hadzushi.”
+
+**2.** White Q 5. “Takamoku kakari.”
+
+**5.** Black Q 4. This is not a good move for Black and will result in his getting a confined position.
+
+[pl23-b2]
+
+**15.** Black S 8. Black cannot play at R 8, as White would cut at R 7.
+
+White has the better position.
+
+## XII. No Handicap
+
+[pl23-c1]
+
+**2.** White D 17. “Komoku kakari.” This is the alternative method of defense to this opening.
+
+**3.** Black F 17. Black attacks from both sides.
+
+**4.** White E 17. This is the crucial move. White plays thus first to get a strong position on line 17, also to prepare for getting out at D 15. Two connected stones always form a strong base.
+
+[pl23-c2]
+
+**9.** Black B 16. Black now invades the corner; he wishes to occupy C 17, an important point.
+
+[pl23-c3]
+
+**19.** Black D 13. Guarding the connection at C 14.
+
+Black has the better position. This is an old “Joseki.” It is not much liked at the present time.
+
+## XIII. No Handicap
+
+[n13]
+
+**3.** Black F 16. This is a variation; the intention is to confine White to the margin.
+
+**5.** Black E 15. This is to prevent White from coming to D 15.
+
+**8.** White H 18. This is a correct move. H 17 would be inferior.
+
+Even game.
+
+## XIV. No Handicap
+
+[pl23-d]
+
+**5.** Black C 3. This is unusual; E 5 is the customary move.
+
+Even game; the corner is divided.
+
+## XV. No Handicap
+
+[pl24-a]
+
+**1.** Black R 16. This move, called “Komoku,” is the most frequently used opening when there are no handicaps; it is also the safest for the weaker player.
+
+**2.** White P 17. White’s best reply.
+
+**3.** Black N 17. This move is called “Ikken basami”; this is the most usual way of continuing: it gives Black an attack at once.
+
+**4.** White R 17. White plays to get the corner.
+
+**7.** Black R 15. Black must extend; R 18 would be bad.
+
+**8.** White R 18. White must do the same; he cannot play at S 18.
+
+**10.** White S 18. White cannot neglect this move after Black plays at Q 13; if Black had played at R 12, White could have played elsewhere.
+
+Black has the better position.
+
+## XVI. No Handicap
+
+[n16-1]
+
+**1.** Black Q 17. “Komoku.”
+
+**3.** Black R 13. “Ikken basami.”
+
+**4.** White Q 13. This time White does not try for the corner, but attacks the black stone at R 13.
+
+**7.** Black N 17. Black abandons the stone at R 13 in order to get greater territory; if he defends it at R 11, White plays at N 17 with a better game.
+
+[n16-2]
+
+**11.** Black Q 11. S 11 would be bad.
+
+Black has the better position.
+
+## XVII. No Handicap
+
+[n17-1]
+
+**1.** Black D 3. “Komoku.”
+
+**4.** White H 3. White in turn attacks the black stone at D 3; G 3 would be too near.
+
+**5.** Black D 5. Black connects his stones and shuts White in.
+
+[n17-2]
+
+**14.** White L 3. White can afford to play for a greater space, as his stones in the corner will live even if he loses the stone at D 2.
+
+**19.** Black D 1. Takes.
+
+Even game.
+
+## XVIII. No Handicap
+
+[pl24-b1]
+
+**1.** Black R 4. “Komoku.”
+
+**3.** Black M 3. “Nikken basami.” This is the second variation in this opening.
+
+**4.** White Q 5. White plays to get out toward the center.
+
+[pl24-b2]
+
+**10.** White S 7. “Sute ishi.”
+
+**13.** Black R 8. It would be bad play to take immediately.
+
+**15.** Black T 7. Takes.
+
+**18.** White S 3. This move is made to secure “Me” in the corner.
+
+The game is about even.
+
+## XIX. No Handicap
+
+[n19-1]
+
+**1.** Black C 4. “Komoku.”
+
+**3.** Black H 3. “Nikken basami.”
+
+**4.** White D 5. White attacks the stone at C 4.
+
+**7.** Black E 5. This is a bad move if White replies correctly, otherwise Black gets the better of it.
+
+[n19-2]
+
+**10.** White D 2. This is an important move; it attacks the black stones on line 4 and also prepares for White to extend at G 4. C 2 would be bad, as Black would play at F 4.
+
+**11.** Black B 6. Black defends his threatened position.
+
+**14.** White D 8. White must extend.
+
+Black’s third stone at H 3 is now called “Uke ishi,” or a “floating stone.” White has the better position.
+
+## XX. No Handicap
+
+[pl24-c]
+
+**1.** Black D 17. “Komoku.”
+
+**3.** Black C 12. “Nikken basami.”
+
+**4.** White D 12. White attacks the stone at C 12 in this variation.
+
+**8.** White G 17. White attacks the other black stone.
+
+**11.** Black C 16. The old book move was E 15, but this gave “Tenuki” to White.
+
+Even game.
+
+## XXI. No Handicap
+
+[n21-1]
+
+**1.** Black C 4. “Komoku.”
+
+**3.** Black J 3. “Sangen basami.” This move attacks the white stone but not so directly as the preceding variation. It is the invention of Honinbo Dosaku.
+
+**4.** White R 4. White takes advantage of his opportunity and plays in another corner.
+
+[n21-2]
+
+**9.** Black M 3. It will be seen in this variation that the stones are played farther apart than in the preceding “Joseki.”
+
+**13.** Black D 8. This is an important move for Black.
+
+**16.** White L 4. “Nozoku.” It threatens Black’s connection on lines M and 3.
+
+**17.** Black L 3. If Black defends at M 4, White replies at K 2.
+
+This “Joseki” really deals with two corners.
+
+## XXII. No Handicap
+
+[pl24-d]
+
+**1.** Black D 3. “Komoku.”
+
+**3.** Black C 9. “Sangen basami.”
+
+**9.** Black E 4. Preparatory to 11 at C 15; generally No. 9 is played at H 3.
+
+**10.** White D 6. A good move. E 5 would be bad, because Black would reply at D 6 with a better game.

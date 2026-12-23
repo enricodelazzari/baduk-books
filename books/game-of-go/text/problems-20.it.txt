@@ -1,0 +1,123 @@
+# Esercizi: “Oi otoshi”
+
+## Problema 1
+
+[pl45-a]
+
+Tocca a Bianco.
+
+[right]
+
+[pl45-a-1]
+
+## Problema 2
+
+[pl45-b]
+
+Tocca a Nero.
+
+[right]
+
+[pl45-b-1]
+
+## Problema 3
+
+[pl45-c]
+
+Tocca a Nero.
+
+[right]
+
+[pl45-c-1]
+
+## Problema 4
+
+[pl45-d]
+
+Tocca a Bianco.
+
+[right]
+
+[pl45-d-1]
+
+## Problema 5
+
+[pr19-5]
+
+Tocca a Bianco.
+
+[right]
+
+[pr19-5-1]
+
+## Problema 6
+
+[pr19-6]
+
+Tocca a Nero.
+
+[right]
+
+[pr19-6-1]
+
+## Problema 7
+
+[pr19-7]
+
+Tocca a Nero.
+
+[right]
+
+[pr19-7-1]
+
+*Nota di questa edizione: il libro finisce qui, ma la posizione è ancora un “Ko”: Bianco può prendere la pietra in T 2 giocando in T 1, e Nero deve allora fare una minaccia altrove prima di poter riprendere. Se Bianco vince il “Ko”, il gruppo nero è perso.*
+
+## Problema 8
+
+[pr19-8]
+
+Tocca a Bianco.
+
+[right]
+
+[pr19-8-1]
+
+## Problema 9
+
+[pr19-9]
+
+Tocca a Bianco.
+
+[right]
+
+[pr19-9-1]
+
+## Problema 10
+
+[pr19-10]
+
+Tocca a Nero.
+
+[right]
+
+[pr19-10-1]
+
+## Problema 11
+
+[pr19-11]
+
+Tocca a Bianco.
+
+[right]
+
+[pr19-11-1]
+
+## Problema 12
+
+[pr19-12]
+
+Tocca a Nero.
+
+[right]
+
+[pr19-12-1]

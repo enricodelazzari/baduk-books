@@ -1,0 +1,193 @@
+# The End Game
+
+A work on the game of Go would not be complete without a chapter especially devoted to the subject of the end game.
+
+On the average a game of Go consists of about two hundred and fifty moves, and we might say that about twenty of these moves belong to the opening, about one hundred and fifty to the main part of the game, and the remaining eighty to the end game. The moves which may be regarded as belonging to the end game are those which connect the various groups of stones with the margin, and which fill up the space between the opposing groups of stones. Of course, there is no sharp distinction between the main game and the end game. Long before the main game is finished moves occur which bear the characteristics of end game play, and as the game progresses moves of this kind become more and more frequent, until at last all of the moves are strictly part of the end game.
+
+Toward the end of the game it becomes possible to calculate the value of a move with greater accuracy than in the middle of the game, and in many cases the number of points which may be gained by a certain move may be ascertained with absolute accuracy. Therefore, when the main game is nearing completion, the players survey the board in order to locate the most advantageous end plays; that is to say, positions where they can gain the greatest number of “Me.” In calculating the value of an end position, a player must carefully consider whether on its completion he will retain or lose the “Sente.” It is an advantage to retain the “Sente,” and it is generally good play to choose an end position where the “Sente” is retained, in preference to an end position where it is lost, even if the latter would gain a few more “Me.”
+
+The player holding the “Sente” would, therefore, complete in rotation those end positions which allowed him to retain it, commencing, of course, with those involving the greatest number of “Me.” He would at last come to a point, however, where it would be more advantageous to play some end position which gained for him quite a number of points, although on its completion the “Sente” would be lost. His adversary, thereupon gaining the “Sente,” would, in turn, play his series of end positions until it became advantageous for him to relinquish it. By this process the value of the contested end positions would become smaller and smaller, until at last there would remain only the filling of isolated, vacant intersections between the opposing lines, the occupation of which results in no advantage for either player. These moves are called “Dame,” as we have already seen.
+
+This is the general scheme of an end game, but, of course, in actual play there would be many departures therefrom. Sometimes an advantage can be gained by making an unsound though dangerous move, in the hope that the adversary may make some error in replying thereto. Then again, in playing against a player who lacks initiative, it is not so necessary to consider the certainty of retaining the “Sente” as when opposed by a more aggressive adversary. Frequently also the players differ in their estimate of the value of the various end positions, and do not, therefore, respond to each other’s attacks. In this way the possession of the “Sente” generally changes more frequently during the end game than is logically necessary.
+
+The process of connecting the various groups with the edge of the board gives rise to end positions in which there is more or less similarity in all games, and most of the illustrations which are now given are examples of this class. The end positions which occur in the middle of the board may vary so much in every game that it is practically impossible to give typical illustrations of them.
+
+Of course, in an introductory work of this character it is not practicable to give a great many examples of end positions, and I have prepared only twelve, which are selected from the work of Inouye Hoshin, and which are annotated so that the reasons for the moves may be understood by beginners. The number of “Me” gained in each case is stated, and also whether the “Sente” is lost or retained. To these twelve examples I have added eight positions from Korschelt’s work.
+
+## I
+
+[pl35-a]
+
+If White has the “Sente,” he gains eight “Me,” counting together what he wins and Black loses.
+
+**1.** White S 17. This is White’s only good move; S 16 does not take advantage of the opportunity, and he cannot risk S 18.
+
+**2.** Black S 16. If Black had had the move or “Sente,” he could have avoided White’s invasion by playing here.
+
+**3.** White T 16. An instance of “Watari.”
+
+**5.** White S 18. White cannot venture to play at R 18.
+
+**6.** Black R 18. If Black neglects this, White would jump to Q 18.
+
+White retains the “Sente.”
+
+## II
+
+[pl35-b]
+
+If White has the first move, it makes a difference of six “Me.”
+
+**6.** Black S 2. Black cannot neglect this move.
+
+White retains the “Sente.”
+
+[pl35-b2]
+
+If Black had had the first move, the play would have been as in this diagram.
+
+And Black has the “Sente.”
+
+## III
+
+[pl35-c]
+
+If White has the move, it makes a difference of seven “Me.”
+
+**1.** White B 17. White dare not go to B 18 because he would be cut off eventually at B 15.
+
+White retains the “Sente.”
+
+## IV
+
+[pl35-d]
+
+If White has the move, it makes a difference of four “Me.”
+
+**1.** White B 4. This stone is sacrificed, but there is no loss because it is so threatening that Black must play twice in order to make his position secure, meanwhile White advances on line A.
+
+**2.** Black B 3. Black’s best move because it defends the connection at C 5, and also prevents White from trying to connect at D 1.
+
+**3.** White A 7. White gains one “Me” by this move.
+
+**6.** Black C 4. Necessary because the connection at C 5 is now in immediate danger, but Black thereby fills up another of his “Me,” and White retains the “Sente.”
+
+## V
+
+[pl36-a]
+
+If White has the “Sente,” it makes a difference of six “Me.”
+
+**2.** Black O 18. Black cannot stop the invasion at O 19, as White would then play at O 18 and kill the black stones on line N.
+
+**3.** White O 19. White pushes his invasion farther.
+
+**4.** Black P 19. Black can now arrest the advance.
+
+White retains the “Sente.”
+
+## VI
+
+[pl36-b]
+
+*Note of this edition: the list of stones in the book leaves out Black P 4, which is in its picture and is needed here.*
+
+Black has the “Sente” and gains nine “Me.”
+
+**2.** White Q 2. The obvious answer is at T 2, but if White plays there, Black replies at Q 2 and White loses all his stones unless he can win by “Ko.” He plays at Q 2 in order to form the necessary two “Me.”
+
+**3.** Black S 2. Black proceeds with his invasion.
+
+**4.** White P 1. If White tries to save his stone by playing at R 3, Black replies at P 1, and the white group is dead.
+
+Black retains the “Sente.”
+
+## VII
+
+[pl36-c]
+
+**1.** Black B 14. This move is really “Go te”; that is to say, White is not forced to reply to it, but it is very advantageous for Black, as it effectively separates White’s two stones.
+
+**2.** White C 14. C 15 is not so good.
+
+**3.** Black B 15. The white stone at B 16 is now hopeless.
+
+Black has given up the “Sente,” but has gained considerable ground.
+
+## VIII
+
+[pl36-d]
+
+Black has the move.
+
+These moves seem obvious, but the importance of Black’s opportunity is likely to be underestimated; Black gains about eleven “Me” by this play. If the opposing lines extend one space nearer the edge of the board, the territory gained by a similar attack is not nearly so great.
+
+## IX
+
+[pl37-a]
+
+White has the move.
+
+White has given up the “Sente,” but these moves make a difference in his favor of about fourteen “Me.”
+
+## X
+
+[pl37-b]
+
+White has the move.
+
+This move is really “Go te,” but if Black neglects to answer it, White can then jump to T 5. This jump is called by a special name “O zaru,” or the “big monkey,” and would gain about eight “Me” for White.
+
+## XI
+
+[pl37-c]
+
+White has the move.
+
+White has given up the “Sente” and has gained somewhat, but if Black now neglects to defend and plays elsewhere, White can jump to B 18, and gain about seventeen “Me” altogether.
+
+## XII
+
+[pl37-d]
+
+White has the move.
+
+**3.** White A 7. Takes.
+
+White has given up the “Sente,” but this method of play gains about fourteen “Me,” as it is now no longer necessary to protect the connection at C 8.
+
+## Positions from Korschelt’s Work
+
+We will now insert eight positions from Korschelt’s book. The notes at the foot of the diagrams are his.
+
+[pl38-a]
+
+Worth six “Me” (S 17, 18, 19; T 17, 18, 19); “Sente” is retained.
+
+[pl38-b]
+
+Worth five “Me”; “Sente” is retained.
+
+[pl38-c]
+
+Worth thirteen “Me”; “Sente” is retained.
+
+[pl38-d]
+
+Worth eight “Me”; “Sente” is retained.
+
+[pl39-a]
+
+Worth 29 “Me”; “Sente” is lost.
+
+[pl39-b]
+
+Worth about 8 “Me”; “Sente” is retained.
+
+[pl39-c]
+
+Worth 12 “Me”; “Sente” is retained.
+
+[pl39-d]
+
+Worth 18 “Me”; “Sente” is lost.

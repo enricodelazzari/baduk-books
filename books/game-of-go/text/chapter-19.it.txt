@@ -1,0 +1,3 @@
+# Problemi: collegare gruppi
+
+Qui il problema è forzare un collegamento fra un gruppo piccolo, che non ha abbastanza “Me”, e un altro più grande.

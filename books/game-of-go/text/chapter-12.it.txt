@@ -1,0 +1,425 @@
+# “Joseki” senza handicap
+
+Veniamo ora ai “Joseki” in cui non si dà handicap. In questi casi, naturalmente, la prima mossa è di Nero. La prima pietra si gioca in genere su un'intersezione adiacente al punto su cui si mette la pietra di handicap quando c'è. Ci sono dunque otto intersezioni su cui si potrebbe giocare la prima pietra. Nell'angolo in basso a sinistra, per esempio, sarebbero C 3, C 4, C 5, D 3, D 5, E 3, E 4, E 5. Di comune accordo C 3 è stata scartata come svantaggiosa per il primo giocatore, perché il territorio che ne ottiene è troppo piccolo. E 5 è stata scartata perché permette all'avversario di giocarle dietro e prendere l'angolo. Neanche D 4, il punto di handicap, si usa. Gli altri sei punti si possono dividere in due serie uguali di tre ciascuna, e quindi ci sono soltanto tre modi ben riconosciuti di giocare la prima pietra. Sono questi, nell'angolo in basso a sinistra: C 4 o D 3, il più comune e prudente, che si chiama “Komoku”, o il “piccolo ‘Me’”; E 4 o D 5, più audace, chiamato “Takamoku”, o l'“alto ‘Me’”; ed E 3 o C 5, meno usato degli altri due, chiamato “Moku hadzushi”, o il “‘Me’ staccato”. Daremo un numero di esempi più o meno uguale per ciascuno di questi modi di aprire la partita, cominciando, come si usa nelle opere giapponesi, dal “Takamoku”.
+
+## I. Senza handicap
+
+[pl22-d]
+
+**1.** Nero D 5. “Takamoku”. È il più aggressivo dei tre modi di aprire.
+
+**2.** Bianco D 3. È la risposta migliore di Bianco. Anche E 3 è buona. C 3 è cattiva.
+
+**3.** Nero C 3. Nero gioca per ottenere territorio a sinistra; attacca dall'interno.
+
+**4.** Bianco C 2. La migliore; se cerca di tagliare fuori in C 4, ottiene una cattiva partita.
+
+**5.** Nero C 4. Nero estende.
+
+**6.** Bianco E 2. Necessaria per assicurare il collegamento in D 2.
+
+**7.** Nero C 9. Nero prende territorio sul lato sinistro.
+
+**8.** Bianco G 4. Bianco prende spazio a destra.
+
+Partita alla pari.
+
+## II. Senza handicap
+
+[n2-1]
+
+**1.** Nero Q 15. “Takamoku”.
+
+**3.** Nero P 17. Nero attacca dall'esterno.
+
+**6.** Bianco O 17. Bianco gioca per ottenere territorio da una parte o dall'altra; sacrificherà una delle sue pietre sulla linea 17.
+
+**7.** Nero O 18. Questa pietra è intesa come sacrificio, per aiutare Nero a ottenere l'angolo. È meglio di Q 18.
+
+**8.** Bianco N 18. Bianco gioca per assicurarsi il lato a sinistra.
+
+[n2-2]
+
+**9.** Nero Q 18. Ora Nero si assicura l'angolo.
+
+**10.** Bianco O 19. Cattura.
+
+**12.** Bianco O 16. Una pietra importante: si gioca per assicurare a Bianco il territorio a sinistra, e anche per aiutare un attacco sul lato destro.
+
+**13.** Nero P 14. Anche questa è importante, perché estende il territorio di Nero; Nero non può trascurarla.
+
+**14.** Bianco K 16. Bianco torna al suo piano originale e si assicura il territorio a sinistra.
+
+Partita alla pari.
+
+Supponiamo che Nero trascuri P 14 alla sua tredicesima mossa; avremmo allora questa continuazione:
+
+[n2-v1]
+
+**13.** Nero “Tenuki”.
+
+[n2-v2]
+
+Bianco ha la meglio.
+
+## III. Senza handicap
+
+[pl22-a1]
+
+**1.** Nero P 16. “Takamoku”.
+
+**3.** Nero Q 14. Lo scopo di questa mossa è confinare Bianco nell'angolo.
+
+**4.** Bianco P 17. Bianco cerca di uscire a sinistra.
+
+**5.** Nero O 17. Nero lo impedisce.
+
+[pl22-a2]
+
+**8.** Bianco R 14. Bianco prova dall'altra parte.
+
+**9.** Nero R 13. Nero lo ferma.
+
+**11.** Nero Q 16. Se Nero vuole fare “Tenuki”, questa mossa è buona; altrimenti sarebbe meglio S 13.
+
+**13.** Nero E 17. “Tenuki”, ma giocata tuttavia in rapporto con le pietre sulla linea O.
+
+Partita alla pari. Bianco ha l'angolo, ma Nero ha possibilità migliori.
+
+## IV. Senza handicap
+
+[n4-1]
+
+**1.** Nero E 16. “Takamoku”.
+
+**5.** Nero D 16. Nero minaccia di irrompere nell'angolo.
+
+**7.** Nero C 17. Nero ripete la sua minaccia; in realtà è una pietra sacrificata.
+
+[n4-2]
+
+**9.** Nero C 18. Questa pietra può andare perduta, ma aiuta Nero ad attaccare dall'esterno.
+
+**10.** Bianco B 18. Bianco deve giocare qui per salvare le sue pietre.
+
+**16.** Bianco C 19. Cattura due pietre.
+
+È un vecchio “Joseki” che un tempo era popolare; cadde in disuso e fu ripreso da Murase Shuho. Va abbastanza bene per Bianco se ha una o due pietre isolate nelle vicinanze; altrimenti per Bianco è un cattivo modo di giocare.
+
+## V. Senza handicap
+
+Si suppone che sul goban ci siano queste pietre: Nero, Q 13, R 13, R 15; Bianco, Q 14, P 16, Q 17.
+
+[n5-1]
+
+**1.** Nero Q 5. Nero gioca “Takamoku”, pensando di collegarsi con le pietre sulla linea 13.
+
+**2.** Bianco R 3. Bianco progetta di impedire il collegamento di Nero e di ridurre il territorio nero.
+
+**3.** Nero P 3. È un errore; se Nero vuole sventare il piano di Bianco, la mossa corretta è R 4.
+
+[n5-2]
+
+**12.** Bianco S 8. Ora Bianco ha portato un attacco formidabile al territorio nero.
+
+**14.** Bianco P 5. Se Nero ottenesse questo punto, la sua linea sarebbe troppo forte.
+
+**16.** Bianco Q 2. Importante: non solo per attaccare Nero sulla linea P, ma anche perché impedisce a Nero di arrivare in R 2, che varrebbe 10 “Me”; inoltre prepara O 2.
+
+Bianco ha la meglio.
+
+Variante che comincia dalla sedicesima mossa, di Bianco:
+
+[n5-v]
+
+**16.** Bianco O 5. Non buona quanto la mossa 16 in Q 2.
+
+**20.** Bianco S 4. Bianco si assicura i due “Me” necessari.
+
+Ora Nero si è assicurato territorio nella parte bassa del goban e ha confinato Bianco nell'angolo, con la partita migliore.
+
+## VI. Senza handicap
+
+[pl22-b]
+
+**9.** Nero “Tenuki” in Q 15.
+
+Bianco ha l'angolo; alla nona mossa Nero può permettersi il “Tenuki”, perché se Bianco taglia in Q 6 Nero può ancora ottenere una buona partita. In effetti Q 15 difende indirettamente il collegamento in Q 6.
+
+## VII. Senza handicap
+
+[pl22-c1]
+
+**3.** Nero G 16. Vecchio “Joseki”, ideato da Konno Genko nel Medioevo.
+
+[pl22-c2]
+
+**19.** Nero A 16. Questa mossa dà a Nero due “Me”.
+
+[pl22-c3]
+
+**28.** Bianco F 18. Mossa importante per la difesa.
+
+Nero ha la meglio.
+
+## VIII. Senza handicap
+
+[pl23-a]
+
+**1.** Nero P 17. “Moku hadzushi”; meno usato delle altre due aperture. È più prudente del “Takamoku”.
+
+**2.** Bianco Q 15. Si chiama “Takamoku kakari”; è uno dei due modi generali di rispondere al “Moku hadzushi”.
+
+**3.** Nero R 16. Nero gioca per assicurarsi l'angolo.
+
+**5.** Nero S 16. Ora l'angolo è al sicuro.
+
+**6.** Bianco R 11. Anche S 15 sarebbe buona.
+
+Partita alla pari.
+
+## IX. Senza handicap
+
+[n9-1]
+
+**1.** Nero R 15. “Moku hadzushi”.
+
+**3.** Nero P 15. Nero gioca per confinare Bianco.
+
+**5.** Nero P 14. Necessaria per impedire a Bianco di irrompere.
+
+**6.** Bianco Q 16. Bianco gioca per ottenere l'angolo.
+
+**8.** Bianco N 16. Molto importante; se la si trascura, Nero ottiene l'angolo e distrugge anche il territorio di Bianco lì accanto.
+
+[n9-2]
+
+L'angolo è diviso in parti uguali e nessuno dei due ha un vantaggio.
+
+## X. Senza handicap
+
+[n10-1]
+
+**2.** Bianco Q 15. “Takamoku kakari”.
+
+**4.** Bianco P 16. È un'invenzione di Murase Shuho.
+
+**5.** Nero O 16. Nero non può giocare in Q 16 senza trovarsi in una pessima posizione.
+
+[n10-2]
+
+**16.** Bianco N 18. Questa pietra e le due precedenti sono sacrificate; Nero naturalmente si aspetta che Bianco tagli in O 15. La mossa del testo è una brillante invenzione di Murase Shuho.
+
+**17.** Nero M 17. Nero non può trascurare questa mossa.
+
+**20.** Bianco P 14. Cattura.
+
+**21.** Nero K 17. Difensiva; Nero perde il “Sente”.
+
+Bianco ha una partita nettamente migliore.
+
+## XI. Senza handicap
+
+[pl23-b1]
+
+**1.** Nero P 3. “Moku hadzushi”.
+
+**2.** Bianco Q 5. “Takamoku kakari”.
+
+**5.** Nero Q 4. Non è una buona mossa per Nero, che finirà per trovarsi in una posizione rinchiusa.
+
+[pl23-b2]
+
+**15.** Nero S 8. Nero non può giocare in R 8, perché Bianco taglierebbe in R 7.
+
+Bianco ha la posizione migliore.
+
+## XII. Senza handicap
+
+[pl23-c1]
+
+**2.** Bianco D 17. “Komoku kakari”. È l'altro modo di difendersi da questa apertura.
+
+**3.** Nero F 17. Nero attacca da entrambe le parti.
+
+**4.** Bianco E 17. È la mossa cruciale. Bianco gioca così anzitutto per ottenere una posizione forte sulla linea 17, e poi per prepararsi a uscire in D 15. Due pietre connesse formano sempre una base forte.
+
+[pl23-c2]
+
+**9.** Nero B 16. Ora Nero invade l'angolo; vuole occupare C 17, un punto importante.
+
+[pl23-c3]
+
+**19.** Nero D 13. Protegge il collegamento in C 14.
+
+Nero ha la posizione migliore. È un vecchio “Joseki”, che oggi non piace molto.
+
+## XIII. Senza handicap
+
+[n13]
+
+**3.** Nero F 16. È una variante; l'intenzione è confinare Bianco sul margine.
+
+**5.** Nero E 15. Serve a impedire a Bianco di arrivare in D 15.
+
+**8.** Bianco H 18. È una mossa corretta. H 17 sarebbe inferiore.
+
+Partita alla pari.
+
+## XIV. Senza handicap
+
+[pl23-d]
+
+**5.** Nero C 3. È insolita; la mossa abituale è E 5.
+
+Partita alla pari; l'angolo è diviso.
+
+## XV. Senza handicap
+
+[pl24-a]
+
+**1.** Nero R 16. Questa mossa, chiamata “Komoku”, è l'apertura più usata quando non c'è handicap; è anche la più sicura per il giocatore più debole.
+
+**2.** Bianco P 17. La risposta migliore di Bianco.
+
+**3.** Nero N 17. Questa mossa si chiama “Ikken basami”; è il modo più comune di continuare: dà subito un attacco a Nero.
+
+**4.** Bianco R 17. Bianco gioca per ottenere l'angolo.
+
+**7.** Nero R 15. Nero deve estendere; R 18 sarebbe una cattiva mossa.
+
+**8.** Bianco R 18. Bianco deve fare lo stesso; non può giocare in S 18.
+
+**10.** Bianco S 18. Bianco non può trascurare questa mossa dopo che Nero ha giocato in Q 13; se Nero avesse giocato in R 12, Bianco avrebbe potuto giocare altrove.
+
+Nero ha la posizione migliore.
+
+## XVI. Senza handicap
+
+[n16-1]
+
+**1.** Nero Q 17. “Komoku”.
+
+**3.** Nero R 13. “Ikken basami”.
+
+**4.** Bianco Q 13. Questa volta Bianco non cerca di prendere l'angolo, ma attacca la pietra nera in R 13.
+
+**7.** Nero N 17. Nero abbandona la pietra in R 13 per ottenere un territorio più grande; se la difende in R 11, Bianco gioca in N 17 con una partita migliore.
+
+[n16-2]
+
+**11.** Nero Q 11. S 11 sarebbe una cattiva mossa.
+
+Nero ha la posizione migliore.
+
+## XVII. Senza handicap
+
+[n17-1]
+
+**1.** Nero D 3. “Komoku”.
+
+**4.** Bianco H 3. Bianco a sua volta attacca la pietra nera in D 3; G 3 sarebbe troppo vicina.
+
+**5.** Nero D 5. Nero collega le sue pietre e rinchiude Bianco.
+
+[n17-2]
+
+**14.** Bianco L 3. Bianco può permettersi di puntare a uno spazio più grande, perché le sue pietre nell'angolo vivranno anche se perde la pietra in D 2.
+
+**19.** Nero D 1. Cattura.
+
+Partita alla pari.
+
+## XVIII. Senza handicap
+
+[pl24-b1]
+
+**1.** Nero R 4. “Komoku”.
+
+**3.** Nero M 3. “Nikken basami”. È la seconda variante di questa apertura.
+
+**4.** Bianco Q 5. Bianco gioca per uscire verso il centro.
+
+[pl24-b2]
+
+**10.** Bianco S 7. “Sute ishi”.
+
+**13.** Nero R 8. Catturare subito sarebbe una cattiva mossa.
+
+**15.** Nero T 7. Cattura.
+
+**18.** Bianco S 3. Questa mossa serve ad assicurarsi “Me” nell'angolo.
+
+La partita è più o meno alla pari.
+
+## XIX. Senza handicap
+
+[n19-1]
+
+**1.** Nero C 4. “Komoku”.
+
+**3.** Nero H 3. “Nikken basami”.
+
+**4.** Bianco D 5. Bianco attacca la pietra in C 4.
+
+**7.** Nero E 5. È una cattiva mossa se Bianco risponde correttamente; altrimenti Nero ha la meglio.
+
+[n19-2]
+
+**10.** Bianco D 2. È una mossa importante; attacca le pietre nere sulla linea 4 e prepara anche l'estensione di Bianco in G 4. C 2 sarebbe una cattiva mossa, perché Nero giocherebbe in F 4.
+
+**11.** Nero B 6. Nero difende la sua posizione minacciata.
+
+**14.** Bianco D 8. Bianco deve estendere.
+
+La terza pietra di Nero, in H 3, si chiama ora “Uke ishi”, o “pietra galleggiante”. Bianco ha la posizione migliore.
+
+## XX. Senza handicap
+
+[pl24-c]
+
+**1.** Nero D 17. “Komoku”.
+
+**3.** Nero C 12. “Nikken basami”.
+
+**4.** Bianco D 12. In questa variante Bianco attacca la pietra in C 12.
+
+**8.** Bianco G 17. Bianco attacca l'altra pietra nera.
+
+**11.** Nero C 16. La vecchia mossa dei libri era E 15, ma dava il “Tenuki” a Bianco.
+
+Partita alla pari.
+
+## XXI. Senza handicap
+
+[n21-1]
+
+**1.** Nero C 4. “Komoku”.
+
+**3.** Nero J 3. “Sangen basami”. Questa mossa attacca la pietra bianca, ma non così direttamente come la variante precedente. È un'invenzione di Honinbo Dosaku.
+
+**4.** Bianco R 4. Bianco approfitta dell'occasione e gioca in un altro angolo.
+
+[n21-2]
+
+**9.** Nero M 3. In questa variante si vedrà che le pietre sono giocate più distanti tra loro che nei “Joseki” precedenti.
+
+**13.** Nero D 8. È una mossa importante per Nero.
+
+**16.** Bianco L 4. “Nozoku”. Minaccia il collegamento di Nero sulle linee M e 3.
+
+**17.** Nero L 3. Se Nero difende in M 4, Bianco risponde in K 2.
+
+Questo “Joseki” riguarda in realtà due angoli.
+
+## XXII. Senza handicap
+
+[pl24-d]
+
+**1.** Nero D 3. “Komoku”.
+
+**3.** Nero C 9. “Sangen basami”.
+
+**9.** Nero E 4. Prepara la mossa 11 in C 15; in genere la mossa 9 si gioca in H 3.
+
+**10.** Bianco D 6. Una buona mossa. E 5 sarebbe cattiva, perché Nero risponderebbe in D 6 con una partita migliore.

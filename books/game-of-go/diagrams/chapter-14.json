@@ -1,0 +1,23 @@
+{
+"pl35-a": "(;SZ[19]AB[me][mc][pd][qd]AW[kc][of][qf][re]VW[ja:sh]BADUKCO[1];W[rc];B[rd];W[sd];B[qc];W[rb];B[qb])",
+"pl35-b": "(;SZ[19]AB[om][pq][pp][qm]AW[nq][no][qk]VW[ki:ss]BADUKCO[1];W[or];B[pr];W[ps];B[qs];W[os];B[rr])",
+"pl35-b2": "(;SZ[19]AB[om][pq][pp][qm]AW[nq][no][qk]VW[ki:ss]BADUKCO[1];B[or];W[nr];B[ns];W[ms];B[os];W[lr])",
+"pl35-c": "(;SZ[19]AB[cc][dd][ed][gc]AW[bd][cf][ee]VW[aa:ih]BADUKCO[1];W[bc];B[bb];W[ab];B[cb])",
+"pl35-d": "(;SZ[19]AB[bn][bm][cn][dr][dq][dp][do]AW[bl][cm][cl][dn][er][en][fq][fo]VW[aj:hs]BADUKCO[1];W[bp];B[bq];W[am];B[an];W[al];B[cp])",
+"pl36-a": "(;SZ[19]AB[mc][mb][nd][od][pd][qd]AW[ld][lc][lb][md][ne][of][qf]VW[ja:sh]BADUKCO[1];W[ma];B[nb];W[na];B[oa];W[la];B[ob])",
+"pl36-b": "(;SZ[19]AB[lr][lq][mq][mp][np][op][pp][qp][rp]AW[kq][mr][nr][nq][oq][qr][qn][rq]VW[jl:ss]BADUKCO[1];B[sq];W[pr];B[rr];W[os])",
+"pl36-c": "(;SZ[19]AB[bc][cc][dd][gc]AW[bd][cg]VW[aa:ii]BADUKCO[1];B[bf];W[cf];B[be])",
+"pl36-d": "(;SZ[19]AB[cp][cm][dp][ep]AW[cq][dq][eq][fq]VW[ak:hs]BADUKCO[1];B[bq];W[br];B[bp])",
+"pl37-a": "(;SZ[19]AB[me][ne][nd][od][oc][pd][qh][qc]AW[ld][md][mb][nc][ob][pc][pb]VW[ja:sj]BADUKCO[1];W[rc];B[rd];W[qb];B[qd];W[sb])",
+"pl37-b": "(;SZ[19]AB[mp][np][po][qq][qp]AW[lq][nq][or][pq][qr]VW[jm:ss]BADUKCO[1];W[rr])",
+"pl37-c": "(;SZ[19]AB[cd][dd][ec][eb][fd][gc]AW[ce][de][ee][ed]VW[aa:ig]BADUKCO[1];W[bd];B[bc];W[be])",
+"pl37-d": "(;SZ[19]AB[bm][co][cn][dq][dp][ep][eo]AW[bl][cm][ci][do][dn][dm][en]VW[ag:gs]BADUKCO[1];W[bn];B[bo];W[am])",
+"pl38-a": "(;SZ[19]AB[mf][ne][nd][oe][pf][pd][pc][qg][qb][rg]AW[kc][me][md][nc][od][oc][ob][pi][pb][qh][rh]VW[ja:sj]BADUKCO[1];W[rb];B[rc];W[qa];B[qc])",
+"pl38-b": "(;SZ[19]AB[np][on][pp][pn][qp][rp]AW[pm][pl][qo][qn]VW[lj:ss]BADUKCO[1];B[sm];W[rm];B[sn];W[sl];B[ro];W[rn];B[so];W[rl])",
+"pl38-c": "(;SZ[19]AB[cd][df][dd][ef][fg][fd][gc]AW[cf][ce][dg][ek][ei][eg]VW[aa:hl]BADUKCO[1];B[bd];W[be];B[cg];W[ch];B[bg];W[bh];B[ae];W[ag])",
+"pl38-d": "(;SZ[19]AB[bo][cp][co][dq][ep][fq][gq]AW[bn][cn][dp][do][eo][fo]VW[al:is]BADUKCO[1];W[ao];B[bq];W[aq];B[ar];W[ap];B[br])",
+"pl39-a": "(;SZ[19]AB[mg][nh][nf][ne][pe][qi][qd]AW[ld][mf][me][nd][oc]VW[ka:sj]BADUKCO[1];B[pc];W[ob];B[pb];W[pa];B[qa];W[oa];B[rb])",
+"pl39-b": "(;SZ[19]AB[kq][lo][mo][np][oq][pq][qq]AW[mn][no][nn][po][qp][qk][rr][rq]VW[jj:ss]BADUKCO[1];W[os];B[or];W[ps];B[ns];W[qr];B[pr];W[qs];B[mr])",
+"pl39-c": "(;SZ[19]AB[dq][ep][en][fn]AW[co][dn][dl][em]VW[aj:hs]BADUKCO[1];W[bq])",
+"pl39-d": "(;SZ[19]AB[cb][ec][fc][hc]AW[ci][cd][dh][de][fd]VW[aa:ij]BADUKCO[1];B[bc];W[cc];B[bb];W[bd];B[ad];W[ae];B[ac];W[bf])"
+}

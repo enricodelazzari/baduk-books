@@ -1,0 +1,31 @@
+# Problemi: salvare gruppi minacciati
+
+Quando chi studia ha preso familiarità con le regole e con i metodi di gioco, e magari ha giocato qualche partita con un altro principiante o con un maestro giapponese, è facile che gli resti l'impressione che il gioco sia troppo vago, e che ci sia troppa libertà nella scelta delle posizioni in cui mettere le pietre. Questa impressione si potrebbe correggere con lo studio di partite illustrative, o di “Joseki” e posizioni di finale, ma è una strada piuttosto arida e poco interessante e, secondo l'autore, il modo di gran lunga migliore per farsi un'idea corretta del gioco sono i problemi.
+
+Molti di noi conoscono i problemi di scacchi, e credo che gli scacchisti saranno d'accordo che giovano ben poco a chi studia gli scacchi, perché le posizioni immaginate non sono di quelle che capitano spesso nel gioco reale. Per i problemi di Go è vero il contrario. Per la maggior parte sono presi da partite reali, il problema tipico è una situazione che può benissimo capitare giocando, e alcuni sono posizioni che si ripresentano di continuo.
+
+Se chi studia il gioco disporrà queste posizioni seguendo il testo e proverà a risolverle, preferibilmente con l'aiuto e l'incoraggiamento di qualche amico, troverà che è un compito interessante, e sarà colpito dalla grande precisione necessaria per attaccare e difendere le posizioni difficili.
+
+Con le conoscenze ottenute in questo modo saprà giudicare con molta più abilità che cosa fare quando una posizione è minacciata nel gioco reale. Saprà distinguere se il pericolo è reale, e quindi se è necessario rispondere all'attacco dell'avversario, o se può permettersi di ignorarlo e prendere il “Sente” in qualche altra parte del goban. Saprà anche accorgersi di quando un gruppo dell'avversario è vulnerabile, tanto che convenga attaccarlo.
+
+La raccolta di problemi che ho dato in questo libro è un riordinamento di quella dell'opera di Korschelt, che a sua volta li prese da un trattato giapponese intitolato “Go Kiyo Shiyu Miyo”. Per forza di cose la raccolta che si dà qui è molto piccola, ma se qualche lettore di questo libro si interesserà al gioco tanto da voler studiare altri esempi, troverà senza dubbio qualche conoscente giapponese che possa fornirgli altro materiale, perché la letteratura giapponese sul gioco contiene grandi raccolte.
+
+Il tipo di problemi più importante è quello in cui si tratta di uccidere un gruppo dell'avversario, o di salvare il proprio quando è minacciato. Spesso è molto importante anche sapere come si può forzare un collegamento fra due gruppi.
+
+Per maggiore chiarezza questi problemi sono disposti sotto sette titoli, e cioè:
+
+1. Salvare gruppi minacciati.
+
+2. Uccidere gruppi.
+
+3. Giocare per il “Ko”.
+
+4. Attacchi reciproci, o “Semeai”.
+
+5. Collegare gruppi.
+
+6. “Oi otoshi”.
+
+7. Tagliare.
+
+Negli esempi che seguono, sotto il diagramma è indicato chi ha la prima mossa.

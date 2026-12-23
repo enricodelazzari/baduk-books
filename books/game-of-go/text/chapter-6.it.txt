@@ -1,0 +1,157 @@
+# Partita illustrativa numero II
+
+Bianco: Murase Shuho, settimo grado.
+
+Nero: Uchigaki Sutekichi, quinto grado.
+
+Questa partita è presa da Korschelt, e le note sono sue. In alcune di esse si troveranno semplici ripetizioni di cose che ho inserito nei capitoli precedenti, o che si troveranno più avanti nel capitolo sui “Joseki”. Queste note sono però molto ampie e preziose, e un po' di ripetizione può aiutare la memoria di chi studia, e non farà alcun male. Contrariamente all'uso, questa partita fu giocata senza handicap.
+
+[pl15-1]
+
+**1.** Nero R 16. All'inizio della partita si occupano prima gli angoli e i margini, perché è lì che si possono prendere più facilmente posizioni che non possono essere uccise e che contengono anche territorio. Dai bordi e dagli angoli il giocatore procede verso il centro. Questo processo si ripete in ogni partita.
+
+**3.** Nero Q 3. Nel prendere un angolo ancora vuoto si può scegliere fra sette punti; *per esempio*, nell'angolo designato come D 4, questi punti sono D 3, D 4, D 5, C 4, C 5, E 3 ed E 4. Invece C 3 ed E 5 sono cattivi, perché il territorio che si ottiene con C 3 è troppo piccolo, e a E 5 l'avversario risponderebbe con D 4, che taglierebbe fuori E 5 dal margine. Fra le mosse buone, D 3–C 4 sono le più sicure e le più usate. E 4–D 5 un tempo erano le mosse favorite, ma ora si preferiscono loro le precedenti. E 3–C 5 si usano di rado. Tutto questo vale naturalmente per i punti corrispondenti negli altri tre angoli.
+
+**4.** Bianco P 17. L'attacco si potrebbe cominciare anche in P 16.
+
+[pl15-2]
+
+**6.** Bianco Q 6. In corrispondenza con la n. 4, questa mossa avrebbe dovuto essere giocata in R 5 o in Q 5; ma Bianco gioca in Q 6 perché, se avesse giocato in Q 5, Nero avrebbe risposto in R 10 o in R 9, e più tardi sarebbero seguiti Bianco P 5 e Nero O 4, con il risultato che Bianco non ha nulla, mentre Nero ha ottenuto due posizioni, una su O–Q e l'altra su R.
+
+[pl15-6a]
+
+**7.** Nero O 4. I principianti avrebbero risposto a Q 6 con Q 5 o con R 5. Attaccano l'avversario da vicino fin dall'inizio, perché non sanno abbracciare tutto il campo con uno sguardo. Tutto il loro sforzo sta nell'assorbire l'ultima pietra giocata dall'avversario. Quando due principianti giocano insieme, la battaglia si sposta lentamente da un angolo verso il resto del goban, e un lato del goban è tutto pieno di pietre mentre l'altro è completamente vuoto. È un segno sicuro di cattivo gioco. All'inizio i buoni giocatori distribuiscono le loro pietre sul goban il più possibile, ed evitano gli scontri ravvicinati.
+
+**8.** Bianco D 15. La posizione D 15–D 17 è molto forte, e ai giocatori piace prenderla. Questo vale naturalmente per le posizioni corrispondenti nelle altre parti del goban, che sono sette; *cioè* C 16–E 16, Q 3–Q 5, ecc. Appena un giocatore ottiene una posizione del genere, spesso l'avversario ne prende una simile alla mossa successiva, per compensare il vantaggio così guadagnato; è qualcosa di simile all'arrocco negli scacchi.
+
+[pl15-3]
+
+**10.** Bianco C 10. Se Bianco non occupasse questo punto, potremmo avere la continuazione seguente:
+
+[pl15-10a]
+
+E Nero ha il vantaggio, perché le pietre di Bianco in C 7–E 7 possono ottenere soltanto un “Me” sul bordo del goban, e più tardi devono cercare un collegamento con qualche altro gruppo. Incalzando di continuo i gruppi così in pericolo si ottiene spesso territorio.
+
+**11.** Nero R 13. Invece di prendere questa posizione sicura sulla linea R, Nero avrebbe dovuto attaccare la pietra bianca in P 17 con L 17, e in questo modo avrebbe ottenuto posizioni sia sulla linea 17 sia sulla linea R.
+
+**12.** Bianco C 5. Bianco vede che Nero gioca con troppa cautela, e perciò lo sfida con un attacco audace ma prematuro, che dà il carattere a tutta la partita.
+
+[pl15-4]
+
+**20.** Bianco H 3. Appena Nero risponde a questa mossa, Bianco prenderà territorio a destra o a sinistra di H 3.
+
+**21.** Nero G 2. È giocata con molta cautela. K 3 sarebbe stata probabilmente migliore. In quel caso Bianco avrebbe giocato in H 5 per salvare H 3, e allora sarebbe seguito questo:
+
+[pl15-21a]
+
+Oppure Bianco avrebbe risposto in K 4.
+
+**22.** Bianco M 3. Due pietre che si sostengono a vicenda sul margine del goban e formano una posizione non possono essere separate da più di due spazi; per esempio, R 13–R 16. In quel caso l'avversario non può tagliarle l'una dall'altra. (Qui Korschelt inserisce continuazioni simili a quelle che abbiamo mostrato in un capitolo precedente.) Perciò la ventesima e la ventiduesima mossa di Bianco hanno solo lo scopo di riempire un territorio che altrimenti toccherebbe a Nero, e non quello di formare un nuovo gruppo.
+
+[pl15-5]
+
+**23.** Nero H 2. L'unica risposta corretta sarebbe stata K 3, che avrebbe separato la ventesima e la ventiduesima pietra di Bianco.
+
+**24.** Bianco M 5. Bianco cerca di formare un collegamento con la n. 6, e Nero glielo impedisce con la venticinquesima mossa. È della massima importanza impedire l'unione dei gruppi che l'avversario ha formato sul margine, perché restino deboli e richiedano una difesa continua.
+
+Il giocatore che ha il “Sente” per la maggior parte del tempo sarà in genere il vincitore.
+
+**26.** Bianco Q 9. È assolutamente necessaria per non cedere a Nero tutto il lato destro.
+
+**27.** Nero K 17. Tutti i buoni giocatori sono d'accordo che 27 non avrebbe dovuto essere giocata in K 17, ma in L 17. È difficile da capire, perché K 17 può essere sostenuta da entrambi i lati, in G 17 e in N 17; ma L 17 è migliore perché Nero dovrebbe occuparsi non solo di prendere una posizione, ma più in particolare di uccidere la quarta pietra di Bianco. Nel seguito K 17 viene effettivamente presa da Bianco.
+
+**28.** Bianco H 17. Questa mossa ha l'effetto di abbandonare la pietra n. 4 in P 17. Dopo la ventinovesima mossa di Nero in N 17, la n. 4 potrebbe ancora fuggire per mezzo di P 15, ma cederla porta altrove più territorio di quanto se ne perda lì. È un espediente favorito dei giocatori forti: abbandonare in apparenza una posizione all'avversario dopo averla prima preparata in modo che alla fine possa vivere, o che possa più tardi aiutare a circondare uno dei gruppi dell'avversario. La posizione abbandonata torna spesso in vita, se l'avversario più debole lascia che il suo gruppo che la circonda sia a sua volta circondato e preso prima che la cattura della posizione abbandonata sia completata.
+
+[pl15-6]
+
+**32.** Bianco K 3. Forse sarebbe stato meglio giocare in G 8. Se allora Nero rispondesse in H 7, Bianco potrebbe giocare in G 10, e il territorio bianco nei dintorni della linea D sarebbe molto grande. Certo in quel caso H 3 sarebbe stata abbandonata, ma non M 3–M 5. Poiché 32 K 3 è puramente difensiva, Nero ottiene l'attacco e riduce sensibilmente il territorio bianco nei dintorni della linea D.
+
+[pl15-32a]
+
+*Nota di questa edizione: qui il libro ha C 10 al posto di G 10, ma in C 10 c'è già una pietra bianca (la mossa 10); G 10 è la lettura più probabile.*
+
+[pl15-7]
+
+**42.** Bianco G 6. Se questa mossa non avesse diviso i gruppi neri, Nero sarebbe diventato troppo potente.
+
+**44.** Bianco E 9. Collega le due parti della posizione di Bianco, un collegamento che era minacciato dalla trentatreesima pietra di Nero. Inoltre il “Sente” resta a Bianco, perché Nero non può permettere che si sfondi nella sua posizione attraverso F 10.
+
+[pl15-8]
+
+**52.** Bianco R 11. Il principiante si chiederà perché a 51 R 15 non sia seguita 52 Q 15. È perché ne risulterebbero 53 R 10–54 R 9, e Bianco sarebbe in svantaggio. Le mosse 46–52 fanno parte di un piano di Bianco pensato molto a fondo. Nero poteva permettersi di ignorare la n. 4 finché era sola. Allora Bianco la accresce con le n. 48 e 50, e Nero deve accettare il sacrificio, perché altrimenti sono minacciate le n. 27–29. Con questo sacrificio Bianco ottiene il territorio intorno alla n. 27, e ha anche l'occasione di ampliare la sua posizione sulla linea Q con la cinquantaduesima mossa.
+
+[pl15-52a]
+
+**54.** Bianco M 16. Alla cinquantatreesima mossa Nero procede alla cattura delle n. 4, 48 e 50, mentre Bianco con la cinquantaquattresima chiude la n. 27.
+
+**55.** Nero H 16. Questa mossa è ignorata da Bianco perché Nero deve rispondere alla sua cinquantaseiesima e alla sua cinquantottesima mossa per salvare le n. 29 e 53.
+
+[pl15-9]
+
+**67.** Nero P 16. È necessaria per evitare la continuazione seguente:
+
+[pl15-67a]
+
+E Bianco ha il vantaggio.
+
+[pl15-10]
+
+**73.** Nero E 15. Per Nero è della massima importanza occupare questo punto, perché altrimenti Bianco si spingerebbe molto addentro nel suo territorio attraverso questa apertura. Prima però, alla settantunesima mossa, va in R 5, perché Bianco deve seguire, e poi in 73, perché con questa mossa perde il “Sente”. Nero avrebbe potuto occupare anche S 5, e Bianco avrebbe risposto con S 6, perché altrimenti si sarebbe avuta la continuazione seguente:
+
+[pl15-73a]
+
+E la posizione di Bianco è spezzata. È perché Nero ha giocato in E 15 troppo in fretta, senza occupare prima S 5, che Bianco può spezzare la posizione di Nero con la serie di mosse n. 74–82.
+
+**74.** Bianco Q 5. Murase Shuho pensava che 74 fosse una cattiva mossa e che S 5 sarebbe stata migliore. La partita sarebbe allora continuata così:
+
+[pl15-74a]
+
+Pensava anche che le mosse di Bianco da 76 a 82 fossero cattive, perché separando O 4 da O 6 non si otteneva nulla di particolare, visto che era impossibile ucciderle.
+
+[pl15-11]
+
+[pl15-12]
+
+**91.** Nero E 5. Nero ha giocato in questo punto perché altrimenti E 6–F 6 moriranno, così: Bianco E 5, Nero F 5 cattura, Bianco E 5 riprende.
+
+[pl15-91a]
+
+**93.** Nero G 4. Ha lo scopo di mettere al sicuro H 2, G 2 e G 3. Il modo più semplice per farlo sarebbe giocare in F 2, ma G 4 guadagna sei “Me” in più, perché F 3–F 4 si possono considerare prese.
+
+**94.** Bianco H 14. Da qui in poi si riempie il territorio al centro. Nero e Bianco sembrano ottenerne parti più o meno uguali.
+
+[pl15-13]
+
+[pl15-14]
+
+**121.** Nero A 7. Questa mossa merita di essere studiata.
+
+[pl15-15]
+
+[pl15-16]
+
+**152.** Bianco M 6. Non in M 7, perché porterebbe alla perdita di K 8–L 8.
+
+[pl15-17]
+
+[pl15-18]
+
+La partita è registrata fin qui nella rivista di Go pubblicata da Murase Shuho. Un buon giocatore può ora prevedere il risultato con un po' di fatica. Nero ha vinto di cinque punti.
+
+Secondo Korschelt, il gioco sarebbe proseguito così:
+
+[pl15-19]
+
+**203.** Nero J 19. Cattura.
+
+[pl15-20]
+
+[pl15-21]
+
+Le pietre ancora da giocare sono “Dame”. Giocandole non si può né guadagnare né perdere alcun “Me”, e per lo più non fa differenza che siano riempiti da Nero o da Bianco. Sono i seguenti:
+
+O 15, N 16, H 5, H 6, F 13, E 13, H 9, H 15, F 10, E 12.
+
+*Nota di questa edizione: l'elenco del libro ripete alcuni punti (H 5, H 15, F 10 ed E 13) e omette H 9.*
+
+Nero ha sessantaquattro “Me” e Bianco cinquantasette “Me”.

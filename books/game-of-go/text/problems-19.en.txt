@@ -1,0 +1,125 @@
+# Exercises: Connecting Groups
+
+## Problem 1
+
+[pl44-a]
+
+Black to play.
+
+[right]
+
+[pl44-a-1]
+
+[pl44-a-2]
+
+## Problem 2
+
+[pl44-b]
+
+White to play.
+
+[right]
+
+[pl44-b-1]
+
+## Problem 3
+
+[pl44-c]
+
+Black to play.
+
+[right]
+
+[pl44-c-1]
+
+## Problem 4
+
+[pl44-d]
+
+White to play.
+
+[right]
+
+[pl44-d-1]
+
+## Problem 5
+
+[pr18-5]
+
+Black to play.
+
+[right]
+
+[pr18-5-1]
+
+## Problem 6
+
+[pr18-6]
+
+White to play.
+
+[right]
+
+[pr18-6-1]
+
+## Problem 7
+
+[pr18-7]
+
+White to play.
+
+[right]
+
+[pr18-7-1]
+
+## Problem 8
+
+[pr18-8]
+
+Black to play.
+
+[right]
+
+[pr18-8-1]
+
+## Problem 9
+
+[pr18-9]
+
+Black to play.
+
+[right]
+
+[pr18-9-1]
+
+## Problem 10
+
+[pr18-10]
+
+Black to play.
+
+[right]
+
+[pr18-10-1]
+
+## Problem 11
+
+[pr18-11]
+
+White to play.
+
+[right]
+
+[pr18-11-1]
+
+## Problem 12
+
+[pr18-12]
+
+White to play.
+
+[right]
+
+[pr18-12-1]
+
+[pr18-12-2]

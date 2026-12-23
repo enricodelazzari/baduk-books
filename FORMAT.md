@@ -45,3 +45,4 @@ and the place of the diagram in it. The board is always 19x19.
 - Then there is a node for each numbered stone, with `MN` when the number does not follow the previous one.
 - `BADUKLN[x1,y1:x2,y2]` is a line drawn on the board, in points from the top left corner, which is 0,0;
   9.5 is halfway between two points.
+- `BADUKCO[1]` in the first node shows the coordinates around the board.

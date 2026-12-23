@@ -1,0 +1,241 @@
+# Partita illustrativa numero III
+
+Nero: Ito Kotaro, quinto grado.
+
+Bianco: Karigane Junichi, sesto grado.
+
+Questa partita fu giocata a Tokio verso il gennaio 1907, ed è una bella illustrazione della regola del “Ko”. Non fu dato alcun handicap.
+
+[g3-1]
+
+**1.** Nero C 4. (“Komoku”.) Nero, che è il giocatore più debole, adotta un'apertura prudente.
+
+**5.** Nero E 3. Fin qui l'apertura è convenzionale.
+
+**6.** Bianco C 9. È una mossa insolita.
+
+[g3-2]
+
+**18.** Bianco D 12. Non è la mossa migliore. P 16 sarebbe stata migliore. Questa parte della partita è dedicata in genere alla distribuzione generale delle pietre.
+
+**19.** Nero P 16. La pietra di Bianco in Q 17 è ora rinchiusa. Se la pietra nera in N 17 fosse in M 17, Bianco sarebbe potuto fuggire.
+
+[g3-3]
+
+**29.** Nero O 19. Probabilmente non è la migliore. O 15 avrebbe avuto maggiori possibilità.
+
+**30.** Bianco S 19. L'angolo è un tipico problema di Go. Bianco doveva mettere questa pietra con molta attenzione per procurarsi i due “Me” necessari.
+
+**31.** Nero J 16. Non è la migliore. O 15 sarebbe stata migliore.
+
+[g3-4]
+
+**34.** Bianco P 15. Taglia il collegamento di Nero. Ora è evidente quanto fosse necessaria una pietra nera in O 15.
+
+**43.** Nero R 8. Non è la mossa migliore. N 11 sarebbe stata più aggressiva.
+
+**44.** Bianco K 16. Bianco comincia ora una serie di mosse per distruggere il territorio di Nero nella parte alta del goban.
+
+[g3-5]
+
+[g3-6]
+
+**67.** Nero K 12. Una mossa inefficace; B 17 sarebbe stata migliore.
+
+**71.** Nero F 18. Nero deve difendere il suo angolo, che è già molto ridotto.
+
+**75.** Nero K 14. Le tre pietre bianche J 15, K 15 e K 16 sono morte. Sono state sacrificate per distruggere il territorio di Nero nella parte alta del goban.
+
+[g3-7]
+
+**83.** Nero Q 9. Cattura.
+
+**85.** Nero O 13. Un tentativo di privare il gruppo bianco dei “Me” necessari e di avvolgerlo.
+
+[g3-8]
+
+**91.** Nero K 10. K 11 non andrebbe bene; in quel caso Bianco potrebbe sfondare.
+
+**98.** Bianco S 13. Cattura.
+
+**99.** Nero T 13. “Watari”.
+
+[g3-9]
+
+**105.** Nero J 11. Bianco è ora rinchiuso.
+
+**106.** Bianco O 12. Bianco salva così il suo gruppo perché può ottenere la posizione chiamata “Magari shimoku wa me”, qualunque cosa faccia Nero.
+
+[g3-10]
+
+**115.** Nero S 1. L'angolo di Nero è piccolo, ma vivrà di sicuro.
+
+**116.** Bianco Q 8. Cattura. “Ko”.
+
+**119.** Nero R 8. “Ko”.
+
+**120.** Bianco T 3. Un tentativo di distruggere l'angolo.
+
+[g3-11]
+
+**122.** Bianco Q 8. “Ko”.
+
+**124.** Bianco N 4. Alla fine Bianco vince la partita grazie al territorio che ora traccia.
+
+**127.** Nero D 14. “Nozoku”.
+
+[g3-12]
+
+**135.** Nero G 11. Non molto buona. Nero avrebbe dovuto giocare in K 8.
+
+**139.** Nero L 9. Nero deve giocare qui per proteggere le sue due pietre.
+
+[g3-13]
+
+**145.** Nero C 6. Un modo insolito di giocare l'angolo.
+
+[g3-14]
+
+**163.** Nero J 7. Si noti come il centro si riempie senza che nessuno dei due vi ottenga territorio.
+
+[g3-15]
+
+**177.** Nero R 8. “Ko”. Una mossa debole. La posizione di Bianco è già migliore, e Nero dovrebbe giocare in B 14, dove potrebbe avere la possibilità di uccidere il gruppo di Bianco nell'angolo in alto a sinistra.
+
+**178.** Bianco B 14. Il gruppo di Bianco è ora al sicuro.
+
+[g3-16]
+
+**182.** Bianco B 16. È un problema interessante. Se Bianco gioca in B 15, Nero potrebbe uccidere il gruppo.
+
+**189.** Nero A 4. Cattura.
+
+[g3-17]
+
+**193.** Nero A 6. Cattura.
+
+**194.** Bianco F 2. Difende il suo grande territorio sul bordo inferiore del goban.
+
+**196.** Bianco Q 8. “Ko”. Attacca il gruppo di Nero, che deve ancora formare i due “Me” necessari.
+
+**198.** Bianco H 9. Bianco non può permettersi di riempire il “Ko” in R 8.
+
+**199.** Nero R 8. “Ko”.
+
+[g3-18]
+
+**202.** Bianco Q 8. “Ko”. Torna all'attacco.
+
+**203.** Nero O 9. Cattura.
+
+**204.** Bianco E 6. Una connessione necessaria.
+
+**205.** Nero G 4. Invade il territorio di Bianco.
+
+**206.** Bianco G 5. Cattura. Bianco deve farlo, o perde dieci pietre.
+
+[g3-19]
+
+**214.** Bianco M 3. Mette fine all'invasione di Nero.
+
+**217.** Nero R 13. “Ko”.
+
+**218.** Bianco B 19. “Sente”.
+
+**219.** Nero D 18. Nero deve connettere.
+
+**220.** Bianco S 13. “Ko”.
+
+[g3-20]
+
+**223.** Nero R 13. “Ko”. Nero deve vincere questo “Ko” o perde cinque pietre.
+
+**226.** Bianco S 13. “Ko”.
+
+**227.** Nero L 4. “Sente”.
+
+**229.** Nero R 13. “Ko”. Il gruppo di Nero è ora al sicuro.
+
+**231.** Nero S 13. “Ko tsugu”.
+
+[g3-21]
+
+[g3-22]
+
+**245.** Nero R 8. “Ko”. **248.** Bianco Q 8. “Ko”. **251.** Nero R 8. “Ko”. **254.** Bianco Q 8. “Ko”. **257.** Nero R 8. “Ko”.
+
+[g3-23]
+
+**258.** Bianco G 12. “Sente”.
+
+**260.** Bianco Q 8. “Ko”. **263.** Nero R 8. “Ko”.
+
+**265.** Nero T 2. Nero deve difendere il suo gruppo.
+
+**266.** Bianco Q 8. “Ko”. **269.** Nero R 8. “Ko”.
+
+[g3-24]
+
+**271.** Nero T 5. Nero deve fermare l'avanzata di Bianco.
+
+**272.** Bianco Q 8. “Ko”. **275.** Nero R 8. “Ko”. **276.** Bianco P 19. “Ko”. **278.** Bianco Q 8. “Ko”.
+
+**279.** Nero S 18. Se Nero può giocare anche in T 19, l'angolo di Bianco è morto.
+
+**281.** Nero R 8. “Ko”.
+
+[g3-25]
+
+**283.** Nero L 13. Comincia di proposito un altro “Ko”.
+
+**284.** Bianco K 13. “Ko”.
+
+**286.** Bianco L 13. “Ko tsugu”.
+
+**287.** Nero A 11. Cattura.
+
+**288.** Bianco Q 8. “Ko”.
+
+**290.** Bianco R 8. “Ko tsugu”.
+
+[g3-26]
+
+**291.** Nero K 9. Nero deve formare subito un altro “Me” per questo gruppo.
+
+**299.** Nero C 1. Cattura.
+
+**301.** Nero T 9. A questo punto la partita è praticamente finita.
+
+**303.** Nero J 14. Cattura tre pietre.
+
+[g3-27]
+
+**305.** Nero T 7. Cattura.
+
+*Nota di questa edizione: qui il libro ha T 19, dove Nero non può giocare e non catturerebbe nulla. T 7 cattura la pietra in T 6, e così tornano le pietre morte e il conteggio dati alla fine.*
+
+**307.** Nero P 9. Connette.
+
+**308.** Bianco T 15. Cattura.
+
+**320.** Bianco Q 19. “Ko tsugu”.
+
+La partita pubblicata finisce a questo punto, ma restano ancora da fare mosse che a rigore non sono “Dame”. Bianco deve uccidere le tre pietre nere in E 8, F 8 e G 8, perché quella parte del goban non è del tutto sistemata, e se Bianco gioca male potrebbe facilmente nascere un “Seki”. La partita potrebbe continuare così:
+
+[g3-28]
+
+**326.** Bianco H 10. Bianco deve connettere.
+
+**330.** Bianco G 9. Bianco deve prendere le tre pietre.
+
+**331.** Nero D 1. Ferma l'avanzata di Bianco.
+
+**332.** Bianco T 16. “Tsugu”.
+
+Le mosse seguenti sono “Dame” in senso stretto: F 14, H 18, M 8, O 15, T 14. Questi “Me” può riempirli l'uno o l'altro dei giocatori.
+
+Le pietre seguenti sono morte e ora si possono togliere. Bianco: K 8, L 17, T 3, T 4. Nero: N 12, N 13, O 13, S 18.
+
+Bianco vince di quattro pietre. Dopo aver usato le pietre morte per riempire gli spazi vuoti, e aver riordinato il goban, si troverà che Bianco ha quattordici “Me” e Nero dieci “Me”.
+
+In questa partita furono fatte più mosse del solito.

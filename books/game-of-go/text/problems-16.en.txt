@@ -1,0 +1,205 @@
+# Exercises: Killing Groups
+
+## Problem 1
+
+[pl41-a]
+
+White to play.
+
+[right]
+
+[pl41-a-1]
+
+## Problem 2
+
+[pl41-b]
+
+Black to play.
+
+[right]
+
+[pl41-b-1]
+
+[pl41-b-2]
+
+## Problem 3
+
+[pl41-c]
+
+Black to play.
+
+[right]
+
+[pl41-c-1]
+
+## Problem 4
+
+[pl41-d]
+
+White to play.
+
+[right]
+
+[pl41-d-1]
+
+## Problem 5
+
+[pr15-5]
+
+White to play.
+
+[right]
+
+[pr15-5-1]
+
+## Problem 6
+
+[pr15-6]
+
+Black to play.
+
+[right]
+
+[pr15-6-1]
+
+[pr15-6-2]
+
+[pr15-6-3]
+
+## Problem 7
+
+[pr15-7]
+
+White to play.
+
+[right]
+
+[pr15-7-1]
+
+## Problem 8
+
+[pr15-8]
+
+Black to play.
+
+[right]
+
+[pr15-8-1]
+
+## Problem 9
+
+[pr15-9]
+
+White to play.
+
+[right]
+
+[pr15-9-1]
+
+[pr15-9-2]
+
+## Problem 10
+
+[pr15-10]
+
+Black to play.
+
+[right]
+
+[pr15-10-1]
+
+[pr15-10-2]
+
+## Problem 11
+
+[pr15-11]
+
+White to play.
+
+[right]
+
+[pr15-11-1]
+
+## Problem 12
+
+[pr15-12]
+
+Black to play.
+
+[right]
+
+[pr15-12-1]
+
+[pr15-12-2]
+
+## Problem 13
+
+[pr15-13]
+
+White to play.
+
+[right]
+
+[pr15-13-1]
+
+## Problem 14
+
+[pr15-14]
+
+Black to play.
+
+[right]
+
+[pr15-14-1]
+
+[pr15-14-2]
+
+## Problem 15
+
+[pr15-15]
+
+White to play.
+
+[right]
+
+[pr15-15-1]
+
+## Problem 16
+
+[pr15-16]
+
+Black to play.
+
+[right]
+
+[pr15-16-1]
+
+## Problem 17
+
+[pr15-17]
+
+Black to play.
+
+[right]
+
+[pr15-17-1]
+
+## Problem 18
+
+[pr15-18]
+
+White to play.
+
+[right]
+
+[pr15-18-1]
+
+## Problem 19
+
+[pr15-19]
+
+White to play.
+
+[right]
+
+[pr15-19-1]

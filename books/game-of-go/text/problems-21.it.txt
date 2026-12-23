@@ -1,0 +1,43 @@
+# Esercizi: tagliare
+
+## Problema 1
+
+[pl46-a]
+
+Tocca a Bianco.
+
+[right]
+
+[pl46-a-1]
+
+## Problema 2
+
+[pl46-b]
+
+Tocca a Bianco.
+
+[right]
+
+[pl46-b-1]
+
+## Problema 3
+
+[pr20-3]
+
+Tocca a Bianco.
+
+[right]
+
+[pr20-3-1]
+
+## Problema 4
+
+[pr20-4]
+
+Tocca a Nero.
+
+[right]
+
+[pr20-4-1]
+
+*Nota di questa edizione: il libro ha F 4 per la mossa 5, ma allora Bianco si collega in J 5. J 4 taglia fuori le cinque pietre bianche da J 3 a M 2, che sono perse.*

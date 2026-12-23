@@ -1,0 +1,123 @@
+# Exercises: “Oi otoshi”
+
+## Problem 1
+
+[pl45-a]
+
+White to play.
+
+[right]
+
+[pl45-a-1]
+
+## Problem 2
+
+[pl45-b]
+
+Black to play.
+
+[right]
+
+[pl45-b-1]
+
+## Problem 3
+
+[pl45-c]
+
+Black to play.
+
+[right]
+
+[pl45-c-1]
+
+## Problem 4
+
+[pl45-d]
+
+White to play.
+
+[right]
+
+[pl45-d-1]
+
+## Problem 5
+
+[pr19-5]
+
+White to play.
+
+[right]
+
+[pr19-5-1]
+
+## Problem 6
+
+[pr19-6]
+
+Black to play.
+
+[right]
+
+[pr19-6-1]
+
+## Problem 7
+
+[pr19-7]
+
+Black to play.
+
+[right]
+
+[pr19-7-1]
+
+*Note of this edition: the book ends here, but the position is still a “Ko”: White can take the stone at T 2 by playing at T 1, and Black must then make a threat elsewhere before he can retake. If White wins the “Ko,” the black group is lost.*
+
+## Problem 8
+
+[pr19-8]
+
+White to play.
+
+[right]
+
+[pr19-8-1]
+
+## Problem 9
+
+[pr19-9]
+
+White to play.
+
+[right]
+
+[pr19-9-1]
+
+## Problem 10
+
+[pr19-10]
+
+Black to play.
+
+[right]
+
+[pr19-10-1]
+
+## Problem 11
+
+[pr19-11]
+
+White to play.
+
+[right]
+
+[pr19-11-1]
+
+## Problem 12
+
+[pr19-12]
+
+Black to play.
+
+[right]
+
+[pr19-12-1]

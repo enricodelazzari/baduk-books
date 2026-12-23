@@ -1,0 +1,173 @@
+# Esercizi: giocare per il “Ko”
+
+## Problema 1
+
+[pl42-a]
+
+Tocca a Nero.
+
+[right]
+
+[pl42-a-1]
+
+## Problema 2
+
+[pl42-b]
+
+Tocca a Nero.
+
+[right]
+
+[pl42-b-1]
+
+[pl42-b-2]
+
+[pl42-b-3]
+
+## Problema 3
+
+[pl42-c]
+
+Tocca a Bianco.
+
+[right]
+
+[pl42-c-1]
+
+## Problema 4
+
+[pl42-d]
+
+Tocca a Nero.
+
+[right]
+
+[pl42-d-1]
+
+## Problema 5
+
+[pr16-5]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-5-1]
+
+## Problema 6
+
+[pr16-6]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-6-1]
+
+## Problema 7
+
+[pr16-7]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-7-1]
+
+## Problema 8
+
+[pr16-8]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-8-1]
+
+## Problema 9
+
+[pr16-9]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-9-1]
+
+## Problema 10
+
+[pr16-10]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-10-1]
+
+## Problema 11
+
+[pr16-11]
+
+Tocca a Nero.
+
+[right]
+
+[pr16-11-1]
+
+[pr16-11-2]
+
+*Nota di questa edizione: il libro ha T 19 per la mossa 5, ma Bianco prenderebbe le due pietre giocando in T 18. Con T 18 la posizione è un “Ko”, come nelle altre due sequenze.*
+
+[pr16-11-3]
+
+## Problema 12
+
+[pr16-12]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-12-1]
+
+*Nota di questa edizione: il libro ha S 3 per la mossa 2, dove c'è già una pietra nera. S 1 è la mossa che porta al “Ko”.*
+
+## Problema 13
+
+[pr16-13]
+
+Tocca a Nero.
+
+[right]
+
+[pr16-13-1]
+
+## Problema 14
+
+[pr16-14]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-14-1]
+
+## Problema 15
+
+[pr16-15]
+
+Tocca a Nero.
+
+[right]
+
+[pr16-15-1]
+
+## Problema 16
+
+[pr16-16]
+
+Tocca a Bianco.
+
+[right]
+
+[pr16-16-1]

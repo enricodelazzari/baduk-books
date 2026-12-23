@@ -1,0 +1,221 @@
+# Openings
+
+We will now insert ten examples of *openings*, as distinguished from “Joseki.” As already stated, these are by Murase Shuho. In these examples Black is supposed to make the best possible moves, and therefore White always finds himself at a disadvantage.
+
+## Opening I
+
+Black has a handicap of four stones.
+
+[pl25-1]
+
+**8.** Black R 10. Formerly in such a case as this Black played at R 7. This move replied to White’s move at O 3 and at the same time from a distance attacked White’s stones at R 14 and R 15. It is better to confine the last two stones by the text move.
+
+[pl25-2]
+
+**16.** Black P 10. This move is better than R 7.
+
+[pl25-3]
+
+**18.** Black R 4. This move is better than Q 3, which although it cuts off O 3 and R 3 would leave Black’s stone at R 10 weak.
+
+**28.** Black Q 18. Black is quite satisfied to have merely the necessary two “Me” in this corner, because he has a much larger territory to the left.
+
+[pl25-4]
+
+**33.** White M 4. This move is better than O 7 because Black could follow at N 3 in that case. Q 6 is a “Sute ishi” or sacrificed stone. It has the effect of forcing Black to play 34 O 8, and later on will help still further to narrow down Black’s territory. At the same time every attack on the Black position from the outside would be made more effective by the presence of this stone. Possibly it could also be used later in “Ko.” Black makes his 36th, 38th and 40th moves in order to secure his position which is weakened by the presence of the white stone at Q 6.
+
+[pl25-5]
+
+**49.** White R 18. Beginners would play at S 16 or Q 17.
+
+## Opening II
+
+Black has a handicap of four stones.
+
+[pl26-1]
+
+[pl26-2]
+
+**28.** Black Q 6. This move has the same effect as R 6.
+
+[pl26-3]
+
+**40.** Black C 11. This move is very important because it prevents the stone at C 12 from making a connection with that at C 8.
+
+[pl26-4]
+
+## Opening III
+
+Black has a handicap of three stones.
+
+[pl27-1]
+
+**8.** Black M 5. The following is also good.
+
+[pl27-v]
+
+White playing at Q 8 in order to prevent Black from playing at R 5.
+
+[pl27-2]
+
+**16.** Black R 11. Black cannot play at R 5 without seeing P 3 and 4 cut off.
+
+[pl27-3]
+
+*Note of this edition: in the picture of the book the stone of move 29 is black by mistake.*
+
+[pl27-4]
+
+**39.** White B 14. The ordinary answer to this is A 14, but this time Black cannot play in this way since White would follow at B 12 and thus threaten the black stones at C 8 and D 11.
+
+**45.** White A 15. Black could not occupy A 14 on his 42d and 44th moves.
+
+**50.** Black G 2. This move is necessary for the security of the Black position, and at the same time Black does not lose the “Sente” by this move.
+
+## Opening IV
+
+Black has a handicap of three stones.
+
+[pl28-1]
+
+**7.** White R 7. Formerly in this case White played at L 3 and Black replied at Q 6.
+
+[pl28-2]
+
+[pl28-3]
+
+**27.** White C 14. At this move White abandons P 3 and 4. If he replied to Black L 3, then there would follow:
+
+[pl28-v]
+
+Black has a decisive advantage.
+
+[pl28-4]
+
+**44.** Black K 2. The importance of this move, when a territory merely has the protection of L 3–L 5, has been commented on before.
+
+## Opening V
+
+Black has a handicap of two stones.
+
+[pl29-1]
+
+**9.** White C 8. F 17 is just as good. Then would follow:
+
+[pl29-v]
+
+*Note of this edition: from here the opening goes on after move 12, with White C 8 as move 9.*
+
+[pl29-2]
+
+**22.** Black Q 4. This move and 24–R 2 are necessary because of the white stones on line L.
+
+[pl29-3]
+
+**28.** Black F 12. This move is very good, otherwise White plays at E 16 and breaks into the Black position.
+
+**33.** White S 2. If Black plays at R 9, this move is necessary for the security of the white group.
+
+[pl29-4]
+
+**51.** White G 2. This is a fine move. By means of it Black is compelled to play at K 2 and White can occupy F 5 on his 53d move and thus escape, whereas without G 2 White could only have played at F 4, whereupon Black could have cut off the retreat at F 6.
+
+## Opening VI
+
+Black has a handicap of two stones.
+
+[pl30-1]
+
+**14.** Black L 17. Black could prevent White’s next move of E 15 by playing 14–G 15.
+
+[pl30-2]
+
+**19.** White F 15. “Shicho” is impossible because White already occupies Q 3.
+
+**20.** Black H 16. This move makes the Black position secure.
+
+[pl30-3]
+
+[pl30-4]
+
+**50.** Black J 3. White could not occupy this point without endangering the upper position.
+
+**56.** Black L 5. Black does not need to further defend his position E 17–P 10, because it surely has two “Me.”
+
+## Opening VII
+
+No handicap.
+
+[pl31-1]
+
+**12.** White O 3. From here the game might continue as follows:
+
+[pl31-v]
+
+But this is bad for Black.
+
+[pl31-2]
+
+**15.** Black N 4. M 3 would be just as good.
+
+**20.** White C 11. White abandons the stones at E 3 and G 3. If he were to play at G 4, Black would reply at C 11 with too great an advantage.
+
+**27.** Black J 5. Now the two white stones are cut off.
+
+[pl31-3]
+
+**29.** Black L 15. Black cannot venture any farther in.
+
+## Opening VIII
+
+No handicap.
+
+[pl32-1]
+
+[pl32-2]
+
+[pl32-3]
+
+**45.** Black R 11. Takes.
+
+**46.** White M 5. This move is necessary because Black’s position above it has become strong.
+
+**47.** Black O 13. The continuation would now be either 48 P 13, 49 O 15, or 48 O 15, 49 P 13.
+
+## Opening IX
+
+No handicap.
+
+[pl33-1]
+
+**10.** White C 11. White cannot play 10 at G 3 because Black would then occupy C 11.
+
+**18.** White C 8. Abandoning the stone at C 15.
+
+[pl33-2]
+
+**25.** Black R 9. If 25 were played at Q 8, 26 R 8 would be the result.
+
+**33.** Black S 7. This move insures a connection between the stones at R 5 and R 9.
+
+[pl33-3]
+
+**34.** White E 4. This move rescues No. 4.
+
+**44.** White N 13. This prevents Black from cutting at N 15 and Q 13.
+
+## Opening X
+
+No handicap.
+
+[pl34-1]
+
+[pl34-2]
+
+**19.** Black H 18. This move is much better than G 17.
+
+[pl34-3]
+
+**33.** Black G 12. H 14 would be bad.
+
+**46.** White R 17. A sacrifice.

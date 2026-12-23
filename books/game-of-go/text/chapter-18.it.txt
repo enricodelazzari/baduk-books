@@ -1,0 +1,3 @@
+# Problemi: attacchi reciproci (“Semeai”)
+
+È una combinazione dei primi due tipi di problemi, e ne differisce solo perché entrambi i giocatori hanno gruppi relativamente forti, così intrecciati che non possono vivere tutti e due, e la questione è quale dei due può uccidere l'altro per primo.

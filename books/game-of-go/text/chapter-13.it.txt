@@ -1,0 +1,221 @@
+# Aperture
+
+Inseriamo ora dieci esempi di *aperture*, distinte dai “Joseki”. Come si è già detto, sono di Murase Shuho. In questi esempi si suppone che Nero faccia le mosse migliori possibili, e quindi Bianco si trova sempre in svantaggio.
+
+## Apertura I
+
+Nero ha un handicap di quattro pietre.
+
+[pl25-1]
+
+**8.** Nero R 10. Un tempo, in un caso come questo, Nero giocava in R 7. Quella mossa rispondeva alla mossa di Bianco in O 3 e nello stesso tempo attaccava da lontano le pietre di Bianco in R 14 e R 15. È meglio confinare queste due ultime pietre con la mossa del testo.
+
+[pl25-2]
+
+**16.** Nero P 10. Questa mossa è meglio di R 7.
+
+[pl25-3]
+
+**18.** Nero R 4. Questa mossa è meglio di Q 3, che pur tagliando fuori O 3 e R 3 lascerebbe debole la pietra di Nero in R 10.
+
+**28.** Nero Q 18. A Nero basta avere in quest'angolo soltanto i due “Me” necessari, perché ha un territorio molto più grande a sinistra.
+
+[pl25-4]
+
+**33.** Bianco M 4. Questa mossa è meglio di O 7, perché in quel caso Nero potrebbe proseguire in N 3. Q 6 è un “Sute ishi”, o pietra sacrificata. Ha l'effetto di costringere Nero a giocare la mossa 34 in O 8, e più tardi aiuterà ancora a restringere il territorio di Nero. Nello stesso tempo ogni attacco dall'esterno alla posizione nera sarebbe reso più efficace dalla presenza di questa pietra. Forse la si potrebbe usare più tardi anche in un “Ko”. Nero gioca le mosse 36, 38 e 40 per mettere al sicuro la sua posizione, indebolita dalla presenza della pietra bianca in Q 6.
+
+[pl25-5]
+
+**49.** Bianco R 18. I principianti giocherebbero in S 16 o in Q 17.
+
+## Apertura II
+
+Nero ha un handicap di quattro pietre.
+
+[pl26-1]
+
+[pl26-2]
+
+**28.** Nero Q 6. Questa mossa ha lo stesso effetto di R 6.
+
+[pl26-3]
+
+**40.** Nero C 11. Questa mossa è molto importante, perché impedisce alla pietra in C 12 di collegarsi con quella in C 8.
+
+[pl26-4]
+
+## Apertura III
+
+Nero ha un handicap di tre pietre.
+
+[pl27-1]
+
+**8.** Nero M 5. Anche quella che segue è buona.
+
+[pl27-v]
+
+Bianco gioca in Q 8 per impedire a Nero di giocare in R 5.
+
+[pl27-2]
+
+**16.** Nero R 11. Nero non può giocare in R 5 senza vedersi tagliare fuori P 3 e 4.
+
+[pl27-3]
+
+*Nota di questa edizione: nella figura del libro la pietra della mossa 29 è nera per errore.*
+
+[pl27-4]
+
+**39.** Bianco B 14. La risposta comune a questa mossa è A 14, ma questa volta Nero non può giocare così, perché Bianco proseguirebbe in B 12 e minaccerebbe così le pietre nere in C 8 e D 11.
+
+**45.** Bianco A 15. Nero non ha potuto occupare A 14 con le mosse 42 e 44.
+
+**50.** Nero G 2. Questa mossa è necessaria per la sicurezza della posizione nera, e nello stesso tempo con essa Nero non perde il “Sente”.
+
+## Apertura IV
+
+Nero ha un handicap di tre pietre.
+
+[pl28-1]
+
+**7.** Bianco R 7. Un tempo, in questo caso, Bianco giocava in L 3 e Nero rispondeva in Q 6.
+
+[pl28-2]
+
+[pl28-3]
+
+**27.** Bianco C 14. Con questa mossa Bianco abbandona P 3 e 4. Se rispondesse a Nero L 3, seguirebbe questo:
+
+[pl28-v]
+
+Nero ha un vantaggio decisivo.
+
+[pl28-4]
+
+**44.** Nero K 2. L'importanza di questa mossa, quando un territorio ha soltanto la protezione di L 3–L 5, è già stata commentata.
+
+## Apertura V
+
+Nero ha un handicap di due pietre.
+
+[pl29-1]
+
+**9.** Bianco C 8. F 17 è altrettanto buona. Seguirebbe allora questo:
+
+[pl29-v]
+
+*Nota di questa edizione: da qui l'apertura prosegue dopo la mossa 12, con Bianco C 8 come mossa 9.*
+
+[pl29-2]
+
+**22.** Nero Q 4. Questa mossa e la 24 in R 2 sono necessarie a causa delle pietre bianche sulla linea L.
+
+[pl29-3]
+
+**28.** Nero F 12. Questa mossa è molto buona; altrimenti Bianco gioca in E 16 e irrompe nella posizione nera.
+
+**33.** Bianco S 2. Se Nero gioca in R 9, questa mossa è necessaria per la sicurezza del gruppo bianco.
+
+[pl29-4]
+
+**51.** Bianco G 2. È un'ottima mossa. Costringe Nero a giocare in K 2, e così Bianco può occupare F 5 con la mossa 53 e fuggire; senza G 2, invece, Bianco avrebbe potuto giocare soltanto in F 4, e allora Nero avrebbe potuto tagliargli la ritirata in F 6.
+
+## Apertura VI
+
+Nero ha un handicap di due pietre.
+
+[pl30-1]
+
+**14.** Nero L 17. Nero potrebbe impedire la prossima mossa di Bianco, E 15, giocando la 14 in G 15.
+
+[pl30-2]
+
+**19.** Bianco F 15. Lo “Shicho” è impossibile, perché Bianco occupa già Q 3.
+
+**20.** Nero H 16. Questa mossa mette al sicuro la posizione nera.
+
+[pl30-3]
+
+[pl30-4]
+
+**50.** Nero J 3. Bianco non potrebbe occupare questo punto senza mettere in pericolo la posizione in alto.
+
+**56.** Nero L 5. Nero non ha bisogno di difendere ancora la sua posizione E 17–P 10, perché ha sicuramente due “Me”.
+
+## Apertura VII
+
+Senza handicap.
+
+[pl31-1]
+
+**12.** Bianco O 3. Da qui la partita potrebbe continuare così:
+
+[pl31-v]
+
+Ma così va male per Nero.
+
+[pl31-2]
+
+**15.** Nero N 4. M 3 sarebbe altrettanto buona.
+
+**20.** Bianco C 11. Bianco abbandona le pietre in E 3 e G 3. Se giocasse in G 4, Nero risponderebbe in C 11 con un vantaggio troppo grande.
+
+**27.** Nero J 5. Ora le due pietre bianche sono tagliate fuori.
+
+[pl31-3]
+
+**29.** Nero L 15. Nero non può arrischiarsi più addentro di così.
+
+## Apertura VIII
+
+Senza handicap.
+
+[pl32-1]
+
+[pl32-2]
+
+[pl32-3]
+
+**45.** Nero R 11. Cattura.
+
+**46.** Bianco M 5. Questa mossa è necessaria perché la posizione di Nero al di sopra è diventata forte.
+
+**47.** Nero O 13. La continuazione sarebbe ora 48 P 13, 49 O 15, oppure 48 O 15, 49 P 13.
+
+## Apertura IX
+
+Senza handicap.
+
+[pl33-1]
+
+**10.** Bianco C 11. Bianco non può giocare la mossa 10 in G 3, perché Nero occuperebbe allora C 11.
+
+**18.** Bianco C 8. Abbandona la pietra in C 15.
+
+[pl33-2]
+
+**25.** Nero R 9. Se la 25 fosse giocata in Q 8, il risultato sarebbe la 26 in R 8.
+
+**33.** Nero S 7. Questa mossa assicura il collegamento tra le pietre in R 5 e R 9.
+
+[pl33-3]
+
+**34.** Bianco E 4. Questa mossa salva la pietra 4.
+
+**44.** Bianco N 13. Impedisce a Nero di tagliare in N 15 e Q 13.
+
+## Apertura X
+
+Senza handicap.
+
+[pl34-1]
+
+[pl34-2]
+
+**19.** Nero H 18. Questa mossa è molto meglio di G 17.
+
+[pl34-3]
+
+**33.** Nero G 12. H 14 sarebbe una cattiva mossa.
+
+**46.** Bianco R 17. Un sacrificio.

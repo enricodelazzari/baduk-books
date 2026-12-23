@@ -1,0 +1,125 @@
+# Esercizi: collegare gruppi
+
+## Problema 1
+
+[pl44-a]
+
+Tocca a Nero.
+
+[right]
+
+[pl44-a-1]
+
+[pl44-a-2]
+
+## Problema 2
+
+[pl44-b]
+
+Tocca a Bianco.
+
+[right]
+
+[pl44-b-1]
+
+## Problema 3
+
+[pl44-c]
+
+Tocca a Nero.
+
+[right]
+
+[pl44-c-1]
+
+## Problema 4
+
+[pl44-d]
+
+Tocca a Bianco.
+
+[right]
+
+[pl44-d-1]
+
+## Problema 5
+
+[pr18-5]
+
+Tocca a Nero.
+
+[right]
+
+[pr18-5-1]
+
+## Problema 6
+
+[pr18-6]
+
+Tocca a Bianco.
+
+[right]
+
+[pr18-6-1]
+
+## Problema 7
+
+[pr18-7]
+
+Tocca a Bianco.
+
+[right]
+
+[pr18-7-1]
+
+## Problema 8
+
+[pr18-8]
+
+Tocca a Nero.
+
+[right]
+
+[pr18-8-1]
+
+## Problema 9
+
+[pr18-9]
+
+Tocca a Nero.
+
+[right]
+
+[pr18-9-1]
+
+## Problema 10
+
+[pr18-10]
+
+Tocca a Nero.
+
+[right]
+
+[pr18-10-1]
+
+## Problema 11
+
+[pr18-11]
+
+Tocca a Bianco.
+
+[right]
+
+[pr18-11-1]
+
+## Problema 12
+
+[pr18-12]
+
+Tocca a Bianco.
+
+[right]
+
+[pr18-12-1]
+
+[pr18-12-2]

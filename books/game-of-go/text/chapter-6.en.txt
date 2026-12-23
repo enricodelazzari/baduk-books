@@ -1,0 +1,157 @@
+# Illustrative Game, Number II
+
+White: Murase Shuho, seventh degree.
+
+Black: Uchigaki Sutekichi, fifth degree.
+
+This game is taken from Korschelt, and the notes are his. In some of these notes will be found mere repetitions of matter that I have inserted in the preceding chapters, or which will be hereafter found in the chapter on “Joseki.” These notes are, however, very full and valuable, and a little repetition may have the effect of aiding the memory of the student, and will do no harm. Contrary to the custom, this game was played without handicaps.
+
+[pl15-1]
+
+**1.** Black R 16. In the beginning of the game the corners and margins are first occupied, because it is there that positions can most easily be taken which cannot be killed, and which also contain territory. From the edges and corners the player makes toward the center. This process is repeated in every game.
+
+**3.** Black Q 3. In taking a corner that is still vacant there is a choice among seven points; *e.g.*, in the corner designated as D 4, these points are D 3, D 4, D 5, C 4, C 5, E 3, and E 4. On the other hand, C 3 and E 5 are bad, because the territory which is obtained by C 3 is too small, and the adversary would reply to E 5 with D 4, by means of which E 5 would be cut off from the margin. Of moves that are good D 3–C 4 are the surest, and most frequently used. E 4–D 5 formerly were the favorite moves, but the preceding moves are now preferred to them. E 3–C 5 are seldom used. All of this, of course, applies to the corresponding points in the other three corners.
+
+**4.** White P 17. The attack could also be commenced at P 16.
+
+[pl15-2]
+
+**6.** White Q 6. Corresponding to No. 4, this move should have been played at R 5 or Q 5, but White plays on Q 6, because if he played on Q 5, Black would have replied at R 10 or R 9, and later White P 5 and Black O 4 would have followed, with the result that White has nothing, while Black has obtained two positions, one on O–Q and the other on R.
+
+[pl15-6a]
+
+**7.** Black O 4. Beginners would have replied to Q 6 with Q 5 or R 5. They attack their opponent at close quarters from the beginning, because they cannot take in the whole field at a glance. Their entire effort is to absorb the last stone that their opponent has played. When two beginners play together the battle moves slowly from a corner out over the board, and one side of the board is entirely filled with stones, while the other is completely empty. This is a sure sign of bad play. In the beginning the good players spread their stones over the board as much as possible, and avoid close conflicts.
+
+**8.** White D 15. The position D 15–D 17 is very strong, and players like to take it. This applies, of course, to the corresponding positions in other parts of the board, of which there are seven; *i.e.*, C 16–E 16, Q 3–Q 5, etc. As soon as one player gets a position of the kind his opponent often takes a similar position on the next move in order to balance the advantage gained by his adversary; this is something like castling in Chess.
+
+[pl15-3]
+
+**10.** White C 10. If White did not occupy this point, we might have the following continuation:
+
+[pl15-10a]
+
+And Black has the advantage, because White’s stones at C 7–E 7 can only get one “Me” on the edge of the board, and later on must seek a connection with some other group. By constantly harassing such endangered groups territory is often obtained.
+
+**11.** Black R 13. In place of taking this secure position on line R, Black should have attacked the white stone on P 17 with L 17, and in this way Black would have obtained positions on both line 17 and on line R.
+
+**12.** White C 5. White sees that Black plays too carefully, and therefore challenges him with a bold but premature attack that gives the whole game its character.
+
+[pl15-4]
+
+**20.** White H 3. As soon as Black answers this move, White will take territory on the right or left of H 3.
+
+**21.** Black G 2. Is played very carefully. K 3 would probably have been better. In that case White would have played H 5 in order to save H 3, whereupon this would have followed:
+
+[pl15-21a]
+
+Or White would have answered at K 4.
+
+**22.** White M 3. Two stones which mutually support each other on the margin of the board and form a position cannot be separated by more than two spaces; for instance, R 13–R 16. In that case the adversary cannot cut one off from the other. (Korschelt here inserts continuations similar to what we have shown in a preceding chapter.) Therefore, White’s twentieth and twenty-second moves are merely intended to fill territory that would otherwise fall to Black, and are not intended to form a new group.
+
+[pl15-5]
+
+**23.** Black H 2. The only correct answer would have been K 3, which would have separated White’s twentieth and twenty-second stones.
+
+**24.** White M 5. White seeks to form a connection with No. 6, which Black frustrates by his twenty-fifth move. It is of the greatest importance to prevent the union of groups which the adversary has formed on the margin, in order that they may remain weak, and require continuous defense.
+
+The player who has the “Sente” most of the time will generally be the victor.
+
+**26.** White Q 9. Is very necessary in order not to surrender the entire right side to Black.
+
+**27.** Black K 17. All good players agree that 27 should not have been played at K 17, but at L 17. This is difficult to understand because K 17 can be supported from both sides at G 17 and N 17, but L 17 is better because Black should be occupied not merely with taking a position, but more particularly with killing White’s fourth stone. In the sequel K 17 is actually taken by White.
+
+**28.** White H 17. This move has the effect of abandoning stone No. 4 at P 17. After Black’s twenty-ninth move at N 17, No. 4 could still escape by means of P 15, but giving it up brings more territory elsewhere than is there lost. It is a favorite device of strong players to apparently abandon a position to their adversary after first preparing it so that eventually it may live, or so that it may afterward aid in surrounding one of the adversary’s groups. The abandoned position often reawakens to life if the weaker adversary allows his surrounding group to be itself surrounded and taken before the capture of the abandoned position has been completed.
+
+[pl15-6]
+
+**32.** White K 3. It might have been better to have played at G 8. Then if Black replied at H 7, White could play at G 10, and the white territory in the neighborhood of line D would be very large. Certainly in that case H 3 would have been abandoned, but not M 3–M 5. Since 32 K 3 is purely defensive, Black gets the attack, and appreciably reduces the white territory in the neighborhood of line D.
+
+[pl15-32a]
+
+*Note of this edition: the book has C 10 here instead of G 10, but there is already a white stone at C 10 (move 10); G 10 is the most likely reading.*
+
+[pl15-7]
+
+**42.** White G 6. If this move had not divided the black groups, Black would have become too powerful.
+
+**44.** White E 9. This connects the two parts of the White position, which connection was threatened by Black’s thirty-third stone. Moreover, the “Sente” remains with White, because Black cannot allow his position to be broken into through F 10.
+
+[pl15-8]
+
+**52.** White R 11. The beginner will wonder that 52 Q 15 did not follow 51 R 15. This is because 53 R 10–54 R 9 would result, and White would be at a disadvantage. The moves 46–52 are part of a deeply thought-out plan on the part of White. Black could afford to ignore No. 4 as long as it stood alone. Thereupon White increases it by Nos. 48 and 50, and Black must accept the sacrifice, because otherwise Nos. 27–29 are threatened. By this sacrifice White gets the territory around No. 27, and also has an opportunity of increasing his position on line Q by his fifty-second move.
+
+[pl15-52a]
+
+**54.** White M 16. On the fifty-third move Black proceeds with the capture of Nos. 4, 48, and 50, while White on his fifty-fourth move hems in No. 27.
+
+**55.** Black H 16. This move is ignored by White because Black must reply to his fifty-sixth and fifty-eighth moves in order to save Nos. 29 and 53.
+
+[pl15-9]
+
+**67.** Black P 16. This is necessary to avoid the following continuation:
+
+[pl15-67a]
+
+And White has the advantage.
+
+[pl15-10]
+
+**73.** Black E 15. It is of the utmost importance to Black to occupy this point, for otherwise White would press far into his territory through this opening. He goes first, however, on his seventy-first move to R 5, because White must follow, and then to 73, because on this move he loses the “Sente.” Black could also have occupied S 5, to which White would have replied with S 6, because otherwise the following continuation would have occurred:
+
+[pl15-73a]
+
+And the White position is broken up. It is because Black played at E 15 too hastily and without first occupying S 5 that White can break up the Black position by the series of moves Nos. 74–82.
+
+**74.** White Q 5. Murase Shuho thought that 74 was a bad move and that S 5 would have been better. The game would then have continued as follows:
+
+[pl15-74a]
+
+He also thought that White’s moves from 76–82 were bad, because nothing in particular was accomplished by separating O 4 from O 6, since it was impossible to kill them.
+
+[pl15-11]
+
+[pl15-12]
+
+**91.** Black E 5. Black has played on this point because otherwise E 6–F 6 will die; thus: White E 5, Black F 5 takes, White E 5 retakes.
+
+[pl15-91a]
+
+**93.** Black G 4. This is intended to secure H 2, G 2 and G 3. The simplest way of doing this would be to play at F 2, but G 4 gains six more “Me” because F 3–F 4 may be regarded as taken.
+
+**94.** White H 14. From this point on, the territory in the center is filled up. Black and White seem to get it in about equal parts.
+
+[pl15-13]
+
+[pl15-14]
+
+**121.** Black A 7. This move is worthy of study.
+
+[pl15-15]
+
+[pl15-16]
+
+**152.** White M 6. Not at M 7, because that would lead to the loss of K 8–L 8.
+
+[pl15-17]
+
+[pl15-18]
+
+This is as far as the game is recorded in the Go magazine, published by Murase Shuho. A good player can now foresee the result at the cost of a little trouble. Black has won by five points.
+
+According to Korschelt’s view, the play would have proceeded as follows:
+
+[pl15-19]
+
+**203.** Black J 19. Takes.
+
+[pl15-20]
+
+[pl15-21]
+
+The stones that are still to be played are “Dame.” By playing these no “Me” can be either won or lost, and for the most part it makes no difference whether they are filled up by Black or White. These are as follows:
+
+O 15, N 16, H 5, H 6, F 13, E 13, H 9, H 15, F 10, E 12.
+
+*Note of this edition: the list of the book repeats some points (H 5, H 15, F 10 and E 13) and leaves out H 9.*
+
+Black has sixty-four “Me” and White fifty-seven “Me.”
