@@ -196,7 +196,7 @@ Il risultato fino a Bianco 20 è buono per Bianco, che è ancora in vantaggio.
 
 Il risultato è uno scambio su vasta scala dei gruppi contrassegnati. Nero cattura le pietre centrali e Bianco cattura la parte in alto a destra, ma il risultato è migliore per Nero.
 
-Questo significa che la connessione di Bianco in 18 è troppo avido.
+Questo significa che la connessione di Bianco in 18 è troppo avida.
 
 **Variante 76** (per Bianco 118)
 
@@ -272,7 +272,7 @@ Il risultato fino a Nero 129 fu un gran successo per Nero, e la partita si ribal
 
 Lee giocò in Bianco 130 per sostenere il suo gruppo centrale, ma la mossa non fece alcun punto. Avrebbe dovuto giocare invece in A, che sarebbe stato leggermente meglio per Bianco.
 
-In questa fase Nero 133 era una grossa mossa di finale in sente, e la risposta di Bianco in 134 era forzato.
+In questa fase Nero 133 era una grossa mossa di finale in sente, e la risposta di Bianco in 134 era forzata.
 
 **Variante 81** (per Bianco 124)
 

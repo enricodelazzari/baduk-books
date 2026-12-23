@@ -200,7 +200,7 @@ This means that when your opponent captures the ko, you must play elsewhere for 
 
 **Picnic Ko:** A *ko* in which one player has practically nothing to lose, and can hence fight it with the same gay abandon as one might enjoy a picnic. The original Japanese term, hanami ko, literally means ‘flower viewing ko’. This refers to the custom of enjoying the fleeting bloom of the cherry blossom, which often involves picnicking with family and friends.
 
-**Pincer:** A move which prevents or obstructs an opposing *group* from *extending* and establishing a *base*. In contrast to *checking* a group, pincering refers to *approaching* a group which has less prospect of a forming base and can be attacked.
+**Pincer:** A move which prevents or obstructs an opposing *group* from *extending* and establishing a *base*. In contrast to *checking* a group, pincering refers to *approaching* a group which has less prospect of forming a base and can be attacked.
 
 **Pinch:** The act of *wedging* into one side or the other of a *diagonal move*, threatening to cut. Also called ‘angle *wedge*’.
 
@@ -240,7 +240,7 @@ This means that when your opponent captures the ko, you must play elsewhere for 
 
 **Shoulder Hit:** A stone played on a diagonal point next to an opposing stone, where the opponent could make a *diagonal move*. Usually, shoulder hits are played from the direction of the center, *pressing* the opponent towards the edge.
 
-**Snapback:** A tactic for *capturing* a *string* of stones, whereby if the opponent captures your single stone, you recapture three or more stones in response. The mechanics of snapback are explained in Variation 156, in May (7).
+**Snapback:** A tactic for *capturing* a *string* of stones, whereby if the opponent captures your single stone, you recapture two or more stones in response. The mechanics of snapback are explained in Variation 156, in May (7).
 
 **Solid Extension:** A basic technique which forms a *string* of two stones, or extends an existing string in a straight line, by placing a stone so that it is directly adjacent to another friendly stone. See White 4 to 10 in Variation 54, in May (3).
 

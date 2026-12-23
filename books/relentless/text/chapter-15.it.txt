@@ -92,7 +92,7 @@ Al posto di Nero 6, Nero può anche giocare le mosse da Bianco B a D (come abbia
 
 Se invece Bianco connette in 3, Nero può giocare le mosse da 4 a 10.
 
-La difesa di Bianco 11 è necessario, per impedire a Nero di giocare lui stesso in Bianco 11. Questo significa che Nero ha il tempo di rinforzare in 12.
+La difesa di Bianco 11 è necessaria, per impedire a Nero di giocare lui stesso in Bianco 11. Questo significa che Nero ha il tempo di rinforzare in 12.
 
 Bianco 13 a prima vista sembra una risposta forte, ma Nero può tagliare in 14.
 

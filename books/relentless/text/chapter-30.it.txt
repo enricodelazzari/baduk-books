@@ -212,7 +212,7 @@ Poiché ignorare Bianco 1 si rivelò efficace per Nero, alcuni giocatori cominci
 
 [v3-12]
 
-L'invasione di Bianco in 1 è molto severo, il che lo rende difficile da ignorare. Dividere le pietre di Bianco con Nero 2 è una risposta di buon senso.
+L'invasione di Bianco in 1 è molto severa, il che la rende difficile da ignorare. Dividere le pietre di Bianco con Nero 2 è una risposta di buon senso.
 
 Se Nero gioca 2 in A, Bianco si limiterà a connettere in Nero 2. In tal caso il gioco di Nero sarebbe considerato lento e Nero B finirebbe per essere troppo concentrato.
 
