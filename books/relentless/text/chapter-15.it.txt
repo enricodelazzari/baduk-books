@@ -254,7 +254,7 @@ Ecco perché nella partita Bianco abbandonò dopo Nero 251.
 
 [d1-32]
 
-**251 mosse: Nero ha vinto per abbandono.**
+**251 mosse: Nero vinse per abbandono.**
 
 Dopo Nero 251, nell'angolo in basso a sinistra ci sarà o un ko o un seki. In entrambi i casi, Bianco dovrebbe abbandonare. Per i dettagli, vedi le varianti da 142 a 144 (qui sopra).
 

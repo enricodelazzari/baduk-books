@@ -208,7 +208,7 @@ La sequenza fino a Bianco 10 sarebbe un disastro per Nero.
 
 [d3-28]
 
-**222 mosse: Bianco ha vinto per abbandono.**
+**222 mosse: Bianco vinse per abbandono.**
 
 Bianco guadagnò qualche punto fino a 222, ed era in vantaggio di circa cinque punti sul goban quando Nero abbandonò.
 

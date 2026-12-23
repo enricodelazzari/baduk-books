@@ -1,0 +1,305 @@
+# Aprile (4): Chi sonda trova
+
+**Diagramma 18** (mosse 102–120)
+
+[d4-18]
+
+Lee si pentì di Bianco 102, e in seguito disse che era stato un errore. Bianco avrebbe dovuto invece giocare in A, e allora Nero 113 non sarebbe stato niente di speciale.
+
+La combinazione di Bianco 110 e 112 era un altro piccolo errore. Saltare in Nero 119 sarebbe stato meglio.
+
+Il filo di Nero 113, tagliente come un rasoio, balenò alla luce mentre la pietra toccava il goban. Lee non si aspettava questa mossa e fu costretto a parare in tutta fretta. Bianco 114 era la risposta migliore, ma non fu di grande aiuto a Bianco.
+
+Il colpo da maestro di Nero in 113 costrinse Bianco a difendere in 120, e così Nero conservò il sente. Tutto questo scaturì dalla meravigliosa sonda di Nero B. Con un po' di pazienza, Nero poté godersi i frutti del lavoro fatto in precedenza.
+
+**Variante 84** (per Bianco 110)
+
+[v4-84]
+
+Bianco dovrebbe saltare in 1 invece di giocare 110 come nella partita.
+
+Nero tormenterà il gruppo di Bianco in basso a destra con Nero 2, 4 e 6, ma la partita è ancora molto combattuta.
+
+Dopo Nero 6, Bianco può fare tenuki, essendo riuscito a difendere ancora una volta in sente in basso a destra.
+
+**Variante 85** (per Nero 113)
+
+[v4-85]
+
+Se Nero attacca a contatto in 1 (invece di 113 come nella partita), Bianco giocherà hane in 2.
+
+Se ora Nero cerca di giocare in 7, Bianco può estendere in 8 e catturare la sua pietra.
+
+Il risultato è ben diverso da quello della partita.
+
+**Variante 86** (per Nero 113)
+
+[v4-86]
+
+Se Nero gioca semplicemente il cappello in 1, Bianco ridurrà la zona centrale di Nero con le mosse fino a Bianco 8, e la partita sarà leggermente migliore per Bianco.
+
+**Variante 87** (per Bianco 114)
+
+[v4-87]
+
+Vediamo perché Nero A (il 113 qui sopra) era una mossa brillante.
+
+Se Bianco risponde a Nero A con Bianco 1 e 3, Nero scatenerà una formidabile combinazione con le mosse da 4 a 10.
+
+Nero 10 rende miai B e C, e Bianco è nei guai.
+
+Se Bianco gioca 7 in Nero 10, a Nero basta giocare in Bianco 7.
+
+Se, invece di Bianco 9, Bianco difende l'angolo in Nero 10, Nero irrompe nel territorio di Bianco con 9.
+
+**Variante 88** (per Bianco 114)
+
+[v4-88]
+
+Se Bianco risponde a Nero 4 con Bianco 5, Nero guadagnerà un'enorme quantità di punti al centro, fino a 10.
+
+**Variante 89** (per Bianco 114)
+
+[v4-89]
+
+Estendere con Bianco 1 è il tentativo di resistenza più forte di Bianco, ma Nero sfonderà comunque con le mosse fino a 16.
+
+Se, invece di Bianco 15, Bianco salva il lato sinistro giocando in Nero 16, Nero estenderà in Bianco 15, rendendo miai A e B.
+
+Se Bianco usa 7 per ripiegare in Nero 10, Nero taglia comunque in 8 e Bianco non può catturare nessuna pietra nera.
+
+Se con Bianco 9 Bianco collega in Nero 10, Nero spingerà in C e le pietre di taglio di Bianco (quella contrassegnata e Bianco 1) saranno in pericolo.
+
+**Variante 90** (per Bianco 120)
+
+[v4-90]
+
+Dopo Nero 119 (in Nero A), nella partita Bianco difese con 120 in B.
+
+Se Bianco invece spinge in 1, Nero può di nuovo fare un peep in 2, giocare il clamp in 4 e stringere con 6.
+
+Se Bianco cerca di resistere, Nero catturerà le pietre d'angolo di Bianco con le mosse fino a Nero 12.
+
+Il momento e il punto scelti per Nero 4 sono molto importanti, come vedremo tra poco.
+
+**Variante 91** (per Bianco 120)
+
+[v4-91]
+
+Bianco può aumentare le sue libertà spingendo verso l'esterno a forza di atari, con le mosse da 11 a 17, e collegando in 19.
+
+Nero 20 però è un punto vitale e 28 è un tesuji da corsa alle libertà. Bianco 29 impedisce a Nero di fare due occhi, ma con lo scambio Nero guadagna libertà.
+
+Alla fine Nero vincerà questa corsa alle libertà.
+
+Anche se Bianco cerca di cominciare un ko con le mosse da A a C, a Nero non succederà niente di male finché si limita a riempire dall'esterno le libertà di Bianco con le mosse da D a F.
+
+**Variante 92** (per Bianco 120)
+
+[v4-92]
+
+Il clamp di Nero in Bianco 9 nelle varianti precedenti era molto importante, perché Nero 4 e 8 non funzionano.
+
+Se Nero continua con 10 e 12, Bianco può catturare le pietre d'angolo di Nero con le mosse fino a Bianco 23.
+
+## Lo spessore paga anche nel finale
+
+**Diagramma 19** (mossa 121)
+
+[d4-19]
+
+La partita si capovolse quando Nero bloccò in 121. Contiamo e vediamo quanto era grande il vantaggio di Nero.
+
+**Nero:**
+
+Lato destro: 48, dal lato inferiore fino al centro: 25 e in alto: 4.
+
+Totale: *77 punti*.
+
+**Bianco:**
+
+Lato sinistro: 54, lato superiore: 6, lato inferiore: 10 e komi: 7,5.
+
+Totale: *77,5 punti*.
+
+La partita sembra ancora molto combattuta, ma Nero ha più potenziale al centro e può aspettarsi di guadagnare più punti di Bianco nel finale. Questo perché le pietre di Nero nel complesso sono più forti, il che gioca a suo favore e gli assicura dei punti invisibili.
+
+In altre parole, Nero può minacciare e tormentare Bianco più di quanto Bianco possa tormentare lui. Perciò nel finale questi punti invisibili si concretizzeranno in punti veri.
+
+Se per ora tutto questo non vi è del tutto chiaro, non preoccupatevi. Osserveremo come Nero tormenta Bianco per tutto il resto della partita, per vedere come lo spessore compie la sua magia nel finale.
+
+## Prendi la strada meno battuta, soprattutto se sei indietro
+
+**Diagramma 20** (mosse 122–144)
+
+[d4-20]
+
+Lee rinforzò con Bianco 124, ma era già in svantaggio.
+
+Nero giocò atari con 125, e per Bianco l'idea giusta era muoversi verso il centro con Bianco 126.
+
+Lee scelse di proseguire verso il centro con Bianco 128 e 130. Questa strada rese il finale più complicato. Quando si è indietro, conviene cercare varianti interessanti anziché sequenze facili da prevedere.
+
+Con le mosse fino a Bianco 142, Bianco isolò il gruppo di Nero in alto, con l'intenzione di guadagnare qualche punto tormentandolo. Non era però facile farlo, perché Bianco doveva preoccuparsi anche delle proprie debolezze.
+
+**Variante 93** (per Bianco 124)
+
+[v4-93]
+
+Invece di Bianco 124 come nella partita, Bianco potrebbe anche estendere in 1.
+
+La partita è ancora molto combattuta, ma è leggermente migliore per Nero.
+
+**Variante 94** (per Bianco 126)
+
+[v4-94]
+
+Se Bianco taglia con 1 e 3, invece di mettere piede nella zona centrale di Nero con A (Bianco 126), Nero farà un sacrificio in sente e costruirà un enorme territorio al centro.
+
+Nero 8 è un bel tesuji nel mezzo di questa sequenza. Rende miai Bianco 9 e Nero 10.
+
+**Variante 95** (per Bianco 130)
+
+[v4-95]
+
+Se Bianco salva le sue pietre contrassegnate con 1, Nero difenderà la zona centrale con 4.
+
+Per Nero questo è ancora leggermente migliore. La differenza è di circa 1,5 punti.
+
+**Variante 96** (per Bianco 144)
+
+[v4-96]
+
+In termini locali, lo spazio per gli occhi di Nero in alto potrebbe sembrare non ancora sistemato, ma in questa posizione c'è un aji grazie al quale il gruppo di Nero è già vivo.
+
+Se Bianco cerca di attaccare con 1, tagliare con Nero 2 è un delizioso tesuji. Nero 6 diventa sente, quindi Nero può vivere facilmente con le mosse fino a 8.
+
+**Variante 97** (per Bianco 144)
+
+[v4-97]
+
+Se Bianco cerca di resistere con 3, Nero può contrattaccare e distruggere in sente la forma d'occhio di Bianco con le mosse fino a 15.
+
+Nero continua a non avere problemi a vivere, perché 14 crea mezzo occhio in sente.
+
+Dopo Nero 16, A e B sono miai per Nero e Bianco è in grossi guai.
+
+## Anche le pietre morte valgono ancora qualcosa
+
+**Diagramma 21** (mosse 145–157)
+
+[d4-21]
+
+Bianco 146 vanificò la variante precedente, quindi Nero dovette assicurarsi la vita con le mosse fino a 149. Anche difendere con Nero 157 era necessario, perché Bianco A aveva ancora un po' di vita. Questo significa che Bianco 154 e 156 erano sente.
+
+**Variante 98** (per Nero 157) – 14 in 8
+
+[v4-98]
+
+Se Nero non difende l'angolo in basso a destra, e gioca invece in 1 o altrove, Bianco può mobilitare Bianco A con 2, 4 e 6.
+
+La sequenza fino a Bianco 12 mostra una buona tecnica per ridurre le libertà di Nero nell'angolo, e Bianco 14 (in 8) è un tesuji che rende miai 10 e B.
+
+Con le mosse fino a Bianco 14 l'intero angolo di Nero viene catturato, quindi dopo Bianco 2 Nero dovrebbe scendere a un compromesso.
+
+## Tormenta i gruppi deboli e ruba loro i soldi della merenda
+
+**Diagramma 22** (mosse 158–173)
+
+[d4-22]
+
+L'hane di Bianco 162 era una grossa mossa di finale in inverso sente, del valore di cinque punti. Bianco guadagnò i quattro punti contrassegnati dentro il suo territorio (impedendo l'hane in sente di Nero in Bianco 164) e Nero perse un punto in 163.
+
+Come regola pratica, le mosse in inverso sente hanno lo stesso valore della mossa in sente che impediscono.
+
+Nero tormentò Bianco con Nero 167. Lee non poté salvare le sue tre pietre e dovette invece difendere con Bianco 170.
+
+Anche Bianco 172 era inevitabile, e con Nero 173 Nero rubò a Bianco i soldi della merenda (le pietre segnate con il quadrato).
+
+Nelle mosse da Nero 167 a 173 si vede chiaramente la forza dello spessore nel finale. Osservate come il territorio di Bianco abbia inevitabilmente ceduto alle angherie incessanti di Nero, sostenute dallo spessore. La partita era praticamente finita.
+
+**Variante 99** (per Bianco 162)
+
+[v4-99]
+
+Se Bianco gioca invece in 3, l'hane di Nero 4 sarà fastidioso per Bianco.
+
+Ripiegare con Bianco 5 è la mossa corretta, ma Nero ha ridotto molto in sente l'angolo di Bianco.
+
+Con le mosse fino a Bianco 9 si vede la giustificazione dei punti contrassegnati nel diagramma qui sopra. In questa variante il territorio di Bianco è più piccolo di quattro punti e quello di Nero è più grande di un punto.
+
+Dopo 6, Nero sta chiaramente vincendo la partita.
+
+**Variante 100** (per Bianco 162) – 9 in 4
+
+[v4-100]
+
+Se Bianco gioca hane in 5 e non vuole combattere un ko, Nero può vivere nell'angolo con le mosse da 6 a 12.
+
+Dato che il territorio di Nero in basso non è grande ed è già piuttosto solido, in questo scambio è Bianco ad avere la peggio.
+
+Bianco può solo aspettarsi di scambiare più avanti A con B in sente, e non riuscirà a catturare nulla con C.
+
+Se la zona in basso fosse un territorio grande e prezioso, e non fosse possibile rispondere ad A in B, uno scambio del genere potrebbe essere accettabile per Bianco.
+
+Se, invece di Bianco 11, Bianco gioca in D, la sequenza Nero in Bianco 11, Bianco E, Nero A, Bianco in Nero 8 e Nero F schiaccia Bianco.
+
+**Variante 101** (per Bianco 162) – 10 in 4
+
+[v4-101]
+
+Bianco può resistere con 9 e cominciare un ko, ma per Nero è un ko da picnic.
+
+**Variante 102** (per Bianco 170)
+
+[v4-102]
+
+Se, invece di Bianco 170 come nella partita, Bianco salva le tre pietre con 1, Nero strizzerà in sente con le mosse fino a Bianco 9.
+
+Bianco dovrà comunque catturare più avanti le due pietre di taglio, quella contrassegnata e Nero 2 (in A e in B), quindi il suo territorio si affloscerà come un sacchetto di carta.
+
+A questo punto Nero è in vantaggio di circa 2,5 punti.
+
+**Variante 103** (per Bianco 172)
+
+[v4-103]
+
+Dopo Nero A (171), se Bianco cerca di salvare le sue tre pietre con 1, Nero giocherà 2 e 4 in sente, prima di tagliare in 6.
+
+Il gruppo contrassegnato di Bianco ha un solo occhio, quindi la partita è finita.
+
+**Variante 104** (per Bianco 172)
+
+[v4-104]
+
+Anche se Bianco collega in 5, Nero catturerà semplicemente una pietra con 6.
+
+Bianco non può salvare tutte le sue pietre, perché A e B sono miai per Nero.
+
+## Gu Li pareggia il conto
+
+**Diagramma 23** (mosse 174–179)
+
+[d4-23]
+
+**179 mosse: Nero vinse per abbandono.**
+
+A questo punto Nero era in vantaggio di 3,5 punti, e Lee abbandonò. Il punteggio complessivo del Jubango era ora di 2–2, e Gu Li era in serie positiva.
+
+Per essere una partita tra Gu Li e Lee Sedol, fu piuttosto tranquilla, ma se guardate con attenzione vedrete che sotto la superficie c'erano molti conflitti sottili. Non arrivarono sul goban perché entrambi i giocatori leggevano in profondità, ma studiando bene la partita scoprirete molte varianti interessanti.
+
+I giocatori cominciarono con uno schema nuovo fino a Nero 27 (A), e la partita rimase ben equilibrata fino a 75 (B).
+
+Lee giocò alcune mosse troppo prudenti con Bianco 76 (C) e 82 (D), e Gu prese l'iniziativa con Nero 83 (E) e 85 (F).
+
+Nero 113 (G) fu la mossa vincente, e in seguito Gu non diede a Lee alcuna possibilità di recuperare.
+
+Fu una partita insolita per Lee e Gu. Primo, non ci fu un combattimento senza quartiere. Secondo, l'apertura era giocabile per entrambi e nel mediogioco Lee pensava di essere in testa (quando giocò Bianco C e D). Terzo, Gu passò in vantaggio in vista del traguardo e il suo finale fu eccellente.
+
+Contro Gu, di solito Lee è in svantaggio dopo l'apertura e recupera nel finale, ma questa volta Gu non lo permise.
+
+Per Lee era la quarta sconfitta consecutiva contro Gu (contando le partite di altre competizioni). Tra questi due giocatori non c'erano mai state quattro vittorie di fila, quindi la partita successiva era molto importante. Se Lee non fosse riuscito presto a invertire la rotta della sfida, la situazione sarebbe diventata disperata.
+
+Dopo la partita, i due giocatori la analizzarono insieme per quasi un'ora. Alla cena che seguì, inoltre, parlarono e bevvero molto, tornando buoni amici davanti a una birra.
+
+Entrambi diedero il meglio di sé in ogni partita, ma una volta finito di giocare continuavano ad andare d'accordo. Sono molto fortunati a essere così buoni amici, oltre che rivali.

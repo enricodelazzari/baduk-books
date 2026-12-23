@@ -48,3 +48,4 @@ The choices of the Italian translation of Relentless; for the other terms, the [
 - (40–41, review) block = bloccare (not “chiudere la strada”, which is only block off); connect under (at the top edge) = collegarsi lungo il bordo; stable (group) = stabile; offense = attacco
 - (53–56, review) loose stones = pietre larghe, attack tightly / loosely = attaccare da vicino / da lontano (confirmed); "is snapback" = è uno snapback; grind (push heavily) = avanzata pesante; timing of a move = momento
 - (42–43, review) to regret a move = pentirsi di una mossa (“Lee si pentì di Bianco 102”), not “rimpiangere”; review a game together = analizzare insieme la partita; “thick” of a finished territory = solido; on a winning streak = in serie positiva
+- (42-43) the result line is always "vinse", never "ha vinto".
