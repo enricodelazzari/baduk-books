@@ -1,0 +1,21 @@
+{
+ "p4-1": "(;SZ[19]AB[cc]VW[aa:jj];W[dd];B[cd];W[de];B[eb];W[gd];B[bf];W[dh])",
+ "p4-2": "(;SZ[19]AB[cc]AW[dd]VW[aa:jj];B[cd]MN[2];W[dc];B[de])",
+ "p5-1": "(;SZ[19]AB[cc]AW[dd]VW[aa:jj];B[cd]MN[2];W[df];B[de])",
+ "p5-2": "(;SZ[19]AB[cc][cd][de]AW[dd][df]TR[dd]VW[aa:jj];W[ee]MN[5];B[ce];W[ef];B[cg];W[fc])",
+ "p5-3": "(;SZ[19]AB[cc][cd][de]AW[dd][df]TR[dd]VW[aa:jj];W[ee]MN[5];B[ce];W[ed];B[ef];W[dg];B[ff])",
+ "p6-1": "(;SZ[19]AB[cc][cd]AW[dd]VW[aa:jj];W[df];B[ed])",
+ "p6-2": "(;SZ[19]AB[cc][cd][ed]AW[dd][df]VW[aa:jj];W[dc]MN[3];B[ec];W[db];B[de];W[ee];B[ce];W[eb])",
+ "p6-3": "(;SZ[19]AB[cc][ec][cd][ed][ce][de]AW[db][eb][dc][dd][ee][df]VW[aa:jj];B[fb]MN[10];W[fc];B[fd];W[gc];B[fe];W[ef];B[gb];W[hb];B[hc];W[gd];B[ib];W[hd];B[ic];W[gf])",
+ "p6-4": "(;SZ[19]AB[cc][ec][cd][ed][ce][de]AW[db][eb][dc][dd][ee][df]VW[aa:jj];B[gc]MN[10];W[fb];B[gb];W[fc];B[fd];W[gd];B[fe];W[hd];B[ic];W[ef];B[ff];W[cb];B[bb];W[ba];B[ab];W[cf];B[bf];W[bg];B[af])",
+ "p6-5": "(;SZ[19]AB[cc]LB[be:A][ce:B][cf:C]VW[aa:jj];W[dd])",
+ "p7-1": "(;SZ[19]AB[cc]LB[df:A]VW[aa:jj];W[dd];B[be];W[dc];B[cb];W[hc])",
+ "p7-2": "(;SZ[19]AB[cc]VW[aa:jj];W[dd];B[ce];W[cd];B[bd];W[be];B[bf];W[bc];B[ae];W[cb])",
+ "p7-3": "(;SZ[19]AB[cc]VW[aa:jj];W[dd];B[ce];W[cd];B[bd];W[bc];B[bb];W[be];B[ac];W[cf])",
+ "p7-4": "(;SZ[19]AB[cc]VW[aa:jj];W[dd];B[ce];W[cd];B[bd];W[bc];B[be];W[cb])",
+ "p8-1": "(;SZ[19]AB[cc]VW[aa:jj];W[dd];B[cf];W[cd];B[fc];W[dc];B[bb])",
+ "p8-2": "(;SZ[19]AB[cc][cf]AW[cd][dd]VW[aa:jj];B[fc]MN[4];W[fd];B[gd];W[ec];B[fe];W[ed])",
+ "p8-3": "(;SZ[19]AB[cc][cf]AW[cd][dd]VW[aa:jj];B[fc]MN[4];W[fd];B[gd];W[fe];B[dc];W[ec];B[eb];W[ed];B[gb];W[ge];B[hd];W[di])",
+ "p8-4": "(;SZ[19]AB[cc][cd]AW[dd][de]VW[aa:jj];B[eb];B[fd]MN[3])",
+ "p8-5": "(;SZ[19]AB[cc][cd]AW[dd][de]LB[ec:A][fc:B][hb:x]VW[aa:jj];B[dc];B[fd]MN[3])"
+}

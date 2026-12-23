@@ -1,0 +1,149 @@
+# Chapter Twelve: Outnumbered
+
+## 12.1 Calculated risks
+
+There are several good reasons why you may want to leave a situation on the board, and play away. In the realm of tactics, you may wish to ignore a *ko* threat, or ladder-breaker. That is, you expect a greater advantage by playing elsewhere. There can also be good strategic reasons. Opening strategies from hundreds of years ago showed both players ignoring the plays of the other. In fact the vast development of corner opening theory has probably adversely affected amateur play, in the particular way that players are reluctant to ignore the other's moves. This can result in the failing of *following the opponent round the board*.
+
+Naturally it is much easier to employ the strategy of leaving situations unfinished, if one can calculate in advance the risks involved.
+
+[p169-1]
+
+When Black ignores White 1, White normally plays next at 3.
+
+[p169-2]
+
+Then Black can slip out of the corner at 4, to establish a group on the side with 6. The Black corner stone may still be useful. White has another option for attack, namely to play 3 at A. However Black at B is a normal answer (cf. section 3.5L) and Black will survive unless White is very strong locally.
+
+## 12.2 Ignoring a one-point pincer
+
+The examples in this section have a common theme: the consequences of ignoring a one-point pincer.
+
+[p170-1]
+
+White can live by wedging in at 2. White at 8 is correct; playing at A lives as well, but after Black B the cutting point at C becomes unimportant.
+
+[p170-2]
+
+White 4 threatens both A and B.
+
+[p170-3]
+
+White should avoid ignoring the high pincer.
+
+[p170-4]
+
+Black becomes very thick. This sort of exchange early in the game will make fighting hard for White.
+
+In the case of a high approach, it is the low pincer that most needs an answer.
+
+[p170-5]
+
+Black does well with 1, since White can't prevent connection. White plays the bulge point 2, then waits for a moment to play at A.
+
+[p170-6]
+
+Another way for Black to play, leaving the White stones rather heavy.
+
+[p171-1]
+
+When the pincer stone is on the fourth line, White can ignore another play, and then seek life in the corner with 4 and 6. This is an example of *sabaki* (Chapter 15).
+
+[p171-2]
+
+Black 1 here is a bad idea. White's *ponnuki* capture with 6 makes resilient shape.
+
+The one point pincer after the 4-4 point is frequent in modern professional go.
+
+[p171-3]
+
+The usual continuation is based on section 5.3.
+
+[p171-4]
+
+The 3-3 invasion is another simple way to answer Black 1. Black becomes thick, but in *gote*; Black 9 could be at 10 also.
+
+[p171-5]
+
+When White has played the slide into the corner and then ignored the pincer, the odd diagonal 2 is the way to make shape after Black 1.
+
+[p171-6]
+
+Both of these variations are reasonable for White, in the local position. Black 7 at 8 would be passive, and White would make good shape easily using the threat of A.
+
+## 12.3 Around enclosures
+
+It is inevitable to feel some local disadvantage in playing near a well-fortified enclosure. These examples are about building viable shape.
+
+[p172-1]
+
+The contact play White 2 is a good defensive resource.
+
+[p172-2]
+
+Black 3 in this diagram is a little passive. White 6 and 8 are light.
+
+[p172-3]
+
+If Black plays 3 as *hane* on top, White can resort to a *ko*.
+
+[p172-4]
+
+Another passive reply by Black. White jumps out, aiming at A and B.
+
+[p172-5]
+
+When Black replies at 5 here, White 6 is good. Black 7 and White 8 in this diagram are natural; White retains some hope of playing later at A. White is happy to be jumping ahead out into the centre.
+
+[p172-6]
+
+This immediate cut by Black is a big failure.
+
+[p173-1]
+
+This diagram and the next ones look at direct, frontal approaches to other enclosures. In this case White 3 is a vital point to make shape (outside, cf. section 10.3; White can also play at A for life in the corner, depending on the overall position).
+
+[p173-2]
+
+White can be satisfied with the good shape built in this diagram.
+
+[p173-3]
+
+With the two-point enclosure, White can take immediate action with 3 and 5.
+
+[p173-4]
+
+White will live, though Black becomes thick.
+
+[p173-5]
+
+In the case of the one-point enclosure, White 1 isn't a good idea. White 3 at the 3-3 point looks interesting, but White shouldn't expect a good result.
+
+[p173-6]
+
+Black can secure the corner, and take *sente* to deal with the left side. Comparing with the two-point enclosure variation just given, White has done poorly. In any case, White must be acutely aware of the key points of the particular enclosure in planning a defence.
+
+## 12.4 Two plays against the star point
+
+The normal reasons for the appearance of these shapes would be *ko* threats or ladder-breakers ignored.
+
+[p174-1]
+
+[p174-2]
+
+After 1 and 3, Black can make shape by playing to preserve symmetry at 4. Then White simply connects with 5. The point is that neither *atari* play at A or B is very good. Black takes advantage of this by sliding out to 6.
+
+[p174-3]
+
+If White does play *atari* we can expect a result like in this diagram. White hasn't made the most of this position.
+
+[p174-4]
+
+If Black had descended White would develop in a similar way, but with much more influence.
+
+[p174-5]
+
+That means also that White 3 here is questionable.
+
+[p174-6]
+
+Black can answer with 4. White A, Black B returns us to a previous variation. But White B, Black A is a tough fight, when White wants a clear advantage.

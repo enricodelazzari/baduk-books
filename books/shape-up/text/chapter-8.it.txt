@@ -1,0 +1,169 @@
+# Capitolo otto: I misteri dello schema contatto-estensione
+
+## 8.1 I punti di taglio comuni
+
+[p114-1]
+
+Nero gioca questo schema contatto-estensione per diventare solido e superare la linea di guadagno. In realtà, però, lascia diversi punti di taglio (A per Bianco, D dopo Bianco B, Nero C, ed E per Nero).
+
+[p114-2]
+
+Mosse trabocchetto (il punto di taglio di Bianco conta moltissimo). Un combattimento di *ko*, e Nero ha una minaccia in A.
+
+[p114-3]
+
+Qui, dopo Nero 14, Bianco è nei guai.
+
+[p115-1]
+
+Spingere in avanti senza complimenti è di solito un male per Nero (a meno che Bianco non si ritrovi con una cattiva forma da *hane* a causa di una pietra nera in un punto “x”).
+
+[p115-2]
+
+Qui la mossa diagonale 1, più sottile e normalmente migliore, minaccia di tagliare in 3.
+
+[p115-3]
+
+Un trucco tattico per Bianco in questa forma.
+
+[p115-4]
+
+Quando Bianco ha già l'estensione con la pietra contrassegnata, al taglio in 1 dovrebbe rispondere con 2 e non con 3, così evita di diventare troppo concentrato e dà a Nero una cattiva forma. Bianco ha ora mosse forzanti in A o in B.
+
+[p115-5]
+
+Se Bianco spinge verso il centro, Nero deve giocare 2: è un punto d'onore. Ora Bianco taglia con 3 e Nero difende in buona forma con 4. Bianco 9 è un'idea possibile, che mira ad A e B.
+
+[p115-6]
+
+Bianco 5 prepara la tattica del blocco a *ko* (sezione 5.6), ma Nero la evita. Ora Nero deve attaccare con energia sul lato superiore, perché Bianco ha fatto un'ottima forma a sinistra.
+
+## 8.2 Il doppio avvicinamento
+
+[p116-1]
+
+Nero 2 in risposta al secondo avvicinamento di Bianco in 1 è un'apertura veneranda. Nero 6 è del tutto sicuro, perché Bianco 1 è sulla terza linea.
+
+[p116-2]
+
+Nella maggior parte dei casi questa sequenza di taglio è una perdita per Bianco.
+
+[p116-3]
+
+La sequenza standard, con diverse mosse che potrebbero facilmente sfuggire; per esempio Nero 10 in risposta a Nero 9 evita un possibile taglio.
+
+*Nota di questa edizione: nel diagramma la mossa 9 è di Bianco.*
+
+[p116-4]
+
+Il senso di 16 è che impedisce questo attacco con il clamp.
+
+[p116-5]
+
+Bianco non dovrebbe giocare *atari* (pietra contrassegnata), altrimenti il clamp fallisce: Nero 4 impedisce Bianco A.
+
+[p116-6]
+
+Nero può invece giocare 1 per coprire il punto debole nell'angolo. Giocando in 2, quindi, Bianco permette a Nero di prendere *sente*. È forse difficile definire Bianco 2 un errore, se lo si isola dal resto del goban.
+
+## 8.3 L'attacco con la pinza alta
+
+[p117-1]
+
+Qui Nero 1 è una forma d'attacco fondamentale, quando per qualche motivo Bianco trascura di estendere lungo il lato superiore. Bianco deve decidere se è più importante vivere sul lato o uscire.
+
+[p117-2]
+
+Come risposta, una qualsiasi delle mosse da A a E può essere adatta, secondo i casi.
+
+[p117-3]
+
+La cosa più comune è uscire con 2 e 4 di questo diagramma. Questo però richiede qualche spiegazione.
+
+[p117-4]
+
+La si trova nel peep, giocato secondo la sezione 7.7. La risorsa di Bianco con 2 e 4, per prendere *sente*, è il motivo per cui Bianco si rassegna a fare un triangolo vuoto. Ecco un altro caso in cui conviene spingere dentro una mossa del cavallo (sezione 7.6). In realtà Nero dovrebbe giocare 3 in 4, per resistere.
+
+[p117-5]
+
+La risposta B implica che qui Bianco dovrà reagire passivamente a 5,
+
+[p117-6]
+
+perché la stessa idea porta a una cattiva forma con 10 e a un disperato combattimento di *ko*.
+
+[p118-1]
+
+Tra i modi di cercare la vita, Bianco C è facile da capire. Bianco crea spazio per gli occhi, lasciando a Nero alcuni punti di taglio.
+
+[p118-2]
+
+Un'altra possibilità è il doppio *hane* con 6, che qui sbuca al centro.
+
+[p118-3]
+
+Bianco D punta a un taglio incrociato e poi a vivere sul bordo.
+
+[p118-4]
+
+Poiché Nero 7 in A è un fallimento tattico, e 7 in B porta Nero a una forma scadente e piuttosto pesante dopo Bianco A, questa è una tattica ragionevole; Nero 7 dovrebbe estendere con calma, come mostrato, e lasciare a Bianco le decisioni.
+
+[p118-5]
+
+Scivolare fino a E è forse il modo più semplice di giocare per Bianco.
+
+[p118-6]
+
+Mette già in conto Nero 3 e 5, che tagliano fuori una pietra. Bianco ha concesso a Nero l'influenza al centro, ma i punti A e B sono ora modi utili per attaccare la forma di Nero. Quest'ultimo modo di giocare è il più vicino all'idea di rischio calcolato, che sarà introdotta all'inizio del capitolo 12. Bianco dovrebbe in ogni caso pensarci due volte prima di permettere a Nero di attaccare in questo modo.
+
+## 8.4 La pinza alta come buona forma
+
+[p119-1]
+
+La pinza alta è versatile e compare in altre aperture. Qui Nero 2 rende possibili Nero 4 e 6, che la lasciano in una posizione perfetta.
+
+[p119-2]
+
+Questa variante è frutto di ricerche recenti; Nero continuerà in A o in B.
+
+[p119-3]
+
+Quando invece Bianco 7 invade l'angolo, dopo Nero 10 la pinza si trova su un punto “al centro di tre pietre” (sezione 4.6),
+
+[p119-4]
+
+come rivela questo diagramma.
+
+## 8.5 L'attacco con la pinza bassa
+
+[p119-5]
+
+Nero potrebbe anche giocare 1 sulla terza linea, magari quando è un po' più forte localmente.
+
+[p119-6]
+
+Il modo standard. Ora Nero potrebbe fare un peep in A o in B, ma sembra aver bisogno con una certa urgenza di una mossa in C.
+
+[p120-1]
+
+Bianco non dovrebbe cadere nella trappola di giocare 2 in questo modo. Qui il cuneo di Nero in 3 è forte.
+
+[p120-2]
+
+Se Bianco 4 viene giocato così, Nero taglia in A o in B.
+
+[p120-3]
+
+Bianco 4 deve quindi stare dall'altra parte, e questo porta a delle complicazioni. Dopo 15 Nero ha una scala (A) oppure rete e strizzata (B).
+
+[p120-4]
+
+In quest'altra variante Bianco non può ragionevolmente uscire.
+
+[p120-5]
+
+Non funziona: Bianco non fa che creare sempre più influenza per Nero.
+
+La pinza bassa è più severa con Bianco, ma è una forma peggiore e potenzialmente una mossa eccessiva, perché la pietra di pinza può subire un contrattacco.
+
+Queste varianti tattiche possono quindi essere fuorvianti. Nel gioco professionistico si può usare l'una o l'altra pinza, secondo le esigenze della posizione su tutto il goban.

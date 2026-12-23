@@ -1,0 +1,175 @@
+# Capitolo quattordici: Haengma
+
+Gli ultimi due capitoli di questo libro hanno qualcosa in comune. Entrambi toccano argomenti più avanzati, che si può dire richiedano una mentalità da mediogioco. Si spingono cioè oltre il cerchio di idee dell'Introduzione e dei primi capitoli, verso aspetti più profondi del combattimento. Riguardano inoltre modi di giocare che possono sembrare pericolosi a chi non li ha studiati.
+
+Questo capitolo esamina esempi di quello che i giocatori coreani chiamano *haengma* (letteralmente, il cavallo in movimento), una sorta di distillato della sensazione di movimento sul goban che accompagna lo sviluppo dei gruppi.
+
+## 14.1 Le forme successive
+
+Vedremo le forme “successive” a quelle del capitolo 3.
+
+[p184-1]
+
+Da sinistra a destra sono: la *grande mossa del cavallo*, il *salto in diagonale*, il *salto di due*. Sono forme difficili da maneggiare. Tipicamente si possono tagliare, in vari modi. Hanno però dei vantaggi: si sviluppano rapidamente (importante in un combattimento in fuga: saltare una linea più in là può portare un guadagno immediato); mantengono flessibile la vostra posizione e sono per natura mosse leggere; e offrono la possibilità di costruire una buona forma con una o due mosse in più.
+
+## 14.2 La grande mossa del cavallo
+
+In questo esempio si può vedere un tipico ragionamento sulla forma.
+
+[p185-1]
+
+Questa sequenza dà a Bianco una forma leggera (il grande rigonfiamento, forma J della sezione 3.5). Bianco potrà trattare con leggerezza la pietra 1, se Nero prova a tagliare qui.
+
+[p185-2]
+
+E se si saltasse direttamente in 1, tenendo in serbo il peep in A (principio 123)? In fondo le mosse forzanti in genere perdono qualcosa, e non si può essere del tutto certi che l'avversario risponda come previsto.
+
+[p185-3]
+
+Questo diagramma e il successivo sono tipici di ciò che bisogna considerare. Qui Nero taglia, creando una forma forte per le pietre a destra. Bianco 7 dovrebbe essere una buona mossa per Bianco; se non lo è, il piano di Bianco è cattivo.
+
+[p185-4]
+
+Questo diagramma è una sequenza di taglio grossolana per Nero, e di norma il risultato di Bianco sarà soddisfacente.
+
+### L'haengma come forma dinamica
+
+Le forme più larghe possono fissarsi in vari modi. Il successo nell'uso dell'*haengma* può dipendere dal fatto che la scelta migliore del vostro avversario su come fissarlo sia buona anche per voi, dal punto di vista del combattimento nel suo insieme.
+
+[p186-1]
+
+Qui, in una partita tra professionisti, la forma viene fissata subito. Nero 2 è su un punto chiave della forma: anche una pietra bianca qui darebbe una buona forma. Bianco 3 connette in modo sicuro e ora Bianco 1 è ben piazzato (Bianco vuole muoversi verso il gruppo nero sul lato inferiore, e lontano dalla pietra contrassegnata a destra, per evitare un doppio attacco). In questo caso uscire verso il centro con salti di uno non è così interessante per Bianco.
+
+[p186-2]
+
+Qui, in un'altra partita di altissimo livello, Bianco combina attacco e difesa trattando con leggerezza le pietre contrassegnate. Bianco spera di coprire i punti deboli “x” attaccando il gruppo nero.
+
+### Lo stile di Go Seigen
+
+Questi esempi sono tratti dalle partite di Go Seigen (n. 1915), il giocatore cinese Wu Qingyuan, che fu naturalizzato in Giappone, dove si era trasferito nella prima adolescenza, e che è generalmente considerato il più grande giocatore del ventesimo secolo. Accanto alle sue numerose innovazioni in apertura, Go Seigen coltivò uno stile di mediogioco leggero. L'uso libero della grande mossa del cavallo è tipico della sua brillantezza.
+
+Cho Hun-hyeon, dalla Corea, che come Go Seigen ha avuto per maestro Segoe Kensaku, è oggi il massimo esponente dell'*haengma*.
+
+## 14.3 Il salto in diagonale
+
+[p187-1]
+
+Sull'uso del salto in diagonale sorge subito una naturale domanda tattica: e se l'avversario gioca passando in mezzo?
+
+[p187-2]
+
+Qui Bianco 3 supera la crisi; Nero non ha una continuazione decisiva.
+
+[p187-3]
+
+Per esempio, un modo di tagliare per Nero porta alla cattura della pietra iniziale;
+
+[p187-4]
+
+e un altro cede l'angolo.
+
+[p187-5]
+
+Questo esempio mostra un uso classico del salto in diagonale (è tratto dalle partite del Meijin Shusai, protagonista del romanzo di Kawabata *Il maestro di go*). Bianco ha giocato altrove una volta, lasciando la posizione. Nero attacca con la mossa a contatto in diagonale 1. Bianco 4 è un modo di gestire il gruppo.
+
+[p187-6]
+
+Con la sequenza fino a 11 Bianco è riuscito a fare una certa forma.
+
+[p188-1]
+
+[p188-2]
+
+Poi Bianco taglia attraverso Nero (cfr. sezione 3.5H). Entrambi vivono sul bordo sinistro. Con la mossa a cappello 33 il combattimento torna al centro.
+
+[p188-3]
+
+Questo esempio viene da una partita più recente (Cho Chikun-Yamabe). Questa volta la pietra di pinza è sulla quarta linea.
+
+[p188-4]
+
+Nero cerca di rovinare la forma di Bianco. Il risultato fino a 16 è però equilibrato; Bianco può mirare a tagliare in A.
+
+Ecco due varianti per spiegare queste manovre.
+
+[p188-5]
+
+Bianco non vuole giocare la mossa a contatto 1. Dopo la risposta di Nero in 2, ci sarebbero poche possibilità per Bianco di usare la mossa in A per tagliare attraverso Nero. Nella sequenza della partita Bianco lo minaccia ancora con 14; per questo Nero con 15 sceglie di fare una forma solida.
+
+[p188-6]
+
+Bianco rinuncia alla possibilità di fare così la forma a tavolo e preferisce il triangolo vuoto in A. Oltre al motivo appena spiegato, Bianco vuole che il taglio dall'esterno sia *atari*.
+
+## 14.4 Il salto di due
+
+Il salto di due si può tagliare in parecchi modi.
+
+[p189-1]
+
+Questo finisce per somigliare a un combattimento con taglio incrociato.
+
+[p189-2]
+
+Bianco occupa un punto *all'orecchio* (gli altri sono contrassegnati con “x”); è una buona preparazione al taglio (cfr. gli ultimi diagrammi della sezione 1.4).
+
+[p189-3]
+
+In genere è questo il modo in cui Bianco taglia in buona forma, prendendo poi A o B.
+
+[p189-4]
+
+Con l'ordine sbagliato, Nero può riuscire a resistere in 2 (più tardi c'è la possibilità di Nero C, Bianco D).
+
+[p189-5]
+
+Quest'uso del salto di due può sembrare largo. Finché però nell'angolo resta Nero A, Bianco B, Nero C, non è molto pericoloso per Nero.
+
+[p189-6]
+
+Questa continuazione è buona forma per entrambi. Ora Bianco deve riflettere bene prima di tagliare attraverso il salto, tenendo d'occhio la pietra di pinza.
+
+[p190-1]
+
+Se Bianco vuole tagliare subito, 4 e 6 di questo diagramma sono corretti.
+
+[p190-2]
+
+Giocare 6 in questo modo danneggia la pietra di pinza contrassegnata.
+
+## 14.5 I quadrilateri come forme ideali
+
+[p190-3]
+
+[p190-4]
+
+Gli *haengma* più larghi si possono usare per costruire forme molto buone, perfino eccellenti, se l'avversario non ne impedisce la formazione. Questo *trapezio* è un modo ideale di rinforzare un salto o un'estensione di due.
+
+[p190-5]
+
+Una normale sequenza d'apertura, dopo la quale Bianco potrà chiudere la strada sul lato sinistro, o attaccare sul lato superiore.
+
+[p190-6]
+
+Questi peep di Nero faranno una differenza importante nel combattimento in fuga, dando forma alle pietre contrassegnate. Bianco dovrebbe quindi resistere, giocando 2 in A.
+
+[p191-1]
+
+Questa mossa 1 mira alla forma a trapezio in A; se Bianco B, Nero C.
+
+[p191-2]
+
+Bianco 1 è sul punto chiave di questa forma, e ora Nero può avere difficoltà con queste pietre.
+
+[p191-3]
+
+Bianco 1 rende *miai* 2 e 3 per un parallelogramma basato sulle pietre contrassegnate, in genere un modo efficiente di coprire la debolezza in A.
+
+[p191-4]
+
+Questo grande quadrato è comparso in partite di professionisti; è una forma leggera.
+
+[p191-5]
+
+[p191-6]
+
+Questi altri esempi mostrano forme robuste e influenti che ogni tanto capitano davvero in partita. Di norma l'avversario interviene per impedirne il completamento. La prima è una combinazione di due forme a “grande rigonfiamento” basate su una grande mossa del cavallo iniziale. Un commento generale sulle forme forti: la loro efficienza dipende dallo stato del combattimento.

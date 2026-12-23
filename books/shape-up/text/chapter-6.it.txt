@@ -1,0 +1,125 @@
+# Capitolo sei: Chiudere la strada
+
+## 6.1 Gonne aperte e mosse striscianti
+
+Le mosse sulla quarta linea sono molto usate nel go moderno, nonostante la *gonna aperta* che lasciano sulla seconda linea. Privilegiano l'influenza rispetto al territorio. È essenziale chiudere la strada con la forma giusta, perché il solo gioco d'attacco non basta.
+
+[p72-1]
+
+Bianco è scivolato sotto una mossa in quarta linea. Come dovrebbe continuare la partita?
+
+[p72-2]
+
+Di norma Nero risponde con una diagonale in 1. Tocca allora a Bianco fare una buona forma. La “strana diagonale” in 4 è adatta, una volta che Nero ha risposto a 2 con 3. Mira a fare una buona forma d'occhio in 5. Se Nero nega a Bianco questa possibilità, come mostrato, Bianco 6 e 8 assicurano a Bianco una forma ragionevole.
+
+[p73-1]
+
+In questo tipo di posizione saltare dentro in 2 è un errore da principianti. Fino al finale, il territorio sul bordo è meno importante della forma d'occhio. Nero 5 è forte e a Bianco resta una debolezza in A.
+
+[p73-2]
+
+Un altro errore è agire con violenza con Nero 1, per sbarrare il bordo. Di norma Bianco sarà ben contento di sacrificare a destra, per ottenere un *ponnuki* e la sicurezza di un gruppo a sinistra, dentro quella che era la struttura di Nero.
+
+[p73-3]
+
+Se la situazione lo richiede, Nero può bloccare l'avanzata di Bianco sulla seconda linea. Nella posizione mostrata qui Nero ha poche possibilità di attaccare il gruppo bianco, che si è rinforzato con le mosse a destra. Ha quindi senso trattare con leggerezza la pietra contrassegnata, con 1 e 3. Nero si accontenta di mettere al sicuro l'angolo sinistro, in *sente*.
+
+## 6.2 Talpe e sottomarini
+
+[p74-1]
+
+Le mosse senza appoggio sulla seconda linea, come qui Bianco 1, A, B o C, sono state chiamate in inglese “mosse sottomarino”. Vanno dalle mosse trabocchetto alle vere e proprie tecniche d'invasione.
+
+[p74-2]
+
+I giapponesi parlano di mosse “talpa” o mosse “orlo”, queste ultime per mosse come Nero 1, sul margine della gonna.
+
+[p74-3]
+
+Giocare da sopra costruisce una forma forte e tiene Nero basso.
+
+[p74-4]
+
+Tornare indietro con una mossa del cavallo costruisce influenza, ma costa territorio.
+
+[p74-5]
+
+La mossa diagonale può portare a tattiche incisive. Nero potrebbe fuggire con 10 in 15, ricavando solo un falso occhio dalla cattura di Bianco 1; Nero 10, qui, è un'idea nuova. Si noti la mossa 7, che arriva più lontano di quanto farebbe una connessione solida.
+
+[p74-6]
+
+Lo scontro diretto con Bianco 1 presuppone che 2 sia un fallimento. Quando Bianco 3 è una buona idea, presumibilmente Nero gioca subito 2 in 4. (Cfr. sezione 4.9.)
+
+[p75-1]
+
+Con quest'altra mossa, che mira alla gonna aperta di un punto 4-4, Nero ha spazio per vivere comodamente nell'angolo.
+
+[p75-2]
+
+Di solito Bianco lo difende, come qui.
+
+[p75-3]
+
+Bianco può anche giocare a contatto. Qui Nero è vicino alla vita, giocando poi A o B. In questa variante Bianco ha l'opzione di giocare 3 in 4 (cfr. sezione 15.1).
+
+[p75-4]
+
+Qui Bianco cerca di rendere pesante Nero con l'attacco a contatto in diagonale in 1. La mossa corretta di Nero qui è giocare 2 in 3; prendere l'esterno rischia di creare un gruppo pesante. Dopo 5 Nero sceglie tra A, B e C. L'*atari* in D va evitato, per conservare le possibilità nell'angolo.
+
+[p75-5]
+
+È raro che l'avvicinamento 1 di questo diagramma sia buono, ma in questo contesto sembra giusto. Dopo Nero 1, una mossa di Nero in A nell'angolo sarebbe efficiente, perciò Bianco 2 sbarra la strada. Ma allora Nero 3 combina alla perfezione attacco e difesa, mettendo in dubbio la sicurezza della pietra bianca contrassegnata.
+
+## 6.3 Mosse di mezzo blocco
+
+Le minacce di chiudere la strada sono una categoria importante di mosse pratiche. Spesso valgono come *quasi sente*: hanno cioè un seguito di grande valore.
+
+[p76-1]
+
+Nella posizione mostrata qui, Bianco 1 mira innanzitutto ad A e poi, quando Nero risponde in 2, lascia alcune possibilità residue in B.
+
+[p76-2]
+
+Questo Nero 1 è un errore.
+
+[p76-3]
+
+A volte la diagonale di Bianco 1 guadagna più influenza della semplice piegata, un punto più a sinistra. In questo caso, però, Bianco rinuncia a gran parte delle possibilità di giocare più tardi in A.
+
+[p76-4]
+
+Per giustificare questa scelta, il seguito in 1, qui, dovrebbe combinarsi con altre pietre vicine ai punti “x”.
+
+[p76-5]
+
+Qui la mossa del cavallo Bianco 1 può essere vista come una strategia centrale. Probabilmente Nero scivola in 2.
+
+[p76-6]
+
+Tagliare, qui, dovrebbe rivelarsi una mossa eccessiva, perché dopo 4, 6 e 8 Nero deve badare bene all'angolo.
+
+## 6.4 Usare la quarta linea
+
+[p77-1]
+
+Questa sequenza è comparsa spesso nelle partite tra professionisti. Che significato ha Bianco 3? L'idea normale qui è giocare in A, per assicurare una base certa al gruppo bianco; e anche questa è una mossa comune.
+
+[p77-2]
+
+L'idea è saltare in 2 in risposta a Nero 1. A quel punto Bianco in A è una mossa di mezzo blocco, a cui Nero risponderà quasi certamente in B. Questo scambio contribuirebbe molto a neutralizzare l'influenza della pietra nera contrassegnata. Di norma Nero difende il lato sinistro e Bianco prende l'iniziativa. In ogni caso, qui Bianco non si preoccupa tanto dei punti sul bordo inferiore.
+
+[p77-3]
+
+La logica del gioco sulla quarta linea comprende l'uso della spazzata della sezione 5.4, come qui Nero 1, per sigillare il bordo prima di puntare a una struttura con 3. Non appena Bianco invade in A, la differenza si farà notare.
+
+[p78-1]
+
+Bianco gioca 1 per vivere dentro la struttura di Nero. Dopo Bianco 3 Nero estende in 4 per avere una buona forma, ma così perde un'occasione. Bianco 5 svaluta con calma la posizione di Nero, anche se a Nero resta la possibilità di giocare in A.
+
+[p78-2]
+
+Nero avrebbe potuto giocare la spazzata 1, qui. Se Bianco resiste con 2, Nero 3 mette Bianco nei guai. Per Bianco ci sono possibilità tattiche in A e B, ma non può aspettarsi un buon risultato con pietre così deboli già in una fase iniziale della partita.
+
+[p78-3]
+
+Una storia sulla posizione precedente, dal match del 1997 Macfadyen-Matthews. Matthews aveva visto Bianco 1 in una partita Macfadyen-Janssen, lodato da Miyamoto Naoki, 9 *dan*. Quest'ultimo indica la variante mostrata qui come buona per Bianco (quindi l'invasione immediata 4 di Nero non è sensata). Prendere nota delle nuove idee di forma è un modo per prepararsi contro giocatori forti.

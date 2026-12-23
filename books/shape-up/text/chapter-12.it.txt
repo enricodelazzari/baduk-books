@@ -1,0 +1,149 @@
+# Capitolo dodici: In inferiorità numerica
+
+## 12.1 Rischi calcolati
+
+Ci sono diversi buoni motivi per voler lasciare una situazione sul goban e giocare altrove. Sul piano tattico, potreste voler ignorare una minaccia di *ko* o un rompiscala: vi aspettate cioè un vantaggio maggiore giocando da un'altra parte. Possono esserci anche buoni motivi strategici. Nelle strategie d'apertura di centinaia di anni fa si vedono entrambi i giocatori ignorare le mosse dell'altro. In effetti il vasto sviluppo della teoria delle aperture d'angolo ha probabilmente avuto un effetto negativo sul gioco dei dilettanti, in un senso particolare: i giocatori sono restii a ignorare le mosse dell'altro. Ne può derivare il difetto di *seguire l'avversario in giro per il goban*.
+
+Naturalmente è molto più facile adottare la strategia di lasciare in sospeso le situazioni, se si possono calcolare in anticipo i rischi che comporta.
+
+[p169-1]
+
+Quando Nero ignora Bianco 1, di norma Bianco gioca poi in 3.
+
+[p169-2]
+
+Allora Nero può sgusciare fuori dall'angolo in 4, per stabilire un gruppo sul lato con 6. La pietra nera d'angolo può essere ancora utile. Bianco ha un'altra possibilità d'attacco, cioè giocare 3 in A. Nero in B è però una risposta normale (cfr. sezione 3.5L), e Nero sopravvivrà, a meno che Bianco non sia molto forte localmente.
+
+## 12.2 Ignorare una pinza a un punto
+
+Gli esempi di questa sezione hanno un tema comune: le conseguenze dell'ignorare una pinza a un punto.
+
+[p170-1]
+
+Bianco può vivere incuneandosi in 2. Bianco in 8 è corretto; anche giocando in A si vive, ma dopo Nero B il punto di taglio in C perde importanza.
+
+[p170-2]
+
+Bianco 4 minaccia sia A sia B.
+
+[p170-3]
+
+Bianco dovrebbe evitare di ignorare la pinza alta.
+
+[p170-4]
+
+Nero ottiene molto spessore. Questo tipo di scambio nelle prime fasi della partita renderà difficile a Bianco combattere.
+
+Nel caso di un avvicinamento alto, è la pinza bassa ad avere più bisogno di una risposta.
+
+[p170-5]
+
+Con 1 a Nero va bene, perché Bianco non può impedire la connessione. Bianco gioca il punto del rigonfiamento 2, poi aspetta il momento per giocare in A.
+
+[p170-6]
+
+Un altro modo di giocare per Nero, che lascia le pietre bianche piuttosto pesanti.
+
+[p171-1]
+
+Quando la pietra di pinza è sulla quarta linea, Bianco può ignorare un'altra mossa e poi cercare la vita nell'angolo con 4 e 6. È un esempio di *sabaki* (capitolo 15).
+
+[p171-2]
+
+Qui Nero 1 è una cattiva idea. La cattura a *ponnuki* di Bianco con 6 crea una forma elastica.
+
+La pinza a un punto con la pietra d'angolo sul punto 4-4 è frequente nel go professionistico moderno.
+
+[p171-3]
+
+Il seguito abituale si basa sulla sezione 5.3.
+
+[p171-4]
+
+L'invasione in 3-3 è un altro modo semplice di rispondere a Nero 1. Nero ottiene spessore, ma in *gote*; Nero 9 potrebbe stare anche in 10.
+
+[p171-5]
+
+Quando Bianco è scivolato nell'angolo e poi ha ignorato la pinza, la strana diagonale 2 è il modo di fare forma dopo Nero 1.
+
+[p171-6]
+
+Nella posizione locale, entrambe queste varianti sono ragionevoli per Bianco. Nero 7 in 8 sarebbe passivo, e Bianco farebbe facilmente una buona forma sfruttando la minaccia di A.
+
+## 12.3 Intorno alle chiusure d'angolo
+
+È inevitabile sentirsi localmente un po' in svantaggio quando si gioca vicino a una chiusura ben fortificata. Questi esempi mostrano come costruire una forma che regga.
+
+[p172-1]
+
+La mossa a contatto Bianco 2 è una buona risorsa difensiva.
+
+[p172-2]
+
+Nero 3 in questo diagramma è un po' passivo. Bianco 6 e 8 sono leggeri.
+
+[p172-3]
+
+Se Nero gioca 3 come *hane* dall'alto, Bianco può ricorrere a un *ko*.
+
+[p172-4]
+
+Un'altra risposta passiva di Nero. Bianco salta fuori, mirando ad A e B.
+
+[p172-5]
+
+Quando Nero risponde in 5, come qui, Bianco 6 è buono. Nero 7 e Bianco 8 in questo diagramma sono naturali; Bianco conserva qualche speranza di giocare più avanti in A. Bianco è contento di saltare per primo verso il centro.
+
+[p172-6]
+
+Questo taglio immediato di Nero è un grosso fallimento.
+
+[p173-1]
+
+Questo diagramma e i prossimi esaminano avvicinamenti diretti, frontali, ad altre chiusure. In questo caso Bianco 3 è un punto vitale per fare forma (all'esterno, cfr. sezione 10.3; Bianco può anche giocare in A per vivere nell'angolo, a seconda della posizione complessiva).
+
+[p173-2]
+
+Bianco può essere soddisfatto della buona forma costruita in questo diagramma.
+
+[p173-3]
+
+Contro la chiusura con salto di due, Bianco può passare subito all'azione con 3 e 5.
+
+[p173-4]
+
+Bianco vivrà, anche se Nero ottiene spessore.
+
+[p173-5]
+
+Nel caso della chiusura con salto di uno, Bianco 1 non è una buona idea. Bianco 3 nel punto 3-3 sembra interessante, ma Bianco non dovrebbe aspettarsi un buon risultato.
+
+[p173-6]
+
+Nero può mettere al sicuro l'angolo e prendere *sente* per occuparsi del lato sinistro. A confronto con la variante appena vista per la chiusura con salto di due, a Bianco è andata male. In ogni caso, nel preparare una difesa, Bianco deve avere ben presenti i punti chiave di quella particolare chiusura.
+
+## 12.4 Due mosse contro il punto stella
+
+I motivi normali per cui compaiono queste forme sono minacce di *ko* o rompiscala ignorati.
+
+[p174-1]
+
+[p174-2]
+
+Dopo 1 e 3, Nero può fare forma giocando in 4, per conservare la simmetria. Poi Bianco connette semplicemente con 5. Il punto è che né l'*atari* in A né quello in B è molto buono. Nero ne approfitta scivolando fuori in 6.
+
+[p174-3]
+
+Se invece Bianco gioca *atari*, possiamo aspettarci un risultato come quello di questo diagramma. Bianco non ha sfruttato al massimo questa posizione.
+
+[p174-4]
+
+Se Nero fosse sceso verso il bordo, Bianco si svilupperebbe in modo simile, ma con molta più influenza.
+
+[p174-5]
+
+Questo significa anche che qui Bianco 3 è discutibile.
+
+[p174-6]
+
+Nero può rispondere con 4. Bianco A, Nero B ci riporta a una variante precedente. Ma Bianco B, Nero A è un combattimento duro, mentre Bianco vuole un vantaggio chiaro.

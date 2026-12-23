@@ -1,0 +1,361 @@
+# Capitolo due: Le basi della forma
+
+## 2.1 Introduzione: funzioni e confronti
+
+Il capitolo 1 ha mostrato alcune forme forti e utili, ma servono anche dei principi. I primi passi per capire la forma non consistono nel guardare schemi specifici, ma nell'idea che certe mosse funzionano bene là dove altre deludono.
+
+[p18-1]
+
+In questo diagramma il salto di uno Bianco 1 non permette a Bianco di tenere separate le due pietre nere: dopo Nero 6, Nero potrà giocare in A o in B.
+
+[p18-2]
+
+La mossa diagonale 1, invece, funziona alla perfezione.
+
+[p18-3]
+
+Il salto di uno è il modo giusto di difendere le due pietre contrassegnate,
+
+[p18-4]
+
+perché la mossa diagonale concede a Nero la minaccia di snapback in 2.
+
+[p19-1]
+
+Nero dovrebbe usare la mossa diagonale 1 per catturare le due pietre bianche.
+
+[p19-2]
+
+Scendere verso il bordo è maldestro: Nero 3 è necessario per via della minaccia di Bianco A. Ora Nero non può catturare una pietra bianca sul bordo, una grossa mossa di finale che crea anche un punto di taglio.
+
+## 2.2 Triangoli vuoti – prima o poi viene anche il loro momento
+
+[p19-3]
+
+Chi ha imparato come un assioma che il *triangolo vuoto* – questa forma nera contrassegnata, in cui il punto A non è occupato da una pietra bianca – è una cattiva forma, potrà sorprendersi più avanti nello scoprire che ha alcuni possibili vantaggi. Dal punto di vista della sezione 2.1, si tratta di vedere quanto risponde alle esigenze della posizione.
+
+Per cominciare, due motivi per cui il triangolo vuoto è considerato una cattiva forma.
+
+[p19-4]
+
+In primo luogo, è inefficiente. Se Nero fa la forma diagonale di questo diagramma, le due pietre sono già collegate.
+
+[p19-5]
+
+Se qui Bianco gioca 1, Nero può connettere con 2; e *viceversa*.
+
+[p20-1]
+
+In secondo luogo, la forma che ne risulta è a corto di libertà. Tre pietre in linea hanno in partenza otto libertà.
+
+[p20-2]
+
+Nel triangolo vuoto ne hanno solo sette. La differenza può sembrare piccola, ma si fa presto sentire in qualunque combattimento ravvicinato.
+
+[p20-3]
+
+Questa forma contiene due triangoli vuoti e non ha nessuna libertà in più da mostrare in cambio della quarta pietra.
+
+[p20-4]
+
+Il blocco 2x2 è altrettanto a corto di libertà, ma è anche, in modo evidente, una forma inefficiente che usa male le pietre.
+
+[p20-5]
+
+Alcuni casi pratici. Grave inefficienza: Nero dovrebbe semplicemente giocare 1 in 7.
+
+[p20-6]
+
+Nero 1 è sbagliato e Bianco 2 uccide l'angolo; Nero potrebbe vivere giocando il punto chiave 2 (cfr. sezione 4.6).
+
+[p21-1]
+
+Per contrasto, due esempi di triangoli vuoti che sono ottima forma. Nero 2 evita di farsi rinchiudere.
+
+[p21-2]
+
+Se Nero non può combattere il *ko*, questa mossa 1 comincia a sembrare buona dopo Bianco A, Nero B.
+
+Il triangolo vuoto è il più delle volte una cattiva forma, ma sembra impossibile dare un elenco completo dei casi in cui può essere considerato buona forma. Ce ne sono esempi alle pp. 12, 26, 49, 55, 105, 117, 171, 188, 192 e 195 del libro.
+
+## 2.3 Intorno alla forma a tavolo
+
+La forma a tavolo della sezione 1.1 è stata presentata senza molte spiegazioni. È tipico dei commenti laconici del genere “è buona forma”. Questa sezione esamina due modi di andare oltre.
+
+**Spostare una singola pietra**
+
+[p21-3]
+
+Il più delle volte la pietra nera contrassegnata sta meglio dov'è che in uno qualsiasi dei punti A, B, C, D. Perché? A, per esempio, crea un triangolo vuoto, che in sé non è una buona idea.
+
+La forma che si ottiene con D è paragonabile al giunto di bambù. Si potrebbe dire che A e D sono troppo vicini alle altre pietre nere, e quindi possono essere meno efficienti delle altre tre mosse. D'altra parte B e C possono rivelarsi troppo lontani. In questo caso la pietra contrassegnata raggiunge una sorta di equilibrio.
+
+Ma la storia non finisce qui. La forma che si ottiene con C si è rivelata buona quando l'abbiamo vista nelle sezioni 1.4 e 1.5. Compare anche nei problemi, più avanti. La forma che si ottiene con A è nella sezione 3.5L, in uno schema molto particolare. La forma che si ottiene con D è molto importante (per esempio nel capitolo 8). Forse solo la forma dopo B è davvero insolita, e relativamente rara come buona forma; quando compare, poco più avanti, è troppo larga.
+
+**Sviluppo e previsione**
+
+Le pietre si mettono sul goban una alla volta. Qualsiasi forma più complessa della diagonale o dei salti va costruita nella piena consapevolezza che l'avversario può intervenire. Le prime idee sulla forma possono venire da schemi statici, ma bisogna preoccuparsi anche del processo che c'è sotto.
+
+[p22-1]
+
+Studiamo questa porzione della forma a tavolo. Contiene tre pietre, ma così com'è sembra incompleta. Ci si aspetta che compaia insieme ad alcune pietre bianche, che potrebbero essere distribuite intorno in vari modi. La discussione se le pietre nere siano piazzate bene e collegate diventa interessante e non troppo semplicistica.
+
+[p22-2]
+
+Aggiungiamo ora alcune pietre bianche, per ridurre il livello di astrazione e introdurre possibili varianti tattiche. Lo sviluppo in questo diagramma è del tutto normale (se ne riparla nel capitolo 5).
+
+[p22-3]
+
+Nero 5 crea una forma molto solida, il che trova solo conferma quando Bianco gioca 6 e Nero risponde in 7 con un giunto di bambù.
+
+[p23-1]
+
+La scelta più larga di Nero 5 in questo punto può portare qualche ridondanza o lasciare problemi per il futuro. Qui 5 e 7 sono troppo vicini tra loro e la forma di Nero è un po' inefficiente.
+
+[p23-2]
+
+Il piazzamento 8 salta all'occhio. È un modo abile, per Bianco, di tagliare Nero più avanti.
+
+Chiediamoci però perché questa mossa, Bianco 8, si trovi così visibilmente su un punto vitale. I motivi possibili sono due:
+
+• È il punto che completa la forma del doppio tavolo della sezione 1.1.
+
+• È il modo di creare una relazione ruba-occhio con la pietra bianca giocata come 6.
+
+A pensarci bene, anche il primo motivo riguarda la forma d'occhio. Ecco quindi un aspetto per cui lo studio della forma non è così semplice: la forma d'occhio può entrare in gioco in quella che a prima vista è soprattutto una questione di restare collegati.
+
+[p23-3]
+
+Se qui Bianco avesse reagito più passivamente con 2, Nero avrebbe potuto saltare in 3. Un risultato efficiente per Nero. Quanto è pericoloso 3?
+
+[p23-4]
+
+Bianco potrebbe forse resistere con 4. Il senso delle mosse fino a 14 non è difficile da capire. Chi è in vantaggio in questo combattimento? Dopo Nero 15 sembra che i due gruppi neri saranno meglio sviluppati; non è così importante che Nero abbia sacrificato una pietra.
+
+Quando ci sono diversi gruppi deboli al centro del goban, la cosa più importante è l'equilibrio dei fattori dinamici nel combattimento. Uno di questi fattori è la buona forma dei gruppi, per fuggire o per fare occhi.
+
+[p24-1]
+
+Qui 3 è strano: Bianco prenderà il punto chiave 4.
+
+[p24-2]
+
+Un risultato orribile. Anche se Nero resta collegato, questa forma ha un triangolo vuoto, segno di inefficienza, e in più una pietra bianca piazzata su un punto chiave per la forma d'occhio, chiamato in genere punto *angolare* rispetto a Nero 5 (sezioni 4.8, 4.9).
+
+## 2.4 Combattere: il problema delle libertà
+
+[p24-3]
+
+Ecco una triste storia in quattro parti. Nero fa di tutto per uscire, ma ha semplicemente troppo poche libertà. Non appena Bianco gioca 5, la forma di Nero è carente di libertà.
+
+[p24-4]
+
+[p24-5]
+
+[p24-6]
+
+La fine arriva dopo che Nero 20 connette, restando con solo tre libertà. Non si può contare sulla cattura di una singola pietra con 16 per guadagnare libertà, se crea soltanto un falso occhio. In combattimento conta anche una sola libertà.
+
+*Nota di questa edizione: Nero 16 dà solo atari: la pietra viene catturata con 18.*
+
+[p25-1]
+
+Se si considerano solo le libertà, Nero 1 è il punto chiave: dà a Nero cinque libertà, mentre sia Nero A sia Nero B creano triangoli vuoti, con solo quattro libertà.
+
+[p25-2]
+
+Per questo motivo Bianco 1 è un buon modo di attaccare.
+
+[p25-3]
+
+A volte si dà maggiore priorità all'aggiungere una seconda dimensione a un gruppo. Qui Nero 1 mira a giocare 3.
+
+[p25-4]
+
+Ma se Bianco risponde in 2, la forma di Nero è lenta, con un punto debole in A. Nero 1 è quindi una forma scadente.
+
+[p25-5]
+
+Sarebbe meglio saltare in 1. Se Bianco gioca uno dei punti chiave, 2 in questo diagramma, la forma a tavolo di Nero con 3 diventa molto buona e lascia poi la scelta tra A e B.
+
+[p25-6]
+
+Nero 3 di solito è ancora buono, ma nel seguito della partita Nero dovrà fare attenzione alla possibile debolezza in C, perché Bianco 2 ha causato una scarsità di libertà. In questo caso Nero potrebbe a volte preferire giocare 3 in C, un giunto di bambù. (Cfr. sezione 1.3).
+
+[p26-1]
+
+Le mosse mostrate in questo diagramma e nel prossimo sono gli unici modi in cui Nero può vincere le corse alle libertà. Qui Nero guadagna due libertà estendendo da una catena. (Questa è una mossa al naso nel senso della sezione 4.3).
+
+[p26-2]
+
+Nero unisce due catene: altre mosse di connessione, per esempio il giunto di bambù, danno meno libertà. Quando si contano le libertà, con i triangoli vuoti *quel che vedi è quel che hai*.
+
+[p26-3]
+
+In questo caso Nero è in svantaggio nel conto delle libertà. Che dire di Nero 1?
+
+[p26-4]
+
+Nero può guadagnare abbastanza libertà lungo il bordo dopo 5?
+
+[p26-5]
+
+Dopo il throw-in 6 diventa chiaro che Nero è in svantaggio nella corsa (9 connette in 6).
+
+[p26-6]
+
+In realtà Nero dovrebbe concentrarsi sul ridurre le libertà di Bianco. Qui Nero vince perché Bianco deve connettere. Nero 1 o 3 è il punto chiave in questa corsa alle libertà.
+
+### Riepilogo sulla forma nel combattimento
+
+Studiare la forma non serve a evitare i combattimenti, ma a entrarci solo alle proprie condizioni, ben posizionati.
+
+I fattori chiave nel combattimento ravvicinato sono le libertà, la forma d'occhio e le connessioni. Il modo più rapido di perdere un combattimento locale è ridurre le proprie libertà con mosse maldestre. Gli schemi comuni di scarsità di libertà sono abbastanza facili da imparare. Una discussione dettagliata delle connessioni, invece, richiede molto tempo in un'introduzione alla forma.
+
+Alcuni principi sulle libertà nel combattimento ravvicinato:
+
+• aggiungere una pietra a una catena di norma aggiunge una o due libertà, una delle quali può essere riempita dall'avversario al turno successivo;
+
+• può essere difficile rimediare alla perdita di una libertà: evitate quindi di spingere contro l'avversario senza motivo;
+
+• falsi occhi e connessioni pendenti possono far perdere libertà apparenti, come nell'ultimo esempio; lo stesso vale per i giunti di bambù.
+
+In vari momenti della partita dovrete preoccuparvi di questo:
+
+• se potete connettere (molti aspetti difficili);
+
+• se vi conviene connettere, e in tal caso come farlo;
+
+• se potete tagliare, e qual è il modo migliore di tagliare;
+
+• i tagli che portano a gruppi deboli e a combattimenti in fuga;
+
+• i peep, cioè le minacce di taglio, e come rispondere.
+
+Tutto questo può richiedere ragionamenti sulla forma. L'ambizione tende sempre ad allungarsi, in cerca di maggiore efficienza; il motivo abituale per trattenersi è che si può essere tagliati. (C'è anche la paura dell'invasione.)
+
+Una forma capace di fare occhi attira l'attenzione di tutti i giocatori esperti. Un po' di forma d'occhio di riserva nei gruppi amplia le possibilità di combattimento in una data zona del goban, mentre doversi occupare di un gruppo vivo per un soffio può limitare parecchio gli altri progetti.
+
+Il tema della forma d'occhio è complicato. Ci sono buone ragioni se alla vita e morte sono dedicati interi libri, soprattutto sui lati e negli angoli – e al centro il contesto diventa cruciale.
+
+Fate sempre molta attenzione al contesto nei combattimenti (pietre vicine, influenza, lato del goban); la buona forma teorica è di grande aiuto, ma da sola non basta.
+
+## 2.5 Come connettere
+
+[p28-1]
+
+Che cosa c'è di sbagliato, se c'è qualcosa, in Bianco 1 qui?
+
+[p28-2]
+
+Una domanda fondamentale è come connettere, data una serie di mosse possibili come quelle da A a D. Di certo Bianco non deve farsi tagliare da queste parti, ma qual è la mossa giusta? La connessione solida A non mostra alcuna ambizione di efficienza, ma non concede a Nero assolutamente nessuna mossa forzante per il seguito.
+
+[p28-3]
+
+[p28-4]
+
+Le connessioni pendenti C (primo diagramma) e B (secondo diagramma) concedono entrambe a Nero il peep 2. Se Bianco è forte sulla destra, B può essere migliore; il peep è uno spreco se finisce inghiottito. Dopo C Bianco non ha motivo di connettere con 3.
+
+[p28-5]
+
+La scelta D è la buona forma normale. Questa connessione indiretta è sostenuta da due scale (e qui anche da una rete).
+
+[p28-6]
+
+La mossa forzante di Nero non vale granché: non c'è un buon modo di darle seguito.
+
+## 2.6 Combattere: la forma d'occhio
+
+Ci sono esempi come questi sugli occhi singoli.
+
+**Occhi singoli sul bordo**
+
+[p29-1]
+
+Riconoscere i mezzi occhi non è facile come si potrebbe pensare. Nero 3 completa un occhio.
+
+[p29-2]
+
+Bianco fallisce.
+
+[p29-3]
+
+Nero 1 fa l'occhio: ora a Bianco A si risponde con Nero B e, dopo il successivo Bianco C, basta Nero D.
+
+[p29-4]
+
+Qui Nero 1 fallisce; a Nero servono sia E sia F per fare l'occhio.
+
+La vita e morte illustra il vecchio principio *i casi difficili fanno cattive leggi*.
+
+**Attaccare la forma d'occhio**
+
+[p29-5]
+
+[p29-6]
+
+Solo al centro del goban la forma d'occhio segue regole relativamente semplici. Le forme fondamentali per chi attacca sono la *mossa ruba-occhio* (primo diagramma) e il *clamp* (secondo diagramma), in relazione con le pietre bianche contrassegnate.
+
+L'entusiasmo nel distruggere gli occhi o nel farli può andare troppo oltre, come vedremo. Queste mosse sono un tipo di *suji* (stile di gioco, tattica o tecnica di base). La mossa del primo diagramma è spesso descritta come il *tesuji* ruba-occhio, quando viene giocata in posizioni più rade in cui il potenziale occhio non è ancora formato.
+
+**Difendere la forma d'occhio o uscire**
+
+È sbagliato dare per scontato che il primo compito nel difendere un gruppo debole sia costruire forma d'occhio. Se vale la pena salvare delle pietre, il primo dovere può essere quello di farle uscire, rendendo più facile collegarle a un altro gruppo e aggiungendo anche libertà nel caso si arrivi a una corsa alle libertà.
+
+[p30-1]
+
+Chi difende deve decidere quanto peso relativo dare alla costruzione di occhi e quanto all'uscire. Bianco fa un occhio sicuro. Questa mossa in certe occasioni può sembrare pesante (vedi il riquadro qui sotto).
+
+[p30-2]
+
+Bianco può svilupparsi più rapidamente lasciando che l'occhio venga distrutto. Se Nero gioca 2, Bianco sacrifica una pietra (Nero 6 connette). In generale è un modo di giocare migliore.
+
+### Leggero e pesante
+
+Due dei modi più importanti di qualificare una forma sono *leggera* e *pesante*.
+
+Fare una forma leggera significa dare più importanza alla comodità e alla flessibilità future che alla solidità a breve termine e alla sicurezza di ogni pietra.
+
+[p30-3]
+
+La forma leggera si riconosce di solito dalla sua mobilità e dal fatto che evita le connessioni solide. La flessibilità si ottiene con la disponibilità a sacrificare pietre. Qui Bianco 1 “risolve” il problema della connessione essendo pronto a sacrificare una pietra se Nero taglia in B, forzando con A o C.
+
+La forma pesante, al contrario, privilegia il profitto immediato e la connessione rispetto alle preoccupazioni a più lungo termine sulla difesa e all'eventuale necessità di sacrificare in seguito alcune delle proprie pietre. Le connessioni di Bianco in A, B o C sono mosse relativamente pesanti.
+
+Giocare pesante è forse l'errore che accomuna tutti i giocatori *kyu*.
+
+Gli attacchi troppo ambiziosi, o che impegnano un giocatore a uccidere grandi gruppi, comportano spesso la necessità di salvare ogni singola pietra attaccante, per negare al difensore la forma d'occhio. Questo a sua volta può portare a mancanza di libertà e a troppi punti di taglio nella forma di chi attacca. Due termini tecnici giapponesi, molto importanti dal punto di vista professionistico ma meno noti di quanto dovrebbero, sono *amarigatachi* e *amashi*. *Amarigatachi* è il tipo di forma indebolita o troppo estesa che resta a chi attacca dopo un attacco spinto troppo oltre. *Amashi* è una strategia difensiva di alto livello, che consiste nel lasciare un gruppo abbastanza debole da indurre l'avversario ad attaccare; se poi ne risulta un *amarigatachi*, il piano riesce.
+
+**Fissarsi sulla forma d'occhio**
+
+[p31-1]
+
+Il clamp in azione. Se Bianco attacca con una mossa più distante, come A, Nero può ottenere facilmente un occhio al centro. Questo non significa che Bianco 1 sia necessariamente una buona mossa. In realtà Bianco dovrebbe prima giocare uno dei punti “x”, per un piano meno diretto, di attacco aggirante.
+
+[p31-2]
+
+Le pietre contrassegnate rubano un occhio, quindi il gruppo nero sembra sotto pressione. Tuttavia, quando Bianco gioca 5, necessario per coerenza, si tratta di una mossa pesante: impegna Bianco a salvare queste due pietre. È un tipico esempio di dove può portare il naturale desiderio di attaccare in modo decisivo.
+
+[p32-1]
+
+Ora sostituiamo Bianco 5 del diagramma precedente con 1 di questo. Poi Bianco 3 perde punti. A meno che Bianco non uccida Nero, sarà una mossa chiaramente cattiva. L'idea che Bianco ha del combattimento è troppo diretta. Un modo di pensare più avanzato e adeguato è attaccare prima la pietra nera contrassegnata, in qualche modo aggirante.
+
+[p32-2]
+
+Una mossa di Nero nel punto contrassegnato è *sente* contro l'angolo, perché Nero 1 (un'altra mossa ruba-occhio) è forte.
+
+[p32-3]
+
+Qui, per esempio, Bianco muore. Ma Bianco non deve comunque affrettarsi a togliere questo mezzo occhio.
+
+### Per essere flessibili, attaccante e difensore devono restare leggeri
+
+Gli ultimi diagrammi mostrano mosse pesanti o dispendiose, usate per tenere vivo un attacco.
+
+La forma leggera è molto importante sia per chi difende sia per chi attacca:
+
+• chi difende trae vantaggio dal poter cedere qualche pietra salvando la maggior parte di un gruppo;
+
+• chi attacca dovrebbe farlo senza dare per scontato che il gruppo debole preso di mira morirà, mantenendo una buona forma dal punto di vista della costruzione di territorio o di influenza.
+
+Forse queste conclusioni vanno contro l'intuito dei principianti.

@@ -1,0 +1,171 @@
+# Capitolo dieci: Estensioni e punti d'invasione
+
+## 10.1 L'estensione di due è stabile
+
+[p151-1]
+
+Questa estensione con un intervallo di due punti è il mattone fondamentale del gioco sui lati. Gran parte dei normali ragionamenti su come trovare una base per i gruppi in apertura ruota intorno a questo modo di estendere.
+
+Tra tutti i modi di costruire un gruppo di due pietre sul lato, questo è il più stabile. Nel resto del capitolo vedremo come ciascuno degli altri membri della famiglia delle estensioni comuni abbia qualche inconveniente.
+
+Questo non significa affatto che l'estensione di due sia l'unica forma da conoscere. In alcuni casi si possono giocare mosse basse, con l'obiettivo di vivere subito. In altre occasioni la strategia complessiva impone mosse sulla quarta linea, per salire rapidamente verso punti cardine o punti focali.
+
+L'aspetto che mettiamo in luce in questo capitolo è l'esistenza dei *punti d'invasione*, punti vitali della forma in cui un'invasione è possibile (o può diventarlo in seguito). Nella sezione 13.7 si discute se queste invasioni in spazi ristretti valgano la pena.
+
+Nemmeno l'estensione di due è al riparo dagli attacchi. Ce ne occupiamo nel capitolo 11.
+
+## 10.2 L'estensione di tre
+
+[p152-1]
+
+L'estensione di tre sulla terza linea è utile in questo genere di situazione. Nero costruisce un gruppo sicuro.
+
+[p152-2]
+
+Considerata da sola, l'estensione di tre è una forma leggera, cioè una forma che si può difendere per mezzo di sacrifici. C'è un punto d'invasione in A.
+
+[p152-3]
+
+A seconda del contesto, Nero di solito può cavarsela così, cedendo una pietra.
+
+[p152-4]
+
+Nel go professionistico si riterrebbe che nella sequenza all'inizio di questa sezione Bianco manchi di severità. Ci si aspetta invece che Bianco invada subito e poi abbandoni per il momento la pietra d'invasione, come qui. Questa ha ottime probabilità di tornare in vita più avanti, a meno che Nero non giochi un'altra mossa per neutralizzarla.
+
+## 10.3 Sulla terza e sulla quarta linea
+
+[p153-1]
+
+In termini strategici, Nero 3 ha il senso di rendere meno importanti le mosse nei punti “x”. Vale a dire che contrasta la strategia centrale.
+
+[p153-2]
+
+Considerata isolatamente, la forma ha un punto d'invasione in A.
+
+[p153-3]
+
+Quando è presente la pietra bianca contrassegnata, di norma è possibile invadere. La tattica può essere difficile.
+
+[p153-4]
+
+Questo modo è semplice, ma Nero perde territorio e ottiene poco in cambio.
+
+[p153-5]
+
+Se Nero resiste in 4, il combattimento diventa complesso, e Bianco deve tenere conto dello spazio per gli occhi (mossa in B) e dei tagli C e D.
+
+[p153-6]
+
+Nero può anche provare 2 e 4. Bianco può fuggire con 5 e 7, ma deve preoccuparsi del momento giusto.
+
+[p154-1]
+
+Al contrario, qui Nero 3 lascia a Nero una buona mossa in A, e a Bianco una in B. In una partita di strutture su vasta scala entrambi i giocatori sarebbero ansiosi di giocare in questa zona focale.
+
+[p154-2]
+
+Bianco può invadere in C, oppure giocare a contatto in D.
+
+[p154-3]
+
+[p154-4]
+
+Bianco può ottenere un buon risultato invadendo sulla terza linea, se entrambe queste scale sono favorevoli. Come nella sezione 5.3, se Nero 4 è in 5 Bianco ottiene una buona forma. Se Bianco comincia in 3, con Nero 4, Bianco 1 si possono avere gli stessi risultati.
+
+[p154-5]
+
+Un esempio di ragionamento basato sulla forma in una posizione su vasta scala. Nero ha ignorato una mossa focale di Bianco. Qui Bianco 1 impedisce la connessione di Nero in A (cfr. sezione 2.1). Nero può fare un'invasione in 3-3 nell'angolo in alto a sinistra, per sistemare quella situazione locale. Bianco però svilupperà una posizione molto solida, e l'influenza di Nero sul lato superiore ne uscirà molto ridotta. Bianco può guardare con fiducia ai combattimenti futuri.
+
+## 10.4 Sulla seconda e sulla terza linea
+
+[p155-1]
+
+Si può dire che una mossa sulla seconda linea all'inizio della partita ha sempre qualche scopo strategico, che ne compensa la posizione bassa. Qui Nero 1 è una mossa “talpa” (sezione 6.2), che cerca di vivere in una struttura bianca.
+
+[p155-2]
+
+La lettera A indica il normale punto d'invasione in questa forma.
+
+[p155-3]
+
+Questo è uno schema d'apertura con una forma efficiente per entrambi.
+
+[p155-4]
+
+Bianco può ricavare un profitto invadendo qui più avanti; ma Nero ne esce rafforzato.
+
+[p155-5]
+
+Questa è un'idea per invadere la struttura di Bianco, costruita nello stile dell'apertura cinese modificata, o alta. C'è spazio perché Nero estenda fino a 3. La posizione che ne risulta è complessa; Bianco può prendere in considerazione mosse in A, B o C. Perché Nero dovrebbe giocare così? Con un'altra mossa in B, Nero è sistemato. Ma Bianco può intervenire, come abbiamo già osservato nella sezione 2.3.
+
+[p156-1]
+
+[p156-2]
+
+Ci sono questi potenziali combattimenti di *ko* (entrambi esempi dell'idea del blocco a *ko* del capitolo 5). Sono combattimenti grossi e difficili da valutare.
+
+[p156-3]
+
+Bianco ha anche questo attacco. Con la sequenza fino a 10 Nero ha ottenuto la vita e ha anche evitato di essere rinchiuso.
+
+[p156-4]
+
+Probabilmente Nero non morirebbe senza Nero 10 dell'ultimo diagramma. È comunque importante giocarla, per mantenere l'accesso al centro e conservare una grossa mossa di finale nell'angolo in A. È irragionevole che Bianco tagli Nero ora che la pietra contrassegnata è stata giocata.
+
+[p156-5]
+
+Il clamp immediato di Bianco 1 è troppo semplicistico per uccidere Nero (cfr. sezione 2.6), ed è una perdita. Nero potrebbe giocare come mostrato, tagliando in 4 per creare una scarsità di libertà, oppure tenere da parte 2 e 4 per dopo, perché in termini di finale qui Nero 2 è di norma peggiore del saltare dentro in 3. Ma Nero non può contare sul fatto che Bianco attacchi in modo così rozzo: Bianco aspetterà un momento scomodo.
+
+## 10.5 Sulla quarta linea
+
+[p157-1]
+
+Quando si gioca una partita su vastissima scala, si vedono mosse sulla quarta linea come 1, da far seguire da 3 in un punto chiave. In questo caso Nero pensa più allo sviluppo centrale che ai punti sul lato superiore.
+
+[p157-2]
+
+Giocare 3 e le mosse seguenti prima di saltare in 7 è grosso, ma c'è un certo rischio che Bianco giochi in A invece di 6, un piano sperimentato dai migliori professionisti.
+
+[p157-3]
+
+Se Nero salta subito in 3, Bianco potrebbe giocare 4 e 6, a cui Nero non ha una risposta davvero buona (connettere in 8 è troppo concentrato). Se Nero gioca altrove con 7, Bianco può tagliare in 8. Nero 9 mira a sacrificare Nero 5 per costruire forza esterna.
+
+[p157-4]
+
+Un raro esempio (in questo libro, più che nelle partite) di come si finisce in una pessima forma. Nero 9 è terribile. Nero ci guadagna solo un gruppo debole.
+
+[p158-1]
+
+L'estensione di tre può essere invasa in A o in B. È un'estensione larga, per cui, a meno che Nero non sia forte localmente, queste invasioni probabilmente vivono.
+
+[p158-2]
+
+Non c'è un punto d'invasione preciso nell'estensione di due sulla quarta linea. Questa però non tiene saldamente alcun territorio.
+
+[p158-3]
+
+Sul lato superiore possono venire in mente Nero 1 e 3. Bianco 4, prima o poi, è un punto focale. Il modo normale di ragionare per Nero è trattenersi, con 3 e non con A. Se Nero 3 fosse in A, Bianco 4 avrebbe più effetto su Nero; le invasioni suggerite sopra sarebbero più severe.
+
+[p158-4]
+
+[p158-5]
+
+Bisogna capire che Nero, mettendo due pietre sulla quarta linea, punta prima di tutto all'influenza. Il numero di possibili sequenze tattiche successive, come queste, è piuttosto grande. Per completare la discussione della sezione 10.1, possiamo dire che in questo caso la formazione nera sulla quarta linea non è di per sé stabile.
+
+## 10.6 La minaccia di collegarsi verso l'esterno
+
+[p159-1]
+
+Le idee tattiche di questo capitolo si applicano in molte altre situazioni, alcune delle quali vanno studiate a fondo. Qui Bianco 1 è su un punto chiave per l'invasione, e seguirà Bianco A o B.
+
+[p159-2]
+
+In questo caso la pietra bianca contrassegnata rende possibile l'invasione in 1. Dopo 2 ci sono sequenze prestabilite per Bianco. Ma la cosa più importante è riconoscere in Bianco 1 un punto vitale, che minaccia di collegarsi verso l'esterno a sinistra.
+
+[p159-3]
+
+Altri due esempi comuni di punti vitali. Bianco 1 si basa sulla doppia minaccia di A o B per collegarsi verso l'esterno.
+
+[p159-4]
+
+Questo non è davvero in contraddizione con il proverbio della sezione 7.7 su come fare un peep, perché qui Bianco 3, che si collega da sotto dopo Nero 2, è grosso. Nero ha comunque altre possibilità (per esempio Nero 2 che connette solidamente, oppure la mossa in 3, per strizzare dopo aver subito il taglio).

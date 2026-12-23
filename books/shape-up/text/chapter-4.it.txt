@@ -1,0 +1,257 @@
+# Capitolo quattro: A partire dall'hane
+
+## 4.1 Gioca hane in testa a due pietre
+
+[p53-1]
+
+La pietra nera contrassegnata da un triangolo è un esempio di *hane* (si legge “ha-ne”), la mossa che gira intorno all'estremità delle pietre avversarie lasciando un punto di taglio.
+
+[p53-2]
+
+Nero 1 è un *hane* in testa a due pietre bianche, e Nero 3 è un secondo *hane*. Quando funziona, questo doppio *hane* è un modo di giocare potente.
+
+[p53-3]
+
+Bianco deve difendere in 6, quindi Nero ha successo e piega Bianco all'indietro di 90 gradi.
+
+[p53-4]
+
+Dopo un'invasione in 3-3, Nero può giocare il doppio *hane* con 4 e 6, perché Nero B riprende l'angolo se ora Bianco gioca A.
+
+## 4.2 Gioca hane in testa a tre pietre
+
+[p54-1]
+
+Anche qui l'*hane* di Nero 1 riesce a mettere le pietre bianche in cattiva forma,
+
+[p54-2]
+
+soprattutto se, come in questo diagramma, Nero può giocare a entrambe le estremità.
+
+[p54-3]
+
+Vediamo l'effetto del doppio *hane* in questo diagramma. È meno energico dell'esempio della sezione 4.1, ma mette comunque Bianco un po' a disagio.
+
+[p54-4]
+
+Bianco può catturare con 4 e 6, ma 7 si infiltra nell'angolo. Dopo 12, Nero lascia questa zona per dopo. A Bianco A si può rispondere con Nero B per un combattimento di *ko*, ma di norma Nero giocherebbe *atari* dall'altra parte, sacrificando senza grandi rimpianti.
+
+[p54-5]
+
+Ecco un uso tipico dell'*hane* per sigillare il bordo inferiore.
+
+[p54-6]
+
+Con la sequenza fino a 5 Nero pone un problema a Bianco.
+
+[p55-1]
+
+Di solito è fuori discussione che Bianco prenda questa strada, perdendo tre pietre e facendosi tagliare.
+
+[p55-2]
+
+Bianco può scegliere questo modo di sacrificare 6, a seconda di quanto è utile un rompiscala.
+
+[p55-3]
+
+Se la scala è sfavorevole o scomoda per Nero, c'è un'altra mossa da provare. Qui Nero 5 è incisivo: se Bianco resiste con 6 (Bianco 10 connette), dopo Nero 11 il risultato di norma appare scadente.
+
+[p55-4]
+
+Nero può quindi riuscire a sigillare il bordo con 7, al prezzo di una migliore forma d'occhio per Bianco.
+
+[p55-5]
+
+Nero 9 del diagramma precedente è in genere preferibile a una connessione pendente, per ridurre al minimo i peep di Bianco, come qui 1 e A.
+
+[p55-6]
+
+A volte Bianco può giocare 2 così, un triangolo vuoto ma non tanto cattivo, per prendere *sente* e proteggersi dalla sequenza di taglio Nero A, Bianco B, Nero C dall'altra parte.
+
+## 4.3 Mosse al naso e aumento delle libertà
+
+[p56-1]
+
+Qui 1 è una mossa chiave al *naso* in un combattimento furioso. Se Nero resiste giocando 2, Bianco catturerà in A o in B.
+
+[p56-2]
+
+Bianco si collega verso l'esterno.
+
+C'è un buon motivo per cui i principianti provano spesso le mosse al naso, ma bisogna essere piuttosto forti per usarle come si deve. C'è qui un'idea generale che vale la pena di conoscere.
+
+[p56-3]
+
+Le due libertà della catena di Nero contrassegnate con N (come naso) hanno un ruolo speciale. Una mossa nera in una delle due porta il numero di libertà a sette, dalle cinque attuali. Se Nero aggiunge una pietra sulle altre libertà, la catena si ritroverà con sei libertà o solo cinque. I punti N sono le direzioni in cui le libertà crescono più in fretta.
+
+[p56-4]
+
+Un altro esempio, in cui il punto N è l'unico “naso”: solo giocando lì Nero può arrivare a sette libertà con questa catena.
+
+È abbastanza chiaro che per trovare i punti al naso basta contare. Ci vuole invece molta abilità per attaccarli con successo. In questo aiutano i proverbi sull'*hane*.
+
+Un computer saprebbe individuare le mosse al naso molto più in fretta di un essere umano. I giocatori di go umani hanno il vantaggio di guardare oltre, al contesto generale del combattimento, e di essere molto selettivi nei tipi di schemi e di euristiche che applicano. Sembra proprio che questo conti di più.
+
+[p57-1]
+
+Qui, in un combattimento da taglio incrociato, la catena di Bianco ha un punto al naso in N. In generale, attaccare subito lì è per Nero un errore da principiante.
+
+[p57-2]
+
+Dopo Nero 1, Bianco 2 è una mossa molto buona. Ora Nero si ritrova all'improvviso con un gruppo in più (il terzo) da gestire. Con 4 Bianco può giocare come mostrato, se Nero non ha una scala per catturare la singola pietra bianca. In ogni caso Bianco otterrà un buon risultato.
+
+“Sii saggio: generalizza”, si dice, ma non esiste il proverbio “gioca *hane* in testa a quattro pietre”. Si può vedere che questo è legato all'idea che “cinque libertà bastano a una catena per reggere sul piano tattico”, insieme al concetto di mossa al naso.
+
+Possiamo valutare la forza dell'*hane* in testa a quattro pietre con un semplice conteggio.
+
+[p57-3]
+
+Notate che Bianco 1 porta a otto libertà. A quel punto la catena bianca sarà senza dubbio al sicuro dalla scarsità di libertà.
+
+[p57-4]
+
+Qui l'*hane* nero riduce Bianco da sei libertà a cinque.
+
+Probabilmente Bianco risponderà a Nero 1, ma per ragioni di territorio e di influenza. Contro catene con cinque libertà non ci si aspettano tattiche incisive; è già abbastanza difficile trovarne contro catene con quattro libertà, come mostra l'esempio del taglio incrociato qui sopra. Ridurre una catena da sei libertà a cinque non è sempre abbastanza rapido.
+
+## 4.4 Non concedere il rigonfiamento
+
+[p58-1]
+
+[p58-2]
+
+Questa formazione, che può comparire in qualsiasi punto del goban, è esplosiva dal punto di vista della forma. Tra le due mosse 1 c'è una differenza netta di quattro punti di taglio.
+
+[p58-3]
+
+Il rigonfiamento della sezione 3.5G, cioè la pietra bianca contrassegnata, è un punto chiave in molte forme.
+
+[p58-4]
+
+Se lì viene giocato Nero 1, la sequenza Nero A, Bianco B lascerà a Bianco due pericolosi punti di taglio. Confrontate con i diagrammi precedenti.
+
+[p58-5]
+
+In questo caso Nero 4 dovrebbe in realtà stare in 5, ma è Nero 6 il grave errore di forma. Bianco 7 prepara una mossa di Bianco in A, a cui Nero non ha una risposta davvero buona. È il tipo di rigonfiamento che non si dovrebbe concedere all'avversario.
+
+[p58-6]
+
+Nero 6, giocato nel punto del rigonfiamento, protegge la forma di Nero e attacca quella di Bianco. Se Bianco gioca 7 e 9, Nero gli pone un problema con la sequenza fino a 16. La pinza di Nero ora starebbe meglio in A, ed è per questo che Nero 4 è sbagliato.
+
+[p59-1]
+
+In questa posizione, però, il punto del rigonfiamento A non è importante per nessuno dei due giocatori. Nero dovrebbe giocare in 1 come mostrato; Nero A, Bianco B, Nero C rivela un triangolo vuoto.
+
+[p59-2]
+
+Bianco 1 si sovrappone nell'effetto alla pietra con il triangolo e viola un altro proverbio: **non fare peep da entrambi i lati di un giunto di bambù**. Starebbe meglio in D, dato che Nero non ha alcun interesse a giocare in 1.
+
+## 4.5 Non cozzare verso il centro
+
+[p59-3]
+
+Bianco 3 è una mossa che *cozza*, cioè colpisce frontalmente una pietra nera.
+
+[p59-4]
+
+Dopo la sequenza fino a 12, la forma di Bianco è pessima. Bianco ha commesso due volte lo stesso tipo di errore.
+
+[p59-5]
+
+In generale Bianco 2, che cozza verso il centro, è uno schema di cattiva forma.
+
+[p59-6]
+
+Qui la forma di Bianco è scadente. Dopo il doppio *hane* di Nero con 6, Bianco deve difendere, invece di giocare 9 in A.
+
+## 4.6 Gioca al centro di tre pietre
+
+[p60-1]
+
+Le prossime sezioni sono fondamentali e mettono insieme idee di tutti i primi quattro capitoli. Bianco 1 è una buona forma per uscire. Previene il doppio *hane* e prepara una forma a tavolo. Questa pietra, posta simmetricamente al centro di tre pietre, difende un punto vitale.
+
+[p60-2]
+
+Anche qui la singola pietra bianca contrassegnata è più efficiente delle due pietre nere contrassegnate.
+
+[p60-3]
+
+[p60-4]
+
+I triangoli formati da queste pietre contrassegnate sono esempi ideali di forma d'attacco (primo diagramma) e di difesa nel punto chiave (secondo diagramma).
+
+[p60-5]
+
+Nero prende il punto chiave e la forma d'occhio di Bianco svanisce (Bianco A, Nero B lascia un falso occhio; Nero 3 si potrebbe omettere).
+
+[p60-6]
+
+Confrontate con questo schema ruba-occhio di base e con il doppio tavolo (sezione 1.1).
+
+## 4.7 Schemi ruba-occhio
+
+[p61-1]
+
+[p61-2]
+
+Dopo la sezione 4.6 torniamo su alcune idee presentate nella sezione 2.6. Ecco due modi di resistere a una mossa ruba-occhio. Nel secondo diagramma a Nero A si risponde con Bianco B, a Nero C con Bianco D.
+
+[p61-3]
+
+In questo combattimento Bianco avrebbe dovuto giocare 12 in 13. Non appena Nero gioca 13, formando un tavolo alto, Nero è forte e Bianco è nei guai.
+
+[p61-4]
+
+La semplice mossa Bianco 2, imparentata con le mosse al naso della sezione 4.3, è forse facile da non vedere in partita. Corregge la cattiva forma di Bianco dovuta alla posizione della pietra nera contrassegnata.
+
+[p61-5]
+
+Qui Bianco 2 finisce nei guai, perché Nero può tagliare tranquillamente in 3 senza perdere la pietra giocata come 1. La pietra nera contrassegnata causa a Bianco una scarsità di libertà.
+
+## 4.8 Scegliere il clamp
+
+[p62-1]
+
+La connessione di Nero in A, un triangolo vuoto, è peggiore di 2, al centro di tre pietre.
+
+[p62-2]
+
+Dopo 3, il clamp in 4 è buona forma, come lo sarebbe una mossa in B.
+
+[p62-3]
+
+Qui Bianco 7, che si potrebbe chiamare clamp a tavolo, è un'ottima forma. Bianco gioca 11 in previsione di un combattimento in fuga in cui Bianco A sarà utile.
+
+[p62-4]
+
+Bianco 3 è un buon clamp, che mira sia ad A sia a B. Nero 4 è una risposta in buono stile. Bianco 5 si sviluppa con leggerezza.
+
+[p62-5]
+
+Il clamp, più violento, regge male il confronto con il salto in diagonale, quando Bianco taglia passando in mezzo. Le pietre di Nero sono indebolite da 2. Nero deve avere un buon motivo per giocare così.
+
+[p62-6]
+
+Le pietre nere sono su punti angolari chiave per la forma d'occhio di Bianco e non perdono libertà dopo 2.
+
+## 4.9 Salto in diagonale: prospettive d'attacco
+
+[p63-1]
+
+Quando Bianco passa attraverso il salto in diagonale, questo diagramma mostra un buon gioco di Nero. Nero 4 è una mossa leggera, per sostenere l'attacco.
+
+[p63-2]
+
+Qui Nero 2 è una cattiva idea, perché Bianco giocherà comunque 3. Evitate di costringere l'avversario a giocare buone mosse!
+
+[p63-3]
+
+[p63-4]
+
+Per sottolinearlo ancora: le pietre contrassegnate sono su punti angolari vitali per la forma d'occhio di Bianco. Se Nero sta attaccando Bianco, la differenza è enorme.
+
+[p63-5]
+
+[p63-6]
+
+In entrambi questi casi pratici Nero lascia che Bianco si colleghi (in 5, in A), ma solo con una forma d'occhio scadente. Si dice che le mosse angolari *compromettono* la connessione diagonale del salto in diagonale. Altro sul salto in diagonale si trova nelle sezioni 11.2 e 14.3.

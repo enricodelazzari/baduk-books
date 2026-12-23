@@ -1,0 +1,181 @@
+# Capitolo quindici: Sabaki
+
+Il concetto di *sabaki* è uno dei più importanti sviluppati nella tradizione giapponese del go professionistico.
+
+[p192-1]
+
+Questo esempio è comparso nella sezione 13.3. Bianco avrebbe dovuto pianificare come giocare prima di arrivare a questa posizione. Nero ha giocato in più la pietra nera contrassegnata, per coprire il possibile taglio nella formazione contatto-estensione. Dopo di che le pietre bianche contrassegnate sono, agli occhi di Bianco, *pietre cedibili, non chiave*, e si possono sacrificare. Questo perché non hanno più a che fare con un taglio.
+
+[p192-2]
+
+Bianco immagina una continuazione per indebolire la pietra nera sul lato inferiore. Questa è un'idea di *sabaki*.
+
+[p192-3]
+
+[p192-4]
+
+Se invece Bianco cerca di tenersi la singola pietra quando Nero gioca *atari*, Nero 5 è forte. Il risultato di Bianco è peggiore di prima.
+
+## 15.1 Uno schema fondamentale
+
+[p193-1]
+
+Quando Nero ha chiuso l'angolo in questo modo, o con una pietra in uno dei punti “x”, Bianco entra spesso nel punto 4-3. Se Nero blocca dall'esterno (cfr. sezione 11.4), Bianco 3 (contro-*hane*) viene giocato come possibile pietra cedibile.
+
+[p193-2]
+
+Questa cattura immediata di Nero porta a un risultato che nel complesso può benissimo essere cattivo. Dopo 19 Bianco uscirà in A, o catturerà tre pietre.
+
+In questo schema la mossa 3 di Bianco dipende spesso da varie altre idee di *sabaki*.
+
+[p193-3]
+
+Questo modo di giocare di Nero mira a catturare più pietre. Dopo 6, però, Bianco conserva la flessibilità.
+
+[p193-4]
+
+Cattivo gioco di Bianco.
+
+[p193-5]
+
+[p193-6]
+
+A seconda delle circostanze, Bianco dovrebbe usare il potenziale delle pietre nell'angolo in modi come questi. Bianco deve prevedere tutto questo fin dall'inizio.
+
+[p194-1]
+
+Giocando *atari* in 4 Nero può riuscire a rendere pesante Bianco; in ogni caso Bianco non potrà usare tattiche di sacrificio nel modo appena visto. Nero cerca di negare a Bianco la possibilità di giocare *sabaki*.
+
+[p194-2]
+
+I punti chiave di questa forma sono A, B e C. Bianco ha bisogno di un piano basato su uno di essi.
+
+[p194-3]
+
+Il clamp 1 è il modo di vivere rapidamente per Bianco. Qui Bianco è vivo nell'angolo.
+
+[p194-4]
+
+Se Nero resiste con 2, Bianco sfonda di nuovo la chiusura, in *sente*.
+
+[p194-5]
+
+[p194-6]
+
+Con la pietra bianca contrassegnata già al suo posto, Bianco 1 e 3 sono buona forma. Ora nessuno dei due *atari* di Nero in 4, come mostrati, funziona bene.
+
+Vale la pena di ricordare lo schema formato dalla pietra contrassegnata e da Bianco 1 e 3 (chiamato contro-*hane*). Lo rivedremo nella sezione 15.2.
+
+[p195-1]
+
+Altre idee, qui, dipendono molto dal contesto. La mossa al naso costruisce influenza lungo il lato superiore.
+
+[p195-2]
+
+Il taglio in 1 può essere un modo di costruire influenza al centro.
+
+[p195-3]
+
+Nel seguito di una sequenza giocata da professionisti, le tre pietre contrassegnate vengono usate come sacrificio per costruire al centro. Nero 12 è la forma corretta.
+
+[p195-4]
+
+Nero 12 giocato qui è di solito cattiva forma, e Bianco guadagnerà mosse in più all'esterno, perché ora Nero soffre di scarsità di libertà.
+
+[p195-5]
+
+Nel caso della chiusura con salto di uno (pietra contrassegnata), di norma Bianco per prima cosa taglia. L'idea è sacrificare due pietre e lasciare inoltre Bianco 5 all'esterno. La suggerisce il triangolo vuoto che resta a Nero.
+
+[p195-6]
+
+Quando Bianco salta fuori in 13, questo gruppo può vivere con un'altra mossa nell'angolo, e lì ha un occhio sicuro.
+
+## 15.2 Un esempio su larga scala
+
+[p196-1]
+
+Questa è una posizione tratta da una partita tra dilettanti. La rendono interessante le mosse a cappello di Nero (le pietre contrassegnate). Con esse Nero è riuscito a espandere molto rapidamente la struttura sul lato inferiore. Bianco deve trovare subito un modo di affrontarne le dimensioni. Bianco A, Nero B è troppo buono per Nero. Bianco deve trovare un piano di invasione o di riduzione.
+
+Agli occhi di un professionista l'idea di Nero potrebbe essere troppo larga, ma mette Bianco sotto pressione, costringendolo a trovare buone mosse già all'inizio della partita.
+
+[p196-2]
+
+Dato l'argomento della sezione 15.1, è naturale prestare un po' di attenzione a questa invasione in 4-3. Bianco dovrebbe pensare anche all'invasione in 3-3 (Bianco 1 in 3). Sono entrambe misure normali. Dopo Bianco 5, l'angolo destro di Bianco è diventato piuttosto grande. La posizione dopo Nero 6 non è così facile da valutare; ma questa variante si verificherà davvero?
+
+[p197-1]
+
+Qui Nero ha l'opzione di far somigliare l'invasione a un'invasione in 3-3, giocando 4 in questo modo. Allora le pietre contrassegnate di Bianco diventano deboli. Per Nero dovrebbe essere facile costruire al centro attaccandole.
+
+Riconosciamo quindi un problema in entrambe le invasioni comuni: offrono a Nero una scelta di opzioni, una delle quali è facile da giocare.
+
+[p197-2]
+
+Le mosse di riduzione nei punti contrassegnati con “x” sono alla profondità suggerita dalla sezione 9.3. Non sembrano però avere un grande effetto su Nero.
+
+[p197-3]
+
+Seguendo l'idea, anch'essa nella sezione 9.3, di spostare la riduzione verso il lato più debole, si potrebbe arrivare a questa proposta. Bianco 1 va un po' più in profondità, avendo in mente la mossa 3 per tagliare attraverso la mossa del cavallo. Questo attacca davvero in modo diretto la forma più sottile di Nero. Bisogna però dire che anche la forma di Bianco ha dei difetti. Nero spingerà subito in su verso il centro.
+
+[p198-1]
+
+Questa è la sequenza effettiva della partita. Nero sta andando bene. Bianco 3 in 4 sarebbe una mossa pesante, e probabilmente finirebbe nei guai quando Nero gioca mosse che minacciano anche l'angolo sinistro. Bianco 3, qui, lascia comunque problemi nella gestione del gruppo. Dal punto di vista della direzione, è chiaro che il combattimento si svolge vicino alla forza di Nero, e non accanto alla posizione nera più sottile a destra. Bianco sta combattendo nel posto sbagliato.
+
+[p198-2]
+
+Bianco ha scelto la mossa a contatto 1, ma il risultato non è stato buono. Lo si poteva prevedere sulla base della sezione 15.1: è probabile che questo schema funzioni davvero bene per Bianco solo in presenza di una pietra bianca in W. È un indizio.
+
+Proporremo ora una risposta “corretta” per Bianco nella posizione di partenza. Finora le mosse provate per Bianco sembrano o inefficaci, o tali da offrire a Nero troppa scelta. Serve una mossa su un punto chiave, che quindi abbia un effetto su Nero, ma che renda la successiva scelta della direzione di gioco da parte di Nero meno importante che nelle varianti viste fin qui. Nel caso delle invasioni considerate finora, Nero è riuscito a ottenere un buon risultato bloccando dal lato corretto.
+
+Qui la scelta tra invasione e riduzione si risolve a favore dell'invasione. A questa decisione si dovrebbe arrivare scartando via via le mosse inefficaci, per esempio le riduzioni troppo poco profonde dal punto di vista del conteggio (sezione 13.7), e dando più peso alle invasioni conformi alle idee esposte nelle sezioni dalla sezione 13.2 alla 13.6. Per i giocatori sotto il livello di dilettante forte, probabilmente è davvero difficile giocare con metodo in una posizione del genere.
+
+[p199-1]
+
+Esaminiamo questa scelta di Bianco 1. Consideriamo quest'idea la migliore mossa dal punto di vista concettuale. Uno degli obiettivi è la sequenza mostrata, legata alla sezione 15.1 (Bianco può anche scivolare nel punto 10-2). D'altra parte Bianco 1 prepara anche una mossa in 2. Nero non potrà impedire a Bianco di fare *sabaki*.
+
+[p199-2]
+
+Qui Nero 6 non va bene per Nero, quando la pietra bianca contrassegnata è già in posizione. Possiamo vederlo come un uso, da parte di Bianco, dell'idea di *miai* della sezione 13.3. Bianco 1 è il punto chiave: si combina bene con questa tattica di contro-*hane* sul lato, e anche con una tattica di taglio incrociato nell'angolo. Non è poi così male offrire a Nero opzioni che siano veri *miai*, invece di una scelta netta.
+
+[p199-3]
+
+Se Nero prende ingenuamente una pietra bianca con 6 e 8, Bianco potrà spingere fuori verso il centro in questo modo. Lo scambio delle pietre contrassegnate è uno svantaggio per Bianco, ma la grossa perdita di Nero a sinistra è evidente.
+
+[p200-1]
+
+[p200-2]
+
+In questo caso l'attacco a contatto in diagonale 2 non è buona forma per Nero. Bianco 3 e 5 non lasciano a Nero un modo davvero buono di difendersi sia da A sia da B.
+
+[p200-3]
+
+È quindi naturale che Nero si avvicini dall'altra parte, come in questo diagramma. Ora Bianco ha la possibilità di sfruttare la posizione piuttosto sottile di Nero al centro. Tagliare direttamente passando in mezzo, però, non è il modo giusto.
+
+[p200-4]
+
+Bianco fa un taglio incrociato con 3 e 5. Così le pietre di Bianco restano ben piazzate, mentre quelle di Nero al centro sembrano troppo lontane dall'azione. Le varianti sono parecchie. Ma forse chi legge avrà la sensazione che le cose comincino ad andare bene per Bianco.
+
+Non sarebbe ragionevole per Bianco sperare di annullare l'intera struttura, ma prendere un grande angolo migliorerebbe molto la sua posizione.
+
+[p201-1]
+
+Questo è ora il modo migliore di giocare per Nero. Bianco deve giocare 9 per collegarsi all'esterno, e poi Nero 10 prende territorio in modo pulito. L'angolo di Bianco è però diventato consistente: quasi 20 punti.
+
+[p201-2]
+
+Qui Nero 10 è un errore rilevante (va contro la teoria della sezione 13.2 e la forma della sezione 7.4). Bianco ha un trucco di finale: Bianco A, Nero B, Bianco C.
+
+### Il significato di sabaki
+
+Forse è più facile riconoscere il *sabaki* che definirlo. È uno scopo, non un tipo di forma. La sua caratteristica principale è che con una sequenza di *sabaki* potete giocare dove il vostro avversario è già forte e ottenere un risultato utile. La tecnica più comune è la creazione deliberata di pietre cedibili; e lo scopo è un risultato finale (“sistemazione”) che ha l'aspetto di una forma leggera, di un gruppo vivo o dell'indebolimento di alcune pietre dell'avversario. Naturalmente, oltre alle buone intenzioni, ci vuole anche abilità.
+
+Quando imparate a catturare siete soldati sul goban. Quando imparate a contare diventate uomini d'affari. La conoscenza della forma e dei *tesuji* fa di voi degli ingegneri, consapevoli degli aspetti strutturali nella costruzione dei gruppi. Ma la padronanza del *sabaki* vi qualifica come alchimisti, capaci di trasformare la natura fondamentale delle posizioni.
+
+### Uno sguardo d'insieme
+
+I giocatori di go, o almeno i più riflessivi, esprimono spesso il desiderio struggente di una comprensione migliore e più ampia del gioco. In certi casi è una vera e propria fame intellettuale di spiegazioni. Gli autori di libri di go possono assumere l'atteggiamento per cui chiedere la luna va benissimo, ma è un tantino irrealistico: il go è una faccenda complessa, padroneggiarlo tende a escludere ogni altra considerazione nella vita, almeno per un po', e non c'è una via regia.
+
+I dilettanti, come entrambi gli autori di questo libro, possono avere verso l'abilità nel go un atteggiamento più piacevole di quello possibile ai professionisti, che in effetti ne dipendono per vivere. In una partita tra professionisti, per esempio, la buona forma e la tecnica si danno per scontate da entrambe le parti. Di solito fare semplicemente la forma corretta non basta per vincere: le mosse giuste, da sole, non sono abbastanza incisive. Un giocatore come Otake Hideo, che dà grande valore alla forma, deve sostenerla con profonde risorse di forza nel combattimento. In effetti la sua lunga carriera ai vertici testimonia la validità del suo approccio, osservazione da ridimensionare ricordando i successi di altri giocatori che, per esempio, si affidano di più al giudizio posizionale o alla lettura. Ma per i dilettanti concentrarsi sulla buona forma e sui punti vitali, lasciando che sia l'avversario a fare errori di forma o a spingere inutilmente la partita verso schemi senza un vantaggio corrispondente, può essere un grande passo avanti nel regno del buon gioco.
+
+La forma, come argomento, appartiene quindi alla sfera degli aspetti fondamentali del go, necessari per progredire verso livelli più alti, ma non sufficienti da soli per diventare forti. Altri pilastri del gioco di questo tipo sono la direzione di gioco, il giudizio, la lettura, la valutazione degli scambi, la teoria dell'apertura. La forza si apre a ventaglio in molte abilità. A molti giocatori può sembrare che la potenza nel combattimento senza esclusione di colpi le domini tutte. Quando le partite esplodono in conflitti decisivi può essere vero, se nient'altro distingue le posizioni dei giocatori.
+
+In pratica un combattimento può ridursi alla differenza di una libertà, o a una frazione di forma d'occhio, o a un'ultima disperata possibilità di tagliare. Ma in questo non c'è nulla di casuale. Non occorre padroneggiare la forma: basta coglierne i principi di base per capire che queste cose vanno gestite bene e non lasciate alla fortuna.

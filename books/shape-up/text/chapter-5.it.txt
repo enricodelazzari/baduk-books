@@ -1,0 +1,197 @@
+# Capitolo cinque: Il gioco a distanza ravvicinata 2
+
+## 5.1 Mosse di avvicinamento e linee di guadagno
+
+Le mosse di avvicinamento (*kakari* in giapponese) sono i primi elementi che si imparano dell'apertura. Possono comparire in qualsiasi punto del goban.
+
+[p64-1]
+
+[p64-2]
+
+Dove compaiono, c'è un confronto a cavallo di una *linea di guadagno*, segnata in questi diagrammi. Un modo di ottenere un vantaggio locale è respingere l'avversario rispetto a queste linee.
+
+[p64-3]
+
+[p64-4]
+
+Queste mosse, che sono le consuete *mosse a contatto con appoggio*, sono quindi di primario interesse. In entrambi i casi Nero 1 cerca il massimo vantaggio, misurato dal superamento della linea di guadagno, restando però abbastanza vicino alla pietra nera iniziale da trarre qualche beneficio dalla sua vicinanza. Per la loro importanza e per la varietà dei possibili esiti, dedichiamo due pagine a ciascuna.
+
+## 5.2 Rispondere all'attacco a contatto dall'esterno
+
+[p65-1]
+
+Quando Nero gioca 1, Bianco può scegliere tra le risposte da A a D.
+
+[p65-2]
+
+Questo diagramma, dopo che Bianco ha giocato A, porta a un combattimento con taglio incrociato (sezione 7.1).
+
+[p65-3]
+
+La risposta B è una mossa che cozza (sezione 4.5), e quindi di solito è cattiva forma.
+
+[p65-4]
+
+Dopo C, Nero può continuare con P, Q, R, S o T.
+
+[p65-5]
+
+La risposta P permette a Bianco di lasciare a Nero un triangolo vuoto, ma consolida oltre la linea di guadagno. Questo schema si vede a volte, quando le due pietre iniziali sono entrambe sulla terza linea.
+
+[p65-6]
+
+Dopo Q, che è un'idea più normale, Bianco può connettere in modo solido; ma potrebbe anche giocare uno qualsiasi dei punti “x”, per coprire il taglio indirettamente, o sporgersi in “y”.
+
+[p66-1]
+
+Un'idea normale per Nero è estendere in 1, uno dei modi di entrare nello schema di base contatto-estensione. Nero 3 in A causa una cattiva forma per entrambi.
+
+[p66-2]
+
+La risposta S è una tecnica per scopi particolari, usata qui per vivere in fretta.
+
+[p66-3]
+
+Bianco dovrebbe giocare *atari* in 2 e lasciare che Nero viva in piccolo e in *gote*. Più avanti Nero A sarà una grossa mossa.
+
+[p66-4]
+
+Questo è un tipico caso della risposta T. Bianco 4 sembra concedere troppo facilmente la vita a Nero, considerando che qui Nero aveva giocato altrove. Questi due esempi si collegano al materiale della sezione 12.1.
+
+[p66-5]
+
+Resta da esaminare Bianco 2, qui, la risposta D dell'elenco iniziale. Quando Bianco attacca e Nero difende, Bianco può scegliere questo modo per dare a Nero il minimo aiuto. Se Bianco ha comunque bisogno del punto 2, in teoria è corretto (cfr. sezione 13.2).
+
+[p66-6]
+
+Ora Bianco può continuare con 4 in uno qualsiasi dei punti da A a D di questo diagramma; ma con 3 Nero è stato aiutato a fare buona forma, e il punto di taglio di Bianco resta.
+
+## 5.3 Rispondere all'attacco a contatto dall'alto
+
+[p67-1]
+
+Qui le risposte normali di Bianco sono quelle da A a D. (Cfr. anche sezione 4.4, per una forma da evitare.)
+
+[p67-2]
+
+Si può dire che Bianco in A dipende dalla scala di questo diagramma.
+
+[p67-3]
+
+Se quella scala è favorevole a Bianco e Nero deve giocare *atari* da sopra, Bianco sta andando bene, grazie ai punti di taglio contrassegnati con “x”.
+
+[p67-4]
+
+Bianco in B semplifica lo sviluppo, riducendolo a uno scambio di influenza.
+
+Quando Bianco risponde in C, si possono presentare due schemi standard.
+
+[p67-5]
+
+La forma contatto-blocco creata da Nero 3 è un'apertura d'angolo, in cui Nero 7 è importante per proteggere la debolezza al “naso” nell'angolo (vedi sezione 4.3).
+
+[p67-6]
+
+Di nuovo lo schema contatto-estensione, già incontrato nella sezione 5.2 in un'altra forma.
+
+[p68-1]
+
+[p68-2]
+
+Per capire lo schema contatto-estensione in termini di linea di guadagno, confrontatelo con la mossa a cappello (pietra contrassegnata). Si può dire che Nero ha superato la linea di guadagno, ma ha anche fatto una forma più forte e ha dato a Bianco un punto di taglio.
+
+[p68-3]
+
+Prima di estendere, nello schema contatto-estensione, si può giocare il punto del rigonfiamento (3 in questo diagramma). In questo caso Nero si tiene in serbo l'utile sequenza di taglio Nero A, Bianco B, Nero C.
+
+[p68-4]
+
+In prospettiva c'è questa possibile corsa alle libertà. Bianco 6 salva l'angolo, ma Nero riesce a giocare all'esterno mosse utili, che influiscono sulla pietra bianca contrassegnata.
+
+La risposta D di Bianco rende facile a Nero prendere il punto del rigonfiamento.
+
+[p68-5]
+
+Qui Nero 1 è una mossa riconosciuta, quando Nero cerca di rendere Bianco troppo concentrato sul bordo inferiore (se ne riparla nella sezione 7.2).
+
+[p68-6]
+
+Nero 1 è un'idea leggera, adatta ad alcuni combattimenti difensivi.
+
+## 5.4 Forme contenute
+
+[p69-1]
+
+Questa mossa che cozza serve solo a scopi particolari. Non mira a superare la linea di guadagno. Ci rimette in influenza, perché Nero 1 finisce così vicino a Bianco.
+
+[p69-2]
+
+L'attacco a contatto in diagonale è pur sempre una piccola perdita, e andrebbe usato per attaccare. In entrambi i casi Nero 1 è una concessione locale.
+
+[p69-3]
+
+Il *palo d'acciaio* a volte funziona bene, quando Nero può difendere il territorio a sinistra e insieme attaccare a destra.
+
+[p69-4]
+
+La *spazzata* è una mossa che lavora di più, ma ha una debolezza in A (vedi sezione 7.5).
+
+[p69-5]
+
+[p69-6]
+
+Queste sono mosse costruttive, per l'influenza o per il territorio al centro. Mirano solo a un risultato ragionevole, respingendo l'avversario. In effetti ci sono veri pregi nelle mosse che lasciano l'avversario a chiedersi come costruire forza.
+
+## 5.5 Mosse a contatto e mosse angolari senza appoggio
+
+[p70-1]
+
+[p70-2]
+
+Questi due tipi di avvicinamento immediato hanno in comune il fatto che una risposta è molto urgente, e che nella maggior parte dei casi le linee di guadagno segnate vanno contese.
+
+In generale, mosse così ravvicinate non vanno né temute né ignorate, quando vengono giocate.
+
+[p70-3]
+
+L'*hane* di Nero 2 è il modo combattivo di rispondere. Poi Nero 4 è il modo di consolidare il guadagno di territorio.
+
+[p70-4]
+
+Bianco può benissimo giocare un taglio incrociato. Il combattimento dopo un taglio incrociato è trattato nelle sezioni 7.1 e 7.2.
+
+[p70-5]
+
+Nel caso della mossa angolare, Nero può ancora una volta spingere oltre la linea di guadagno.
+
+[p70-6]
+
+Di nuovo un taglio incrociato; di norma Bianco 3 appare irragionevole.
+
+## 5.6 Il blocco a ko
+
+È un nome nuovo, arrivato dalla Cina attraverso il Sudafrica, per un'idea vecchia.
+
+[p71-1]
+
+Lo schema di base. Il doppio *atari* di Bianco 2 di solito non lascia a Nero altra scelta che catturare la pietra bianca; e poi Bianco può bloccare l'avanzata di Nero verso l'alto.
+
+[p71-2]
+
+Bianco 7 completa lo schema, rinchiudendo Nero.
+
+[p71-3]
+
+Quella che è di fatto la stessa forma può nascere con un ordine di mosse diverso. Bianco 1 è un *tesuji* per alcuni combattimenti con taglio incrociato.
+
+[p71-4]
+
+Bianco 7 cattura nel *ko*. Nero 8 lascia Bianco a riflettere se giocare per l'influenza con A, Nero B; combattere con C; oppure ripetere l'idea con Bianco D.
+
+[p71-5]
+
+Qui Bianco 1 è quasi una mossa trabocchetto. Con 6 Nero cade nel blocco a *ko*.
+
+[p71-6]
+
+Nero dovrebbe invece tagliare con decisione e combattere. (Vedi anche la sezione 7.1.)

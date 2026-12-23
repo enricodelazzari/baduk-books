@@ -1,0 +1,109 @@
+# Capitolo nove: Escapologia
+
+**Trovare l'uscita**
+
+Il punto di vista del capitolo 6 era semplicemente descrivere la buona forma per chiudere la strada e per impedire che succeda a voi. Nel mediogioco la necessità di fuggire aggiunge un'altra dimensione.
+
+Fuggire è più che evitare di essere rinchiusi. Fuggire significa trovare una via verso il centro con un gruppo debole. Se il vostro gruppo debole non può fuggire, può addirittura morire. Ma non è tutto. Essere rinchiusi causa di norma come minimo una perdita in termini di finale: l'avversario potrà giocare alcune mosse in *sente*, perché di solito non si possono ignorare le mosse che minacciano lo spazio per gli occhi di un gruppo ormai rinchiuso. Fuggire con stile, e non in un modo qualsiasi, è un'abilità difensiva di prim'ordine.
+
+## 9.1 Tattiche di fuga
+
+[p121-1]
+
+In questa situazione difficile, tratta dalla sezione 7.1, Nero ha una risorsa inattesa in 1, che prepara mosse in A o in B come seguito di 5. Nel go, quanto a tattica, c'è ben poco di nuovo sotto il sole: questa idea si trova nel *Guanzi Pu* (in lettura giapponese *Kanzufu*), pubblicato in Cina quattro secoli fa.
+
+[p122-1]
+
+Bianco può però lasciare che Nero fugga in una posizione molto bassa. Senza C Nero non ha forma d'occhio. Qui, quindi, Nero ha poco di cui andare fiero.
+
+**Grandi fughe**
+
+[p122-2]
+
+Ci sono alcune idee eleganti per evitare una rete. Nero 1 è buona quando a Nero interessa comunque uscire verso 5, indebolendo le pietre a sinistra.
+
+[p122-3]
+
+La fuga con la mossa diagonale è cattiva forma, esattamente come quando questo stesso schema è nato, nella sezione 7.6, da una spinta dentro una mossa del cavallo.
+
+[p122-4]
+
+Per due pietre che stanno per essere prese in rete, c'è Nero 1 di questo diagramma. Se Bianco 2 è la piegata, Nero 3 è buona forma.
+
+[p122-5]
+
+Come prima, supponiamo che Nero abbia messo in conto Bianco 2 e sia contento dell'effetto di questo combattimento. Vedi la sezione 13.3 per un po' di teoria su questa posizione.
+
+## 9.2 Mosse a cappello e forme di raggio cinque
+
+[p123-1]
+
+Una *forma di raggio cinque* è la combinazione della pietra nera contrassegnata e di una mossa in A, B, C o D (a una distanza tra quattro e cinque unità). Uno dei modi standard di attaccare è spingere l'avversario attraverso un varco di questa misura.
+
+[p123-2]
+
+I varchi più stretti, come questo, invitano a uscire semplicemente spingendo, perché le pietre nere da un lato finiranno per essere troppo vicine.
+
+[p123-3]
+
+Tipo A. Bianco sbuca fuori con una buona forma.
+
+[p123-4]
+
+Bianco non ha veri problemi con questa mossa a cappello: A, B o C possono andare bene quanto 5. In questi casi il compito di Bianco sembra facile.
+
+[p123-5]
+
+Tipo B. Forse Bianco è entrato troppo in profondità.
+
+[p123-6]
+
+Bianco è nei guai, se questo è il meglio in cui può sperare.
+
+[p124-1]
+
+[p124-2]
+
+Combattimenti di tipo C. Nero sembra avere il vantaggio nella forma.
+
+[p124-3]
+
+Combattimenti di tipo D, in cui Bianco se la cava bene, coprendo la debolezza al taglio in A di questo diagramma.
+
+[p124-4]
+
+Nero può resistere a Bianco 5?
+
+[p124-5]
+
+Nero può in effetti provare l'*hane* interno in 6, ma in genere questo non impedisce a Bianco di sviluppare una buona forma.
+
+[p124-6]
+
+In questa formazione simile, Bianco può di solito giocare le due mosse a contatto 1 e 3, per sbucare fuori in buona forma (vedi anche i problemi a p. 89 del libro). Nero 4 porta a una posizione in cui la forma di Bianco è migliore di quella di Nero, che ha il tipo di debolezze legate a un attacco troppo spinto. Questi ultimi due diagrammi sono esempi del concetto di *amarigatachi* menzionato nella sezione 2.6. Nero dovrebbe astenersi dai gesti aggressivi quando non danno buoni risultati.
+
+## 9.3 Le linee di settore e il punto medio
+
+[p125-1]
+
+Un aspetto del mediogioco in cui la fuga è molto importante è il gioco di riduzione. Questo è un esempio schematico. Nero ha due muri perfetti. Dove dovrebbe giocare Bianco per ridurre la struttura di Nero? La linea con le lettere è equidistante dai muri; questo ha senso in base al proverbio **stai lontano dallo spessore**. L'esperienza mostra che il punto C è abbastanza profondo.
+
+[p125-2]
+
+Il problema immediato di D è la mossa a cappello. Qui sembra che Bianco possa riuscire a fuggire con 3 e 5.
+
+[p125-3]
+
+Nero mette in campo la forza del muro di destra. La combinazione di 8 e 10 è potente, e sembra probabile che Bianco muoia.
+
+[p126-1]
+
+La mossa di Bianco in C è molto più comoda, quando Nero gioca il cappello. Bianco 1, giocato a questa profondità, non può essere rinchiuso con la forza.
+
+Questo non significa che C sia corretta; una mossa in B potrebbe essere sensata, visto che i muri di Nero sono così perfetti. Alla fine del capitolo 13 si discute un po' di queste decisioni e del conteggio.
+
+[p126-2]
+
+Ora abbiamo tracciato la linea di settore (nel senso di Bruce Wilcox), che unisce le cime dei muri di Nero. Passa tra i punti C e D. Molto spesso la mossa giusta per la riduzione è quella sul punto medio della linea di settore o appena al di fuori. Le configurazioni da studiare sono davvero troppe, quindi una regola pratica di questo genere può essere utile. Completa le varianti elencate nella sezione 9.2.
+
+Una linea di settore, essendo tracciata tra pietre dello stesso colore, è diversa dalle linee di guadagno del capitolo 5. Le fughe audaci devono attraversare le linee di settore. Ci sono due parti della regola da spiegare. Un aspetto della regola del punto medio è il rispetto per le linee già esistenti: così, quando si subisce il cappello, basta attraversare quelle appena create. Guardare al punto centrale presuppone, fino a prova contraria, che i muri di Nero siano ugualmente forti. Se in uno dei muri c'è una debolezza evidente, il buon senso (l'inverso di “stai lontano dallo spessore”) dice che bisogna spostare la mossa più verso quel lato. (Un esempio nella sezione 15.2.)

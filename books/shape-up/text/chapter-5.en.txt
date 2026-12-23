@@ -1,0 +1,197 @@
+# Chapter Five: Close Range Play 2
+
+## 5.1 Approach plays and gain lines
+
+Approach plays (*kakari* in Japanese) are the first elements learned in opening play. They can happen anywhere on the board.
+
+[p64-1]
+
+[p64-2]
+
+Where they do occur, there is a confrontation, across a *gain line*, marked in these diagrams. One way to get a local advantage is to push your opponent back, relative to these lines.
+
+[p64-3]
+
+[p64-4]
+
+These plays, which are the conventional *supported contact plays*, are then of primary interest. In each case Black 1 tries for the maximum advantage, measured by getting over the gain line, while remaining close enough to the initial Black stone to see some benefit from its proximity. Because of their importance, and the variety of possible outcomes, we devote two pages to each of them.
+
+## 5.2 Answering the outside attachment
+
+[p65-1]
+
+When Black plays 1, White has a choice of answers A to D.
+
+[p65-2]
+
+This diagram, after White plays A, leads to a cross-cut fight (section 7.1).
+
+[p65-3]
+
+Answer B is a butting play (section 4.5) and therefore usually bad shape.
+
+[p65-4]
+
+After C Black may continue with P, Q, R, S or T.
+
+[p65-5]
+
+Answer P allows White to give Black an empty triangle, but does consolidate over the gain line. This pattern is sometimes seen, when both the initial stones are on the third line.
+
+[p65-6]
+
+After Q, which is a more normal idea, White can connect solidly; but might also play any of the “x” points instead to cover the cut indirectly, or stick out at “y”.
+
+[p66-1]
+
+A normal idea is for Black to extend at 1, one way into the basic attach-extend pattern. Black 3 at A causes bad shape for both.
+
+[p66-2]
+
+Answer S is a special purpose technique, used here to live quickly.
+
+[p66-3]
+
+White should play *atari* at 2, and let Black live small and in *gote*. Black A later will be big.
+
+[p66-4]
+
+This is a typical case of response T. White 4 seems to allow Black life too easily, considering that Black played away here. These two examples belong with the material of section 12.1.
+
+[p66-5]
+
+There remains to look at White 2 here, answer D from the original list. When White is attacking, and Black defending, White may choose this way to give Black the minimum of help. If White needs the point 2 anyway, this is theoretically sound (cf. section 13.2).
+
+[p66-6]
+
+White may now continue with 4 at any one of A to D in this diagram; but Black has been helped towards good shape with 3, and White's cutting point remains.
+
+## 5.3 Answering the attachment on top
+
+[p67-1]
+
+White's normal answers are A to D here. (Cf. also section 4.4, for a shape to avoid.)
+
+[p67-2]
+
+White at A can be said to depend on the ladder in this diagram.
+
+[p67-3]
+
+If that ladder is good for White, and Black has to play *atari* on top, White is doing well because of the cutting points marked “x”.
+
+[p67-4]
+
+White at B simplifies the development to a trade of influence.
+
+When White answers at C, two standard patterns may occur.
+
+[p67-5]
+
+The attach-block shape made by Black 3 is a corner opening, in which Black 7 is important to guard the “nose” weakness in the corner (see section 4.3).
+
+[p67-6]
+
+The attach-extend pattern again, which was met in section 5.2 in another form.
+
+[p68-1]
+
+[p68-2]
+
+To understand the attach-extend pattern in gain line terms, compare it with the capping play (marked stone). You can say Black has moved over the gain line, but has also made stronger shape, and given White a cutting point.
+
+[p68-3]
+
+Before extending in the attach-extend pattern, one can play the bulge point (3 in this diagram). In this case, Black leaves behind the useful cutting sequence Black A, White B, Black C.
+
+[p68-4]
+
+There is this possible capturing race in prospect. White 6 saves the corner, but Black is able to play useful moves on the outside affecting the marked White stone.
+
+White's answer D makes it easy for Black to take the bulge point.
+
+[p68-5]
+
+Black 1 here is a recognised play when Black is trying to make White overconcentrated on the lower edge (more on this in section 7.2).
+
+[p68-6]
+
+Black 1 is a light idea, suitable for some defensive fights.
+
+## 5.4 Restrained shapes
+
+[p69-1]
+
+This butting play is for special purposes only. It doesn't aim to get over the gain line. It loses out on influence, because Black 1 ends up so close to White.
+
+[p69-2]
+
+The diagonal attachment is still something of a loss, and should be used to attack. In each case Black 1 is a local concession.
+
+[p69-3]
+
+The *steel post* works well sometimes, when Black can defend territory to the left and also attack to the right.
+
+[p69-4]
+
+The *footsweep* is a harder-working play, but has a weakness at A (see section 7.5).
+
+[p69-5]
+
+[p69-6]
+
+These are constructive plays for influence or central territory. They aim only for a reasonable result, pushing back the opponent. In fact there are real virtues in plays that leave the opponent wondering how to build power.
+
+## 5.5 Unsupported contact and angle plays
+
+[p70-1]
+
+[p70-2]
+
+These two kinds of immediate approaches have in common that an answer is very urgent, and the gain lines marked should in most cases be contested.
+
+Such very close plays should in general neither be feared, nor ignored when they are played.
+
+[p70-3]
+
+Black 2 *hane* is the competitive way to reply. Then Black 4 is the way to consolidate territorial gain.
+
+[p70-4]
+
+White may well cross-cut. Fighting after a cross-cut is addressed in sections 7.1 and 7.2.
+
+[p70-5]
+
+In the case of the angle play, Black can once more push across the gain line.
+
+[p70-6]
+
+A cross-cut again; normally White 3 looks unreasonable.
+
+## 5.6 Ko lock
+
+This is a new name, from China via South Africa, for an old idea.
+
+[p71-1]
+
+The basic pattern. White 2 double *atari* will usually leave Black little choice about capturing the White stone; and then White can block Black's progress upwards.
+
+[p71-2]
+
+White 7 completes the pattern, shutting Black in.
+
+[p71-3]
+
+What is effectively the same shape can arise with a different order of plays. White 1 is a *tesuji* for some cross-cut fights.
+
+[p71-4]
+
+White 7 takes in the *ko*. Black 8 leaves White pondering whether to: play for influence with A, Black B; to fight with C; or to repeat the idea with White D.
+
+[p71-5]
+
+White 1 here is almost a trick play. With 6 Black falls for the *ko* lock.
+
+[p71-6]
+
+Black should instead cut resolutely and fight. (See also section 7.1.)

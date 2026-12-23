@@ -1,0 +1,493 @@
+# Capitolo tre: Il gioco a distanza ravvicinata 1
+
+Immaginate di trasferirvi in una grande città. All'inizio andate dappertutto in macchina o a piedi. Dopo un po' scoprite come usare i mezzi pubblici, e la vita diventa un po' più facile, anche se meno individualista. Fa parte dell'esperienza di chi impara a sentirsi a casa nel proprio ambiente urbano.
+
+Questo capitolo e i due che lo seguono sono il cuore della nostra concezione della forma. Più avanti, nei capitoli da 6 a 12, vedremo argomenti specifici, legati a particolari tipi di combattimento. Ma prima cerchiamo di fissare i principi di base del gioco a distanza ravvicinata. Per sentirsi “a casa” come giocatori di go bisogna imparare a poco a poco la mappa nascosta di come le pietre interagiscono. Come suggerisce la nostra metafora, può essere un processo lento, che richiede di cambiare qualche abitudine e di adeguarsi di più agli schemi consueti.
+
+L'idea di combattimento usata nel capitolo 2 va ampliata per mostrare come funziona davvero la forma. In questo capitolo ci concentriamo sugli aspetti monocromatici (cioè di un solo colore) dello sviluppo delle pietre. Sono di due tipi:
+
+• a una dimensione, cioè allungarsi di più restando connessi;
+
+• lo sviluppo a due dimensioni, che comprende la futura forma d'occhio, ma anche la forma che protegge indirettamente da tagli, piegate e rigonfiamenti, e le forme che creano territorio.
+
+Nel capitolo 4 l'accento è sulle mosse nei punti chiave della forma avversaria (gli *hane*, il centro di tre pietre, le mosse angolari che rovinano la forma d'occhio). Se occupate con costanza questi punti, o meglio se l'avversario ve li lascia, otterrete un grande vantaggio nei combattimenti locali senza bisogno di catturare, e nemmeno di tagliare. Se la conoscenza che i due giocatori hanno di questi punti vitali non è paragonabile, la partita può sembrare presto uno scontro impari, con le formazioni di uno dei due ripiegate su se stesse e a corto di libertà e di occhi: insomma, una partita a handicap.
+
+Il capitolo 5 riprende il discorso con le forme che seguono i principali tipi di mosse a contatto. Di norma i combattimenti a contatto risolvono le cose in fretta, ma i modi sono tanti. Noi insistiamo su come iniziare bene questi combattimenti.
+
+## 3.1 Aspetti tattici delle connessioni
+
+Questo capitolo affronta i problemi dello sviluppo delle proprie pietre, tenendo conto degli effetti a breve distanza. Quando si tratta di scale, scale allentate o reti, “distanza ravvicinata” va preso con un pizzico di sale.
+
+[p34-1]
+
+[p34-2]
+
+In questi casi semplici i tentativi di taglio falliscono contro tattiche elementari.
+
+[p34-3]
+
+A guardarla bene, questa forma è composta da due coppie di pietre a distanza di mossa del cavallo. Una singola mossa del cavallo può essere tagliata, a seconda di una scala. Gli esempi qui sopra mostrano che la terza pietra della formazione è ben piazzata per queste scale (che diventano una scala cortissima e una rete). Ci sono altri tagli da provare, naturalmente.
+
+[p34-4]
+
+A volte serve una lettura molto più profonda. In questo esempio, Nero 1 funziona?
+
+[p34-5]
+
+Ci sono due varianti importanti di cui tenere conto. Nero deve rispondere a Bianco 8 in 9, non in A, altrimenti Bianco può catturare in una scala allentata con 12 e B. Bianco 10 richiede una risposta, perché minaccia Bianco A. Alla fine Nero sopravvive e Bianco è davvero tagliato.
+
+[p35-1]
+
+Un esempio del tipo di idee con cui i professionisti “fanno lavorare di più le pietre”, alla ricerca dell'efficienza. Questa è un'altra possibile variante del 3-3, che costruisce in una direzione diversa dalle sequenze mostrate nell'Introduzione (nella variante principale Bianco 1 salta dall'altra parte, lungo il lato superiore). Qui Bianco ha influenza al centro e la possibilità di controllare il lato sinistro.
+
+[p35-2]
+
+Ma quanto è solida la mossa 5?
+
+[p35-3]
+
+Qui c'è una scala che Bianco potrebbe usare se Nero prova a tagliare. La mossa di Bianco, però, non dipende strettamente da nessuna scala.
+
+[p35-4]
+
+Se Nero taglia e la scala è sfavorevole, Bianco ha in mente questa possibile sequenza di sacrificio. Tanta forza al centro per Bianco cambierebbe completamente il mediogioco. È una strada a senso unico; per Nero è naturale spingere fuori con 15, per lasciare punti di taglio per dopo. Naturalmente Nero 17 non si può omettere, e poi Bianco fa buona forma con 18.
+
+Saper vedere sequenze come queste dà molta più flessibilità: per esempio, Bianco non deve preoccuparsi tanto di un rompiscala. Possono comprendere scale, scale allentate, reti e mosse a rete che si trasformano in strizzate. In questo senso le tattiche fondamentali di cattura si intrecciano con la domanda fondamentale sulla forma della sezione 2.5: “come connetto?”
+
+La prossima sezione esamina un esempio complesso di questo tipo.
+
+## 3.2 Il salto di uno: uno studio approfondito
+
+L'ampiezza della scelta conta quanto la profondità della lettura. La complessità del go non è tutta dello stesso tipo. Se vi irrita sentirvi dire che “la buona forma è intuitiva”, l'analisi dettagliata potrebbe esservi utile.
+
+Ecco una discussione piuttosto completa di una posizione che nasce dalla debolezza al cuneo del salto di uno. C'è di tutto: scale, reti, strizzate e sacrifici, scelta della connessione, tattiche contro le strizzate e questioni di direzione.
+
+[p36-1]
+
+Questo è il nostro caso di studio. Bianco ha l'appoggio della pietra contrassegnata e Nero prova il cuneo. Per Bianco 4 c'è una bella gamma di risposte da provare. Anche limitandoci, come faremo, al caso in cui Bianco dà *atari* da sopra, ce n'è una mezza dozzina da considerare.
+
+[p36-2]
+
+**A**
+
+[p36-3]
+
+**B**
+
+[p36-4]
+
+**C**
+
+[p36-5]
+
+**D**
+
+[p36-6]
+
+**E**
+
+[p36-7]
+
+**F**
+
+Quando si tratta di coprire i due punti di taglio, Bianco può pensare di giocare una qualsiasi delle mosse da A a F.
+
+[p37-1]
+
+Contro A questo taglio fallisce.
+
+[p37-2]
+
+Questo peep però è utile a Nero.
+
+[p37-3]
+
+Se Nero spinge verso destra, A non è ben piazzata.
+
+[p37-4]
+
+B è piazzata meglio per resistere alla spinta di Nero 1.
+
+[p37-5]
+
+Inoltre copre il taglio in 1 mostrato qui, con una rete.
+
+[p37-6]
+
+C è interessante da studiare dopo 1 e 3.
+
+[p37-7]
+
+Evitando una scala, Bianco può fare una forma forte.
+
+[p37-8]
+
+Lo scopo è sacrificare.
+
+[p37-9]
+
+Bianco può anche progettare di strizzare Nero, per ottenere influenza.
+
+[p37-10]
+
+[p37-11]
+
+Qui Nero 9 aiuta Bianco a costruire un muro esterno.
+
+[p37-12]
+
+Per Nero dovrebbe essere meglio catturare con 9, considerando i difetti di Bianco.
+
+[p38-1]
+
+Nella posizione del diagramma precedente, Bianco può connettere in 12.
+
+[p38-2]
+
+E se qui Nero taglia in 1, per rovinare l'influenza di Bianco? Dopo 2 e 4 Bianco può connettere in 6 e combattere con decisione. C'è da considerare anche Bianco 6 in 7, Nero A, Bianco B. In quella variante Bianco riesce a costruire uno spessore solido sacrificando delle pietre, ma perde l'iniziativa.
+
+[p38-3]
+
+Caso D: il taglio di Nero in 1 finisce in una rete già vista.
+
+[p38-4]
+
+Bianco in E porta ad altre due strizzate. Vediamo prima Nero 5 giocato qui.
+
+[p38-5]
+
+Con 8 Bianco ottiene un risultato almeno adeguato. In effetti, catturare una pietra bianca non ha reso granché a Nero.
+
+[p38-6]
+
+È necessario Nero 5 giocato qui, che porta alla posizione del prossimo diagramma.
+
+[p38-7]
+
+È un'altra posizione in cui il taglio in A è coperto da una scala o da una strizzata con B.
+
+[p38-8]
+
+Bianco in F, che porta a un'altra strizzata, ma con seri punti di taglio per Bianco.
+
+Le 20 varianti mostrate forse non esauriscono la posizione. Se ne può dare una sintesi? Il riquadro qui sotto racconta la storia dal solo punto di vista della forma, da confrontare con tutta questa analisi tattica.
+
+### In breve
+
+[p39-1]
+
+[p39-2]
+
+Le forme B e C sono le più consigliabili. Possono diventare le forme a tavolo mostrate qui.
+
+## 3.3 Uno studio sulla direzione di gioco
+
+Questo esempio è per certi versi simile a quello della sezione 3.2, ma questa volta lo guardiamo in un contesto più ampio.
+
+[p39-3]
+
+Quando viene giocato Nero 4, è ragionevole supporre che seguano Bianco 5 e Nero 6 (un punto di *rigonfiamento* se ci gioca Bianco): come dice il proverbio, **il punto vitale del mio avversario è il mio punto vitale**. Ora la palla passa a Bianco. Serve una mossa efficiente, come una di quelle da A a D, prima che Bianco blocchi Nero da una parte o dall'altra.
+
+Per saperne di più sul rigonfiamento vedi le sezioni 3.5G e 4.4.
+
+[p39-4]
+
+Bianco 7 crea la forma a tavolo A, di cui si è parlato nel capitolo 1. Qui sembra leggermente meno efficiente di B (prossimo diagramma), se Nero continua proprio allo stesso modo.
+
+[p39-5]
+
+Qui 7 è in apparenza meno solido, ma guadagna una linea nel chiudere il lato sinistro, trattando con leggerezza la pietra con il triangolo. Nero può anche scegliere di saltare fuori sul lato sinistro per impedire 9 (prossimo diagramma).
+
+[p40-1]
+
+Abbiamo visto che B è la scelta interessante. Lo scambio di Nero 8 con Bianco 9 saggia quanto Bianco tenga alle due pietre, prima di giocare 10 (per questo concetto vedi la sezione 13.6). Più avanti Bianco potrebbe invece sacrificarle. Nero 12 è buona forma sul lato sinistro, e l'angolo è grande. Decidere dove giocare 13 è delicato, tenendo conto della mossa di finale Nero 14. Questo è un esempio di “go vivo”.
+
+[p40-2]
+
+Questa è un'altra variante vivace, con Nero 12 che lancia una sfida a Bianco. Con 13 e 15 Bianco potrà chiudere il lato sinistro. È la pietra contrassegnata al centro a rendere possibile a Bianco questa tattica energica.
+
+[p40-3]
+
+[p40-4]
+
+Le altre scelte, C e D, hanno in comune il fatto di proteggere dal taglio per mezzo di scale, una a breve distanza e l'altra a lunga distanza. Mirano a bloccare da un lato o dall'altro. La scelta fra le due non si può fare in base a sole considerazioni locali.
+
+## 3.4 Forme composte
+
+[p41-1]
+
+Immaginate una singola pietra da qualche parte in mezzo al goban. Le pietre amiche e nemiche più importanti per lei sono quelle vicine come le due contrassegnate, o sugli altri punti “x”.
+
+Chiamiamo *forma composta* una forma di tre pietre dello stesso colore, senza alcuna connessione solida, che si può ottenere aggiungendo alla pietra centrale due mosse come quelle contrassegnate. Tutti i 15 tipi sono elencati nella prossima sezione, da consultare al bisogno.
+
+### I disastri dell'imparare a memoria
+
+Imparare le forme composte come connesse o non connesse comporta alcuni rischi tattici elementari.
+
+[p41-2]
+
+[p41-3]
+
+In questi esempi, una forma bianca di base (le pietre contrassegnate) è correttamente connessa, a meno che Nero non sia forte nelle vicinanze. Presumibilmente Bianco ha fatto queste forme quando era così, e semplicemente non ha controllato che gli sviluppi successivi non avessero cambiato la situazione tattica.
+
+In realtà le mosse Nero 1, una volta giocate, tagliano chiaramente Bianco. Questo tipo di errore da parte di Bianco è piuttosto comune.
+
+## 3.5 Raccolta di riferimento delle forme composte
+
+### A: Due salti di uno
+
+[p42-1]
+
+*È la forma più comune per uscire verso il centro. La formazione ha profondità nascoste.*
+
+In questa forma ci sono parecchie tattiche di taglio da considerare. In genere Bianco può sperare di riuscire con una di esse solo se ha l'appoggio di altre pietre in questa zona.
+
+[p42-2]
+
+Nero può rispondere al cuneo di Bianco 1 con 2 e 4, dal lato che preferisce. Di norma uno dei due modi di giocare 2 funziona bene per Nero. Bianco deve quindi esaminare entrambi i combattimenti di taglio incrociato che iniziano con una mossa 5.
+
+[p42-3]
+
+Nero ha anche la possibilità di sacrificare la pietra contrassegnata e continuare con A, oppure con B per una rete e una strizzata.
+
+Se aggiungiamo pietre per Bianco, la gamma delle possibili tattiche di forza si allarga.
+
+[p42-4]
+
+Con questa pietra contrassegnata in più, Bianco potrà tagliare da qualche parte con maggiore appoggio.
+
+[p42-5]
+
+Il doppio cuneo 1 e 3 può essere severo, purché tagliare Nero valga il prezzo di un *ponnuki*. In questo caso, grazie alle due pietre contrassegnate, Bianco può essere pronto per Nero 4 (se Nero gioca dall'altro lato con C, Bianco D è un taglio spettacolare).
+
+### B: La grande piegata
+
+[p43-1]
+
+*L'altro modo di combinare due salti di uno. Si vede molto spesso con una pietra bianca nel quarto vertice del quadrato.*
+
+[p43-2]
+
+Il difetto evidente di questa forma è il doppio peep di Bianco 1.
+
+[p43-3]
+
+Quando questa posizione si presenta sul lato del goban, Nero ha la risorsa tattica in 6. A quel punto Bianco può trovare impossibile guadagnare dal taglio in 5.
+
+[p43-4]
+
+Se Bianco esce al centro con 7 e 9, Nero può collegarsi da sotto con 12. Di norma questo combattimento andrà bene per Nero.
+
+[p43-5]
+
+La resistenza a oltranza con Bianco 7 in questo diagramma è un semplice fallimento.
+
+[p43-6]
+
+La piegata in sé, come Nero 1 in questo diagramma, è una forma di base che tutti imparano presto nella loro carriera di go. Può cambiare molto le cose, sia in termini di territorio sia nell'equilibrio dell'influenza.
+
+### C: La mossa diagonale che protegge dal cuneo
+
+[p44-1]
+
+*Di norma, aggiungere una mossa diagonale copre la debolezza al cuneo del salto di uno, e permette anche un cambio di direzione. Ma questa forma non è sempre buona.*
+
+[p44-2]
+
+Questo è lo schema fondamentale che giustifica l'aggiunta di una mossa diagonale a un salto di uno. Fino a 4, Nero resta connesso.
+
+[p44-3]
+
+In questo caso però Nero 1 è inferiore a Nero in A (vedi la forma J). Bianco può giocare in 2, sul punto chiave *angolare*. Poi è buono Bianco in A, oppure il peep un punto più a sinistra.
+
+### D: L'aggiunta della copertura a mossa del cavallo
+
+[p44-4]
+
+*In genere questa forma non è consigliata, ma ha un uso particolare come alternativa alla grande piegata (B).*
+
+[p44-5]
+
+Ecco un'osservazione utile sul combattimento al centro.
+
+[p44-6]
+
+Bianco può fare un peep e poi tagliare Nero. La mossa del cavallo di Nero ha però un vantaggio: Nero 4 è connesso alla pietra accanto, che quindi è piazzata meglio dove si trova che in A. Dopo Nero 6 il combattimento è duro, ma Nero sta andando bene. Bianco non può aspettarsi di sfondare subito in A e tagliare.
+
+### E: L'estensione leggera a mossa del cavallo
+
+[p45-1]
+
+*Questa forma si taglia facilmente. Che abbia successo o no dipende da quanto si è previsto questo taglio.*
+
+[p45-2]
+
+Di solito per Nero è disastroso essere tagliato come in questo diagramma. Bianco 2 segue il proverbio della sezione 7.5 e colpisce alla vita la mossa del cavallo.
+
+[p45-3]
+
+Nero può rinforzare, ma qui lo scambio di 1 con 2 è una perdita (vedi sezione 5.4). Confrontate con la forma I.
+
+### F: Due mosse diagonali per uscire
+
+[p45-4]
+
+*È una mossa prudente per correre al centro.*
+
+[p45-5]
+
+Bianco 1 esce verso il centro. Nero si è sviluppato da entrambi i lati, ma poi Bianco potrà giocare in A o in B.
+
+[p45-6]
+
+Questa formazione dei *tre corvi* nell'angolo ha un punto debole nel 3-3. Dopo Nero 2, Bianco A è una grossa mossa di finale in *sente*; per Nero è difficile resistere. È un esempio di angolo grande, forse un po' troppo grande per stare tranquilli.
+
+### G: Il rigonfiamento
+
+[p46-1]
+
+*Questa forma è potente in una direzione, ma ha un'evidente debolezza nell'altra, nel punto che completa il possibile occhio. Il suo orientamento rispetto al bordo può essere importante. Si chiama anche “il muso del gatto”.*
+
+Questa forma è il 75% di un *ponnuki*, ma questo non significa che la si debba completare fino a farne uno.
+
+[p46-2]
+
+Qui Bianco 1 è buono, anche se poi Nero può fare un peep in A.
+
+[p46-3]
+
+Bianco 1 e 3 fanno una forma elastica, per combattere il *ko* con 5.
+
+[p46-4]
+
+Questa connessione pendente, Bianco 1, è una forma eccellente come preludio a una battaglia di spinte al centro.
+
+[p46-5]
+
+Bianco 5 crea la forma a rigonfiamento. Bianco risponderà a Nero 6 in A o in B, evitando Bianco C e un triangolo vuoto.
+
+[p46-6]
+
+Qui Nero 5 è potente: impedisce a Bianco di creare una forma a rigonfiamento (da una partita Sakata-Takemiya).
+
+### H: La forma massima
+
+[p47-1]
+
+*È una forma sottile ma efficiente, che si può usare per un attacco massimo basato sulla mossa a contatto in diagonale.*
+
+[p47-2]
+
+Nero attacca Bianco, sfruttando la pietra di pinza sul lato sinistro.
+
+[p47-3]
+
+Il rinforzo in 5 del diagramma precedente impedisce il taglio di Bianco 1 mostrato qui.
+
+NB: “massimo” significa il migliore per prendere territorio attaccando, non per uccidere.
+
+### I: La connessione diagonale alla mossa del cavallo in fuga
+
+[p47-4]
+
+*Questa forma si usa spesso nei combattimenti in fuga, come versione corretta della forma E.*
+
+[p47-5]
+
+Questo diagramma mostra che il taglio è difeso da una scala. Qui la mossa diagonale è vantaggiosa rispetto alla forma E.
+
+[p47-6]
+
+Nero gioca 1 per preparare una scala che copre il taglio mostrato nel diagramma precedente. In un contesto simile questa forma funziona bene, purché Nero possa attaccare sul lato sinistro. È meglio della sequenza Nero A, Bianco B, Nero C, Bianco D per coprire il taglio, di cui si è parlato nella forma E.
+
+### J: Il grande rigonfiamento
+
+[p48-1]
+
+*Fra gli schemi composti da due mosse del cavallo, questo è l'unico che sia una buona forma versatile.*
+
+[p48-2]
+
+Il modo corretto di collegarsi da sotto in questa posizione. Bianco 2 può minacciare la sequenza da Bianco A a Nero E, ma Nero 3 (appena visto nella forma I) è buono. Confrontate con la forma C.
+
+[p48-3]
+
+Un buon modo di prendere territorio attaccando. Dopo Bianco A, Nero può sacrificare una pietra con B e poi D.
+
+### K: Il muso del cane
+
+[p48-4]
+
+*Nota anche come la bottiglia di* sake, *se la si guarda capovolta. È ben connessa, ma per la forma d'occhio è peggiore della grande piegata. (A proposito, la progressione dei musi è gatto, cane, cavallo, mostro di Loch Ness...)*
+
+[p48-5]
+
+Quando Nero è chiuso dal cappello della pietra bianca contrassegnata, la combinazione del peep in 1 e della mossa a contatto in 3 è un buon modo di combattere. Altro materiale di questo tipo nella sezione 9.2.
+
+[p48-6]
+
+Come giocare quando Nero non ha un cappello sopra di sé? Un problema di forma interessante. Dopo 1, giocare 3 come muso del cane diventerà buona forma se Nero gioca 5 sulla terza linea.
+
+[p48-7]
+
+Saltare fuori diventerà buona forma se Nero 5 è sulla quinta linea. Di solito però Nero dovrebbe omettere il peep e per prima cosa saltare fuori.
+
+### L: La strana diagonale
+
+[p49-1]
+
+*Una forma per scopi particolari. Tende a concedere qualcosa in termini di punti chiave, quindi richiede una giustificazione locale.*
+
+[p49-2]
+
+Questo diagramma mostra il motivo del nome. Dopo Bianco 2 nessuna fra A, B e C è una forma perfetta per Nero.
+
+[p49-3]
+
+Un esempio molto comune. Nero esce verso il centro con 3, la forma a *punta di freccia*. Se invece Bianco 2 è in A, Nero B è buono.
+
+### M: L'attacco con la mossa del cavallo
+
+[p49-4]
+
+*È il classico schema d'attacco, nei casi in cui l'avversario non ha il tempo di tagliare.*
+
+In realtà in un attacco simile ci sono due modi di appoggiarsi.
+
+[p49-5]
+
+Nero costruisce una struttura a destra con una pressione diretta.
+
+[p49-6]
+
+Può sembrare che Nero si ritiri, ma in realtà attacca restando davanti a Bianco (cfr. sezione 4.9).
+
+Attacchi rapidi come questi lasciano naturalmente a Nero qualche debolezza.
+
+### N: La V volante
+
+[p50-1]
+
+*Di norma è solo una forma territoriale della famiglia del rigonfiamento, ma ha una reputazione offensiva che si basa sugli insegnamenti di Bruce Wilcox.*
+
+[p50-2]
+
+Qui la forma corretta è 1, non A: completa il territorio e stabilizza un gruppo.
+
+[p50-3]
+
+L'inizio della V volante, che in seguito può essere estesa da entrambi i lati, come nello schema M.
+
+### O: La forma anonima
+
+[p50-4]
+
+*Questa completa l'elenco; nei combattimenti non si vede molto.*
+
+[p50-5]
+
+Questa è una mossa in un punto chiave, il punto focale di due strutture.
+
+[p50-6]
+
+Uno sviluppo comune sul lato durante un combattimento in fuga. La prossima mossa di Bianco in questa zona sarebbe in A, piuttosto che altrove. Nero B può tagliare questa forma. Ma di norma a Bianco basta rispondere tornando indietro in C.

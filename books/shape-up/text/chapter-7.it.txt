@@ -1,0 +1,251 @@
+# Capitolo sette: Le otto facce del taglio
+
+## 7.1 Dai mulini a vento alle frittelle
+
+[p103-1]
+
+[p103-2]
+
+Nei combattimenti con taglio incrociato ci sono alcuni schemi fondamentali. Il primo è la semplice estensione, qui Nero 1. Secondo il proverbio, per Nero è meglio di uno qualsiasi dei quattro modi di giocare *atari*: **Taglio incrociato? Estendi!**
+
+[p103-3]
+
+Il punto è che Nero 1 in questo diagramma finisce male, se Nero ha bisogno anche di 3 e Bianco può catturare in scala.
+
+[p103-4]
+
+Il *mulino a vento*.
+
+[p104-1]
+
+Nero 2 è una mossa eccessiva, a meno che Nero non sia già forte localmente. Nero 6 completa la forma a mulino a vento, che dà quattro libertà a ciascuno dei gruppi in lotta.
+
+[p104-2]
+
+Bianco ottiene il vantaggio semplicemente sviluppandosi da entrambe le parti. Nero 14 lascia l'angolo nero piccolo e vulnerabile (Bianco in A è *ko*), mentre Nero deve preoccuparsi anche di un gruppo debole al centro.
+
+[p104-3]
+
+Anche qui Nero 2 è di norma una mossa eccessiva.
+
+[p104-4]
+
+Con la pietra di pinza contrassegnata al suo posto, però, Bianco 1 è discutibile. Il *ponnuki* più una pietra non è efficiente. Se Bianco giocasse 5 in 6 e Nero giocasse 6 in 5, lo sviluppo a mulino a vento sarebbe da valutare a favore di Nero (il gruppo bianco in basso deve faticare per vivere, il gruppo nero al centro è relativamente forte).
+
+[p104-5]
+
+[p104-6]
+
+Nel combattimento ravvicinato si presentano anche questa forma a T (primo diagramma) e questa forma asimmetrica (secondo diagramma). Naturalmente Nero 3 crea scarsità di libertà per entrambi.
+
+[p105-1]
+
+Qui Bianco 1 è chiaramente meglio che permettere a Nero di giocare in 3. A questo punto Nero dovrebbe giocare A, B o C?
+
+[p105-2]
+
+L'idea di Nero in A: sacrificare una pietra e attaccare al centro. Bianco 2 è una cattiva mossa quando Bianco è già vivo.
+
+[p105-3]
+
+Il problema della connessione pendente in B è che Nero può comunque aver bisogno di giocare anche in A.
+
+[p105-4]
+
+Se Nero omette 3 nel diagramma precedente, Bianco 2 e 4 sono potenti. (Per saperne di più su questo schema, vedi la sezione 9.1.)
+
+[p105-5]
+
+In certi casi, quindi (anche se non in questo, dove Bianco è già forte sul bordo), la connessione solida C può essere la migliore. Mantiene Bianco debole da entrambe le parti, anche se in sé non è una buona forma.
+
+[p105-6]
+
+Chiamiamo *frittella* questo esempio estremo di scarsità di libertà. I prossimi diagrammi mostrano alcuni casi che portano in quella direzione. Com'è naturale, il combattimento può diventare difficilissimo.
+
+[p106-1]
+
+[p106-2]
+
+Questo potrebbe succedere nell'esempio della sezione 5.6. Bianco però sfrutta facilmente la mancanza di libertà di Nero, quindi Nero 1 è il modo sbagliato di combattere.
+
+[p106-3]
+
+[p106-4]
+
+Combattimenti di questo genere possono scoppiare in diverse aperture e portare a continuazioni simili alla frittella. Per giocare il taglio in 2, Nero ha davvero bisogno di una pietra d'appoggio come mostrato, o su uno dei punti “x”, e anche di una scala favorevole. Il piano di Bianco con 5 e 7, fino a 17 (e che conta su A), deve fallire. Se Nero deve giocare 8 in 9 per uscire, non ne può venire nulla di buono.
+
+[p106-5]
+
+[p106-6]
+
+Quando Bianco gioca 5 in questo modo, l'intenzione è costringere Nero in una posizione bassa. Dopo 18 la pietra nera contrassegnata viene a trovarsi su un buon punto; se fosse stata invece sulla quarta linea, questa variante sarebbe discutibile per Nero. È un esempio di combattimento che dipende moltissimo dal contesto: contano molto una scala che corre verso nord-est e le pietre a ovest.
+
+## 7.2 Tagli incrociati: le eccezioni
+
+[p107-1]
+
+[p107-2]
+
+L'*atari* dopo un taglio incrociato è comune, in presenza di altre pietre vicine. Quando prende la forma di una sequenza “incalzante”, una specie di breve scala spezzata, o scala allentata, che riesce a indebolire le altre pietre dell'avversario, può essere molto buono. In questo caso Nero 1 cade in una trappola: Bianco 2 è forte. Bianco riesce a mettere sotto attacco le due pietre nere contrassegnate.
+
+[p107-3]
+
+[p107-4]
+
+Mossa diagonale dopo il taglio incrociato. Questa mossa d'apertura di Nero, adatta a scopi particolari, è stata segnalata nella sezione 5.3. Bianco sfrutta al massimo la forma tirata di Nero.
+
+[p107-5]
+
+[p107-6]
+
+Salto di uno dopo il taglio incrociato: un *tesuji* molto utile. L'idea di Bianco è impostare un blocco a *ko* (sezione 5.6). Nero 6 resiste, ma Bianco 5 viene comunque a trovarsi su un buon punto (cfr. sezione 7.1).
+
+## 7.3 Giocare leggero per contrastare l'influenza
+
+[p108-1]
+
+Il significato apparente del gioco leggero è spesso che si lasciano punti di taglio. Bianco 6 è un'idea adatta al go ad alto handicap. Connettere in modo solido sarebbe pesante.
+
+[p108-2]
+
+Bianco cederà volentieri una pietra in cambio di una buona forma.
+
+[p108-3]
+
+Se Nero si limita a difendere il territorio, Bianco può sacrificare due pietre, aprendo il lato sinistro.
+
+[p108-4]
+
+Questa è l'occasione sbagliata per Nero 3.
+
+[p108-5]
+
+Se Nero taglia dall'altra parte, Bianco può contrattaccare con 8 (mirando più avanti ad A) e poi con 10 per uscire.
+
+[p108-6]
+
+Bianco 1 è pesante. Nero 4 e 6 sono un buon modo di attaccare la forma di Bianco. Dopo 8 Bianco è nei guai.
+
+## 7.4 Connessioni a gradini
+
+[p109-1]
+
+Connettere in modo solido, senza lasciare debolezze, è di solito prerogativa di chi attacca. Chiamiamo *connessione a gradini* la forma di questo diagramma.
+
+[p109-2]
+
+Il risultato, qui, è uno di quelli visti nella sezione 7.1. L'idea è quindi imparentata con l'estensione dopo un taglio incrociato (vedi anche la sezione 13.2): a seconda della scala, qui Nero 1 può rivelarsi superfluo, o migliore se giocato come *atari* in 2.
+
+[p109-3]
+
+Confrontiamo Nero 10, qui, che può sembrare lento, con il doppio *hane* in 11 (diagramma successivo). In realtà dopo Nero 16 Bianco è messo male e Nero è solido.
+
+[p109-4]
+
+In questo caso seguire ciecamente la sezione 4.1 non è altrettanto buono. Dopo 10 Bianco è vivo e può mirare al taglio in A. Se Nero vuole giocare il doppio *hane*, deve prima giocare un secondo *hane* in 7, all'altra estremità della catena bianca di due pietre.
+
+## 7.5 Colpire alla vita la mossa del cavallo
+
+[p110-1]
+
+È un unico proverbio, con due raccomandazioni. Potendo scegliere come tagliare la mossa del cavallo di Bianco, Nero è esortato a giocare il taglio mostrato, alla “vita” (nel senso di girovita).
+
+[p110-2]
+
+Questo però dipende dalla scala: Nero deve avere una buona scala, oppure essere contento di sacrificare la pietra giocata (per esempio nella sezione 7.1).
+
+[p110-3]
+
+Questo è l'altro taglio alla “vita” (un termine giapponese tradotto male, ma ormai entrato nell'uso); anche qui può contare una scala.
+
+[p110-4]
+
+In questo caso, però, anche il taglio alternativo è buona forma.
+
+[p110-5]
+
+La spazzata, vista nelle sezioni 5.4 e 6.4, è spesso l'occasione per questo schema. In questo caso Nero 2 in 3, Bianco in A è pericoloso per Nero.
+
+[p110-6]
+
+Uno schema fisso dell'apertura cinese. Ora A è il punto chiave per entrambi.
+
+## 7.6 Spingere dentro una mossa del cavallo
+
+[p111-1]
+
+Un'osservazione necessaria sulla sezione 7.5 è che il modo di tagliare di Bianco in questo diagramma, con 1 e 3, è cattiva forma. Bianco 8 crea un triangolo vuoto.
+
+*Nota di questa edizione: nel diagramma le mosse 1 e 3 sono di Nero.*
+
+[p111-2]
+
+Qui però Nero 7 perde la pietra contrassegnata dopo 8.
+
+[p111-3]
+
+In generale, spingere dentro la mossa del cavallo senza tagliare crea una brutta forma. Nero 1 andrebbe omesso; Bianco A è diventato una possibile buona mossa.
+
+[p111-4]
+
+Di norma per Nero è meglio giocare semplicemente così. Resta la possibilità di tagliare più tardi in A.
+
+[p111-5]
+
+In questi casi spingere dentro la mossa del cavallo è accettabile. Bianco 1 è cattiva forma e Nero 2 è appropriato. Bianco non ha una buona risposta.
+
+[p111-6]
+
+In questa apertura di norma Nero gioca 1 prima di 3, fissando qui la forma.
+
+## 7.7 Peep diretti e in diagonale
+
+[p112-1]
+
+Nel normale corso del combattimento, i peep vanno giocati direttamente contro il punto di taglio. Bianco 1 è corretto, seguito da 3 e non dal più pesante A.
+
+[p112-2]
+
+Qui concedere a Nero il punto 2 è una perdita.
+
+[p112-3]
+
+Un punto di taglio sulla terza linea fa eccezione. Qui Bianco 1 è una buona mossa; se Nero 2 è in A, Bianco gioca B, e *viceversa*.
+
+[p112-4]
+
+Se Bianco fa un peep in questo modo, Nero gioca uno dei due punti 3 e 4. Per Bianco è chiaramente peggio.
+
+[p112-5]
+
+Bianco 1 è il modo giusto di minacciare di tagliare Nero, e Nero 2 è la forma corretta in risposta.
+
+[p112-6]
+
+In questo combattimento Nero 1 è una buona forma rigonfia. Prepara la mossa in A, che dà a Nero un *ko* per tagliare Bianco e anche un seguito sul bordo destro.
+
+## 7.8 Anche uno sciocco sa connettere contro un peep
+
+[p113-1]
+
+Qui Nero può connettere in 4 quasi senza pensarci, e Bianco continuerà con A o B a seconda della situazione esterna.
+
+[p113-2]
+
+Se invece qui Nero gioca in 1, Bianco prende l'angolo ed è del tutto soddisfatto. Bianco A ora è una mossa avida (Nero gioca C), perciò Bianco sceglie 8 tra B e C.
+
+[p113-3]
+
+Connettere non deve essere automatico. Si possono prendere in considerazione le mosse di Nero in A, B o C.
+
+[p113-4]
+
+Bianco 2 è pesante; Nero ha guadagnato slancio nel combattimento.
+
+[p113-5]
+
+Quest'idea non è tanto uno schema standard quanto un'aggiunta al repertorio, qualcosa da tenere in un angolo della mente per una buona occasione.
+
+[p113-6]
+
+Nero 1, con le minacce di A o B, è una buona risposta alla pietra contrassegnata.

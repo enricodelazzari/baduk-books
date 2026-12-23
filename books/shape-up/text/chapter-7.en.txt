@@ -1,0 +1,251 @@
+# Chapter Seven: Eight Faces of Cutting
+
+## 7.1 Windmills to pancakes
+
+[p103-1]
+
+[p103-2]
+
+There are a number of fundamental patterns in cross-cut fights. The first is the plain extension Black 1 here. Proverbially, it is better from Black than any of the four ways to play *atari*: **Cross-cut? Extend!**
+
+[p103-3]
+
+The point is that Black 1 in this diagram turns out badly, if Black needs 3 also, and White can capture in a ladder.
+
+[p103-4]
+
+The *windmill*.
+
+[p104-1]
+
+Black 2 is an overplay, unless Black is already strong locally. Black 6 completes the windmill shape, which gives each of the struggling groups four liberties.
+
+[p104-2]
+
+White gains the advantage simply by developing on each side. Black 14 leaves the Black corner small and vulnerable (White at A is *ko*), while Black also has a weak group in the centre to worry about.
+
+[p104-3]
+
+Black 2 here is also normally an overplay.
+
+[p104-4]
+
+With the marked pincer stone in place, though, White 1 is questionable. The *ponnuki* plus one stone isn't efficient. If White played 5 at 6, and Black played 6 at 5, the windmill development would be assessed in Black's favour (the lower White group has to work hard for life, the central Black group is relatively strong).
+
+[p104-5]
+
+[p104-6]
+
+This T-shape (first diagram) and asymmetric shape (second diagram) also come up, in close fighting. Naturally Black 3 creates a shortage of liberties, for both sides.
+
+[p105-1]
+
+Here White 1 is clearly better than allowing Black to play at 3. Next should Black play A, B, or C?
+
+[p105-2]
+
+The idea of Black at A: sacrifice one stone and attack in the centre. White 2 is bad when White is already alive.
+
+[p105-3]
+
+The problem with the hanging connection at B is that Black may need also to play at A, anyway.
+
+[p105-4]
+
+If Black omits 3 in the previous diagram, White 2 and 4 are powerful. (See section 9.1 for more on this pattern.)
+
+[p105-5]
+
+Therefore in some cases (though not this particular one, where White is strong already on the edge), the solid connection C may be best. It keeps White weak on both sides, even though it is not intrinsically good shape.
+
+[p105-6]
+
+We call this extreme example of shortage of liberties a *pancake*. The next diagrams show some cases leading towards it. Naturally enough the fighting can become most difficult.
+
+[p106-1]
+
+[p106-2]
+
+This might happen in the example from section 5.6. However White finds it easy to exploit Black's lack of liberties, so Black 1 is the wrong way to fight.
+
+[p106-3]
+
+[p106-4]
+
+Fighting along these lines can break out in several different openings, leading to pancake-like continuations. To play the cut at 2, Black really needs a stone in support as shown, or on one of the “x” points, and also a favourable ladder. White's plan with 5 and 7, up to 17 (and relying on A) must fail. If Black has to play 8 at 9 to move out, no good can come of it.
+
+[p106-5]
+
+[p106-6]
+
+When White plays 5 in this way, it has the intention of forcing Black into a low position. The marked Black stone ends up on a good point after 18; if it had been on the fourth line instead, this variation would be questionable for Black. This is an example of a fight highly dependent on context, with a ladder running north-east and stones to the west mattering greatly.
+
+## 7.2 Cross-cuts: exceptions
+
+[p107-1]
+
+[p107-2]
+
+*Atari* after a cross-cut is common, in the presence of other nearby stones. When it takes the form of a “driving” sequence, a kind of short broken ladder, or loose ladder, that succeeds in weakening the opponent's other stones, it may be very good. In this case Black 1 falls into a trap: White 2 is strong. White is able to bring the two marked black stones under attack.
+
+[p107-3]
+
+[p107-4]
+
+Diagonal play after cross-cut. This special-purpose opening play by Black was noted in section 5.3. White makes the most of Black's stretched shape.
+
+[p107-5]
+
+[p107-6]
+
+One-point jump after cross-cut: a very useful *tesuji*. White's idea is to set up a *ko* lock (section 5.6). Black 6 resists, but White 5 ends up on a good point anyway (cf. section 7.1).
+
+## 7.3 Play lightly to counter influence
+
+[p108-1]
+
+The apparent meaning of light play is often that you leave cutting points. White 6 is a suitable idea for high-handicap go. Connecting solidly would be heavy.
+
+[p108-2]
+
+White will give up one stone happily for good shape.
+
+[p108-3]
+
+If Black simply defends territory, White can sacrifice two stones, opening up the left side.
+
+[p108-4]
+
+This is the wrong occasion for Black 3.
+
+[p108-5]
+
+If Black cuts on the other side, White can fight back with 8 (aiming at A later on), and then 10 to move out.
+
+[p108-6]
+
+White 1 is heavy. Black 4 and 6 are a good way to attack White's shape. After 8 White is in trouble.
+
+## 7.4 Staircase connections
+
+[p109-1]
+
+Connecting solidly to leave no weakness is usually the prerogative of the attacker. We call the shape in this diagram a *staircase connection*.
+
+[p109-2]
+
+The result here is one seen in section 7.1. The idea is therefore related to extending after a cross-cut (see section 13.2 also): depending on the ladder Black 1 here may turn out to be superfluous, or better played as *atari* at 2.
+
+[p109-3]
+
+Let's compare Black 10 here, which may seem slow, to double *hane* at 11 (next diagram). In fact White is in a mess after Black 16, and Black solid.
+
+[p109-4]
+
+Following section 4.1 blindly in this case isn't as good. After 10 White is alive, and has the cut at A to aim at. If Black wants to play double *hane*, a second *hane* play at 7, at the other end of White's two-stone chain, must come first.
+
+## 7.5 Strike at the waist of a knight's move
+
+[p110-1]
+
+This is a single proverb, with a pair of recommendations. With a choice of how to cut White's knight's move, Black is urged to make the cutting play shown at the “waist”.
+
+[p110-2]
+
+This does depend on the ladder: Black needs to have a good ladder, or be happy to sacrifice the stone played (e.g. in section 7.1).
+
+[p110-3]
+
+This is the other cut at a “waist” (a mistranslated Japanese term that has stuck); again a ladder may matter.
+
+[p110-4]
+
+In this case however the alternative cut is also good shape.
+
+[p110-5]
+
+The footsweep, seen in sections 5.4 and 6.4, is often the occasion for this pattern. In this case Black 2 at 3, White at A is dangerous for Black.
+
+[p110-6]
+
+A set pattern in the Chinese-style opening. Now A is the key point for both.
+
+## 7.6 Pushing into a knight's move
+
+[p111-1]
+
+A necessary comment about section 7.5 is that White's way of cutting in this diagram, with 1 and 3, is bad shape. White 8 creates an empty triangle.
+
+*Note of this edition: in the diagram 1 and 3 are played by Black.*
+
+[p111-2]
+
+However Black 7 here loses the marked stone after 8.
+
+[p111-3]
+
+In general, pushing into the knight's move, without cutting, makes ugly shape. Black 1 should be omitted; White A has become a possible good play.
+
+[p111-4]
+
+Simply playing this way is normally better for Black. There is a chance left of cutting at A, later.
+
+[p111-5]
+
+In these cases pushing into the knight's move is acceptable. White 1 is bad shape, and Black 2 is appropriate. White has no good answer.
+
+[p111-6]
+
+In this opening normally Black plays 1 before 3, fixing the shape here.
+
+## 7.7 Peeping directly and diagonally
+
+[p112-1]
+
+In the normal course of fighting, peeps should be played directly against the cutting point. White 1 is correct, and then 3 rather than the heavier A.
+
+[p112-2]
+
+It is a loss to allow Black the point 2 here.
+
+[p112-3]
+
+A cutting point on the third line is exceptional. White 1 here is good; if Black 2 is at A, White plays B, and *vice versa*.
+
+[p112-4]
+
+If White peeps this way, Black plays one out of 3 and 4. This is clearly worse for White.
+
+[p112-5]
+
+White 1 is the right way to threaten to cut Black, and Black 2 the correct shape in answer.
+
+[p112-6]
+
+In this fight Black 1 is good bulging shape. It sets up the play at A, which gives Black a *ko* to cut White, and also a follow-up on the right edge.
+
+## 7.8 Any fool can connect against a peep
+
+[p113-1]
+
+Black can connect at 4 here almost without thinking, and White will continue with A or B depending on the outside situation.
+
+[p113-2]
+
+If Black plays at 1 here instead, White takes the corner and is quite content. White A now is greedy (Black plays C), so White chooses 8 from B and C.
+
+[p113-3]
+
+Connection should not be automatic. Black plays at A, B, or C can be considered.
+
+[p113-4]
+
+White 2 is heavy; Black has gained fighting momentum.
+
+[p113-5]
+
+This idea isn't so much a standard pattern as a repertoire addition, something to keep at the back of one's mind for a good occasion.
+
+[p113-6]
+
+Black 1, with the threats of A or B, is a good answer to the marked stone.

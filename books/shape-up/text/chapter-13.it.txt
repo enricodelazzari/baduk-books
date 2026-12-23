@@ -1,0 +1,147 @@
+# Capitolo tredici: Teoria per un gioco efficace
+
+## 13.1 Fare il necessario o perdere il filo?
+
+Il protagonista della *Dama di picche* di Puškin va incontro alla rovina per aver calpestato il principio che gli è caro: “non rischiare il necessario per guadagnare il superfluo”. Nel go spesso è difficile capire come distinguere le due cose. Un aspetto del diventare più forti è liberarsi di tutte le mosse non necessarie. In un certo senso è più importante che fare buona forma. Fare la forma corretta può far guadagnare solo un paio di punti rispetto alla seconda mossa migliore. Certe mosse nella direzione sbagliata sono quasi del tutto sprecate.
+
+È comune definire le mosse inferiori come mosse all'80% o al 50% del valore pieno, e così via. Un 1 *dan* dilettante gioca probabilmente mosse al 90%, in media sull'intera partita; i giocatori di vertice hanno un'efficienza intorno al 98% o al 99%. Queste cifre presuppongono che il gioco perfetto somigli a ciò che si vede nel go professionistico. È solo un'ipotesi, che estrapola dallo stato attuale delle conoscenze, ed è difficile immaginare come verificarla.
+
+Quali sono le cause più comuni di mosse sprecate? Ai primi posti dell'elenco ci sono:
+
+• giocare per salvare un gruppo che è già vivo;
+
+• minacciare un gruppo con una mossa che in realtà non è *sente*;
+
+• catturare pietre che non hanno alcun significato strategico;
+
+• difendere un territorio che si trova in un brutto posto (per esempio con la gonna aperta);
+
+• andare avanti in una sequenza prestabilita per pura inerzia.
+
+Le categorie generali di errori sono le *mosse di sicurezza* (non c'è niente di sicuro nel giocare male), gli *errori di calcolo sull'onere della prova* (se una mossa forzante non è chiaramente forzante e chiaramente necessaria in questo momento, è piuttosto probabile che sia cattiva) e le *idee sbagliate* su quali siano le zone o le pietre chiave.
+
+## 13.2 123 e l'uso delle minacce
+
+[p178-1]
+
+[p178-2]
+
+Entrambe queste sequenze permettono a Bianco di fuggire. Ma nel primo diagramma Nero guadagna più influenza esterna. Poiché in quel diagramma lo scambio di Bianco 1 con Nero 2 non è necessario, andrebbe omesso.
+
+### Il principio 123
+
+Non giocate 1-2-3, giocate semplicemente in 3.
+
+[p178-3]
+
+Non c'è un buon motivo per giocare 1 qui. Fa perdere a Nero una libertà e una minaccia di *ko*, e anche qualche possibilità di giocare più avanti con Nero in 2 o un punto più in alto.
+
+[p178-4]
+
+Un taglio incrociato: vedi la sezione 7.1 per Nero 3 che connette in modo solido dopo l'*atari* di Nero 1. Un caso molto comune del principio è: “non giocare *atari* per poi connettere”. Può sembrare un gioco senza un piano. Nero 3 in questo diagramma fa parte di un piano: sacrificare una pietra, con Bianco A, Nero B, Bianco C, Nero D. Questo costruisce per Nero una forma forte in una direzione. Più in generale, se la vostra mossa 1 ha una risposta ovvia, dovreste avere già pronta la mossa 3.
+
+Uno dei proverbi chiave è **non tornare indietro a mettere toppe**. Il gioco efficace mira di norma a creare uno slancio in avanti che si possa sostenere.
+
+## 13.3 Miai e ABC
+
+[p179-1]
+
+[p179-2]
+
+Un fenomeno comune nel combattimento. Bianco 1 prepara l'una o l'altra di due continuazioni in buona forma con 3 (sul secondo caso, vedi anche la sezione 15.1).
+
+[p179-3]
+
+[p179-4]
+
+Il meccanismo che sta dietro a queste mosse è un aspetto del termine giapponese *miai*. Dopo aver giocato 1 in questa posizione, già vista nella sezione 9.1, a Nero andrà bene l'una o l'altra delle mosse 3.
+
+[p179-5]
+
+Riassumendo, la mossa di Nero in C rende A e B *miai*, cioè una coppia di punti di cui Nero può essere sicuro di ottenerne uno. Possiamo enunciare un altro principio utile:
+
+Non giocate né A-B-C né B-A-C, giocate semplicemente C.
+
+## 13.4 Mosse a doppio scopo
+
+**Prendere due piccioni con una fava** è un proverbio che esiste in molte lingue. Se volete che le vostre pietre lavorino di più per voi, mettetele dove il loro scopo nella vita (o nella morte) non si limiti a una sola direzione di gioco futura.
+
+[p180-1]
+
+In questo diagramma Nero attacca Bianco con un solo pensiero in testa.
+
+[p180-2]
+
+Qui Nero 2 prepara mosse successive in A, per attaccare, o in B, per costruire una struttura. È più ragionevole. I punti A e B sono come *miai* (sezione 13.3).
+
+[p180-3]
+
+Se Bianco sfida Nero sul lato superiore con 3, Nero 4 ha un doppio scopo (attaccare Bianco e rafforzare la zona in alto a destra), e Nero 6 ha tre obiettivi (attaccare i gruppi bianchi a sinistra e a destra, ed evitare di farsi rinchiudere).
+
+[p180-4]
+
+[p180-5]
+
+Una trappola ben mascherata nel finale (Bianco 4 dovrebbe stare in 7). Nero 9 imposta due *ko*, entrambi pericolosi per Bianco (che deve trovare la prima minaccia di *ko*).
+
+## 13.5 Forzare: giocare per un effetto preciso
+
+[p181-1]
+
+Una mossa forzante è una mossa a cui, in pratica, l'avversario risponderà. Qui Bianco 1 è una mossa forzante di livello professionistico. Quando Nero risponde in 2, Bianco ha i punti *miai* A e B per vivere.
+
+[p181-2]
+
+Senza questo scambio, più avanti Nero potrebbe riuscire a uccidere Bianco, come in questo diagramma. Ma una volta giocato lo scambio, il gruppo bianco è sicuramente vivo. (Dall'analisi del British Championship 1999.)
+
+Per Nero è quindi una bella tentazione ignorare Bianco 1, quando viene giocato. A quel punto però la forma di Nero è piena di punti di taglio. Se Bianco prosegue spingendo in 2 nel primo diagramma, Nero avrà una posizione di combattimento molto sfavorevole.
+
+Le mosse forzanti sono molto efficaci se ottengono qualcosa di preciso, mantengono l'iniziativa e, una volta giocate, possono essere abbandonate.
+
+Dovreste mettere in dubbio il valore di una mossa forzante se potrebbe essere vera una di queste cose:
+
+• ignorarla è una possibilità reale per l'avversario;
+
+• provocherà uno scambio di mosse che non vi dà niente di netto, o che addirittura avvantaggia l'avversario;
+
+• più avanti potrebbe essere meglio giocare in un altro modo in quella parte del goban;
+
+• spreca una minaccia di *ko*;
+
+• l'avversario potrebbe rispondere in un modo che si oppone alla vostra intenzione, o che porta la partita su una strada inattesa;
+
+• vi sentite in qualche modo obbligati a salvare la pietra giocata, o potreste essere trascinati in un combattimento locale che fa perdere l'iniziativa.
+
+Sulle questioni di forma tutti i giocatori forti sembrano in genere d'accordo, ma non si può dire lo stesso delle mosse forzanti. Se si giocano presto le mosse forzanti, la partita avrà un'abbondanza di *forme fisse*, che non hanno più flessibilità. Le forme fisse erano una caratteristica delle partite del grande campione Sakata Eio.
+
+## 13.6 Sonde: effetti basati sull'informazione
+
+Una sonda è una mossa che costringe l'avversario a rivelare informazioni. In un certo senso è una mossa forzante, ma di un altro tipo. Dopo una sonda riuscita dovreste avere la sensazione che l'avversario abbia preso una sorta di impegno, o fatto una concessione, su cui prima eravate incerti.
+
+[p182-1]
+
+Bianco 1 ottiene la risposta Nero 2, il che significa che più avanti Bianco potrebbe riuscire a vivere nell'angolo con B. Nero avrebbe potuto rispondere anche in A, B o C. Scoperta l'intenzione di Nero di dare importanza all'esterno, Bianco può rivolgersi ad altre parti del goban. Se Bianco tornerà a giocare in B, prima che Nero neutralizzi la pietra di Bianco con C, dipende dal resto del goban.
+
+[p182-2]
+
+Questo diagramma mostra un'altra sonda, Bianco 3. Se Nero risponde con 4, Bianco può vivere giocando in D (poi Nero F, Bianco G). Se Nero diventasse forte al centro, è concepibile che più avanti risponda a Bianco 3 con Nero D. Allora Bianco in 4, Nero in E costringe Bianco a fuggire verso il centro. Se questa è una possibilità reale, Bianco può giocare 3 per saggiare la reazione di Nero, senza per forza vivere nell'angolo in *gote*.
+
+## 13.7 Conteggio e autocritica
+
+Un modo inefficace di giocare è iniziare o proseguire una strategia che non ha nessuna possibilità di vincere la partita, anche se di per sé funziona.
+
+Può sembrare così ovvio da non aver bisogno di essere detto. D'altra parte, se non contate i punti della partita, potete cadere in questa trappola senza accorgervene. Se contate con abbastanza cura da scoprire che siete un po' in svantaggio, resta comunque la domanda su che cosa fare. Continuare a giocare sperando che l'avversario sbagli è una strategia pratica, ma non vi farà migliorare molto (tranne che nel finale). Tutto sommato, quando vi si offre la possibilità di seguire un piano che porta in un *vicolo cieco*, dovreste evitarlo. Ogni vostra mossa dovrebbe mirare a portarvi in vantaggio sull'avversario, così che per l'altra parte non sia possibile limitarsi a giocare un grande punto passivo o semplificare le cose iniziando il finale.
+
+### Valutare gli effetti dei piani di mediogioco
+
+Considerate tre tipi di gioco energico di mediogioco già visti in questo libro: i *combattimenti con taglio incrociato*, le *invasioni* e le *mosse di riduzione*. Sono azioni tipiche di chi sembra in svantaggio nella partita. Per valutarne i risultati serve comunque un po' di conteggio.
+
+La cosa è più che mai necessaria nel caso delle mosse di riduzione (vedi sezione 9.3). Se la mossa di riduzione più profonda che si può giocare senza rischi lascia comunque all'avversario abbastanza territorio sicuro per vincere, questo piano va scartato. Le altre possibilità da considerare sono: ridurre con una mossa più profonda e sperare in bene (roba da dilettanti), invadere in profondità e sfidare l'avversario a uccidervi del tutto, oppure provare prima ad accumulare forza grazie a un attacco in un'altra parte del goban.
+
+Nel caso delle invasioni nelle estensioni sul lato, argomento del capitolo 10, il punto di vista del conteggio fa emergere un paradosso istruttivo. Il territorio delimitato dal gruppo invaso potrebbe essere di soli sei o otto punti. Creare all'interno un piccolo gruppo vivo potrebbe valere altrettanto: in totale circa 12-15 punti. È il valore di una grossa mossa di finale, non di più. I punti d'apertura più grandi valgono il doppio, e le mosse di mediogioco scendono raramente molto sotto i 20 punti (e spesso valgono parecchio di più).
+
+Bisogna però contare anche valori negativi per gli eventuali gruppi deboli che si creano, tra i 10 e i 20 punti. Questa cifra si può spiegare: supponete che l'avversario giochi contro di loro l'equivalente di una consistente mossa di finale, in *sente*, prima che siano sistemati. Un'invasione che crea un gruppo debole è molto diversa da una che incide solo sul territorio.
+
+Tenendo presente questo, si vede che la vera valutazione dei combattimenti con taglio incrociato, come quelli della sezione 7.1, ha a che fare soprattutto con il valore dei gruppi deboli che vi nascono, fino a quattro. Uno degli esempi della sezione 7.1 si è concluso con due gruppi sistemati per Bianco e, per Nero, un piccolo angolo insicuro e un gruppo debole al centro. Era quindi favorevole a Bianco.
+
+Sembra che un acuto senso del giudizio posizionale si leghi in modo naturale all'obiettività sulla posizione sul goban e alla capacità di trovare un piano di gioco efficace, che abbia qualche possibilità di vincere la partita se riesce.
