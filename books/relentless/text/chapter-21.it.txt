@@ -1,0 +1,317 @@
+# Febbraio (2): Gioca la pinza quando rinforza le pietre che hai già
+
+**Diagramma 7** (mosse 12–13)
+
+[d2-7]
+
+Lee prese il sente e si avvicinò con Bianco 12.
+
+Nero 13 aiutava le tre pietre di Nero nell'angolo in basso a destra e, allo stesso tempo, prendeva in una pinza Bianco 12.
+
+Poiché il lato destro non era più particolarmente interessante, il piano di Nero era uscire in sente dalle trattative in alto a destra e giocare una mossa grossa in una delle zone più aperte del goban.
+
+Meno pietre ci sono in una certa parte del goban, maggiore è il suo potenziale ancora da sfruttare.
+
+**Variante 18** (per Bianco 12)
+
+[v2-18]
+
+Precipitarsi in basso con Bianco 1 ora è gote, quindi, dopo che Nero ha giocato in Nero A, Bianco dovrebbe considerare altre idee.
+
+L'angolo di Nero in basso a sinistra è già solido, con le porte chiuse da entrambi i lati. Quindi, anche se Bianco 1 è un punto grosso, questa variante manca di mordente.
+
+Nero può sviluppare una struttura in alto con 2, 4 e B, e l'apertura sembra ancora leggermente migliore per Nero.
+
+**Variante 19** (per Bianco 12)
+
+[v2-19]
+
+In questo momento non è necessario continuare a scambiare mosse in basso a destra. Se Bianco continua con 1, Nero si svilupperà rapidamente con 2.
+
+Poiché Nero 2 è veloce, e sviluppa anche una struttura con Nero A, la pietra di Nero sul punto stella in alto a destra, lo scambio di Bianco 1 con Nero 2 è generalmente considerato migliore per Nero.
+
+È un esempio tipico di una differenza tra la teoria moderna e quella classica delle aperture. Un tempo era comune che Nero facesse forma con Nero B in C. Quella mossa è più forte per quanto riguarda il territorio d'angolo, ma più lenta rispetto alla partita nel suo insieme. Nero B e 2 rappresentano una visione dell'apertura su scala più vasta.
+
+Dopo Bianco 1 e Nero 2, Bianco ha un bel tesuji in C, ma ora è troppo lento giocare lì, perché il gruppo di Bianco in basso a destra è già forte. Se poi Bianco gioca in C, Nero farà tenuki e prenderà un altro punto grosso.
+
+**Variante 20** (per Nero 13)
+
+[v2-20]
+
+Difendere l'angolo con la mossa del cavallo di Nero 1 è la risposta più elementare all'avvicinamento di Bianco in Bianco A.
+
+Di solito Nero 1 è una mossa molto affidabile, perché assicura una base a Nero e intanto dissuade Bianco dall'invadere l'angolo in Nero 3. Inoltre accumula forza in silenzio, preparandosi ad attaccare Bianco A se Bianco fa tenuki. Ecco perché spesso Bianco sistema il suo gruppo con le mosse da 2 a 4.
+
+Il risultato fino a Bianco 6, però, sarebbe molto soddisfacente per Bianco, perché 4 rende impossibile la variante precedente e Nero è costretto a rinforzare con 5.
+
+Se Nero omette 5, Bianco gioca in B e mira ad attaccare subito dopo con C o con Bianco in Nero 5.
+
+Come abbiamo visto, Nero preferirebbe non scambiare ancora 5 con Bianco 6, perché potrebbe voler giocare lui stesso nei dintorni di 6.
+
+**Variante 21** (per Nero 13)
+
+[v2-21]
+
+Di solito Bianco non dovrebbe invadere in 2, perché la mossa del cavallo di Nero 1 aiuta Nero a rinchiuderlo strettamente, sviluppando forza da entrambe le parti fino a 13.
+
+Usare Bianco 12 per tagliare in A significa chiedere un prestito dando in garanzia l'angolo, che non è ancora vivo. Possono seguire le mosse da Nero B a D, ma prima o poi Bianco dovrà ripagare il debito con 12, per impedire a Nero di pignorargli l'angolo in E.
+
+Nero prenderà territorio da entrambe le parti, mentre Bianco si occupa delle sue pietre di taglio (e fa tenuki per giocare 12). Se il taglio di Bianco è un problema, Nero può giocare 9 in Bianco 10.
+
+## Quando sei in pericolo, sacrifica
+
+**Diagramma 8** (mosse 14–22)
+
+[d2-8]
+
+Lee scelse la continuazione più semplice e più comune con Bianco 14. Quando Bianco gioca in 3-3 in risposta a una pinza (Nero B), propone di scambiare Bianco A con il territorio d'angolo.
+
+Questa tattica funziona perché la presenza di Bianco A limita la capacità di Nero di giocare in modo aggressivo contro Bianco 14, come potete vedere nella variante qui sotto. Così Bianco ottiene un compenso adeguato nell'angolo.
+
+Invece di sacrificare Bianco A, fuggire ostinatamente con C non farebbe che provocare il salto di Nero in D. Poiché il gruppo contrassegnato di Nero sostiene Nero B, è probabile che Nero prenderebbe territorio da entrambe le parti.
+
+Le mosse fino a Bianco 22 completarono un joseki fondamentale del punto stella, e Nero prese il sente come previsto.
+
+**Variante 22** (per Nero 17)
+
+[v2-22]
+
+Quando Bianco ha una pietra in Bianco A, di solito Nero 1 è una mossa eccessiva. La risposta più semplice di Bianco è scendere in 2, che rende miai Nero 3 e Bianco 4.
+
+Allo stesso modo Bianco 4 rende miai Nero 5 e Bianco 6. Dopo Bianco 6, a Nero B Bianco risponderà con C, e Nero non può salvare le sue pietre di taglio contrassegnate.
+
+Se al posto di Nero 5 Nero salva in qualche modo le sue pietre contrassegnate, la sequenza Bianco 6 in Nero 5, Nero D, Bianco E cattura le pietre di taglio di Nero in alto.
+
+Invece di andare in cerca di guai con Nero 3, Nero dovrebbe connettere in Bianco 4 e scambiare Bianco in Nero 3 con Nero F. Al posto di Bianco 2, Bianco in Nero 3 (seguito da Nero C, Bianco 2, Nero G e Bianco in Nero 5) sarebbe più raffinato, ma Bianco 2 è più semplice ed è comunque buono per Bianco.
+
+## Sistema la forma quando la strada è chiara
+
+**Diagramma 9** (mosse 23–25)
+
+[d2-9]
+
+Una volta concluse le trattative in alto a destra, la direzione di gioco in basso a destra diventò piuttosto chiara: giocare in basso valeva più che rafforzare la presa di Nero sull'angolo in A.
+
+La pinza di Nero in 23 fu una mossa insolita, ma eccellente, per sviluppare il lato inferiore. Dopo aver messo sotto pressione il gruppo di Bianco in basso a destra e sistemato la forma, Nero mirava a espandersi ancora con B.
+
+Anche se nella Variante 19 abbiamo detto che Nero poteva ignorare Bianco 24, dopo la pinza di Nero in 23, Nero 25 diventò una mossa importante. Mantenendo instabile il gruppo di Bianco, Nero 25 lavorava di concerto con 23 e lo rendeva più forte.
+
+C'è spesso una relazione come questa tra lo spazio per gli occhi nell'angolo e una pinza apparentemente lontana, e questo rende le mosse come Nero 25 più grosse e strategicamente più importanti di quanto sembri.
+
+**Variante 23** (per Nero 23)
+
+[v2-23]
+
+In questo tipo di posizione è più comune la pinza sulla quarta linea, con Nero 1.
+
+Bianco però risponderà con le mosse da 2 a 6 e Nero si sentirà costretto a estendere in 7. Il motivo è che permettere a Bianco di seguire il proverbio “Gioca hane in testa a due pietre” (Bianco in Nero 7) è molto doloroso per Nero.
+
+Di conseguenza, Bianco avrà il tempo di estendere in 8, il che impedisce a Nero di ingrandire la parte in basso a sinistra con A. Bianco sarà contento di questo risultato.
+
+**Variante 24** (per Nero 23)
+
+[v2-24]
+
+Se Nero gioca una pinza più stretta in 1, per Bianco diventerà più facile contrattaccare e gestire il suo gruppo in modo flessibile.
+
+La mossa a contatto di Bianco 2 sembra un buon modo di continuare per Bianco in questa apertura (anche se le continuazioni possibili sono così tante che ci si potrebbe scrivere un libro intero).
+
+Vediamo una sola delle continuazioni possibili, perché possiate farvi un'idea della natura della posizione...
+
+**Variante 25** (per Nero 23) – 26, 29 in 6; 27 in 4
+
+[v2-25]
+
+Lee giocò proprio questa variante in parecchie altre partite, e in questa apertura funziona bene con il resto del goban.
+
+Bianco sviluppa influenza e prende il sente, mentre Nero in cambio prende territorio. A e B sono miai, quindi Bianco può prendere un punto grosso con 34.
+
+Nero avrebbe la sensazione di aver perso il suo vantaggio.
+
+**Variante 26** (per Bianco 24)
+
+[v2-26]
+
+Bianco potrebbe pensare anche alla mossa del cavallo in 1, che rende miai A e B. Questa tecnica richiede che la potenziale scala favorisca Bianco.
+
+Se Nero difende il suo angolo con A, Bianco premerà in B ed è probabile Nero C. È un'altra partita, ma il gruppo di Bianco galleggia ancora al centro e a quanto pare questa prospettiva non piaceva a Lee.
+
+**Variante 27** (per Bianco 24)
+
+[v2-27]
+
+Se Nero difende il lato inferiore con 2, Bianco tormenterà Nero nell'angolo.
+
+Poiché la scala gli è favorevole, Bianco può catturare Nero 6 mentre Nero si collega lungo il bordo. Il gruppo di Bianco diventa forte e solido e il territorio d'angolo di Nero si riduce molto.
+
+Al posto di Nero 8, Nero A permetterebbe a Bianco di scendere in Nero 8. La discesa rende miai Bianco 9 e B, quindi Nero crolla.
+
+## Insegui due lepri, ma prendine una
+
+**Diagramma 10** (mosse 26–27)
+
+[d2-10]
+
+Quando Bianco cercò di sistemare il suo gruppo con il solido haengma di 26, la mossa del cavallo di Nero 27 sorprese chi assisteva. Era una tecnica molto flessibile, che rendeva miai A e B e dimostrava la straordinaria intuizione di Gu Li in apertura. Un proverbio dice: “Chi insegue due lepri non ne prende nessuna”, ma nel go inseguiamo regolarmente due lepri. L'importante è prenderne una.
+
+**Variante 28** (per Nero 27)
+
+[v2-28]
+
+Spingere verso l'alto con Nero 1 è la risposta più comune a un colpo di spalla contro una pietra sulla terza linea.
+
+Questa, però, è una trasposizione della Variante 23 (in cui Nero giocava la pinza in 1). Sappiamo già che è buona per Bianco.
+
+Al posto di Nero 1, è possibile Nero in Bianco 2, Bianco A, Nero 1, Bianco B e Nero C, ma Bianco prenderà comunque il sente ed estenderà in 4.
+
+**Variante 29** (per Nero 27)
+
+[v2-29]
+
+È concepibile anche togliere la base a Bianco con Nero 1, ma Bianco può reagire con 2 e 4, e le tre pietre di Nero danno l'impressione di essere un po' pesanti e basse.
+
+Se Gu avesse ritenuto questo combattimento buono per Nero, forse avrebbe giocato così, perché si adatta bene al suo stile. La mossa giocata da Nero nella partita, però, era superiore.
+
+## Gioca all'incrocio di due sfere d'influenza
+
+**Diagramma 11** (mosse 28–30)
+
+[d2-11]
+
+Difendere in Bianco 28 era necessario e l'apertura fino a Nero 29 era migliore per Nero. Bisogna riconoscere che in apertura il senso del gioco di Gu Li è superiore a quello di Lee Sedol.
+
+Il salto di Bianco 30 rinforzava il moyo di Bianco in alto a sinistra e intanto limitava il potenziale di Nero in basso a sinistra, creando lì parecchi possibili seguiti per Bianco (per esempio A, B o C più avanti). È spesso efficiente giocare così, all'incrocio di due sfere d'influenza (entrambe le sfere d'influenza sono contrassegnate).
+
+Al posto di Bianco 30, chiudere l'angolo con D sembra creare una formazione ideale nel quadrante in alto a sinistra, ma in questo caso permetterebbe a Nero di giocare a contatto in E, all'incrocio delle due sfere d'influenza.
+
+**Variante 30** (per Bianco 28)
+
+[v2-30]
+
+Se Bianco ignora Nero A e prende il punto grosso di Bianco 1, Nero, scivolando in Nero 2, manderà alla deriva il gruppo di Bianco in basso a destra.
+
+Nero sarà contento di prendere territorio sul lato destro e in basso, mentre attacca Bianco.
+
+È un esempio di come un gruppo debole permetta all'avversario di trarre profitto.
+
+Nero può contare su altro profitto in futuro, perché il gruppo di Bianco in basso a destra non è ancora del tutto sistemato.
+
+## Il momento ideale per una sonda
+
+**Diagramma 12** (mosse 31–33)
+
+[d2-12]
+
+La mossa a contatto di Bianco in 32 era una sonda. Dopo che Nero aveva rinforzato il suo moyo con 31, altre mosse possibili, come l'invasione in A, erano diventate meno interessanti. Era quindi un buon momento per giocare la sonda di Bianco 32.
+
+Bianco non temeva di rinforzare la posizione di Nero e di cancellare possibilità come A, perché Nero aveva già rinforzato in 31, e A era ormai una mira spenta. Inoltre, se Bianco gioca qui una sonda più tardi, Nero potrebbe resistere con forza in B e catturare qualsiasi gruppo Bianco cerchi di stabilire in questa zona.
+
+La risposta di Nero in 33 era quella prevedibile, e confermò che la sonda di Bianco in 32 era arrivata al momento giusto.
+
+In sintesi, questo è un momento opportuno per una sonda, perché il moyo di Nero è già stato rinforzato, ma non è ancora abbastanza forte perché Nero possa resistere in modo aggressivo.
+
+Il modo migliore per sviluppare il senso del momento giusto per le sonde è rigiocare le partite dei professionisti e sperimentare le sonde nelle proprie partite.
+
+**Variante 31** (per Nero 33)
+
+[v2-31]
+
+Se Nero vuole resistere, può giocare hane con 1.
+
+Il taglio incrociato di Bianco in 2 è un utile tesuji di sabaki, che trova frequente applicazione nelle partite reali (soprattutto sulla seconda linea).
+
+Nero può rinchiudere Bianco nell'angolo con le mosse fino a 8, ma Bianco può vivere (in ko), perché A e B sono miai.
+
+Se al posto di Nero 3 Nero gioca atari contro Bianco C in Nero 7 o in Bianco 8, Bianco può fare tenuki e tornare più tardi a giocare atari in Nero 5. Il risultato finirebbe per essere molto simile a ciò che successe più avanti nella partita, quindi sarebbe come se Nero 1 fosse in 7.
+
+**Variante 32** (per Nero 33)
+
+[v2-32]
+
+Quando si tratta di vita e morte, scendere in Nero 9 è spesso una tecnica potente, e le mosse da Bianco 10 a Nero 17 portano a un ko.
+
+Vincere questo ko catturando in Nero A lascia a Nero una forma forte, e nessun cattivo aji nell'angolo.
+
+Nero può creare un ko anche con 11 in Bianco 14, Bianco in Nero 11 e Nero in Bianco 16, ma questo lascia più aji in Bianco B.
+
+Prima di Nero 11, scambiare C con D a volte è buono per il finale, ma in questo caso Nero non vuole ridurre le proprie libertà, perché così sarebbe più facile far uscire Bianco B con E (se Bianco vince il ko).
+
+**Variante 33** (per Nero 33)
+
+[v2-33]
+
+Se Nero cattura in 9, Bianco può vivere con le mosse da 12 a 14.
+
+Nero ha già investito molte pietre in basso a sinistra e ora la sua posizione esterna dà l'impressione di essere un po' troppo concentrata, quindi Bianco può essere soddisfatto di vivere in piccolo nell'angolo.
+
+**Variante 34** (per Nero 33)
+
+[v2-34]
+
+La posizione di Nero non ha abbastanza spessore per catturare Bianco con Nero 13 e 15.
+
+Bianco può uscire con le mosse da 16 a 24 e, anche se resta un potenziale ko in A, questo risultato è buono per Bianco.
+
+**Variante 35** (per Nero 33)
+
+[v2-35]
+
+Se Nero vuole catturare, può prendere in 7 ed estendere saldamente in 9. È una strategia aggressiva.
+
+Per ora Bianco può uscire con le mosse da 10 a 14, e Nero è troppo sottile per contenerlo. Se Nero gioca 11 in B, Bianco spingerà in C e potrà comunque fuggire.
+
+Se però più avanti Nero avrà pietre intorno ai punti segnati con il triangolo, catturare il gruppo di Bianco sarà plausibile. Questo mostra perché nella partita il momento scelto da Bianco per la sonda di Bianco A era molto importante.
+
+## Per il punto stella il contesto è tutto
+
+**Diagramma 13** (mosse 34–35)
+
+[d2-13]
+
+È sempre difficile scegliere il modo migliore di rinforzare un angolo con il punto stella, perché la scelta dipende in gran parte dalle circostanze generali della partita.
+
+La chiusura con la mossa del cavallo di Bianco 34 era discutibile, perché il lato sinistro era debole e per Bianco era difficile sviluppare il lato superiore. Poiché Bianco 34 e A erano entrambi bassi, il potenziale di Bianco nella parte alta del goban era limitato.
+
+Avvicinarsi con una mossa come Nero 35 è in genere una tattica scadente quando nella zona ci sono già pietre avversarie come Bianco B e C, perché è come infilarsi in una pinza. In questa situazione, però, era concepibile, anche perché le pietre contrassegnate di Nero in basso a sinistra avevano già parecchio spessore.
+
+Anche se localmente Nero 35 è in inferiorità numerica, Nero può puntare a usare la sua forza in basso a sinistra per ribaltare gradualmente la situazione contro le pietre Bianco B e C. A Nero basta riuscire a resistere all'attacco iniziale di Bianco abbastanza a lungo da mettere in gioco la sua forza.
+
+**Variante 36** (per Bianco 34)
+
+[v2-36]
+
+È possibile anche la chiusura con salto di uno di Bianco 1.
+
+Con questa mossa Bianco stabilisce una formazione efficiente con le pietre contrassegnate, e il lato sinistro è più sicuro di quando gioca in A o in B.
+
+D'altra parte, ora l'angolo e il lato superiore sono più aperti a Nero, quindi ci sono pro e contro.
+
+**Variante 37** (per Bianco 34)
+
+[v2-37]
+
+Bianco potrebbe anche considerare di giocare 1, per rendere più saldo il lato sinistro.
+
+Se Nero invade in 2, Bianco può giocare il cappello di 3 e attaccare Nero.
+
+Anche se Nero può vivere in sente sul lato sinistro con le mosse fino a 16, l'esterno di Bianco diventa molto solido e potente, e il potenziale dell'angolo di Nero in basso a sinistra è notevolmente ridotto da Bianco 11 e 15.
+
+**Variante 38** (per Nero 35)
+
+[v2-38]
+
+Dopo la chiusura con la mossa del cavallo di Bianco A, la mossa sottomarino di Nero 1 è una tattica comune, ma Bianco 6 e 8 sono mosse energiche che rinchiudono Nero.
+
+Nero non avrà nessun problema a vivere all'interno, ma il risultato fino a Bianco 12 è soddisfacente per Bianco.
+
+Bianco mira a spingere presto verso il centro in B, per sviluppare il lato superiore.
+
+**Variante 39** (per Nero 35)
+
+[v2-39]
+
+È concepibile anche la mossa a contatto di Nero 1, ma si adatta male alla posizione complessiva.
+
+Il motivo è che Bianco svilupperà forza all'esterno con le mosse da 2 a 8, e poi spingerà verso il centro in 10.
+
+Il potenziale di Bianco in alto è molto grande e le sue pietre contrassegnate sono ben equilibrate con la parte in alto a sinistra.

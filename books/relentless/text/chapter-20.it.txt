@@ -1,0 +1,289 @@
+# Febbraio (1): Pinghu
+
+**23 febbraio 2014, Pinghu, Cina:** *Gu Li 9d (Nero) contro Lee Sedol 9d*
+
+**Diagramma 1** (mosse 1–287) – 108, 114, 120, 146, 152 in 102; 111, 117, 123, 165 in 105; 149, 166 in 91; 160 in 103; 162, 281 in 100; 215, 274 in 145; 228 in 113; 230 in 168; 271 in 52; 277 in 56; 280 in 179
+
+[d2-1]
+
+## Pinghu
+
+La seconda partita si svolse a Pinghu, nella provincia cinese dello Zhejiang, il 23 febbraio 2014. Gu Li aveva il nero.
+
+Pinghu è un fiorente centro agricolo e manifatturiero alla periferia di Shanghai. Gli organizzatori scelsero questa sede poco nota per la sua importanza storica: è qui che si giocarono le famose Partite di Danghu.
+
+Le Partite di Danghu furono una serie di incontri tra due sommi maestri cinesi di go della dinastia Qing, Fan Xiping e Shi Xiangxia (più noto ai giocatori di go occidentali come Shi Ding'an). I documenti ufficiali riportano cinque vittorie a testa (dopo 10 partite), ma si ritiene che a Danghu i due ne abbiano giocate almeno 11 (secondo alcuni 13). Gli storici datano l'avvenimento all'anno 1739.
+
+Fan e Shi nacquero a un anno di distanza l'uno dall'altro, in due famiglie appassionate di go della stessa città. Fan fu un bambino prodigio del go e divenne Guoshou (un titolo riservato ai migliori giocatori dell'epoca) da adolescente.
+
+Shi era un bambino malaticcio e fu giudicato troppo delicato per dedicarsi a fondo al go. Il padre lo fece istruire nelle Quattro Arti e nei classici ma, dopo le continue insistenze di Shi, gli permise di concentrarsi sul go.
+
+Alla fine anche Shi raggiunse il rango di Guoshou, parecchi anni dopo l'amico Fan. Fan e Shi, insieme a Cheng Lanru e Liang Weijin, divennero noti come i “Quattro Maestri di go della dinastia Qing”.
+
+Wu Songsheng 9 dan osservò una volta che, per capacità di lettura e di combattimento, Fan e Shi erano alla pari dei professionisti moderni, e gli storici del go contemporanei li considerano tra i più grandi giocatori al mondo di quell'epoca.
+
+Poiché Lee aveva vinto il primo incontro di questa sfida, per Gu divenne importante ristabilire l'equilibrio vincendo questa partita.
+
+Prima dell'inizio del Jubango, molti si aspettavano che Gu Li avesse un certo vantaggio, perché la maggior parte delle partite si sarebbe giocata in Cina. Ma era già sempre più evidente che i viaggi, il cibo diverso e l'ambiente poco familiare non turbavano Lee Sedol.
+
+## Un'apertura ampia fa il gioco di Nero
+
+**Diagramma 2** (mosse 1–3)
+
+[d2-2]
+
+Ancora una volta Nero giocò le sue prime due mosse in angoli adiacenti, con 1 e 3.
+
+Oggi le aperture diagonali sono relativamente poco comuni perché, se Nero gioca 3 in A, Bianco prenderà l'ultimo angolo libero con B e la scala della partita si ridurrà (cioè la partita diventerà più stretta).
+
+Si dice spesso che un'apertura diagonale porta a una partita di combattimento. In parte è vero, ma si può vedere la cosa anche in un altro modo: un'apertura diagonale porta a una partita con battaglie più piccole, gruppi più piccoli e territori più piccoli. Questo riduce il vantaggio che Nero ricava dal giocare per primo.
+
+Quando invece Nero gioca in angoli adiacenti, gli è molto più facile sviluppare una grande struttura che si estende su circa metà del goban. Questo permette a Nero di sfruttare al massimo il vantaggio della prima mossa e di tenere Bianco sotto pressione.
+
+Nel Giappone del periodo Edo, molto prima che il go con il komi diventasse comune tra i professionisti, le aperture diagonali erano così diffuse che la variante più comune divenne nota semplicemente come “fuseki regolamentare”. All'epoca queste aperture avevano senso, perché Nero, che non dava komi e partiva in vantaggio, voleva rendere la partita più stretta (ridurre le possibilità) e conservare il suo vantaggio. Bianco, intanto, voleva rendere la partita più ampia, per creare occasioni di rimonta.
+
+Forse per questa influenza iniziale, le aperture diagonali rimasero popolari per molti anni ma, quando il komi fu introdotto nel go moderno da torneo (all'inizio di 4,5 punti, in Giappone), Nero dovette adottare una strategia d'apertura più ampia per compensarlo. Nei decenni successivi il komi aumentò, e Nero preferì sempre più formazioni ampie e veloci basate su angoli adiacenti, come l'apertura a tre stelle (Sanrensei), l'apertura Kobayashi e le aperture in stile cinese.
+
+La conclusione è che Bianco, dopo aver giocato 2, non deve preoccuparsi di un'apertura diagonale. Anzi, potrebbe esserne contento. Per Nero, il messaggio è che in generale è una buona strategia creare grandi strutture e rendere la partita il più ampia possibile. Così potete attirare l'avversario nella vostra sfera d'influenza e prendere l'iniziativa attaccando!
+
+## L'avvicinamento immediato
+
+**Diagramma 3** (mossa 4)
+
+[d2-3]
+
+L'avvicinamento immediato di Bianco 4 fu una mossa insolita, che negli ultimi tempi è relativamente rara nelle partite dei migliori professionisti.
+
+È molto più comune che Bianco occupi l'ultimo angolo vuoto, in A o in B. Bianco 4, però, non è affatto nuovo, e non è neppure cattivo. Lee scelse apposta Bianco 4 perché probabilmente Gu non se lo sarebbe aspettato.
+
+Poiché a Gu piace giocare aperture in stile cinese, Lee scelse di seguire un'altra strada. Studiare le partite dell'avversario, ostacolare le sue aperture preferite e il suo stile, e rendere inutili le aperture specifiche che potrebbe aver preparato: nelle sfide importanti tutto questo fa parte del metagioco psicologico.
+
+**Variante 1** (per Bianco 4)
+
+[v2-1]
+
+Bianco 1 è la mossa più comune in questa apertura, anche se naturalmente sono possibili pure altre mosse.
+
+A Bianco piace giocare in 1 per la relazione con Nero A e Bianco B. Se Nero si avvicina da destra, dalle parti di C, Bianco chiuderà l'angolo con D e (localmente) lo scambio è migliore per Bianco.
+
+Per questo di solito è meglio avvicinarsi invece dalle parti di D, il che significa che Bianco può in qualche misura dettare la direzione di gioco.
+
+Potete vederla come una specie di apertura anti-cinese per Bianco.
+
+**Variante 2** (per Bianco 4)
+
+[v2-2]
+
+Se poi Nero si avvicina dalle parti di 2, Bianco 3 è una risposta tranquilla. Questi avvicinamenti potrebbero anche essere in A e in B.
+
+In questa apertura i due angoli con il punto 3-4 si possono considerare miai e, dato che i giocatori si dividono entrambi gli angoli, l'apertura è ben equilibrata.
+
+Se non volete che Nero sviluppi una grande struttura, questa apertura con Bianco potrebbe fare per voi. Nero 2 in Bianco 3 è un'altra possibilità, che studieremo nel capitolo 6 (luglio).
+
+**Variante 3** (per Bianco 4)
+
+[v2-3]
+
+Dato che Bianco ha l'appoggio di Bianco A, potrebbe preferire la pinza di 3, come abbiamo visto nel capitolo 1 (gennaio).
+
+Proporre un joseki taisha con Nero 4 era un tempo la continuazione più popolare per Nero, ma di recente è passata di moda.
+
+Di solito Bianco continua con le mosse da 5 a 11, guadagnando libertà prima di saltare fuori in 13, e il piano di Nero è sviluppare forza prima di giocare la pinza in 14.
+
+Bianco 15 e Nero 16 sono entrambi naturali e Bianco 17 è un punto chiave per l'attacco e la difesa.
+
+Il gruppo centrale di Bianco è più forte di quanto sembri, perché più avanti Bianco ha un tesuji in B. Anche per questo in questa apertura l'interesse per Nero 4 è diminuito.
+
+**Variante 4** (per Bianco 4)
+
+[v2-4]
+
+La sonda di Nero 4 è una strategia più interessante e attiva. Nero deciderà come gestire la sua pietra in 2 in base a come Bianco tratta Nero 4.
+
+Se Bianco gioca la pinza di 5, Nero può pensare di rinunciare a 2 per giocare 6 e 8 in sente.
+
+Il motivo è che Bianco forma una stabile estensione di due con 3 e 5, e quindi, dopo aver fatto uscire Nero 2, ci sarebbero poche prospettive di attaccare 3.
+
+Bianco consolida l'angolo fino a 9, ma finora le sue pietre sono tutte sul lato sinistro. Intanto Nero si sviluppa rapidamente con 6, 8 e 10.
+
+Nero 6 può anche essere in A e 8 può essere in B, ma 6 in C è peggiore per Nero dopo Bianco 9, Nero 8 e Bianco D. Dopo Nero 6, se Bianco gioca in 9, Nero resiste con D.
+
+**Variante 5** (per Bianco 4)
+
+[v2-5]
+
+Se Bianco risponde a Nero 4 con Bianco 5 e 7, Nero non sacrificherà 2 come ha fatto nella variante precedente.
+
+Nero progetta invece di premere con 8 e 10, prima di giocare la pinza di 12.
+
+Bianco 5 o 7 potrebbe anche essere in A, ma questo non cambia in modo sostanziale la strategia di Nero.
+
+Sia questa variante sia la precedente sono accettabili per entrambi i giocatori, ma si ha la sensazione che qui le cose vadano secondo i piani di Nero, quindi molti giocatori preferirebbero opporsi a questo sviluppo.
+
+**Variante 6** (per Bianco 4)
+
+[v2-6]
+
+Se Bianco gioca la pinza stretta di 3, Nero può comunque fare uno scambio con la contropinza di 4 e l'estensione di 6. Bianco dovrebbe rinforzare l'angolo con 7, e Nero avrà il sente per prendere un punto grosso come 8.
+
+Lo scambio di Nero 2 con Bianco 7 è buono per Bianco, ma nel complesso è come se l'ordine delle mosse fosse Nero 6, Bianco 5, Nero 4, Bianco 3, Nero 2, Bianco 7, Nero 8. Bianco ha molto spessore, ma è un po' lento.
+
+**Variante 7** (per Bianco 4)
+
+[v2-7]
+
+Se Bianco fa tenuki per prendere un punto grosso, come 7, Nero può mobilitare le sue pietre e vivere subito nell'angolo, con le mosse da 8 a 14.
+
+Quando la polvere si posa, a Bianco resta un muro dall'aria malconcia di fronte alla stabile estensione di due di Nero in basso. Poiché la scala favorisce Nero, anche il punto di taglio in B è motivo di preoccupazione.
+
+Se al posto di Bianco 9 Bianco gioca atari in Nero 10, ci si può aspettare Nero in Bianco 9, Bianco in Nero 12, Nero in Bianco 11, Bianco A, Nero B, Bianco C e Nero dalle parti di D.
+
+Nero sarà contento in entrambi i casi.
+
+Le pinze più larghe, come E o F, danno più profitto a Bianco quando Nero fa uno scambio con 4 e 6, ed è in parte per questo che nel go contemporaneo Bianco 3 si gioca di rado.
+
+**Variante 8** (per Bianco 4)
+
+[v2-8]
+
+L'avvicinamento alto di Nero 2 è un'altra buona mossa in questa apertura, e può essere più facile da gestire dell'avvicinamento basso a un punto in Bianco 3.
+
+Prendere territorio con Bianco 3 è naturale, e giocare le prime mosse del joseki della valanga, da Nero 4 a Bianco 7, è una continuazione comune per entrambi i giocatori.
+
+Continuare in modo leggero con A (con l'idea di creare poi con B una formazione in stile cinese) porta Nero a un'apertura flessibile e rapida.
+
+Nero può anche seguire il joseki della grande valanga con C, che probabilmente porterà a uno schema su vasta scala che domina il quadrante in basso a sinistra del goban.
+
+Per Nero sarebbe naturale anche giocare 4 in Bianco 7, e la decisione è questione di gusti.
+
+**Variante 9** (per Bianco 4)
+
+[v2-9]
+
+Anche qui, se non vi piace l'idea che Nero sviluppi una grande struttura, va benissimo avvicinarsi invece all'angolo in basso a destra.
+
+Questo ha l'effetto (potenziale) di spezzare il goban in territori più piccoli, il che può essere un piano di gioco efficace per Bianco quando c'è il komi.
+
+Le mosse da Bianco 3 a Nero 6 portano a uno scambio, e poi Bianco può continuare con una qualsiasi delle mosse da A a D. È un'altra partita.
+
+**Variante 10** (per Bianco 4)
+
+[v2-10]
+
+Giocare la pinza in Bianco 3 (o in 11) è un'altra possibilità, che sfrutta in modo efficiente Bianco A. Bianco 3 mira a collegarsi da sotto giocando a contatto in B, ma Nero 4 manda all'aria questo piano.
+
+Bianco 5 è interessante, e Bianco si sviluppa rapidamente fino a 13. Bianco 5 fu giocato per la prima volta da Sonoda Yuichi 9 dan nel 2005. Da allora è diventato molto popolare.
+
+Rispondere a Bianco 5 con Nero in Bianco 7 sembra naturale, ma dopo è sorprendentemente difficile affrontare il contro-hane di Bianco in C. Allo stesso modo, Nero in 12 permette a Bianco di colpire il punto vitale in D, quindi Nero 6 è una scelta robusta.
+
+Scendere in Bianco 7 è più efficiente che estendere in E, e poi Nero ha molte strade da considerare. Per esempio, Nero 8, D e 10 sono tutte possibili.
+
+Anche giocare Bianco 5 in Nero 12 è buono, mentre Bianco 5 in C non si adatta all'apertura e porta a un joseki superato.
+
+## Gli angoli liberi sono grossi
+
+**Diagramma 4** (mossa 5)
+
+[d2-4]
+
+Poiché Bianco si era avvicinato in Bianco A invece di prendere l'angolo in basso a sinistra, Nero se lo prese con 5. In apertura gli angoli liberi sono spesso i punti più grossi del goban.
+
+La posizione di Nero 5 sul punto 5-3, rivolto verso Bianco A, è significativa. Nero mira a giocare presto una pinza contro Bianco A, soprattutto se Bianco gioca poi in B, e Nero 5 è ben piazzato per sostenere questa tattica.
+
+**Variante 11** (per Nero 5)
+
+[v2-11]
+
+È possibile anche giocare a contatto da sotto, per assicurarsi il territorio d'angolo.
+
+L'hane di Bianco 2 è naturale, e in questo tipo di situazione di solito è buono connettere solidamente in 4. Anche se Bianco non ha ancora fatto una base per il suo gruppo in basso a destra, prendere l'angolo con 6 è molto grosso.
+
+Se poi Nero gioca la pinza di Nero 7 contro il gruppo di Bianco in basso a destra, Bianco può giocare una contropinza in 8.
+
+Dato che ora entrambi i giocatori hanno un gruppo non sistemato, ci si può aspettare un combattimento in fuga al centro. In questo combattimento nessuno dei due è particolarmente svantaggiato. Ricordate: *fuggire è più divertente in compagnia*.
+
+Questa sarebbe un'altra partita.
+
+**Variante 12** (per Nero 5)
+
+[v2-12]
+
+Bianco 6 segue un proverbio fondamentale del go: “Estendi di tre da un muro di due pietre”.
+
+Così Bianco si fa una base in basso (completando un joseki), ma Nero potrà prendere l'ultimo angolo libero con 7.
+
+Nero ha giocato per primo in tre angoli, quindi è difficile negare che l'apertura di Bianco sia lenta.
+
+Nero 7 potrebbe anche essere in A o in B, se Nero preferisce. Quando gioca in 7, Nero dice che per lui il lato sinistro è più importante di quello inferiore.
+
+**Variante 13** (per Nero 5)
+
+[v2-13]
+
+Se Bianco entra nell'angolo con 8, il piano di Nero è schiacciare Bianco verso il basso con Nero 9 e rendere la posizione di Bianco in basso piatta e troppo concentrata. Più avanti Nero può anche scambiare le mosse da B a E, e poi giocare atari in F o a contatto in G.
+
+Se a Bianco questo risultato non piace, non userà Bianco 8 per impedire a Nero di chiudere l'angolo. Questo farebbe di Nero A una tattica efficiente per prendersi di fatto l'angolo in una sola mossa.
+
+**Variante 14** (per Nero 5)
+
+[v2-14]
+
+È possibile anche la connessione pendente di Bianco 4. È un po' più sottile della connessione solida, ma si spinge anche più lontano verso l'angolo in basso a sinistra.
+
+Questa variante fu giocata da Choi Cheolhan 9 dan e Chen Yaoye 9 dan nella seconda partita della 16ª sfida per il titolo Tengen tra Cina e Corea. In quella partita Choi giocò Bianco 4, e ne seguì la sequenza fino a Nero 11.
+
+Nero 5 fu una mossa strategica e flessibile (è possibile anche A). Dopo Bianco 6, per Nero l'estensione di due in 10 e la mossa a contatto in Nero 11 erano miai.
+
+Questa apertura è accettabile per entrambi i giocatori.
+
+## Non cambiare cavallo in mezzo al guado
+
+**Diagramma 5** (mosse 6–8)
+
+[d2-5]
+
+Poiché Nero non aveva risposto (localmente) a Bianco A, era naturale dare un morso all'angolo con la mossa a contatto di 6. Nero completò la sua chiusura d'angolo in 7 e Bianco prese un punto grosso con 8, ma quest'ultima mossa era discutibile. Invece di giocare a sinistra, Bianco avrebbe dovuto continuare ciò che aveva iniziato in basso a destra. Dopo Bianco 8, l'apertura diventò leggermente migliore per Nero.
+
+**Variante 15** (per Bianco 6)
+
+[v2-15]
+
+Se Bianco entra nell'angolo in basso a sinistra con 1, Nero scambierà territorio con forza, con le mosse da 2 a Bianco 5. Questi scambi danno appoggio all'attacco a pinza di Nero in 6.
+
+Nero non deve preoccuparsi troppo di dare a Bianco dei contanti nell'angolo in basso a sinistra, perché Bianco A si trova dentro la sfera d'influenza di Nero, e quindi in questa parte del goban Nero può aspettarsi un ritorno sul suo investimento.
+
+**Variante 16** (per Bianco 8)
+
+[v2-16]
+
+Per Bianco sarebbe meglio continuare nell'angolo in basso a destra.
+
+Quando Nero fa tenuki, come in basso a destra, Bianco può continuare in 1 oppure in A.
+
+Dopo Bianco 3, Bianco può considerare miai B e C, e l'apertura è equilibrata.
+
+## La strategia prevale sempre sulla tattica
+
+**Diagramma 6** (mosse 9–11)
+
+[d2-6]
+
+Gu tornò nell'angolo in basso a destra con le mosse da Nero 9 a 11, e l'apertura era già leggermente favorevole a Nero. Nero 11 è una mossa relativamente moderna, che per il momento lascia entrambi i gruppi in basso a destra in una situazione stabile.
+
+Dal punto di vista di Bianco, le sue tre pietre sono al sicuro perché A e B sono miai. Dal punto di vista di Nero, giocare 11 in C provoca Bianco B, e Nero finirà comunque in gote se completa la sua forma in D.
+
+Questa mossa flessibile e veloce illustra il principio secondo cui la strategia su tutto il goban deve sempre precedere la tattica locale. Una tattica che non serve una strategia più ampia è vuota, e può essere rovinosa.
+
+**Variante 17** (per Nero 11)
+
+[v2-17]
+
+Se Nero gioca in 1, Bianco sarà contento di estendere in 2, seguendo il corso naturale del gioco.
+
+Bianco 2 limita il potenziale della chiusura d'angolo di Nero in basso a sinistra (contrassegnata), quindi Nero, se può evitarlo, non vuole dare a Bianco lo spunto per giocare lì.
+
+Poi Nero vorrebbe prendere il punto grosso in 3, ma allora Bianco può sviluppare il lato destro attaccando con le mosse da 4 a 8.
+
+Fino a Bianco 16, il risultato è leggermente migliore per Bianco.
+
+Nero potrebbe anche fare forma con A, invece di 3, ma allora Bianco userebbe il sente per avvicinarsi in B. Entrambi i risultati sono soddisfacenti per Bianco.

@@ -294,6 +294,8 @@ Therefore, in Go and all other pursuits, the best approach is to focus on neithe
 
 Above, we saw Variation 58, where Black took sente and capped at A. Attacking White’s entire group instead of slicing it in two would have been a better strategy in this game. Unfortunately, because of the cutting stone at White B, Black’s marked stones were now thin and attacking on a large scale was no longer viable. Knowing this, Black had to reconsider the whole board and form a new plan.
 
+*Note of this edition: in the original book no stones of this diagram are marked; the text probably means the black stones below White B and to the right of it.*
+
 **Variation 59** (for White 66)
 
 [v2-59]

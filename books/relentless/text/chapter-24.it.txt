@@ -1,0 +1,377 @@
+# Febbraio (5): Conta mentre riprendi fiato
+
+**Diagramma 27** (mosse 135–142)
+
+[d2-27]
+
+Bianco 142 fu un altro errore. Lee pensava che la partita fosse ancora in equilibrio, ma Bianco era già in svantaggio.
+
+Bianco avrebbe dovuto giocare 142 in A. Collegarsi in basso è più grosso di quanto sembri, e se Bianco avesse giocato lì la partita sarebbe stata ancora serrata.
+
+Come sarebbe stata la situazione se Bianco avesse giocato in A? Guardiamola insieme e facciamo il punto della partita.
+
+Immaginate che i triangoli siano pietre nere e i quadrati pietre bianche; le pietre morte (che di solito valgono due punti l'una) sono cerchiate. Contiamo i punti all'interno di ogni zona...
+
+**Variante 82** (per Bianco 142)
+
+[v2-82]
+
+**Nero:**
+
+Lato destro: 32, in basso a sinistra: 22 e centro: 8.
+
+Totale: *62 punti*.
+
+(Pietre bianche A = 4 × 50% di probabilità = 2 punti.)
+
+**Bianco:**
+
+In basso: 23, in alto a destra: 12, in alto a sinistra: 18, lato sinistro: 4, centro: 1 e komi 7,5.
+
+Totale: *65,5 punti*.
+
+La partita è molto serrata, ma favorevole a Nero, perché ha il sente.
+
+Nero può anche aspettarsi di fare qualche punto in più nel finale, perché le sue pietre hanno più spessore e sono più forti di quelle di Bianco.
+
+## A volte non c'è spazio per tirarsi indietro
+
+**Diagramma 28** (mosse 143–158) – 149 in a; 152 in 146
+
+[d2-28]
+
+Nero 143 era molto grosso, e con Bianco 144 Bianco cominciò una delicata sequenza di finale. Nero dovette iniziare un ko con 145, perché era in vantaggio soltanto di un paio di punti. A volte, in una partita serrata, non ci si può proprio permettere di tirarsi indietro. Bianco 158 era l'unica risposta a Nero 157. Se Nero continua con A, Bianco vive con le mosse da B a D.
+
+**Variante 83** (per Bianco 144)
+
+[v2-83]
+
+Se possibile, Bianco vorrebbe tagliare in 1 e isolare Nero A all'interno del suo territorio.
+
+Nero però può resistere con le mosse da 4 a 8, e il risultato fino a Bianco 11 è un ko.
+
+Purtroppo per Bianco, Nero ha troppe grosse minacce di ko (a cominciare da quelle in basso a sinistra), quindi Bianco 1 è una mossa eccessiva.
+
+**Variante 84** (per Nero 145)
+
+[v2-84]
+
+Ecco perché nella partita Bianco giocò prima atari in Bianco B.
+
+Se Nero connette in 1, Bianco può tagliare Nero in Bianco 2 e Nero A resterà isolato.
+
+Nero non ha più modo di catturare la pietra di taglio di Bianco in 2, ed è per questo che nella partita giocò invece 1 in C.
+
+**Variante 85** (per Nero 147)
+
+[v2-85]
+
+Se Nero ripiega in 1, giocare a contatto in Bianco 2 è comunque una buona mossa di finale, e 8 si collega da sotto.
+
+**Nero:**
+
+Lato destro: 32 (comprese le pietre bianche A = 2), in basso a sinistra: 22, zona centrale: 7 e in basso: 2.
+
+Totale: *63 punti*.
+
+**Bianco:**
+
+In basso (entrambi i gruppi): 14, in alto: 42, lato sinistro: 4, centro: 2 e komi: 7,5.
+
+Totale: *69,5 punti*.
+
+Rispetto al conteggio precedente, il territorio di Bianco è aumentato, mentre quello di Nero è più o meno lo stesso.
+
+La partita è ancora serrata, ma si è ribaltata. In conclusione, Nero non dovrebbe tirarsi indietro con 1.
+
+**Variante 86** (per Bianco 158)
+
+[v2-86]
+
+Se Bianco difende in 1, come si fa di solito nell'angolo, Nero 2 è un tesuji a doppia minaccia, e fino a Nero 8 Bianco si ritrova in grande pericolo.
+
+**Variante 87** (per Bianco 158)
+
+[v2-87]
+
+Se Bianco difende con 3 il gruppo in basso a destra, Nero colpisce il punto vitale di Bianco in Nero 4, e il gruppo di Bianco in basso a sinistra muore.
+
+Ecco perché in precedenza Nero scambiò Nero A con Bianco B, prima di tagliare in Nero C.
+
+Dopo Nero 4, D ed E sono miai, e lo sono anche F e G.
+
+## Gioca il doppio sente il prima possibile
+
+**Diagramma 29** (mosse 159–170) – 165 in a
+
+[d2-29]
+
+L'atari di Nero 169 era una mossa di finale in doppio sente, e difendere in Bianco 170 era la risposta migliore. Bianco in Nero 169, invece, porterebbe alle mosse da A a C. In questo caso Bianco può comunque scegliere di rinforzare in 170 dopo lo scambio in sente, ma non è obbligato a farlo. Fino a Bianco 170, Nero aveva un vantaggio compreso tra 1,5 e 2,5 punti.
+
+**Variante 88** (per Bianco 170)
+
+[v2-88]
+
+Se Bianco non difende in basso, il suo gruppo muore fino a Nero 5.
+
+**Variante 89** (per Bianco 170)
+
+[v2-89]
+
+Bianco potrebbe pensare di creare un ko con 2, ma non ha abbastanza minacce di ko per vincerlo.
+
+Non funziona nemmeno ripiegare sul punto vitale con Bianco 2 in A. Nero catturerà comunque in 3 e Bianco morirà.
+
+**Variante 90** (per Bianco 170)
+
+[v2-90]
+
+Connettere in Bianco 1 è incauto. Nero 2 colpisce il punto vitale e Bianco non ha una buona risposta.
+
+Il meglio che Bianco possa fare è mendicare la vita fino a 9, ma ha perso praticamente tutto il suo territorio in basso, e Nero può ancora tormentare in A il suo gruppo in basso a destra.
+
+Ecco perché Bianco può comunque giocare 170 nel Diagramma 29, anche se riesce a giocare per primo in Nero 169. A rigore, in questa partita Nero 169 è doppio sente soltanto in senso locale.
+
+**Variante 91** (per Bianco 170) – 12 in 8
+
+[v2-91]
+
+Se Bianco gioca atari in 3, Nero scambierà 4 con Bianco 5, prima di rivelare la sua splendida doppia minaccia in Nero 6.
+
+Le mosse fino a Bianco 11 sono forzate e, quando Nero ricattura il ko con 12 (in 8), Bianco dovrebbe abbandonare.
+
+Il momento scelto per Nero 6 è importante. Nero dovrebbe aspettare di vedere come Bianco risponde a Nero 2 e 4, prima di giocare 6. Se Nero scambia troppo presto 6 con Bianco 7, rischia di rinunciare senza motivo a una grossa mossa di finale in A.
+
+**Variante 92** (per Bianco 170)
+
+[v2-92]
+
+Bianco può difendere con 7 il gruppo in basso a sinistra, ma Nero 12 è un altro tesuji, e fino a 15 Bianco deve comunque combattere un ko.
+
+Se Bianco gioca 13 in A, il risultato è ancora ko dopo Nero B, Bianco C e Nero 14.
+
+Se Bianco 11 o 13 è in D, Bianco muore dopo Nero C.
+
+**Variante 93** (per Bianco 170)
+
+[v2-93]
+
+Anche catturare una pietra in Bianco 5 porta a un ko, perché Nero 6 rende miai collegarsi da sotto in A e cominciare un ko con 2.
+
+## Il go è una battaglia di volontà
+
+**Diagramma 30** (mosse 171–185)
+
+[d2-30]
+
+*La potenza militare vince le battaglie, ma è la forza spirituale a vincere le guerre.*
+
+—George Marshall
+
+Alla fine Nero dovette difendere in 173. La partita era serrata, ma Nero conservava ancora un piccolo vantaggio.
+
+Nero 181 era un'altra grossa mossa di finale. Di norma una mossa di questo tipo vale sette punti, ma in questa partita valeva ancora di più, perché Nero progettava di tormentare ulteriormente Bianco nell'angolo.
+
+Nero voleva che Bianco vivesse in gote, ma Bianco resistette con 184. Questo attacco a contatto era caratteristico dello stile di Lee. È difficile dire se Bianco 184 sia corretto o no, ma per Nero è difficile rispondere.
+
+Le agguerrite mosse di finale di Lee esercitano una pressione psicologica sui suoi avversari, e a volte li inducono all'errore. Bianco 184 può essere visto come un'espressione dello spirito combattivo di Lee nel finale.
+
+Era una scelta difficile, ma Gu decise di resistere con Nero 185.
+
+**Variante 94** (per Nero 185)
+
+[v2-94]
+
+Se Nero prova a contrattaccare con 1 e 3, Bianco può comunque vivere fino a 8.
+
+Nel frattempo Nero deve tornare indietro e difendere in A in gote.
+
+Se Nero trascura di catturare in 3, Bianco può estendere lui stesso in Nero 3.
+
+## Sacrifica le prugne per le pesche
+
+**Diagramma 31** (mosse 186–189)
+
+[d2-31]
+
+Bianco visse con 188, che rese miai A e B, e Nero catturò Bianco C (184) con Nero 189. Bianco riuscì a prendere il sente, ma dovette pagarlo con Bianco C. È questo che rende anticonvenzionale il finale di Lee.
+
+**Variante 95** (per Nero 189)
+
+[v2-95]
+
+Nero può fare tenuki e difendere il lato sinistro con 1, che è anch'essa una mossa grossa.
+
+Bianco però replicherà con le mosse da 2 a 12, cominciando una corsa alle libertà all'interno del territorio di Nero.
+
+**Variante 96** (per Nero 189)
+
+[v2-96]
+
+Qui contano le libertà, e Nero 13 è il tesuji che salva Nero dal disastro.
+
+Bianco però riesce comunque a spremere a Nero otto punti in sente, fino a 27. Nero A, al contrario, vale soltanto sei punti, quindi nella partita Nero decise di non fare tenuki.
+
+Se invece Nero gioca 13 in Bianco 14, Bianco vincerà la corsa alle libertà dopo aver giocato atari in 18.
+
+## L'avidità non porta al successo
+
+**Diagramma 32** (mosse 190–194)
+
+[d2-32]
+
+Nero 193 fu giocato al momento giusto, e Bianco 194 aiutò indirettamente il gruppo contrassegnato di Bianco.
+
+La situazione in questa parte del goban era in equilibrio delicato, quindi Bianco doveva restare lucido e resistere alla tentazione di essere avventato o avido.
+
+In partite lunghe come questa è naturale stancarsi, ed è proprio allora che bisogna fare più attenzione.
+
+**Variante 97** (per Bianco 194)
+
+[v2-97]
+
+Può sembrare che Bianco riesca a saltare fino a 1, ma è troppo avido.
+
+Nero contrattacca con le mosse da 2 a 6, e il gruppo contrassegnato di Bianco muore di colpo.
+
+## Tra la coppa e le labbra possono accadere molte cose
+
+**Diagramma 33** (mosse 195–209)
+
+[d2-33]
+
+Nero 195 fu un altro squisito tesuji di finale. Fino a qui il finale di Nero era eccellente, e Gu era ancora in vantaggio di circa 1,5 punti.
+
+La mossa di finale di Bianco in 208 valeva otto punti. Se Nero riesce a giocare qui per primo, taglierà in A; seguiranno Bianco B, Nero in Bianco 208, Bianco C e Nero D, che cattura le pietre contrassegnate.
+
+In quel caso Nero non avrà bisogno di rinforzare più avanti in E, il che gli fa guadagnare sette punti (comprese le pietre contrassegnate). Anche il centro di Bianco è più piccolo di un punto, il che ci dà otto punti in totale.
+
+In quel momento, all'improvviso, Nero giocò 209. Fu la mossa che gli costò la partita.
+
+A noi fragili esseri umani il disastro può capitare in qualsiasi momento. Nel mito greco di Anceo, re di Samo, un indovino disse al re che non sarebbe vissuto abbastanza da assaggiare il vino della sua vigna. Poco dopo Anceo partì per un'impresa con gli Argonauti, ma quando tornò sano e salvo il vino era pronto.
+
+Anceo convocò l'indovino e, gongolante, alzò la coppa, ma l'uomo rispose soltanto: “Tra la coppa e le labbra possono accadere molte cose”. All'improvviso ci fu un gran trambusto: nei dintorni c'era un cinghiale. Anceo posò il vino per occuparsi del cinghiale, ma fu l'animale a togliergli la vita.
+
+**Variante 98** (per Nero 209)
+
+[v2-98]
+
+Nero avrebbe dovuto scambiare prima 1 con Bianco 2: così avrebbe mantenuto la sua posizione vincente fino a Nero 5.
+
+Vediamo come sarebbe proseguito il finale da qui, ed esercitiamoci ancora una volta nel conteggio...
+
+**Variante 99** (per Nero 209)
+
+[v2-99]
+
+**Nero:**
+
+Lato destro: 34, in basso a sinistra: 25, centro: 3 e un vantaggio netto di 1 prigioniero.
+
+Totale: *63 punti*.
+
+**Bianco:**
+
+In basso (entrambi i gruppi): 12,5, in alto a sinistra: 19, in alto a destra: 12,5, centro: 7,5, lato sinistro: 2 e komi: 7,5.
+
+Totale: *61 punti*.
+
+Tocca a Bianco, e A e Bianco B sono miai per Nero.
+
+Considerato il valore delle mosse di finale rimaste, Nero è in vantaggio di mezzo punto.
+
+**Variante 100** (per Nero 209)
+
+[v2-100]
+
+È concepibile anche Bianco 2, ma allora Nero 9 diventa più grosso.
+
+Tagliare in Nero 15 è un bel tesuji, e 19 e 21 sono buoni seguiti. Ovunque Bianco risponda, Nero può ridurre il territorio di Bianco di altri due punti con Nero 23.
+
+Fino a Nero 37, Nero è in vantaggio di 1,5 punti.
+
+**Variante 101** (per Nero 209)
+
+[v2-101]
+
+Se Bianco risponde con 8, Nero può comunque tagliare in 9.
+
+Bianco può salvare qualche punto in alto a sinistra, ma Nero 11 e 13 sono sente.
+
+Dopo Nero 19, Nero è ancora in vantaggio di 1,5 punti.
+
+## Bianco ribalta la partita
+
+**Diagramma 34** (mosse 210–246) – 215 in a; 230 in b
+
+[d2-34]
+
+Bianco 212 era una mossa in sente inverso da quattro punti. La partita era ancora molto serrata, ma Bianco passò in vantaggio. Bianco 218 può sembrare strano, ma impediva Nero A. Nel frattempo Nero 223 impedì a Bianco di tagliare in B e di tormentare il gruppo centrale di Nero. Nero 229 valeva soltanto due punti, perché Bianco 236 era sente.
+
+Nero non poteva vincere il ko in Bianco 230 (b), perché il doppio ko in C e D dava a Bianco minacce di ko illimitate, quindi perse mezzo punto con Nero 235 e Bianco 236. Perse altri due terzi di punto dopo Bianco 238 e 240, e mezzo punto con Nero 245. Bianco 246 valeva più di due punti e mezzo, e la partita era ormai completamente decisa.
+
+**Variante 102** (per Bianco 218)
+
+[v2-102]
+
+Bloccare in Bianco 1 è un grosso errore.
+
+Con le mosse da 2 a 6 Nero può cominciare un ko, e per Bianco sarebbe un disastro in una fase così avanzata della partita.
+
+Se al posto di Bianco 3 Bianco cattura subito in 5, Nero in Bianco 3, Bianco in Nero 6 e Nero A portano a un ko ancora più comodo per Nero.
+
+**Variante 103** (per Nero 229)
+
+[v2-103]
+
+Al posto di Nero 229 della partita, 1 è sente, e scambiare ora questa mossa cancella il cattivo aji nella forma di Nero.
+
+Poi Nero dovrebbe connettere in 3, ma è comunque in svantaggio di mezzo punto.
+
+Possiamo giocare il resto del finale con le mosse da Bianco 4 a Nero 43, e vediamo che Nero è in vantaggio di sette punti sul goban. Questo significa che, aggiungendo il komi, Bianco vincerà di mezzo punto.
+
+Notate che più avanti Bianco deve ancora giocare un'altra mossa in A e Nero deve difendere in B.
+
+**Variante 104** (per Nero 245)
+
+[v2-104]
+
+Catturare in Nero 1 è una mossa di finale da 2,5 punti. Confrontiamo questa variante con la posizione dopo che Bianco giocò in 246 nella partita (Diagramma 34).
+
+Il lato inferiore di Bianco è più piccolo di 1,5 punti perché, se più avanti Nero gioca le mosse da A a C, alla fine Bianco potrebbe dover spendere un'altra mossa in E (se Nero prende D).
+
+Nero ha guadagnato anche due terzi di punto in F. Lo calcoliamo come ⅔ perché più avanti Bianco può giocare atari in G per catturare Nero 1.
+
+Se Nero gioca in sente le mosse da G a I, Bianco guadagnerà più punti in basso (o il sente), perché 6 sarà atari. Per Nero giocare G non dà alcun beneficio.
+
+Nella partita Bianco ha la possibilità di fare un altro punto in H. Lo contiamo come mezzo punto perché H è gote per entrambi, quindi potrebbe giocarci l'uno o l'altro.
+
+Perciò il valore di Nero 1 è in realtà leggermente superiore a 2,5 punti: 1,5 + ⅔ + 0,5 = 2 + ⅔ = 8/3.
+
+## Perdere una partita vinta
+
+**Diagramma 35** (mosse 247–287)
+
+[d2-35]
+
+**287 mosse: Bianco vinse di mezzo punto.**
+
+Lee Sedol vinse la partita con un clamoroso ribaltamento all'ultimo minuto. Ora conduceva l'incontro per 2–0.
+
+Gu Li era partito di nuovo bene in apertura, ma Lee rovesciò la situazione dopo aver sistemato i suoi gruppi deboli in basso e sul lato sinistro, senza subire alcun danno significativo.
+
+Bianco 90 (A) fu un errore, e Gu poté attaccare il gruppo centrale di Bianco. Per di più Lee valutò male le implicazioni del combattimento di ko, e la partita si ribaltò di nuovo.
+
+Il finale di Gu fu buono quasi fino in fondo, ma Gu commise diversi piccoli errori e perse una partita vinta.
+
+Bianco vinse soltanto di mezzo punto, ma con il conteggio del territorio avrebbe vinto di 1,5. Le regole cinesi usano il conteggio dell'area, quindi Nero guadagna un punto quando gioca per ultimo. È in parte per questo che il komi è di 7,5 punti.
+
+L'incertezza sull'ultima mossa fa sì che un vantaggio di mezzo punto possa essere comodo oppure scomodo. In generale, salvo un seki insolito, con questo metodo di conteggio Bianco vince le partite serrate di 0,5 o 2,5 punti, e Nero di 1,5 o 3,5 punti. Se non ci siete abituati, può confondere parecchio.
+
+Il finale di Lee è diverso da quello degli altri grandi professionisti. Il suo gioco è agguerrito ed è sostenuto da una lettura profonda. Le sue mosse anticonvenzionali e le sue continue sonde rendono il finale più difficile del solito per i suoi avversari. Questa intensa pressione psicologica a volte li induce all'errore, e così Lee ribalta molte partite con la sua magica tattica di finale.
+
+Perdere la partita in questo modo fu un duro colpo per Gu, che aveva conservato il vantaggio per la maggior parte del finale, per poi commettere proprio alla fine diversi errori, piccoli e incredibili.
+
+Era sottoposto a una grande pressione, non soltanto perché stava giocando un jubango contro Lee, ma anche perché il folto gruppo di tifosi e giornalisti cinesi presenti sul posto si aspettava che vincesse.
+
+In generale, i grandi professionisti non commettono molti errori nel finale, e per Gu questa partita fu un'anomalia. Ora la sua sfida era lasciarsi alle spalle lo sconforto e ritrovare l'equilibrio in tempo per la terza partita.

@@ -1,0 +1,287 @@
+# Febbraio (4): Ripara il tetto finché splende il sole
+
+**Diagramma 21** (mosse 75–80)
+
+[d2-21]
+
+*Il saggio fa subito ciò che lo sciocco fa tardi. Entrambi fanno la stessa cosa; cambia solo il quando. Il primo agisce al momento giusto, il secondo a quello sbagliato.*
+
+—Baltasar Gracián, *L'arte della prudenza*
+
+Dopo 78, A e B erano miai per Bianco, e fino a 80 la partita diventò favorevole a Bianco. Bianco era riuscito a gestire entrambi i suoi gruppi deboli e aveva consolidato l'angolo in alto a sinistra, senza subire alcun danno serio.
+
+Catturare una pietra con C sarebbe stato troppo lento, quindi Nero giocò 79, con l'obiettivo di inghiottire su vasta scala le pietre contrassegnate di Bianco.
+
+Bianco 80 sembrava piccolo, ma in realtà era molto grosso. Ora Bianco poteva giocare al centro senza doversi preoccupare di altri gruppi deboli.
+
+**Variante 61** (per Nero 79)
+
+[v2-61]
+
+Se necessario, Bianco può collegarsi da sotto in A, quindi Nero potrebbe pensare a piani che comprendano l'hane in 1. Se Bianco risponde a Nero 1 in 3, Nero può tormentare il gruppo di Bianco in basso a sinistra con B o C.
+
+Bianco, però, rinforzerebbe con calma il suo gruppo in basso a sinistra con 2 e risponderebbe a Nero 3 con Bianco 4.
+
+Poiché non era facile continuare ad attaccare, Nero teneva aperte le sue opzioni. Per esempio, più avanti avrebbe potuto preferire scambiare Nero in Bianco 4 con Bianco A.
+
+**Variante 62** (per Bianco 80)
+
+[v2-62]
+
+Per capire il valore di Bianco 80 nella partita, immaginate che Bianco riduca invece in 1. Se la partita continua fino a Bianco 7, il gruppo di Bianco in basso a destra è rimasto isolato.
+
+*Nota: queste mosse sono ipotetiche e non ideali.*
+
+Ora Bianco deve rispondere a Nero 8 con Bianco 9 e, anche se nessuno dei due gruppi di Bianco può essere catturato, a Nero basta tormentare Bianco e costringerlo a vivere in piccolo fino a 15.
+
+Poiché ora Nero può catturare in qualsiasi momento con A le pietre di taglio contrassegnate di Bianco, la pietra di taglio di Bianco in B diventa un peso morto.
+
+Per questo le pietre contrassegnate di Nero sono più forti di prima, e Nero può cominciare ad attaccare il gruppo centrale di Bianco con Nero 16.
+
+**Variante 63** (per Bianco 80)
+
+[v2-63]
+
+È concepibile anche volare fuori con Bianco 1, ma la spinta di Nero in A o l'hane in B potrebbero comunque dare fastidio a Bianco più avanti.
+
+Poiché nessuna delle strategie di queste due varianti sembrava promettente, nella partita Lee scelse di mettere in ordine le sue cose con Bianco 80.
+
+**Variante 64** (per Bianco 80)
+
+[v2-64]
+
+Dopo Bianco 80 nella partita (1 in questa variante), se Nero separa Bianco con Nero 2, Bianco catturerà in 3 e potrà vivere facilmente, perché A e B sono miai.
+
+Poiché giocare Nero 2 in sente è un diritto di Nero in qualsiasi momento, per lui è meglio tenerlo in sospeso per ora.
+
+Il motivo è che più avanti Nero potrebbe preferire catturare una pietra con B (costringendo Bianco a giocare in Nero 2), e potrebbe anche voler usare 2 come minaccia di ko a un certo punto.
+
+Come abbiamo detto nel Capitolo 1 (Gennaio), nel go di solito è meglio tenere aperte le proprie opzioni il più a lungo possibile.
+
+## Combatti da una posizione di forza
+
+**Diagramma 22** (mosse 81–98)
+
+[d2-22]
+
+Nero 81 ci mostrò l'acuta intuizione di Gu Li per il gioco al centro. La zona centrale non era né forte né solida, quindi Gu giocò Nero 81, una mossa flessibile che mirava a prendere il controllo dell'una o dell'altra parte.
+
+La riduzione di Bianco in 82 era una risposta equilibrata, e Nero sviluppò il lato destro con 83. La riduzione andò bene fino a Bianco 90, che era pesante. Quando giocò lì, Lee aveva in mente un piano preciso, ma gli era sfuggito un piccolo particolare, come vedremo tra un momento.
+
+Poiché Nero aveva rinforzato con pazienza le sue posizioni, con 83 e 85, ora poteva attaccare con energia con 91 e 93. Questo gli permise di consolidare un grande territorio a destra mentre attaccava.
+
+**Variante 65** (per Nero 81)
+
+[v2-65]
+
+È concepibile anche saltare in Nero 1, ma allora Bianco può ridurre il centro con le mosse da 2 a 6, una continuazione per lui più facile delle mosse della partita.
+
+Per Nero è difficile attaccare severamente questo gruppo, perché le pietre di Bianco sono leggere e flessibili.
+
+Bianco 6 rende miai A e B, e in un modo o nell'altro alza con eleganza la bandiera di Bianco al centro.
+
+**Variante 66** (per Nero 83)
+
+[v2-66]
+
+Se Nero gioca 83 in 1, per isolare le pietre contrassegnate, Bianco ridurrà il lato destro con 2 e 4.
+
+Dopo Bianco 4, le pietre di Bianco al centro sembrano piuttosto difficili da attaccare, e Nero ha circondato le pietre contrassegnate su una scala relativamente piccola.
+
+**Variante 67** (per Nero 89) – 18 in a
+
+[v2-67]
+
+Al posto di Nero 89, è possibile anche combattere con 1 e 3, ma il risultato fino a Bianco 12 è soddisfacente per Bianco.
+
+Può sembrare che Nero riesca a completare un grande territorio con 13, ma ha una debolezza in Bianco 14. Anche se Nero taglia in 15, Bianco 16 è un'eccellente replica, che sfrutta senza pietà la sottigliezza di Nero.
+
+Dopo che Bianco connette in 18 (a), A e B sono miai. Se Nero rinforza nei dintorni di 15, invece di giocare 13, Bianco spingerà verso il centro in C e il risultato sarà comunque migliore per Bianco.
+
+**Variante 68** (per Bianco 90)
+
+[v2-68]
+
+Al posto di Bianco 90 della partita, saltare in 1 sarebbe stato più leggero e flessibile.
+
+Se Nero prova ad attaccare Bianco con Nero 2 e 4, Bianco può gestire facilmente le sue pietre fino a 5. Ora Nero deve badare alla sua pietra in Nero A, perché è rimasto scoperto il punto di taglio in B.
+
+Questa variante è leggermente migliore per Bianco.
+
+**Variante 69** (per Bianco 98)
+
+[v2-69]
+
+Se Bianco cerca di ridurre il lato destro in modo più aggressivo, con 1 e 3, Nero taglierà in due il gruppo di Bianco con le mosse da Nero 4 a 8.
+
+Ora il gruppo centrale di Bianco è in serio pericolo, e per Bianco è troppo rischioso.
+
+## I giocatori forti amano il ko
+
+**Diagramma 23** (mosse 99–105)
+
+[d2-23]
+
+Dopo che Bianco giocò 100, un ko in Bianco 102 era inevitabile. Lee lo progettava da quando aveva giocato in Bianco A.
+
+Molti giocatori di go detestano combattere i ko e sembrano evitarli a tutti i costi, ma tutti i migliori giocatori sono maestri del ko. Se vi esercitate a combattere i ko e imparate ad amarli, vi conquisterete un'arma potente.
+
+In questo caso Lee pensava che il ko avrebbe risolto in fretta le cose a suo favore, quindi lo cercò attivamente. Sembra però che, analizzando l'imminente combattimento di ko, gli sia sfuggito un piccolo dettaglio.
+
+**Variante 70** (per Bianco 100)
+
+[v2-70]
+
+Bianco avrebbe dovuto giocare in 1, invece di 100 qui sopra.
+
+Se Nero continua ad attaccare il gruppo centrale di Bianco con Nero 2 e 4, Bianco può contrattaccare con 5 e 7.
+
+Dopo che Bianco taglia con 9, Nero è in guai seri.
+
+**Variante 71** (per Bianco 100)
+
+[v2-71]
+
+Un'altra possibilità è bloccare in Nero 6, ma porta a un ko enorme in Bianco 7.
+
+Bianco cattura per primo e Nero non ha abbastanza minacce di ko, quindi il ko è troppo pesante per Nero.
+
+**Variante 72** (per Bianco 100)
+
+[v2-72]
+
+Se Nero vuole giocare hane in 4, l'ordine corretto delle mosse è scambiare prima 2 con Bianco 3.
+
+Bianco deve salvare le sue pietre contrassegnate con 3, quindi Nero può tornare al centro e giocare 4.
+
+Fino a Bianco 11, Nero si prende cura in sente del suo gruppo sul lato sinistro, ma il risultato complessivo favorisce comunque Bianco, perché le sue pietre centrali diventano forti dopo aver catturato le pietre di taglio contrassegnate di Nero.
+
+**Variante 73** (per Bianco 100)
+
+[v2-73]
+
+Rinforzare in Nero 2 è la mossa migliore per Nero, e Bianco può gestire con calma il suo gruppo centrale fino a 5.
+
+Nero A sembra precario, quindi Nero dovrebbe spendere un'altra mossa per impedire a Bianco di tagliare poi in B. Per Bianco è un modo di giocare più flessibile di quello della partita.
+
+Se poi Nero difende in B, Bianco può spingere verso il centro in C.
+
+## Ogni minaccia di ko ti costa qualcosa
+
+**Diagramma 24** (mosse 106–118) – 111, 117 in a; 114 in 108
+
+[d2-24]
+
+Dopo aver scambiato una minaccia di ko in Bianco 106, Bianco tagliò in 110 per rendere più grosso il ko. Tutto andava ancora secondo il piano di Lee.
+
+Nero doveva rispondere alla minaccia di ko di Bianco in 112. Per la sua minaccia di ko successiva Bianco scelse 118 invece di A, perché quest'ultima gli avrebbe fatto perdere più punti sul lato destro. I professionisti tengono molto al territorio.
+
+Ogni minaccia di ko ha il suo prezzo, e vincere un ko serve a poco se vi costa molto più di quanto guadagnate.
+
+**Variante 74** (per Nero 113) – 15 in 2; 17 in a
+
+[v2-74]
+
+Se Nero ignora la minaccia di ko di Bianco in Bianco A, il cuneo in 2 è un tesuji di sacrificio, che guadagna terreno strizzando Nero con Bianco 4 e 6.
+
+Dopo che Bianco connette in 8, Nero può collegarsi da sotto con 9. Le mosse da Bianco 12 a 16 sono mosse forzanti giocate al momento giusto, prima di difendere in 18.
+
+Il risultato fino a Bianco 20 è buono per Bianco, che è ancora in vantaggio.
+
+**Variante 75** (per Nero 113) – 15 in 2; 17 in a
+
+[v2-75]
+
+È concepibile anche connettere in Bianco 18, ma allora Nero taglierà in sente con 19 e rinforzerà la sua posizione con 23.
+
+Il risultato è uno scambio su vasta scala dei gruppi contrassegnati. Nero cattura le pietre centrali e Bianco cattura la parte in alto a destra, ma il risultato è migliore per Nero.
+
+Questo significa che la connessione di Bianco in 18 è troppo avida.
+
+**Variante 76** (per Bianco 118)
+
+[v2-76]
+
+Se invece Bianco gioca atari in 1, può vincere il combattimento di ko, ma questa minaccia di ko perde punti.
+
+Bianco era restio a giocare così.
+
+Continuando...
+
+**Variante 77** (per Bianco 118) – 9 in a
+
+[v2-77]
+
+Dopo Bianco 9 (in a), Nero deve ripiegare in 10.
+
+Nero non può giocare una minaccia di ko altrove, perché tutto il suo gruppo in alto a sinistra è a rischio. Non ha altre minacce locali, e le sue altre minacce sono troppo piccole.
+
+Anche se Bianco vince il combattimento di ko con 11, fino a Nero 16 la partita torna in equilibrio. Il motivo è che la minaccia di ko di Bianco in Bianco A perde quattro o cinque punti.
+
+Per capire come mai in questa variante Bianco perde punti, considerate che Bianco potrebbe giocare Bianco A come doppio atari in Nero B. In quel caso Bianco potrebbe catturare Nero C, e il territorio di Nero sul lato destro sarebbe più piccolo che dopo Bianco A.
+
+## Conta con cura le tue minacce di ko
+
+**Diagramma 25** (mosse 119–122)
+
+[d2-25]
+
+Difendere in Bianco 122 era necessario, ed è questa la mossa che in precedenza era sfuggita a Lee.
+
+Quando giocò in Bianco A (90), pensava di poter semplificare la partita e consolidare il suo vantaggio vincendo il ko dopo le mosse da Bianco B a C.
+
+Purtroppo per Lee, aveva valutato male l'efficacia della minaccia di ko di Nero in 121.
+
+**Variante 78** (per Bianco 122)
+
+[v2-78]
+
+In origine Lee pensava che Nero avrebbe dovuto difendere in Bianco 1, anziché giocare in Nero A.
+
+Ora il piano di Lee era di catturare in Bianco 1, ma Nero 2 e 4 sono più potenti di quanto Lee si aspettasse all'inizio.
+
+Lo scambio fino a Nero 8 danneggia Bianco, perché in realtà al centro non fa molto territorio: rende soltanto forte il suo gruppo.
+
+Allo stesso tempo, perdere le pietre contrassegnate è una grossa perdita.
+
+**Variante 79** (per Bianco 122) – 11 in a; 13 in b
+
+[v2-79]
+
+Se Bianco gioca in 5, per tagliare fuori la pietra contrassegnata di Nero, il suo gruppo segnato con il quadrato sarà catturato fino a 14.
+
+Continuando...
+
+**Variante 80** (per Bianco 122)
+
+[v2-80]
+
+Fino a 23 Bianco può costruire un territorio enorme, che abbraccia il lato superiore e il centro del goban, ma la partita è comunque migliore per Nero.
+
+Lasciare che Nero catturi le pietre contrassegnate di Bianco è troppo grosso, e Nero si assicura un netto vantaggio.
+
+## Meglio poco che niente
+
+**Diagramma 26** (mosse 123–134)
+
+[d2-26]
+
+A Bianco non restavano minacce di ko adeguate, quindi giocò in 124. Non era abbastanza, ma era meglio di niente. A volte bisogna semplicemente prendere quello che si può, per restare in partita.
+
+Il risultato fino a Nero 129 fu un gran successo per Nero, e la partita si ribaltò di nuovo. Le pietre contrassegnate di Bianco erano tutte sprecate, ed erano servite soltanto a rendere più forte la posizione di Nero al centro.
+
+Lee giocò in Bianco 130 per sostenere il suo gruppo centrale, ma la mossa non fece alcun punto. Avrebbe dovuto giocare invece in A, che sarebbe stato leggermente meglio per Bianco.
+
+In questa fase Nero 133 era una grossa mossa di finale in sente, e la risposta di Bianco in 134 era forzata.
+
+**Variante 81** (per Bianco 124)
+
+[v2-81]
+
+Bianco 1 sembra poter essere una minaccia di ko, ma Nero la ignorerà e catturerà in 2.
+
+Dopo che Bianco taglia in 5, Nero 6 rende miai Bianco 7 e Nero 8.
+
+Con le mosse fino a Nero 12, Nero e Bianco si scambiano i gruppi contrassegnati, ma il risultato è buono per Nero.
+
+Le pietre di Bianco segnate con il quadrato valgono molto più delle cinque pietre di Nero in basso segnate con il triangolo.
