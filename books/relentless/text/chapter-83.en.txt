@@ -1,0 +1,311 @@
+# September (4): Principles Can Be Broken
+
+**Diagram 13** (Moves 79–93)
+
+[d8-13]
+
+Trading with Black 81 to 89 was remarkable. Most players wouldn’t consider this sequence because the basic principles of shape scream out for Black 87 to cut at White 88. Locally speaking, White 88 was outstanding for White.
+
+Nevertheless, Black captured White’s marked stones and the local result was even, which shows the strength of Gu’s intuition and judgment.
+
+Throughout this book, we’ve emphasized general principles of play and strategic concepts in order to provide you with a diverse range of practical models, which you can apply in your own games.
+
+Yet, we want to stress once again that they are principles, not laws. As Carl von Clausewitz remarks in *On War*, “. . . principles and rules are intended to provide a thinking man with a frame of reference.”
+
+However, he adds, “. . . talent and genius operate outside the rules, and theory conflicts with practice.”
+
+In other words, principles are only a guide and cannot be allowed to become dogma. There will always be situations that don’t fit the mold, where you must fall back on reading, intuition and experience.
+
+Players like Gu Li and Lee Sedol can wander outside the rules more easily than most, but every player has to do so from time to time. Never trust anyone who claims to have a complete ‘system’ for Go.
+
+Black caught up a little more with 89, but White maintained a slight lead with 90. Since White had played a large endgame move at 90, Black maintained the balance of territory and weakened White’s corner with Black 91.
+
+The attachment at White 92 was typical of Lee’s style of play, and Gu resisted with Black 93. As one battle drew to a close, another began.
+
+**Variation 68** (for Black 81)
+
+[v8-68]
+
+Descending immediately at Black 1 shows poor timing.
+
+White can counter-attack with 2, 4 and 6, and Black’s marked stones are in danger.
+
+**Variation 69** (for Black 81)
+
+[v8-69]
+
+Black doesn’t have time to move out with 5, because White’s tesuji combination at 6 and 8 is severe.
+
+Black 9 and White 10 are miai, so Black’s marked stones are captured.
+
+**Variation 70** (for Black 81)
+
+[v8-70]
+
+Black can still regain his balance by making shape at 3, but White will connect at 4 and the result is better for White than the actual game.
+
+In this variation, Black only captures two stones (marked) and his shape is thinner because White hasn’t exchanged A for B.
+
+Later on, White might exchange C to E and Black’s weakness at B will be troubling.
+
+**Variation 71** (for White 84)
+
+[v8-71]
+
+When Black clamps at Black A (83), cutting with White 1 is generally a bit greedy.
+
+The attachment at Black 2 works in concert with Black A, and descending at White 3 is White’s best response.
+
+This exchange is profitable for Black, because he can continue with moves like B, C or D later.
+
+**Variation 72** (for White 84)
+
+[v8-72]
+
+The hane underneath at White 3 is an overplay and Black’s attachment at 4 is a sharp counter.
+
+White is in trouble after Black 6, because A and B are miai. If White plays A to C, Black will push at D.
+
+**Variation 73** (for White 84)
+
+[v8-73]
+
+Crouching down with White 5 doesn’t improve White’s prospects.
+
+Black will continue up to 10, after which his group has become very thick.
+
+That’s because Black can still play A to C and squeeze White from the outside later. White’s corner territory will crumble away as Black does so.
+
+Instead of White 9, if White extends to C, Black can cut at B. This makes miai of A and White 9.
+
+**Variation 74** (for White 86)
+
+[v8-74]
+
+Before pushing at White 5 (86 in the game), White should have wedged at 1.
+
+If Black defends with 2 and 4, White can exchange 5 for Black 6 in sente and then take a big point like White 7.
+
+After Black 6, White’s marked stones are safe because A and B are miai. Moreover, since B is sente for White later, Black’s marked stones are effectively captured.
+
+If Black cuts from behind with 2 at 3, we can expect White at Black 2 and Black C. After that, White will be able to atari at A and connect under in sente.
+
+If Black 87 in the game had been the cut at 6, White would have wedged at 1 and the same position would have been reached.
+
+This is why Gu played Black 87 as the bamboo joint at White 1.
+
+**Variation 75** (for Black 91)
+
+[v8-75]
+
+If Black tries to separate White with Black 1, White will pinch at 2 and cut at 4.
+
+Black marked stones are captured, so Black 1 is unreasonable.
+
+**Variation 76** (for White 92)
+
+[v8-76]
+
+Playing White 92 at 1 is also conceivable. Let’s count together and see who is leading if White defends here.
+
+**Black:**
+
+Top: 28, left side: 20, and bottom: 8.
+
+Total : *56 points*.
+
+**White:**
+
+Top left: 22, bottom right: 13, bottom left: 11, top right: 7, and komi: 7.5.
+
+Total: *60.5 points*.
+
+White has more territory, but Black has sente and more potential in the center area. The game is almost even after White 1.
+
+Therefore, we can see that White 1 is a bit slack, and also that 92 and Black 93 in the game were par for the course.
+
+**Variation 77** (for Black 93)
+
+[v8-77]
+
+Now that you’ve counted, you can see that falling back to Black 1 is too passive.
+
+White 2 and 4 sail smoothly towards victory.
+
+This is why Black resisted with 93 in the game.
+
+## Mulberry Fields Turn to Blue Seas
+
+**Diagram 14** (Moves 94–106)
+
+[d8-14]
+
+*Centuries of human existence, prodigy and fate intertwined in conflicts, mulberry fields turned into open sea, enough’s been seen to melt the heart.*
+
+—Nguyen Du, *The Tale of Kieu*
+
+White’s counter-hane at 94 was very severe, and it became difficult for Black to manage the situation. Counter-attacking with Black 95 to 99 was wise—Black 99 was the vital point for White’s eyespace.
+
+White managed his weak group lightly with the hane at 100. He had already captured three Black stones in the bottom right, so he didn’t need to save all of his marked stones.
+
+The flow of play as the marked groups changed hands was breathtaking. Go players describe this kind of situation as *mulberry fields turning to blue seas*.
+
+This refers to an Asian legend where one immortal remarks to another, “I have thrice seen the East Sea change into mulberry fields. . . . I am afraid it will soon turn to mulberry fields again.” The story alludes to the evanescence of life and the inescapable passage of time. Seas turn to mulberry fields and mulberry fields to seas. Go stones live and die, and live again. Nothing is safe, or permanent.
+
+In Go, this expression is used to describe a large scale exchange, like the one that just occurred in the game. Usually it implies that both players can continue playing.
+
+This game (as well as game seven) contains many examples of light and flexible play, which are well worth studying. When you find yourself inside your opponent’s sphere of influence, the most important thing is to establish a workable position, rather than trying to save all your stones.
+
+Being open to all kinds of trades—even dramatic exchanges—is how professionals maintain their balance. If you open your mind to the possibilities, there are more paths than you could ever imagine.
+
+**Variation 78** (for White 94) – 6 at a
+
+[v8-78]
+
+Cutting at White 1 is normal, but uninspired.
+
+As you can see, White gains little up to Black 8.
+
+**Variation 79** (for Black 95) – 7 at 1; 10 at A
+
+[v8-79]
+
+If Black cuts at 1 after White A, White will atari at 2.
+
+Black can create a ko with 3 and 5, but White 8 is an excellent ko threat.
+
+Black must answer at 9, but he doesn’t have a sufficient threat of his own after White 10 (at White A).
+
+**Variation 80** (for Black 95)
+
+[v8-80]
+
+If Black just takes White’s stone with Black 3, White will be happy to capture the marked stones up to 6.
+
+White 4 in this sequence makes miai of A and Black 5, and after White 6, White will respond to A with B.
+
+Compared to the game, it’s hard for Black to attack White’s marked group in the bottom left.
+
+**Variation 81** (for Black 97)
+
+[v8-81]
+
+It’s difficult for Black to move the marked stones out right away.
+
+White presses smoothly with 2 and 4, and 6 makes miai of Black 7 and White 8.
+
+Instead of Black 3, if Black pushes and cuts starting with A, White can respond with B, Black C, White 6, Black D and White E; making miai of Black 3 and 7.
+
+**Variation 82** (for Black 99)
+
+[v8-82]
+
+If Black attacks White’s marked stones with Black 1, White will exchange 2 for Black 3, throw in at White 4 and block at 6.
+
+White’s group is practically alive already, because White can capture Black A and 5 after descending to B.
+
+This is why Black pushed at White 6 (Black 99 in the game).
+
+**Variation 83** (for Black 99)
+
+[v8-83]
+
+If Black tries to attack with 7, White can descend to 10 and Black can’t stop White from capturing some stones.
+
+If Black stubbornly persists up to 13, the nose tesuji at White 14 captures all the marked stones.
+
+Note the importance of exchanging White A for Black B earlier on in this sequence.
+
+**Variation 84** (for White 100)
+
+[v8-84]
+
+If White slavishly protects his eyespace with 1, Black will attack with 2 and 4.
+
+White doesn’t have enough space to make two eyes, so blocking at 1 is heavy in this case.
+
+**Variation 85** (for White 106)
+
+[v8-85]
+
+In the game, White used 106 to extend to Black 2.
+
+Extending at White 1 looks safer, but it’s slack and heavy.
+
+Black 2 and 6 close White off from support, and Black 4 steals White’s eye shape.
+
+White’s group is desperately adrift up to Black 8.
+
+## By Indirections Find Directions Out
+
+**Diagram 15** (Moves 107–117)
+
+[d8-15]
+
+The wedge at Black 107 was an incredible indirect tactic, aimed at White’s marked stones. Depending on how White answered, Black planned to choose between 111 and White 112. In this sense, it was an asking move.
+
+“By indirections find directions out.” —William Shakespeare, *Hamlet, Act 2, Scene 1*
+
+**Variation 86** (for Black 107)
+
+[v8-86]
+
+The atari and push of Black 1 and 3 are too pedestrian.
+
+White will gladly sacrifice two stones and connect up to 10.
+
+Black gains more points than he did in the game, but White’s position becomes connected and powerful.
+
+If instead of Black 3, Black connects at White 4, White can connect in style with A.
+
+**Variation 87** (for Black 107)
+
+[v8-87]
+
+On the other hand, if Black just cuts at 1, pressuring Black with White 4 is sente.
+
+White can settle his group with 8, because he can play A and B in sente.
+
+**Variation 88** (for White 108)
+
+[v8-88]
+
+Cutting from behind with White 1 seems like the natural way to punish Black A, but 2 is sente and conceals a secret aim.
+
+Black will exchange 4 to White 7, before cutting with Black 8 and 10, and White can’t capture the cutting stones!
+
+If not for Black 2, White could net at B or ladder at C.
+
+This is a disaster for White.
+
+**Variation 89** (for Black 117)
+
+[v8-89]
+
+White A (116) in the game was a resourceful move.
+
+If Black responds at 1, White exchanges 2 to Black 7 in sente, and continuing with the kosumi at White 8 is clever.
+
+Black can steal White’s eye shape with Black 9, but White can counter-attack with 10 and Black’s marked stones will be in grave danger.
+
+White will win the capturing race after 14, and will be delighted that Black agreed to this one-sided deal.
+
+**Variation 90** (for Black 117)
+
+[v8-90]
+
+Black should consider his weaknesses before attacking, and defend at 9.
+
+White, however, will be happy to live with 12.
+
+The game is hopeless for Black now, because White has too many points.
+
+**Variation 91** (for Black 117)
+
+[v8-91]
+
+Attaching at Black 5 earlier in the sequence is also conceivable, but White won’t defend at Black 7.
+
+Instead, White will connect at 6 and live in the corner.
+
+Locally speaking, the trade up to Black 9 is fair, but White takes sente and the game still favors him.

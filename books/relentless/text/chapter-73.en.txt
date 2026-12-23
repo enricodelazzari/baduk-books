@@ -1,0 +1,345 @@
+# August (4): Protecting Begets Protecting Further
+
+**Diagram 14** (Moves 97–106)
+
+[d7-14]
+
+Blocking at Black 97 was very big. It wasn’t just an endgame move, it also strengthened Black’s group at the top and maintained Black’s thickness.
+
+White 98 was an appropriate reduction, and Black couldn’t abide protecting his territory at A.
+
+As Thucydides warns in *The History of the Peloponnesian War*, “. . . concessions to adversaries only end in self-reproach, and the more strictly they are avoided the greater will be the chance of security.”
+
+In Go terms, if you fall back and protect your territory once, your opponent will be able to reduce it and play endgame moves on all sides in sente. This is because the more stones you commit to an area, the less you can afford to give it up. So protecting begets protecting further.
+
+Think of it as your territory becoming heavy. When you’ve only played a few stones in an area, you can afford to trade and play flexibly, but once you’ve played many stones it’s difficult to allow them to become worthless—so your whole body stiffens. In this respect, groups and territories are similar.
+
+Resisting with Black 99 was natural, and even though Black’s center territory could now be destroyed, his strategy was to exchange it for compensation elsewhere by attacking.
+
+White moved out slowly but surely with 100, and Black 101 to 103 prepared a leaning attack in combination with 105.
+
+Moving away from Black’s power at the bottom with White 106, while reducing Black’s center area, was a sensible strategy.
+
+**Variation 76** (for Black 97)
+
+[v7-76]
+
+If Black tries to develop the center up to 7, instead of defending at A (97), White can attach at 8 to destroy Black’s top left area and destabilize his group.
+
+The actual game was still slightly better for White—White had more territory, but Black had more power. In this kind of game you need to preserve your power and prevent cracks from forming on the surface.
+
+If White can attack Black with White 8, he’ll be able to take the initiative and the game will become too easy for him. It will be even more difficult for Black to catch up afterwards.
+
+**Variation 77** (for Black 99)
+
+[v7-77]
+
+Protecting Black’s territory with 1 allows White to bully Black with White 2 and 4. Black 1 commits Black to repeatedly protecting his territory with 3 and 5.
+
+After Black 5, White can cut with 6 and 8, and Black’s marked group feels forsaken up to White 12.
+
+Instead of Black 5, pulling back at 9 is often tougher, but Black will still be in trouble after White at Black 5, Black A, White 6, Black 7 and White 8. To satisfy curious readers...
+
+After the above, Black may fight with Black B, White 10 and C to I; but White strikes back with J to N, capturing the cutting stones in a loose ladder. Even though it looks precarious, you’ll find that there’s no way to capture White’s squared group, thanks to L.
+
+Neither sequence works for Black, so Black shouldn’t passively protect his territory with 1.
+
+**Variation 78** (for White 106)
+
+[v7-78]
+
+If White tries to escape with 1, Black will exchange 2 for White 3, before breaking through White’s shape up to Black 8.
+
+Black can play D in sente at any time, and he can even play A to E to capture the marked stones, if he’s prepared to fight a ko.
+
+If White blocks at D, Black can cut at F in sente and go back to attacking White in the center with G
+
+## Wait for the Opportune Moment
+
+**Diagram 15** (Moves 107–117) – 113 at a
+
+[d7-15]
+
+A direct response to White A (106) didn’t seem promising, so Black 107 shifted the field of battle to the top, waiting for a better opportunity. Sun Zi’s *Art of War* directs you to, “Take action only if it is to your advantage. Otherwise, do not. For an enraged man may regain his composure and a resentful person his happiness, but a state which has perished cannot be restored, nor can the dead be brought back to life.”
+
+White 110 to 114 was an evasive technique, which helped White to avoid the main thrust of the attack. When Black cut at 115, the empty triangle at White 116 protected all of White’s weaknesses simultaneously.
+
+**Variation 79** (for White 110)
+
+[v7-79]
+
+Responding at White 1 seems normal, but that’s what Black wants.
+
+White’s marked stones will be isolated up to Black 4.
+
+If White walks out with 5, Black can exchange 6 and 8 in sente, before coming back to cut with 10.
+
+White’s dragon in the bottom right will be harassed and he will lose his territory at the bottom up to Black 14.
+
+In this variation, Black takes the lead.
+
+**Variation 80** (for White 116)
+
+[v7-80]
+
+Instead of White 116 in the game (5 here), White can also consider saving his cutting stone with 1.
+
+If Black fights back with 2 to 8, White 9 is a deadly tesuji and Black’s marked stones are suddenly captured.
+
+Instead of Black 8, if Black extends to A, White will exchange B for Black at White 9, and then connect at C.
+
+After White connects at C, Black can’t cut at D because E to G creates a net. White is also aiming to net at H, so this variation is hopeless for Black.
+
+**Variation 81** (for White 116)
+
+[v7-81]
+
+Therefore, after White extends to 1, Black should atari immediately at 2.
+
+White can’t afford to connect at Black 4, because allowing Black to capture White A would make 1 worthless.
+
+The trade up to Black 12 is slightly better for Black, so the game would become even again if this happened.
+
+It’s hard for White to capture the marked stones and Black has useful aji around B and C, so Gu didn’t choose this variation.
+
+**Variation 82** (for White 116)
+
+[v7-82]
+
+Connecting at White 1 is slack.
+
+Black will become strong with 2 to 4 in sente, and can take a big point at 6.
+
+The game would be reversed if this happened.
+
+## Strive to Defend Efficiently
+
+**Diagram 16** (Moves 118–128)
+
+[d7-16]
+
+White’s extension at 118 was necessary, and pushing at Black 119 filled White’s liberties before jumping to Black 121.
+
+When you defend, you should strive to do so efficiently. For example, jumping at White 122 isolated Black’s marked stones while defending, and the game was still going smoothly for White.
+
+Reinforcing at Black 123 was interesting and efficient, and it made the bad exchange of White 126 for Black 127 necessary in order to keep sente. If White had ignored Black 123, Black would have saved his cutting stone with A.
+
+Attaching at White 128 was also efficient, aiming to make life at the top instead of just living small with B.
+
+**Variation 83** (for White 122)
+
+[v7-83]
+
+It’s a bit too late to save the cutting stone with White 1, because the attachments at Black 2 and 6 are strong counters.
+
+Black can easily manage his center group with the moves to 10, and A and B are miai.
+
+**Variation 84** (for Black 125) – 10 at 4
+
+[v7-84]
+
+After White jumps to White A, Black might think about capturing White’s group at the top with Black 1. This is a powerful move, but it’s too early to play this way.
+
+White’s attachments at 2 and 4 form a sharp tesuji combination, and Black will be in trouble up to White 10.
+
+It’s a ko, but Black doesn’t have enough sufficiently large ko threats and White takes the ko first with 10.
+
+Black can still capture White’s marked stones with B to D, but White will become incredibly powerful in the process and Black’s marked stones will die.
+
+If you count the number of stones exchanged, you can see that White clearly gets the better end of the deal when trading the marked groups.
+
+**Variation 85** (for Black 125)
+
+[v7-85]
+
+Extending at Black 3 is also conceivable, but White 2 to 8 flow naturally and Black’s marked group will die once again.
+
+There’s no way for Black to escape or make two eyes after White 8.
+
+**Variation 86** (for White 128)
+
+[v7-86]
+
+If White simply makes two eyes with 1, instead of attaching at A (128), Black will force with 2 before taking sente to play the knight’s move at B.
+
+White still lives in this variation, but it’s too passive and slow.
+
+Black would catch up again if this happened, so White should aim for more than just life.
+
+## Fuse Speed with Secrecy
+
+**Diagram 17** (Moves 129–131)
+
+[d7-17]
+
+The knight’s move at Black 129 was a good reduction. It looked innocent enough, but it concealed the possibility of a razor sharp attack.
+
+White’s hane at 130 also seemed natural, and may have been motivated by fighting spirit after Black ignored White A (128), but it was a critical mistake which caused the flow of play to change course abruptly.
+
+Black struck like lightning at 131, and the game was reversed with a single blow. White was caught off guard and everything became difficult for him from this point forward. Surprise attacks like Black 131 can be overwhelmingly powerful, but opportunities to execute such maneuvers appear rarely and are fleeting.
+
+Carl von Clausewitz suggests that, “The two factors that produce surprise are secrecy and speed,” and emphasizes the effectiveness of surprise tactics. This implies that the key ingredients are an opponent who is unaware of your plan and a swift reaction, to take advantage of their oversight.
+
+However, Clausewitz also goes to great pains, in *On War*, to explain that while “. . . surprise lies at the root of all operations without exception . . . it is equally true that by its very nature surprise can rarely be *outstandingly* successful.” Therefore, you cannot rely on the element of surprise as a fundamental part of your strategy. It is a ubiquitous force in all battles, but it cannot be tamed.
+
+In other words, a devastating surprise is not generally planned, but rather seized in a moment of luck. Your plans mustn’t depend on your opponent making a mistake. That is unreliable and dangerous.
+
+In this game, Lee knew that Black 131 was a powerful continuation when he played 129, but he played 129 because it was a good move, not because he expected to cut at 131. In fact, Lee expected Gu to defend at B, and he was then planning to go back to the top to play at White 130.
+
+Gu, of course, knew that Black could cut at 131. His mistake wasn’t in overlooking this possibility, but in underestimating its effectiveness.
+
+When this kind of fleeting opportunity occurs in your games, you must plan carefully and then move swiftly to seize the advantage. If you need to exchange some forcing moves to prepare, then do so, but don’t delay your attack any longer than necessary.
+
+If you delay your attack, your opponent might play moves which repair the weakness—sometimes inadvertently, without even realizing the nature of the problem.
+
+For example, if Black had protected his corner territory at C, White would have reinforced at B and Black’s one chance would have evaporated.
+
+White 130 became the losing move.
+
+**Variation 87** (for White 130)
+
+[v7-87]
+
+Defending at White 1 is essential, and Black also needs to go back and defend at 2 next.
+
+After that, White can take care of his weak group with 3 and 5. This variation is best for White, and he maintains a small lead up to 5.
+
+However, the exchange of Black A for White 1 is still profitable for Black, so Black catches up little by little.
+
+**Variation 88** (for Black 131) – 6 at a; 16 at 10
+
+[v7-88]
+
+If Black squeezes with 1 to White 6, before cutting at Black 7, it will be difficult for him to fight in the center afterwards.
+
+White will counter Black 7 and 9 with White 10 to 14.
+
+Up to White 26, Black’s marked cutting stones are captured.
+
+This is why Black cut immediately with 131 in the game (7 in this variation).
+
+## Divide and Conquer
+
+**Diagram 18** (Moves 132–146)
+
+[d7-18]
+
+When you attack a single group directly, it becomes relatively easy for your opponent to defend it, because they can focus all their energy on doing so. Defending is generally much easier than attacking.
+
+The real art of attacking is to play moves which make multiple simultaneous threats. These kinds of moves are highly efficient, because your opponent can only defend in one place at a time.
+
+We talked about indirect attacks earlier, but when a direct attack can be made against multiple groups simultaneously, it’s called a splitting attack. In such cases, it may be possible to capture a group.
+
+Black 135 to 143 attacked both marked groups. The game was practically over when Black struck at 145.
+
+**Variation 89** (for White 132)
+
+[v7-89]
+
+Extending at White 1 doesn’t work either.
+
+Black can still cut with 2 and 4, and it’s impossible for White to manage both of his marked groups.
+
+If White plays at A next, Black can continue his splitting attack with B to F and the result will be quite similar to the actual game.
+
+Black’s center group is safe because connecting with G or H is miai.
+
+If White plays at I next, pinching at H is fine for Black.
+
+In general, you should try to avoid having two weak groups on the board at the same time, because of the awesome power of splitting attacks.
+
+**Variation 90** (for White 134)
+
+[v7-90]
+
+White’s best hope for survival is 1, because it prevents Black from cutting from behind at White 5.
+
+Black 2 and White 3 are natural, and forcing at Black 4 before defending at 6 is usually good technique. This is the right move order for this position.
+
+White can complicate the game with 7 and 9, but Black 10 is a sturdy move which seeks to simplify it again.
+
+Wedging at Black 12 makes miai of A and 14, and White is in trouble on the right side up to Black 16.
+
+White tries to fight back with 17 to 21, but White’s marked stones are all captured up to Black 24, because B and C are miai for Black.
+
+If White ataris at D next, Black still captures everything with E to I.
+
+Instead of White 11, if White connects at 13, Black cuts at White 11 and is ahead by about 15 points on the board.
+
+**Variation 91** (for White 134)
+
+[v7-91]
+
+If White connects at 17, Black will push through with 18 and 20.
+
+Black 22 knocks the wind out of White; afterwards A and B are miai, and C and D are miai, so the marked stones are still captured.
+
+Instead of White 21, White can also consider playing at Black 22, but White will only have a false eye after Black at White 21, White E, Black F and White B.
+
+If White ataris at G at any time, Black will sacrifice with H to J and the marked stones will still be captured.
+
+**Variation 92** (for White 134)
+
+[v7-92]
+
+Blocking at White 21 is an interesting move, but Black will push at 22 and White can’t connect.
+
+If White makes an eye with 23 next, Black 24 is well timed and A and 26 are miai. White’s marked group is captured once again in this variation.
+
+If White plays 25 at Black 26, he can save the marked stones, but Black will atari at A and White’s stones at the bottom will be captured. When this happens, White’s territory will become Black’s territory, so this is a hopeless alternative for White.
+
+Instead of White 25, if White ataris at B, Black will still capture the marked stones with 26 and will be able to double atari at C at any time.
+
+**Variation 93** (for White 134)
+
+[v7-93]
+
+As we’ve seen in the variations above, playing atari at A isn’t promising, so White should consider 13 instead.
+
+However, Black 14 is quite big and Black’s shape at the top becomes solid after 16.
+
+The throw-in at White 17 is a clever tesuji, but Black 18 is a calm and determined response.
+
+If Black plays 18 at B, White will start a ko at Black 18 and his weak groups will become more resilient.
+
+Up to Black 20, Black has gained enough profit in the top right to win the game. Black is about 15 points ahead on the board.
+
+White can still save his center dragon with C, but it’s meaningless.
+
+Instead of White 17, if White captures at Black 18, Black should connect at White 17, once again making miai of D and E.
+
+**Variation 94** (for White 134) – 17 at a
+
+[v7-94]
+
+White can save his center stones by cutting at 9, but this leaves his marked group at Black’s mercy.
+
+Squeezing with Black 10 to 16 is tight, and 18 to White 21 leaves White with only one and a half eyes.
+
+Attaching at Black 22 is a striking tesuji which makes miai of A and B. There are other ways to capture in this case, but Black 22 is the cleanest technique.
+
+Even if White 23 is threatening (it isn’t in this case), Black can just block at 24 and A and B are still miai.
+
+Compare Black 22 to playing at B. Both moves capture White in this case, but Black will have to answer White 23 at C if he chooses the latter tactic.
+
+**Variation 95** (for White 134)
+
+[v7-95]
+
+If White ataris at 1 and moves out up to 5, Black 6 and 8 form a powerful combination.
+
+Black can squeeze White up to 17, and seal him in with Black 18.
+
+White can save the right side group with 19 and 21, but his marked stones will die after Black 22.
+
+A and B are miai in the center, and C is sente, so there’s no way for White to continue.
+
+**Variation 96** (for Black 135)
+
+[v7-96]
+
+Cutting from behind with Black 135 in the game was the best move (9 in this variation).
+
+Black shouldn’t save his cutting stone with 1, because White will extend to 6 after exchanging 2 to Black 5 in sente.
+
+Black can connect at 7 and capture the marked stones with 9, but eventually White will block at 10. White’s groups are already alive on both sides, because he was able to play 6 and 8 in sente.

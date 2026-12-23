@@ -1,0 +1,405 @@
+# July (2): Star Points Like to Pincer Firmly
+
+**Diagram 4** (Move 7)
+
+[d6-4]
+
+Gu chose the two space high pincer at Black 7. Black could also consider playing at A, B or C instead.
+
+There are always many paths, especially in the opening, so it helps to develop a feeling for what the stones would like to do when developing naturally.
+
+The most important factor to consider is the whole board and what it asks of you. That is a deep topic, but we touch on it many times throughout this book. The next most important factors are the strengths, weaknesses and properties of the stones in the local position.
+
+Star point stones are not as deeply rooted in the corner as 3-4 or 3-3 point stones. They float a little more lightly towards the center and this is what gives them their flexibility and influence.
+
+The tradeoff is that they don’t provide as firm a foundation for attacking with a pincer. Locally speaking, your opponent always has the option of trading with White D, as we saw in Chapter 2 (February).
+
+Because of these weaknesses, what the star point likes most of all is responding to the approach at White E with the corner enclosure at A. This gives the star point a stronger base and prepares to attack a little later (rather than immediately with a pincer). It’s another example of controlling the options.
+
+If you decide to pincer for broader strategic reasons, the star point prefers that you play a firm pincer—one or two spaces away from White E—instead of a loose three space pincer. This is because the star point itself is already a bit loose, and three space pincers typically allow the opponent more tactical leeway.
+
+The preference for a firmer pincer when playing the star point is yet another example of controlling the options. If you give White too much leeway, he will be able to take the initiative with clever tactics.
+
+This is by no means a hard and fast rule, and there will be many exceptions, but if you remember that star points like to enclose the corner or pincer firmly, it will serve you well.
+
+These concepts are sometimes hard to grasp, so let’s have a look at some practical examples.
+
+**Variation 12** (for Black 7)
+
+[v6-12]
+
+Enclosing the corner with Black 1 is the most common move in this opening, and the joseki up to 11 can be anticipated.
+
+However, it’s less desirable when White’s top left corner stone is placed at White A (rather than B).
+
+That’s because White can establish a Chinese style formation on the left side (with 12) in this opening.
+
+This position is more efficient for White than if he’d started with a two star opening (White A at B), because White will end up with better shape if Black approaches around C or D to expand his moyo.
+
+Gu Li pincered at E (Black 7) in the game because of this.
+
+If White A were at B, Black might play an asking move at C (instead of 3).
+
+**Variation 13** (for Black 7)
+
+[v6-13]
+
+The two space low pincer and the joseki that follows (from Black 1 to 17) were popular between 2008–2009.
+
+White 2, 4 and 6 are flexible tactics which aim to deform Black’s shape and resist his pincer at 1.
+
+Pushing at White 16 is the key move, making miai of Black 17 and White 20. If Black plays 17 at White 20, White can extend at Black 17 and the ladder at A and cut at B will be miai.
+
+Lee (Black) and Gu played the moves up to White 20 in the 13th LG Cup final, in 2009 (see Chapter 25).
+
+White C was placed at D, but the moves on the right side were the same.
+
+In that game, White played 18 and 20. At the time, Gu’s probe at White 18 was a new move in this opening.
+
+After White 20, E and F were miai, and professionals concluded that the opening up to 18 is better for White.
+
+**Variation 14** (for Black 7)
+
+[v6-14]
+
+If Black responds to White’s probe with Black 19, White will play at the top with 20, because the right side has become smaller for both players.
+
+Black will move out with 21 and 23, but White will be satisfied to move into the center up to 24.
+
+White can still come back and live inside the corner with A to E later. That’s why White plays 18 before deciding whether to tenuki.
+
+White shouldn’t rush to live in the corner with A, however, because the corner is small in the grand scheme of things and spending another move there is gote for either player.
+
+We would expect A to come much later in the game.
+
+**Variation 15** (for Black 7)
+
+[v6-15]
+
+Attempting to rescue the cutting stone with White 16 is an overplay.
+
+Black will attack with 19 and 21, after exchanging 17 for White 18 in sente.
+
+Black’s attachment at 23 is a useful tesuji and White’s four stones are paralyzed, because A and B are miai.
+
+This is why White offers to trade at 18 instead of playing 16, as in Variation 13.
+
+**Variation 16** (for Black 7)
+
+[v6-16]
+
+Extending at Black 7 is also possible.
+
+White is aiming to connect White A and 4 with 8, and cutting at Black 9 is the right continuation for Black.
+
+The result up to White 14 is even.
+
+**Variation 17** (for Black 7)
+
+[v6-17]
+
+The wedge at Black 9 doesn’t coordinate properly with Black’s low pincer at 1.
+
+As you can see, Black can’t seal White in and Black’s stones (1 and 13) have been split in two by White 14.
+
+If Black 1 is at A, the moves up to 13 are playable, because after White 14 Black can block at B and A becomes a powerful hane.
+
+**Variation 18** (for Black 7)
+
+[v6-18]
+
+The one space low pincer used to be the most common move for Black in this opening and is still playable.
+
+However, most professionals don’t like Black 1 in this opening anymore, because White can trade for the corner territory up to 10 and later reduce the right side at 14.
+
+For example, if Black enlarges his moyo with 11 and 13, it’s a good time for White to reduce at 14.
+
+Black pushes with 15 and 17 to prevent White from playing at those points and utilizing White A.
+
+After White 18, Black 19 is the vital point and White can skip away lightly with 20. White doesn’t need to save all his stones when reducing like this. He only needs to maintain a viable group in this area.
+
+**Variation 19** (for Black 7)
+
+[v6-19]
+
+White sometimes used to resist Black’s pincer by jumping to White 2 and pressing at 4.
+
+When White does this, his plan is to stop Black from developing the right side into a large moyo, but trading at A as in the previous variation is better for White and most players don’t like to play 2 and 4 anymore, except in special circumstances.
+
+Black is developing a large corner up to 7, and can take sente with 9, so he’s quite satisfied.
+
+**Variation 20** (for Black 7)
+
+[v6-20]
+
+When you play a firm pincer like Black 1, attaching at 3 and sealing in White A is generally the best response to a counter-pincer like 2.
+
+There’s a Go proverb which advises us to, “Attach to the stronger stone,” which would mean attaching to White 2 at B in this case—the idea being to accumulate power in order to attack White A, but that’s not best here.
+
+Fundamentally, connecting Black 1 and C around the outside with 3, and enclosing White A, is more important. Surround your opponent, and stay connected.
+
+**Variation 21** (for Black 7)
+
+[v6-21]
+
+The three space low pincer at Black 1 looks efficient in terms of developing Black’s marked corner enclosure.
+
+However, as we discussed earlier, three space pincers like Black 1 don’t apply enough pressure to White when combined with the star point.
+
+White can harass Black’s corner with strong-arm tactics and 3 isn’t good because Black can’t connect to 1, and White becomes stronger up to 10.
+
+Furthermore, Black can’t easily capture White 2 and there’s still a cutting point at B. White can also play like this when Black 1 is at A.
+
+In special circumstances Black 1 might still be best. For example, if the position at the top of the board is already settled, and is small. However, those situations are rare and generally this pincer is too loose.
+
+**Variation 22** (for Black 7)
+
+[v6-22]
+
+Because Black 1 is far away, it isn’t really possible for Black to connect Black A and 1 by attaching at B.
+
+Because of that, aiming to attack White C with the leaning attack at Black 3 is a better strategy than trying to connect with B (feint to the east, attack the west).
+
+Entering the corner at White 6 makes miai of Black 7 and White 8, so it’s the easiest continuation for White. Blocking at Black 7 works well in handicap games, but in even games it’s slack because White gains too much territory.
+
+Turning at Black 13 and flying to 15 are both important moves which occupy the pivot points for influence.
+
+However, it’s difficult for Black to use this wall effectively, and White can even play at 16 immediately.
+
+If Black plays 13 or 15 at D, White will immediately seize the pivot point at Black 13 or 15 respectively.
+
+**Variation 23** (for Black 7)
+
+[v6-23]
+
+Instead of blocking at White 8 (Black 7 in the previous variation), forming a tiger’s mouth with 7 is better style. This makes White 8 and Black 9 miai.
+
+Connecting with White 8 is natural and Black can settle his group with 9.
+
+White takes sente and Black 1 ends up in the wrong place. It would be better if Black 1 were at A (aiming at B next).
+
+This means the result up to Black 9 is slightly better for White. He also has a more severe option for White 8...
+
+**Variation 24** (for Black 7)
+
+[v6-24]
+
+The previous variation was good for White, but connecting at 8 is energetic and fighting oriented. White aims to connect at Black 9 or White 14 next.
+
+If Black blocks at 9, White will trade with 10 to 14.
+
+Black 15 is the pivot point for influence, but White has built a large corner territory in sente and can play at the bottom now.
+
+This result is marginally better for White.
+
+**Variation 25** (for Black 7)
+
+[v6-25]
+
+Resisting with Black 11 is active.
+
+Connecting with White 12 is a stylish response and Black 13 is an important continuation.
+
+If White makes shape with 14, Black 15 hits the vital point and 17 is an excellent tesuji for squeezing White.
+
+Black’s group in the center becomes powerful and can’t easily be attacked. This result is a little better for Black because White 14 wasn’t the best move.
+
+If White plays 12 at Black 13, Black will hane at A.
+
+**Variation 26** (for Black 7)
+
+[v6-26]
+
+After Black 13, White’s vital point is actually at 14, so White should play there without delay.
+
+The simple looking hane at Black 15 is a surprisingly good move, which aims to make White heavy. If White connects at A, Black will settle with B to G in sente.
+
+White doesn’t want to lose sente in the opening, so he should tenuki to play at the bottom now.
+
+Joseki books recommend Black 15 at B, but then White can sacrifice lightly with D, Black 15 and White C. Black 15 is more interesting, but White is still slightly better.
+
+**Variation 27** (for Black 7)
+
+[v6-27]
+
+When Black has a pincer at 1, he needs to search for a path that makes it work efficiently.
+
+Peeping at Black 11 is an interesting tesuji and Black can connect and settle with 13, even though it looks thin.
+
+If White tries to cut with A to C, Black D makes miai of E and F.
+
+After White 16, Black 1 is checking White’s group nicely and the result is even. Both groups are stable for now.
+
+If there were no pincer at Black 1, White would play 16 at G and the result would be better for White.
+
+**Variation 28** (for Black 7)
+
+[v6-28]
+
+The kosumi at Black 3 is usually regarded as slack, except when it’s used to take sente after White 4.
+
+However, taking sente after White 4 doesn’t make sense when Black has pincered at 1, because Black’s original plan was to attack White A.
+
+White’s corner is already alive up to 8, so White doesn’t need to play at B unless the potential at the top is very large.
+
+White can take sente after Black 9, and White 10 is a big point in this opening. This move reduces Black’s moyo on the right side while developing the bottom left.
+
+After White 10, if Black plays at C, White can hane and connect with D to F. If Black plays at D, White can develop with B. These points are miai for White.
+
+**Variation 29** (for Black 7)
+
+[v6-29]
+
+Black 7 makes a stronger attempt at pressing White down.
+
+White shouldn’t exchange A for B (and so on), because this gives Black the power he wants to develop.
+
+If the ladder after White C favors Black, White can hane and connect with 10 and 12 instead.
+
+Next, Black has to choose between D and E. Black D protects the cutting point at C (with a net), but leaves White with a big endgame move at F.
+
+Black E is territorially tighter, but leaves bad aji at C. Professionals don’t like this variation for Black, because 5 and the marked stone become useless.
+
+**Variation 30** (for Black 7)
+
+[v6-30]
+
+When the ladder favors White, he can also hane and fight with 10.
+
+Pressing with Black 13 and extending to White 14 is natural. Black plays at 15 to prevent White from pressing there.
+
+White’s hane at 16 looks innocent, but it’s a dangerous move which aims to ensnare Black in a capturing race.
+
+Making shape with Black 17 and capturing the cutting stones with 19 is correct, but White is nevertheless satisfied with 18 and 20.
+
+Black is short of territory and White’s corner is rather large. Capturing White’s two stones isn’t usually good enough in the early opening, but it’s a plausible strategy in a cosmic style or handicap game.
+
+**Variation 31** (for Black 7) – 24, 27 at 16; 25 at 20
+
+[v6-31]
+
+Black would like to block at 17, but it’s an overplay. White controls the options with 18 and Black is in serious trouble.
+
+Descending at White 20 initiates the tombstone squeeze, and throwing in at 24 (16) is an important touch.
+
+Up to White 32 Black is crushed and his corner stones are dead.
+
+**Variation 32** (for Black 7)
+
+[v6-32]
+
+The three space high pincer at Black 1 is also a little loose when combined with a star point corner. It can, however, be effective if reducing White’s right side potential is the most important factor.
+
+The variations are similar to those we’ve reviewed for the three space low pincer at A, and we saw this pincer in Chapter 3 (March), so we won’t go over it again.
+
+As you may appreciate from the last variations, Black doesn’t usually tenuki or play a loose pincer (e.g. 1) when White approaches the star point at White B, because counter-pincering at 2 is quite forceful.
+
+## Attach to the Weaker Stone?
+
+**Diagram 5** (Moves 8–11)
+
+[d6-5]
+
+Usually, “Attach to the stronger stone,” is the right principle for attacking, but in this case White’s stones were both weak, and local tactical considerations were more important (so Black 9 was reasonable). If White spends many moves to prevent Black from connecting, Black will gain more profit elsewhere.
+
+**Variation 33** (for White 8)
+
+[v6-33]
+
+Counter-pincering at White 1 is also possible, and if White concentrates on separating Black 2 and A, Black will gain the impetus to press at 10.
+
+The variation to White 11 is playable for both, but the continuation is quite complicated.
+
+If you think this variation looks too unstable for Black, you can play 6 as the wedge at White 7 and follow the moves in the next variation instead.
+
+**Variation 34** (for White 8)
+
+[v6-34]
+
+Wedging at Black 6 is an old fashioned joseki which allows Black to connect up to 12.
+
+The atari at Black 14 is thick and if White connects at Black 16, Black will jump to A. The exchange will be favorable for Black after White is forced to cut at 15.
+
+Black captures at 16 because he wants to force White to connect at Black 18 before playing White 17 and B, but White resists again by connecting at 17.
+
+Locally the result is a little better for White, but Black takes sente and the game is well balanced.
+
+**Variation 35** (for White 8)
+
+[v6-35]
+
+Exchanging White 3 for Black 4, before White 5, isn’t a good idea.
+
+The pattern up to Black 8 is an obsolete joseki and even though we saw these moves in Variation 25 of Chapter 3 (March), those were special circumstances.
+
+After Black 8, White 3 and Black 4 turn into a bad exchange for White, because Black A threatens to strike at B next. If Black 4 weren’t on the board, White could answer B with C, but since it is C and D are miai after B.
+
+White usually prefers to play 3 at 5 to see how Black answers.
+
+**Variation 36** (for White 8)
+
+[v6-36]
+
+Trading with White 1 is also possible, and is generally playable provided that Black’s right side doesn’t become too overwhelming after 8.
+
+The opening up to Black 12 is active and lively for Black, but White still has aji around A later.
+
+For example, if Black answers White A with B, White can jump lightly to C. This makes miai of D and E.
+
+**Variation 37** (for Black 9)
+
+[v6-37]
+
+If Black wants to follow the proverb, “Attach to the stronger stone,” then 1 would seem to be indicated.
+
+However, White will exchange 2 for Black 3 (to leave behind some aji), before entering the corner at White 4.
+
+Building a wall from Black 5 to 11 attacks White A single-mindedly, but the result is already better for White.
+
+White can harass at B later and, if Black defends around C, he can exchange D to G later still. Black’s territory ends up being smaller than he expected.
+
+**Variation 38** (for Black 9)
+
+[v6-38]
+
+Cutting at Black 5 is stronger than blocking at White 6.
+
+Even though White connects to White A with 6, Black can extend to 7 and the position becomes wide.
+
+This variation is even, but the game is more difficult for Black to manage. Because of that, most professionals prefer not to play this pattern as Black.
+
+**Variation 39** (for White 10)
+
+[v6-39]
+
+Instead of entering the corner at A (White 10 in the game), the hane at 1 is also conceivable.
+
+When White extends to 3, which is a vital point, Black has to connect with the bamboo joint at 4. This allows White to slide into the corner with 5.
+
+Nevertheless, Black’s position after turning at 6 is quite solid and powerful.
+
+This result is favorable for Black. It’s worth comparing it with Variation 35, where White B was at C.
+
+**Variation 40** (for White 10)
+
+[v6-40]
+
+When White plays the high counter-pincer at White A, Black should form the bamboo joint at White 7 (as above).
+
+If Black blocks at 4, White can cut with 5 and 7. Note that if White A were at B, Black could dodge White 5 with Black at White 7, White at Black 6 and Black at White A.
+
+Cutting at Black 8 is tit for tat, but White 9 is an understated move which makes miai of Black 12 and White 13.
+
+Instead of Black 12, if Black descends at 14, White at Black 12 is a tesuji which wraps up the corner with good aji (cutting at C instead is good enough for White too).
+
+**Variation 41** (for Black 11)
+
+[v6-41]
+
+After White plays at White A, Black can also suppress White B with Black 1.
+
+If Black plans to spend another move at C next, his shape will become over-concentrated and his development will be too slow at this stage in the opening.
+
+Black should only play 1 when he plans to take sente after White 2, otherwise he won’t get a fair result.
+
+It’s another game, but White will be able to exchange C to F later. Some players dislike that prospect.

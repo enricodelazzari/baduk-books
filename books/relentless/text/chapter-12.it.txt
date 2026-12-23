@@ -1,0 +1,323 @@
+# Gennaio (3): Creare qualcosa dal nulla
+
+**Diagramma 14** (mosse 30–40)
+
+[d1-14]
+
+Gu diede forma al suo gruppo con Bianco 30. In generale questo tipo di mossa è efficiente, perché protegge indirettamente il punto di taglio di Bianco in A (se A, allora da B a F) e intanto porta il gruppo di Bianco verso il centro e sviluppa forma d'occhio.
+
+In questo caso, però, fu un'altra mossa discutibile. Il taglio di Nero in 31 fu inaspettato, e fu l'inizio di una sequenza squisita. Spingere in Nero 37 fu un'altra mossa fantastica. Bianco giocò le migliori risposte possibili, ma il risultato favoriva già Nero.
+
+Il taglio in Nero 39 fu il tesuji finale di questa splendida combinazione. Con questa mossa Nero spremette fino all'ultima goccia di valore dal suo sacrificio nell'angolo.
+
+Nero non doveva preoccuparsi di sacrificare così cinque pietre, perché Bianco aveva già speso molte mosse in basso a sinistra e le pietre di Nero erano state giocate tutte dentro il territorio di Bianco.
+
+Dato che Bianco dovette aggiungere una pietra dentro il proprio territorio per ogni pietra che Nero vi giocava, Nero non perse punti quando le sue pietre furono catturate. Come vedremo, in cambio dei suoi sforzi Nero guadagnò una mossa in più all'esterno, creando di fatto qualcosa da quello che sembrava il nulla.
+
+**Variante 50** (per Bianco 30)
+
+[v1-50]
+
+Bianco avrebbe dovuto estendere nel punto vitale con 1, dato che Nero non aveva bloccato lì. Nero formerà un giunto di bambù con 2 e le pietre contrassegnate, e Bianco può saltare in 3, facendo forma con leggerezza.
+
+La forma di Bianco è un po' sottile, ma è meglio del risultato della partita. Più avanti Bianco può ancora collegarsi da sotto con A.
+
+**Variante 51** (per Bianco 34)
+
+[v1-51]
+
+Se Bianco blocca in 1, Nero può sacrificare le sue due pietre di taglio.
+
+Nero forzerà con 2 in sente e Bianco dovrebbe difendere in 3 per impedire Nero A.
+
+Più avanti Nero può forzare a suo piacimento con le mosse da 4 a 8, e 6 e 8 conservano ancora dell'aji. Per esempio Nero B sarà sente, e Nero potrebbe anche rinchiudere Bianco giocando in C.
+
+Qui mostriamo la sequenza completa per illustrare l'aji, ma in una partita vera Nero non dovrebbe giocare troppo presto lo scambio da 4 a 8. Dovrebbe piuttosto conservare queste mosse come minacce di ko.
+
+**Variante 52** (per Nero 37)
+
+[v1-52]
+
+Se Nero blocca in 1, invece di 37 della partita, Bianco connetterà semplicemente in 2. Ora nell'angolo non c'è più aji e la situazione torna a essere quella che si avrebbe se prima Nero avesse semplicemente giocato Nero A in 1.
+
+Se poi Nero spinge in 3, Bianco può giocare hane in 4 e nemmeno le mosse da B a D sono sente per Nero. Le pietre di Bianco hanno già un occhio e quelle di Nero no: Bianco vincerà quindi qualsiasi corsa alle libertà in questo angolo.
+
+**Variante 53** (per Bianco 38)
+
+[v1-53]
+
+Se Bianco estende in 1, Nero spingerà in 2 e Bianco dovrebbe collegarsi da sotto con 3.
+
+Così cattura le pietre contrassegnate di Nero su vasta scala, senza lasciare cattivo aji.
+
+Ma anche se la pietra di Nero in Nero A è andata sprecata, le pietre contrassegnate di Bianco al centro ora galleggiano in quello che sembra uno sconfinato oceano nero.
+
+Per Bianco è piuttosto sconfortante.
+
+**Variante 54** (per Bianco 38)
+
+[v1-54]
+
+Bianco potrebbe cercare di sistemarsi in basso a destra tenendo d'occhio il punto di taglio in A, ma Nero può sventare il piano di Bianco con Nero 16.
+
+Dopo Bianco 17, Nero rinchiude semplicemente Bianco e con Nero 18 sviluppa ancora più influenza sul centro.
+
+L'influenza di Nero al centro è molto potente e solida, e forma un moyo imponente che si estende fino a Nero B, quindi Bianco non dovrebbe giocare così.
+
+**Variante 55** (per Bianco 38)
+
+[v1-55]
+
+Nero 16 e 18 possono sembrare naturali, ma tradiscono che Nero non ha capito che cosa vuole davvero Bianco: tagliare in 23.
+
+Fino a Bianco 25 il piano di Bianco riesce, e le quattro pietre di Nero sono nei guai.
+
+**Variante 56** (per Bianco 38)
+
+[v1-56]
+
+Spingere attraverso e tagliare subito, con Bianco 11 e 13, non porta a un buon risultato per Bianco.
+
+Nero sarà felice di seguire la sequenza fino a 16, perché nel frattempo Bianco A viene danneggiato.
+
+Nero è a buon punto nel consolidare un grande territorio in basso a destra.
+
+**Variante 57** (per Bianco 38)
+
+[v1-57]
+
+Il clamp in Bianco 11 può sembrare un tesuji, ma nemmeno questo funziona.
+
+Il risultato fino a Nero 22 è cattivo per Bianco.
+
+**Variante 58** (per Bianco 38)
+
+[v1-58]
+
+Se Nero blocca in 2, Bianco può spingere e tagliare con 3 e 5. Nero ha molte mosse possibili, ma nessuna funziona.
+
+Nero 8 sembra un tesuji, ma Bianco può fare un throw-in in 15. Bianco vincerà la corsa alle libertà con il tesuji di 17, e le pietre di Nero saranno catturate.
+
+Se Nero risponde in A a Bianco 17, Bianco può fare tenuki e la pietra contrassegnata muore comunque, con quelle collegate a essa. Perciò Bianco 17 è una tecnica migliore di Bianco A, per quanto strano possa sembrare.
+
+**Variante 59** (per Bianco 38)
+
+[v1-59]
+
+Anche se prima gioca atari in Nero 10, Nero non riesce comunque a salvare nessuna delle sue pietre.
+
+**Variante 60** (per Bianco 40)
+
+[v1-60]
+
+Se Bianco resiste al taglio in Nero A (39 della partita) con Bianco 1, Nero cattura la pietra contrassegnata e Bianco 1 con le mosse da 2 a 6.
+
+In questa sequenza vale la pena di notare Nero 4: un tesuji spesso decisivo nelle corse alle libertà.
+
+## La forza promette territorio
+
+**Diagramma 15** (mosse 41–44)
+
+[d1-15]
+
+Può sembrare strano, ma Bianco 42 era la risposta migliore a Nero 41. Nero poteva ancora giocare atari in A in sente, e questo più avanti gli diede un vantaggio nel combattimento, ma catturare in B sarebbe stato ancora peggio.
+
+Quando le trattative in basso a sinistra volsero finalmente al termine, Nero uscì verso il centro con 43 e Bianco lo inseguì con 44.
+
+Scambiare in sente Bianco C con D, prima di giocare 44, renderebbe più forte la posizione di Bianco al centro, ma al prezzo di indebolire Bianco E.
+
+A questo punto Bianco aveva ancora più territorio sul goban, ma Nero aveva accumulato più forza. Anche se il gruppo contrassegnato di Nero non era ancora sistemato, le pietre contrassegnate di Bianco erano troppo sottili per sostenere un attacco forte. In altre parole, la partita era ben equilibrata.
+
+Dato che le sue posizioni erano leggermente più forti, Nero poteva aspettarsi di prendere profitto nell'angolo in basso a destra oppure, se Bianco avesse messo in moto Bianco E, più avanti sul lato destro. Per ora si limitava a seminare, ma in futuro contava di raccogliere territorio. Se usata con saggezza, la forza porta naturalmente al territorio.
+
+**Variante 61** (per Bianco 42)
+
+[v1-61]
+
+Se Bianco cattura la pietra di Nero con Bianco 1, più avanti Nero può scegliere se giocare in sente A o 6, il che rende la sua posizione ancora più flessibile che nella partita.
+
+Dopo Nero 6, cominciare un ko con B e collegarsi da sotto con C sono miai per Nero. Come dimostra questa sequenza, le pietre contrassegnate di Nero lavorano ancora sodo.
+
+## Sapere quando combattere... e quando no
+
+**Diagramma 16** (mosse 45–49)
+
+[d1-16]
+
+Nero 45 mostrò l'eccellente senso del gioco al centro di Lee Sedol. Poiché Nero 45 indeboliva il gruppo di Bianco, aiutava indirettamente il drago contrassegnato di Nero in basso a sinistra. “La mano che colpisce è anche quella che para.”
+
+Allo stesso tempo Nero 45 minacciava di inghiottire Bianco A su vasta scala, il che ne faceva un'astuta mossa a doppio scopo.
+
+Bianco scambiò 46 con Nero 47, prima di decidere che cosa fare delle sue pietre contrassegnate. Fare ora questo scambio garantisce che Nero risponda in 47, e lascia a Bianco dell'aji in B per più avanti.
+
+Bianco 48 fu il contrattacco di Gu Li. Con questa mossa Gu difese indirettamente la debolezza attorno a C. Lee ripiegò in Nero 49 perché non pensava che il combattimento che comincia con l'hane in D avrebbe favorito Nero.
+
+Quando la lettura vi mostra che un combattimento porterà a un cattivo risultato, o che diventerà difficile per voi, dovreste cercare un'altra strada.
+
+Come dice Sun Zi ne *L'arte della guerra*: “Vincerà chi sa quando combattere e quando non combattere.”
+
+Più tardi Lee si chiese se Nero 45 non sarebbe stato migliore in E, ma entrambe le mosse hanno pro e contro.
+
+*Nota: una spiegazione su Sun Zi, Sun Tzu, Sun Wu e Sun Bin si trova nelle Note, alla fine del capitolo con la presentazione e la prefazione.*
+
+**Variante 62** (per Nero 47)
+
+[v1-62]
+
+Tra le altre cose, Nero A minaccia di tagliare Bianco con le mosse da Nero 1 a 5.
+
+Se Bianco salva la sua pietra di taglio con 6, Nero può estendere in 7 e il combattimento che ne risulta sembra promettente per Nero.
+
+Prima, però, Nero dovrebbe difendere l'angolo in basso a destra in B (come fece nella partita). Questa variante serve solo a mostrare che cosa aveva in mente Nero.
+
+**Variante 63** (per Nero 49)
+
+[v1-63]
+
+Consideriamo come Nero dovrebbe rispondere a Bianco A (48 della partita).
+
+Se Nero gioca hane in 1, Bianco taglierà con 2, e Nero potrebbe considerare l'atari in 3.
+
+Il combattimento fino a Bianco 12 è molto complicato, e non promette bene per Nero.
+
+**Variante 64** (per Nero 49)
+
+[v1-64]
+
+Nero può quindi pensare di estendere invece con 3, ma fino a Nero 7 la forma di Bianco diventa più forte.
+
+Bianco 8 è una mossa forzante tempestiva, e il rigonfiamento in 10 è sorprendentemente potente! Rende miai A e B.
+
+Nero potrebbe considerare di giocare invece 7 in C, ma Bianco 10 è ancora una mossa forte, che mira a continuare più avanti con B o D.
+
+Il problema di C è che allenta troppo la pressione. Dopo 10 Bianco è praticamente vivo.
+
+Dopo aver scambiato C con Bianco 10, Nero può impedire B con E, ma dopo Bianco F subirà un attacco a senso unico.
+
+Continuando dopo le mosse da Nero 7 a Bianco 10...
+
+**Variante 65** (per Nero 49)
+
+[v1-65]
+
+Catturare in Nero 11 è naturale, perché impedisce il doppio atari di Bianco in A e intanto gli nega un occhio, ma il taglio di Bianco in 12 è severo.
+
+Se Nero cerca di tagliare con 17, i gruppi contrassegnati si intrecciano fino a Bianco 24.
+
+*Questa* è una corsa alle libertà che Bianco vincerà.
+
+**Variante 66** (per Nero 49)
+
+[v1-66]
+
+Catturare il ko in Nero 17 non migliora la situazione per Nero.
+
+Bianco sarà soddisfatto di ripiegare in 18, collegando le sue pietre.
+
+Le pietre contrassegnate di Nero sono in grave pericolo.
+
+**Variante 67** (per Nero 49)
+
+[v1-67]
+
+Giocare atari dall'altra parte, con Nero 13, non è possibile. Bianco taglia semplicemente in 14, rendendo miai A e B.
+
+Nero non può salvare le sue pietre contrassegnate.
+
+**Variante 68** (per Nero 49)
+
+[v1-68]
+
+Nemmeno l'atari in Nero 3 funziona, perché dopo Bianco 8 Nero non può salvare le sue tre pietre di taglio.
+
+**Variante 69** (per Nero 49)
+
+[v1-69]
+
+Se Nero gioca atari in 3, Bianco risponde con le mosse da 4 a 6.
+
+Anche se Nero crea una potente forma a fiore quando cattura in 5, la pietra in A è isolata e le pietre di Bianco, prima deboli, sono tutte collegate.
+
+Ancora una volta Nero ha lasciato che la pressione si allentasse. Questo risultato è insoddisfacente per Nero.
+
+## Correre è più divertente con un amico
+
+**Diagramma 17** (mosse 50–53)
+
+[d1-17]
+
+Nero fu soddisfatto di ripiegare solidamente e indebolire le pietre contrassegnate di Bianco con Nero 51.
+
+Con Bianco 52, Bianco sferrò finalmente il tanto atteso attacco d'appoggio contro il gruppo di Nero in basso a sinistra, ma Nero non rispose direttamente.
+
+Nero prese invece il punto vitale con 53. Lee non dimenticò di cercare un contropugno, anche se l'altro suo gruppo era già sotto attacco. Giocare così era molto più interessante ed efficiente che fuggire docilmente con A, B o C.
+
+Nero 53 illustra il proverbio del go: “Se devi correre, porta con te un amico.” Significa che se il vostro gruppo è sotto attacco e deve correre verso il centro, dovreste cercare di contrattaccare e creare un altro gruppo debole che corra insieme a voi.
+
+Se entrambi i gruppi sono deboli, tanto che il combattimento è quasi alla pari, allora nessuno dei due è davvero debole.
+
+**Variante 70** (per Nero 53)
+
+[v1-70]
+
+Ripiegare in Nero 1 evita di aiutare Bianco ad attaccare, ed è spesso una buona idea, ma in questo caso la mossa a contatto in 2 è potente.
+
+Se Nero gioca hane in 3, Bianco si incuneerà con 4. A e B sono miai, quindi Nero non può connettere.
+
+Il gruppo contrassegnato di Nero è isolato.
+
+**Variante 71** (per Nero 53)
+
+[v1-71]
+
+Se Nero estende in 3, bloccare in Bianco 4 è sufficiente. A e B sono miai e la forma di Nero è spezzata.
+
+In generale, lasciare che l'avversario trapassi così una mossa del cavallo (o un salto di uno) fa parecchi danni.
+
+**Variante 72** (per Nero 53)
+
+[v1-72]
+
+Bianco potrebbe anche pensare di bloccare in 4, che sembra più severo. Nero può catturare le pietre di taglio di Bianco con Nero 9, ma è proprio ciò che Bianco spera.
+
+Se Bianco cerca di salvare le sue tre pietre con A, Nero sacrifica una pietra e le cattura comunque con le mosse da B a F (questo si chiama nido della gru).
+
+Ma Bianco 10 e 12 sono una combinazione potente, e Bianco sarà felice di tagliare con Bianco 14 la coda del drago di Nero (contrassegnata).
+
+Catturare le tre pietre di Bianco con Nero 9 era troppo avido, e Nero può fare di meglio.
+
+**Variante 73** (per Nero 53)
+
+[v1-73]
+
+Il semplice rigonfiamento di Nero 9 è più potente di quanto sembri. Per Nero rende miai i punti di Bianco 10 e Nero 11.
+
+Nero può fuggire fino a 13 e ora le pietre contrassegnate di Bianco sembrano deboli, quindi 4 si rivela una mossa eccessiva.
+
+Giocare Bianco 4 in Nero 5, come nella Variante 71, è meglio.
+
+**Variante 74** (per Nero 53)
+
+[v1-74]
+
+Resistere con l'hane interno di Nero 1 a volte può essere potente, ma in questo caso non funziona. Bianco può accerchiare il drago contrassegnato di Nero fino a Bianco 8, e Nero è nei guai.
+
+Vale la pena di fare attenzione alla forma composta da Bianco A, 4, 6 e 8. Bianco 6 e 8 sono le mosse chiave.
+
+Sembra sottile (e lo è), ma l'haengma di Bianco 8 a volte può essere un modo potente di accerchiare un gruppo. B e C sono miai per Bianco e, anche se Nero può tagliare, Bianco è in grado di gestire il combattimento.
+
+**Variante 75** (per Nero 53)
+
+[v1-75]
+
+Se Nero gioca hane in 1, le mosse fino a Bianco 4 sono naturali per entrambi, ma l'hane non è una buona mossa.
+
+In questa variante Nero 3 è almeno una tecnica migliore che spingere in A, perché Bianco 4 è prevedibile in entrambi i casi e ha meno effetto su Nero 3 che su A.
+
+Il problema è che Bianco esce in modo fluido e solido, mentre la forma di Nero resta fragile, con una debolezza in B.
+
+Inoltre il centro è più importante del lato sinistro, e scambiare Nero 1 con Bianco 2 elimina dalla posizione tutte le altre opzioni.
+
+*Nota di questa edizione: il libro dice “lato destro”, ma lo scambio di Nero 1 con Bianco 2 è sul lato sinistro.*
+
+Quando le prospettive tattiche di una posizione sembrano scarse, come in questa variante e in quelle precedenti, dovreste pensare di giocare altrove. Per questo nella partita Nero 53 fece tenuki.

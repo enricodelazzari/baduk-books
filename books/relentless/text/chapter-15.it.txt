@@ -1,0 +1,273 @@
+# Gennaio (6): Il coniglio astuto ha tre tane
+
+**Diagramma 28** (mosse 140–156)
+
+[d1-28]
+
+Bianco 140 mirava a coprire la debolezza in A e insieme a mettere sotto pressione Nero in alto, ma era troppo sottile.
+
+Nero 141 e 143 formavano una combinazione potente. Bianco non aveva altra scelta che connettere in 142.
+
+Bianco 144 fu però un tesuji meraviglioso, e il drago centrale di Bianco fuggì lungo una galleria nascosta. Questa mossa incarnava il proverbio cinese “Il coniglio astuto ha tre tane.” In altre parole, di solito si mantiene l'equilibrio preparando due opzioni di valore simile (cioè rendendo miai due piani), ma idealmente si dovrebbe preparare anche una via di fuga per salvarsi se qualcosa va storto.
+
+Se invece Bianco gioca 144 in 146, Nero estenderà in Bianco 144 e il gruppo di Bianco diventerà meno flessibile.
+
+La connessione in sente di Nero 151 era l'asso nella manica di Nero. La difesa di Bianco 152 proteggeva il punto di taglio in B e danneggiava l'angolo di Nero, ma in compenso Nero riuscì a vivere con 155. Intanto il drago centrale di Bianco era ancora in pericolo. Bianco non può giocare la rete in C, perché Nero D rende miai E ed F.
+
+L'hane di Bianco 156 sembra giocato per guadagnare altro tempo di riflessione. Gu Li doveva essere entrato in byo-yomi più o meno a questo punto, ma la partita era comunque praticamente finita.
+
+**Variante 127** (per Bianco 140)
+
+[v1-127]
+
+Estendere in Bianco 3 sembra ancora la cosa migliore, ma ora Bianco deve prima scambiare 1 con Nero 2.
+
+Come abbiamo visto, Nero può fare due occhi con la sequenza fino a 14, e Bianco vive con 15. Vivendo in questo modo, Bianco cerca di conservare meglio che può l'aji di Bianco A.
+
+Nero è ancora in vantaggio, ma per Bianco questa variante è migliore della partita.
+
+**Variante 128** (per Bianco 140)
+
+[v1-128]
+
+Se invece Bianco estende in 5, Nero può comunque vivere fino a 14. Bianco 5 e Nero 12 sono miai per Nero.
+
+Continuando...
+
+**Variante 129** (per Bianco 140)
+
+[v1-129]
+
+Bianco 15 e 17 formano una buona combinazione che aiuta Bianco a sistemare il suo gruppo, e Bianco vive fino a 23.
+
+Anche questo risultato è migliore della partita per Bianco, e Bianco sta ancora recuperando.
+
+Bianco però si pentirà di aver aiutato Nero a rinforzare l'angolo in alto a sinistra e di aver così spento Bianco A.
+
+**Variante 130** (per Bianco 140)
+
+[v1-130]
+
+Se Bianco gioca hane da sotto in 5, Nero scambierà comunque 6 e 8.
+
+Poi A e B sono miai per Nero, quindi Bianco 5 non è una buona idea per Bianco.
+
+**Variante 131** (per Bianco 140) – 6 in a
+
+[v1-131]
+
+Idealmente, Bianco preferirebbe rinunciare a ogni altro scambio e giocare subito in 1.
+
+Purtroppo, l'atari di Nero in 2 è severo. Dopo che Nero connette in 6 (a), 7 e Nero 8 sono miai.
+
+Poi, il taglio in Nero 8 rende miai A e B, il che significa che le pietre contrassegnate di Bianco saranno catturate.
+
+**Variante 132** (per Nero 141)
+
+[v1-132]
+
+Bianco giocò in Bianco A per poter rispondere a Nero 1 con Bianco 2 e 4. Se Nero sceglie questa variante, può catturare le pietre contrassegnate fino a 7.
+
+Tuttavia, poiché il gruppo di Bianco in alto è diventato più forte, Bianco può recuperare l'angolo in alto a sinistra con 8 e 10.
+
+Da qui in poi ci sono molte varianti possibili, ma Bianco può mirare a C o a D e riuscirà a creare qualcosa nell'angolo.
+
+È ciò che Bianco vuole.
+
+**Variante 133** (per Bianco 142)
+
+[v1-133]
+
+Se Bianco risponde al peep in Nero A (141) con Bianco 1, Nero giocherà la sonda di 2.
+
+Rispondere con Bianco 3 e 5 permette a Nero di aumentare le sue libertà, tanto da poter spingere e tagliare con 6 e 8.
+
+Le mosse fino a Nero 24 portano a una corsa alle libertà fra i gruppi contrassegnati, che Nero vincerà.
+
+Al posto di Nero 6, Nero può anche giocare le mosse da Bianco B a D (come abbiamo visto nella Variante 131), se non è sicuro dell'esito della corsa alle libertà.
+
+**Variante 134** (per Bianco 142)
+
+[v1-134]
+
+Se invece Bianco connette in 3, Nero può giocare le mosse da 4 a 10.
+
+La difesa di Bianco 11 è necessaria, per impedire a Nero di giocare lui stesso in Bianco 11. Questo significa che Nero ha il tempo di rinforzare in 12.
+
+Bianco 13 a prima vista sembra una risposta forte, ma Nero può tagliare in 14.
+
+Le pietre di taglio di Bianco saranno catturate con la sequenza fino a Nero 22. Se Bianco gioca atari in A, connettere in B rende miai C e D.
+
+## Chi è avido di vittoria la perde
+
+**Diagramma 29** (mosse 157–174)
+
+[d1-29]
+
+Bianco 162 fu un tesuji astuto, un tentativo di fare un occhio in sente, ma Nero 163 fu la risposta corretta.
+
+Nero riuscì a completare la sua posizione in alto a sinistra con 167. Entrambi i giocatori volevano giocare da queste parti fin da quando Bianco aveva giocato a contatto in Bianco A, ma non c'era mai stato il tempo. Finalmente Nero trovò un'occasione naturale per giocare 167 in sente, mentre attaccava. Invece di provare a catturare il gruppo di Bianco, Nero consolidò un chiaro vantaggio territoriale e concesse a Bianco un piccolo margine di manovra.
+
+La sequenza da Bianco 168 a 174 era l'unico modo di salvare il gruppo di Bianco. L'enorme drago di Bianco era finalmente al sicuro (B e C sono miai), ma non c'è bisogno di catturare niente se si è già chiaramente in vantaggio.
+
+**Variante 135** (per Nero 163)
+
+[v1-135]
+
+Se Nero risponde a Bianco A con Nero 1, Bianco può vivere con le mosse da 2 a 10.
+
+Più avanti Bianco potrà giocare in B in sente, perché minaccia di continuare con C.
+
+Se confrontate questa variante con la partita, vedrete che è migliore per Bianco.
+
+**Variante 136** (per Nero 165)
+
+[v1-136]
+
+Se Nero rinforza in 1 senza prima scambiare 5 con A (165 e Bianco 166 nella partita), Bianco può formare una rete in 2.
+
+Nero non può tagliare in A, perché Bianco giocherà atari in B, quindi il gruppo contrassegnato di Nero si ritrova all'improvviso in guai seri e la partita è ribaltata.
+
+Poi...
+
+**Variante 137** (per Nero 165) – 11 in a
+
+[v1-137]
+
+Se Nero continua tagliando in 7, Bianco giocherà le mosse da 8 a 12.
+
+Nero può tagliare in 13 e combattere, ma le mosse da Bianco 14 a 18 sono una continuazione eccellente, e il gruppo contrassegnato di Nero sarà catturato dopo che Bianco vive con 18.
+
+Se Nero gioca A invece di 15, seguono Bianco in Nero 15, Nero B e Bianco C. Le pietre contrassegnate di Nero muoiono comunque.
+
+**Variante 138** (per Bianco 174)
+
+[v1-138]
+
+Se Bianco gioca atari in 1 (invece di difendere in Nero 2), 2 è severo e il drago contrassegnato di Bianco muore con la sequenza fino a Nero 6.
+
+Al posto di Bianco 3, se Bianco gioca in Nero 6, Nero gioca in Bianco 5 e Bianco muore comunque.
+
+## Batti il ferro finché è caldo
+
+**Diagramma 30** (mosse 175–200)
+
+[d1-30]
+
+*Non perdete tempo, gli indugi hanno esiti pericolosi; entrate, gridate subito “Il Delfino!”, e poi fate strage della guardia.*
+
+—William Shakespeare, *Enrico VI, parte 1, atto 3, scena 2*
+
+*Nota di questa edizione: il libro originale non dice di quale delle tre parti dell'Enrico VI si tratta.*
+
+Nero 175 avviò una sequenza di finale in sente, e Bianco scelse di catturare Nero D invece di bloccare in Bianco 188.
+
+Senza perdere tempo, i cospiratori di Nero si intrufolarono nella città di Bianco in basso, travestiti da contadini. Poi, con Nero 183, sferrarono il colpo di grazia dall'interno. Bianco non poteva catturare le due pietre perché A e B erano miai, quindi rinforzare in 184 diventò necessario.
+
+Nero 187 fu un'altra mossa di finale in sente. Dopo che Bianco ebbe difeso fino a 190, la mossa più grossa di Nero era in A, ma c'era un po' di aji per Bianco nel taglio in C, quindi Lee rinforzò invece con Nero 191.
+
+Bianco era vivo in alto a destra perché aveva occhi in Nero D e in E. Se Nero prova a catturare Bianco con F, le mosse da Bianco G a I rendono miai J e K.
+
+*Nota di questa edizione: nel libro originale il punto J di questo diagramma è stampato come una seconda G, e il testo dice “miai G e K”.*
+
+Dopo Bianco 192, Nero doveva collegarsi da sotto con 195. Scambiò Nero 193 con Bianco 194 in sente perché aveva in programma di giocare presto atari in B e spremere le ultime gocce dalle pietre contrassegnate. Quando sacrificate delle pietre, dovete cercare di ricavarne il massimo valore possibile, prima che vengano tolte dal goban.
+
+Nero stava vincendo di circa 15 punti sul goban (senza contare il komi), quindi a questo punto giocare sul sicuro era la politica migliore.
+
+**Variante 139** (per Bianco 184)
+
+[v1-139]
+
+Se Bianco fa tenuki (per esempio in 1), invece di difendere in 3, Nero attaccherà con 2, 4 e 6.
+
+Fare occhi in basso a destra è più difficile di quanto sembri, quindi il gruppo contrassegnato di Bianco morirà dopo Nero 8.
+
+**Variante 140** (per Bianco 184)
+
+[v1-140]
+
+Resistere con Bianco 7 non cambia niente, perché Nero può comunque collegarsi da sotto in 8.
+
+Ricordate che Nero può giocare in A in sente!
+
+Bianco è ancora nei guai.
+
+## Non puoi catturare? Pensa al finale
+
+**Diagramma 31** (mosse 201–250) – 234 in 225
+
+[d1-31]
+
+Scambiare Nero 209 con Bianco 210 era insolito a questo punto, ma è lo stile di gioco di Lee Sedol. Perfino nel finale, pensa ai punti vitali.
+
+Bianco 222 fu un elegante tesuji di finale. Bianco doveva aver analizzato in precedenza la posizione in basso a destra e concluso che Nero non poteva essere catturato.
+
+Quando succede, dovreste spostare mentalmente l'attenzione dalla vita e morte alle possibilità di finale.
+
+In questo caso, Bianco poteva ancora tormentare l'angolo di Nero e ridurre in sente il territorio di Nero fino a 237. Se vi ostinate sempre a cercare di catturare pietre, spesso perderete punti, ma se considerate anche il finale scoprirete altre opzioni.
+
+Tormentare un gruppo fino al punto in cui riesce a malapena a fare gli occhi dà quasi altrettanta soddisfazione che catturarlo.
+
+Prima di difendere in Nero 237, Nero scambiò 235 con Bianco 236 in sente. Bianco doveva rispondere perché Nero 235 minacciava di tagliare, e di catturare parte del gruppo centrale di Bianco.
+
+Bianco avrebbe dovuto usare 250 per rinforzare in A in basso a sinistra. Se l'avesse fatto, Nero avrebbe poi giocato in B.
+
+Gu però non difese, perché era in svantaggio e cercava un punto in cui abbandonare.
+
+**Variante 141** (per Nero 209)
+
+[v1-141]
+
+L'hane in sente di Nero 1 sarebbe la normale mossa di finale, ma in questo caso il risultato netto è più o meno lo stesso.
+
+**Variante 142** (per Bianco 250)
+
+[v1-142]
+
+Dopo Nero 1 (251), la partita è finita.
+
+Se Bianco gioca hane in 2, Nero giocherà hane in 3.
+
+Possiamo aspettarci un ko dopo che Bianco fa un throw-in in A.
+
+**Variante 143** (per Bianco 250)
+
+[v1-143]
+
+Se Bianco difende in 2, Nero creerà un seki con 3 e 5.
+
+Nessuno dei due giocatori può giocare atari in A senza mettere in atari le proprie pietre.
+
+**Variante 144** (per Bianco 250)
+
+[v1-144]
+
+Invece di giocare in A, come nella variante precedente, Bianco ha anche un tesuji in 4, che porta a un ko in Nero 5.
+
+Giocare Bianco 2 in B non cambia in modo significativo nessuna delle due varianti. Bianco deve comunque scegliere fra ko e seki.
+
+Ecco perché nella partita Bianco abbandonò dopo Nero 251.
+
+## Lee Sedol mette a segno la prima vittoria
+
+**Diagramma 32** (mossa 251)
+
+[d1-32]
+
+**251 mosse: Nero ha vinto per abbandono.**
+
+Dopo Nero 251, nell'angolo in basso a sinistra ci sarà o un ko o un seki. In entrambi i casi, Bianco dovrebbe abbandonare. Per i dettagli, vedi le varianti da 142 a 144 (qui sopra).
+
+Anche se Bianco avesse difeso l'angolo, a questo punto Nero era in vantaggio di 16 punti sul goban.
+
+La partita fu affascinante e piacevole da seguire, e fu un degno inizio del Jubango.
+
+In apertura la posizione di Bianco sembrava leggermente migliore, ma Nero recuperò con il taglio di 31 (A).
+
+Bianco 60 (B) fu una sonda giocata al momento sbagliato, e Lee non si lasciò sfuggire l'occasione di cambiare il corso della partita con Nero 61 (C). Dopo di che, Nero prese l'iniziativa con l'attacco cominciato con 71 (D).
+
+Bianco reagì con forza e cercò di complicare la partita con 120 (E), ma era troppo tardi. Lee gestì molto bene la partita dopo Bianco E, e non sembra che Bianco abbia avuto occasioni di recuperare.
+
+Le partite di questo match avevano tempi di riflessione più lunghi della maggior parte dei tornei professionistici di go dell'epoca. Nelle partite più lente è piuttosto difficile ribaltare la situazione una volta rimasti indietro, perché l'altro giocatore ha tutto il tempo di riflettere con cura nei momenti critici e di portare il suo vantaggio attraverso le situazioni difficili.
+
+Lee Sedol era partito bene, e ora i giocatori avevano un mese prima della partita successiva, a Pinghu.

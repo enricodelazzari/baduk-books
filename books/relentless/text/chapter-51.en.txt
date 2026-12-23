@@ -1,0 +1,379 @@
+# May (2): Deploy a Submarine Against the Star Point Enclosure
+
+**Diagram 5** (Moves 16–17)
+
+[d5-5]
+
+The submarine approach at White 16 is the most common technique for dealing with a star point enclosure (i.e. Black’s marked stones). At a fundamental level, White will raise his periscope at either A or B, depending on Black’s response. If Black C weren’t on the board, White 16 could split at D instead.
+
+White 16 as the attachment at Black 17 also used to be a regular occurrence, but it has rarely been played in recent years and we’ll see why in a moment.
+
+Protecting the corner with Black 17 is one of the standard responses in this shape, but it was somewhat questionable in this opening. Attaching at E would have been better for Black.
+
+**Variation 22** (for White 16)
+
+[v5-22]
+
+White can complete the corner territory in sente by sacrificing a stone at 1, but Black’s group will also become thicker in the process.
+
+This exposes White’s thinness around A and Black will be able to invade there later on.
+
+When Black makes the three space extension as on the left side (from Black B to C), one of his aims is often to become thick like this if the opportunity presents itself, with the goal of invading at A later.
+
+**Variation 23** (for Black 17)
+
+[v5-23]
+
+The submarine approach at White A can be tricky to deal with, so let’s explore some possible tactics for Black.
+
+Attaching at Black 1 is the simplest and most common response, and the game is still even up to White 8.
+
+We saw the same pattern earlier, in Variation 9, and concluded that it was better for Black.
+
+If you compare both variations, however, you’ll see that once the marked stones are in place Black’s potential at the top and bottom is more limited.
+
+This means that White A and the moves that follow are playable at this stage in the game.
+
+Once again we see that timing is the critical issue when entering our opponent’s sphere of influence.
+
+**Variation 24** (for Black 17)
+
+[v5-24]
+
+Wedging at White 2 was quite popular until the early 2000s, but the result through to 22 is now thought to be better for Black.
+
+Black’s corner is quite big, and he also has sente, so this variation has rarely been seen in recent years.
+
+If White follows the obsolete joseki up to 22, Black will take sente and invade at 23.
+
+This variation also shows why White’s immediate attachment at 2 (instead of White A) has fallen out of favor; 2, Black 3, White A, Black 1, White 4 and Black 5 transpose to give the same result as this variation.
+
+**Variation 25** (for Black 17)
+
+[v5-25]
+
+White 2 is a trick play.
+
+White wants Black to defend passively at 3, so he can force up to White 8 and establish a firmer footing on the right side with 10
+
+**Variation 26** (for Black 17)
+
+[v5-26]
+
+Black’s best counter is 3, which makes miai of A and B for Black.
+
+If White still wedges at 4, Black can cut from behind and resist with 5 and 7. Up to Black 17, White still isn’t completely settled in the corner and Black’s position on the outside has become very thick.
+
+If White doesn’t defend the corner, Black can start a ko at any time with the moves from C to G.
+
+If White plays F at H, Black will capture at C and the result is still ko.
+
+**Variation 27** (for Black 17)
+
+[v5-27]
+
+When White approaches at White A, the diagonal attachment at Black 1 is an interesting tactic.
+
+If White falls back to Black 3, Black will be pleased to block at White 2, so fighting spirit usually demands 2.
+
+Attaching at White 4 is a stylish way to settle in the corner and the result up to Black 13 is playable for both.
+
+**Variation 28** (for Black 17)
+
+[v5-28]
+
+If Black exchanges 9 for White 10 and double hanes with Black 11, White will cut at 12 and live in the corner.
+
+It’s yet another game.
+
+**Variation 29** (for Black 17)
+
+[v5-29]
+
+If White cuts at 4 first, Black can play 5 and 7 to form a robust connection with Black A.
+
+If White continues with 8 and 10, Black can play the moves up to 13 to attack White’s group as a whole.
+
+White’s group is heavy and doesn’t even have a single eye yet. This is what Black wants.
+
+Since White is invading Black’s sphere of influence, he shouldn’t expect too much in the top right, but we can do better than this.
+
+**Variation 30** (for Black 17)
+
+[v5-30]
+
+When the ladder that continues with Black A favors White (as it does in this game), the counter-hane at 10 is a delectable tesuji which helps White to avoid the heavy shape in the previous variation.
+
+Black wouldn’t usually play 11 and 13 unless the ladder worked for him.
+
+**Variation 31** (for Black 17) – 21 at 10
+
+[v5-31]
+
+Black 11 is a strong way to resist White’s counter-hane at 10. A complicated variation follows, but the result up to Black 33 is even.
+
+Black can’t answer White’s ko threat at 30 by connecting at 32, because he won’t have a large ko threat of his own after White recaptures the ko at 28.
+
+Black must atari at 23 and 25 before White plays 32, otherwise White achieves a better result.
+
+**Variation 32** (for Black 17) – 21 at 10
+
+[v5-32]
+
+Blocking immediately at Black 23 is a mistake. White can start the ko right away, and he now has a bigger ko threat at 26.
+
+The result up to White 30 is better for White.
+
+Once again, Black can’t answer White’s ko threat because he doesn’t have a sufficiently large ko threat of his own.
+
+The tongue in cheek Go proverb, “There are no ko threats in the opening,” is usually reliable.
+
+**Variation 33** (for Black 17)
+
+[v5-33]
+
+Black might connect solidly at 7, to deny White the ko threat we saw in Variation 31, but this leaves behind a thinner connection between Black 7 and A.
+
+White won’t counter-hane at B unless he has both a favorable ladder and a ko threat. Instead, White will be satisfied to expose Black’s thinness up to White 16.
+
+Black can’t complete his moyo in the lower right in a single move, so 7 doesn’t suit this opening. If Black A were at C, however, 7 would be a strong move.
+
+## Aim for More than Just Life
+
+**Diagram 6** (Moves 18–20)
+
+[d5-6]
+
+White omitted the exchange of A for B (which is common) and extended immediately to 18, tentatively putting down roots.
+
+White’s thinking was that if he reinforced around C later, he’d be able to jump into the corner at B at some point. Exchanging A for B also feels a little heavy for White in this situation.
+
+After Black capped at 19, the shoulder hit at White 20 was a flexible technique. Not only did it begin to move White’s group into the center, it also separated Black 19 and the marked stone.
+
+If Black plays 19 at A, White will just jump to Black 19 and the result will be satisfactory for White.
+
+**Variation 34** (for White 20)
+
+[v5-34]
+
+Trying to make two eyes by sliding to White 1 is generally a bad idea, unless your escape routes into the center are already thoroughly restricted.
+
+The exchanges from White 1 to Black 4 make Black’s position on the outside stronger, while White gains little. Moreover, it’s possible for Black to block severely at 6 in this position and White’s shape is becoming pathetic. Cutting at A doesn’t work well for White.
+
+The shoulder hit at White 20 in the diagram above should be your first instinct in this kind of position.
+
+It’s not that White won’t settle his group if the opportunity presents itself, but that 20 is better technique and avoids being browbeaten the way White is in this variation.
+
+## Guard Your Vital Points
+
+**Diagram 7** (Moves 21–30)
+
+[d5-7]
+
+Pushing up at Black 21 was good move order and White 22 was a skillful counter which guarded White’s vital point while making miai of Black 23 and White 24. Black’s marked stones were slightly over-concentrated up to 27.
+
+The result up to White 28 was slightly better for White, and since Black didn’t make any obvious mistakes we reach the conclusion that Black A was questionable. As we discussed earlier, B was the proper move.
+
+White 30 and claiming the area at the top were miai, so when Black played 29, White jumped to 30.
+
+You can see that White established an unquestionably more comfortable base up to 28 than he did in the previous variation. It’s not unusual that aiming to either move into the center with good shape or settle your group bears more fruit than focusing solely on making two eyes or running away.
+
+Note that White’s marked stones help to erase Black’s influence in the bottom right. If those exchanges weren’t on the board, White would have chosen another path.
+
+**Variation 35** (for Black 21)
+
+[v5-35]
+
+Pushing first at Black 1 isn’t usually the right move order in the context of the marked stones, because if Black turns at 3 next White will be able to jump to 4 (making Black 5 and White 6 miai).
+
+Pushing up at Black 3 first makes it more difficult for White to make shape and we’ll come back to this point in a moment.
+
+Instead of White 2, blocking at A is also conceivable and if Black cuts at White 2 next, White makes shape with B.
+
+**Variation 36** (for Black 21)
+
+[v5-36]
+
+Black can gouge out White’s eyespace with Black 3 and 5, but it’s a bit early in the game to be playing such moves.
+
+White can still move smoothly into the center up to 10, and the game is playable for White.
+
+Because of the exchanges from Black 3 to White 6, White will be able to jump into the corner at A later, without any trouble.
+
+Instead of Black 7, if Black plays the knight’s move at White 8, White can push at Black 7.
+
+**Variation 37** (for Black 21)
+
+[v5-37]
+
+Capturing White A with Black 3 to 9 is another technique, but usually these sorts of tactics are reserved for the middle game or early endgame.
+
+At the very least, this tactic requires a little more strategic preparation to be genuinely effective.
+
+Even though Black takes away White’s base and gains some territory up to Black 9, White’s shape becomes solid and he can easily develop his group with 10.
+
+This variation weakens Black’s marked stones and White is aiming to attack them with B or C later.
+
+**Variation 38** (for White 22)
+
+[v5-38]
+
+If White simply extends to 1, instead of playing at Black 2 (White 22 in the game), Black at 2 steals the vital point with glee.
+
+The reason why Black 2 is the vital point is that it turns Black A into an eye stealing tesuji. The combination of Black 2 and A makes White’s potential eye at B a false eye.
+
+White would like to make shape at Black A next, but he can’t because there’s already a stone there. Whether he forms an empty triangle at B next, or plays White 1 at C instead, he will end up with an inefficient shape.
+
+**Variation 39** (for Black 27)
+
+[v5-39]
+
+If Black doesn’t reinforce the right side with the hanging connection at A (27), White can break out into the center with 2 to 8.
+
+This leaves Black’s outside position in tatters.
+
+Once you decide to enclose a group and take influence on the outside, connecting moves like A become important because they preserve the power you’ve already invested many stones into building.
+
+**Variation 40** (for Black 29)
+
+[v5-40]
+
+Enclosing White with Black 1 feels good, but it’s slack because White 2 reduces Black’s influence.
+
+The second principle of attack and defense is *surround your opponent*, but the fifth is *know your next moves*.
+
+Since White already has a stable position on the right side, he doesn’t need to flail his tentacles like an octopus and sealing him in lacks power. Black 1 isn’t that bad, but there’s no continuation, no next move.
+
+**Variation 41** (for White 30)
+
+[v5-41]
+
+If White secures the corner with 1, instead of jumping to Black 2 (White 30) in the game, Black can play 2 and develop a large framework.
+
+Even though Black 2 doesn’t threaten White’s group on the right side, it’s still a key point which makes the marked stones work together efficiently.
+
+Black 2 also reduces the importance of Black’s cutting point at A, because Black’s stones on the right side are all strong in this variation.
+
+## The Star Point Enclosure Is Stronger than It Looks
+
+**Diagram 8** (Moves 31–33)
+
+[d5-8]
+
+Sliding to Black 31 was the proper move, but 33 was a mistake. When Black double approaches the star point enclosure, at Black A and B, White at Black 31 is standard. This ensures a large and stable corner.
+
+However, there’s no urgent need to defend, so you can also tenuki to play an important move (like White C).
+
+**Variation 42** (for Black 31)
+
+[v5-42]
+
+Invading at Black 1 looks severe and is also conceivable, but it can’t be recommended in this game.
+
+Black can take the corner up to 7, but White 8 is a steady move and 10 makes miai of 12 and A.
+
+Usually White can answer Black 7 at 9, but in this case Black would counter with Black at White 8, White B and Black C—making full use of Black D and E.
+
+Black’s marked stones become weaker after White stabilizes his group with 12.
+
+**Variation 43** (for Black 31)
+
+[v5-43]
+
+If Black blocks at 7, White can switch directions with 8.
+
+After the moves to White 12, Black A is weak and there’s also a cutting point at B to look forward to.
+
+This is acceptable for White because he already tenukied once to take the key point at White C.
+
+**Variation 44** (for Black 31)
+
+[v5-44]
+
+In light of the two previous variations, Black should consider the vigorous combination of 7 and 9.
+
+This aggressive tactic seeks to unsettle White’s group, while exposing a cutting point at A.
+
+Nevertheless, attaching at White 12 is an elastic response, which helps White to stabilize his position.
+
+After White 14, capturing the corner with B and settling White’s group with C are miai for White.
+
+**Variation 45** (for Black 31) – 25 at 15; 26 at 17
+
+[v5-45]
+
+Quietly falling back with Black 13 doesn’t help Black.
+
+White can attack the corner with 14 and, if Black cuts at 15, White can capture Black’s cutting stones in a net up to White 18 (the net still works if Black 13 is at 15).
+
+Black can live small with 19 to 27, but this isn’t a problem for White because extending stoutly at Black 13 has made Black’s marked stones heavy.
+
+White can lightly counter-attack with 28, and the position is still good for White.
+
+**Variation 46** (for Black 31)
+
+[v5-46]
+
+Since it appears that White can dodge Black’s punch in the previous variations, exchanging 1 for White 2 first is an artifice which Black might consider.
+
+If White obediently complies with 2, Black can continue with 3 to 9 and the shape reverts to ‘joseki’.
+
+The only problem is that White has responded to Black 1 at White 2, instead of playing 2 at Black 9, as we saw in Variation 42.
+
+Cutting at Black 11 is severe and White is in trouble.
+
+**Variation 47** (for Black 31)
+
+[v5-47]
+
+Bearing all this in mind, it becomes clear that White 2 is the correct answer when Black plays 1.
+
+If Black plays 3 at 7, the position will transpose to Variation 42. Similarly, if Black 3 is at White 6, White settles after White at Black 3, Black A and White B.
+
+Both of those choices make things too simple for White, so Black 3 is the toughest response.
+
+However, White 4 negotiates shrewdly, making miai of Black 5 and White 6, and 10 makes miai of C and D. Black should live at E next, but White will settle with C.
+
+**Variation 48** (for Black 33)
+
+[v5-48]
+
+After exchanging Black A for White B, pushing at Black 1 is another tactic for attacking White’s corner.
+
+Blocking at White 2 is an unimaginative response which turns Black 1 into a good move. Firstly, because it makes Black 1 for White 2 a profitable sente exchange and, secondly, because it leaves a vital point exposed at Black 3.
+
+If White connects at 4, Black 5 and 7 leave him with nothing but the shirt on his back. White faces a painful future, begging for life in the center.
+
+**Variation 49** (for Black 33)
+
+[v5-49]
+
+Attaching at White 4 is an astute counter and 6 is a splendid tesuji which is stronger than it initially seems.
+
+The trade from Black 7 to 15 is natural, but Black comes out ahead in this game because his marked stones are working well.
+
+White 4 relies on a favorable ladder. If the ladder favored Black, he would play 11 at White 12, White A and Black B, making miai of 11 and a ladder at C.
+
+If Black 13 is at B, White at Black 13 and D to G crushes Black.
+
+**Variation 50** (for Black 33)
+
+[v5-50]
+
+Often, the best way to deal with Black’s marauding is a calm and unembellished leaning strategy at White 2.
+
+Black will maintain the pressure with 5, but exchanging White 6 to Black 9 now leaves live embers at White 8 while rendering 6 light. After Black 9, White answers A at B.
+
+White is now free to solidify a comfortable base and make peace with 10 to 14. Black has to backtrack at 15 to prevent White C.
+
+White takes sente and uses it to consolidate his lead.
+
+**Variation 51** (for Black 33)
+
+[v5-51]
+
+Instead of A (Black 33 in the game) Black should jump to 1, making miai of A and B.
+
+This move prevents White’s attachment at C and increases the pressure on his corner after Black B. For example, Variation 49 no longer works after Black 1.
+
+The game will still be close if Black jumps here, though White is already slightly ahead because Black played Black D earlier.

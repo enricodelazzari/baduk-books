@@ -1,0 +1,393 @@
+# August (2): Split and Tenuki to Take a Huge Point
+
+**Diagram 5** (Moves 16–19)
+
+[d7-5]
+
+As we discussed in the previous section, Black A aimed to play at either B or White 18 next.
+
+Splitting the right side with White 16 was more important than playing at 18 in this opening, but 18 was also large. White exchanged 16 for Black 17, before going back to the top left to take the huge point at White 18.
+
+After White 18, it was as if White had played 16 at 18, and the game had continued with Black 17 and White 16. Black 17 and White 16 are both bad moves in this transposition, but Black has failed to establish an ideal moyo at B. This advanced strategy should only be used sparingly, as a way to take a huge point like White 18.
+
+Lee chose to slide to Black 19 next, but this move was somewhat questionable.
+
+**Variation 20** (for White 16)
+
+[v7-20]
+
+Descending at White 1 is very big and important, but Black will be overjoyed to form an ideal moyo on the right side with 2.
+
+Black 2 unites the two marked enclosures and allows their power to resonate across the right side. Instead of Black 2, A is also an excellent move.
+
+Creating an ideal formation is only helpful if you know how to use it effectively.
+
+When Black sets up a large moyo with 2, his plan is provoke White into invading, and to then take the initiative by attacking—converting his still indistinct moyo into territory and reaping benefits elsewhere.
+
+If White doesn’t invade, Black will eventually secure a huge territory on the right.
+
+Let’s investigate some practical continuations...
+
+**Variation 21** (for White 16)
+
+[v7-21]
+
+White 3 is the easiest place to invade, and aims to form a base on the right side (with A or B) or head into the corner (with C or D).
+
+Kicking with Black 4 and tightening the vise with 6 is a pragmatic combination, frustrating both White’s aims. Go books usually say that you shouldn’t kick at Black 4 unless you’re going to play at E or White 9 next.
+
+The reason why Black 4 is discouraged is that attaching at White 7 usually helps White to make shape while pressing Black down. This tactic can be effective when Black’s position on the right side is already quite tight and small, or when it seals Black into the corner.
+
+However, in this variation it helps Black to consolidate territory on the right side and leaves Black with sente to take the big point at 14.
+
+**Variation 22** (for White 16)
+
+[v7-22]
+
+Flying out with White 7 is more refined than the attachment at Black 8 (previous variation).
+
+This move preserves the possibility of invading at A later, and keeps sente (helping to prevent Black 14 above).
+
+Black 8 is the vital point—you can see this by noting that White can exchange B for C at any time.
+
+After Black 10, D and E are miai for White, and he can also develop his group by pressing at F. White is quite mobile and has time to take a big point like G.
+
+**Variation 23** (for White 16)
+
+[v7-23]
+
+The knight’s move at Black 6 is still a good point, but White will have a free hand to settle in the corner with 7 and 9.
+
+Black can cut with 12 to 18, but White will live in the corner in sente up to Black 22.
+
+The result looks reasonable for both players at first, but the problem for Black is that White can play A to C later on. This possibility is highly irritating.
+
+**Variation 24** (for White 16)
+
+[v7-24]
+
+The iron pillar at Black 4 is a tried and true way of attacking and is another path for Black.
+
+White can slide to 5, and Black 6 is the best response when White already has a stone at 3. If Black attaches at A, White will wedge at Black 6 and it will be hard for Black to cut at B, given the presence of White 3.
+
+Moving out with White 7 is natural and it’s another game.
+
+Instead of White 5, White can also attach at Black 6 and employ the tactics we saw in the previous variation.
+
+**Variation 25** (for White 16)
+
+[v7-25]
+
+If Black pincers at 4, sliding to White 5 is a good way to manage White’s group in this game, because Black’s right side is quite open and large, and the center isn’t particularly interesting.
+
+If Black plays on the right side, White can still jump out with A later. On the other hand, if Black seals off the center at A or B, White can move further into the right side.
+
+Playing White 5 at A is possible if the center is important.
+
+**Variation 26** (for White 16) – 24 at 13
+
+[v7-26]
+
+White can still consider the submarine approach at 3, but Black’s stone at Black A makes Black’s position stronger and tighter than when we reviewed this tactic in Chapter 5, May (Black A was at B in that game).
+
+If White cuts at 7, Black can fight severely with 12 and 14. White has to exchange 25 for Black 26 to prevent Black’s ladder at White 25.
+
+After White’s ko threat at 31, Black can play 32 and 34. White’s group is heavy, with only half an eye.
+
+**Variation 27** (for White 16)
+
+[v7-27]
+
+This being the case, White should make peace with the tesuji at 7.
+
+The trade up to Black 16 is reasonable for both players. White can think about A or B (or tenuki) next.
+
+Black’s position on the right is solidifying, so he will be satisfied with this result.
+
+You already made this pattern your own when we reviewed the submarine approach in Chapter 5 (May).
+
+**Variation 28** (for White 18)
+
+[v7-28]
+
+In the game, White descended to Black 2 (move White 18).
+
+If White extends at 1 instead, which is normal, Black will develop the top with 2 and 4.
+
+This another game, but it appears that Gu thought that the actual game was better for White.
+
+If White doesn’t reinforce at A next, Black plans to continue with B to D. We studied this tactic in detail in Chapter 6 (July).
+
+From Black’s perspective, pressing with B to D and counter-pincering at E are miai.
+
+**Variation 29** (for Black 19)
+
+[v7-29]
+
+Instead of sliding to A, Black should have used 19 in the game to pincer at 1. White will kick at 2 next.
+
+In Variation 7, we said White would answer Black 3 at White 6.
+
+The difference now is that White wants to attack more severely and settle his group at the bottom, instead of starting a running battle in which White B could later become embroiled.
+
+Black 5 works well with 1 to maintain the pressure, but Black is a little heavy and Lee didn’t like that.
+
+**Variation 30** (for Black 19)
+
+[v7-30]
+
+However, Black can also think about ignoring White 2 and playing at the top with Black 3.
+
+If White extends at 4, Black can develop the top right area with 5 and 7.
+
+This is another game, and Black can still aim to come back and stand at A later.
+
+**Variation 31** (for Black 19)
+
+[v7-31]
+
+Smothering Black A with White 4 is also very big, but it’s a bit too slow.
+
+Black will pincer at 5, and the flow up to 9 is active for Black.
+
+White is under attack and Black’s large framework at the top will be converted into solid territory, while White struggles in the center.
+
+**Variation 32** (for Black 19)
+
+[v7-32]
+
+If Black tries to punish White’s tenuki by pincering immediately at Black 1, White will tenuki again and take another big point with 2.
+
+The loose capping play at Black 3 is a good continuation, and this makes it harder for White to sacrifice White B efficiently. Compared to capping tightly at A, the idea is quite similar to *loose pincers discourage sacrifice*, which we discussed a little earlier.
+
+However, White 4 is also big because it reduces Black’s moyo while dangling a lifeline which White can use at 6.
+
+Since White still has aji around 6 (e.g. C and D are miai), this result is slightly better for White.
+
+Instead of Black 5, if Black reinforces his corner at E, White will reduce Black’s right side with F. Black’s stones are over-concentrated, so he won’t be satisfied.
+
+## Know Your Enemy and Know Yourself
+
+**Diagram 6** (Moves 20–23)
+
+[d7-6]
+
+When Black slid at Black A, he made his lower left group stronger, so extending to White 20 was natural. White 20 also weakened Black’s corner enclosure and set up a brilliant continuation at White 22.
+
+If White had used 22 to extend to B, Black would still be aiming to press White down with C to E later. By attaching at White 22 instead, White short-circuited Black’s plan.
+
+In *The Art of War*, Sun Zi says “Know your enemy and know yourself, and you can fight a hundred battles without peril.” The word *enemy* is slightly excessive with respect to Go, but the point remains.
+
+It’s very important in Go to consider what your opponent wants, as well as what you want. Having this kind of empathy will help you to anticipate your opponent’s plans and play a more reasonable and well balanced game. It will also help you to win more games.
+
+Once you know what your opponent wants, you can think about whether you should allow it, or whether you should resist. Neither always resisting, nor always giving ground is best. An appropriate strategy can only be determined by understanding the current position. That’s part of knowing yourself.
+
+The hane underneath at Black 23 was very unusual, but Lee didn’t expect a good result after 23 at F.
+
+**Variation 33** (for White 20)
+
+[v7-33]
+
+Exchanging White 1 for Black 2 helps Black and weakens White’s marked group.
+
+White isn’t yet sure whether it will be better to play at 1 or A, so he should defer that decision until later if possible.
+
+**Variation 34** (for Black 21)
+
+[v7-34]
+
+If Black extends on the right side at 1, instead of extending to 21 in the game, White will play at the top with 2.
+
+Black’s marked stones were light, but they begin to feel heavy when White surrounds them on a large scale, because the area is too large for Black to simply discard them.
+
+Even light stones can become heavy if you surround them inside a large enough sphere of influence.
+
+The corollary of this is that managing weak stones lightly isn’t just about playing clever tesuji, but is also about whole board judgment and strategy.
+
+**Variation 35** (for White 22)
+
+[v7-35]
+
+Instead of White 22 in the actual game, extending to 1 is normal, but it’s too pedestrian.
+
+Black will be happy to secure the corner territory with 2, and is still aiming to enclose White with A to C later.
+
+**Variation 36** (for White 22)
+
+[v7-36]
+
+Sliding to White 1 heads in the wrong direction, because it provokes Black to pincer at 2 while making a base.
+
+The direction of play demands that White plays on the right side at this time, rather than reinforcing an already strong group.
+
+**Variation 37** (for Black 23)
+
+[v7-37]
+
+After the hane at Black 1, descending to 3 allows White to turn forcefully at 4.
+
+If Black pushes back with 5 to 9, White will gouge out the corner territory with 10 and 12.
+
+This result is hopeless for Black, so he should play 5 at A instead, but this allows White to block off the center with B.
+
+**Variation 38** (for Black 23)
+
+[v7-38]
+
+As an alternative to the previous variation, White can also slide with 4.
+
+If Black invades at 5, White will fight back with 6.
+
+This variation is also playable for White.
+
+If Black continues with the hane at A, White will attach at B and meet Black C with the bulge at D. This makes miai of E and F.
+
+**Variation 39** (for Black 23)
+
+[v7-39]
+
+After exchanging Black 1 for White 2, attempting to defend the corner with Black 3 is pathetically uncoordinated.
+
+White can exchange 4 for Black 5 is sente, and then turn at White 6.
+
+Black’s corner is folding itself into a crumpled heap.
+
+**Variation 40** (for Black 23)
+
+[v7-40]
+
+Adopting a more defensive stance with Black 3 is also possible.
+
+This shape defends the corner territory effectively, but White can settle his group on the right in sente up to Black 9.
+
+Since Black becomes very thick and powerful in the bottom right, White will use sente to attach at 10 and help his marked stones.
+
+White’s flow from 2 to 10 is seamless, and he will be happy with this development.
+
+## Be like Water
+
+**Diagram 7** (Moves 24–35)
+
+[d7-7]
+
+*Empty your mind, be formless, shapeless—like water. Now you put water in a cup, it becomes the cup; you put water into a bottle, it becomes the bottle; you put it in a teapot, it becomes the teapot. Now water can flow—or it can crash. Be water, my friend.*
+
+—Bruce Lee, *A Warrior’s Journey*
+
+The shape was very unusual, but White 24 was well suited to the situation and made miai of Black 25 and White 26. Black’s extension at 25 was unexpected, and the variation up to 35 had never been seen before in professional Go.
+
+Blocking at Black 27 was natural, because it ensured that White’s stones were cut along with Black’s. This helped Black to extract the maximum possible value from Black A.
+
+Extending to Black 35 looked small, but it was important because it was the vital point for eye shape and was also reverse sente. The stones flowed in a natural sequence composed of the best moves.
+
+The cause and effect (and implications) of the fundamental principles and tactics of Go give the stones a natural tendency to flow. Once you have a decent grasp of the basic principles and techniques, your focus narrows to the possible rather than the impossible, and similar patterns repeat again and again.
+
+Practically every local situation has one or more good continuations, and when a series of good moves are strung together, to form a sequence, we call that the natural flow. The first step to finding your flow is to pay attention to the progression of the stones as you play or replay games. The second is to strive to harmonize the flow with the whole board, choosing appropriately amongst the many paths.
+
+Complicated situations, which most players refer to as ‘fighting’, have their own flow, sense of balance and beauty. Flowing naturally doesn’t imply always being gentle and peaceful, because sometimes the natural thing to do is to cut, resist or capture. Always remember that water can flow—or it can crash.
+
+**Variation 41** (for White 24)
+
+[v7-41]
+
+The hane at White 1 doesn’t work, because Black can exchange 2 for White 3 before connecting at Black 4, and the ladder starting at A favors Black.
+
+After White plays 1 at 3 (24 in the game), connecting at B seems natural, but it allows White to settle comfortably with 1, Black 4 and White A. The door is open in the bottom right and White can slide to C at any time, so the corner territory is small.
+
+**Variation 42** (for Black 27)
+
+[v7-42]
+
+Falling back with Black 1 is too soft. White can establish an excellent position at the bottom with 2.
+
+In terms of the fundamentals of shape, Black A is wasted, because White 2 and the marked stones drill straight through Black A’s connection with 1 and B.
+
+By blocking with Black 1 at White 2 (Black 27 in the game), Black is able to cut White’s group into pieces and ensure that Black A is working hard even if it is eventually captured.
+
+At the most fundamental level, Go is all about connecting your stones and separating your opponent’s.
+
+**Variation 43** (for White 32)
+
+[v7-43]
+
+Blocking at White 1 isn’t as good as the atari at A (32), because 3 will have to go back and capture Black B in a net.
+
+This allows Black to take sente and play at 4.
+
+This variation also helps to illustrate the value of blocking at Black C and ensuring that Black B still plays a role in the game (in contrast to the variation above).
+
+**Variation 44** (for Black 33) – 8 at a
+
+[v7-44]
+
+After White 32 in the game (White A), Black shouldn’t tenuki to play at 1.
+
+If he does, blocking at White 2 and squeezing up to 8 is an exquisite combination which creates perfect thickness in sente.
+
+Black’s bottom right corner is very low and flat, and White’s thickness is magnificent. Black should avoid this kind of result at all costs.
+
+## Ride the Wave While It Lasts
+
+**Diagram 8** (Moves 36–41)
+
+[d7-8]
+
+White’s influence in the bottom right was difficult to use effectively after Black A, but Black’s corner territory had been greatly reduced and White took sente, so the game became better for White.
+
+Riding on the crest of a wave, White attached at 36. This energetic tesuji aimed to utilize White’s thickness at the bottom, and was more active than claiming the corner at B.
+
+Black 37 was played to resist being pressed down. This avoided giving White more control over the center. The counter-hane at White 38 is rarely seen; but it’s natural after Black 37, when White has a stone at White C.
+
+Cutting at Black 39 was the right response, because extending to D instead was what White wanted, and Black’s tiger’s mouth at 41 was an interesting haengma which intended to trade the corner for influence.
+
+When you have momentum on your side, you should seek to gain as much as possible by caroming from one attack to another. Seize successive opportunities—keeping your opponent off balance for as long as you can—then consolidate your gains. Ride the wave while it lasts, but not until it breaks.
+
+**Variation 45** (for White 36)
+
+[v7-45]
+
+If you evaluate White’s marked influence as being quite strong, you might come up with 1 to push Black towards White’s power.
+
+The problem is that White’s influence isn’t as powerful as it looks after Black A, so 2 weakens the marked stones and White lacks an effective continuation.
+
+In contrast, White 36 above (at B) aimed to compound White’s influence in the center. Since Black resisted, White gained profit in the corner instead.
+
+**Variation 46** (for Black 37)
+
+[v7-46]
+
+If Black hanes underneath at 1, White will extend at 2, as we saw earlier.
+
+In this case, playing Black 3 at A is risky because of the presence of White B, so Black will move into the corner with 3 instead.
+
+White can exchange 4 to Black 7 in sente, and then take a big point (to expand White’s moyo, for example).
+
+The center is becoming very white, and this is what White wants.
+
+**Variation 47** (for White 38)
+
+[v7-47]
+
+Extending at White 1 seems natural, but it’s slack in this situation.
+
+Black will be happy to settle in the corner up to 6.
+
+White isn’t stretching his marked stones to their maximum potential.
+
+**Variation 48** (for White 38)
+
+[v7-48]
+
+Cutting at White 3 can be good when White wants to create thickness, but since White loses sente Black has time to reduce White’s potential in the top left.
+
+Moreover, White’s potential at the bottom is already fairly limited, so cutting is a little slow in this game.
+
+Compared to Variation 46 above, the key difference is that White loses sente in this variation.
+
+**Variation 49** (for Black 39)
+
+[v7-49]
+
+If Black extends to 1 (instead of 39 in the game), White will connect with the tiger’s mouth at 2.
+
+White 2 is protecting White A and Black’s corner group isn’t completely alive yet, so this is quite different to Variation 47.

@@ -1,0 +1,341 @@
+# September (2): Approach High Positions from Below
+
+**Diagram 5** (Moves 17–23)
+
+[d8-5]
+
+Black 17 was the vital point for approaching White’s high enclosure. This move created continuations like A, B or White 22 next. In that respect, Black 17 resembles a knight’s approach to the star point—Black can either make a base with A, offer to trade with B, or slide to White 22, depending on White’s response.
+
+In general, approaching high positions (fourth line positions) by playing on the third line is the most flexible technique. If you approach on the fourth line your followups will be more limited, whereas approaching on the second line gains little and is usually reserved for deep invasions.
+
+Because of Black 17, White doesn’t usually jump at C, preferring the knight’s enclosure at D instead.
+
+White pincered at 18 to maximize the potential of his marked corner enclosure, and also because it worked well with his planned continuation at 20.
+
+Black’s hane at 21 was a light move, which aimed to take sente to play at 23 next. Jumping to Black 23 was better style than capping at E because it aimed more intently at White’s weakness around B, while also creating a better relationship with Black’s marked stones at the top.
+
+**Variation 23** (for Black 17)
+
+[v8-23]
+
+Enclosing the bottom right corner with Black 1 would be a more stable approach to the opening.
+
+This strategy makes miai of White 2 and Black 3.
+
+If White plays at 2 and allows Black to extend to 3, Black’s position seems slightly better than White’s.
+
+Because of this, White should play 2 around A, but then Black can approach at 17 (as in the actual game) and the exchange of 1 for A is good for Black.
+
+**Variation 24** (for White 18)
+
+[v8-24]
+
+The two space pincer at White 1 is also conceivable, but White doesn’t usually play this way if he’s planning to kick at 3 next.
+
+That’s because the two space pincer gives Black enough leeway to play the flexible haengma at 4.
+
+This diagonal move creates stylish continuations for Black, like A to C, or D (aiming at E next).
+
+If White 1 were at F, it would be on the vital point after Black 4, so Black wouldn’t choose this shape.
+
+In this opening, Black would probably still play C and G (as he did in the game), but 4 is a shape worth learning for your own games.
+
+**Variation 25** (for White 20)
+
+[v8-25]
+
+Jumping out with White 1 is also possible, but it’s a bit loose for White in this opening.
+
+Black can strengthen his group with 2 and 4 in sente, and then move out with 6.
+
+Playing tightly with White 5 aims to cut with A to C later, but jumping to Black 6 reinforces the weakness indirectly. After Black 6, Black can answer White A with B to D.
+
+The bottom left still isn’t White’s territory, because Black can invade at E, F or G later.
+
+After Black has established a position at the top with the marked stones, White 1 isn’t very interesting, because White’s prospects of attacking Black H seem dim.
+
+White 1 is better suited to situations where it convincingly makes miai of attacking Black H or I next.
+
+**Variation 26** (for Black 21)
+
+[v8-26]
+
+Descending to Black 1 is a little heavy in this case.
+
+White will jump with 2 and Black will have to worry about the cutting point at A.
+
+This is White’s plan when he plays the tight pincer at White B and kicks with White C.
+
+## Reverse the Roles of Guest and Host
+
+**Diagram 6** (Moves 24–32)
+
+[d8-6]
+
+One of the *Thirty-six Stratagems* is, “Reverse the roles of guest and host.”
+
+In ancient Chinese military terminology, an army that defended its own territory was called the *host*, while *guest* referred to an invading force. Think of it as the home team and away team in sport.
+
+Usually the host has an advantage, because their forces occupy the best terrain and face fewer logistical challenges, but there are times when the tactical nature of a position allows you to pull the rug out from under the host and usurp their role. An awareness of this may help you to spot such opportunities.
+
+Invading at White 24 was the biggest move on the board at this point. Even though White was playing the role of the guest, Black’s marked stones were not that strong, so White aimed to attack them later.
+
+Black stayed low with 25 in an attempt to prevent White from building power to attack the marked stones, but 26 and 28 comprised an unusual yet effective technique for doing so anyway.
+
+Black didn’t want to follow White’s plan, so he ignored 28 and took the key point for power at Black 29. However, this allowed White to take control of the strategic location in the corner and the guest became the host up to 32. This outcome could have been avoided if Black had played Black A (17) at B earlier.
+
+**Variation 27** (for White 24)
+
+[v8-27]
+
+The attachment at White 1 is also conceivable, but Black will peep at 2 immediately.
+
+The result up to Black 10 is good for Black, because the corner territory has changed hands in Black’s favor.
+
+Instead of White 3, if White connects at Black 4, he will struggle to continue after Black plays the double peep at A.
+
+**Variation 28** (for White 24)
+
+[v8-28]
+
+Approaching at White 1 is possible, but it’s a little soft.
+
+Up to Black 4, Black has a large moyo and has been able to fortify his marked stones.
+
+**Variation 29** (for Black 25)
+
+[v8-29]
+
+Attaching at Black 1 isn’t a good idea in this situation, because the marked stones become weaker after White 2 and 4.
+
+Instead of Black 1, if Black plays the knight’s move at A, White will lean and build power with the attachment at B.
+
+**Variation 30** (for White 26)
+
+[v8-30]
+
+The usual tactic is sketch out the beginnings of a base with the attachment at White 1 and extension to 5.
+
+This is possible, but White doesn’t want to exchange 5 for Black 6 in this case, because that helps Black to escape into the center and weakens the group above.
+
+White’s plan in the game was to prepare a flexible shape in sente with A, 3 and so on, and then take the key point for eyespace with B.
+
+**Variation 31** (for White 26)
+
+[v8-31]
+
+Stepping into the corner first with White 1 isn’t the right move order, and is a common mistake made by beginners.
+
+This isn’t the same as what White did in the game, because White’s peep at A isn’t sente anymore.
+
+White is worse off in this variation.
+
+**Variation 32** (for Black 27)
+
+[v8-32]
+
+Resisting with Black 1 doesn’t lead to a satisfactory result, because White can develop power in the center with 2 to 6.
+
+In doing so, White is eyeing Black’s marked weak group on the right side.
+
+He also aims to attack Black’s marked stones on the left side (e.g. starting with A) as the fighting spreads.
+
+Turning at B is now a profitable followup for White, but if Black jumps at C next, the overall situation will become dire after White caps at D.
+
+**Variation 33** (for Black 27)
+
+[v8-33]
+
+Pushing and cutting with Black 3 and 5 is an overplay.
+
+White can calmly counter with 4 and 6, and Black can’t connect at A.
+
+If Black plays a stone at A, White plays B to D to capture it.
+
+**Variation 34** (for Black 29)
+
+[v8-34]
+
+If Black defends the corner at 1, White plans to exchange 2 to Black 5 in sente, before taking the key point for eyespace at White 6 as part of the flow of play.
+
+Even though they often look small, key points for eyespace are an important type of key point for power.
+
+Black can move out with 7, but White runs out with his newfound friend up to 8.
+
+White’s shape in the bottom right is designed for moving out quickly, rather than forming a base in the small space available.
+
+In this variation, White’s marked stones become strong after 6, which means White’s bottom right group is also stronger than it looks.
+
+The result up to White 8 is favorable for White.
+
+**Variation 35** (for Black 29)
+
+[v8-35]
+
+If Black exchanges 1 for White 2, and then tenukis to play Black 3, White will make excellent shape with 4.
+
+Even though it may seem strange, this shape is better for White than the result in the game.
+
+That’s because Black should still extend to 5, to prevent a pincer at A, and this gives White time to look after his top right group with 6.
+
+Afterwards, B looks like a vital point and Black would like to attack there, but C is a stylish counter-tesuji for White and the exchange of B for C works against Black.
+
+Black doesn’t have any particularly strong move against White’s marked group, so it’s already safe.
+
+**Variation 36** (for Black 29)
+
+[v8-36]
+
+Black 1 is also a vital point, but White can improvise a makeshift defense by exchanging 2 to Black 5 in sente.
+
+After that, White 6 is the key point for power, because it affects the shared eyespace of both groups.
+
+White’s lower right group isn’t quite settled yet, but it’s hard for Black to attack it because his right side group isn’t settled either. Recall that running is more fun with a friend.
+
+We can regard Black 1 and White 6 as miai.
+
+**Variation 37** (for White 32)
+
+[v8-37]
+
+If White reinforces at 1, instead of extending to Black 4 (White 32) in the game, Black will strike at White’s vital point with Black 2—simultaneously making a base and attacking White.
+
+This is another example of the importance of being the first to occupy mutual eyespace.
+
+Compared to the variation above, Black has taken both the key points for power, at Black A and 2, and has become strong.
+
+Meanwhile, White’s lower right group still isn’t completely settled and is weaker because it’s surrounded by strong Black groups.
+
+## Prevent Box Shapes in the Center
+
+**Diagram 7** (Moves 33–37)
+
+[d8-7]
+
+Normally, after Black’s attachment at 33 White would respond locally, so 34 was extraordinary.
+
+Black 35 dealt a heavy blow at the vital point of White’s marked stones. Remember that when you want to make a base in the center, you need to create a box like shape, so White wants to play Black 35 too.
+
+By playing at Black 35, Black prevented White from raising a flag. This move is very similar to playing a pincer on the side. Try to feel the way Black 35 pincers White’s marked group against Black’s marked stones.
+
+White probed at 36 and Black 37 is usually the strongest response, but it was questionable in this game.
+
+**Variation 38** (for White 34) – 7 at a
+
+[v8-38]
+
+If White responds at 1, Black will exchange the moves from 2 to White 7 (at a) in sente, and will begin to settle on the right side.
+
+The hane at Black 8 is a good continuation and the result up to 12 is satisfactory for Black.
+
+Black’s extension at A will be annoying for White later, but if White cuts at B now, Black will tenuki.
+
+Instead of White 9, if White cuts at C, Black will exchange 12 for White B and then enclose White’s marked stones with D.
+
+**Variation 39** (for Black 35)
+
+[v8-39]
+
+If Black hanes at 1, the result is quite different to Variation 37.
+
+That’s because White can atari at 6 in sente, and attaching at A will also be sente later.
+
+White’s bottom right group is practically alive, so White can probe the top right corner at 8.
+
+**Variation 40** (for Black 37)
+
+[v8-40]
+
+Falling back with Black 1 is usually a bad tactic in this kind of situation.
+
+That’s because White will bully Black with White 2 and Black isn’t gaining anything from the transaction. He’s only protecting what he already has, and ending up with less in the process.
+
+After Black 3, White A aims to continue at B next, so White will pressure Black at White 4 intending to turn A into a double threat later.
+
+Black will resist with 5, but White can make a surprisingly flexible shape up to 10.
+
+If Black plays 3 as the hane at C, White will atari at Black 3 and will still play White 4 after Black B. White will be able to play either A or D in sente later.
+
+**Variation 41** (for Black 37)
+
+[v8-41]
+
+The empty triangle at Black 1 is another good way to respond to White A.
+
+Usually you want to choose between Black 1 and B, depending on the situation. When the marked stones are difficult to attack or the right side is small (as in this game), Black 1 is better.
+
+White will jump at 2 now and still has some aji at C later. This is another game.
+
+This variation is better for Black than the game.
+
+## True Strength Is Light as a Feather
+
+**Diagram 8** (Moves 38–48)
+
+[d8-8]
+
+When White probed at White A, he expected Black to answer at B and intended to continue at White 46 next, but when Black descended to Black C he amended his plan and exchanged White 38 to Black 45 in sente first.
+
+After Black 45, White could live in the corner with D at any time, but he lightly sacrificed his marked stones with 46 and tenukied again to split Black with White 48.
+
+It might seem strange that White played 38 to 44 and then tenukied instead of making life, but he did so to settle the shape in the corner before sacrificing the marked stones—extracting maximum value from them. White’s stones were half alive in the corner and Black didn’t have time to capture them.
+
+The knight’s move at White 48 was a well timed counter-attack, which changed the flow of the game.
+
+White’s stones drifted across the board like snow, so lightly that they floated just out of reach. White took the lead up to 48.
+
+**Variation 42** (for White 38) – 20, 23 at 14; 21 at 16
+
+[v8-42]
+
+If White exchanges 1 to Black 4 without settling the shape in the top right corner, Black might respond differently later.
+
+For example, if White still plays 5 and 7, Black 8 hits the vital point while making miai of White 9 and Black 10.
+
+If White extends at 11, his corner stones will be captured in a tombstone squeeze up to Black 18.
+
+Black wins the capturing race efficiently with 24. If White hanes at A next, the throw-in at B captures him in a snapback.
+
+**Variation 43** (for White 38)
+
+[v8-43]
+
+Instead of extending to Black 12 (White 11 in the previous variation), the kosumi at 11 is still a potent resource.
+
+Black has to atari at 12, and this gives White time to push and cut with 13 and 15.
+
+However, turning at Black 16 is strong and White’s marked group dies up to Black 20.
+
+These variations show why the seemingly unusual exchanges from White 38 to 44 in the game were in fact perfectly timed.
+
+**Variation 44** (for White 42)
+
+[v8-44]
+
+After Black A (41 in the game), connecting at White 1 would usually be effective, but it doesn’t work in this case because Black’s position on the outside is too strong (with Black B, C and D).
+
+Pushing and clamping with Black 2 and 4 is severe, and White can’t make two eyes in the corner.
+
+Usually, White could fight with 9 to 13, but Black can connect under with 12 and cutting at White 13 doesn’t work either, so the whole corner will be captured.
+
+**Variation 45** (for Black 43)
+
+[v8-45]
+
+White’s kosumi at White A (42 in the game) was the best way to make a living shape (White’s later tenuki notwithstanding).
+
+Attacking at Black 1 doesn’t work, because of the weakness at White 4 and the continuation to 8.
+
+Rather than capturing White, Black will find that it is he who is dead in the corner.
+
+**Variation 46** (for Black 43)
+
+[v8-46]
+
+It’s too early for Black to pincer at 1, because doing so will allow White to connect at 2 in sente.
+
+After Black 3, White is completely alive in the corner and Black’s moyo at the top is thin around A and B.
+
+White was planning to sacrifice the marked stones anyway, so giving White more profit in the corner in order to attack them falls in with White’s plans.
+
+If Black doesn’t connect at 3, White will cut with White at Black 3, Black C and White D. This makes miai of E and F, so the marked stones will be rescued.

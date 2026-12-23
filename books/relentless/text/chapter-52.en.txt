@@ -1,0 +1,315 @@
+# May (3): Feint to the East, Attack the West
+
+**Diagram 9** (Moves 34–39)
+
+[d5-9]
+
+White feinted to the left with 34, but he was actually eyeing Black A indirectly. Black, of course, knew what White’s plan was and defended at Black 37, but White 38 was White’s compensation.
+
+White could also play 38 at B (preventing Black 39). Either way, White was ahead up to Black 39.
+
+**Variation 52** (for Black 37)
+
+[v5-52]
+
+If Black defends the left side with 1, White will press Black A down with White 2 and reduce Black’s area at the top.
+
+Pressing with White 2 is a flexible alternative to invading around Black 7. The sequence up to White 10 exploits the strength of the marked stones, while avoiding draining them of their power in a protracted battle.
+
+Up to White 10, Black’s potential at the top has been erased and Black B is practically a wasted move. At the same time, White’s marked stones have become stronger.
+
+**Variation 53** (for Black 37)
+
+[v5-53]
+
+Black can’t easily cut and fight with moves like 7, because White’s position is stronger than Black’s in this part of the board.
+
+Up to White 12, Black’s marked stones are more or less captured, and Black has gained little in compensation.
+
+**Variation 54** (for Black 37)
+
+[v5-54]
+
+Pushing up at Black 3 may seem intimidating, but White is always one step ahead of Black from White 4 to 10.
+
+Even though Black isolates White’s top left group, he can’t bring his power to bear in any practical way, and Black 3 to 9 end up occupying dame.
+
+For example, Black 13 comes to naught after White 14 to 20 makes A and B miai. Variation 49 shows why Black B fails.
+
+Instead of White 4, White at Black 5 is also possible and leads to another game with many complicated variations.
+
+**Variation 55** (for Black 37)
+
+[v5-55]
+
+Jumping out at Black 1 (instead of the knight’s move at 37) seems normal, but Lee didn’t play there.
+
+It appears that he was worried about White’s potential invasion at A later on.
+
+White will respond at 2 for now, which increases the power of White’s top left group and gives him more scope for invading and fighting later.
+
+After invading at A, White has good continuations at B, C and D, for example.
+
+**Variation 56** (for Black 39)
+
+[v5-56]
+
+In the game, Black left his top left group in a precarious position and invaded at A (39).
+
+In the local sense, Black 1 is the move, but White will gladly secure the corner with 2 and has managed to play both White B and 2.
+
+White is well ahead in this variation and is solid everywhere, so we can see that strategy trumped tactics—demanding Black’s immediate invasion at A.
+
+## Do the Unexpected, Attack the Unprepared
+
+**Diagram 10** (Moves 40–48)
+
+[d5-10]
+
+Black’s sudden invasion at Black A (39) and his severe play up to 47 were well suited to the situation.
+
+When you’re behind, in particular, you should constantly be searching for a way to change the state of affairs in your favor. If you overplay though, you’ll be crushed, so you need to bide your time.
+
+As we’ve seen already, the giant knight’s move (marked) and Black’s invasion at Black A occur often, and White 40 to 42 is the best response in most cases. Blocking off the corner with White 44 was an appropriate decision in this game, because the corner was valuable and there wasn’t much potential for White in the center.
+
+Lee chose to complicate the position with Black 45 and 47 because he was behind. Cutting at White 48 was the strongest and best response for White.
+
+You need to be patient, but you cannot just play normally when you’re behind. If you continue to do so for too long, you’ll lose.
+
+“Do the unexpected, attack the unprepared,” is a strategic proverb from ancient China. It is used by Zhuge Liang in the loosely historical novel *Romance of the Three Kingdoms*, but likely predates him.
+
+**Variation 57** (for White 42)
+
+[v5-57]
+
+White can also consider playing 1 to 7, but then Black will bully White at the bottom too, starting with Black 8 and 10.
+
+In general, giving up the stone at White A isn’t a good idea, because this sequence exchanges center influence for a small territory on the edge, and Black takes sente.
+
+**Variation 58** (for White 44)
+
+[v5-58]
+
+Extending at White 1 is wrong in this situation.
+
+Black can easily live in the corner up to 6, and White still needs to make another move to prevent Black from cutting at A.
+
+**Variation 59** (for Black 45)
+
+[v5-59]
+
+Normally, Black is satisfied with 1 and 3, but here they allow White to close off the bottom and simplify the game with 6 to 10. This result is good for White.
+
+It’s worth noting White 6—an endgame technique for completing White’s territory at the bottom—which is more advanced than simply playing at A.
+
+If Black doesn’t defend at 7, White can reduce Black’s corner in sente with White B, Black C, White 10, Black 9, and D to G.
+
+**Variation 60** (for White 48)
+
+[v5-60]
+
+If White connects at 1, Black will break through at the bottom with 2 and 4.
+
+Black can either squeeze the corner at A later, or save his marked stones with B to D.
+
+**Variation 61** (for White 48)
+
+[v5-61]
+
+If White simply captures the cutting stone with 1, Black will be happy to double atari at 2 and capture White A with Black 4.
+
+Connecting at B will also be sente for Black later, because he can aim to cut at C next.
+
+This gives Black a better result than Variation 59.
+
+## The Conservation of Stones
+
+**Diagram 11** (Moves 49–53)
+
+[d5-11]
+
+Extending to Black 49 was the only move and connecting at White 52 was sensible. Black 53 was another sacrifice. Don’t worry about sacrificing stones in Go. With proper play, their energy is usually conserved, because they are transformed into sente moves or ko threats elsewhere (though this is not a physical law!).
+
+**Variation 62** (for Black 49)
+
+[v5-62]
+
+If Black exchanges the atari at 1 and double ataris with 3, the result is very different to the previous variation.
+
+White has played at A instead of B, and that makes a huge difference in terms of efficiency, because White saves one move.
+
+**Variation 63** (for Black 49) – 6 at a
+
+[v5-63]
+
+Descending to Black 1 doesn’t work, because White can shut Black in with White 2.
+
+After White connects at 6 (a), Black collapses.
+
+**Variation 64** (for White 52)
+
+[v5-64]
+
+Cutting at White 1 and inducing 3 is often better technique, but it doesn’t work in this case.
+
+Black 4 is a clever haengma (which is very similar to White 1). It sets up a double ladder and Black 10 traps White’s marked cutting stones.
+
+Black is overjoyed with the result up to 10.
+
+**Variation 65** (for White 52)
+
+[v5-65]
+
+Turning at White 7 looks better, but the result is about the same after Black hanes at 8.
+
+Black won’t have any problems capturing White’s stones in a ladder, because he can squeeze with A to C in sente if need be.
+
+**Variation 66** (for White 52)
+
+[v5-66]
+
+White 7 is another way to resist a double ladder.
+
+Black will play to restore the double ladder with 10, but White 11 is a brilliant double ladder breaker.
+
+This tesuji (White 11) is called *zhen shen tou* in Chinese, which means ‘pressing down the divine head’.
+
+Despite White’s brilliant tesuji, the result up to Black 24 is good for Black. White’s marked stones have become weak and isolated and his center stones are heavy.
+
+Strategy trumps tactics, so White can’t play 11.
+
+**Variation 67** (for Black 53)
+
+[v5-67]
+
+Connecting at Black 1 is slack because it gives White time to capture with 2
+
+This nullifies Black’s aji in the cutting point at A, while simultaneously capturing the marked stones. White will now answer A at B, rather than C.
+
+Once Black loses his leverage against White’s lower left group, his stones at the bottom become heavy and inflexible.
+
+## Enlarge the Sacrifice
+
+**Diagram 12** (Moves 54–60)
+
+[d5-12]
+
+Black added another stone to his sacrifice with 55. He knew that both stones would be captured but he wanted to provoke White into thrashing around up to 60, to strengthen his center stones.
+
+The solid connection at White 60 was an important move and is worth noting.
+
+**Variation 68** (for White 60)
+
+[v5-68]
+
+The empty triangle at White 1 is the normal technique, because it reduces Black’s liberties faster and maximizes White’s territory in the corner.
+
+However, it’s wrong in this situation because it reduces White’s liberties too.
+
+Now Black can block at 2 in sente, and the difference is significant. Black can capture White A with good shape up to Black 6.
+
+**Variation 69** (for White 60)
+
+[v5-69]
+
+White would like to ruin Black’s shape with White 3 before defending at the bottom.
+
+If Black ataris at A next, White will squeeze in sente with B to E, but Black 4 is a simple way to resist. Black wins the capturing race up to 6, so White 3 is an overplay.
+
+As we’ll see shortly, this wouldn’t have happened if White had only connected with 1 at 5 (as in the actual game).
+
+## Don’t Stop Reading at the First Sign of Trouble
+
+**Diagram 13** (Moves 61–62)
+
+[d5-13]
+
+Feigning a net with Black 61 was a delicate haengma which occupied the vital point. Even though it doesn’t appear to work, it was more effective than playing atari at A or B. White 62 made miai of B and C. Don’t stop reading at the first sign of trouble. You need to persevere to discover the truth.
+
+**Variation 70** (for Black 61) – 7 at a
+
+[v5-70]
+
+Black doesn’t have time to block at 1, because White can squeeze with 2 to Black 7 (at a).
+
+This is possible because the marked stones have one more liberty than they did in the previous variation.
+
+Up to White 12, Black’s group is heavy and is under attack. Even though Black drilled through White’s shape with Black 9 and 11, Black also made bad shape for himself in the process, so it’s tit for tat.
+
+**Variation 71** (for White 62)
+
+[v5-71]
+
+Moving the marked stone out with White 1 and 3 is possible, but heavy.
+
+Black now has time to exchange 6 for White 7 in sente, and can connect solidly at Black 8.
+
+It’s hard for White to manage his three cutting stones in the center and, unlike the previous variation, White has two weak groups once again (as in Variation 66).
+
+## Keep Your Options Open
+
+**Diagram 14** (Moves 63–66)
+
+[d5-14]
+
+Lee chose to omit playing at White 66 or A for the time being and connected under with Black 65. This kept Black’s options open for later, so that he could see how things developed before choosing between White 66 and A.
+
+Since Black played 65, White 66 became a reasonable move for subtle reasons. We’ll see why in a moment.
+
+**Variation 72** (for Black 65)
+
+[v5-72]
+
+If Black exchanges 1 for White 2, before playing Black 3, White will make shape with 4.
+
+White can move into the center or start a ko with A to G next.
+
+**Variation 73** (for Black 65)
+
+[v5-73]
+
+Capturing the cutting stone with Black 1 is a little heavy.
+
+White can atari at 4 and attack with 6 next. Lee didn’t like this prospect.
+
+**Variation 74** (for White 66)
+
+[v5-74]
+
+If White plays the knight’s move at 1 (after Black A), Black will have more information about the game after seeing White 1, so he will choose Black 2 and 4.
+
+Since White has already spent a move at 1, allowing White a sente move at B isn’t as significant anymore.
+
+If White 1 is at B instead, Black C makes White 3 and D miai.
+
+Up to Black 4, White’s development is slower than in the previous variation.
+
+**Variation 75** (for White 66)
+
+[v5-75]
+
+If White tries to fight with 1, Black can exchange 2 for White 3 in sente, before moving out up to Black 6.
+
+After Black 6, if White ataris at A, Black connects at B. If White cuts at B, Black C captures.
+
+White’s marked stones are in trouble, so this variation isn’t good for White.
+
+**Variation 76** (for White 66)
+
+[v5-76]
+
+Since White has decided to sacrifice his marked stones (with 66 in the game), he might consider trying to create some ko aji with 1 first.
+
+Unfortunately for White, this won’t go as planned.
+
+Black can resist by exchanging 2 for White 3 in sente. Next, Black takes the vital point with 6, which makes miai of White 7 and Black 8. With Black 12, White’s cutting stones are captured in a ladder.
+
+**Variation 77** (for White 66)
+
+[v5-77]
+
+If White ataris at 3, Black can break through White’s shape in sente with Black 4.
+
+After White defends at 7, Black 8 is a severe blow to the vital point and White’s marked stones are floating up to Black 10.
+
+This variation favors Black.

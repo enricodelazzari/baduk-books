@@ -1,0 +1,291 @@
+# Gennaio (5): La bellezza dell'omissione
+
+**Diagramma 22** (mosse 97–99)
+
+[d1-22]
+
+Spingere con Nero 97 era ancora sente e scendere con Bianco 98 era necessario.
+
+La mossa a cappello di Nero 99 seguiva la direzione di gioco, perché sospingeva il gruppo contrassegnato di Bianco contro il potente muro di Nero al centro. La strategia di Nero era prendere profitto in alto e insieme badare al suo gruppo in basso a sinistra, tormentando intanto Bianco.
+
+Questo tipo di haengma (il passo dell'elefante, formato dal salto in diagonale da Nero A a 99) si usa spesso per attaccare, ma è particolarmente potente quando Nero può scambiare B con C in sente. Poiché B è sente, potete immaginare che sia già sul goban e vedere Nero 99 come un'astrazione della mossa del cavallo (da B a 99).
+
+È di stile migliore omettere lo scambio di B con C e giocare direttamente Nero 99, perché così Nero lascia aperte le sue opzioni e rende più flessibile la sua posizione.
+
+**Variante 108** (per Bianco 98)
+
+[v1-108]
+
+Se Bianco gioca altrove dopo Nero A, Nero può giocare le mosse da 1 a 3 e tutto il gruppo di Bianco in basso a destra si ritrova in pericolo.
+
+Prima il taglio in Bianco 4 avrebbe funzionato, ma per via di Nero A ora Bianco è troppo a corto di libertà per tagliare in B.
+
+Le pietre contrassegnate sono catturate e anche il resto del gruppo di Bianco in basso a destra è nei guai.
+
+Al posto di Bianco 6, il taglio in B porta a un ko, ma per Nero è un ko da picnic.
+
+**Variante 109** (per Nero 99)
+
+[v1-109]
+
+La mossa a cappello di Nero 1 attacca dalla direzione sbagliata.
+
+Nero può sviluppare la zona in alto a destra fino a 7, ma dopo Bianco 8 deve preoccuparsi del suo drago contrassegnato.
+
+Più avanti Bianco può ancora invadere o ridurre il moyo di Nero in alto a destra con mosse come A, B e C, quindi questa variante non è promettente per Nero.
+
+La differenza fra le mosse a cappello in Nero 1 e in Bianco 2 è che il passo dell'elefante in 2 (Nero 99 nella partita) mette il drago contrassegnato di Nero davanti a quello di Bianco e conquista la posizione dominante, mentre Nero 1 in questa variante aiuta Bianco a fuggire e ad attaccare Nero.
+
+Inoltre Nero 99 nella partita sfrutta il muro di Nero meglio di quanto faccia 1 in questa variante, ma la cosa più importante su cui concentrarsi è come cambiano i rapporti di forza fra i due gruppi deboli.
+
+**Variante 110** (per Nero 99)
+
+[v1-110]
+
+La mossa del cavallo di Nero 1 di solito è un forte haengma d'attacco, ma in questa situazione non è la mossa migliore.
+
+Bianco può fare forma al centro fino a 8, e il muro contrassegnato di Nero rischia di diventare un peso, man mano che la sua forza evapora.
+
+Quando avete una fonte di forza che non è viva di per sé (di solito un muro senza occhi), dovete stare attenti a questo tipo di situazione.
+
+In generale, quando usate il vostro muro per attaccare, volete fare una di queste due cose:
+
+1. Idealmente, accerchiare il gruppo dell'avversario collegando intanto il vostro muro ad altre pietre amiche. In questo scenario vi collegate girando all'esterno del gruppo accerchiato, ma non è sempre possibile e, se non state attenti, può ritorcersi contro di voi.
+
+2. Se non ci riuscite, sviluppare il vostro muro mentre attaccate, in modo che non possa essere circondato. Il gioco di Nero nel Diagramma 23 (qui sotto) ne è un buon esempio.
+
+## Chi è ricco non attacca briga
+
+**Diagramma 23** (mosse 100–103)
+
+[d1-23]
+
+Nero continuò ad attaccare con naturalezza con 101 e 103. Nero 103 aveva un doppio scopo: difendere il gruppo contrassegnato di Nero e insieme negare a Bianco l'accesso ai potenziali occhi sul bordo del goban. Se un gruppo debole riesce ad arrivare al bordo, in genere gli diventa più facile fare occhi. Perciò, se riuscite a confinare un gruppo al centro, di solito potete prendere più profitto mentre quello, lentamente, cerca di vivere.
+
+Nero non aveva alcun bisogno di provare a catturare il drago di Bianco, perché il suo attacco misurato seguiva una strada più sicura e affidabile. È il giocatore in svantaggio che deve correre rischi, e spesso le partite si ribaltano quando ci fissiamo in modo ossessivo sulla cattura di un gruppo. Come dice Lao Zi nel *Dao De Jing*, “Se gioisci della vittoria, allora ti diletti nell'uccidere; se ti diletti nell'uccidere, non puoi realizzare te stesso.”
+
+**Variante 111** (per Bianco 100)
+
+[v1-111]
+
+Se Bianco esce in 1, Nero può continuare ad attaccare con 2. La sequenza fino a Nero 4 è abbastanza buona per Nero.
+
+Questa strategia è paziente e flessibile; Nero non ha bisogno di incunearsi e tagliare subito con A e, se lo facesse, renderebbe più pesante la propria posizione.
+
+Bianco può ancora giocare B oppure C in sente, quindi qui c'è un po' di cattivo aji se Nero gioca in modo troppo aggressivo.
+
+Estendere in D è sente per Nero, perché mira a spingere subito dopo in A, rendendo miai E ed F.
+
+**Variante 112** (per Nero 103)
+
+[v1-112]
+
+Nero potrebbe anche considerare di attaccare con le mosse da 1 a 9.
+
+Benché un po' sottile, la forma composta da Nero A, 1 e 9 è spesso utile quando si attacca o si accerchia un gruppo.
+
+Gli scambi forzanti di Nero 3, 5 e 7 rendono più pesante il gruppo di Bianco, ma eliminano anche l'aji.
+
+Un giocatore come Lee Sedol sarebbe restio a consumare aji in questo modo. Lo farebbe solo se fosse sicuro di poter catturare il gruppo di Bianco.
+
+**Variante 113** (per Nero 103) – 19 in 12
+
+[v1-113]
+
+Bianco ha ancora un po' di aji nel taglio in 10.
+
+Dopo gli scambi da Bianco 10 a 20, Nero gioca hane in 21 per proteggere il suo punto di taglio (dopo 21, Nero può rispondere a Bianco A con le mosse da B a H) e Bianco ottiene il sente.
+
+Fino a Bianco 32, il drago centrale di Bianco è ben lontano dall'essere catturato e la partita è diventata molto complicata.
+
+**Variante 114** (per Nero 103) – 19 in 12
+
+[v1-114]
+
+Neanche connettere subito in Nero 25, invece di giocare in Bianco 28 come nella variante precedente, funziona molto bene.
+
+La forma di Nero si accartoccerà sotto l'urto delle mosse da Bianco 26 a 30, e la spinta in 32 diventerà più potente di prima.
+
+Per Nero questa variante è inutilmente rischiosa.
+
+**Variante 115** (per Nero 103)
+
+[v1-115]
+
+Il taglio in Nero 11 è una pericolosa mossa eccessiva di Nero.
+
+L'atari di Bianco 12 e le mosse fino a 18 sono sente, e Bianco può aumentare le sue libertà con 20 e 22.
+
+A e B sono miai per Bianco, quindi Nero deve scegliere se salvare l'uno o l'altro dei suoi draghi contrassegnati. Non può salvarli entrambi.
+
+Probabilmente Lee prese in considerazione il combattimento con Nero C e D, ma decise che la mossa giocata nella partita era più semplice e più chiara, per via del cattivo aji di Bianco 10.
+
+**Variante 116** (per Nero 103)
+
+[v1-116]
+
+Non è facile per Bianco separare Nero con Bianco 10.
+
+Il doppio hane di Nero 15 è una risposta interessante, e 19 rende miai A e B, quindi i gruppi di Nero sono collegati.
+
+Ora Bianco non può cominciare un ko, perché entrambe le sue pietre sono in atari.
+
+È un esempio insolito, ma Nero 15 segue il principio di sacrificare prima sul lato meno importante.
+
+Al posto di Nero 15, giocare subito l'atari in 19 permette a Bianco di cominciare un ko enorme con C. Nero può ancora schivarlo con l'atari in 15, ma Bianco D guadagna di più.
+
+Se Bianco connette in Nero 19 dopo che Nero ha giocato 15, Nero si collega da sotto in Bianco 18 e il guadagno di Bianco è minimo.
+
+## A caccia di debolezze
+
+**Diagramma 24** (mosse 104–110)
+
+[d1-24]
+
+Bianco mise fuori la testa con 106 perché decise che continuare a dibattersi sul lato destro avrebbe solo permesso a Nero di consolidare il suo territorio, secondo i piani.
+
+Quando uno dei vostri gruppi è sotto attacco, dovreste andare a caccia di debolezze nella posizione dell'avversario e cercare di allargarle o di sfruttarle. È un atteggiamento migliore che pensare soltanto a scappare.
+
+La posizione di Nero era troppo sottile per tagliare con le mosse da A a E (la Variante 115 ha mostrato il pericolo di simili tattiche), così Nero cambiò zona con 109 per sviluppare il suo moyo in alto a destra. Giocare Nero 109 in F era ancora possibile, ma Lee pensava che a questo punto 109 fosse più grosso.
+
+Bianco 110 fu un astuto tesuji di sacrificio. Bianco voleva sacrificare questa pietra per riparare in sente i suoi potenziali punti di taglio, prima di uscire.
+
+Dopo la partita, Lee disse che gli dispiaceva di aver omesso lo scambio di A con B prima di giocare Nero 109, perché quello scambio avrebbe impedito Bianco 110. In ogni caso, la posizione era ancora favorevole a Nero.
+
+**Variante 117** (per Bianco 110)
+
+[v1-117]
+
+Se Bianco spinge semplicemente in 1, dopo Nero 2 dovrà tornare a difendere con 3 (per impedire Nero A).
+
+Nero 4 porta un potente attacco d'appoggio contro le pietre contrassegnate, e la partita diventa senza speranza per Bianco.
+
+Qui lo sviluppo di Bianco è troppo pesante e lento.
+
+## Sacrifica pietre per prendere il sente
+
+**Diagramma 25** (mosse 111–121)
+
+[d1-25]
+
+Bianco completò il sacrificio di una pietra fino a 114 e fuggì con 116. Sacrificare Bianco A fu una buona idea, che fece guadagnare a Bianco un tempo al centro, ma rese anche più forte il drago di Nero.
+
+La pressione di Nero 117 fu un esempio da manuale di attacco d'appoggio, e Nero fu soddisfatto di prendere profitto con 119. A Bianco non restava quasi altro che rinforzarsi con 118, lasciando Bianco B alla mercé di Nero.
+
+Come abbiamo visto nella Variante 92, spingere con Bianco in Nero 119, Nero C e così via avrebbe solo rinforzato Nero a spese del disperato gruppo centrale di Bianco.
+
+In seguito Gu disse che, secondo lui, la posizione fino a Bianco 118 era ancora giocabile, perché Bianco poteva ancora avere un'occasione di complicare la partita, dopo aver rinforzato il suo gruppo.
+
+L'ultima speranza di Bianco era scatenare un combattimento complicato in alto a destra, e 120 era un buon modo di cominciare. Nero spinse in 121, a quanto pare fiducioso nel combattimento in questa zona.
+
+**Variante 118** (per Nero 121)
+
+[v1-118]
+
+È concepibile anche il taglio di Nero 1, e Bianco poi giocherà a contatto in 2.
+
+Alla fine Bianco deve tornare a difendere in 6, il che dà a Nero il tempo di giocare atari e connettere con 7 e 9.
+
+La partita però diventa più equilibrata con le mosse fino a Bianco 16, quindi per Nero non è un'opzione molto buona.
+
+## Trova l'equilibrio in mezzo al caos
+
+**Diagramma 26** (mosse 122–133)
+
+[d1-26]
+
+Invece di ritirarsi, Lee tagliò con Nero 123 e 125. Difendere con Bianco 124 era efficiente, perché permetteva a Bianco di giocare poi 128 e 130, e Nero 131 era la tecnica giusta per difendere il drago centrale di Nero. Qualche lettore potrebbe allarmarsi per questo sviluppo, ma per Lee era la strada più chiara verso il successo. Un simile caos apparente è essenziale nel go, e possiede un proprio punto di equilibrio che sta a voi scoprire.
+
+Sforzatevi di capire le relazioni fra le pietre, il modo in cui forze e debolezze si controbilanciano a vicenda, e la naturale causa ed effetto del combattimento. I venti del caos possono sembrare minacciosi, ma nell'occhio del ciclone troverete la pace. Se in un momento di avidità il vostro avversario dovesse spingersi troppo oltre, basta il più lieve dei movimenti per rivolgere il suo slancio contro di lui.
+
+**Variante 119** (per Bianco 124)
+
+[v1-119]
+
+Se Bianco connette in 1, Nero taglierà con 2 e la partita diventerà molto più facile per Nero.
+
+Bianco vuole complicare la partita e cercare un'occasione per ribaltarla. Questa variante si può considerare un tentativo fallito.
+
+**Variante 120** (per Nero 131)
+
+[v1-120]
+
+Se Nero gioca atari in 1, Bianco estenderà in 2.
+
+Poi A e B sono miai per Bianco e il drago centrale di Nero è in pericolo.
+
+**Variante 121** (per Nero 133)
+
+[v1-121]
+
+Se Nero usa 133 per tagliare con 1 e 3, Bianco giocherà in sente le mosse da 4 a 8 e poi connetterà in 10.
+
+Nero A è paralizzato e il gruppo centrale di Nero è nei guai.
+
+Vale la pena di osservare come lo scambio forzante di Bianco 6 con Nero 7 prepari una difesa contro Nero B.
+
+Se Nero gioca B, Bianco può rispondere con C e a D replicare con le mosse da E a I. Qui l'intenzione di Bianco è fare uno scambio.
+
+Anche se Nero può catturare tre pietre con J, scambiare subito K con L sfrutta la scarsità di libertà per proteggere in sente il punto di taglio in M.
+
+In conclusione, Nero salva le sue pietre contrassegnate con le mosse da B a L, ma lo fa a spese dei suoi gruppi in alto e in alto a destra. Questo rende inutili Nero 1 e 3.
+
+## L'apparenza inganna
+
+**Diagramma 27** (mosse 134–139)
+
+[d1-27]
+
+*La verità non è sempre bella, né le belle parole sono sempre la verità.*
+
+—Lao Zi, *Dao De Jing*
+
+Bianco 138 sembrava un tesuji affilato, ma per Nero era sufficiente semplificare la partita con Nero 139.
+
+Anche se poi Bianco poteva attaccare le pietre contrassegnate di Nero, queste erano più forti di quanto sembrassero.
+
+**Variante 122** (per Nero 137)
+
+[v1-122]
+
+Se Nero si limita a prendersi cura del suo gruppo in alto, con 1, Bianco combatterà con le mosse da 2 a 8 e trascinerà i gruppi contrassegnati in una corsa alle libertà.
+
+Questa variante è molto complicata, ed è ciò che Bianco vuole.
+
+**Variante 123** (per Bianco 138)
+
+[v1-123]
+
+Quando Nero fece il peep in Nero A, Bianco avrebbe dovuto connettere in 1. In quel caso, rinforzare in Nero 2 sarebbe stato comunque buono per Nero.
+
+Sia Nero sia Bianco possono vivere in alto fino a 15. Il risultato in alto a destra è abbastanza simile a quello della partita, ma il risultato complessivo è un miglioramento per Bianco.
+
+Per Bianco questa sarebbe stata l'opzione migliore.
+
+**Variante 124** (per Bianco 138)
+
+[v1-124]
+
+Nero potrebbe essere tentato di provare qualcosa come 2.
+
+Nero 2 destabilizza il gruppo contrassegnato di Bianco e intanto prepara una forte resistenza contro 3 e 5.
+
+Tuttavia...
+
+**Variante 125** (per Bianco 138)
+
+[v1-125]
+
+Bianco può comunque mettere sotto pressione Nero con Bianco 3 e sacrificare in sente le pietre di taglio (dopo averle prima ingrandite con 13).
+
+Nero deve prendersi il tempo di catturare le pietre di taglio di Bianco con Nero 20, per evitare una difficile corsa alle libertà.
+
+Dopo che Bianco vive con 23, vediamo che l'attacco fallito di Nero gli fa perdere punti.
+
+**Variante 126** (per Nero 139)
+
+[v1-126]
+
+Se Nero taglia subito in 1, Bianco risponderà con 2 e 4.
+
+Gli scambi da Nero 1 a Bianco 4 sono cattivi per Nero.

@@ -1,0 +1,363 @@
+# August (3): Let Go of Unimportant Plans
+
+**Diagram 9** (Moves 42–53)
+
+[d7-9]
+
+We’ve just seen how White’s attachment at White A aimed to develop the center and use the influence of the marked stones. However, Black resisted with Black B and C and it became harder for White to do so.
+
+If White had stuck with his original plan, his best choice would have been the mediocre turn at D (which we’ll explore below). Not every plan you make, or stone you play, is important. Your plans should ideally factor in multiple contingencies, rather than focusing on a fixed goal.
+
+As Helmuth von Moltke argues in his essay, *On Strategy*, “Strategy is a system of expedients; it is more than a mere scholarly discipline. It is the translation of knowledge to practical life, the improvement of the original leading thought in accordance with continually changing situations.”
+
+When your opponent resists one plan, he has to stretch his stones further in a particular direction, and that often leaves behind a weakness at his flank. This is the weakness that you will exploit.
+
+In these sorts of situations, the natural thing to do is to change course slightly, and switch from taking influence to territory (for example). By staying detached, you becomes more flexible. Gu let go of his plans in the center and took territory in the corner up to White 52. White was still ahead.
+
+**Variation 50** (for White 42)
+
+[v7-50]
+
+If White becomes too attached to the center, he will want to continue to develop it with 1.
+
+However, after Black A and B, the center is already too small and White is over-concentrated up to 5.
+
+Black can manage his group in sente from 2 to 6, and reduce White’s small moyo while simultaneously attacking White C with Black 8.
+
+Additionally, White’s lower left group is quite thin.
+
+**Variation 51** (for White 42)
+
+[v7-51]
+
+Ignoring Black 2 to atari at White 3 is even worse for White, but this kind of thing can happen when you become too emotionally invested in a certain part of the board.
+
+Black takes over the corner with 4 and White has little to show for it.
+
+These are the pitfalls of refusing to let go.
+
+**Variation 52** (for White 42)
+
+[v7-52]
+
+If White ataris at 1 first, Black will break through the left side with the moves to 10, and the result after 12 is exactly the same as the actual game.
+
+Playing at White 3 (42) before exchanging the atari with 1 and Black 2 demonstrated a more refined technique, but both roads led to the same destination.
+
+White can’t take sente by playing 9 at A, because after Black descends to 10, White will still have to defend at B or 11.
+
+**Variation 53** (for Black 43)
+
+[v7-53]
+
+Blocking at Black 1 in order to connect at 9 is too single-minded.
+
+The hane at Black 3 seems nice, but White can save his key stone (White A) with 6 and 8, and Black is floating.
+
+When saving all of your stones leads to a bad result, you are taking a loss either way, so it’s better to sacrifice and receive something in compensation.
+
+Sometimes you have to let go of your stones, especially when they represent unimportant plans.
+
+**Variation 54** (for White 44)
+
+[v7-54]
+
+After Black bumps at Black A, if White takes care of his corner with 1, Black will push at 2.
+
+Even though White captures Black’s two stones at the bottom with White 7, Black will be satisfied with the forcing exchange at 4 and will make shape up to 8.
+
+Once again, White’s lower left group is thin.
+
+**Variation 55** (for Black 47)
+
+[v7-55]
+
+Rather than sacrificing Black’s corner stones with White 2, Black can still live in the corner with 1.
+
+This isn’t a good idea though, because the result up to White 6 favors White and Black’s marked stones are paralyzed.
+
+White’s influence over the center is overwhelmingly better than Black’s corner territory in this variation.
+
+This variation shows once again why you should let go of unimportant stones.
+
+**Variation 56** (for White 50)
+
+[v7-56]
+
+You might think that White 1 is good in terms of shape, because it’s similar to the situation we discussed in the bottom right earlier.
+
+That’s true, but it doesn’t work in practice here because Black can capture White 1 with Black 2 and 4.
+
+Even if White aims to cut from behind with 5, he’ll eventually have to repay his loan in the corner at 9.
+
+This gives Black time to sacrifice in good style up to 18, and take sente to play 20.
+
+It’s natural for Black to sacrifice the marked stones too, because White is already strong at the bottom and he only gains an extra 15 points up to 19.
+
+Meanwhile, Black’s group is incredibly thick and White’s potential on the left has become Black’s territory. This is an excellent result for Black.
+
+**Variation 57** (for White 52)
+
+[v7-57]
+
+White can also consider jumping at 1, but then descending at A will be sente for Black later because it aims to squeeze and capture with B to F.
+
+That’s why clamping at D (White 52 in the game) was best, even though it leaves a big endgame move at F.
+
+## Play Safely Against Strength
+
+**Diagram 10** (Moves 54–56)
+
+[d7-10]
+
+White’s invasion at 54 was well timed and Black fortified the corner with 55.
+
+Since White was already ahead and Black 55 was low, White regarded 54 as a forcing move and immediately sacrificed it with 56. You should play safely against strong positions to avoid severe attacks.
+
+**Variation 58** (for Black 55)
+
+[v7-58]
+
+If Black attaches at 1, White can easily connect under with 6 and 8.
+
+Black’s influence isn’t especially useful, because it’s hard to enlarge his moyo at the top.
+
+White’s influence at the bottom limits Black’s potential in the center, and White can also invade easily at A or B later.
+
+If Black 1 is at 7, White trades for the corner with Black 5.
+
+**Variation 59** (for Black 55)
+
+[v7-59]
+
+Blocking at Black 3 is also conceivable, but White will be happy to swallow up Black A through to White 10.
+
+**Variation 60** (for White 56)
+
+[v7-60]
+
+Jumping out with White 1 isn’t a good idea.
+
+Black can follow White with Black 2 and 4, and White’s three stones end up floating in the center.
+
+White A will be isolated after Black plays at B, but White doesn’t have time to defend.
+
+If White attaches at C at any time, Black can counter with D.
+
+Since Black has a strong position at the top (marked), White should play safely and avoid starting a running battle with 1.
+
+**Variation 61** (for White 56)
+
+[v7-61]
+
+Attaching underneath with White 1 is more common than attaching on top (at Black 4).
+
+This technique also aims to sacrifice a stone, by playing on the less important side first, but Black can use Black A to resist with 2 and 4. This makes B and C miai.
+
+White will end up with a heavy group no matter where he plays next.
+
+Tactics like this are possible when you have a stone like Black A on the second line.
+
+**Variation 62** (for White 56)
+
+[v7-62]
+
+The atari at Black 4 is what White wants, and it’s too passive in this situation.
+
+White will be happy to play forcing moves at 5 and 7, while sacrificing 1.
+
+By allowing White to play 5, Black is placing too many stones on the second line and failing to make use of his nearby strength (marked).
+
+## Probe Your Opponent’s Weaknesses
+
+**Diagram 11** (Moves 57–71)
+
+[d7-11]
+
+White sacrificed White A with 58 to 64. The trade was acceptable for both, and White maintained his lead.
+
+Black took sente, but he used it to push at 65, which was questionable. Reinforcing at B or C would have been better.
+
+White activated White D with 66 at the opportune moment and, even though Black’s hane at 67 was the right response, descending to the first line with White 68 was an incredibly clever and unexpected jab.
+
+Blocking at Black 69 was unavoidable and White consolidated his lead with 70.
+
+Black 71 reinforced Black’s weak group while reducing White’s potential at the bottom.
+
+When White probed Black’s weaknesses with White 66 and 68, he mainly wanted to see how Black would respond, but when Black resisted with 69 White seized the opportunity to take profit.
+
+**Variation 63** (for Black 57)
+
+[v7-63]
+
+The hane on the other side, at Black 1, doesn’t follow the direction of play.
+
+Black can’t easily build territory on the right side, because White has already played in the bottom right and Black’s bottom right corner stones are low.
+
+Once White’s center group becomes strong with 6 and 8, Black’s potential at the top is reduced and it becomes easier for White to invade around A later.
+
+**Variation 64** (for White 66)
+
+[v7-64]
+
+Cutting at White 1 doesn’t work anymore after Black A.
+
+White shouldn’t respond to Black A with the bulge at B, because Black will be very happy to enlarge his left side from C to G.
+
+As you can see, there is more potential on the left side than at the bottom.
+
+**Variation 65** (for Black 67)
+
+[v7-65]
+
+Falling back to Black 1 before exchanging A for B is too soft.
+
+White will be happy to connect under with 2, and Black still needs to spend another move at 3 to connect his stones.
+
+Black has gained nothing on the left side and has ended in gote, so this variation is bad for Black.
+
+Instead of Black 1, if Black hanes on the other side with B, White will step out towards the center at Black 3.
+
+**Variation 66** (for White 68)
+
+[v7-66]
+
+Moving the marked stones out with White 1 and 3 is a little heavy.
+
+Black will be satisfied with his strong wall up to 8.
+
+Black has large endgame moves at either A or B (depending on the situation), so descending to A with White 68 in the game was much better.
+
+**Variation 67** (for Black 69)
+
+[v7-67]
+
+If Black connects at 1 in response to White A, White will cut at 2.
+
+Black eventually has to come back and defend at 5, because the ladder starting with 5 at White 6 doesn’t work and the net at 8 will meet White’s atari at Black 5.
+
+White can save his cutting stones up to 8, and Black’s marked stones are in trouble.
+
+Black B is napping in this variation and White can still cut at C. This is why Black B was questionable.
+
+## Secretly Cross at Chencang
+
+**Diagram 12** (Moves 72–79)
+
+[d7-12]
+
+One famous episode in Chinese history occurred when Liu Bang (later the founder of the Han Dynasty) asked his general, Han Xin, to plan an attack on the Western Chu Kingdom, whose army was led by Zhang Han.
+
+Han Xin sent some men to make a show of repairing the road along the mountain pass, while secretly preparing a detachment to sneak across at Chencang.
+
+Zhang Han’s scouts spotted the workers repairing the road and, assuming that Liu Bang’s army was eventually going to approach from that direction, he sent his forces to prepare a defense.
+
+While he was distracted by this decoy, Han Xin and his troops crossed at Chencang and successfully executed a surprise attack on Zhang Han’s divided forces, from an unexpected direction.
+
+These events are said to have transpired in 206 BC, and the story later formed the basis of one of the *Thirty-six Stratagems*; “Openly repair the road, but secretly cross at Chencang.”
+
+To put it more succinctly, the strategy is to use a decoy to distract your adversary and divide his attention, and then suddenly attack his weak point while his focus is elsewhere.
+
+The iron pillar at Black 73 was a strong defense against White’s invasion at 72, but 72 was a decoy.
+
+The hane at White 74 came swiftly, and the ladder starting at A didn’t work because 72 was a ladder breaker!
+
+It was difficult for Black to defend cleanly, so he was forced to sacrifice two stones with 79. This sacrifice tactic allowed him to maintain his balance and was quite skillful, but White still gained ground with his cunning stratagem at the top.
+
+**Variation 68** (for Black 73)
+
+[v7-68]
+
+Even if Black anticipates the ladder and attacks from above with 1 (which maintains Black’s ladder), White can break out with the attachments at 2 and 4.
+
+Black 7 and 9 are stylish haengma, but White still breaks into the center without any worries.
+
+After White 16, A and B are miai for White, and the possibility of the ladder has been rekindled.
+
+This result is good enough for Gu, so he wasn’t particularly worried about Lee discovering his strategy.
+
+**Variation 69** (for Black 73)
+
+[v7-69]
+
+If Black hanes at 3, White can try to settle his group with the counter-hane at 4.
+
+Black might resist with 5 and 7, but then White can break out into the center with 8 to 16.
+
+This result is also good for White, and capping at Black 1 isn’t a good tactic.
+
+**Variation 70** (for Black 73)
+
+[v7-70]
+
+If Black plays the kosumi at 1, instead of the knight’s move in the previous variation, White can easily run into the center with 2 and 4.
+
+**Variation 71** (for Black 79)
+
+[v7-71]
+
+Instead of sacrificing with Black 79 at A, extending at 1 is heavy and Black will become embroiled in a difficult fight.
+
+White can push with 2 and 4 in sente, before pressing Black’s marked stones with White 6.
+
+Black is in trouble up to White 6 and once again we see the advantages of a sacrifice strategy, by juxtaposition with this failure.
+
+## Strengthen Yourself to Weaken Your Opponent
+
+**Diagram 13** (Moves 80–96)
+
+[d7-13]
+
+Black sacrificed in sente from White 80 to Black 83, and lightly defended his cutting point with 85, while also connecting his groups at the top and the bottom. Black was planning to meet a cut at A with B to D.
+
+Descending cleanly to White 84 demonstrated good technique. Black’s left side potential was all gone, and White profited from capturing Black’s marked stones.
+
+This result was satisfactory for White, and White was still in the lead. The consolation for Black was that, by sacrificing, he had made himself stronger in the center from 77 to 85. This had the effect of indirectly weakening White E.
+
+White moved out lightly with 86, which was an appropriate haengma considering that Black was now strong everywhere. When you sacrifice your weak stones, you end up with fewer weaknesses, even if you lose territory. This means you can aim to recoup your losses later, by using your power to attack.
+
+Black 87 aimed to cut at F, so the kosumi at White 88 became necessary.
+
+Black wasn’t thick enough to capture White, so he capped at Black 89 to develop the center instead. White raised a flag with 96.
+
+**Variation 72** (for White 82)
+
+[v7-72]
+
+White wants to break through into Black’s center, but White 1 and 3 are too greedy.
+
+Black 4 and 6 form a beautiful combination, which traps White in a spiral ladder.
+
+Instead of White 9, if White continues towards the edge with Black 10, Black will block his path with A to C and, after he captures at White 9, squeeze with Black D.
+
+Instead of White 1, if White pushes at 3, it’s still a ladder after Black 4.
+
+**Variation 73** (for White 84)
+
+[v7-73]
+
+Pushing at White 1 is also conceivable, but then Black can exchange 2 to White 7 in sente, while aiming indirectly at White A.
+
+Black 8 is a key place for developing Black’s moyo at the top, and White A is in danger of being swallowed whole.
+
+**Variation 74** (for White 86)
+
+[v7-74]
+
+Jumping out with White 1 is too heavy in this situation.
+
+Black will exchange the peep at 2 in sente, to make White even heavier, and then attack with Black 4.
+
+White can’t easily connect because Black 12 threatens to save Black A. So White 13 is necessary and Black can develop the center while attacking up to 16.
+
+Instead of White 13, if White cuts at B, Black C, White at Black 14 and Black at White 13 captures the marked stones.
+
+**Variation 75** (for White 94)
+
+[v7-75]
+
+Flying out with White 1 is too thin.
+
+Black can separate White’s stones with Black 2 and 4, and the context of this fight is highly favorable for Black.
+
+Black’s marked influence will be very helpful in any fight that starts in this part of the board.

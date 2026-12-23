@@ -1,0 +1,333 @@
+# July (5): Sometimes the Empty Triangle Is Powerful
+
+**Diagram 17** (Moves 103–112)
+
+[d6-17]
+
+It was too early to save White’s three stones with the atari at 104. White should have just connected at 108 instead. Jumping to Black 107 was very sharp, and it punished White’s mistakes at 104 and 106.
+
+Connecting at White 108 is usually a good idea, because it saves two stones while threatening to cut at Black 109 and makes good shape up to 111. However, after exchanging White 104 to Black 107, White 108 should have been at 110. Black was given an opportunity to catch up with 109 at A. Unfortunately, he squandered his chance with Black 109.
+
+The empty triangle at White 112 was a brilliant move which reverberated around the board, and Black’s marked groups were left bobbing in the wake. White 112 prevented the ladder starting at B, while simultaneously making miai of C and D.
+
+In the opening, making good shape is usually more important in terms of efficiency, but in the middle game the most important question is whether a move works or not. If careful reading reveals a key point where different sequences overlap, you should play there in spite of any aesthetic sensitivities.
+
+**Variation 103** (for White 104)
+
+[v6-103]
+
+Instead of White 104 in the game (at 3 in this variation), White should have just connected at 1.
+
+Black doesn’t have anything better than 2, because his group has become inflexible.
+
+If White continues with 3 and 5, it’s not especially hard for Black to save his triangled group with A, but Black’s center group (squared) will still be weak afterwards.
+
+Continuing...
+
+**Variation 104** (for White 104)
+
+[v6-104]
+
+Pushing at White 7 is severe and if Black blocks at 8, he’ll have his hands full with White 11 to Black 18.
+
+White’s clamp at 19 captures Black’s marked stones, which gives White a firm lead.
+
+If Black cuts at A, White will counter-atari with B.
+
+**Variation 105** (for White 104)
+
+[v6-105]
+
+Falling back to Black 8 is a more balanced response. Both players want to take sente to play around A, but Black isn’t completely alive after White 11.
+
+Black can live with 12 at 20, which makes B and C miai, but White will take sente and press at A.
+
+Black’s combination from 12 to 16 involves a sacrifice tesuji to take sente. White should cut with 13 and 15, but Black eventually manages to cap at 18.
+
+White takes compensation with 19 and Black needs to live with 20. Up to White 21, the result is slightly better for White.
+
+If White cuts at B, Black can live with C to E. However, if Black neglects to defend with 20, White will strike at F and capture Black’s group.
+
+**Variation 106** (for Black 107)
+
+[v6-106]
+
+Instead of Black 107 in the game, cutting at 1 is also conceivable, but White can resist with the hane at 2.
+
+If Black continues with 3 and 5, he’ll find himself in deep trouble after White 6.
+
+**Variation 107** (for Black 107) – 9 at a; 16 at 8
+
+[v6-107]
+
+Resisting with Black 3 to 7 is also conceivable, but starting a ko with White 12 is a stern defense.
+
+Black needs to answer at 15, but the ko is still a big burden for Black.
+
+White has a ko threat factory in the lower right corner, because he can threaten to capture Black’s marked stones. Black is still in big trouble.
+
+Instead of Black 15, if Black ends the ko by connecting at White 8, White will extend at 15 and capture Black’s lower left group.
+
+**Variation 108** (for White 108)
+
+[v6-108]
+
+White should connect at 1 instead of 3 (108 in the game), and Black will cut at 2.
+
+However, connecting at White 3 is an overplay, because Black 4 makes miai of A and B, and things become difficult.
+
+If White jumps at C next, Black will take a liberty with D, helping his marked stones indirectly.
+
+**Variation 109** (for White 108)
+
+[v6-109]
+
+Instead of rescuing the marked stones, as in the previous variation, White should simplify the game with 3 and 5.
+
+Black can capture at 4, but the overall game is still good for White, because Black didn’t gain anything after cutting at A.
+
+**Variation 110** (for Black 109)
+
+[v6-110]
+
+Rather than connecting solidly at A (Black 109 in the game), extending outwards with 1 is more flexible.
+
+If White tries to resist at 2 and 4, Black can counter-attack with 5.
+
+As you can see, White will lose the capturing race up to Black 15. Therefore, White 2 and 4 are overplays.
+
+**Variation 111** (for Black 109)
+
+[v6-111]
+
+If White pushes and cuts with 6 and 8, reinforcing at Black 11 is the right move, and Black comes out better when trading the marked stones.
+
+Instead of Black 11, if Black connects at White 12, White will cut at A. That makes Black 11 and B miai, so Black’s whole group will die.
+
+**Variation 112** (for Black 109)
+
+[v6-112]
+
+The knight’s move at White 6 is also conceivable. If Black just pushes at 7, White can cut with 10 and 12.
+
+Pushing at Black 13 is better than cutting at White 14, but the result up to 14 favors White. Black can do better than this.
+
+Black may consider turning at A instead of 7, but White will still cut with 10 to 12 and the result will be similar.
+
+**Variation 113** (for Black 109)
+
+[v6-113]
+
+Attaching at Black 7 is a shrewd tesuji which helps to tide Black over.
+
+Black will be happy to weather the storm and live comfortably up to 13.
+
+**Variation 114** (for Black 109)
+
+[v6-114]
+
+If White ataris at 10, the hane at Black 11 is the right response.
+
+White can still capture Black’s six stones up to White 18, but he’s already lost seven stones in the center.
+
+Furthermore, Black has sente to play at 19, so the result is very disappointing for White.
+
+**Variation 115** (for Black 109)
+
+[v6-115]
+
+Connecting calmly at White 4 is also possible.
+
+However, Black can capture White’s marked cutting stones with Black 5 and 7, and White’s attack runs out of steam without gaining anything.
+
+**Variation 116** (for Black 109)
+
+[v6-116]
+
+If White attaches at 2, Black can isolate White’s marked stones with Black 3 and 5.
+
+This variation is also good for Black.
+
+**Variation 117** (for Black 109)
+
+[v6-117]
+
+White’s best response is to connect at 2 first, before connecting at 4.
+
+Cutting with White 8 and 10 arranges to trade the marked groups, and Black 11 is necessary to avoid being caught in a ladder.
+
+White can squeeze Black in sente with White 12 to 20, and then take a big point with 22.
+
+The game is slightly better for White up to 22, but Black is satisfied with the negotiations.
+
+After Black captures White’s marked stones he becomes quite thick and powerful in the center, which means he’ll be able to attack White at A soon.
+
+White will endure the attack, because he can still attach at B in the corner, but Black will profit.
+
+If White wants to strengthen his right side group after Black 21, he can exchange C to F in sente, and then play A. However, White A isn’t quite sente, so Black will play at White 22. Jumping at White 22 is better than C.
+
+**Variation 118** (for White 112)
+
+[v6-118]
+
+Jumping to White 1 forms a more pleasing shape than the empty triangle at A (112 in the game).
+
+If Black connects at 2, White will still be able to cut and capture with 3 to 9 and the game will be practically over.
+
+However, Black 2 is a mistake and Black can do better...
+
+**Variation 119** (for White 112)
+
+[v6-119]
+
+Black 2 and 4 constitute a powerful counter, and White’s marked center stones are captured up to Black 10.
+
+After Black 10, A and B are miai.
+
+This variation shows why White didn’t make shape with 1 in the game.
+
+## Winners Can Be Generous
+
+**Diagram 18** (Moves 113–124)
+
+[d6-18]
+
+The attachment at Black 113 was a well timed probe. Gu Li spent a long time thinking at this stage, and was eventually able to minimize the damage with this move, but there was no way to completely resolve the crisis.
+
+Trading with White 114 was an excellent response, and Black 115 to White 120 followed a one-way street. After White 120, Black 121 and White 122 were miai, so Black was still in trouble.
+
+The players exchanged the marked stones with Black 121 and White 122, but White gained much more than Black. White didn’t just take profit with 122, he also made his right side group powerful. It became easier for him to bully Black’s bottom right corner with A. Remember that thickness still pays in the endgame.
+
+Invading at Black 123 was more aggressive than capping at B, but it was appropriate considering the circumstances. Black was behind, so he needed to complicate the game.
+
+Peeping at White 124 was typical of Lee Sedol’s style of play. He doesn’t usually retreat or avoid fighting unless the circumstances are dire.
+
+However, in this case, he should have appraised the situation more calmly. White was winning by a few points on the board (not counting komi) before Black 123, so he could afford to be generous.
+
+When Lee Changho 9 dan was at the height of his powers, he was very good at wrapping up this sort of ‘won’ game. He used his great positional judgment and technique to simplify his games and maintain the lead when he was ahead. He would gladly give up points to secure a certain victory.
+
+Because of that, he almost never lost a game when he was ahead like this, and many of his opponents gave up on their games quite easily, even if they were only slightly behind.
+
+Lee Changho’s reputation was such that other players lost their fighting spirit when they were behind.
+
+Instead of White 124, White should have sacrificed White C by attaching at D, in exchange for a clearer game.
+
+**Variation 120** (for Black 113)
+
+[v6-120]
+
+The hane at Black 1 doesn’t work as well as the attachment at A (113 in the game).
+
+White will push through with 2 and 4, and Black can’t afford to form a bamboo joint with 5.
+
+Pinching at White 6 is a decisive tesuji, and Black can’t save his marked stones on the right after White 10.
+
+**Variation 121** (for Black 113)
+
+[v6-121]
+
+If Black tries to save the marked stones with 9, White 10 makes miai of Black 11 and White 12.
+
+White can move out with 12 and 14, and Black’s center stones are in deep trouble.
+
+**Variation 122** (for Black 113)
+
+[v6-122]
+
+Apparently Gu misread the continuation when he played at Black A (109 in the game).
+
+Earlier on, he thought that White would move out with 6 and 8, and that the fight would be playable for Black up to 13.
+
+However, as we saw in the previous variation, White can pinch at B instead of pushing at 6. Once Gu found that move (after White C), it was already too late.
+
+**Variation 123** (for Black 113)
+
+[v6-123]
+
+The exchange of White 6 for Black 7 fills White’s liberties, so he can’t pinch at 8 anymore after Black 7.
+
+When liberties are short, you need to be very careful about filling them without a good reason.
+
+Black wins the capturing race with 11.
+
+**Variation 124** (for Black 113)
+
+[v6-124]
+
+Black can consider connecting at 5.
+
+The result up to White 8 will be a trade which is quite similar to the actual game.
+
+However, the sequence in the game was slightly better for Black, because the exchange of A for B benefited Black.
+
+**Variation 125** (for Black 113)
+
+[v6-125]
+
+If Black just makes shape with 1 (or A, or B), White can connect his stones with 2.
+
+Black’s marked group is in danger after White 4.
+
+**Variation 126** (for White 114)
+
+[v6-126]
+
+When Black probes at Black A, pushing at White 1 looks like a strong move, but it’s an overplay.
+
+Black can reinforce his cutting point while attacking with 2, and he can counter-attack with 4 to 8.
+
+White’s marked center stones are heavy and isolated.
+
+**Variation 127** (for White 114)
+
+[v6-127]
+
+If White extends at 5, Black can connect at 6, and the game will become complicated.
+
+Black can move Black A out later, and he can also try to connect the marked stones on the left side.
+
+Above all, White’s left side territory will probably be damaged or destroyed, so this is an extremely risky way of playing.
+
+**Variation 128** (for White 120) – 11 at a
+
+[v6-128]
+
+It would be greedy to save the marked stones with White 1 instead of extending to Black 2 (White 120 in the game).
+
+Black 2 and 4 are stalwart moves which fill White’s liberties, and Black can reverse the game up to 12.
+
+White can still save his center group by playing at A, but his loss in the center is already substantial.
+
+**Variation 129** (for White 124)
+
+[v6-129]
+
+Considering White’s lead in the game, he should have sacrificed White A by attaching at 1.
+
+The net result of the trade up to White 9 is a loss of approximately 4–5 points for White, but White can sustain this loss and still has a comfortable lead with komi.
+
+This is a safer and better way to win than getting embroiled in a dangerous fist fight with Black.
+
+Instead of White 1, capping at B leaves White a little thin. Even when sacrificing, you need to play firmly.
+
+**Variation 130** (for White 124)
+
+[v6-130]
+
+Let’s evaluate the position after White sacrifices White A.
+
+**Black:**
+
+Top right: 55, bottom: 24, and center: 16.
+
+Total: *95 points*.
+
+**White:**
+
+Left side: 59, right side: 33, and komi: 7.5.
+
+Total: *99.5 points*.
+
+It’s White’s turn, so White is winning quite comfortably even after sacrificing.
+
+If you look around the board after White B (9 in the previous variation), you’ll see that White’s groups are all strong and there isn’t anywhere for Black to make trouble or catch up. White’s lead is solid.

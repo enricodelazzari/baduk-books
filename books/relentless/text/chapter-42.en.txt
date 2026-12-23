@@ -1,0 +1,347 @@
+# April (3): Sometimes Retreat Is Best
+
+**Diagram 13** (Moves 61–72)
+
+[d4-13]
+
+The result up to White 62 was acceptable for both players, and the game was still well balanced. Immediately after the game, Lee said that he regretted White 64, but it doesn’t seem to be bad.
+
+Black 67 was the right response to White 66, and Black was probably content with the additional corner territory. White was able to connect at 68 in compensation, so the game was still even.
+
+Black’s attachment at 71 was satisfying, and he became stronger on the outside with the sequence that followed. Nobody likes to play moves like White 72, but sometimes there are no better options. It takes a certain maturity to know when to fall back and defend staunchly, even if it feels blunt and uninspired.
+
+*Sometimes retreat is best* is the last and most famous of the *Thirty-six Stratagems*, giving rise to the well known Chinese saying, “Of the Thirty-six Stratagems, retreat is best.” This doesn’t just refer to running away, but also knowing when to avoid meeting a strong opposing force head on; retreating only temporarily in order to regroup and await a better moment to fight.
+
+Lee later said that Black 69 and 71 were questionable, and that Black should have played at A to reduce White’s left side instead. It seems, however, that Gu was satisfied with his moves in the game.
+
+**Variation 55** (for White 64)
+
+[v4-55]
+
+Lee said that he should have played White 64 at 1.
+
+The merit of White 1 is that it helps to preserve the power of White’s influence. White doesn’t have any weak groups now, so it will be easier for White to fight if Black tries to reduce the left side at A or B.
+
+White 1 also intensifies the aim of invading at C or D later, and Black’s top left group is still a bit weak.
+
+**Variation 56** (for White 64)
+
+[v4-56]
+
+Pushing at White 1, before playing 64 in the game, is the wrong move order.
+
+Black will let White live in the corner, with 3 to 11, and can later strike back at Black 12.
+
+A and B are miai, so White can’t cut at B. If White plays A to C, Black can exchange D for E. Since F to I is sente for Black (threatening the corner), White will be left with a troubling weakness at J.
+
+If Black reinforces around K during negotiations in the center, the marked stones will be endangered.
+
+**Variation 57** (for Black 65)
+
+[v4-57]
+
+If Black responds to White A with Black 1, White will be happy to connect at 2 to live in the corner up to 6.
+
+The exchanges from White 4 to 6 leave bad aji inside Black’s territory. For example, White can clamp at B later.
+
+**Variation 58** (for Black 67) – 15 at a
+
+[v4-58]
+
+Cutting at Black 1 is an overplay.
+
+Black’s shape up to 5 is hideous, and Black will lose the capturing race in the corner after White 16.
+
+The marked stones are all dead.
+
+**Variation 59** (for White 72)
+
+[v4-59]
+
+White shouldn’t try to fight with 1 to 5, because Black will counter-atari at 4 and isolate White’s marked stones up to Black 6.
+
+White’s once proud thickness is now in serious danger.
+
+When the position doesn’t favor fighting, it’s better to be patient and wait for future opportunities.
+
+## The Threat Is Stronger than the Execution
+
+**Diagram 14** (Moves 73–76)
+
+[d4-14]
+
+It looks like Lee thought the game was favorable for White at this point, so he chose the simple attachment at 76. If he’d thought that he was behind, he would have played at A or B instead—both of which would have led to a more complicated game.
+
+Some readers may look at White’s marked group in the lower right now and conclude that White’s influence wasn’t powerful, because it looks very small. However, we should remember that White created this group in a part of the board where Black had a four to one advantage, and that White subsequently took sente three times (after Black C, D and 75).
+
+White’s group was powerful, but the profit has been realized in other parts of the board—both in terms of points and by limiting the scope of Black’s actions. It’s important to understand that every decision involves some sort of tradeoff in Go.
+
+The mere presence of White’s power earlier in the game constrained Black’s choice of strategies and led to the current position. As the chess grandmaster Aron Nimzowitsch was fond of saying, “The threat is stronger than the execution.”
+
+**Variation 60** (for White 76)
+
+[v4-60]
+
+Attaching at White 1 is conceivable.
+
+If Black answers normally, with 2 to 6, White will be happy to complete a large territory up to 7.
+
+This variation is slightly better for White than the actual game.
+
+**Variation 61** (for White 76)
+
+[v4-61]
+
+Black could also think about resisting with 2 to 6.
+
+Even though Black captures a stone with 8, the result up to White 9 is also successful for White, because he secures a very large territory on the left side.
+
+**Variation 62** (for White 76)
+
+[v4-62]
+
+Reinforcing with White 1 and 3 is slack. Black will take sente and reduce the left side with 4.
+
+It will be hard for White to attack Black 4, because it is Black’s only weak group.
+
+Notice how Black 4 makes it very difficult for White to connect the marked stones.
+
+When stones are more than one line apart both vertically and horizontally, you can usually separate them by playing at one of the middle points (Black 4, A or B in this case). We call this a bad relationship.
+
+Knight’s moves and jumps (long and short) are common shapes when developing, because they’re harder to separate in this way. That’s because they only stretch out in one direction at a time.
+
+**Variation 63** (for White 76)
+
+[v4-63]
+
+White could also consider playing at 1. This diagonal move is bigger and more important than it looks.
+
+In addition to strengthening White’s group at the top, it also dampens Black’s ambitions of invading or reducing the left side because it weakens Black’s top left group considerably.
+
+## Caution Is Both Friend and Foe
+
+**Diagram 15** (Moves 77–82)
+
+[d4-15]
+
+*The sense of danger must not disappear: the way is certainly both short and steep, however gradual it looks from here; look if you like, but you will have to leap.*
+
+—W. H. Auden, *Leap Before You Look*
+
+The hane at Black 79 was a big endgame move. We can see from this that Gu thought the game favored Black. If he’d thought that the game was better for White, he would have looked for a more aggressive tactic to reduce White’s left side.
+
+White 82 was too cautious, and was a questionable move. Lee doesn’t normally play like this unless he has a clear lead. He might have thought White was ahead, but (as we’ll see later) Black’s thickness gave him invisible potential.
+
+Instead of the kosumi at White 82, playing at either A or B would be more active.
+
+**Variation 64** (for Black 79)
+
+[v4-64]
+
+Since White didn’t play at the top, reinforcing with Black 1 and 3 is also a good idea (instead of 79).
+
+Let’s evaluate the position at the time of White 82 above...
+
+**Variation 65** (for White 82)
+
+[v4-65]
+
+White should have played at 1. If Black attaches at 2, securing the left side with White 3 is satisfactory.
+
+**Black:**
+
+Right side: 44, lower side: 19, and top to center: 2.
+
+Total: *65 points*.
+
+**White:**
+
+Left side: 48, upper side: 13, lower side: 4, and komi 7.5.
+
+Total: *72.5 points*.
+
+It’s Black’s turn and Black has more potential in the center, so the game is actually closer than it looks. However, as we can see, White has more territory and is slightly ahead.
+
+**Variation 66** (for White 82)
+
+[v4-66]
+
+If Black invades the left side or the corner—with 2 to 6 for example—White can let him live small and attack Black’s top group with White 9.
+
+Up to White 17, White compensates for the territorial loss in the lower left while erasing Black’s potential in the center.
+
+The result is even.
+
+**Variation 67** (for White 82)
+
+[v4-67]
+
+Reinforcing at White 1 isn’t a good idea.
+
+Black can easily develop the center with 2 to 6 and this variation is good for Black.
+
+## Gu Li’s Ingenious Probe
+
+**Diagram 16** (Moves 83–89)
+
+[d4-16]
+
+The attachment at Black 83 was an ingenious probe. This exchange was of great help to Black later in the endgame. It’s difficult to come up with this kind of move and falling back to White 84 was unavoidable.
+
+White 88 protected A in sente, but gaining Black 89 as part of the natural flow of play was enough for Black.
+
+**Variation 68** (for White 84)
+
+[v4-68]
+
+If White responds to Black A (83) at White 1, Black will be able to live in the corner with the moves up to 16.
+
+Note that blocking at B (aiming at C to E) will be sente for White.
+
+**Variation 69** (for White 84)
+
+[v4-69]
+
+Attaching at White 13 is worth considering, but Black will still be able to live in seki up to 20.
+
+This is worse for White than the previous diagram, because he will lose territory on the left side when Black plays at A later.
+
+**Variation 70** (for White 84)
+
+[v4-70]
+
+It’s very hard for White to capture Black’s stones in the corner.
+
+White may try 7, but Black lives with the sequence to 14.
+
+**Variation 71** (for White 84)
+
+[v4-71]
+
+Instead of capturing the cutting stone at A in the previous variation, White might try to capture the corner with the clamp at 13.
+
+Black can’t make two eyes in the corner after White 15 and 17, but the position is not that simple and we need to be mindful of our own weaknesses when attacking.
+
+The variations are long, but let’s have a look to make sure that White can’t win the capturing race...
+
+**Variation 72** (for White 84)
+
+[v4-72]
+
+Cutting at Black 18 is a clever asking move.
+
+The sente exchange of Black 20 for White 21 effectively gains Black a liberty in the capturing race, and White is captured up to Black 38.
+
+If White plays 37 at A, Black at White 37 wins the race. If White tries 37 at B instead, Black A wins again.
+
+**Variation 73** (for White 84)
+
+[v4-73]
+
+It’s also worth considering the flanking maneuver at White 33, turning to attack Black’s marked stones instead.
+
+Black will cut at 34 and can still win the capturing race with the precise combination of 38 to 42.
+
+Playing White 33 at 35 leads to a very similar result after Black 36, because White 33 and Black 34 are miai next. White will face the situation in either this or the previous variation, and Black will win the capturing race either way.
+
+**Variation 74** (for White 84)
+
+[v4-74]
+
+Extending to White 19 denies Black an extra liberty, but leaves behind bad aji of another kind.
+
+After White 23, Black 24 is a crude yet powerful move, which makes miai of White 25 and Black 26.
+
+Since the ladders starting at both A and B favor Black, White is in trouble.
+
+Once Black blocks at 26, White has fewer liberties than in the previous variations, so preventing Black’s atari at C doesn’t achieve anything and White dies.
+
+**Variation 75** (for White 84)
+
+[v4-75]
+
+Struggling to gain liberties with White 25 to 27 accomplishes nothing.
+
+Eventually White needs to go back to defend at 29, allowing Black to wrap up the situation nicely with 30 and 32.
+
+White loses the capturing race yet again.
+
+As we can see from the foregoing analysis, White A ends in failure, which means Black can live in the corner.
+
+**Variation 76** (for White 86)
+
+[v4-76]
+
+White can’t resist Black A (85 in the game) with the hane on the inside at White 1.
+
+Black will fight back with 4 and 6, and will capture White’s marked stones up to Black 10.
+
+**Variation 77** (for White 88)
+
+[v4-77]
+
+If White doesn’t defend his group at the top after Black extends to Black A (87), Black can cut at 2 and destroy White’s shape up to 5.
+
+White has only one eye, and Black will even be able to save his marked stones by playing at B later.
+
+**Variation 78** (for White 88)
+
+[v4-78]
+
+It would have been better for White to defend at 1.
+
+This preserves endgame possibilities for later, like White’s small monkey jump at A.
+
+If Black tries to save his cutting stones with B, White is ready to counter with C to G.
+
+**Variation 79** (for Black 89) – 19 at 6
+
+[v4-79]
+
+Blocking at Black 1 looks like it secures a bigger corner for Black, but it leaves behind bad aji.
+
+White will poke at the corner, with 2, 4 and 6, until Black’s position gives way—one way or another.
+
+For example, White will be very happy to reduce Black’s corner territory in sente with the moves through to 25.
+
+He can then use sente to take a big point, like White 26.
+
+**Variation 80** (for Black 89) – 19 at 6
+
+[v4-80]
+
+Black can’t cut and capture White’s stones with Black 21.
+
+If he tries to do so, White will counter with 22 and it will be Black who is captured up to White 26.
+
+**Variation 81** (for Black 89) – 13 at 8
+
+[v4-81]
+
+Switching to the atari at Black 9 doesn’t help Black.
+
+The sequence up to White 16 is severe, and if Black connects at A next, White can capture Black’s whole dumpling shape (marked) with B.
+
+**Variation 82** (for Black 89)
+
+[v4-82]
+
+Even if Black connects solidly at 5 and plays to capture the invaders with 7 and 9, White 10 is still effective.
+
+After White 10, Black 11 and White 12 are miai, and White is satisfied.
+
+## Stay Connected
+
+**Diagram 17** (Moves 90–101)
+
+[d4-17]
+
+After reducing the right side in sente up to Black 95, White returned to harassing Black’s center dragon with White 96 to 100. Forming a bamboo joint with Black 99 and 101 was good style, staying connected and strong.
+
+**Variation 83** (for Black 101)
+
+[v4-83]
+
+Black shouldn’t try to cut off White A with Black 1 and 3.
+
+Black’s group will be split in two by White 4 and 6, and the result is bad for Black.

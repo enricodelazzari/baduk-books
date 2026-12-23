@@ -7,6 +7,7 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 |---|---|---|---|
 | [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian | Public domain |
+| [Relentless: Lee Sedol vs Gu Li](https://gogameguru.com/relentless/) | Younggil An, David Ormerod, Josh Hoak | English, Italian (in progress) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
 ## Shape Up!
 
@@ -41,12 +42,28 @@ Changes to the original:
 - the Japanese words are written as the author does, also in the translation;
 - the Italian text is an automatic translation, checked against the English but not by a professional translator.
 
+## Relentless
+
+The whole book, published by Go Game Guru in 2016, but for the lists of contents and principles and the dedications.
+Each game is divided into some chapters. The Italian translation is made one game at a time: the other
+chapters are in English until then.
+
+Changes to the original:
+
+- the diagrams are SGF files, and one below the other. Moves have their true number, where the book writes only the last
+  two digits, and the stones drawn in the text are words: "Black 141";
+- references to pages became references to chapters;
+- a few misprints were corrected, and notes, which start with "Note of this edition", tell the important ones;
+- the Italian text is an automatic translation, checked against the English but not by a professional translator.
+
+The authors and the publisher did not take part in this edition and have not approved it.
+
 ## Corrections
 
 Mistakes in a translation or in a diagram can be reported in the
 [issues](https://github.com/enricodelazzari/baduk-books/issues). [FORMAT.md](FORMAT.md) describes the files,
 each book has a glossary with the terms of the translation ([Shape Up!](books/shape-up/glossary.md),
-[The Game of Go](books/game-of-go/glossary.md)), and `python3 check.py` checks
+[The Game of Go](books/game-of-go/glossary.md), [Relentless](books/relentless/glossary.md)), and `python3 check.py` checks
 that the languages and the diagrams agree.
 
 The app downloads the books from here, and offers an update when their version in `books/index.json` changes:
@@ -55,6 +72,9 @@ run `python3 check.py --update` after every change to a book.
 ## Licence
 
 Shape Up!, its translation and the other files are under the licence [CC BY-SA 4.0](LICENSE).
+
+Relentless, with its translation, diagrams and notes, is under the licence
+[CC BY-NC-SA 4.0](books/relentless/LICENSE.md): it cannot be used for commercial purposes.
 
 The Game of Go is in the public domain. What this edition adds to it (translation, diagrams and notes) can be used
 freely too, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

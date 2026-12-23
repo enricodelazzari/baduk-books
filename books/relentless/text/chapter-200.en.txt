@@ -1,0 +1,301 @@
+# Glossary
+
+**Before you start,** the pieces in Go are called ‘stones’, and *italicized* words in the definitions also appear in this glossary.
+
+It’s useful to know that the center of the board is usually imagined to be the sky, while the side of the board is thought to be earth or the ground. This idea is implicit in many Go terms, and knowing this may help with understanding them.
+
+**Aji:** The latent potential which lingers in a position and might allow variations to arise at some point. Usually, aji refers to possibilities in positions which appear (superficially) to be settled already. In Japanese, aji literally means ‘taste’.
+
+**Ask:** To ‘ask’, means playing a move to see how the opponent will answer it, giving you more information. See *probe*.
+
+**Alive:** See *life*.
+
+**Another Game:** A phrase used by Go commentators to indicate that the moves in a variation are playable for both sides, while avoiding too many long and tangential discussions. It’s the Go player’s way of saying, “But that is another story and shall be told another time.” (apologies to Michael Ende)
+
+**Approach:** Drawing near to an opposing *group* without making *contact*, usually in the corner or on the side.
+
+**Approach Ko:** A *ko* where a player must ignore *ko threats* to remove *liberties*, before it becomes a direct ko.
+
+**Atari:** The situation where a stone, or *string* of stones, have only one *liberty* remaining. If such stones are not defended, they can be *captured* by playing a move which reduces their liberties to zero. Literally ‘hit’ in Japanese.
+
+**Attach/Attachment:** A move which makes *contact* with an opposing stone, by playing right next to it.
+
+**Avalanche:** A poetic term coined by the famous Japanese Go writer Mihori Sho. It refers to a class of *josekis* which begin with moves 2 to 6 of Variation 8, in February (1). As mentioned in August (1), when it was first played by White the shape resembled white snow cascading down a black mountain face, hence the name.
+
+**Bamboo Joint:** A shape formed by two parallel *solid extensions* with one line separating them. A clear example can be seen in Variation 50, in January (3). Usually the bamboo joint cannot be cut, because *connecting* on one side or the other is *miai*.
+
+**Base:** A small *territory* (or potential territory) which stabilizes a *group* by providing *eyespace*.
+
+**Bulge:** A *hane* which turns a one space *jump* into a *tiger’s mouth*. Usually such moves are very good, making the place where a bulge can be played a *vital point* for both players. An example is White B in Variation 64, in August (3).
+
+**Bump:** A *solid extension* which makes *contact* with an opposing stone. Move 14 in Diagram 6, in July (3), is a good example of a bump.
+
+**Byo-yomi:** Games in Go tournaments are usually timed to ensure that both players are allowed an equal amount of thinking time. The allotted time is split into main time and byo-yomi. A player’s clock runs whenever it’s their turn. When they play a move, their clock stops and the opponent’s starts.
+
+Once a player expends all of their main time, they enter byo-yomi—a kind of overtime period. It’s not uncommon to have five overtime periods which are one minute long, as in the Jubango. This means that players who have entered byo-yomi should try to play each move in less than one minute.
+
+You can think of five overtime periods as being crudely similar to having five lives in a computer game. Each time a player in byo-yomi takes more than one minute to play their move, they lose one life. If they lose all their lives, they lose the game. Byo-yomi is a Japanese term which literally means ‘reading seconds’. A looser translation is countdown.
+
+**Cap:** A move played one or two spaces away from an opposing stone, on the point where the opponent could *jump*. Such moves are usually closer to the center of the board than the stone they cap, creating the feeling that they block the route to the center. In Variation 32, in August (2), moves at 3 or A are both examples of capping White B.
+
+**Capture:** Taking stones off the board after removing their *liberties*, or surrounding a *group* in a way that makes it *dead*.
+
+**Cash:** Solid *territory* which is ‘in the bank’, in contrast with the promise of a return on an investment—which may or may not eventuate depending on how the game unfolds. *Moyo* and *power* are examples of investments here.
+
+**Check:** To forcibly prevent a *group* from *extending* further, and constrain its *base*, by *approaching*. Compare to *pincer*.
+
+**Chinese Opening/Chinese Style:** A class of openings which are characterized by a 3-4 point corner combined with an *extension* four or five spaces along the side. See Diagram 6, in January (1), and Diagram 3, in March (1), for examples.
+
+**Clamp:** When an opposing stone is already in *contact* with a friendly stone, a clamp is a contact play on the other side of that opposing stone, such that it is sandwiched between two friendly stones. The opposing stone ends up at the center of a one space *jump*. Black 2 in Variation 47, in July (3), is an example. When such a move works, it is a *tesuji*.
+
+**Connect:** A move which links two or more stones together in such a way that they cannot be *cut*. The term is also used more broadly to describe loosely uniting stones in a manner which can technically be cut (or *separated*), but not in any way which is particularly advantageous to the opponent at the time.
+
+**Connect Under:** *Connecting* along the edge of the board.
+
+**Contact:** When a stone is adjacent to an opposing stone, in a way that occupies one of its *liberties*, it is said to be in contact with it. The term usually only applies to stones that are orthogonally (not diagonally) next to one another.
+
+**Crosscut:** The most primitive form of *cut*, where two opposing diagonal moves cut one another. White A and 122 in Diagram 23, in May (6), show an uncluttered example of a crosscut. In the right circumstances, the crosscut is a *tesuji*.
+
+**Cut:** A move which prevents two *groups* from connecting at such close range that it makes *contact* with both these groups as it does so. In Diagram 5, in April (1), Black 19 cuts White into two groups (one of the two is a single stone).
+
+**Dame:** A neutral point between opposing stones which cannot be turned into *territory*. In Japanese, it means ‘useless’.
+
+**Dead:** The state of a *group* which cannot make *life*.
+
+**Descend:** To make a *solid extension* towards the edge of the board.
+
+**Develop:** Adding stones to a *group* in a way that serves some tactical purpose. For example, *running* away, *extending* to make a *base*, expanding a *moyo*, or accumulating *power*.
+
+**Diagonal Move:** A move which is placed diagonally next to a friendly stone. White 3 in Variation 3, in January (1), is an example of a diagonal move in relation to White 1. The Japanese term *kosumi* is also used to describe a diagonal move.
+
+**Dragon:** A large *group*. Usually, a dragon has to make *life* in the center area, possibly by *capturing* other stones.
+
+**Dumpling:** A clump of friendly stones which is very inefficient. A square made by a *string* of four stones is one example.
+
+**Elephant’s Step:** A double *diagonal move*, which is similar to a one space *jump* in the diagonal direction. In Western chess, there is a bishop, which moves diagonally. In Chinese chess (xiangqi), Black’s equivalent piece is called ‘xiang’, which means elephant. This piece can only move diagonally, two places at a time. When a group is *developed* using a *shape* that appears to resemble the way the elephant moves in Chinese chess, it is called an elephant’s step in Go. In January (5) you will find an explanation of the elephant’s step accompanying Diagram 22.
+
+**Enclosure:** A formation which aims to control the space in the corner, or the act of surrounding a group.
+
+**Endgame:** The final stage of the game, where the positions are largely settled and most remaining moves involve expanding the borders of your territory slightly, or reducing the opponent’s. Such moves are called endgame moves.
+
+**Escape:** To evade *capture* by *running* into the center, possibly after breaking free from an attempted *enclosure*.
+
+**Exchange:** For every move you play, the opponent can also play a move. This means that any pair of sequential moves can be thought of as an exchange of moves (in the standard English sense of the word). In general, you want to gain as much (or slightly more) than your opponent in the majority of exchanges you make, so exchanges can be good or bad.
+
+Exchange can also be used in the sense that it is in other games, like chess—where you allow one *group* to be *captured* in exchange for the capture of another group. In other words, a *trade*.
+
+**Extend/Extension:** A move near the edge of the board which has a relationship with another friendly *group* situated nearby, along the side or in the corner. Extensions are mostly played on the third or fourth *line*, and serve to secure a *base* or expand a *moyo*. Usually, extensions stretch between one and five spaces from the group they are related to. Extensions that reach further than five spaces are difficult to maintain, because the opponent can often invade and form his own extension within yours. Some players do not regard extensions that are longer than five spaces to be extensions.
+
+**Eye:** A small *territory*, completely surrounded by a perfectly *connected* group of stones. Such territories provide *liberties* which are difficult to remove. When a *group* has two independent eyes (or can form them if required), it can never be captured because it will always have at least two unremovable *liberties* where its eyes are. Such groups are said to be *alive*. In Variation 42, in April (2), Black forms a complete eye after capturing White’s stone at A.
+
+**Eye Shape:** A property of a *group* pertaining to its ability to form *eyes*. Groups with good eye shape are rich in potential eyes, can easily *live* and are strong. Groups with bad eye shape are often weak and can be attacked.
+
+**Eyespace:** A small area of *territory* (usually three or more spaces) where a *group* can ideally form two *eyes*.
+
+**False Eye:** A point which appears superficially to be an *eye*, but will eventually have to be filled to evade *capture*.
+
+**Fight:** A finely balanced (and usually complicated) negotiation in a position that is not yet *settled*.
+
+**Fly:** The verb used to describe making a *knight’s move*. This comes from the Chinese term ‘fei’, which means fly.
+
+**Foot-Sweep:** A *knight’s move* towards the edge of the board, which aims to undermine the opponent’s *base*.
+
+**Flower:** The *shape* formed by capturing one stone with four stones. Also called ponnuki, flowers can be very *powerful*.
+
+**Forcing Move:** An incidental *exchange* made in *sente*, which is more beneficial for the player who initiates the exchange.
+
+**Framework:** A large area of potential, sketched out in the opening by (mostly individual) stones of the same color. Many English speaking Go players describe this using the Japanese term *moyo*, though moyo has other meanings too.
+
+**Fuseki:** The Japanese name for the *opening*. See opening.
+
+**Gote:** A move which lets the opponent take *sente*. Gote is not necessarily bad, and can lead to taking sente again later.
+
+**Group:** A collection of one or more (possibly loosely) connected stones of the same color. Sometimes people refer to a *string* as a group, particularly when teaching beginners, but ‘group’ is mostly used more broadly, as defined here.
+
+**Haengma:** A localized technique for *developing* a *group*. Haengma is a Korean term which literally means ‘moving horse’ (a horse is a group). This dynamic way of thinking about the game imagines that groups are moving as stones are added to them. Basic examples of haengma are the *jump*, the *knight’s move* and the *hane*. Haengma can be good or bad. Good haengma efficiently balances speed of movement with strength of connection in the local context.
+
+**Handicap:** When players are not evenly matched, allowing the weaker player to place several stones before the stronger player moves (or adjusting *komi*) is called a handicap. Some rules require handicap stones to be placed on *star points*.
+
+**Hane:** When an opposing *group* is already in *contact* with a friendly stone, a hane is a *diagonal move* which takes another liberty from that opposing group. Such moves often appear to bend in front of the opponent and prevent them from *walking* in a straight line. Examples: Black 47 in Diagram 16, in January (3), and White 74 in Diagram 20, in February (3).
+
+**Hanging Connection:** A *connecting* technique which uses a *tiger’s mouth* to protect a *cutting point*.
+
+**Headbutt:** A more vivid synonym of *bump*.
+
+**Heavy:** Stones which are inflexible and difficult to manage (e.g. by *settling*, *sacrificing* or *moving out*). Such stones are usually weak and become a burden to deal with. As more and more stones are added to a position, it becomes increasingly difficult to give them up. Other situations which create a burden can also be described as heavy, such as an important *ko* which is difficult to manage, or an overly slow *haengma*.
+
+**High:** Stones which are closer to the center. In particular, fourth *line* stones are often described as high in the opening.
+
+**Honte:** A down-to-earth move which simplifies a position, by removing weaknesses before they can become a problem.
+
+**Horse’s Head:** A triangle formed by two large *knight’s moves*, where the base is a one space *jump*. See Variation 15, in January (1).
+
+**Influence:** The ability of stones to affect play elsewhere. How distantly depends on the strength of the influence. You can imagine influence to be a field radiated across the board by *powerful* stones, gradually diminishing in intensity.
+
+**Invasion:** A move which ventures deep into the opponent’s *moyo* with the intention of *living* or *escaping* into the center.
+
+**Iron Pillar:** A *solid extension* on the third and fourth *line*—usually aiming to protect a *moyo* and/or attack an *invader*.
+
+**Joseki:** A local pattern of play, thought to offer an even result to both players. Joseki sequences are worked out by strong players over time, and often evolve as better moves are discovered. Most, but not all, josekis involve the corner.
+
+**Jump:** A move which *develops* by playing one or two spaces away from another friendly stone, horizontally or vertically, along a straight line. White 1 and 3 in Variation 60, in August (3), form a one space jump (as do Black 2 and 4 in the same variation). In Variation 2, in January (1), you can see an example of a two space jump from Black 2 to Black 4.
+
+**Kadoban:** A match deciding game, or a game where one player risks demotion (resulting in a change of handicap).
+
+**Kick:** A *diagonal move* which *attaches* to a single opposing stone, perhaps to make it *heavy* or *over-concentrated*.
+
+**Knight’s Move:** A move which *develops* in an L shape, in the same way that the ‘knight’ moves in Western chess. Black 3 and 5 in Diagram 2, in July (1), are an example of the standard knight’s move, which skips one space in one direction and is offset by one line in the other direction. The large knight’s move skips two spaces and the giant knight’s move three.
+
+**Ko:** A situation where two opposing *tiger’s mouths* (or similar shapes) repeatedly alternate between *capturing* a single stone. In order to prevent the game from continuing indefinitely, immediately recapturing a ko (in a way that would repeat the exact board position from earlier) is not allowed.
+
+This means that when your opponent captures the ko, you must play elsewhere for one turn, presenting them with a choice between ending the ko and responding to your move elsewhere. When a ko contests an important point, it often leads to a large scale *trade*, after a *ko threat* is ignored. An example of a ko can be seen in Variation 71, in February (4).
+
+**Ko Threat:** A *sente* move which aims to distract the opponent for one move, so that a *ko* can be recaptured.
+
+**Komi:** A fixed number of points (usually) given to White, in compensation for Black having the first move.
+
+**Kosumi:** See *diagonal move*.
+
+**Ladder:** A basic technique for *capturing* stones, which involves repeatedly playing atari in a staircase-like pattern, until the opposing group reaches the edge of the board and runs out of *liberties*. Experienced players rarely play ladders out.
+
+**Ladder Breaker:** A move which seeks to interfere with a *ladder*, by placing a stone in its path, often leading to a *trade*.
+
+**Lean:** A tactic which builds momentum by *pressing* or *attaching* to a nearby *group*, usually to attack another group.
+
+**Liberty:** An unoccupied point directly adjacent to a stone, or *string* of stones. Stones which are completely *connected* (i.e. cannot be cut) share their liberties. Stones which have no liberties are *captured* and removed from the board.
+
+**Life:** The property of a *group* with two *eyes*, or the ability to form them as required, such that it cannot be *captured*.
+
+**Light:** The opposite of *heavy*. Light stones or positions are flexible and easy to give up—either by actively *sacrificing* them or simply choosing to *tenuki*. Light stones are not overly committed and are difficult to attack profitably.
+
+**Line:** Obviously a line. Less obviously, lines are counted starting at the edge of the board. ‘First line’ refers to the line along any of the four edges of the playing grid. The next line (one line closer to the center) is called the second line, etc.
+
+**Loan:** When you *tenuki* from an *unsettled* position to *fight*, but have to go back to defend the original position eventually, it’s called ‘taking out a loan’. Such a strategy can be valid, but is often difficult to manage, because going back to defend (repaying the loan) may eventually require abandoning the fight and allowing the opponent two moves in a row there.
+
+**Low:** Refers to stones that are placed on the third *line* or below. Recall that the edge of the board is the ground.
+
+**Make Shape:** The act of putting the *shape* of a *group* in order, as part of managing that group.
+
+**Miai:** A pair of practically equivalent moves, or moves of similar value, such that if the opponent takes one, you can take the other and maintain your balance. More simply, ‘making miai’ means you’ve prepared plan A and plan B.
+
+**Metagame:** The psychological battle between the players, waged beyond the Go board, especially in a long match.
+
+**Monkey Jump:** A large *knight’s move* from the second *line* to the first. Usually reserved for the *endgame*.
+
+**Move Out:** To *develop* a *group* into the center in order to avoid being surrounded and/or to *separate* opposing groups.
+
+**Moyo:** A field of potential *territory* created by stones of the same color. It is not yet certain and may be disrupted by the opponent, but can be *traded* for compensation elsewhere through skillful play. A Japanese word, moyo is often used to describe a large *framework* in English, but moyo can be smaller too. The Korean reading, ‘moyang’, means *shape*.
+
+**Net:** A technique for capturing a *group* of stones by jumping in front of them and heading off all escape routes. It looks like a net has been thrown around the stones, trapping them. An example is White 31 in Variation 85, in March (4).
+
+**Nose:** The point where a *solid extension* could be made, to extend a *string* of stones in a straight line. When an opposing stone *attaches* at this point, it’s called a nose attachment or nose *tesuji*. See White 14, Variation 83, in September (4).
+
+**One Thousand Dollar Turn:** A *turn* which is of great strategic value. In Asian culture, the prefixes one thousand and ten thousand are often used to describe things which excel within their category. See *turn* for more information.
+
+**Opening:** The early stages of the game, where the players typically stake their claims to areas of large potential.
+
+**Over-concentrated:** Used to describe an inefficient position comprised of some redundant stones. There is an ideal number of stones required to maintain a given connection, secure a territory etc. Exceeding it leads to over-concentration.
+
+**Peep:** A move which threatens to *cut*, by playing near an opponent’s weak point and looking through to the other side.
+
+**Picnic Ko:** A *ko* in which one player has practically nothing to lose, and can hence fight it with the same gay abandon as one might enjoy a picnic. The original Japanese term, hanami ko, literally means ‘flower viewing ko’. This refers to the custom of enjoying the fleeting bloom of the cherry blossom, which often involves picnicking with family and friends.
+
+**Pincer:** A move which prevents or obstructs an opposing *group* from *extending* and establishing a *base*. In contrast to *checking* a group, pincering refers to *approaching* a group which has less prospect of a forming base and can be attacked.
+
+**Pinch:** The act of *wedging* into one side or the other of a *diagonal move*, threatening to cut. Also called ‘angle *wedge*’.
+
+**Power:** Refers to the capacity of stones to *influence* the stones around them, and potentially other parts of the board. Another way of thinking about it is that power is the accumulation of energy within stones. This energy can be released by attacking, invading and fighting, transforming it into *territory* in the process. We regard stones as being powerful when they are well connected, have few weaknesses and are rich in *eye* potential. In other words, when they are strong.
+
+**Press:** A technique which attempts to force an opposing *group* in a specific direction, usually towards the edge of the board. Typically the intention of a press is to reduce a *moyo*, assist a weak group, accumulate *power* for use elsewhere (*leaning*), or to *capture*. The most common example is the *shoulder hit*, as shown by Black 2 in Variation 20, in January (1).
+
+**Probe:** A move played primarily to see how the opponent will respond at a particular point in time. Once the opponent answers your probe, you have more information about how the shape may be *settled*, helping you to choose a strategy. Often, if the probe were played later, the opponent might respond differently. See Black 4 in Variation 4, in February (1).
+
+**Prophylaxis:** A move or strategy designed to frustrate the opponent’s plan, often leading to a more leisurely game.
+
+**Push:** A *solid extension* which comes into *contact* with opposing stones, usually exposing some sort of weakness. ‘Pushing from behind’ means pushing against another group in a way that allows it to keep *walking* ahead of you.
+
+**Raising a Flag:** The process of *developing* a *base* in the center, as explained starting with Diagram 15, in February (3).
+
+**Reduce/Reduction:** Reducing means playing to curtail the opponent’s potential. More specifically, *reduction* is often used to describe techniques for shallowly erasing potential (e.g. with a *shoulder hit*), as opposed to deeper *invasions*. When a *moyo* is reduced, it frequently helps the remainder to become *territory*. Variation 62 in February (4) is an example.
+
+**Run:** Moving an unsettled *group* out to avoid being surrounded. Similar to *move out*, but more exciting.
+
+**Sabaki:** A skill for managing difficult positions, with an emphasis on *light*, flexible play, and clear whole board judgment.
+
+**Sacrifice:** The strategy of deliberately allowing a *group* to be captured, generally in *exchange* for some benefit elsewhere.
+
+**Sanrensei:** An *opening* which places stones on three *star points*, forming a line. Literally ‘three linked stars’ in Japanese.
+
+**Seal In:** Surrounding a group so that it is trapped (generally) against the edge of the board and must struggle to *live*.
+
+**Seki:** Mutual life. A situation where opposing *groups* share liberties and neither can play on the shared liberties without themselves being captured. Variation 143 in January (6) gives one example, and Variation 69 in April (3) gives another.
+
+**Sente:** A player has sente if it’s their turn to move and they don’t need to respond to any immediate threat, meaning they hold the initiative for the time being. A move is sente if the opponent should respond to it, because failing to do so will incur a loss which is too great to bear. The term is imported from Japanese, where it literally means ‘play first’.
+
+**Separate:** Preventing *groups* from *connecting*, without necessarily making *contact*. A *cut* separates at very close range.
+
+**Settle:** Deliberately resolving a position—at the expense of *aji*, flexibility and nuance—to make the local situation clear. Settling a *shape* means *exchanging* moves to bring the position closer to its final form. Settling a *group* is making *life*.
+
+**Shape:** The pattern in which a *group* of stones is arranged, focusing on both the relationships between friendly stones (within the group) and the way it may be affected by nearby opposing stones. The concept of shape overlaps with *haengma*, but views Go using a more static paradigm. ‘Good shape’ efficiently protects its own *vital points*, usually has *eye* potential, and is either *connected* or flexible. Bad shape is (or can be forced to be) inefficient, *heavy* or brittle.
+
+**Shoulder Hit:** A stone played on a diagonal point next to an opposing stone, where the opponent could make a *diagonal move*. Usually, shoulder hits are played from the direction of the center, *pressing* the opponent towards the edge.
+
+**Snapback:** A tactic for *capturing* a *string* of stones, whereby if the opponent captures your single stone, you recapture three or more stones in response. The mechanics of snapback are explained in Variation 156, in May (7).
+
+**Solid Extension:** A basic technique which forms a *string* of two stones, or extends an existing string in a straight line, by placing a stone so that it is directly adjacent to another friendly stone. See White 4 to 10 in Variation 54, in May (3).
+
+**Sphere of Influence:** The space upon which a player’s *influence* operates, within which they can exercise their *power*.
+
+**Spiral Ladder:** A tactic which rolls an opponent’s *group* into a *dumpling* and eventually eats it (*capturing* the group).
+
+**Splitting Attack:** The strategy of attacking two or more groups simultaneously, by *separating* them at close range.
+
+**Splitting Play:** A move made to divide a large opposing *moyo*, usually by making *miai* of one *extension* or another.
+
+**Squeeze:** A *sacrifice* tactic which compresses an opponent’s *group* into a *dumpling*, or which fills the opponent’s outside *liberties* in sente by exploiting a race to *capture*. The latter variant of the tactic reaps compensation from *dead* stones.
+
+**Star Point:** The points on the board which are marked with a dot. If the center is the sky, these points are the stars.
+
+**Step:** A verb which describes playing a *diagonal move*.
+
+**String:** Two or more friendly stones, which are literally *connected* along the lines of the board and share their *liberties*.
+
+**Submarine Approach:** An *approach* move on the second *line*, often against *star point* formations. See Diagram 5, in May (2).
+
+**Taisha:** A class of *josekis* which begin by *pressing* with a large *knight’s move*, from a 5-3 point corner stone, against an opposing 3-4 point stone. Black 2 and 4 in Variation 3, in February (1), illustrate the basic *shape*.
+
+**Tempo:** A unit of time measured in terms of individual moves, or turns. If one player ‘gains a tempo’, it means they effectively gain a move. The opponent plays one move for every move you play, but a sacrifice tactic can force them to spend several strategically unimportant moves capturing while you play important moves. The practical effect is that it is as if you gained a move. Exploiting *ko* is another way to gain a tempo, and disrupt otherwise impregnable positions.
+
+**Tenuki:** Ignoring the opponent’s last move to play elsewhere on the board. In Japanese, it pertains to omitting steps.
+
+**Territory:** The open points completely controlled by one player, after surrounding them with stones. Unlike *moyo*, which is only potential territory, actual territory cannot usually be disrupted (except using supernatural tactics like *ko*).
+
+**Tesuji:** A highly effective close range tactic, which can be identified by recognizing specific patterns and *vital points* in *shapes*. If we imagine Go to be a mental martial art, tesuji are the key techniques of hand to hand combat. Examples of common tesuji include tactics for efficiently *capturing*, *living*, *escaping*, *connecting*, *cutting*, *sacrificing*, *trading* etc.
+
+**Thick/Thickness:** Thick describes a position which is strong, and difficult (or impossible) to attack—a position with few weaknesses to exploit. Thick *groups* cannot be cut or easily threatened. Thick territories cannot be *invaded* successfully (except perhaps using *ko*). Thickness is the property of being thick, and is another word for *power*.
+
+**Thin:** The opposite of *thick*. Thin *groups* are easily separated and exploited. Thinness is the property of being thin.
+
+**Throw-in:** A single stone *sacrifice* played at the opponent’s *vital point* to deform their *shape* and attack (often severely).
+
+**Tiger’s Mouth:** The *shape* formed by three stones which *atari* one stone, but in cases where the ataried stone is instead an open point. If the opponent plays in the tiger’s mouth it can eat the stone. If they *peep* the tiger’s mouth, it can be closed by playing a friendly stone in the mouth. White 1, 3 and 5 in Variation 22, in March (1), show the basic shape.
+
+**Tombstone Squeeze:** A powerful *squeeze* tactic which can only be used at the very edge of the board, so named because the resulting shape resembles a Japanese style tombstone. It involves first sacrificing two stones and then another, collapsing the opponent’s *shape*. Variation 31 in July (2) shows an example.
+
+**Trade:** Giving up something and receiving something in return. For example, *groups*, *moyos* and *sente* can be traded.
+
+**Transposition:** When a sequence of moves arrives at exactly the same position as another sequence, the two sequences can be said to transpose. Transposition can also be used as an analytical technique, by imagining another move order which would lead to the same position. This potentially helps one to identify and understand the causes of inefficient moves. This approach is also known as move order analysis or tewari analysis (though tewari involves further techniques).
+
+**Turn:** Like a *hane*, but solidly *connected* such that it is not possible to *cut* or *peep*. A turn is very *thick* and strong, creating potential while limiting the opponent’s. The *shape* is formed by Black 14, 16 and 18, in Variation 96, in January (4).
+
+**Two Stage Ko:** A *ko* which leads to another ko after the initial ko is won by one player. Compare to *approach ko*.
+
+**Unsettled:** The opposite of *settled*. When referring to a *group*, it means not yet *alive* and therefore able to be attacked.
+
+**Vital Point:** A key point in any position, which confers a significant advantage to whoever plays there first.
+
+**Walk:** A verb used to describe making a *solid extension*.
+
+**Wedge:** A tactic which barges in between opposing stones, as part of a sequence which cuts (or threatens to cut). Playing at the center point of an opposing one space *jump* is an example, as shown by Black 107, Diagram 15, in September (4).
+
+**Wide:** Refers to drawing the whole board into play and increasing the possibilities. This is discussed with Diagram 4, in January (1).

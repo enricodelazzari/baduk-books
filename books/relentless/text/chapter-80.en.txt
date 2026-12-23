@@ -1,0 +1,361 @@
+# September (1): Chongqing
+
+**September 28, 2014, Chongqing, China:** *Gu Li 9d (Black) vs Lee Sedol 9d*
+
+**Diagram 1** (Moves 1–350) – 226 at 174; 227 at 188; 229, 235, 241, 247 at 223; 232, 238, 244, 258, 320 at 224; 250 at 92; 253, 332 at 1; 260 at 138; 261 at 212; 271, 277, 283, 289, 295, 301, 307, 313, 339 at 137; 274, 280, 286, 292, 298, 304, 310, 336, 341 at 252; 306 at 21; 314 at 135; 316 at 134; 317, 322 at 219; 329 at 12; 331 at 40; 334 at 239; 335 at 78; 337 at 230; 338 at 249; 340 at 299; 343 at 296
+
+[d8-1]
+
+## Chongqing
+
+Game eight of the MLily Gu vs Lee Jubango was played on September 28, 2014, in Chongqing, China. Gu Li held black.
+
+Chongqing, Gu’s hometown, was one of two locations chosen by the organizers for its personal connection to the players. The other was Jeung-do (Chapter 4, April).
+
+As a local, Gu has played on Team Chongqing, in the Chinese A League, since the current format began in 1999. Team Chongqing has dominated the league, winning nine times so far. No other team has topped the league table more than three times.
+
+Chongqing is a major economic hub near the center of China. The area is heavily industrialized, with a large manufacturing base. The region has been growing and urbanizing rapidly since being designated as one of China’s four ‘direct-controlled municipalities’ (a city which is equivalent to a province) in the late 1990s.
+
+The score going into this game was 5–2 in Lee Sedol’s favor, which meant that it was a kadoban and that Gu had to win to stay in the match.
+
+In game seven, Gu played a wonderful opening and managed the game very smoothly until the middle game. Tragically, he made one careless move and Lee reversed the game with a single blow.
+
+After Gu lost game seven, the atmosphere of the match changed substantially, and, regretfully, many Chinese journalists and Go fans lost interest in the Jubango. That’s because even if Gu won all three of the remaining games, the best result he could achieve was a tie.
+
+Gu Li, however, was not intending to give up so easily.
+
+## The High Chinese Opening
+
+**Diagram 2** (Moves 1–6)
+
+[d8-2]
+
+Gu Li started with the High Chinese Opening of Black 1, 3 and 5 (‘high’ since 5 is on the fourth line).
+
+Lee Sedol met Black’s opening with a flexible two star formation at White 2 and 4, and then played ‘Gu Li style’ with the corner enclosure at 6. We investigated this move together in Chapter 5 (May).
+
+If White 6 were around D instead, Black could expand the Chinese formation around E, F or G next. He could also reduce White’s moyo around H. We explored the (low) Chinese Opening in Chapter 3 (March), and some continuations are similar. Below, we’ll look at some variations which weren’t covered earlier.
+
+Presently, the High Chinese Opening is rarely seen in top professionals’ games, because the pattern is less flexible and more difficult to manage than the standard Chinese formation (where Black 5 is at A).
+
+Placing three stones on the fourth line, with respect to the center, makes the High Chinese similar to the Three Star Opening (Sanrensei), but the former is more finely balanced between territory and influence. Compared to the standard Chinese Opening, it places more emphasis on the center.
+
+The reason why the high formation is more difficult to manage is that placing Black 5 on the fourth line makes it harder to convert Black’s moyo into territory later on.
+
+For example, if White invades around B or C at some point (not necessarily good moves right now), Black will wish that 5 were at A.
+
+However, Black’s game plan is to create a deep moyo by extending around D or E, eventually provoking Black into invading. When that happens, Black will attack.
+
+By attacking White, Black hopes to hold the initiative and create territory naturally, while White struggles to settle his invading stones.
+
+This strategy plays to the strengths of Black’s opening, and he will strive to mask the weaknesses of the High Chinese by playing a wide game and putting as much pressure as possible on White.
+
+**Variation 1** (for White 6)
+
+[v8-1]
+
+We discussed White 1 and 3 in Chapter 3 (March), and suggested that Black might tenuki to play 4 and 6.
+
+Once Black has developed a large framework on both sides, with Black A and 6, the time is ripe for White to approach at 7. This prevents Black from giving body to his moyo by playing at White 7 himself.
+
+The knight’s move at Black 8 is a typical continuation when playing the standard Chinese Opening, but it’s a little slack when combined with the High Chinese.
+
+That’s because White 13 makes miai of B and C, and Black doesn’t have any particularly effective continuation afterwards.
+
+White can invade at D later, so this variation isn’t as good for Black as when he plays Black A at B.
+
+**Variation 2** (for White 6)
+
+[v8-2]
+
+When Black has a high stone at Black A, the kosumi at 8 is more effective.
+
+If White blocks at B, Black will attack at White 9 and White will be too heavy. We saw a similar variation in Chapter 3 (March).
+
+Because of that, White 9 is a clever move which aims to reduce Black’s moyo lightly and avoid a severe attack.
+
+Black 10 to 16 is natural, and demonstrates one possible continuation. The result is even.
+
+Defending the cutting point using a ladder, with White 13, is light and flexible.
+
+If White connects at C instead of 13, Black will exchange 14 for White 15 and peep with D and E before jumping at F. White will become heavy in this case.
+
+**Variation 3** (for White 6)
+
+[v8-3]
+
+Extending to the key point at White 1 is the simplest way to deal with Chinese openings.
+
+Approaching at Black 2 to curtail White’s budding moyo is natural, but pincering at 3 isn’t a good idea.
+
+White loses sente after 9 and Black will reduce White’s potential at Black 10, so Black is satisfied.
+
+We discussed A instead of Black 8 in Chapter 7 (August), but since Black can reduce with 10 in this case, he doesn’t want to make White’s position thicker by pushing at A.
+
+**Variation 4** (for White 6)
+
+[v8-4]
+
+If White really wants to pincer at 9, he should exchange 3 to Black 8 first.
+
+Black attaches at 4 instead of enclosing the corner at A, because White already has a stone at 1 and this sequence makes him slightly over-concentrated.
+
+Black B doesn’t work as well as C to complete Black’s territory in the bottom right (White D will be annoying later), but it helps more to reduce the potential of White’s center moyo.
+
+This is a well balanced opening for both players.
+
+**Variation 5** (for White 6)
+
+[v8-5]
+
+The knight’s move at White 3 is calmer and more flexible.
+
+Sliding to Black 4 is usually good, and extending around A or approaching the top left is also conceivable.
+
+In this case White already has an extension at 1, so he can tenuki if he wants to, but Black 4 is still fine.
+
+White can choose between continuations like B, C and D next, but he may prefer to defer his choice.
+
+If Black plays at B after White tenukis, White will approach at E and aim to take sente again.
+
+**Variation 6** (for White 6)
+
+[v8-6]
+
+Pincering at White 5 is a good continuation for White.
+
+Black will move into the corner with 6, but White can enclose him with 7 and 9.
+
+The double hane at Black 10 is a tesuji for leaving behind a weakness, but White will simply extend at 13.
+
+Since White has an extension at White A, his group at the bottom is already strong. Accordingly, he doesn’t need to capture Black 10 in a ladder with B—doing so would only allow Black to play a ladder breaker later.
+
+**Variation 7** (for White 6)
+
+[v8-7]
+
+Resisting White’s enclosure with Black 8 is also conceivable, but this tactic doesn’t usually bear fruit.
+
+White should counter with 9 and 11, and if Black captures White A in a net with Black 14, White 15 to 19 form a splendid combination for enclosing Black and connecting.
+
+The order of White 15 and 17 is important. If White 15 is at 17, Black will bulge at White 15, and 19 won’t work anymore.
+
+Playing Black 14 at White 15 is inadvisable here, because White will extend to Black 14 and White B will help him to fight.
+
+**Variation 8** (for White 6)
+
+[v8-8]
+
+After Black 8, connecting at White 11 falls into Black’s trap.
+
+Black will connect under with 12, and it becomes necessary to turn at White 13. Next, bumping at Black 14 aims to extend at A, so cutting at White 15 is sensible.
+
+However, Black 16 to 20 is powerful and White has to worry about Black A, as well as a pincer on the left side.
+
+Instead of White 13, if White ataris at B, Black C is devastating.
+
+**Variation 9** (for White 6)
+
+[v8-9]
+
+White needn’t worry about Black jumping to 6, because defending the corner with White 7 is good enough.
+
+Pressing at Black 8 is natural after jumping to 6, but White develops smoothly with 9 to 15.
+
+Usually Black can take sente after White 15 (e.g. Black 16), but the problem here is that he has effectively exchanged Black A for White 7, which makes his group inflexible and heavy.
+
+Cutting with White 17 to 21 is powerful, and Black is in trouble. In the absence of White B, 21 can cut at C instead.
+
+If Black hadn’t exchanged Black A for White 7, he would be able to trade with Black at White 7 now, but in this case Black’s marked group is as good as dead.
+
+Black should use 16 to reinforce at White 17, but enclosing the corner at D gives White a comfortable game.
+
+**Variation 10** (for White 6)
+
+[v8-10]
+
+Jumping at Black 6 (after exchanging Black A for White 7) is only worth considering when pincering at Black 8 is a powerful move, but usually it isn’t.
+
+In this game, Black 6 and 8 turn out especially badly for Black, because White B controls the top left corner.
+
+After Black 8, White 9 is a patient haengma which moves out slowly while preventing Black from connecting at C.
+
+Black has two weak groups, while White has only one, so this fight will be difficult for Black. Attacking at D or E is miai for White next.
+
+If Black has a strong position in the top left, around White B, this variation might be conceivable because Black 8 wouldn’t be particularly weak in that case.
+
+However, Black 6 and 8 are overplays in this position.
+
+**Variation 11** (for White 6)
+
+[v8-11]
+
+Attaching at White 5 is a sharp way of playing, but it fell out of fashion around 2012.
+
+Black 8 was rarely played in the past, because the accepted wisdom was that White A would become an eye stealing tesuji after 9 and 11.
+
+However, Black 12 and 14 comprise a brilliant counter!
+
+After Black 16, White 17 and Black 18 are miai. Next, Black 20 makes miai of White 21 and Black 22. As long as the ladder at B favors Black, 8 is surprisingly powerful. If White C, D suffices.
+
+**Variation 12** (for White 6)
+
+[v8-12]
+
+Because of the moves in the previous variation, White defends the corner at 9 instead.
+
+Simply pushing at Black 10 is a strong way to take advantage of White’s tenuki on the left side, and if White jumps lightly to 11, Black can settle with 12 to 20.
+
+Instead of White 15, if White crouches down with 19, Black will fly out to A and control the center. White’s position is very low in that case.
+
+If White 19 is at B: Black C, White D, Black at White 19 captures.
+
+**Variation 13** (for White 6)
+
+[v8-13]
+
+Backing up with the hane at White 15 is conceivable, but Black 16 leaves White in a bind.
+
+Trading with White 17 and 19 is best, but Black is nevertheless satisfied to capture White 11 in a ladder.
+
+Capturing the ladder as soon as possible with Black 20 is good style when you’re ahead.
+
+This variation is better for Black, because Black’s power in the center is magnificent.
+
+**Variation 14** (for White 6)
+
+[v8-14]
+
+If White wants to ruin Black’s eye shape with White 11, the best time to do so is after Black 10.
+
+Black will, however, be unperturbed and will trade with the hane at 12.
+
+Compared to the previous variation, this one isn’t as bad for White. It’s still regarded as being slightly better for Black, but in the right game these moves could be playable for White.
+
+Playing White 11 at Black 12 is heavy; Black will press at A.
+
+## The Inside Can Still Be the Wider Side
+
+**Diagram 3** (Moves 7–10)
+
+[d8-3]
+
+After White A reduced the potential at the bottom, Black 7 developed Black’s High Chinese formation at the top.
+
+White responded with the high enclosure at 8, because he was conscious of the influence of Black’s marked stones and wanted to contest the center.
+
+The three space extension at Black 9 was unusual (B and C are more common). This move was one of Kobayashi Koichi 9 dan’s favorites during his heyday in Japan, but it has rarely been seen since.
+
+White 10 approached from the ‘inside’, but since Black already had extensions on both sides, White 10 was also the wider side. D would be even more constrained and, after Black 9, it was the time to play White 10.
+
+**Variation 15** (for White 10)
+
+[v8-15]
+
+Black doesn’t need to worry about White’s invasion at 1, because it’s too early to play such small moves.
+
+Reinforcing Black’s moyo with the high enclosure at 2 is more valuable, and that’s why it was time for White to approach at A in the game. Black plays 2 (not B) partly because he plans to expand at C later.
+
+In Chapter 3 (March), we said that approaching from the inside at A was bad for White, but the situation is different once Black has developed the top.
+
+If White consolidates his profit at 3, Black 4 makes miai of D and E next and Black’s moyo is becoming large and firm.
+
+It’s already difficult for White to invade around F, because after Black 4 Black will respond severely with G.
+
+## Compress Stones Which Approach from the Inside
+
+**Diagram 4** (Moves 11–16)
+
+[d8-4]
+
+Since Black had a (very) loose pincer at Black A, we can regard White B as an approach from the inside.
+
+To make efficient use of Black A, kicking with 11 and jumping to 13 was the proper way to attack.
+
+After White made a small base with 14, the foot-sweep at Black 15 was a strong move. Black 11 to 15 is a textbook style attacking combination for when White enters Black’s High Chinese formation at White B.
+
+When stones approach from the inside, you should compress them from both sides like this.
+
+The large knight’s move at White 16 was light and flexible. White avoided helping Black to consolidate his moyo in the bottom right, by omitting moves like C.
+
+**Variation 16** (for Black 11)
+
+[v8-16]
+
+Pincering at Black 1 places too much emphasis on taking away White’s base and doesn’t use Black A efficiently.
+
+As we’ve seen several times already, White can force a trade which Black doesn’t want to accept with White 2, and will live in the corner in sente up to Black 7.
+
+White can then immediately reduce Black’s potential at the top with White 8, and the result up to 10 is satisfactory for White.
+
+Black A seems out of place in this variation and Black would prefer for it to have been played around B instead.
+
+If Black neglects to connect with 7, pushing at C will be a powerful move for White.
+
+**Variation 17** (for Black 11)
+
+[v8-17]
+
+As you know from previous chapters, blocking at Black 3 doesn’t improve the result for Black.
+
+Black A is poorly placed after White 10.
+
+If Black had already committed many stones to the bottom right and 1 completed his territory, or if White already had a flat position at the top, this variation might be playable for Black.
+
+However, situations like that are quite unusual.
+
+**Variation 18** (for Black 15)
+
+[v8-18]
+
+It’s too early to cap at Black 1, because White can slide to 2 and establish a comfortable base up to 8.
+
+Black’s attack runs out of steam too quickly after White settles his group.
+
+This means Black doesn’t have any future attacking possibilities to look forward to, and it’s not yet clear whether 1, 3 and 5 will be used efficiently.
+
+When you’re attacking, you want to do it slowly and firmly, to keep your opponent’s stones unsettled for as long as possible.
+
+By doing so, you’ll create more possibilities for yourself later in the game. You’ll also constrain your opponent’s choices later on, because they’ll have to live in constant fear of a splitting attack.
+
+**Variation 19** (for Black 15)
+
+[v8-19]
+
+The iron pillar at Black 1 is also conceivable, but attacking with 1 and 3 applies less pressure to White than the foot-sweep at A does.
+
+White 2 and 4 are good haengma and White is almost alive already.
+
+**Variation 20** (for Black 15)
+
+[v8-20]
+
+Kicking at Black 1 isn’t as good as the foot-sweep at A either, but it’s still playable.
+
+The progression to White 4 can be expected and Black can reinforce his moyo with 5.
+
+If White plays at B later, it will be somewhat irritating for Black, which is why most players prefer to play 1 at A instead.
+
+**Variation 21** (for White 16)
+
+[v8-21]
+
+After Black A (15 in the game), blocking at White 1 is a little slow.
+
+Black can exchange 2 and 4 in sente, and can develop his bottom right corner up to 6.
+
+Black will be satisfied with this result.
+
+The bottom right moyo isn’t completed yet, but compared to the previous variation there’s no weakness around B, so it’s much firmer.
+
+**Variation 22** (for White 16)
+
+[v8-22]
+
+If White ignores Black 4, Black can encircle him with 6, creating good relationships between 4, 6 and A.
+
+If White doesn’t break free, Black B will be sente.
+
+White’s swift haengma at C escapes, and Black can’t cut with D because E to K makes miai of L and M.
+
+However, after White C, Black B is still sente because it aims to cut with I next. Therefore, Black 6 magically makes Black’s corner large and secure either way.

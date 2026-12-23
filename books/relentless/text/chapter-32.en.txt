@@ -1,0 +1,253 @@
+# March (3): Fortune Favors the Bold
+
+**Diagram 9** (Move 38)
+
+[d3-9]
+
+When Black turned to Black A he was implicitly offering a trade. White 38 accepted the deal with vigor.
+
+**Variation 48** (for White 38)
+
+[v3-48]
+
+If White answers at 1, Black will play 2 to 6 and the stone at A might help Black to attack White’s right side group.
+
+This was Lee’s plan, but Gu had other ideas.
+
+**Variation 49** (for White 38)
+
+[v3-49]
+
+Drawing back at White 1 is too calm in this case. As soon as Black takes the vital point at 2, White’s group becomes weak. Pushing and cutting with White 3 and 5 doesn’t work, because Black can manage the situation up to 8.
+
+If the exchange of Black A for White 1 weren’t on the board, White would be able to capture Black 4 with B now. In this case White can’t do that, so he’s in trouble.
+
+If White cuts at B, instead of 5, then Black connects at White 5 and makes miai of C and D.
+
+## Fight for Sente
+
+**Diagram 10** (Moves 39–43)
+
+[d3-10]
+
+White’s cut at 40 was a strong counter, and the battle suddenly became complicated and intense.
+
+Black 43 looks like an overplay, but Lee probably thought that fighting like this was inevitable. This was also a fight for sente, because both players wanted to be first to return to the left side.
+
+**Variation 50** (for Black 41)
+
+[v3-50]
+
+If Black compromises with 1 and 3, White will be happy to take sente with 2 and invade the left side.
+
+This is too easy for White.
+
+**Variation 51** (for Black 43)
+
+[v3-51]
+
+After White A (42) Black still can’t compromise with 1 and 3, because once again White will take sente and invade on the left.
+
+White will also be able to invade at B later, because his group in the lower right is settled.
+
+## Go with the Flow
+
+**Diagram 11** (Moves 44–57)
+
+[d3-11]
+
+The fighting escalated further with White 44 and 46, and Black 47 was the only move for Black.
+
+Black 47 and 49 worked in tandem, and the stones followed a one-way street up to 57. There are times to resist, or look for novel variations, but there are also times to simply wait and go with the flow.
+
+**Variation 52** (for Black 47)
+
+[v3-52]
+
+Black can’t afford to sacrifice the two marked stones with 1 and 3, because he loses all the corner territory and doesn’t gain enough center influence in compensation.
+
+**Variation 53** (for Black 55)
+
+[v3-53]
+
+If Black connects at 1, to capture the corner, White will play 2 to 10.
+
+Black can start a ko fight with A to C, but it’s a picnic ko for White.
+
+This is a bad result for Black, so Lee avoided it.
+
+**Variation 54** (for Black 57)
+
+[v3-54]
+
+If Black exchanges 1 for White 2 and then connects at Black 3, the placement at White 4 is a good tesuji.
+
+After White 6, Black can’t atari at A because he’s short of liberties, so Black’s in trouble.
+
+## Use Ko to Resist
+
+**Diagram 12** (Moves 58–61)
+
+[d3-12]
+
+When you find yourself in a difficult situation, creating a ko shape can be a powerful way to resist. As you can see below, the precise nature of the ko matters. Black 61 created a flexible and resilient shape.
+
+**Variation 55** (for Black 61)
+
+[v3-55]
+
+If Black rushes to capture the corner with 1 and 3, White can make a slightly different ko with 4.
+
+It’s hard for Black to fight this two stage ko, because White captures first in this variation.
+
+At times, there can be a world of difference between a ko where you capture first and a ko where you must find the first threat.
+
+## Make Peace When Isolated
+
+**Diagram 13** (Moves 62–68)
+
+[d3-13]
+
+White 62 to 68 was a brilliant tactic. Gu sensed the steely taste of danger in the air and compromised. White could still start a ko at either A or B, so he was flexible. As the dry wit of Baltasar Gracián urges in *The Art of Worldly Wisdom*, “Don’t hold on to anything too firmly. Fools are stubborn, and the stubborn are fools, and the more erroneous their judgment is, the more they hold on to it.”
+
+**Variation 56** (for White 62)
+
+[v3-56]
+
+If White plays 1, Black can exchange 2 to White 7 before blocking at Black 8.
+
+This leads to a complicated capturing race, which is risky for White.
+
+If White plays 7 at Black 8, Black A cleanly captures the marked stones.
+
+**Variation 57** (for White 62)
+
+[v3-57]
+
+White can start a ko with 1, but it’s too early to do so now.
+
+White doesn’t have enough ko threats and this time Black gets to take the ko first (unlike Variation 55).
+
+In addition, it’s a two stage ko which favors Black. This means that White will need to spend three moves to remove the ko.
+
+If White connects at A, Black will play B to D.
+
+**Variation 58** (for Black 63)
+
+[v3-58]
+
+If Black falls back with 1, White can live in sente up to Black 5.
+
+Recall that Black doesn’t want to give White sente, because he’ll use it to invade Mount Fuji.
+
+**Variation 59** (for Black 63)
+
+[v3-59]
+
+Some readers may be wondering whether Black can save his marked stones with 1.
+
+White can hold Black in with White 2 and 4 because 6 is sente. After White 6, A and B are miai.
+
+Instead of Black 5, if Black tries to gain more liberties by descending to C, White simply fills Black’s liberties from the outside, starting at 5. White will win the capturing race by one liberty.
+
+**Variation 60** (for Black 65)
+
+[v3-60]
+
+If Black ataris at 1, instead of playing 65 in the game, White can play 2 to 12.
+
+White 6 and 8 are a sharp combination and Black is in deep trouble after White 12, because A and B are miai for White.
+
+**Variation 61** (for White 66)
+
+[v3-61]
+
+Extending at White 1 isn’t possible.
+
+Black 2 and 8 are strong moves, and if White continues fighting with the sequence up to 19, he finds himself in a perilous situation.
+
+White’s marked stones are captured and his lower right corner group is also in trouble.
+
+Moreover, there’s a cutting point at A.
+
+## Beware of Indigestion When Eating Stones
+
+**Diagram 14** (Moves 69–73)
+
+[d3-14]
+
+Black exchanged the atari at 69 for White 70, to settle the position as best he could. However, there was no way for him to tidy things up with just one move, because bad aji remained at A and B.
+
+Black 71 was the proper move to attack the marked stones and, outwardly, it appeared that Black was in the lead. In reality though, the game was already favorable for White.
+
+When you play to swallow up stones, you have to watch out for this kind of situation. If you can’t completely digest them, you’ll be left with a sick feeling in your stomach which will weigh you down.
+
+White 72 was a probe and calmly extending to Black 73 made it clear that the corner was Black’s territory.
+
+**Variation 62** (for Black 69)
+
+[v3-62]
+
+If Black ataris at 1, White will start a ko with 2.
+
+Even though Black can win the ko with 5, White takes compensation with 4 and 6, and there are still rumblings in the bottom right corner.
+
+White can start another ko at A later, so this variation makes Black queasy.
+
+**Variation 63** (for White 72) – 5, 11, 17 at 1; 8, 14, 20 at 2
+
+[v3-63]
+
+After Black 71 in the game, starting a ko fight with White 1 is still premature.
+
+White is short of ko threats and Black still has local threats around A.
+
+**Variation 64** (for White 72) – 7 at a; 10 at 4
+
+[v3-64]
+
+White can also think about 1 and 3, which lead to another complicated ko fight.
+
+White 11 is a clever move which creates a double ko, and Black needs to resolve the first ko with 12.
+
+Eventually White will win the ko, but Black will be able to play two moves in a row in compensation.
+
+The result up to Black 16 is playable for Black, who can settle the right side with 12 and reduce his thinness on the left side.
+
+This means that it’s too early to start a ko with White 1.
+
+**Variation 65** (for Black 73)
+
+[v3-65]
+
+If Black answers White A with Black 1, White will play 2 and 4 and there will be some bad aji after moves like B, C and D later.
+
+Using Black 5 to cut at E would fall in with White’s plan. White would start a ko with D, which would be a serious problem for Black.
+
+Black’s quiet response at F (73) in the game was better.
+
+## Don’t Use Power to Surround Territory
+
+**Diagram 15** (Moves 74–86)
+
+[d3-15]
+
+White 78 aimed exploit aji in the corner and Black 79 was interesting. Lee didn’t want White to be able to capture Black A in sente, but it’s not clear whether exchanging 79 for White 80 was good for Black because White became even more powerful. White’s long awaited invasion came with 86. He used his considerable influence at the top (marked) to invade and fight, rather than to surround immediate territory.
+
+**Variation 66** (for White 86)
+
+[v3-66]
+
+If White extends with 1, jumping to Black 2 becomes an excellent preventative move and White misses his chance to invade.
+
+Black 2 also cautiously reduces White’s influence at the top.
+
+**Variation 67** (for White 86)
+
+[v3-67]
+
+Most players go through a stage of learning where they focus on surrounding territory directly. Such players may be satisfied with White’s territory at the top, after 1 to 5, but this is an inefficient strategy.
+
+White doesn’t make an adequate return on the many stones he’s invested at the top, and provoking Black’s reinforcement at 2 is a steep premium to pay for White 1.
+
+If you doubt this, compare this variation to the result later on in the game. For example, see Diagram 17.

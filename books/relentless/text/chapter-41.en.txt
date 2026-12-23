@@ -1,0 +1,399 @@
+# April (2): Never Underestimate Thickness
+
+**Diagram 7** (Moves 26–27)
+
+[d4-7]
+
+White created an extremely thick shape with 26, and reinforcing Black’s position at the bottom with 27 became necessary. It was a classic exchange of territory for power. Many Go players questioned this result and thought that it was better for Black, but most professionals watching the game (including the professional author) evaluated it as even because:
+
+1. Black has to defend at 27, so White takes sente.
+
+2. Black started out with four stones in this area, whereas White had only one, so we should expect Black to end up with more profit than White in this part of the board.
+
+3. Even after Black 27, Black’s position at the bottom is still weak, because of the power of White’s thick group. For example, it will be easy for White to invade at A later.
+
+4. Because Black is still weak at the bottom, White’s lower left corner is actually much bigger than it looks. Black can’t expect to be able to invade at B without provoking a severe counter-attack, and White can enlarge the corner in sente by harassing Black later (see Variation 27).
+
+5. Since White’s lower right group has good eye potential, it’s much more powerful than a simple wall would be. It’s more than a wall; it’s thickness. Extending along the bottom is less important for this kind of group, because there’s no urgency to create a base (think eyespace).
+
+6. Even though Black 27 reduces the potential of White’s thickness, Black doesn’t have much potential to speak of either. White’s thickness turns the bottom into a no man’s land, where neither player can expect to make many points. Meanwhile, the lower right corner is settled, mostly along the third line. Black’s stone at Black C is slightly over-concentrated.
+
+7. White has potential on the left side and at the top, which he can develop with sente.
+
+8. Both players exchanged one stone (White D and Black E), but White D still has some endgame aji, as we’ll see later, so Black’s lower right corner is slightly smaller than it looks.
+
+## Still Waters Run Deep
+
+**Diagram 8** (Move 28)
+
+[d4-8]
+
+Lee patiently enclosed the top left corner with White 28. This move was somewhat slow, but it was also solid.
+
+Since all of White’s groups were strong, he’d be able to fight without reservation later in the game. Nevertheless, it takes a high degree of skill and explosive fighting power to play this kind of game well.
+
+**Variation 27** (for White 28)
+
+[v4-27]
+
+White can play 1 to 3 in sente later, because of the presence of White’s thickness (marked).
+
+This means that White’s corner is bigger than it seems and White’s power is already paying dividends.
+
+**Variation 28** (for White 28)
+
+[v4-28]
+
+After the game, Lee pondered whether White 1 and 3 would have been better. This would certainly have been a more active way of playing, but we can’t say that A (White 28 in the game) was a mistake.
+
+Black can play for territory with 2, because Black’s position on the right is already quite strong. This kind of move dares White to invade and create a target for attack.
+
+The moves up to White 3 would lead to another game.
+
+## Stake a Claim to the Land Between Two Corners
+
+**Diagram 9** (Moves 29–30)
+
+[d4-9]
+
+The area around A is a key point for developing White’s marked corner enclosure. Likewise, the top is a high priority area for Black B, because the star point wants to form a moyo on both sides. Obviously there was an advantage in staking an early claim to such a desirable piece of real estate with Black 29.
+
+**Variation 29** (for White 30)
+
+[v4-29]
+
+Probing with White 1, before invading at 3 is an old fashioned style of play.
+
+The logic behind this combination is that, after White invades the corner at 3, Black will develop a powerful wall with either A or B and either way 2 will end up looking a bit over-concentrated.
+
+If White invades the corner first and then tries to exchange 1 for Black 2, Black will probably resist by attaching at C. After C, Black plans to meet D with a crosscut at E. A complicated fight will follow.
+
+**Variation 30** (for White 30)
+
+[v4-30]
+
+Approaching from the right side, with White 1, betrays a jealous attitude and is a bad idea.
+
+Black will be happy to develop his position at the top and can still aim to further attack White’s top right group later on.
+
+It’s better to avoid playing near strong positions when you don’t have to.
+
+**Variation 31** (for White 30)
+
+[v4-31]
+
+Invading the corner immediately at White 1 is also conceivable.
+
+The result up to Black 12 isn’t a proper joseki for Black, because Black A isn’t working efficiently.
+
+Black A would be better at B, because the door is open at the top around C; and the center and the top left are more important than the top now.
+
+**Variation 32** (for White 30)
+
+[v4-32]
+
+Black 4, 6 and 8 are savvy moves.
+
+Black seals White in and makes efficient use of Black A, which is good enough for Black.
+
+This is why White didn’t invade at 1 in the game.
+
+**Variation 33** (for White 30)
+
+[v4-33]
+
+In the midst of the previous variation, if Black hanes at 6 without exchanging A for B, White will capture Black 6 with White 11.
+
+The result up to White 15 is playable for White.
+
+Continuing...
+
+**Variation 34** (for White 30)
+
+[v4-34]
+
+Cutting at Black 18 is an overplay, because White can reactivate his marked stones with 21.
+
+White 23 makes miai of A and B, so Black runs out of steam.
+
+Instead of Black 18, Black should extend to C, giving White time to connect at Black 20.
+
+## Defense Is No Mere Shield
+
+**Diagram 10** (Moves 31–43)
+
+[d4-10]
+
+Black chose 31 and 33 because Black A already stifled White’s development and pressured him at the top.
+
+White 34 approached Black A and established a small base for White, which prompted Black to create his own base with 35. This is the ebb and flow of attack and defense, and such progressions are natural.
+
+White’s shoulder hit at 36 aimed to develop influence while helping White’s top right group. Black probed skillfully from 37 to White 40, and played to minimize White’s center influence with Black 41 to 43.
+
+As Carl von Clausewitz notes in *On War*, defense is “. . . not a mere shield, but a shield formed of skilfully delivered blows.” In practice, attack and defense are finely balanced and are often combined.
+
+**Variation 35** (for Black 31)
+
+[v4-35]
+
+Let’s explore how the players should (and shouldn’t) combine attack and defense in this position.
+
+‘Attacking’ with Black 1 is a questionable strategy.
+
+White 2 dodges into the corner as swiftly as a swallow and Black is faced with a choice between 3 and White 4. He chooses Black 3 because the right side is large.
+
+White lives in the corner in sente up to Black 7, and flying to White 8 reduces Black’s right side territory nicely.
+
+Black A has become a slack move, and this variation is comfortable for White.
+
+Black is thinking about attacking, but going about it in a manner that isn’t well suited to the circumstances on the board.
+
+**Variation 36** (for Black 31)
+
+[v4-36]
+
+The high enclosure at Black 1 puts too much emphasis on defense.
+
+White can expand his eyespace with 2, which makes miai of Black 3 and White 4.
+
+Up to White 4, White settles easily at the top.
+
+Black A isn’t being used to its full potential in this variation, and is becoming weaker. Since neither of these tactics were promising, Black wisely chose B (31) in the game, instead of 1.
+
+**Variation 37** (for White 36)
+
+[v4-37]
+
+After Black extends to Black A, stealing his base with White 1 and 3 puts too much emphasis on attacking.
+
+Even though White 1 to 5 set Black adrift, and force him to find life in the center, White’s tactics don’t balance offense and defense appropriately.
+
+Black has sente to counter-attack the marked stones and is able to occupy the high ground up to 8.
+
+White 1 would be possible if the marked stones were stronger, but in this case it gives up the initiative.
+
+**Variation 38** (for White 36)
+
+[v4-38]
+
+The knight’s move at White 1 occupies what is often a key point between two space extensions, but it’s a bit slack in this game.
+
+Black expands his base into the center, starting with 2, and his group is effectively settled up to 6.
+
+Black has a comfortable shape and White’s potential on the left side has been reduced.
+
+**Variation 39** (for White 36)
+
+[v4-39]
+
+White chose the shoulder hit at A in the game, but capping at 1 is a strong alternative strategy.
+
+As Black moves into the center with 2, White is able to strengthen his own group while attacking with 3.
+
+Black 4 avoids a capping play at the same point, and the stones follow a pleasing rhythm up to White 5.
+
+It’s another game.
+
+**Variation 40** (for White 36)
+
+[v4-40]
+
+The other shoulder hit, at White 1, heads in the wrong direction. Once again, White fails to combine the needs of attack and defense properly.
+
+When Black turns at 4, White’s marked group becomes weaker.
+
+After White 5 to 13, Black plays at 14 and the value of White’s stones from 1 to 7 is diminished.
+
+White 11 in this diagram may not look big, but it’s the key point for attack and defense. Let’s explore what happens if White omits this move...
+
+**Variation 41** (for White 36)
+
+[v4-41]
+
+The fundamental principles of attack and defense are:
+
+1. Divide your opponent’s forces,
+
+2. Surround your opponent, and conversely
+
+3. Stay connected,
+
+4. Avoid being surrounded, and finally
+
+5. Know your next moves.
+
+White 11 is big, but jumping to A was urgent.
+
+Black’s light enclosure at 12 looks thin, but if White scrambles for life like an octopus in a kettle, Black’s surrounding positions harden to stone up to White 19.
+
+Black consolidates a large corner territory, and his center stones become powerful, while White struggles. Next, connecting with Black 20 makes B and 22 miai.
+
+Even if you can live, you should avoid being surrounded unless you really know what you’re doing.
+
+**Variation 42** (for Black 37)
+
+[v4-42]
+
+Simply defending at Black 1 is naive. Black is following White’s plan without thinking about what White wants or looking for a counter-punch.
+
+White will be able to strengthen his group and accumulate power in sente, with 2 to 8.
+
+He can use that power to invade Black’s moyo in the top right, with White 12.
+
+Meanwhile, despite being chuffed about its perfect eye at White A, Black’s group is over-concentrated.
+
+**Variation 43** (for White 38)
+
+[v4-43]
+
+Black probed at Black A in the game, before defending with Black at White 1.
+
+If White resists with 1, Black will happily trade Black B for the corner territory with the moves up to 6.
+
+Black’s net profit is twice as big as it looks, because White’s corner territory has disappeared and become Black’s corner territory.
+
+This variation is better for Black.
+
+**Variation 44** (for White 38)
+
+[v4-44]
+
+If White tries to resist with 1, it will only make Black’s position stronger.
+
+White will eventually have to defend at 7 and Black will take the opportunity to counter-attack the marked stones with 8 and 10.
+
+Though the moves are different, the result is similar to Variation 37.
+
+Black has the initiative and can make shape in the center with A later.
+
+**Variation 45** (for White 40)
+
+[v4-45]
+
+Resisting with White 1 is a bad move, because exchanging 1 for Black 2 makes Black stronger and 4 damages White A.
+
+Blocking with White 3 at Black 4 doesn’t work well either. Black will be happy to cut at White 3 and capture White B.
+
+Instead of White 3, White C provokes Black 4, White D, Black E and White A is wasted. White A is more valuable than Black F and Black G will be sente later (because it aims to atari at White 3 once again), so Black will be satisfied.
+
+## Make Territory While Attacking
+
+**Diagram 11** (Moves 44–55)
+
+[d4-11]
+
+Gu regretted Black 45 and later said it should have been at A instead. In that case, White would have played 46 at B to prevent Black from expanding his eyespace with C. White 46 was the proper move after Black 45.
+
+Black’s marked group at the top wasn’t settled yet and he jumped out with 47 to stave off White’s attack at D. At this point in the game, White had developed considerable power at the top and in the bottom right, but didn’t have as much territory as Black.
+
+When you have a lot of power and not much territory, you should look for a way to make territory while attacking. White’s biggest area of potential was on the left side, so his plan now was to develop territory by attacking Black at the top, and in doing so to maintain the overall balance of territory.
+
+White 48 struck firmly at a key point in Black’s shape while simultaneously developing the left side. If White didn’t play at 48, Black would have played a shoulder hit at White 48—reducing the left side and practically settling his top group at the same time.
+
+Sometimes you have to play slow-looking moves like White 48, to prolong your attack and prepare powerful followups. White 48 set up a powerful attack at Black 49, so Black jumped to 49 himself—once again forestalling a more severe attack on his dragon in the top left.
+
+The invasion at White 50 was a probe and Black 51 was the right response. In cases where the squared stones are already relatively strong, there isn’t as much potential for a counter-attack after descending to E, so Black 51 is better.
+
+After seeing Black’s response at 51, which focused on the corner, White continued taking territory while attacking with 52. Black’s dragon fled into an open sky up to 53, gradually growing stronger.
+
+White 54 continued to expand White’s area on the left side and Gu Li demonstrated his delicate sense of play in the center with Black 55, which lightly pressured White’s marked stones at the top.
+
+The pendulum of attack and defense had swung towards Black, and it was now his turn to attack.
+
+**Variation 46** (for White 46)
+
+[v4-46]
+
+If White defends at 1 instead, Black can peep at 4 in sente.
+
+Lee didn’t like this prospect, so he extended thickly with White 5 in the game.
+
+**Variation 47** (for Black 51)
+
+[v4-47]
+
+Descending at Black 1 isn’t the right strategy in this game, because White’s marked stones are hard to attack.
+
+Observe how Lee probed at White A before exchanging B for C in the game. If Black insists on trying to attack with 1 anyway (which isn’t good), White might prefer to play around C later, instead of B.
+
+Instead of Black 1, blocking at D is nearly always bad, because it allows White to bully the corner with the hane at Black 1 and gains little in exchange.
+
+**Variation 48** (for Black 55)
+
+[v4-48]
+
+Playing at Black 1 (instead of 55) is also conceivable, but then White will break through with 4 to 12 and Black’s marked dragon will be threatened.
+
+**Variation 49** (for Black 55) – 13 at 5; 16 at 4
+
+[v4-49]
+
+If Black cuts White with Black 9 and 11 instead, White will start a ko by cutting at 12.
+
+White has more ko threats, starting with 14, so he will be happy with this development.
+
+## Offense Is the Best Defense
+
+**Diagram 12** (Moves 56–60)
+
+[d4-12]
+
+Jumping out with White 56 was typical of Lee’s style of play. He prefers to counter-attack instead of defending whenever possible. White 56 prevented Black’s marked dragon from connecting to the right side.
+
+Since White counter-attacked, instead of simply defending his group at A, Black fought back with 57.
+
+Descending with White 58 was more efficient than simply blocking at B. It threw a lifeline out to White C, so that it might connect under or live in the corner later. Black cut at 59 and White 60 was the best response.
+
+**Variation 50** (for White 56)
+
+[v4-50]
+
+Defending at White 1 is patient, but passive.
+
+Black will take sente and the game will be slightly better for him after he jumps to 2.
+
+The value of Black 2 is that it reduces White’s potential on the left side, while also fortifying Black’s group at the bottom.
+
+Remember that White’s marked thickness is still lurking in the bottom right, waiting for the ideal moment to strike.
+
+**Variation 51** (for Black 57)
+
+[v4-51]
+
+If Black tries to cut with 1 and 3, connecting at White 4 and falling back with 6 is playable for White.
+
+Black A will be damaged and Black can’t expect to separate White because White has too many sente moves like B, C and D.
+
+**Variation 52** (for Black 57) – 9 at 1
+
+[v4-52]
+
+Cutting at Black 3 doesn’t work, because White 8 is a clever tesuji. White breaks into the right side up to 12.
+
+If Black ataris at White 12, instead of capturing with Black 9 (1), White will double atari at A and Black will be in trouble.
+
+If Black plays 11 at White 12, he’ll have to contend with White’s cut at Black 11.
+
+**Variation 53** (for Black 57)
+
+[v4-53]
+
+If Black attaches at 1 without any sort of preparation, White will exchange 2 for Black 3, and then play White 4 and 6 to connect.
+
+Black can’t expect to gain much with such blunt tactics.
+
+Let’s see how Black’s preparation in the game addressed this obstacle...
+
+**Variation 54** (for White 60)
+
+[v4-54]
+
+The idea behind the exchange of Black A for White B becomes clearer after you read the previous variation.
+
+Once Black A is on the board, cutting with Black C becomes much more effective.
+
+If White still tries to connect his stones with 1, Black won’t allow him to do so.
+
+Because of the presence of Black A, Black can hane at 4 and defend at 8 in sente, cutting White in two up to Black 10.
+
+White is in trouble.

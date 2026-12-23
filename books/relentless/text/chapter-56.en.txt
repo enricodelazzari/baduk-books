@@ -1,0 +1,307 @@
+# May (7): Doubt Your Own Ability to Capture
+
+**Diagram 27** (Moves 147–154)
+
+[d5-27]
+
+Blocking at White 148 was White’s best choice for attacking Black’s corner group, but bad aji remained in the corner.
+
+Neither White 150 nor the solid connection at A could completely remove the corner aji, though both were playable. Since Black could live small after cutting at B, he was ahead at this point.
+
+You should always doubt your own ability to capture and triple check for loopholes, especially in a complicated negotiation. If you accept a trade only to discover that you’re saddled with bad aji, there is zero recourse in Go.
+
+Living with B would have been gote, and was too small to play right now. Black moved his marked group out with 151 to 153, planning to come back to B later.
+
+The peep at White 154 was another sharp move.
+
+**Variation 150** (for White 148)
+
+[v5-150]
+
+Instead of A (White 148), cutting at 1 doesn’t work.
+
+Black can capture the cutting stones up to 8. If White connects at Black 6, Black B is snapback.
+
+**Variation 151** (for White 150) – 11 at 8
+
+[v5-151]
+
+As mentioned above, defending at White 1 is also conceivable, but then Black 12 is sente.
+
+Because of that, Black can play 14 to 18 in sente too, before moving out with 20.
+
+Black is content with this development.
+
+**Variation 152** (for White 150) – 11 at 8
+
+[v5-152]
+
+If White resists with 13, Black can create a ko fight up to White 17.
+
+This is a picnic ko for Black and he has some ko threats around A.
+
+**Variation 153** (for White 150)
+
+[v5-153]
+
+If White tries to change the timing of 3, Black can still create a picnic ko in the corner up to 12.
+
+White 9 and 11 can be transposed in this variation.
+
+**Variation 154** (for White 150) – 13 at 10
+
+[v5-154]
+
+Extending to White 9 doesn’t work either, because Black can throw in at 10 and win the capturing race at 14.
+
+**Variation 155** (for White 150)
+
+[v5-155]
+
+Cutting at Black 2 immediately is careless.
+
+White can capture the whole Black group after cutting at White 3 and attacking with 9.
+
+**Variation 156** (for White 150)
+
+[v5-156]
+
+If White just connects at 1, Black can capture White’s marked stones in a snapback up to Black 6.
+
+If White captures Black 4 at A, Black will play at 4 again to recapture six stones.
+
+**Variation 157** (for Black 151)
+
+[v5-157]
+
+After White A (150 in the game), Black can live in the corner through to 9 whenever he wants.
+
+This is frustrating for White, because he has already spent several moves reinforcing this area.
+
+**Variation 158** (for Black 151)
+
+[v5-158]
+
+Even if White omits the atari at Black 5, Black can still live up to 11 because defending at White 8 is necessary.
+
+If White plays 8 at Black 9, Black A to E makes miai of A and F, so White ends up having to defend at 8 anyway.
+
+**Variation 159** (for Black 151)
+
+[v5-159]
+
+White can’t connect at 2, because Black can capture the marked cutting stones up to 7.
+
+**Variation 160** (for White 154)
+
+[v5-160]
+
+After Black jumps to Black A (153 in the game), White might play to capture the marked stones with 1.
+
+However, Black will be happy to sacrifice them in sente, and he can still go back and live with 8 next.
+
+Instead of Black 8, B and C are also good continuations.
+
+## Play Urgent Points Before Big Points
+
+**Diagram 28** (Moves 155–158)
+
+[d5-28]
+
+Black 155 was another mistake. Lee wanted to fill White’s liberties, but this was too much. Gu had a great chance to catch up again now, but he fumbled.
+
+White’s cut at 158 was very big, because it completely captured Black’s marked stones, but continuing in the center was urgent. White 158 eventually became the losing move.
+
+The difference between urgent and big points usually hinges on the possibilities of attack and defense. The top right is only a matter of territory at this stage, but the relative strength and weakness of groups is yet to be resolved in the center. That means taking the initiative in the center is urgent.
+
+**Variation 161** (for Black 155)
+
+[v5-161]
+
+Black should just connect at 1. Then he won’t have to defend again at A later, and can play Black 3 and 5.
+
+The game has already been reversed, and Black is winning. He doesn’t need to do anything fancy at this stage, he only needs to proceed steadily.
+
+**Variation 162** (for Black 155)
+
+[v5-162]
+
+If Black pushes at 1 instead, White can atari at 2.
+
+A and B are miai next, so this variation is a failure for Black.
+
+**Variation 163** (for White 158)
+
+[v5-163]
+
+Instead of capturing Black’s top right group, White should save the marked cutting stones with 1.
+
+White’s cutting stones are of vital importance in the center, because they affect the relative strength and weakness of groups.
+
+If Black plays 2 to 8, White keeps sente and can return to the top right with 9.
+
+The game is very close after this variation.
+
+**Variation 164** (for White 158)
+
+[v5-164]
+
+Cutting with Black 2 doesn’t work, because White can break through with 3 to 7.
+
+This result is good enough for White.
+
+**Variation 165** (for White 158)
+
+[v5-165]
+
+Blocking at Black 4 doesn’t work either.
+
+White 7 captures Black’s cutting stones in a net.
+
+Though the position make feel thin, you’ll find that there’s no way for Black’s marked stones to escape White’s net.
+
+**Variation 166** (for White 158)
+
+[v5-166]
+
+Cutting with Black 2 and 4 isn’t any better than the previous variations.
+
+The cut and counter-atari of White 5 and 7 tie Black in a knot, and White can live on the inside up to 13.
+
+This variation is a great success for White.
+
+## Play Thickly When Winning
+
+**Diagram 29** (Moves 159–164)
+
+[d5-29]
+
+Black felt euphoric when he captured the cutting stones with 161 and 163.
+
+After this, Black’s groups were all strong and there were no weaknesses to worry about. Black had finally charted a clear route to victory and set sail.
+
+Defending in gote at White 164 was painful, but necessary. This was bad news for White.
+
+**Variation 167** (for White 164)
+
+[v5-167]
+
+White can’t connect his center stones after Black becomes thick and powerful in the center.
+
+White 1 and 3 are his best attempt, but Black counters strongly with 2 to 8. After Black 8, A and B are miai (note that A is also sente, because it’s atari).
+
+Instead of White 5, if White blocks at Black 6, Black can double atari with the throw-in at White 5 (White can’t capture at C because it’s snapback).
+
+## Make Threats from a Distance
+
+**Diagram 30** (Moves 165–182)
+
+[d5-30]
+
+The kosumi at Black 165 threw a lifeline to Black’s group at the top, but its main aim was to attack White’s marked stones. When a group cannot be captured, it’s more efficient to make threats from a distance. Black completed his center territory with 169, and after White 172 Black was leading by 13–14 points on the board. It was too late for White to reverse the game, because Black’s positions were thick everywhere.
+
+**Variation 168** (for White 168)
+
+[v5-168]
+
+If White tries to save his center stones with 1, Black captures them anyway with 2 and 4.
+
+This is why White defended at Black 2 (White 168 in the game).
+
+**Variation 169** (for White 182)
+
+[v5-169]
+
+If White answers Black A (181) at White 1, Black plays 2 to 6.
+
+Black is now ahead by about 15 points on the board.
+
+## Don’t Count Your Chickens Before They’re Hatched
+
+**Diagram 31** (Moves 183–196) – 188, 194 at a; 191 at 185
+
+[d5-31]
+
+Even though Black was winning, he couldn’t afford to relax yet. Just because the game is practically over, doesn’t mean your opponent is going to take it easy. Pay attention! Black had to resist with 185.
+
+**Variation 170** (for Black 185)
+
+[v5-170]
+
+Black can’t fall back to 1.
+
+White will counter-attack up to 6 and Black’s marked stones will be captured.
+
+This would be a tragic way for Black to lose the game.
+
+**Variation 171** (for White 196)
+
+[v5-171]
+
+If White tries to finish the ko with 1, Black 4 makes miai of 6 and A, and White’s corner is razed up to Black 6.
+
+## Gasping for Breath
+
+**Diagram 32** (Moves 197–222) – 200, 206, 212 at a; 203, 209 at 197
+
+[d5-32]
+
+At this stage, Gu was looking for a place to resign. The white stones didn’t have any fight left in them, and neither did Gu.
+
+He already knew that the cut at White 214 wasn’t a ko threat, but he couldn’t win the ko regardless.
+
+When professionals are going to resign, they often like to wait for a neat place to do so. This custom tests the opponent’s reading and helps players to calm their minds, but is also for the edification of Go players who may replay the game later. Think of it as the players answering an unresolved question.
+
+**Variation 172** (for Black 205)
+
+[v5-172]
+
+If Black eliminates the ko with 1, instead of connecting at White 2 (Black 205 in the game), White will reverse the game with 2 and 4, capturing the marked stones.
+
+This would be a disaster for Black.
+
+**Variation 173** (for White 222) – 6 at 3; 14 at a; 15 at b
+
+[v5-173]
+
+Even if White throws in and squeezes up to 7, it still doesn’t work.
+
+After White 9, Black can cut with 10 and win the capturing race, so Gu resigned at 223 in the game.
+
+Instead of White 3, if White simply captures at 13, Black can defend at White 5 and White can’t make two eyes.
+
+**Variation 174** (for White 222)
+
+[v5-174]
+
+If Black defends at 2 (instead of White 3), White can win the capturing race after connecting at 3.
+
+Remember that one eye beats no eye (most of the time).
+
+## Lee Sedol Ends His Losing Streak
+
+**Diagram 33** (Move 223)
+
+[d5-33]
+
+**223 moves: Black won by resignation.**
+
+This was a difficult game for both players, but for Gu it was tragic.
+
+The opening up to White 32 (A) flowed smoothly for both players and Gu took an early lead with 38 (B).
+
+He maintained his lead for a while with sharp play, but Black’s tactics in the bottom left were exquisite and the game became even again up to 73 (C).
+
+Black 79 (D) was dull, and we could see that Lee began to be affected by the altitude.
+
+Black’s atari at 117 (E) was a desperate overplay, even though the situation wasn’t bad enough to warrant a do or die move. Gu had several golden opportunities after Black E, but he let them slip through his fingers.
+
+It looks like Gu Li’s concentration really faded around White 140 (F), and he played a number of other questionable moves. He clearly struggled with the high altitude in Shangri-La, which was such a pity.
+
+Black 141 (G) was an excellent move, and Lee’s play in the second half of the game was tough and powerful, despite the adverse conditions.
+
+Lee must have felt a great deal of pressure going into this match, because he’d already lost four consecutive games against Gu in the prior month. With this win, he took the lead again, with a score of 3–2 for the match so far.
+
+On the other hand, the result was very unfortunate for Gu. His early play in this game was incredible, and he fought strongly until he started to make mistakes around the time of Black E.
+
+It might be difficult to follow parts of this game. The stones didn’t flow as smoothly and clearly as they usually do when Lee and Gu play together. Both players struggled with the physical challenges of the location, but we can still learn many things by analyzing their mistakes.

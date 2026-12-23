@@ -1,0 +1,323 @@
+# January (3): Create Something From Nothing
+
+**Diagram 14** (Moves 30–40)
+
+[d1-14]
+
+Gu made shape for his group with White 30. In general, this kind of move is efficient because it protects White’s cutting point at A indirectly (if A, then B to F), while also moving White’s group into the center and developing eye shape.
+
+However, in this case, it was another questionable move. Black’s cut at 31 was unexpected, and it was the beginning of an exquisite sequence. Pushing at Black 37 was another fantastic move. White played the best possible responses, but the result already favored Black.
+
+The cut at Black 39 was the final tesuji of this wonderful combination. With this move, Black squeezed every last drop of value out of his sacrifice in the corner.
+
+Black didn’t have to worry about sacrificing five stones like this, because White had already spent many moves in the lower left and Black’s stones were all played inside White’s territory.
+
+Since White had to add one stone inside his territory for every stone that Black played there, Black didn’t lose any points when his stones were captured. As we’ll see, Black gained an extra move on the outside for his efforts, effectively creating something from what appeared to be nothing.
+
+**Variation 50** (for White 30)
+
+[v1-50]
+
+White should have extended to the vital point with 1, because Black didn’t block there. Black will form a bamboo joint with 2 and the marked stones, and White can jump to 3, making shape lightly.
+
+White’s shape is a little thin, but this is better than the result in the game. White can still connect under with A later.
+
+**Variation 51** (for White 34)
+
+[v1-51]
+
+If White blocks at 1, Black can sacrifice his two cutting stones.
+
+Black will force with 2 in sente and White should defend at 3 to prevent Black A.
+
+Later, Black can force with 4 to 8 at his leisure, and 6 and 8 still hold some aji. For example, Black B will be sente, and Black might enclose at C too.
+
+We show the full sequence here to illustrate the aji, but in a real game Black shouldn’t exchange 4 to 8 too early. Rather, he should save them as ko threats.
+
+**Variation 52** (for Black 37)
+
+[v1-52]
+
+If Black blocks at 1, instead of 37 in the actual game, White will just connect at 2. There’s no more aji in the corner now and the situation reverts to what it would have been if Black had simply played Black A at 1 earlier.
+
+If Black pushes at 3 next, White can hane at 4 and not even B to D is sente for Black. White’s stones already have an eye and Black’s don’t, which means White will win any capturing race in this corner.
+
+**Variation 53** (for White 38)
+
+[v1-53]
+
+If White extends to 1, Black will push at 2 and White should connect under with 3.
+
+This captures Black’s marked stones on a large scale, without leaving behind any bad aji.
+
+However, even though Black’s stone at Black A was wasted, White’s marked center stones are now floating in what feels like an endless black ocean.
+
+This is rather dispiriting for White.
+
+**Variation 54** (for White 38)
+
+[v1-54]
+
+White might try to settle in the lower right, while eyeing the cutting point at A, but Black can foil White’s plan with Black 16.
+
+After White 17, Black simply seals White in while developing even more influence over the center with Black 18.
+
+Black’s center influence is very powerful and solid, and forms an imposing moyo stretching all the way to Black B, so White shouldn’t play this way.
+
+**Variation 55** (for White 38)
+
+[v1-55]
+
+Black 16 and 18 might seem natural, but they betray Black’s lack of understanding of what White really wants—namely, to cut at 23.
+
+Up to White 25, White’s plan is a success and Black’s four stones are in trouble.
+
+**Variation 56** (for White 38)
+
+[v1-56]
+
+Pushing through and cutting immediately, with White 11 and 13, doesn’t lead to a good result for White.
+
+Black will be happy to follow the sequence up to 16, because White A is damaged in the process.
+
+Black is well on his way to consolidating a large territory in the bottom right.
+
+**Variation 57** (for White 38)
+
+[v1-57]
+
+Clamping at White 11 might look like a tesuji, but it doesn’t work either.
+
+The result up to Black 22 is bad for White.
+
+**Variation 58** (for White 38)
+
+[v1-58]
+
+If Black blocks at 2, White can push and cut with 3 and 5. There are many possible moves for Black, but none of them work.
+
+Black 8 looks like a tesuji, but White can throw in at 15. White will win the capturing race with the tesuji of 17, and Black’s stones will be captured.
+
+If Black answers White 17 at A, White can tenuki and the marked stone still dies, with those connected to it. Therefore, White 17 is better technique than White A, however strange that may seem.
+
+**Variation 59** (for White 38)
+
+[v1-59]
+
+Even if he ataris at Black 10 first, Black still can’t save any of his stones.
+
+**Variation 60** (for White 40)
+
+[v1-60]
+
+If White resists the cut at Black A (39 in the game) with White 1, Black captures the marked stone and White 1 with 2 to 6.
+
+It’s worth noting Black 4 in this sequence; a tesuji which is often decisive in capturing races.
+
+## Power Promises Territory
+
+**Diagram 15** (Moves 41–44)
+
+[d1-15]
+
+It may look strange, but White 42 was the best response to Black 41. Black could still atari at A in sente and this gave Black an advantage in the fighting later on, but capturing at B would have been even worse.
+
+As the negotiations in the bottom left finally drew to a close, Black moved into the center with 43 and White pursued him with 44.
+
+Exchanging White C for D in sente, before playing 44, would make White’s position in the center stronger, but would come at the cost of weakening White E.
+
+At this point, White still had more territory on the board, but Black had accumulated more power. Even though Black’s marked group was not yet settled, White’s marked stones were too thin to support a strong attack. In other words, the game was well balanced.
+
+Since his positions were slightly stronger, Black could expect to take profit either in the bottom right corner or, if White set White E in motion, on the right side later on. Although right now he was only sowing seeds, he aimed to reap territory in the future. Power naturally leads to territory when used wisely.
+
+**Variation 61** (for White 42)
+
+[v1-61]
+
+If White captures Black’s stone with White 1, Black can choose between playing A or 6 in sente later, which makes Black’s position even more flexible than it was in the game.
+
+After Black 6, starting a ko with B or connecting under with C are miai for Black. As this sequence demonstrates, Black’s marked stones are still working hard.
+
+## Know When to Fight... And When Not To
+
+**Diagram 16** (Moves 45–49)
+
+[d1-16]
+
+Black 45 showed Lee Sedol’s excellent sense of play in the center. Since Black 45 weakened White’s group, it indirectly helped Black’s marked dragon in the lower left. “The hand which strikes also blocks.”
+
+At the same time, Black 45 threatened to swallow White A on a large scale, making it a clever dual purpose move.
+
+White exchanged 46 for Black 47, before deciding what to do about his marked stones. Making this exchange now ensures that Black will answer at 47, leaving White with some aji at B for later.
+
+White 48 was Gu Li’s counter-attack. With this move, Gu defended the weakness around C indirectly. Lee fell back to Black 49 because he didn’t think the fight starting with the hane at D would favor Black.
+
+When your reading shows that a fight will lead to a bad result, or will become difficult for you, you should search for another path.
+
+As Sun Zi says in *The Art of War*, “The side which knows when to fight and when not to will win.”
+
+Lee later mused about whether Black 45 would have been better at E, but both moves have pros and cons.
+
+*Note: An explanation of Sun Zi, Sun Tzu, Sun Wu and Sun Bin is given in the Notes, at the end of the chapter with the foreword and the preface.*
+
+**Variation 62** (for Black 47)
+
+[v1-62]
+
+Among other things, Black A threatens to cut White with Black 1 to 5.
+
+If White saves his cutting stone with 6, Black can extend to 7 and the resulting fight looks promising for Black.
+
+However, Black should defend the bottom right corner at B first (as he did in the game). This variation is just to demonstrate what Black had in mind.
+
+**Variation 63** (for Black 49)
+
+[v1-63]
+
+Let’s consider how Black should respond to White A (48 in the game).
+
+If Black hanes at 1, White will cut with 2, and Black might consider the atari at 3.
+
+The fight up to White 12 is very complicated, and it doesn’t bode well for Black.
+
+**Variation 64** (for Black 49)
+
+[v1-64]
+
+So Black can think about extending with 3 instead, but White’s shape becomes stronger up to Black 7.
+
+White 8 is a timely forcing move, and bulging at 10 is surprisingly powerful! It makes miai of A and B.
+
+Black might consider playing 7 at C instead, but White 10 is still a strong move which aims to continue with B or D later.
+
+The problem with C is that it allows the pressure to slacken too much. White is practically alive after 10.
+
+After exchanging C for White 10, Black can prevent B with E, but he will face a one-sided attack after White F.
+
+Continuing on from Black 7 to White 10...
+
+**Variation 65** (for Black 49)
+
+[v1-65]
+
+Capturing at Black 11 is natural, because it prevents White’s double atari at A while denying him of an eye, but White’s cut at 12 is severe.
+
+If Black tries to cut with 17, the marked groups become entangled up to White 24.
+
+*This* is a capturing race which White will win.
+
+**Variation 66** (for Black 49)
+
+[v1-66]
+
+Capturing the ko at Black 17 doesn’t improve the situation for Black.
+
+White will be satisfied with falling back to 18 while connecting his stones.
+
+Black’s marked stones are in grave danger.
+
+**Variation 67** (for Black 49)
+
+[v1-67]
+
+Playing atari on the other side, with Black 13, isn’t possible. White simply cuts at 14, making A and B miai.
+
+Black can’t save his marked stones.
+
+**Variation 68** (for Black 49)
+
+[v1-68]
+
+The atari at Black 3 doesn’t work either, because Black can’t save his three cutting stones after White 8.
+
+**Variation 69** (for Black 49)
+
+[v1-69]
+
+If Black ataris at 3, White responds with 4 to 6.
+
+Even though Black creates a powerful flower shape when he captures at 5, A is isolated and White’s formerly weak stones are all connected.
+
+Once again, Black has allowed the pressure to slacken. This result is unsatisfactory for Black.
+
+## Running Is More Fun with a Friend
+
+**Diagram 17** (Moves 50–53)
+
+[d1-17]
+
+Black was satisfied to fall back solidly and weaken White’s marked stones with Black 51.
+
+White finally executed his long awaited leaning attack against Black’s lower left group, with White 52, but Black didn’t respond directly.
+
+Instead, Black seized the vital point with 53. Lee didn’t forget to look for a counter-punch, even though his other group was already under attack. Playing like this was much more interesting and efficient than meekly running away with A, B or C.
+
+Black 53 illustrates the Go proverb, “If you have to run, bring a friend.” This means that if your own group is under attack and has to run into the center, you should try to counter-attack and create another weak group to run with you.
+
+If both groups are weak, such that the fight is close to even, then neither group is truly weak.
+
+**Variation 70** (for Black 53)
+
+[v1-70]
+
+Falling back to Black 1 avoids helping White to attack, and is often a good idea, but in this case the attachment at 2 is powerful.
+
+If Black hanes at 3, White will wedge with 4. A and B are miai, so Black can’t connect.
+
+Black’s marked group is isolated.
+
+**Variation 71** (for Black 53)
+
+[v1-71]
+
+If Black extends to 3, blocking at White 4 is good enough. A and B are miai and Black’s shape is broken.
+
+In general, letting your opponent drill straight through a knight’s move (or a one space jump) like this is quite damaging.
+
+**Variation 72** (for Black 53)
+
+[v1-72]
+
+White might also think about blocking at 4, which looks more severe. Black can capture White’s cutting stones with Black 9, but this is what White is hoping for.
+
+If White tries to save his three stones with A, Black sacrifices one stone and still captures them with B to F (this is called a crane’s nest).
+
+However, White 10 and 12 are a powerful combination, and White will be happy to cut off the tail of Black’s dragon (marked) with White 14.
+
+Capturing White’s three stones with Black 9 was too greedy and Black can do better.
+
+**Variation 73** (for Black 53)
+
+[v1-73]
+
+Simply bulging with Black 9 is more powerful than it looks. It makes miai of White 10 and Black 11 for Black.
+
+Black can escape up to 13 and White’s marked stones feel weak now, so 4 turns out to be an overplay.
+
+Playing White 4 at Black 5, as in Variation 71, is better.
+
+**Variation 74** (for Black 53)
+
+[v1-74]
+
+Resisting with the inside hane at Black 1 can sometimes be powerful, but it doesn’t work in this case. White can enclose Black’s marked dragon up to White 8, and Black is in trouble.
+
+It’s worth paying attention to the shape formed by White A, 4, 6 and 8. White 6 and 8 are the key moves.
+
+It looks thin (and it is), but the haengma at White 8 can sometimes be a powerful way to enclose a group. B and C are miai for White and even though Black can cut, White can handle the fight.
+
+**Variation 75** (for Black 53)
+
+[v1-75]
+
+If Black hanes at 1, the moves up to White 4 are natural for both players, but the hane is not a good move.
+
+Black 3 in this variation is at least better technique than pushing at A, because White 4 can be expected either way and has less of an effect on Black 3 than A.
+
+The problem is that White moves out smoothly and solidly, while Black’s shape is left brittle, with a weakness at B.
+
+Furthermore, the center is more important than the left side and exchanging Black 1 for White 2 removes all other options from the position.
+
+*Note of this edition: the book says “the right side”, but the exchange of Black 1 for White 2 is on the left side.*
+
+When the tactical prospects of a position seem dim, as in this variation and those above, you should consider playing elsewhere. This is why Black 53 tenukied in the game.

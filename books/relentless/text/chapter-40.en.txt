@@ -1,0 +1,355 @@
+# April (1): Jeung-do
+
+**April 27, 2014, Jeung-do, Korea:** *Gu Li 9d (Black) vs Lee Sedol 9d*
+
+**Diagram 1** (Moves 1–179)
+
+[d4-1]
+
+## Jeung-do
+
+Game four of the Jubango was held on April 27, 2014 on Jeung-do (Jeung Island), in Shinan County, Korea. It was the first and only game scheduled in Korea, and Gu Li held black for the second time.
+
+Jeung-do is not far from Lee Sedol’s hometown, Bigeum-do. They are both part of a group of more than 800 islands that form Shinan County.
+
+Apart from the traditional local industries of agriculture, salt farming and fishing, Jeung-do also boasts a burgeoning tourism scene. Visitors are drawn by the coastline, fresh seafood and slower pace of life.
+
+The mood of the series changed when Gu Li defeated Lee Sedol in three consecutive games, including game three of this match and two games from unrelated tournaments, but the overall score was still 2–1 in Lee’s favor. Nevertheless, since Gu was on a roll, Lee was keen to win this game and apply the brakes Gu’s growing momentum.
+
+Playing on one’s home turf can be advantageous in many ways, but also brings enormous pressure. The media and fans in Korea were much more interested in Lee Sedol than the Chinese had been.
+
+Lee Sedol arrived early, with his brother Lee Sanghun (also a 9 dan professional). The camera crew was still setting up and the venue was in a state of disarray. There wasn’t anywhere to sit and wait, and tension was clearly visible on Sedol’s face.
+
+Sanghun suggested that they return to their hotel rooms, to relax, but his younger brother refused. Instead, Sedol uncharacteristically fussed over minor details, like the lighting around the Go board.
+
+Gu Li finally arrived, but the two friends avoided eye contact...
+
+## Chinese Style Refrain
+
+**Diagram 2** (Moves 1–7)
+
+[d4-2]
+
+Black started with the Micro-Chinese Opening of 3, 5 and 7, which is one of Gu Li’s favorite formations. The opening was almost the same as in game one, except that Lee Sedol, playing White this time, swapped Gu Li’s trademark jump at A for the knight’s enclosure at 6.
+
+We investigated the Micro-Chinese Opening together in Chapter 1 (January), and by now you’ve probably made it your own, so we’ll refrain from repeating a detailed analysis here.
+
+**Variation 1** (for Black 7)
+
+[v4-1]
+
+The Mini-Chinese Opening at Black 1 is also quite common and splitting the right side with White 2 is the usual strategy for limiting Black’s development.
+
+White 2 prevents Black from playing near the same point and forming a wide framework centered around his stone at Black A.
+
+There are so many possible continuations for Black next. For example, on the right side, all of the moves from B to H have been tried extensively in professional games.
+
+## Approach from the Wider Side
+
+**Diagram 3** (Moves 8–11)
+
+[d4-3]
+
+White approached from the outside with 8, and you may recall that in Variation 1 of Chapter 2 (February) we said that it’s generally better to approach a 3-4 point stone like Black A around B. However, when Black C is already on the board, approaching from the outside with White 8 is better, because White is playing on the wider side—meaning the side that has more free space and future potential.
+
+White wanted Black to reinforce the corner at B or D, so that he could extend along the right side. Resisting with the pincer at Black 9 was a good idea. White attached at 10 to settle a group in the bottom right as quickly as possible. It’s generally good to play contact moves like White 10 when you’re outnumbered.
+
+**Variation 2** (for Black 9)
+
+[v4-2]
+
+If Black just defends the corner at 1, White will extend to 2 and establish a stable group up to 4.
+
+Even though White doesn’t gain much on the right side, he settles a group there with relative ease.
+
+Black had hoped to be able to play around A and unify his marked stones in a magnificent large framework, but White’s stable group drove a wedge into those dreams.
+
+As long as White is going to interfere with Black’s plans, Black would like to exact some form of compensation. That’s why he pincered at A in the game.
+
+When your opponent enters your sphere of influence, you should try to pressure them firmly. This allows you to turn a sketchy moyo into real territory.
+
+**Variation 3** (for Black 9)
+
+[v4-3]
+
+Responding with the kosumi at Black 1 is similar to defending at A.
+
+White will still extend to 2, and the result up to 4 is playable for White.
+
+If Black invades at B later, White will fight back with a diagonal move at C.
+
+**Variation 4** (for White 10)
+
+[v4-4]
+
+Pressuring Black’s corner with the large knight’s move from White A to 1 is a slightly gentler haengma.
+
+The large knight’s press is thin, yet flexible, and when you play this way you should expect to be separated by Black 2 and 4. White uses Black’s momentum against him to gain a foothold in the corner, sacrificing White A.
+
+Park Junghwan 9 dan and Lee Younggu 9 dan played the variation up to White 13 in game two of the 9th Price Information Cup final, in August 2013.
+
+**Variation 5** (for White 10)
+
+[v4-5]
+
+Black 4 is an important move in these variations. It separates White A from the rest of White’s group and prevents Black from being sealed into the corner.
+
+Eight days before this game, the moves up to White 19 were played by Gu Li 9 dan (Black) and An Kukhyun 4 dan, in the preliminary final of the 19th LG Cup.
+
+White won that game, but Lee may have thought that the result up to 19 was playable for Black, so he didn’t choose the large knight’s move at White 1.
+
+**Variation 6** (for White 10)
+
+[v4-6]
+
+Pulling back at Black 4 is wrong in this situation.
+
+White 5 is a good response and it’s very difficult for Black to find an effective move afterwards.
+
+Cutting at Black 6 captures White 1 and strengthens Black’s corner group, but White sacrifices in style with the sequence to 13 and achieves a better result overall.
+
+Observe how Black A is badly damaged by White 7 to 13.
+
+**Variation 7** (for White 10)
+
+[v4-7]
+
+The elephant’s step at Black 2 is another haengma for cutting the large knight’s move, and can sometimes be played to develop a large moyo.
+
+White will break through with 3 to 7 and will be happy with the corner territory up to 11. In this game, Black’s moyo isn’t particularly impressive.
+
+Black A is too close to Black’s influence in the bottom right. It would be better if it were around B. Moreover, it would be better if Black C and White D swapped places. As you can see, Black’s opening is confused and inconsistent.
+
+When the overall situation doesn’t support developing a large moyo, trying to force one into existence usually leads to a difficult game. Your stones should flow along the path of least resistance, like water.
+
+**Variation 8** (for Black 11)
+
+[v4-8]
+
+If Black hanes on the outside with 1, White can easily live in the corner with the counter-hane at 2, and the moves through to 6.
+
+When White attached at White A to settle his group, it was implicit that he was prepared to give up White B in exchange for some other profit (such as the corner territory).
+
+Black’s influence is not to be sneezed at, but White can treat his stone at White B lightly and invade with 8.
+
+It’s hard for Black to attack White 8 because White has several possible continuations. For example, C and D are miai.
+
+## Use Contact Moves to Defend
+
+**Diagram 4** (Moves 12–16)
+
+[d4-4]
+
+White’s forces had landed deep inside black terrain, without any reinforcements, and wanted to avoid getting caught in a drawn out battle. White played another contact move with the counter-hane at 12, in order to settle a group in this area without delay. Black played 13 and 15 to make White heavy.
+
+As we discussed in Chapter 1 (January), contact moves help to defend because the resulting contact fight makes the groups on both sides become solid and settled more quickly. This tends to favor the defender.
+
+White isn’t worried about Black cutting with 13 at White 14, because after White extends to Black 13 the ladder at A and the atari at 15 will be miai for White.
+
+White isn’t trying to save all his stones, he’s just trying to establish a viable presence in this part of the board. Splitting the position into many small groups helps that cause. Therefore, if Black ataris at White 14, he has to realize that as he cuts White, he also cuts himself.
+
+Lee couldn’t find another feasible path at the time, so he blocked at White 16. However, he realized later that continuing to play contact moves, with the attachment at B, would have made things simpler.
+
+Perhaps Lee was haunted by the memory of his inopportune attachment in game three?
+
+**Variation 9** (for White 12)
+
+[v4-9]
+
+White can also think about the crosscut at 1. The crosscut is another contact technique which often helps to settle a weak group.
+
+However, Black’s tesuji at 14 captures White’s cutting stones at 1 and 5, and the result is better for Black because White’s center stones are still floating.
+
+Black will be able to attack White’s group at A later.
+
+**Variation 10** (for White 16)
+
+[v4-10]
+
+If White jumps at 1, Black will quietly separate his stones with 2. It’s hard for White to manage both his groups (White A and B) after being split like this.
+
+Notice how Black 2 doesn’t make direct contact with White’s stones on either side.
+
+Non-contact moves like this are usually best when attacking, because they make it harder for weak groups to settle quickly and they draw out the attack.
+
+**Variation 11** (for White 16)
+
+[v4-11]
+
+The contact play at White 1 would help White to settle his group in a more conventional manner.
+
+Black 2 hits the vital point, but White can manage with 3 and 5.
+
+After White 7, cutting at A and pincering at 9 are miai.
+
+The result is slightly favorable for Black, but it’s quite playable for White too.
+
+**Variation 12** (for White 16)
+
+[v4-12]
+
+Falling back at Black 2 is too passive in this case. In fact, this is what White wants.
+
+White will go back and block at 3 now, but the conditions have changed after the exchange of 1 for Black 2. That’s because, if Black cuts at 6, White can manage the right side with 7 to 11.
+
+Since A and B are miai for White, Black can’t easily surround White with a knight’s move at A, but he could if 1 and Black 2 were not on the board.
+
+**Variation 13** (for White 16)
+
+[v4-13]
+
+If Black hanes at 2, White will draw back at 3 and make miai of A and B.
+
+Instead of B, White can also consider cutting at C if it better suits his style. Both moves are possible.
+
+## Concentrate Your Forces
+
+**Diagram 5** (Moves 17–20)
+
+[d4-5]
+
+There was no reason for Black to avoid fighting. A battle in the lower right looked promising for Black, because his marked stones could all be expected to play a part in attacking as the fighting spread across the board. Consequently, Black played a grinding yet potent cut with 17 and 19.
+
+In *The Art of War*, Sun Zi says that a general should concentrate his forces, which means that all of your forces should be focused on a common goal, instead of being scattered towards disparate ends. Black’s stones in this diagram are arrayed in a way that epitomizes this principle as it applies to Go.
+
+In the discussion of the previous diagram, we advised against cutting White to pieces, yet here we are praising the cut at Black 19. Isn’t that a contradiction?
+
+The difference is that White’s lightly peppered stones in the previous diagram were formless. Should Black attack any of them directly, White would be able to dodge away with an inconsequential sacrifice.
+
+In this diagram, White’s form is clear because his marked stones are all solidly connected. They are heavy, because no one stone can easily be sacrificed anymore. Once connected, their fates are tied.
+
+The crux of it is in the value of what you cut. Black 19 was powerful, and White 20 was an exquisite haengma.
+
+**Variation 14** (for Black 17)
+
+[v4-14]
+
+If Black reinforces his stones at the bottom, White can cut at 2 and develop a strong outside position up to 8.
+
+In addition, White will be able to play at A or B in sente later, because both moves threaten Black’s corner.
+
+**Variation 15** (for Black 17)
+
+[v4-15]
+
+The double hane at Black 1 is an alternative technique for cutting, which results in better shape for Black.
+
+However, it doesn’t work in this case because the ladder at White 4 favors White.
+
+**Variation 16** (for White 20)
+
+[v4-16]
+
+Attaching at White 1 looks like a tesuji, but it doesn’t really help White in this case.
+
+After Black 2 and 4, A and B are miai for Black, and one of White’s two groups will be in serious trouble.
+
+**Variation 17** (for White 20)
+
+[v4-17]
+
+Extending at White 1 is a common sense move. However, it’s hard to fight after Black defends at 2.
+
+White’s marked stones are in danger up to Black 6.
+
+Instead of White 3, White can also consider White A, Black B, White 5, Black 4 and White C, but the result is similar and White’s marked stones are still in trouble.
+
+**Variation 18** (for White 20)
+
+[v4-18]
+
+White 20 in the game (3 in this diagram) is the right technique in terms of move order.
+
+If White exchanges 1 for Black 2 first, Black will respond to White 3 with Black 4. Even though White can threaten a snapback with 5, the empty triangle implies that one move was wasted.
+
+White 1 is now over-concentrated and White would prefer to move it to A or, in this game, B. The exchange of White 1 for Black 2 overwhelmingly favors Black.
+
+## Cooperate, When It Suits You
+
+**Diagram 6** (Moves 21–25)
+
+[d4-6]
+
+White played White A to provoke Black’s counter from 21 to 25, because this gave him the impetus to strengthen his marked center stones. Even if you know your opponent’s plan, it doesn’t mean you must resist. When it suits you, you can let him have his way. Black willingly took territory up to 25.
+
+**Variation 19** (for Black 21)
+
+[v4-19]
+
+If Black defends with 1, the result won’t be the same as in Variation 18.
+
+White will crouch down with 4, because it doesn’t directly provoke Black 5 like attaching at A does.
+
+Black will extend to 5 anyway, but White is now relatively stable on the right side and gains a tempo to move out with 6.
+
+This lets White manage his groups on both sides.
+
+**Variation 20** (for Black 21)
+
+[v4-20]
+
+If Black connects at 1 instead, developing at White 2 becomes a natural choice for White, because extending at A isn’t sente anymore.
+
+The overall situation is still very complicated, but the fact that White can push at B later means that Black’s corner isn’t completely safe yet.
+
+This gives White more leverage against the corner, which will help him to manage his groups on both sides (as we can see in the following variation).
+
+**Variation 21** (for Black 21)
+
+[v4-21]
+
+The atari at Black 1 is an overplay.
+
+Black’s corner is weakened up to 7, and White has time to defend at 8 because moves around A and B are miai for White at the bottom.
+
+If Black plays at A next, provoking White to play B to D, Black will lose the capturing race in the corner.
+
+**Variation 22** (for Black 23)
+
+[v4-22]
+
+Connecting at Black 1 is too cautious.
+
+White will be ecstatic when he captures Black’s cutting stone in a ladder with White 4.
+
+**Variation 23** (for Black 23)
+
+[v4-23]
+
+Sealing White in from above with Black 1 can sometimes be a powerful continuation, but it doesn’t work well in this case.
+
+For Black’s attack to succeed, 5 needs to land a debilitating blow.
+
+Unfortunately for Black, White 6 is a strong counter and White makes miai of A and B in the sequence to 16.
+
+After White cuts at 8, he makes miai of Black 9 and White 10. If Black ataris at White 10, White at Black 9 makes miai of C and White at Black 11, and Black collapses.
+
+**Variation 24** (for Black 23)
+
+[v4-24]
+
+If Black tries the looser encroachment at 5, White can still live easily because 6 makes miai of Black 7 and White 8.
+
+The moves that follow are practically forced and White is alive up to 18.
+
+Now Black has to take care of his unstable group in the lower right corner, and the cutting stone at White 10 is also annoying.
+
+**Variation 25** (for White 24)
+
+[v4-25]
+
+Pincering at White 1 is impetuous.
+
+Black becomes too powerful on the right side after he captures two critically important stones with 2.
+
+Even though White can continue with 3, Black can manage the situation flexibly with 4.
+
+**Variation 26** (for Black 25)
+
+[v4-26]
+
+Extending to Black 1 is an overplay. White will make a thick and excellent shape on the right side up to 6, erasing most of Black’s potential there.
+
+Black is aiming to attack with 7, but it’s not enough because now White can afford to sacrifice his five marked stones and engineer a counter-attack on Black A.
+
+There’s still some bad aji inside Black’s position, for example if White plays at B later. Remember to beware of indigestion.

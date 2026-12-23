@@ -1,0 +1,205 @@
+# July (1): Lu’an
+
+**July 27, 2014, Lu’an, Anhui, China:** *Gu Li 9d (Black) vs Lee Sedol 9d*
+
+**Diagram 1** (Moves 1–178)
+
+[d6-1]
+
+## Lu’an
+
+Game six of the Jubango was held in Lu’an, Anhui, China, on July 27, 2014. Gu Li held black.
+
+The game was played in the Dabie Mountains, a national park and popular holiday destination on the outskirts of Lu’an. Thankfully for both players, the altitude was nowhere near that of Shangri-La!
+
+There was a two month break between games five and six, because of the 2014 FIFA World Cup. Chinese people like football as much as Go, so the sponsor decided not to schedule a game in June. No doubt Gu was grateful to be able to indulge in another one of his great passions.
+
+Lee Sedol was winning the match 3–2, after a harrowing game in the mountains of Shangri-La.
+
+Because Gu had just lost a ‘won’ game, he was under great pressure from the Chinese media and fans.
+
+We saw earlier that Lee didn’t play very well in game four, which was the game played on Lee’s home turf in Korea. The weight of expectations in Korea put Lee under significant pressure, because the locals all expected Lee to win.
+
+This game was more important for Gu, because winning it would tie the series at 3–3.
+
+At the beginning of a long match, it’s obviously not ideal to lose but you can afford to drop one or two games. As the contest nears its end, however, the situation becomes progressively fraught with each additional loss. Psychologically speaking, there are fewer chances to recover so the stakes increase.
+
+## The Parallel Opening
+
+**Diagram 2** (Moves 1–5)
+
+[d6-2]
+
+Gu chose to combine a star point at Black 1 with a corner enclosure at 3 and 5. This well balanced and popular opening has stood the test of time; so much so that it’s simply called the ‘Parallel Opening’.
+
+In Chapter 5 (May), we talked about the star point enclosure, but we haven’t yet devoted much attention to this standard enclosure, which hinges upon the 3-4 and 5-3 points (Black 3 and 5).
+
+Unlike the star point enclosure, the 3-4 point enclosure claims the corner territory in two moves.
+
+This corner enclosure typically leads to a stable and territorial game. It’s less active than Chinese style openings or Sanrensei, and when Black plays this opening he anticipates a longer, slower game.
+
+When the standard enclosure is paired with the star point at Black 1, it combines the best aspects of both formations; the flexibility of the star point and the stability of the corner enclosure. This is why we describe the Parallel Opening as well balanced.
+
+The primary direction of development for the standard enclosure is towards the right side (around A or B) rather than the bottom. This is because the enclosure is ‘taller’ on the right side than it is at the bottom.
+
+You can see this by imagining a box sketched out by Black 3, 5, A and C. The resulting box is taller overall than one sketched by Black 3, 5, D and E. This means Black has more potential on the right side in this case, but if 3 and 5 were moved to F and G, the bottom would become the primary direction.
+
+Even though this enclosure has more potential on the right side, it’s more powerful towards the bottom. This is because the formation is solid and tight in its orientation towards the bottom.
+
+Think of the enclosure as being like a sword. The tip points keenly towards the bottom while the handle is at Black 3. It’s dangerous to come too close to the tip and easier to make contact with the handle around G or H. This analogy also applies to the star point enclosure.
+
+This means the bottom becomes less interesting to White than the other three sides after Black 5, because it’s not good to play too close to power and the potential at the bottom is already limited by 5.
+
+## Control the Options
+
+**Diagram 3** (Move 6)
+
+[d6-3]
+
+Many players regarded splitting the right side at A as practically the only move in this formation, until around 2006. Surprisingly, this doctrine held sway for decades beforehand.
+
+However, approaching at White 6 has become more common than A, since about 2008.
+
+When White plays 6, he seeks to retain the initiative and control Black’s options on the right side. This leads to a more active and complicated opening for both players (compared to White 6 at A).
+
+Black can choose any card he wants, but he is playing the hand White has dealt.
+
+**Variation 1** (for White 6)
+
+[v6-1]
+
+Splitting the right side with White 1 is still possible, and makes miai of extensions on either side.
+
+This leads to another game.
+
+The reason why it has become less common to play at White 1 is that Black can choose between moves like A, B and C later, depending on how the game develops.
+
+For the time being, Black will approach around 2, planning to come back to the right side later, after seeing how White responds in the top left.
+
+This idea will become clearer in the variations that follow.
+
+**Variation 2** (for White 6)
+
+[v6-2]
+
+For example, one option is to take the corner territory with White 3. This is a natural response in the top left, but Black is planning to exchange the initial moves of the avalanche joseki, from 4 to White 7, and then tenuki to pressure White with Black 8.
+
+Extending to White 9 is also natural, but pressing White down with Black 10 and 12 is a technique which Black has already planned to employ.
+
+The continuation up to Black 18 can be expected and Black has good followups around A, B and C. White would like to continue at B, C, D or E, but he can only choose one move.
+
+Since Black has many options and a great deal of potential at the top through to the center, the position is like a textbook definition of *wide*.
+
+More than wide though, this variation is simply better for Black.
+
+**Variation 3** (for White 6)
+
+[v6-3]
+
+Attaching at White 9 is an improvised solution, intending to counter Black’s strategy in the previous variation.
+
+Black 10 is a good way to resist, but White can still manage the situation up to 15.
+
+Since Black can still attach at A later—and respond to B with C to E—there’s a better sequence for White here.
+
+**Variation 4** (for White 6)
+
+[v6-4]
+
+First, we should see how White 13 works.
+
+If Black extends solidly to 14, White is aiming to cut at 15. The result up to White 17 is better for White because the marked stones are captured.
+
+In other words, White 13 is a tesuji which makes miai of Black 14 and White 15.
+
+**Variation 5** (for White 6)
+
+[v6-5]
+
+Attaching at White 13 is lighter, and is a more sophisticated expression of the ideas behind 13 in the previous variation.
+
+If Black still descends at 14, the result up to White 15 is slightly better for White because the aji that we saw in Variation 3 isn’t present here.
+
+If Black continues with A to C, White will defend at D and his group is stronger than before.
+
+Once White settles in the bottom right, Black’s thinness around E is exposed.
+
+**Variation 6** (for White 6)
+
+[v6-6]
+
+If Black knows what White’s plan is, he should resist with Black 14 and force with 16 in sente before defending the corner at 18.
+
+Up to White 19, the local result is even. This is an example of the evolution of joseki.
+
+If Black plays A to C later, White can counter-atari at D and crush the incursion.
+
+However, most professionals still prefer to approach at E, as in Diagram 3, to avoid this situation entirely.
+
+**Variation 7** (for White 6)
+
+[v6-7]
+
+Extending stoutly to Black 10 is slack in this situation.
+
+White will be happy to make shape with 11 and it’s harder than before for Black to press him down.
+
+If Black hanes at A later, White will adopt a scorched earth policy from White B to Black E, after which he can play elsewhere.
+
+You can consider this tactic when your opponent attacks light stones with premature moves like A.
+
+If Black ataris at F (after Black A to E and White’s tenuki), fighting spirit demands that White further scorches the earth with G and tenukis once again.
+
+Instead of F, Black G is a stronger followup, but White is ready to meet it flexibly with H. This makes miai of F and I.
+
+**Variation 8** (for White 6)
+
+[v6-8]
+
+The hane and connection of Black 10 and 12 is also too soft on White.
+
+Up to White 13, White settles with an ideal shape on the right side and is much thicker and more powerful than in the previous variations.
+
+Because White’s group in the bottom right is thick, it will be harder for Black to manage his developing framework at the top.
+
+**Variation 9** (for White 6)
+
+[v6-9]
+
+Enclosing the top left corner with White 1 leads to another game.
+
+It used to be common for Black to develop the right side around White 3 in this situation, but Black 2 is more in keeping with the contemporary style of play.
+
+If Black plays at White 3 (instead of Black 2), White can approach from the wider side with Black 2; and if Black A and White B follow, White will build a position at the top to challenge Black’s right side.
+
+This is another example of how the emphasis of play has shifted to focus more on the whole board and less on ideal local developments. We’ll discuss this in more detail in Chapter 7 (August).
+
+Continuing...
+
+**Variation 10** (for White 6)
+
+[v6-10]
+
+If Black plays to develop the bottom right quadrant with 4 to 8, White will slide into the corner with 9 and settle comfortably.
+
+It used to be very common for Black to approach White’s splitting play at A from the direction of his marked enclosure with Black 6.
+
+This way of thinking seeks to develop the potential of the corner enclosure, but it isn’t necessarily best because Black’s potential on the right side has already been reduced by White A.
+
+White is able to settle his stones on the right side while taking territory and undermining Black’s top right group slightly with White 9.
+
+Black can’t easily complete his moyo at the bottom, because White can invade at either B or C later.
+
+**Variation 11** (for White 6)
+
+[v6-11]
+
+Corner enclosures don’t just create potential, they also store power by establishing a tight and solid base.
+
+When Black approaches at 4, he’s thinking more about using the power stored in the marked stones than developing their potential on the right side.
+
+White 5 doesn’t threaten Black’s corner enclosure because it’s already strong, so Black will develop the top right quadrant with 6. Since Black aims to pressure White with A to C next, jumping to 7 is natural.
+
+Compared to White 9 in the previous variation, 7 in this variation is smaller and more constrained. This is because the standard enclosure grips the corner more tightly than the star point enclosure (both stones are on the third line), so it’s hard for White to settle comfortably on the right side.
+
+Instead of White 5, White should attach at D, but the direction of play nevertheless requires Black 4 from Black.

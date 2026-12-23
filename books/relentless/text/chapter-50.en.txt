@@ -1,0 +1,321 @@
+# May (1): Shangri-La
+
+**May 25, 2014, Shangri-La, Yunnan, China:** *Lee Sedol 9d (Black) vs Gu Li 9d*
+
+**Diagram 1** (Moves 1–223) – 123, 131 at 45; 126 at 48; 187 at 64; 188, 194, 200, 206, 212 at 182; 191, 197, 203, 209 at 185
+
+[d5-1]
+
+## Shangri-La
+
+The fifth game of the Jubango was played on May 25, 2014, in Shangri-La, Yunnan, China. Lee Sedol played black.
+
+The character of the match changed dramatically when Gu Li defeated Lee Sedol in four consecutive games—including in games three and four of this match—and the overall score was tied at 2–2.
+
+This game was very important for Lee, because another loss would make it difficult for him to overcome the psychological damage of losing five games in a row, while also being behind in the match.
+
+From time to time, we see a long winning streak between two professionals of similar strength. The longer the streak goes on, the more the confidence of the losing player is crushed, and it requires immense willpower to break free of such a situation.
+
+So, even though the score was objectively tied, the match was more difficult for Lee Sedol at this point. As Go players know, move order is important, on the board as well as in the metagame of a long match.
+
+Shangri-La is a famous city in the Chinese highlands, on the Tibetan Plateau. The city—formerly named Zhongdian, but renamed in 2001 to promote tourism—was named after the fictional land of Shangri-La in James Hilton’s novel, *Lost Horizon*. The book itself is said to have been inspired by early accounts of the Tibetan borderlands, including Zhongdian, so there is a roundabout logic to it.
+
+The venue for the match was more than 3,000 meters (10,000 feet) above sea level. In retrospect, it wasn’t the best choice of location.
+
+The organizers presumably chose Shangri-La for its picturesque scenery of soaring mountain tops, dusted with snow and thickly iced with white clouds; and it really was spectacular.
+
+Unfortunately, both players suffered from altitude sickness to varying extents as the game progressed, which made game five as much a physical challenge as a mental one. Go being what it is, we will be able to spot the moments where the players’ concentration began to fray just by looking at the game record.
+
+On one level, this was disappointing for the Go community. It felt like a passer-by had clumsily spilled paint on an unfinished masterpiece. However, for the purposes of this book it also gives us an opportunity, because we’re able to see how the players dealt with one another’s mistakes.
+
+Professionals’ games are sometimes too perfect, which can make it harder to learn certain skills when studying them. For example, we rarely see a one-sided attack. In this game, we’ll be able to analyze some more serious mistakes and see what the consequences were. That’s the silver lining inside those white, fluffy, oxygen-deprived clouds.
+
+## The Star Point Enclosure
+
+**Diagram 2** (Moves 1–8)
+
+[d5-2]
+
+Once again, Lee Sedol started the game with the Chinese Opening of Black 1, 3 and 5 (explored in Chapter 3, March), and Gu Li responded with the enclosure at White 6, which is his favorite move in this opening.
+
+Enclosing the star point corners with a knight’s move at White 6, Black 7 and White 8 may look strange to some readers, but doing so has become quite common in recent years and retains the full value of a move.
+
+In times gone by, star point based corner enclosures weren’t played very often in the early opening, because the best players of the day thought that such enclosures were inferior to corner enclosures founded on the 3-4 point.
+
+This conception was based on the idea that the 3-4 point corner enclosure (which could be formed in this game by Black 3 and A) ‘completely’ claimed the territory in the corner. In contrast, Black’s enclosure in the top right (with 1 and 7) doesn’t completely control the corner and Black will have to add another move at B later if he wants to turn the whole corner into territory.
+
+Because of this, star point enclosures were considered to be taboo for hundreds of years and most books at the time of writing still say that they shouldn’t be played. However, contemporary players consider the star point enclosure to be almost as good as a 3-4 enclosure, with the difference being microscopic.
+
+While Black’s knight’s enclosure in the top right doesn’t grasp the corner territory as tightly, it has similar potential towards the right and slightly more power towards the top and the center. Compared to the 3-4 enclosure, it’s harder for White to press the star point enclosure down and it’s also more difficult to probe the corner and tenuki at C, because doing so erases other aji and helps Black.
+
+This means the star point enclosure is wider and puts more pressure on White to do something in the top right soon.
+
+Modern Go focuses more on creating balance across the whole board, and less on creating formations that are locally ideal. You should view the star point enclosure from that perspective.
+
+**Variation 1** (for Black 7)
+
+[v5-1]
+
+Black can also consider approaching at 1, and defending the corner with White 2 is standard.
+
+There are many options for Black next and 3 is one possible choice.
+
+Black 3 tries to establish balance between the positions at the top and on the right side. Locally, White can continue with A, B or C later.
+
+**Variation 2** (for Black 7)
+
+[v5-2]
+
+Approaching at Black 1 and sliding to 3 is also common.
+
+White 4 is a probe which is particularly effective in this opening. As we saw in Chapter 3 (March), pincering at A in response to White 4 doesn’t work well after deploying a Chinese formation on the right (White B trades).
+
+White can play both at the top and on the left side up to 10, but Black will make territory in the corner and take sente.
+
+The result up to White 10 is playable for both.
+
+**Variation 3** (for Black 7)
+
+[v5-3]
+
+If Black uses 7 to take the corner immediately (instead of jumping to A), White will connect around the outside with 8 to 10.
+
+Black’s group is confined to the corner and White’s opening is becoming wide.
+
+This is what White wants.
+
+**Variation 4** (for Black 7)
+
+[v5-4]
+
+Black might consider inserting the hane at 9, leaving behind some aji in the cutting stone, but White will be content to have omitted the exchange of A for B.
+
+Normally, in the joseki, White plays 8 at A, Black B, White 8, Black 9, White 10, Black 11 and White plays C or 12 (depending on whether the ladder works for White).
+
+However, White prefers to avoid exchanging A for B, because this variation leaves him with more endgame potential in the corner. White doesn’t mind extending to 12 when he already has support at 4.
+
+**Variation 5** (for White 8)
+
+[v5-5]
+
+White 1 to 9 is a strategy for developing a large moyo at the bottom. This line of play was quite popular from 2010 to 2012.
+
+It may seem that White 1 is too close to Black’s corner enclosure after 2, but because Black A is already on the board White’s strategy is to force with 3 and 5, before extending to 9.
+
+Black sneaks in the forcing exchange of 6 for White 7, before defending at Black 8. This quick-witted move calls to mind the Go proverb “Force before defending.”
+
+Black develops the fertile land at the top and it’s another game after 10.
+
+**Variation 6** (for White 8)
+
+[v5-6]
+
+If Black doesn’t reinforce the right side, White can invade at 7.
+
+The result up to White 15 is troublesome for Black, because White 15 makes miai of A and B.
+
+When you have a giant knight’s extension along the side—like the shape formed by Black 2 and C—you should be wary of moves in the vicinity of White 5, D, E and so on. This is a simple but useful tip.
+
+**Variation 7** (for White 8) – 16 at 8; 20 at 11; 22 at 7
+
+[v5-7]
+
+There are some players who like to play the counter-atari at Black 12 and connect under at every opportunity.
+
+This technique can be effective at times, but there are limits to its application.
+
+White will counter with 15 and 17, squeezing Black into a dumpling, and capture the corner up to White 23.
+
+Instead of Black 18, if Black extends to White 19 White will recapture the ko at 7. We can expect Black at White 21 and White A to follow.
+
+**Variation 8** (for White 8) – 16 at 8; 21 at 11
+
+[v5-8]
+
+Repeating the counter-atari at Black 20 may seem like it preserves Black’s territory, but Black’s position has been reduced in sente and White has become magnificently powerful in the center.
+
+White uses sente to play 23 and the result is excellent for White.
+
+There’s a double ko shape on the right side and White’s shape is light and flexible. If Black captures at 2, White can recapture at 7.
+
+**Variation 9** (for White 8)
+
+[v5-9]
+
+Black’s enclosure at Black A makes miai of White 1 and Black 2.
+
+If White plows the left side, with 1, Black will stake a claim to the top with 2 and 4.
+
+White 5 to 9 is a common tactic when invading this formation (we’ll come back to this), but Black 10 is an asking move which is difficult to answer in this case.
+
+The opening up to Black 14 is another game, but the result is slightly better for Black.
+
+**Variation 10** (for White 8)
+
+[v5-10]
+
+Locally speaking, White would like to connect his stones with 11.
+
+The problem is that doing so will allow Black to exchange 12 for White 13 in sente, before enclosing White with Black 14.
+
+Do you remember what the fourth principle of attack and defense is? *Avoid being surrounded*.
+
+Black develops a wide position up to 14 and White isn’t yet alive on the right side.
+
+## Make Miai When Splitting
+
+**Diagram 3** (Moves 9–11)
+
+[d5-3]
+
+Black split the left side with 9. This prevented White from playing at Black 9 himself, and the value of the move was similar to a move which takes the key point between black and white corner enclosures.
+
+When you make a splitting play like Black 9, you should think about the space on both sides before placing your stone. Generally, you want to have at least enough space to make miai of A and B.
+
+Extending from the bottom left with White 10 followed the direction of play, because the bottom promises White more potential for development later. As you can see, Black C limits White’s potential at the top.
+
+Approaching with Black 11, instead of extending to A, was an active way of playing.
+
+**Variation 11** (for Black 11)
+
+[v5-11]
+
+Black can also consider the tighter extension at 1.
+
+Both moves have advantages and disadvantages. Black 1 is more solid, but can be checked by White 2, whereas A is thin, but more flexible.
+
+In Go, as in life, there is no technique or strategy that works all the time. Everything depends on context.
+
+For example, tight moves are stronger and more dependable, yet they sometimes lead to heavy play. On the other hand, thin moves leave behind weaknesses, but they can also be light and flexible.
+
+Park Junghwan 9 dan (Black) played the opening up to 5 against Gu Li 9 dan in game two of the 2012 Samsung Cup semifinal. Gu Li won by resignation.
+
+## Kill Two Birds with One Stone
+
+**Diagram 4** (Moves 12–15)
+
+[d5-4]
+
+Playing at the bottom with White 12 was wider and more valuable than extending to A at the top. Both players had already closed their doors with Black B and White C, and the top became small in the process.
+
+Black 15 killed two birds with one stone. It reinforced Black’s left side group while reducing White’s lower left indirectly. If White invades at D later, Black will fight back with E.
+
+Lee’s typical style of play is thick and powerful. He usually doesn’t rush, especially in very important matches. He prefers a territorial yet thick game, and Black’s jump at 15 exemplified that style of play.
+
+**Variation 12** (for White 12)
+
+[v5-12]
+
+If White invades at 1, Black will respond with 2 to 8. In the midst of this sequence, Black 6 is an interesting move which makes White 7 and Black 8 miai.
+
+There are plenty of other paths for White and invading isn’t urgent, but we can imagine that the moves up to 7 could form part of a large moyo after exchanging White A, Black B and White C. So reading up to here reveals one possible strategy.
+
+The sequence up to Black 8 isn’t played very often anymore, because White has some sharper and more interesting tactics available. We’ll see those shortly.
+
+Instead of White 7, if White captures at D, Black can force with Black E, White 7, Black F and White G, before taking the corner at Black 8. The result is better for Black.
+
+**Variation 13** (for White 12)
+
+[v5-13]
+
+White can also think about the hane at 3.
+
+Sacrificing with Black 12 is reminiscent of a 3-4 point joseki, and makes A or B sente for Black later. The problem is that White’s profit with a star point corner is large.
+
+Black might consider playing like this if he were significantly outnumbered and the ladder at C favored White, but this tactic is usually reserved for the three space extension from the smaller the 3-4 point corner.
+
+Black still has weaknesses at C and D to worry about.
+
+**Variation 14** (for White 12)
+
+[v5-14]
+
+Since White gained too much profit in the previous variation, the attachment at Black 12 is a better idea when dealing with a star point corner.
+
+This move refuses to allow White to take the corner so easily, making miai of 13 and Black 14.
+
+Connecting at White 13 is standard, and Black can easily live in the corner up to 14.
+
+The result after Black 16 favors Black.
+
+**Variation 15** (for White 12)
+
+[v5-15]
+
+Given the previous variations, one interesting strategy is to exchange White 1 for Black 2 before invading at White 3.
+
+White 1 makes miai of 3 and A, and Black 2 is a great response locally, but the point of White 1 is that it’s a ladder breaker.
+
+If Black blindly continues with the standard moves up to 16, cutting at White 17 (instead of B) is severe. Black has fallen into White’s snare and is in serious trouble.
+
+Because of this, Black will need to come up with another ploy in the top left.
+
+Instead of Black 14, Black could consider giving White a large corner (with C) as in Variation 13, but the result is still better for White.
+
+Let’s consider how else Black might deal with White 1.
+
+**Variation 16** (for White 12)
+
+[v5-16]
+
+White’s approach at 1 is very loose, so it’s easier for Black to tenuki and fix the problem in the top left with 2.
+
+Continuing with White 3 is natural and White can settle his group in the corner with the sequence to 11.
+
+Instead of Black 8, if Black pushes at White 9, White can simply connect at B. We can expect Black C and White A to follow.
+
+Instead of Black 10, if Black ataris at White 11, White will break through at Black 10 and the result is good for White.
+
+This is a good strategy for players who want to break Black’s Chinese opening. After Black 12, White A is quite big next, but it’s also possible for White to tenuki and invade at D (regarding A and E as miai).
+
+**Variation 17** (for White 12)
+
+[v5-17]
+
+If White invades at 3 after Black 2, Black will jump to 4, making miai of White 5 and Black 6.
+
+Up to White 7, it’s another game. However, continuing in the bottom right with White 3 at A or B is more active and shows fighting spirit.
+
+**Variation 18** (for Black 15)
+
+[v5-18]
+
+If Black plays elsewhere after White 14 in the game (at Black 1 for example), White plans to attack with 2 and 4.
+
+Attaching at Black 5 is the simplest way keep Black’s stones connected, but it also allows White to carve out his base with 6 to 10.
+
+Sometimes enclosing White with Black 5 as the diagonal move at 7 can be a rigorous counter to White’s invasion at 4, but in this case it will be met by White at Black 5, Black B, White C; leaving D and 8 as miai.
+
+**Variation 19** (for Black 15)
+
+[v5-19]
+
+Attaching underneath with Black 5 is a better tactic, and the continuation to White 12 can be expected.
+
+Black’s group isn’t in trouble (locally), because 15 makes miai of A and 17, but White 16 is also a very good move in this opening.
+
+White develops a deep moyo at the bottom with 16, and can respond to Black 17 at White 18. White B is sente, so White prefers to make the three space extension to 18 (if Black ignores B then C next).
+
+Since White has ladder breakers at the bottom, he can also choose to play as in Variation 15, but the moves in this variation are more forceful and decisive.
+
+**Variation 20** (for Black 15)
+
+[v5-20]
+
+If White defends at 16, Black will counter with 17 and 19. Cutting at A doesn’t work for White, because White’s cutting stone will be captured in the sequence from A to F.
+
+This variation reveals the meaning behind Black 13 and 15. Usually such moves would be criticized as crass, but in this case they’re strong because they cast furtive glances in two directions at once.
+
+If Black doesn’t exchange 13 and 15 in sente, and plays 17 to 19 immediately, he won’t be able to handle White’s cut at A.
+
+Black’s jump to White 18 (Black 15 in the actual game) warded off this situation.
+
+**Variation 21** (for Black 15)
+
+[v5-21]
+
+If Black descends to 3, White 4 and 6 comprise an interesting combination. After Black 7, White has good continuations at A and B.
+
+In this game, B helps to create a large moyo.
+
+Lee Changho 9 dan invented White 4 and 6. He also opened our minds to the tactical advantages of the kick at White 2 when White already has a stone at White C.

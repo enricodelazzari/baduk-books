@@ -1,0 +1,377 @@
+# February (5): Count as You Catch Your Breath
+
+**Diagram 27** (Moves 135–142)
+
+[d2-27]
+
+White 142 was another mistake. Lee thought the game was still even, but White was already behind.
+
+White should have played 142 at A. Connecting at the bottom is bigger than it looks and the game would still have been close if White had played there.
+
+What would the situation have been like if White had played at A? Let’s have a look together and take stock of the game.
+
+Imagine that the triangles are Black stones, the squares are White stones, and dead stones (usually worth two points each) are circled. Let’s count the points inside each area...
+
+**Variation 82** (for White 142)
+
+[v2-82]
+
+**Black:**
+
+Right side: 32, bottom left: 22, and center: 8.
+
+Total: *62 points*.
+
+(White A stones = 4 × 50% chance = 2 points.)
+
+**White:**
+
+Bottom: 23, top right: 12, top left: 18, left side: 4, center: 1, and komi 7.5.
+
+Total: *65.5 points*.
+
+The game is very close, but favorable for Black, because he has sente.
+
+Black can also expect to make some extra points in the endgame, because his stones are thicker and stronger than White’s.
+
+## Sometimes There’s No Room to Back Down
+
+**Diagram 28** (Moves 143–158) – 149 at a; 152 at 146
+
+[d2-28]
+
+Black 143 was very big, and White 144 began a delicate endgame sequence. Black had to start a ko with 145, because he was only leading by a couple of points. Sometimes, in a close game, you just can’t afford to back down. White 158 was the only response to Black 157. If Black continues with A, White B to D lives.
+
+**Variation 83** (for White 144)
+
+[v2-83]
+
+White would like to cut at 1 and isolate Black A inside his territory if possible.
+
+However, Black can resist with 4 to 8 and the result up to White 11 is a ko.
+
+Unfortunately for White, Black has too many big ko threats (starting in the bottom left), so White 1 is an overplay.
+
+**Variation 84** (for Black 145)
+
+[v2-84]
+
+That’s why White played atari at White B first in the game.
+
+If Black connects at 1, White can cut Black at White 2 and Black A will be stranded.
+
+There’s no longer any way for Black to capture White’s cutting stone at 2, which is why Black played 1 at C instead.
+
+**Variation 85** (for Black 147)
+
+[v2-85]
+
+If Black falls back at 1, attaching at White 2 is still a good endgame move and 8 connects under.
+
+**Black:**
+
+Right side: 32 (includes White A stones = 2), bottom left: 22, center area: 7, and bottom: 2.
+
+Total: *63 points*.
+
+**White:**
+
+Bottom (both groups): 14, top: 42, left side: 4, center: 2, and komi: 7.5.
+
+Total: *69.5 points*.
+
+Compared to our previous count, White’s territory has increased while Black’s is about the same.
+
+The game is still close, but has been reversed. In conclusion, Black shouldn’t back down with 1.
+
+**Variation 86** (for White 158)
+
+[v2-86]
+
+If White defends at 1, as is usual in the corner, Black 2 is a double threat tesuji and White finds himself in great danger up to Black 8.
+
+**Variation 87** (for White 158)
+
+[v2-87]
+
+If White defends the bottom right group with 3, Black hits White’s vital point at Black 4, and White’s lower left group dies.
+
+This is why Black exchanged Black A for White B before cutting at Black C earlier.
+
+After Black 4, D and E are miai, as are F and G.
+
+## Play Double Sente as Early as Possible
+
+**Diagram 29** (Moves 159–170) – 165 at a
+
+[d2-29]
+
+The atari at Black 169 was a double sente endgame move, and defending at White 170 was the best response. White at Black 169 instead would lead to A to C. In this case, White may still choose to reinforce at 170 after the sente exchange, but he doesn’t have to. Black was winning by between 1.5 and 2.5 points up to White 170.
+
+**Variation 88** (for White 170)
+
+[v2-88]
+
+If White doesn’t defend at the bottom, his group dies up to Black 5.
+
+**Variation 89** (for White 170)
+
+[v2-89]
+
+White might think about creating a ko with 2, but he doesn’t have enough ko threats to win it.
+
+Falling back to the vital point with White 2 at A doesn’t work either. Black will still capture at 3 and White will die.
+
+**Variation 90** (for White 170)
+
+[v2-90]
+
+Connecting at White 1 is careless. Black 2 strikes at the vital point and White doesn’t have a good response.
+
+The best White can do is beg for life up to 9, but he has lost practically all his territory at the bottom and Black can still bully his lower right group at A.
+
+This is why White may still play 170 in Diagram 29, even if he can play Black 169 first. Strictly speaking, Black 169 is only double sente in the local sense in this game.
+
+**Variation 91** (for White 170) – 12 at 8
+
+[v2-91]
+
+If White ataris at 3, Black will exchange 4 for White 5 before revealing his wonderful double threat at Black 6.
+
+The moves up to White 11 are forced and when Black recaptures the ko with 12 (at 8), White should resign.
+
+The timing of Black 6 is important. Black should wait to see how White answers Black 2 and 4, before playing 6. If Black exchanges 6 for White 7 too early, he may unnecessarily give up a big endgame move at A.
+
+**Variation 92** (for White 170)
+
+[v2-92]
+
+White can defend the lower left group with 7, but Black 12 is another tesuji and White still has to fight a ko up to 15.
+
+If White plays 13 at A, the result is still ko after Black B, White C and Black 14.
+
+If White 11 or 13 is at D, White dies after Black C.
+
+**Variation 93** (for White 170)
+
+[v2-93]
+
+Capturing a stone at White 5 also leads to ko, because Black 6 makes miai of connecting under at A and starting a ko with 2.
+
+## Go Is a Battle of Wills
+
+**Diagram 30** (Moves 171–185)
+
+[d2-30]
+
+*Military power wins battles, but spiritual power wins wars.*
+
+—George Marshall
+
+Black eventually had to defend at 173. The game was close, but Black still maintained a small lead.
+
+Black 181 was another big endgame move. This kind of move is normally worth seven points, but it was worth even more in this game because Black planned to bully White further in the corner.
+
+Black wanted White to live in gote, but White resisted with 184. This attachment was characteristic of Lee’s style. It’s hard to say whether White 184 is correct or not, but it’s difficult for Black to answer.
+
+Lee’s fierce endgame moves apply psychological pressure to his opponents and sometimes cause them to make mistakes. White 184 can be viewed as an expression of Lee’s fighting spirit in the endgame.
+
+It was a tough choice, but Gu chose to resist with Black 185.
+
+**Variation 94** (for Black 185)
+
+[v2-94]
+
+If Black tries to counter-attack with 1 and 3, White can still live up to 8.
+
+Meanwhile, Black needs to go back and defend at A in gote.
+
+If Black neglects to capture at 3, White can extend to Black 3 himself.
+
+## Sacrifice Plums for Peaches
+
+**Diagram 31** (Moves 186–189)
+
+[d2-31]
+
+White lived with 188, which made A and B miai, and Black captured White C (184) with Black 189. White was able to take sente, but he had to pay for it with White C. This is what makes Lee’s endgame unconventional.
+
+**Variation 95** (for Black 189)
+
+[v2-95]
+
+Black can tenuki and defend the left side with 1, which is also big.
+
+However, White will counter with 2 to 12, starting a capturing race inside Black’s territory.
+
+**Variation 96** (for Black 189)
+
+[v2-96]
+
+Liberties count here, and Black 13 is the tesuji which saves Black from disaster.
+
+However, White is still able to squeeze eight points out of Black in sente up to 27. In contrast, Black A is worth only six points, so Black decided not to tenuki in the game.
+
+If Black plays 13 at White 14 instead, White will win the capturing race after playing atari at 18.
+
+## Greed Leads Not to Success
+
+**Diagram 32** (Moves 190–194)
+
+[d2-32]
+
+Black 193 was nicely timed, and White 194 helped White’s marked group indirectly.
+
+The situation in this part of the board was finely balanced, so White had to keep his wits about him and resist the temptation to be rash or greedy.
+
+In long games like this it’s natural to become weary, and that’s when you need to take the most care.
+
+**Variation 97** (for White 194)
+
+[v2-97]
+
+It might look like White can jump all the way to 1, but that’s too greedy.
+
+Black counter-attacks with 2 to 6, and White’s marked group dies abruptly.
+
+## There’s Many a Slip Between the Cup and the Lip
+
+**Diagram 33** (Moves 195–209)
+
+[d2-33]
+
+Black 195 was another exquisite endgame tesuji. Black’s endgame up to here was excellent and Gu was still leading by about 1.5 points.
+
+White’s endgame move at 208 was worth eight points. If Black can play here first he’ll cut at A, followed by White B, Black at White 208, White C and Black D; capturing the marked stones.
+
+In that case, Black won’t need to reinforce at E later, which earns him seven points (including the marked stones). White’s center is also one point smaller, which gives us eight points in total.
+
+At this moment, Black suddenly played 209. It was the losing move.
+
+Disaster can befall we frail humans at any time. In the Greek myth of Ancaeus, King of Samos, a soothsayer told the king that he would not live to taste the wine of his vineyard. Shortly afterwards, Ancaeus embarked on a quest with the Argonauts, but upon his safe return the wine was ready.
+
+Ancaeus summoned the soothsayer and gloated as he raised his cup, but the man only replied by saying “There’s many a slip between the cup and the lip.” Suddenly, there was a commotion, as a wild boar was nearby. Ancaeus put down his wine to deal with the boar, but it ended up taking his life.
+
+**Variation 98** (for Black 209)
+
+[v2-98]
+
+Black should have exchanged 1 for White 2 first, then he would have maintained his winning position up to Black 5.
+
+Let’s see how the endgame would have proceeded from here, and practice counting once again...
+
+**Variation 99** (for Black 209)
+
+[v2-99]
+
+**Black:**
+
+Right side: 34, bottom left: 25, center 3, and a net lead of 1 prisoner.
+
+Total: *63 points*.
+
+**White:**
+
+Bottom (both groups): 12.5, top left: 19, top right: 12.5, center: 7.5, left side: 2, and komi: 7.5.
+
+Total: *61 points*.
+
+It’s White’s turn, and A and White B are miai for Black.
+
+Given the size of the remaining endgame plays, Black is ahead by half a point.
+
+**Variation 100** (for Black 209)
+
+[v2-100]
+
+White 2 is also conceivable, but then Black 9 becomes bigger.
+
+Cutting at Black 15 is a nice tesuji, and 19 and 21 are good followups. Wherever White answers, Black can reduce White’s territory by two extra points with Black 23.
+
+Up to Black 37, Black is winning by 1.5 points.
+
+**Variation 101** (for Black 209)
+
+[v2-101]
+
+If White responds with 8, Black can still cut at 9.
+
+White can save some points in the top left, but Black 11 and 13 are sente.
+
+After Black 19, Black is still winning by 1.5 points.
+
+## White Reverses the Game
+
+**Diagram 34** (Moves 210–246) – 215 at a; 230 at b
+
+[d2-34]
+
+White 212 was a four point reverse sente move. The game was still very close, but White took the lead. White 218 may look strange, but it prevented Black A. Meanwhile, Black 223 stopped White from cutting at B and harassing Black’s center group. Black 229 was only worth two points, because White 236 was sente.
+
+Black couldn’t win the ko at White 230 (b), because the double ko at C and D gave White unlimited ko threats, so he lost half a point with Black 235 and White 236. He lost another two thirds after White 238 and 240, and a half at Black 245. White 246 was worth more than two and a half points, and the game was completely decided.
+
+**Variation 102** (for White 218)
+
+[v2-102]
+
+Blocking at White 1 is a big mistake.
+
+Black can start a ko with 2 to 6, which would be a disaster for White this late in the game.
+
+Instead of White 3, if White immediately captures at 5, Black at White 3, White at Black 6 and Black A leads to an even more comfortable ko for Black.
+
+**Variation 103** (for Black 229)
+
+[v2-103]
+
+Instead of Black 229 in the game, 1 is sente and exchanging this move now erases the bad aji in Black’s shape.
+
+Next, Black should connect at 3, but he’s still behind by half a point.
+
+We can play out the remainder of the endgame with White 4 to Black 43, and we see that Black is ahead by seven points on the board. This means White will win by half a point after adding komi.
+
+Note that White still needs to play one more move at A and Black needs to defend at B later.
+
+**Variation 104** (for Black 245)
+
+[v2-104]
+
+Capturing at Black 1 is a 2.5 point endgame move. Let’s compare this variation to the position after White played at 246 in the actual game (Diagram 34).
+
+White’s lower side is 1.5 points smaller, because if Black plays A to C later White may eventually have to spend one more move at E (if Black takes D).
+
+Black also gained two thirds of a point at F. We calculate it as ⅔ because White can atari at G to capture Black 1 later.
+
+If Black exchanges G to I in sente, White will gain more points at the bottom (or sente) because 6 will be atari. There’s no benefit for Black in playing G.
+
+In the game, White has the potential to make another point at H. We count this as half a point because H is gote for both sides, so either player could play there.
+
+Therefore, the value of Black 1 is actually slightly greater than 2.5 points: 1.5 + ⅔ + 0.5 = 2 + ⅔ = 8/3.
+
+## Losing a Won Game
+
+**Diagram 35** (Moves 247–287)
+
+[d2-35]
+
+**287 moves: White won by half a point.**
+
+Lee Sedol won the game in a shocking, last minute reversal. He was now leading the match 2–0.
+
+Gu Li made another good start in the opening, but Lee turned the tables after settling his weak groups at the bottom and on the left side, without sustaining any significant damage.
+
+White 90 (A) was a mistake, and Gu was able to attack White’s center group. In addition, Lee misjudged the implications of the ko fight, and the game was reversed again.
+
+Gu’s endgame was fine, almost until the end, but he made several small mistakes and lost a won game.
+
+White only won by half a point, but using territory scoring White would have won by 1.5. The Chinese rules use area scoring, so Black gains a point when he plays last. This is partly why komi is 7.5 points.
+
+The uncertainty of the last move means a half point lead can be comfortable or uncomfortable. In general, barring an unusual seki, White wins close games by either 0.5 or 2.5 and Black by either 1.5 or 3.5 points using this method of counting. This can be quite confusing if you’re not used to it.
+
+Lee’s endgame is different to that of other top professionals. His play is fierce and is backed by deep reading. His unconventional moves and constant probing make the endgame harder than usual for his opponents. This intense psychological pressure sometimes causes his opponents to make mistakes, so Lee reverses many games with his magical endgame tactics.
+
+Losing the game in this way was a heavy blow for Gu, because he maintained his lead throughout most of the endgame, only to make several small and unbelievable mistakes right at the end.
+
+He was under a great deal of pressure; not just because he was playing a jubango against Lee, but because the large contingent of Chinese fans and reporters at the venue were expecting him to win.
+
+In general, top pros don’t make many mistakes in the endgame, and this game was an aberration for Gu. His challenge now was to let go of his despair and regain his balance in time for game three.

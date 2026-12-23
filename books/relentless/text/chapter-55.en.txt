@@ -1,0 +1,231 @@
+# May (6): Even a Good Marksman May Miss
+
+**Diagram 23** (Moves 119–123)
+
+[d5-23]
+
+The crosscut at White 122 was a severe threat, but it wasn’t the best move. Gu Li’s focus had begun to waver. White missed a chance to wrap up the game here, and everything became more complicated after Black 123.
+
+**Variation 131** (for White 122) – 7 at a
+
+[v5-131]
+
+The sequence from White 1 to 7 (at a) is the surest path to victory.
+
+Black captures White’s three stones, but connecting under and reducing Black’s territory dissolves the ko, and is good enough to win.
+
+In the midst of this variation, White 3 is a brilliant tesuji which both players overlooked.
+
+**Variation 132** (for White 122) – 7 at a
+
+[v5-132]
+
+Capturing at Black 6 doesn’t work either, because White captures the marked stones with 7 at a.
+
+**Variation 133** (for White 122) – 7 at a
+
+[v5-133]
+
+There are no sufficiently large ko threats for Black.
+
+Black 6 and 8 don’t gain enough compensation and Black’s marked stones become very weak when White captures at a (7).
+
+Taking White’s stone at Black 8 is gote and White attacks the marked stones with 9.
+
+Instead of Black 4, if Black captures at A White will take the other ko with a. We can expect Black 6, White 5, Black 8 and White 9 to follow, and the result will be practically the same as this variation.
+
+White has a winning position after 9.
+
+**Variation 134** (for White 122) – 7 at a
+
+[v5-134]
+
+Trading with Black 6 and 8 isn’t big enough either.
+
+White can still save his group by playing A to C later, and 9 attacks Black’s weak group even more severely than in the previous variation.
+
+White can play more aggressively with 9 here, because Black D and E haven’t made White’s stones at the bottom weaker in this variation.
+
+**Variation 135** (for White 122) – 7 at a; 10 at b
+
+[v5-135]
+
+Black may think about helping his marked group with 6 and 8, but it’s still not good enough up to White 11.
+
+**Variation 136** (for Black 123) – 5 at a; 8 at 2
+
+[v5-136]
+
+Answering White’s crosscut at White A with Black 1 allows White to continue the ko fight with 2 and 4.
+
+The trade up to White 12 is excellent for White.
+
+Remember that White can still live on the right side later with B to D.
+
+If the players had followed any of the variations in this section, the game would have been over and White would have won.
+
+## Force Your Opponent to Spend Ko Threats
+
+**Diagram 24** (Moves 124–128)
+
+[d5-24]
+
+It was a bit too early to connect at White 128. White should have played at either A or B instead.
+
+If White had taken the ko at A, Black would have been forced to play his next ko threat at C. Capturing the ko doesn’t just use a ko threat, in many cases it also makes the opponent use up aji or lose points.
+
+In this case, C fills Black’s liberties in a way which exposes the cutting point at D later.
+
+**Variation 137** (for White 128) – 4, 10 at a; 7 at 1
+
+[v5-137]
+
+As we discussed above, White should have taken the ko at 1 first, forcing Black to exchange 2 for White 3.
+
+If Black eventually has to connect at 8, White can save one move.
+
+This can be difficult to understand, but if you compare this variation to the result in the actual game, you’ll see that if Black had a stone at 8, it would have ended up as a wasted move in the end.
+
+**Variation 138** (for White 128) – 5 at a; 8 at 2
+
+[v5-138]
+
+Simply closing the tiger’s mouth at White 1 would have been playable too.
+
+In this case, Black needs to exchange 6 for White 7 again (as a ko threat), which exposes Black’s cutting point at A.
+
+Continuing...
+
+**Variation 139** (for White 128)
+
+[v5-139]
+
+After Black loses a liberty at A, cutting at White 17 is possible.
+
+For example, if Black defends the top right corner with 14, White can exchange 15 for Black 16, before cutting at White 17.
+
+Trying to capture with Black 18 to 22 doesn’t work anymore, because White 23 is double atari.
+
+This variation should make the true cost of Black A clearer.
+
+If Black exchanges B for C next, White is strong almost everywhere, while Black’s marked stones are scattered pointlessly, like sand in the breeze.
+
+**Variation 140** (for White 128)
+
+[v5-140]
+
+If Black cuts at 4 instead of descending at 6, White can simply capture Black A with White 5 and 7.
+
+**Variation 141** (for White 128)
+
+[v5-141]
+
+If Black ignores White 3 to eliminate the ko at Black 4, White can capture Black A in sente up to 10.
+
+This leaves behind a cutting point at B for later.
+
+## Victory Cannot Be Forced
+
+**Diagram 25** (Moves 129–140)
+
+[d5-25]
+
+*The skilled commanders of the past first made themselves invulnerable, then waited for the enemy’s moment of vulnerability. Invulnerability depends on one’s own efforts, whereas victory over the enemy depends on the latter’s negligence. . . . Therefore it is said that victory can be anticipated, but it cannot be forced.*
+
+—Sun Zi, *The Art of War*
+
+When Black played Black A, Gu missed a golden opportunity to settle the game. Lee had exposed his flank for just a moment, but Gu had failed to strike decisively and now anything could happen.
+
+The knight’s move at White 132 was too gentle. White should have exchanged a ko threat at 134 instead, and then recaptured at White B after Black 135. Gu may have thought that he was already ahead, and he was, but the position was gradually becoming chaotic and difficult to resolve.
+
+In chaos, there is opportunity; especially for the player who is behind. However, as Sun Zi makes clear, you cannot force matters against a player of equal skill. You can only ensure that your own positions are strong and bide your time. This is how games are won in reality and it requires great patience.
+
+Black was relieved when he won the ko with 133. Compared to Variation 131, where White won the ko, the difference was about 65 points, and 130 to 136 didn’t provide adequate compensation.
+
+In truth, Black’s risky move at Black A had worked much better than it deserved to, and he could now afford to wait for an opening in White’s position.
+
+White 138 was a well timed probe, but 140 was a mistake. White should have continued at C immediately.
+
+In the thin mountaintop air, a mist of uncertainty was enveloping both players, clouding judgment.
+
+**Variation 142** (for Black 135) – 6 at 1
+
+[v5-142]
+
+Squeezing with Black 1 is also conceivable, but White can eventually strike at the vital point with 10.
+
+Since we can anticipate White 10, it’s better for Black if he doesn’t fill his own liberties like this.
+
+**Variation 143** (for White 140)
+
+[v5-143]
+
+Instead of White 140 (at Black 2 in this variation), White should have played in the center with 1.
+
+Black 2 and White 3 are miai next, and the game is still favorable for Gu.
+
+Remember that White can also aim to cut at A after filling Black’s liberties with White 3.
+
+## Even a Brilliant Move Can Turn Sour
+
+**Diagram 26** (Moves 141–146)
+
+[d5-26]
+
+The kosumi at Black 141 was an excellent multi-purpose move and White 142 was a sublime counter. However, Gu didn’t follow up properly and White 146 soured 142. Without the right continuation, White 142 was but a mirage.
+
+**Variation 144** (for White 142) – 11 at 4
+
+[v5-144]
+
+Black A peeks in both directions at once.
+
+If White reinforces at 1, Black can squeeze with 2 to 10 in sente.
+
+After that, Black can live with 12 and 14 and White will be despondent.
+
+Black’s marked stones have completed their work after White 11 (at Black 4), so they become light and dispensable.
+
+**Variation 145** (for White 142) – 17 at 4
+
+[v5-145]
+
+If White tries to break into the center with 1, Black 2 to 6 comprise a brilliant combination.
+
+Black can miraculously save both of his groups at the top up to 18, and White 1 turns out to be small. If this happens, Black will have a clear path to victory.
+
+When it was played, A (White 142) appeared to be a brilliant counter which prevented this sequence from working, but Gu followed another path.
+
+**Variation 146** (for White 146) – 22 at a
+
+[v5-146]
+
+After playing at White A, White can atari at 1.
+
+If Black still tries to save his top groups, with 2 to 12, his whole group will die up to White 29.
+
+It’s worth noting the importance of White 17 in this sequence.
+
+Unfortunately, Gu appears to have overlooked this possibility in the game.
+
+**Variation 147** (for White 146)
+
+[v5-147]
+
+Connecting at Black 16 doesn’t help Black, because White 17 makes an eye and Black can’t capture any of White’s stones.
+
+**Variation 148** (for White 146) – 20 at a
+
+[v5-148]
+
+Black 14 doesn’t improve the situation either.
+
+Up to White 21, Black is crushed.
+
+**Variation 149** (for White 146)
+
+[v5-149]
+
+Therefore, if White ataris at 1, Black will have to change tack.
+
+Black can block at 2 in sente and develop with 6 in this case, but this is still far better for White than the actual game.

@@ -1,0 +1,323 @@
+# March (2): A Tactical Approach
+
+**Diagram 5** (Moves 9–12)
+
+[d3-5]
+
+Approaching at the bottom with Black 9 at White 12 is more common, but Lee chose to reduce White with Black 9.
+
+Black 11 was a tactical approach to the opening. Black could also continue with 11 at A or B, which would be simpler. Playing Black 11 at White 12, followed by White at Black 11 and Black C, is another possible tactic.
+
+**Variation 23** (for White 10)
+
+[v3-23]
+
+Pincering at White 1 is another strategy.
+
+This is a well known joseki and the result is satisfactory for both players, but we can expect that Lee would push up with Black 6 at A instead.
+
+Compared to the shape in the next variation, Black’s position in the corner is thinner, with slightly less territory, and moves around B potentially threaten Black.
+
+However, White’s outside position is also thinner, so there are pros and cons to each joseki.
+
+Later on, if Black is in trouble in the corner or the area on the left becomes small, Black can attach at C to expand his eyespace. White usually answers C at D, because if he hanes at E Black’s crosscut at D is difficult to deal with.
+
+**Variation 24** (for White 10)
+
+[v3-24]
+
+After White 1 to 5, we can expect Black to push up with 6. This move is more appropriate in this situation.
+
+The moves from White 1 to 17 form another joseki, but the result is slightly better for Black than the previous variation.
+
+That’s because Black can invade the top with either A or B later. We’ll examine A in Chapter 7 (August).
+
+After White 17, Black can take sente and develop his moyo at the bottom.
+
+**Variation 25** (for White 12)
+
+[v3-25]
+
+White might also consider pincering Black A (11 in the game) with White 1.
+
+However, after the moves through to Black 8, Black has good continuations at B and 10, and the moves up to 12 are playable for Black.
+
+The sequence from Black 2 to 8 forms part of an obsolete joseki, and White would usually complete the joseki by playing 9 as the atari at C.
+
+The local result after C is regarded as being slightly better for White, because White is thick and approaching with White D later will be powerful.
+
+Remember though that the board is wide, and if White completes the joseki at C, Black will be happy to slide to B. White 9 in this variation prevents that, but Black is nevertheless satisfied.
+
+**Variation 26** (for White 12)
+
+[v3-26]
+
+White 1 is often played in handicap games, because it pincers A and B simultaneously and prevents Black from establishing an ideal formation on the left side.
+
+This appears at first to be an excellent tactic, but practical experience shows that it lacks severity.
+
+Black will respond with 2 to 14 and, after White encloses Black with White 15, Black can develop rapidly with 16.
+
+Black’s stone at A is still light and this result is good for Black.
+
+If you study the tactics pertaining to star point corners in detail, you will find that *star points like to pincer firmly*, with a one or two space pincer (in most cases). We’ll discuss this further in Chapter 6 (July).
+
+**Variation 27** (for White 12)
+
+[v3-27]
+
+White might consider pincering at 13, to avoid the previous variation, but Black 14 is a key point for power and Black can counter-attack with 18.
+
+In the previous variation, White occupied the key point for power at Black 14 and connected White 1 to the rest of his group. He also enclosed Black, which usually promises future profit even if a group can’t be captured.
+
+In this variation, White 1 is isolated and under attack, and White does not have sufficient compensation.
+
+**Variation 28** (for White 12)
+
+[v3-28]
+
+As we saw in Chapter 2 (February), responding to White’s pincer at 1 by offering to trade with Black 2 is often a simple and effective strategy.
+
+However, in this case it’s too simple and it hands the initiative to White. That means it’s a bad strategy in this situation.
+
+The moves from White 1 through to Black 10 follow the basic joseki, but Black’s stones at A and B are left stranded.
+
+Instead of playing honte at C, White will kick Black A with White 11 and, if Black stands at 12, take the vital point at White 13. This result is good for White.
+
+Remember to look for ways to make your stones work together, as Black did in the previous variation.
+
+**Variation 29** (for White 12)
+
+[v3-29]
+
+The low pincer at White 1 is also conceivable. It makes a slightly stronger attempt at taking away Black’s eyespace, but it’s also harder to move into the center later.
+
+The moves up to Black 10 can be expected, after which it’s hard to tell who’s attacking whom. This result is acceptable for Black.
+
+If Black pushes at A later, White will play B to F and trade 3 and 5 for Black 2 and some territory.
+
+## Mount Fuji Is a Volcano
+
+**Diagram 6** (Moves 13–18)
+
+[d3-6]
+
+Black 13 and the marked stones completed an ideal formation known as Mount Fuji. Nevertheless, White was happy to play at the top and the bottom and the opening up to 16 was well balanced.
+
+Even though the Mount Fuji formation looks pleasing, it’s actually still quite weak. White can easily disrupt the shape with moves like A, B, C or D later. Technically, Mount Fuji is still an active volcano.
+
+Playing White 14 at the bottom worked well in this opening. White could also play at E instead, but 14 in the game was more practical and made it easier for White to claim the territory at the bottom.
+
+The left and right sides were occupied by Black, while White took the top and the bottom. This kind of opening, where the players just take all the big points, is quite boring. It’s unusual to see openings like this in top professionals’ games, because they usually try to oppose one another’s plans and play more actively.
+
+Black 17 was the first contact move of the game. Lee Sedol was ready to fight and Gu Li had several options now. Extending quietly to White 18 was the best response.
+
+**Variation 30** (for White 18)
+
+[v3-30]
+
+Since White’s shape at the top also resembles Mount Fuji, the following variations will give you some ideas about how such a formation can be disrupted. We’ll come back to this topic again later on in the game.
+
+If White hanes at 1, the moves up to Black 8 can be expected. This variation is conceivable for both players.
+
+Next, White can consider connecting at Black 2, or playing atari at A...
+
+**Variation 31** (for White 18)
+
+[v3-31]
+
+Connecting at White 9 is a little passive.
+
+Black will be happy to capture White A in a ladder.
+
+**Variation 32** (for White 18)
+
+[v3-32]
+
+The atari at White 9 is the proper move for White in this case, and the result up to 13 is playable for both sides.
+
+However...
+
+**Variation 33** (for White 18) – 13 at a
+
+[v3-33]
+
+Answering at Black 12 is better for Black in this game.
+
+By playing this way, Black is able to play two moves in a row at the bottom, while White resolves the ko.
+
+This variation favors Black.
+
+**Variation 34** (for White 18)
+
+[v3-34]
+
+Pushing up with White 5 is also conceivable for White.
+
+In general, it’s good technique to push on the side where your cutting stone is, rather than at A. This isn’t an ironclad rule though.
+
+Black can build a wall in the center with 10 and 12, and this works well with his existing moyo.
+
+This isn’t a good strategy for White in this opening.
+
+**Variation 35** (for White 18) – 19 at 12
+
+[v3-35]
+
+Playing atari at White 9 is a mistake, because Black 12 is a skillful sacrifice tesuji.
+
+The result after White 19 (at Black 12) is terrible for White, because Black becomes strong and powerful in the center, in sente.
+
+Instead of White 15, if White tries to resist with the empty triangle at Black 16, Black at White 15, 17 and Black A will leave White in a tough spot.
+
+**Variation 36** (for White 18)
+
+[v3-36]
+
+Connecting at White 5 isn’t a good choice in this case.
+
+Up to White 9, Black has effectively walled off the top in sente, and can develop a deep moyo on the right side with 10.
+
+If White omits 9 and takes sente to pre-emptively reduce the right side, Black can start a ko with Black A, White 9 and Black B at any time.
+
+This is a picnic ko for Black. Losing the ko won’t severely damage Black’s position, whereas White will suffer greatly if he loses it—very bad news for White.
+
+After Black 10, Black can aim to play at C later.
+
+## Use Power to Invade
+
+**Diagram 7** (Moves 19–35)
+
+[d3-7]
+
+Black 21 was the proper haengma after 19 and White 20. If Black simply extends at White 28, White will hane at A and the exchange of 20 for Black at White 28 will be good for White.
+
+Black’s driving tesuji at 23 is usually good technique, but simply playing at 25 would have been better in this game. Black 31 secured the corner territory while reducing White’s thickness over the center.
+
+Black’s large corner territory may look good, but the overall result favored White. White became very thick and powerful at the top, and this made Black’s marked stones thin.
+
+White used his newfound power to invade at 32. After Black 33, White 34 was adroit and Black 35 was natural.
+
+Invading the left side wasn’t urgent, because there were weaknesses at both B and C, and Black couldn’t repair them efficiently with a single move.
+
+On the other hand, Black’s lower right area was almost complete, and as we know already the best time to invade is just before territory is completed.
+
+**Variation 37** (for Black 19)
+
+[v3-37]
+
+Black’s hane at A (19 in the game) was deft.
+
+The shoulder hit at Black 1 is too ordinary, and White 2 and 4 become a powerful combination.
+
+B and C are miai for White next. Black can’t achieve a decent result after White 4.
+
+**Variation 38** (for White 20)
+
+[v3-38]
+
+If White cuts at 1, we can expect the variation up to Black 16 and the result is even. Gu may have thought that Black’s corner territory was too big though.
+
+If White turns at A, instead of playing 11, Black will double hane at B and the result will be similar to Variation 35 (which was good for Black).
+
+Instead of White 1, if White hanes at 15 we can expect Black at White 1, White C, Black 6 and White at Black 14, after which Black will happily kick at D to attack White E.
+
+**Variation 39** (for Black 23)
+
+[v3-39]
+
+If Black simply pushes down at 1, White will extend to 2 and Black can secure the corner with the hane at 3.
+
+This result is better for Black than the actual game, because White doesn’t become as thick at the top.
+
+Instead of Black 1, connecting at A is *too* simple, because White can connect under with a stylish kosumi at B.
+
+**Variation 40** (for Black 35)
+
+[v3-40]
+
+Moving on to White’s invasion, if Black connects at 1 (instead of 35 in the game), White can play the sequence from 2 to 10 to obtain a satisfactory result.
+
+It’s important to note the way Black’s corner becomes weak after White’s kosumi at 8 takes away Black’s base.
+
+This is somewhat uncomfortable for Black, because there are cutting points at A and B.
+
+**Variation 41** (for Black 35)
+
+[v3-41]
+
+If Black blocks at 1, White will create weaknesses with 2, before living with 4 to 10.
+
+The cutting point at A will be annoying for Black, so Lee didn’t choose this variation.
+
+Instead of White 10, White can also atari at B first, but Black C would make Black stronger at the bottom and leave White thinner around D.
+
+## There Are No Forcing Moves in a Fight
+
+**Diagram 8** (Moves 36–37)
+
+[d3-8]
+
+White 36 was an unusual and interesting move. It appears that Black wanted to exchange 37 for A in sente, before playing at B. There was a hint of a forcing move, or asking move, in Black 37.
+
+However, once a fight begins in earnest you cannot rely on forcing moves; you can only offer to trade.
+
+**Variation 42** (for White 36)
+
+[v3-42]
+
+If White just connects at 1, which is normal, Black can take sente up to White 9 and reinforce his position on the left side with Black 10.
+
+If White hanes at A later, blocking at B aims to play C. This means Black’s corner is stronger, with more eyespace than it had in Variation 40.
+
+Gu didn’t seem to like this variation, so he played at D (White 36 in the game) instead.
+
+**Variation 43** (for Black 37)
+
+[v3-43]
+
+If Black responds to White A with the connection at Black 1, the moves up to White 8 transpose to the shape we saw in Variation 40.
+
+This variation is better for White than playing White A at B (as above), because Black’s base has been eroded.
+
+Now if Black hanes at C White can answer with D, which is more severe than the previous variation.
+
+This is what White is hoping for.
+
+**Variation 44** (for Black 37)
+
+[v3-44]
+
+Rather than A (Black 37), Lee should have played at 1.
+
+If White exchanges the moves up to Black 7, and then attaches at White 8, Black can resist with 9 and 11.
+
+This way, Black can capture White’s marked stones with the help of his stone at Black 1.
+
+**Variation 45** (for Black 37)
+
+[v3-45]
+
+Pushing up at White 2 first is the right move order for White.
+
+If Black hanes at 3, the attachment at White 4 works again.
+
+White will be happy with this result, which is similar to Variations 40 and 43.
+
+**Variation 46** (for Black 37)
+
+[v3-46]
+
+If Black still resists with the hane at 5, White will sacrifice his stones with the moves up to 10.
+
+This result is playable for White, because White avoided the bad exchanges of A to D, which we saw in the previous variation.
+
+**Variation 47** (for Black 37)
+
+[v3-47]
+
+Trading with Black 3 is the right strategy for Black.
+
+White will move into the center with 4 and 6, but the overall result isn’t bad for Black.
+
+Black will have sente to reinforce the left side at A.

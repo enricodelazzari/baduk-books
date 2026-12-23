@@ -1,0 +1,317 @@
+# January (1): Beijing
+
+**January 26, 2014, Beijing, China:** *Lee Sedol 9d (Black) vs Gu Li 9d*
+
+**Diagram 1** (Moves 1–251) – 234 at 225; 235 at 110; 239 at 130
+
+[d1-1]
+
+## Beijing
+
+The first game of the MLily Gu vs Lee Jubango kicked off in Beijing, China, in the depth of Winter, on January 26, 2014.
+
+Beijing is the capital of China and has been for most of the last millennium. Due to its long-standing role as the seat of government, the city is filled with ancient palaces, temples and sprawling parks.
+
+Today, Beijing is an economic powerhouse, dominated by a large services sector. It is also home to countless cultural institutions, including the headquarters of the Chinese Go Association, so it was fitting that the organizers chose to start proceedings there.
+
+From the outset, it was very difficult to predict who would win the Jubango, because the players were so closely matched. Before this game, the head to head record between Lee Sedol and Gu Li stood at 18–17 in Lee’s favor, after 36 games. One game between the two ended without a result, because of a rare quadruple ko (see Chapter 37).
+
+For many Go fans, it didn’t matter who would win. It was enough to be able to watch the two masters play a series of high quality games together.
+
+There was no formal lunch break scheduled for these games, but food was provided and the players were free to get up and eat whenever they wanted to.
+
+Both players were no doubt keen for an early win, in order to dictate the flow of the match in their favor. Lee Sedol drew black in the nigiri and the players alternated colors thereafter.
+
+## The Star Point
+
+**Diagram 2** (Move 1)
+
+[d1-2]
+
+*The White Rabbit put on his spectacles. “Where shall I begin, please your Majesty?” he asked. “Begin at the beginning,” the King said gravely, “and go on till you come to the end: then stop.”*
+
+—Lewis Carroll, *Alice’s Adventures in Wonderland*
+
+Lee Sedol began the match with Black 1 on the star point.
+
+The star point is the most common first move for Black in contemporary play, mainly because it offers Black great flexibility in choosing his next moves after seeing White’s opening strategy.
+
+The star point’s strengths are its flexibility, speed, influence and simplicity. Its main weakness is that it doesn’t firmly grasp the territory and, consequently, the eyespace in the corner.
+
+If Black wants to control the corner, playing at A or B instead is more effective. After Black 1, White can easily invade at A and seize the corner territory for himself. However, because Black will develop powerful outside influence in the process, correctly timing the invasion at A can be quite difficult.
+
+At this stage in the game, it’s too early for White to invade at A, and the merits of an invasion will likely remain questionable for some time. Because of this, the weakness at A isn’t as significant as you might think, especially if Black develops a large framework around 1—obscuring his weakness.
+
+This, combined with the fact that the symmetrical star point stone is unbiased in either direction and simplifies local tactical considerations for Black, is why the star point is so flexible. After playing Black 1, Black’s plan is to develop rapidly, on a large scale, and to adapt to changing circumstances.
+
+Black can later enclose the corner with a move at C or D, but he won’t rush to do so before the ideal direction of play reveals itself. Enclosing the corner too early reduces Black’s flexibility by slanting the corner in a particular direction. We’ll discuss the star point enclosure in more detail in Chapter 5 (May).
+
+## The 3-4 Point and the Direction of Play
+
+**Diagram 3** (Moves 2–4)
+
+[d1-3]
+
+Gu Li played White 2 on the diagonally opposite star point and Black played 3 on the 3-4 point, facing White 2.
+
+The star point is also the most common move for White in the opening, but playing in an adjacent corner (e.g. at A) is more common. Playing in the diagonally opposite corner like this reduces the number of possible opening formations for both players.
+
+This can be a good way to play when White wants to avoid a diagonal opening (i.e. when Black places stones at Black C and White 2, and White plays at A and B). Many players like to play at White 2 because they dislike diagonal openings as White. However, there’s no reason for White to avoid a diagonal opening and playing 2 at A offers other strategic advantages, which we’ll discuss in Chapter 3 (March).
+
+Black generally prefers opening formations consisting of one star point and one 3-4 point corner these days. In the past, we saw trends towards more territorial or center-oriented styles, but contemporary Go strikes a finer balance between territory and influence.
+
+When you play on the 3-4 point, the direction of play is more important, because your stone doesn’t rest on an axis of symmetry. In this game, Black played at 3 to create good continuations at D or E.
+
+Black 3 used to be less popular than playing at B or F, because some players thought that approaching at E next was good for White. However, professional thinking has changed and Black 3 establishes what is now the most common formation in response to White 2.
+
+White doesn’t usually approach at E because he prefers to take the last open corner with 4 or A.
+
+In contrast to Black 3, playing White 4 at G isn’t a particularly good move, as we’ll see in the following variations.
+
+**Variation 1** (for White 4)
+
+[v1-1]
+
+Approaching Black A with White 1 is also possible, but Black will be happy to take the last open corner with 2.
+
+White 3 and 5 are fine from a tactical perspective, but Black defends naturally with 4 and 6. The kosumi at Black 6 prevents White from enclosing Black, by playing at 6 himself.
+
+Black 8 makes miai of B and C, and this opening feels slightly better for Black. White has spent many moves on the right side, very early on in the game.
+
+**Variation 2** (for White 4)
+
+[v1-2]
+
+The situation is different when White plays at 1, because there are no more open corners.
+
+Black will approach at 2 and, if White pincers around 3, fighting with Black 4 to 6 suits Black.
+
+Black A provides support for Black’s pincer at 6, so White would prefer it if Black A were a White stone.
+
+Instead of Black 6, B is also possible. As a rule of thumb, it’s usually more effective to pincer fourth line stones on the fourth line (if you want to attack).
+
+A pincer on the third line is easier to ignore or press down, though there are obviously exceptions to such a simple rule.
+
+**Variation 3** (for White 4)
+
+[v1-3]
+
+When pincering Black 2 isn’t effective, the kosumi at White 3 is a patient and time honored move.
+
+Even though White 3 looks slow, it’s a strong move which quietly accumulates power in White’s corner and is still often played today.
+
+However, in this opening, White’s stones are all on the left side and the exchange of Black 2 for White 3 feels somewhat forced.
+
+Even when a move is usually effective, you need to adapt your strategy to the opening in play.
+
+## Modern Go Is Wide
+
+**Diagram 4** (Move 5)
+
+[d1-4]
+
+Black’s approach at 5 aims to create a large framework in combination with Black A and B. If White defends the corner at C, Black intends to set up a wide position with D or E.
+
+‘Wide’ means that you consider and draw as much of the board as possible into play; that you embrace and explore the countless possibilities in Go, and expand your strategic options. In contrast, enclosing the corner with Black 5 at F would be narrower (and tight) but that doesn’t necessarily make it a bad move.
+
+There are also times when you might want to play narrow moves, to control the options available to your opponent, but the trend has been for games to become wider as the art of Go evolves.
+
+**Variation 4** (for Black 5)
+
+[v1-4]
+
+Approaching at Black 1 is also conceivable. However, in contrast to the earlier variation, White can now pincer at 2 with support from White A.
+
+Even if Black continues with 3 to 7, White still has a comfortable position up to 8. It’s quite hard for Black to counter-attack severely, because White 2 is a loose pincer and the bottom left is White’s sphere of influence.
+
+White can also play 6 at B, but then it becomes easier for Black to attach at C.
+
+White doesn’t have to pincer at 2 immediately. Playing White 2 at D is another option.
+
+## The High Enclosure Emphasizes Thickness
+
+**Diagram 5** (Move 6)
+
+[d1-5]
+
+The low enclosure at A is more common than White 6, but Gu Li likes to play the high enclosure at 6 because his style emphasizes thickness and fighting. White 6 has a greater effect on Black B than A does, but at the cost of leaving a weakness at C. Distaste for this weakness is what makes most professionals prefer the low enclosure instead. The game is harder to manage after White 6, but this doesn’t worry Gu.
+
+**Variation 5** (for White 6)
+
+[v1-5]
+
+If White wants to prevent Black’s large framework, he can pincer at White 1.
+
+Black 2 is a flexible response, which creates good continuations around A and B.
+
+White 3 is a firm way to defend the corner without playing too tightly.
+
+**Variation 6** (for White 6)
+
+[v1-6]
+
+Playing in the bottom right with a move like White 1 is another possible strategy if White doesn’t want Black to develop a large framework at the bottom.
+
+Black has good continuations at A, B and C, and the game is still playable for both sides.
+
+## The Micro-Chinese Opening
+
+**Diagram 6** (Moves 7–11)
+
+[d1-6]
+
+Lee chose to play the Micro-Chinese Opening, creating a framework at the bottom with Black A, 7 and B.
+
+The Mini-Chinese Opening (with Black 7 at C) is also popular, but 7 has been gaining popularity in recent years. For the sake of brevity, we’ll refer to these sorts of positions as *Chinese style openings* (or formations) throughout this book.
+
+White kicked Black A with White 8 because he wanted to make Black heavy before attacking. Kicking and pincering with White 8 and 10 is typical of Gu Li’s style of play. If Black 7 were at C, White 8 could be at D instead.
+
+Black split the left side with 11, instead of responding directly to White 10. This made miai of E and F.
+
+**Variation 7** (for White 8)
+
+[v1-7]
+
+The splitting play at White 1 is a common countermeasure against Chinese style openings, and Black 2 to 4 is a natural continuation.
+
+Black plays the shoulder hit at 4 because White’s two space extension on the right side is already solid.
+
+Black’s judgment is that he stands to gain more at the bottom than White does on the right side (if both players’ positions are solidified by a contact fight).
+
+This strategy is more active than simply defending the corner with Black 4 at A and, if White does become strong on the right side, holding back with Black 2 may prove to be a wise decision.
+
+Instead of Black 2, Black can also consider B or C. The close approach at C puts more pressure on White, but leaves Black at risk of becoming thin later.
+
+**Variation 8** (for White 8)
+
+[v1-8]
+
+The moves up to White 11 illustrate the most common variation after the previous diagram.
+
+If White A were at B, Black would play 12 at C instead. However, because White played the high enclosure at White A, Black prefers to defend tightly at 12 in this case.
+
+After reinforcing at Black 12, Black can aim to approach at D later.
+
+**Variation 9** (for White 8)
+
+[v1-9]
+
+Resisting with Black 10 shows fighting spirit.
+
+Gu Li (Black) played like this against Lee Sedol in the group stage of the 2012 Samsung Cup. The game is analyzed in Chapter 37.
+
+The opening in that game was slightly different, but the variation up to Black 16 is still acceptable for both players in the present game.
+
+Black 14 is possible (and better than simply playing 16), because White’s corner is not yet alive after 13.
+
+**Variation 10** (for White 8)
+
+[v1-10]
+
+If White plays at 9 (instead of Black 10), 10 is a strong move for Black.
+
+White can’t expect a good result after cutting at 11, because Black 14 to 22 are powerful moves. Black A helps Black to win the capturing race up to 36.
+
+There are also other possible moves for Black in this situation, but this variation shows a relatively straightforward way to capture White’s cutting stones.
+
+**Variation 11** (for White 8)
+
+[v1-11]
+
+White 19 doesn’t work either. Black 20 is a strong counter and 26 is a very useful tesuji.
+
+White loses the capturing race once again.
+
+**Variation 12** (for White 8)
+
+[v1-12]
+
+If White simply answers at 5, Black will be happy to enclose a large territory up to 10.
+
+If White plays at A later, Black will respond at B and there isn’t enough space for White to live on the inside.
+
+**Variation 13** (for White 8)
+
+[v1-13]
+
+White might think about exchanging 5 for Black 6 before playing at White 7.
+
+This leaves aji in the corner, but the problem is that it also makes Black’s position stronger. Because of that, Black will tenuki after White 7.
+
+If White hadn’t made the exchange in the corner, he’d be able to continue at A or B next, but because of 5 and Black 6, these moves lack power.
+
+**Variation 14** (for Black 11)
+
+[v1-14]
+
+After White A, instead of Black 11 in the game, Black could consider connecting under with 1, but it’s passive.
+
+White will take sente and, because Black 1 is very low, White can regard the exchange of White A for Black 1 as forcing.
+
+**Variation 15** (for Black 11)
+
+[v1-15]
+
+Black might move out with 1, but then White 2 will run alongside Black and White 4 will take profit naturally on the left side.
+
+Black can continue by capping with 5, but it’s hard to attack White’s three stones effectively after White makes shape with 6.
+
+The shape formed by White A, 2 and 6 is called the *horse’s head*.
+
+## Remember to Close the Door
+
+**Diagram 7** (Moves 12–14)
+
+[d1-7]
+
+Extending at White 12 was more important for White than enclosing the top left corner at Black 13. That’s because White’s high move at White A left the door open in the lower left (with respect to territory).
+
+However, White 12 closed the door; meaning it helped to consolidate White’s lower left territory.
+
+White’s kosumi at B would follow a basic joseki (aiming to invade at C next), but that looks slack. White chose the dynamic and lively approach at 14 instead!
+
+**Variation 16** (for White 12)
+
+[v1-16]
+
+If White encloses the top left corner, at 1 (or A), White’s squared stones will become much weaker after Black extends to 2.
+
+In addition, White’s potential territory in the lower left area will be greatly diminished, because the door is still open down there.
+
+Black 2 also assists Black’s marked stones indirectly and reduces the scale on which White can surround them. This will make it easier for Black to sacrifice the triangled stones later, if necessary.
+
+**Variation 17** (for Black 13)
+
+[v1-17]
+
+Extending at Black 1 is also conceivable, but after White checks Black’s group with White 2, his two stones feel constricted and are not completely settled yet.
+
+Extending one line further (at A) gives Black more room to breathe in this case. Even though it looks thinner, it’s also more flexible.
+
+**Variation 18** (for White 14)
+
+[v1-18]
+
+If White invades at 1 later, Black can play 2 to 4 and it’s hard for White to move 1 out.
+
+As you can see, Black has latent sente moves against White’s corner (such as Black 2 or A) which make his three space extension stronger than it might seem.
+
+It’s better style for Black to hold such moves in abeyance until they are truly needed, because exchanging 2 for White 3 gives up territory at the top, and Black might prefer to pincer around B later instead.
+
+**Variation 19** (for White 14)
+
+[v1-19]
+
+If White plays at 3, Black can enclose White’s corner stone with Black 4.
+
+White’s potential at the top has been erased and replaced with Black’s. What’s more, White A isn’t alive in the corner yet, so this isn’t a good idea for White.
+
+**Variation 20** (for White 14)
+
+[v1-20]
+
+Instead of Black 2 in the previous variation, Black can also press with 2 and 4.
+
+Black can still come back to enclose White 1 with Black 6, so the result is similar.
+
+Since trying to save White 1 doesn’t lead to a good result, White will sacrifice by exchanging 7 for Black 8, before playing elsewhere.

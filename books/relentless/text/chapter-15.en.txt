@@ -1,0 +1,273 @@
+# January (6): The Cunning Rabbit Has Three Holes
+
+**Diagram 28** (Moves 140–156)
+
+[d1-28]
+
+White 140 aimed to cover the weakness at A while pressuring Black at the top, but it was too thin.
+
+Black 141 and 143 formed a powerful combination. White had no choice but to connect at 142.
+
+However, White 144 was a wonderful tesuji and White’s center dragon escaped along a hidden tunnel. This move exemplified the Chinese proverb, “The cunning rabbit has three holes.” In other words, you usually maintain your balance by preparing two options of similar value (make miai of two plans), but ideally you should also prepare an escape hatch to save yourself if something goes wrong.
+
+If White plays 144 at 146 instead, Black will extend to White 144 and White’s group becomes less flexible.
+
+The sente connection at Black 151 was the ace up Black’s sleeve. Defending at White 152 protected the cutting point at B and damaged Black’s corner, but Black was able to live with 155 in compensation. Meanwhile, White’s center dragon was still in danger. White can’t net at C because Black D makes E and F miai.
+
+The hane at White 156 looks like it was played to gain more thinking time. Gu Li must have entered byo-yomi around this stage, but the game was practically over anyway.
+
+**Variation 127** (for White 140)
+
+[v1-127]
+
+Extending to White 3 still seems to be best, but White now needs to exchange 1 for Black 2 first.
+
+As we’ve seen, Black can make two eyes through to 14, and White lives with 15. By living in this manner, White is trying to preserve the aji in White A as best he can.
+
+Black is still in the lead, but this variation is better for White than the game.
+
+**Variation 128** (for White 140)
+
+[v1-128]
+
+If White extends at 5 instead, Black can still live up to 14. White 5 and Black 12 are miai for Black.
+
+Continuing...
+
+**Variation 129** (for White 140)
+
+[v1-129]
+
+White 15 and 17 form a good combination to help White settle his group, and White lives up to 23.
+
+This result is also better for White than the game, and White is still catching up.
+
+However, White will rue helping Black to reinforce the top left corner and extinguishing White A as a result.
+
+**Variation 130** (for White 140)
+
+[v1-130]
+
+If White hanes underneath at 5, Black will still exchange 6 and 8.
+
+A and B are miai for Black next, so White 5 isn’t a good idea for White.
+
+**Variation 131** (for White 140) – 6 at a
+
+[v1-131]
+
+Ideally, White would prefer to forego any other exchanges and play at 1 immediately.
+
+Unfortunately, Black’s atari at 2 is severe. After Black connects at 6 (a), 7 and Black 8 are miai.
+
+Next, cutting at Black 8 makes miai of A and B, meaning White’s marked stones will be captured.
+
+**Variation 132** (for Black 141)
+
+[v1-132]
+
+White played at White A so that he could respond to Black 1 with White 2 and 4. If Black chooses this variation, he can capture the marked stones up to 7.
+
+However, because White’s group at the top has become stronger, White can salvage the top left corner with 8 and 10.
+
+There are many possible variations after this, but White can aim at C or D next and will be able to create something in the corner.
+
+This is what White wants.
+
+**Variation 133** (for White 142)
+
+[v1-133]
+
+If White answers the peep at Black A (141) with White 1, Black will probe at 2.
+
+Responding with White 3 and 5 allows Black to increase his liberties such that he can push and cut with 6 and 8.
+
+The moves up to Black 24 lead to a capturing race between the marked groups, which Black will win.
+
+Instead of Black 6, Black can also play White B to D (as we saw in Variation 131) if he’s uncertain about the result of the capturing race.
+
+**Variation 134** (for White 142)
+
+[v1-134]
+
+If White connects at 3 instead, Black can play 4 to 10.
+
+Defending at White 11 is necessary, to prevent Black from playing at White 11 himself. This means Black has time to reinforce at 12.
+
+White 13 appears to be a strong counter at first, but Black can cut at 14.
+
+White’s cutting stones will be captured up to Black 22. If White ataris at A, connecting at B makes miai of C and D.
+
+## Greed for the Win Takes the Win Away
+
+**Diagram 29** (Moves 157–174)
+
+[d1-29]
+
+White 162 was a clever tesuji, attempting to make an eye in sente, but Black 163 was the correct response.
+
+Black was able to complete his position in the top left with 167. Both players had wanted to play around here ever since White attached at White A, but there was never enough time. Finally, Black found a natural opportunity to play 167 in sente, while attacking. Rather than attempting to capture White’s group, Black consolidated a clear territorial advantage and allowed White a small degree of latitude.
+
+The sequence from White 168 to 174 was the only way to save White’s group. White’s enormous dragon was finally safe (B and C are miai), but you don’t need to capture anything if you’re already clearly ahead.
+
+**Variation 135** (for Black 163)
+
+[v1-135]
+
+If Black answers White A with Black 1, White can live with 2 to 10.
+
+Later on, White will be able to play at B in sente, because it threatens to continue with C.
+
+If you compare this variation to the actual game, you’ll be able to see that it’s better for White.
+
+**Variation 136** (for Black 165)
+
+[v1-136]
+
+If Black reinforces at 1 without exchanging 5 for A first (165 and White 166 in the game), White can form a net at 2.
+
+Black can’t cut at A, because White will atari at B, so Black’s marked group suddenly finds itself in deep trouble and the game is reversed.
+
+Next...
+
+**Variation 137** (for Black 165) – 11 at a
+
+[v1-137]
+
+If Black continues by cutting at 7, White will play 8 to 12.
+
+Black can cut at 13 and fight, but White 14 to 18 is an excellent continuation, and Black’s marked group will be captured after White lives with 18.
+
+If Black plays A instead of 15; White at Black 15, Black B and White C follow. Black’s marked stones still die.
+
+**Variation 138** (for White 174)
+
+[v1-138]
+
+If White ataris at 1 (instead of defending at Black 2), 2 is severe and White’s marked dragon dies up to Black 6.
+
+Instead of White 3, if White plays at Black 6, Black plays at White 5 and White still dies.
+
+## Strike While the Iron Is Hot
+
+**Diagram 30** (Moves 175–200)
+
+[d1-30]
+
+*Defer no time, delays have dangerous ends; enter, and cry “The Dauphin!” presently, and then do execution on the watch.*
+
+—William Shakespeare, *Henry VI, Part 1, Act 3, Scene 2*
+
+*Note of this edition: the original book does not say which of the three parts of Henry VI it is.*
+
+Black 175 began a sente endgame sequence, and White chose to capture Black D instead of blocking at White 188.
+
+Wasting no time, Black’s conspirators snuck into White’s town at the bottom, disguised as farmers. Then, with Black 183, they delivered the coup de grâce from within. White couldn’t capture the two stones because A and B were miai, so reinforcing at 184 became necessary.
+
+Black 187 was another sente endgame move. After White defended up to 190, Black’s biggest move was at A, but there was some aji for White in the cut at C so Lee reinforced with Black 191 instead.
+
+White was alive in the top right because he had eyes at Black D and E. If Black tries to capture White with F, White G to I makes miai of J and K.
+
+*Note of this edition: in the original book the point J of this diagram is printed as a second G, and the text says “miai of G and K”.*
+
+After White 192, Black had to connect under with 195. He exchanged Black 193 for White 194 in sente because he was planning to atari at B and squeeze the last drops out of the marked stones soon. When sacrificing stones, you want to try to extract as much value from them as possible, before they’re removed from the board.
+
+Black was winning by around 15 points on the board (without counting komi), so playing safely was the best policy at this stage.
+
+**Variation 139** (for White 184)
+
+[v1-139]
+
+If White tenukis (e.g. 1), instead of defending at 3, Black will attack with 2, 4 and 6.
+
+Making eyes in the bottom right is harder than it looks, so White’s marked group will die after Black 8.
+
+**Variation 140** (for White 184)
+
+[v1-140]
+
+Resisting with White 7 changes nothing, because Black can still connect under at 8.
+
+Remember that Black can play at A in sente!
+
+White is still in trouble.
+
+## Can’t Capture? Think Endgame
+
+**Diagram 31** (Moves 201–250) – 234 at 225
+
+[d1-31]
+
+Exchanging Black 209 for White 210 was unusual at this stage, but that’s Lee Sedol’s style of play. Even in the endgame, he thinks about vital points.
+
+White 222 was a stylish endgame tesuji. White would have analyzed the position in the bottom right earlier and concluded that Black couldn’t be captured.
+
+When that happens, you should mentally adjust your focus from life and death to endgame possibilities.
+
+In this case, White could still harass Black’s corner and reduce Black’s territory in sente up to 237. If you always insist on trying to capture stones you’ll often lose points, but if you consider the endgame too you’ll discover other options.
+
+Bullying a group to the point where it just barely makes eyes is almost as satisfying as capturing it.
+
+Before defending at Black 237, Black exchanged 235 for White 236 in sente. White had to answer because Black 235 threatened to cut, and capture part of White’s center group.
+
+White should have used 250 to reinforce at A in the bottom left. If he had done so, Black would have played at B next.
+
+However, Gu didn’t defend because he was behind, and was looking for a place to resign.
+
+**Variation 141** (for Black 209)
+
+[v1-141]
+
+The sente hane at Black 1 would be the usual endgame play, but in this case the net result is about the same.
+
+**Variation 142** (for White 250)
+
+[v1-142]
+
+After Black 1 (251), the game is over.
+
+If White hanes at 2, Black will hane at 3.
+
+We can expect a ko after White throws in at A.
+
+**Variation 143** (for White 250)
+
+[v1-143]
+
+If White defends at 2, Black will create a seki with 3 and 5.
+
+Neither player can atari at A without putting their own stones in atari.
+
+**Variation 144** (for White 250)
+
+[v1-144]
+
+Instead of A in the previous variation, White also has a tesuji at 4. It leads to a ko at Black 5.
+
+Playing White 2 at B doesn’t significantly change either of these variations. White still has to choose between ko or seki.
+
+This is why White resigned after Black 251 in the game.
+
+## Lee Sedol Chalks Up His First Win
+
+**Diagram 32** (Move 251)
+
+[d1-32]
+
+**251 moves: Black won by resignation.**
+
+There will either be a ko or a seki in the bottom left corner after Black 251. White should resign either way. See variations 142 to 144 (above) for details.
+
+Even if White had defended the corner, Black was ahead by 16 points on the board at this stage.
+
+The game was fascinating and enjoyable to watch, and it was a fitting start to the Jubango.
+
+White’s position felt slightly better in the opening, but Black caught up again with the cut at 31 (A).
+
+White 60 (B) was a poorly timed probe, and Lee didn’t miss the opportunity to change the flow of the game with Black 61 (C). After that, Black took the initiative with the attack that started at 71 (D).
+
+White fought back strongly and sought to complicate the game with 120 (E), but it was too late. Lee managed the game very well after White E, and there didn’t seem to be any opportunities for White to recover.
+
+The games of this match had longer time limits than most contemporaneous professional Go tournaments. In slower matches, it’s quite hard to reverse a game once one falls behind, because the other player has plenty of time to think carefully at critical moments and carry their lead through difficult situations.
+
+Lee Sedol was off to a good start and the players now had a month before their next game, in Pinghu.

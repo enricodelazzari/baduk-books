@@ -1,0 +1,359 @@
+# January (4): Don’t Obsess Over Shape
+
+**Diagram 18** (Moves 54–59)
+
+[d1-18]
+
+*The beauty of a move lies not in its appearance, but in the thought behind it.*
+
+—Aron Nimzowitsch
+
+Exchanges like Black 57 for White 58—pushing into a knight’s move without cutting—are usually bad, but it was unavoidable in this situation because Black needed to stay connected.
+
+Black’s shape wasn’t pretty, and White could peep at A later, but this was the right way to move out. Don’t let superficial concerns about shape stop you from doing what the game demands of you.
+
+**Variation 76** (for Black 57)
+
+[v1-76]
+
+If Black blithely jumps to 1, he’ll find himself in an awkward situation after White clamps with 2.
+
+Cutting at A or B next is miai for White.
+
+**Variation 77** (for Black 57)
+
+[v1-77]
+
+In an emergency, Black can still live at the bottom with 1 through to 7.
+
+However, this feels a bit passive for Black and if A becomes sente for White later (which seems likely after this), White will have the option of playing an endgame move at B.
+
+This could eventually become very annoying for Black. Lee Sedol dislikes this kind of variation.
+
+**Variation 78** (for Black 59)
+
+[v1-78]
+
+Jumping at Black 1 looks normal, but it’s a bit thin in this case.
+
+After White extends to 2, Black will need to worry about the cutting point at A. That’s why Black extended solidly in the game.
+
+**Variation 79** (for Black 59)
+
+[v1-79]
+
+The hane at Black 1 and push at 3 are the epitome of bad style.
+
+Black 1 only provokes White to separate Black with White 2, after which Black needs to move his dragon out at the expense of his marked stones.
+
+To put it simply, Black 1, 3 and 5 compel White to cleanly separate Black’s stones at close range, inflicting the maximum possible damage on both sides.
+
+If your stones are going to be separated anyway, you mustn’t move them towards each other, otherwise you’re playing the opponent’s game for them.
+
+Locally speaking, Black A is better style than 1, but in this case A allows White to attach at Black 3, which is why Black played 59 (at 3) in the game.
+
+Peeping at B will always be sente for White, so there’s no way to counter in this variation.
+
+## Seize Fleeting Opportunities
+
+**Diagram 19** (Moves 60–65)
+
+[d1-19]
+
+White 60 was a probe, but the timing was off.
+
+Lee didn’t miss this fleeting opportunity. He seized the initiative by attacking White’s center group with Black 61 through to 65 in sente, before worrying about the lower right.
+
+**Variation 80** (for White 60)
+
+[v1-80]
+
+White should have cut at 1 instead.
+
+If Black tries to fight with 2 and 4, White will push at 5. White 7 and A are miai for White next.
+
+Black can connect by exchanging 6 for White 7, and then cutting at Black 8, but White’s center group also becomes strong and White takes sente.
+
+**Variation 81** (for White 60)
+
+[v1-81]
+
+White can’t cut immediately, with 5 and 7, because Black will capture the marked stones in a ladder.
+
+**Variation 82** (for White 60)
+
+[v1-82]
+
+If Black develops territory on the right side, with 2 to 6, White’s center group will become strong. Meanwhile, Black’s triangled dragon is still weak, so extending to White 7 becomes powerful.
+
+If Black flees with 8, White can unleash a leaning attack with 9 and the game is still complicated.
+
+This variation favors White because both of Black’s marked groups are in trouble.
+
+**Variation 83** (for White 60)
+
+[v1-83]
+
+Coming back to defend with Black 2 is the right move.
+
+Next, White can probe at 3 in the lower right corner, without any fear of a counter-attack.
+
+The game is still even. Games of Go are like marathons, and this one still has a long way to go.
+
+**Variation 84** (for White 62)
+
+[v1-84]
+
+If White connects with 1 and 3 instead, Black can attack White’s marked group in sente before going back to deal with White A.
+
+The flow of the game changed very suddenly when White probed prematurely at White A.
+
+**Variation 85** (for White 64)
+
+[v1-85]
+
+After Black 63, if White responds directly with 1, Black will reinforce at 2 and make miai of A and B.
+
+If White connects at A, his group will become heavy and disoriented after Black attacks with B to D.
+
+**Variation 86** (for Black 65)
+
+[v1-86]
+
+If Black plays 65 at 1, which seems like a common-sense move, White will have time to reinforce his corner group with 4.
+
+Even if Black cuts at 5 next, White can develop a resilient shape in the center with 6, and his group becomes resistant to attack.
+
+Unlike the actual game, White now has a potential eye at A if he needs it later.
+
+This spells trouble for Black.
+
+## Deform Your Opponent’s Shape
+
+**Diagram 20** (Moves 66–76)
+
+[d1-20]
+
+Gu didn’t want to passively connect at Black 67, so he haned at White 66 instead. In response, Lee went all out and cut the main body of White’s group in two with Black 67. This made miai of White 68 and Black 69.
+
+Black 71 was a sharp tesuji, which ruined White’s eye shape, and the game became easy for Black. White needed to look after his groups at the bottom, but his marked center group was heavy too.
+
+Black was overjoyed with the result up to 75. White A was wasted, and this showed the wisdom of Black’s earlier tenuki and subsequent attack at Black B. Moreover, White 76 was painful but necessary.
+
+From this point onwards, Black controlled the game.
+
+**Variation 87** (for White 66)
+
+[v1-87]
+
+If White connects at 1, Black can return to the lower right to atari at 2 and connect solidly at 4.
+
+Even if White hanes at 5 later, Black can cut with 6 and 8, and White’s stones in the lower right corner are practically dead.
+
+Black mustn’t play 8 at A, because he’d be caught in a snapback by White’s atari at Black 8.
+
+A and B are miai, and this result is very successful for Black.
+
+Note that if White cuts at C, Black D is a tesuji. After D, Black doesn’t need to save 2 because capturing it only gives White a false eye.
+
+**Variation 88** (for White 66)
+
+[v1-88]
+
+White 7 doesn’t work, because Black can simply connect at 8.
+
+Now A and B are miai and White’s marked stones are captured.
+
+If Black ataris at A, instead of playing 8, White will capture him in a snapback again by playing at Black 8.
+
+**Variation 89** (for White 66)
+
+[v1-89]
+
+If White plays at 1, Black can cut with 2 and 4 and capture the marked stones in a ladder.
+
+Even though it looks similar, this is quite different to Variation 86.
+
+White can’t make an eye at A anymore, so his group is weaker now. Meanwhile, Black’s group is slightly stronger than in the earlier variation.
+
+**Variation 90** (for Black 67)
+
+[v1-90]
+
+Cutting at Black 1 is what White wants.
+
+This way, White has time to play in both the center and the corner.
+
+White would be very happy with this result.
+
+**Variation 91** (for White 74)
+
+[v1-91]
+
+If White connects at 1, Black will connect at 2, and White will be too busy to manage all three of his groups.
+
+Both A and B are severe continuations for Black, and C is quite big too.
+
+**Variation 92** (for White 76)
+
+[v1-92]
+
+Instead of White 76 in the actual game, it might seem better for White to move out with 1. The problem is that White will face a severe attack.
+
+The atari at Black 2 also threatens to cut at White 3 next. So Black can connect his groups with 6 and become strong in the center.
+
+Because of that, White’s nearby groups are easy to attack.
+
+If White takes care of his lower right group with 7, Black can press at 8 and start a leaning attack against White’s center dragon.
+
+White’s marked stones are in danger.
+
+**Variation 93** (for White 76)
+
+[v1-93]
+
+White might adopt a strategy of prophylaxis, with the kosumi at 7.
+
+White 7 prevents Black from building a powerful wall, as he did in the previous variation.
+
+This kind of strategy makes sense in the top left, because if White plays another move in the center instead (e.g. at A), Black’s press at White 7 will still be powerful. White 7 nips Black’s plan in the bud.
+
+However, now Black can attack White in the bottom right. Let’s have a look at how he might do so...
+
+**Variation 94** (for White 76)
+
+[v1-94]
+
+Black 8 develops the right side and is the simplest way to attack. White will have to defend at 9, after which Black A will be immobilized.
+
+After White 9, Black B will be met by C. This makes miai of D and E for White, so White’s group at the bottom is settled for the time being and Black should play elsewhere.
+
+This is a low risk strategy for Black.
+
+**Variation 95** (for White 76)
+
+[v1-95]
+
+Taking away White’s base with Black 8 and 10 is a more aggressive strategy, which aims to set White’s stones adrift and begin a more drawn out attack.
+
+White 9 is necessary and, after Black connects under with 10, White 11 captures three stones in a net. However, Black can develop the right side while attacking with 12 and 14, and White’s stones still aren’t completely settled.
+
+This is a powerful variation for Black.
+
+**Variation 96** (for White 76)
+
+[v1-96]
+
+Since White’s net at Black 12 (White 11 in the previous variation) didn’t completely forestall Black’s attack, White might also consider the looser move at 11.
+
+Normally, it would be heavy to drag Black’s marked stones out with 12 to 16, but it’s powerful in this case because Black’s surrounding groups are all strong and White still has two weak groups.
+
+Eventually, White has to go back and patch up his shape at 17, leaving Black to play the one thousand dollar turn at 18. White’s group is still under attack and Black is developing the right side magnificently.
+
+**Variation 97** (for White 76)
+
+[v1-97]
+
+If White doesn’t defend at Black 18, Black will cut White’s group in two with Black 18 and 20.
+
+A and B are miai next, so White has no way to connect all his stones.
+
+**Variation 98** (for White 76)
+
+[v1-98]
+
+Black can connect under with 10 because 14 is sente.
+
+Even if White tries his best to cut, Black connects along the edge with 16.
+
+As you can see, Black’s earlier sacrifice at Black A is still paying dividends.
+
+## Determination Is Power
+
+**Diagram 21** (Moves 77–96)
+
+[d1-21]
+
+White’s slow haengma at 80 was questionable. Perhaps White was wary of Black developing power with A and wanted to pre-emptively move away from the top left? This is usually a good idea, but Black began to amass power with 83 instead and White’s marked dragon became lethargic.
+
+No matter where White turned, an invisible wall was waiting to spring up and block his path.
+
+Pushing from behind, as Black did with 85 to 93, is usually bad style. It can be difficult to come up with this kind of strategy, but Lee Sedol specializes in this sort of decisive and determined play.
+
+After Black had created enough power, he struck at White’s vital point with Black 95.
+
+**Variation 99** (for White 80)
+
+[v1-99]
+
+The jump at White 1 is a little thin, but it still looks more flexible than the kosumi in the game. White doesn’t really have any good moves here, so he has to settle for the ‘least bad’ option.
+
+If Black cuts with 4 to 8, it helps White to move out up to 11—gaining momentum by sacrificing 1.
+
+White still has a tough fight on his hands, but at least he has more room to breathe than in the game.
+
+If White plays 5 as the atari at Black 6 instead; Black at White 5, White A, and B to F can be expected. White will be in trouble, because he’s short of ko threats.
+
+**Variation 100** (for White 96)
+
+[v1-100]
+
+Playing the push and hane with White 1 and 5 is dangerous, because cutting at Black 6 is powerful.
+
+White’s in trouble and Black’s cutting stone at 6 is stronger than it looks.
+
+Black 2 in this diagram is sente. We will see why shortly, in Variation 108.
+
+**Variation 101** (for White 96)
+
+[v1-101]
+
+White runs out of steam after Black extends at Black A.
+
+White 11 and 13 don’t work and White’s marked group has very few liberties.
+
+**Variation 102** (for White 96)
+
+[v1-102]
+
+White might try to create a ladder with 11, but he can’t capture any of Black’s stones after 22.
+
+**Variation 103** (for White 96)
+
+[v1-103]
+
+Even if White manages to break out momentarily with 11 to 15, his stones are still incredibly weak and will soon be in trouble again.
+
+This result is much worse for White than the game.
+
+**Variation 104** (for White 96)
+
+[v1-104]
+
+You may think that White can make shape with 5, but it hurts when Black takes the vital point at 6.
+
+White will find it very hard to move out in good form after this happens.
+
+Here, we can clearly see the potency of Black A (95 in the game). After absorbing that blow, White really struggles to make shape.
+
+**Variation 105** (for White 96)
+
+[v1-105]
+
+For example, White 9 and 11 look stylish at first, but the cutting point at Black 16 is a problem and White’s marked dragon is trapped again.
+
+**Variation 106** (for White 96)
+
+[v1-106]
+
+White 9 is another move that would usually work, but the shape is too thin and Black’s wall is too powerful in this case. After Black 12, Black can cut at A or B.
+
+White’s marked group is still captured.
+
+**Variation 107** (for White 96)
+
+[v1-107]
+
+White 9 succeeds in staying connected, but Black will be happy to take profit while White slithers out at a snail’s pace.
+
+Playing White 9 to 13 feels humiliating for White.

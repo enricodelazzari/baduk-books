@@ -1,0 +1,333 @@
+# March (1): Chengdu
+
+**March 30, 2014, Chengdu, China:** *Lee Sedol 9d (Black) vs Gu Li 9d*
+
+**Diagram 1** (Moves 1–222) – 142 at 109; 195, 203 at 173; 198 at 192
+
+[d3-1]
+
+## Chengdu
+
+The third game of the match was played in Chengdu, Sichuan Province, China, on March 30, 2014. Lee Sedol played black.
+
+Chengdu is a major city in Western China and has a long history as a regional hub—spanning more than 2,000 years. Marco Polo visited the city in the 13th century, and today it is home to towering skyscrapers, fiery cuisine and the irresistibly cute panda.
+
+Since Lee Sedol won the first two games, he should have had a psychological advantage going into the third, but the mood of the series changed abruptly just before this game took place.
+
+One week earlier, there was a game between Gu Li and Lee Sedol at the 4th Zhaoshang Cup (see Chapter 45). Lee’s play in that game indicated that he was in poor form, and Gu won.
+
+When Lee isn’t in good form, he tends to rush; playing thin and overly territorial moves, instead of solid moves which emphasize power. If you look at that game, you’ll feel that Lee’s play was different to his play in the present match. The Zhaoshang Cup is a team tournament, and neither player would have cared about the result as much as they usually do. However, there was another game shortly afterwards which changed the flow of the Jubango even more dramatically.
+
+The Round of 16 of the 10th Chunlan Cup took place just two days before this game, and Gu and Lee were paired together once again (based on drawing lots). This game was different. Both players did their best and you could feel the intensity of their fighting spirits from the beginning until the very end (see Chapter 46).
+
+In the Chunlan Cup, Gu Li took the lead after a large trade on the right side, and maintained his lead throughout most of the game. Lee Sedol caught up near the end as usual, with his characteristic fierce and powerful moves, and almost reversed it. Nevertheless, Gu managed to hold on to the narrowest of leads amidst the chaos. Lee knew that he was losing by half a point, and that there was no way to catch up, so he resigned.
+
+Winning those two games seemed to restore Gu Li’s confidence, and relieve the mental pressure he felt about playing Lee Sedol in this match. On the other hand, Lee Sedol suffered a serious psychological blow and he only had one day to regain his composure before the Jubango resumed.
+
+We humans are emotional creatures. Even for professionals, it can be difficult to dismiss a previous loss from your thoughts and be completely in the moment, especially when there isn’t much time between games. However, if you don’t do so, you will still be playing the previous game in some corner of your mind, draining your energy and distracting you from the game at hand. Part of being a strong Go player—especially a professional—is developing the mental toughness to do this, but we are all human.
+
+In light of his two recent losses, some pundits claimed that Lee was saving his energy and stamina for the Jubango, and, that if he won, the pain of his recent failures would just melt away...
+
+## That Which Bends Is Not Always Weak
+
+**Diagram 2** (Moves 1–4)
+
+[d3-2]
+
+*Yield and overcome; bend and be straight; empty and be full.*
+
+—Lao Zi, *Dao De Jing*
+
+In Chapter 2 (February), Black played 3 at A and we discussed White’s possible response at B. In this game, Black played 3 facing his star point at 1, and White changed his stance accordingly with 4. Setting up a two star formation with White 4 is the most popular choice in this opening.
+
+After Black 3, White isn’t as concerned about Black approaching at C anymore, and his focus shifts instead to the potential of Black’s anticipated moyo (for example, if Black plays the Chinese Opening at D).
+
+We touched upon the strategic advantages of White 2 in Chapters 1 (January) and 2 (February), and if you explored the variations in those chapters the flexibility of 2 may already be apparent to you.
+
+The important thing to grasp is the way in which White keeps his options open with 2. If Black plays 3, White 4 suits the position nicely. If Black 3 is at A instead, White 4 at B is a harmonious response. Of course, other moves are possible too. Go is not that simple.
+
+Influencing the shape of the opening is a privilege of the first move, but some readers may object to White dancing in step with Black. Perhaps you would prefer White 4 as an immediate approach around E?
+
+There is great freedom in the opening, so you can choose any moves that appeal to you. Just understand that adapting smoothly to Black’s choices is not weak. Such a strategy holds its own subtle power; like water slowly wearing down stone.
+
+Black rarely plays the two star formation in contemporary openings, because professionals think it’s too simple. It’s nevertheless a nimble formation for White, which gives him two free hands to deal with whatever may come. Since Black has the first move and White has komi, the trend has been for White to focus on balance and flexibility, rather than immediate territory.
+
+## The Chinese Opening
+
+**Diagram 3** (Moves 5–6)
+
+[d3-3]
+
+Lee Sedol started the game with the classic form of the Chinese Opening, at Black A, B and 5.
+
+This isn’t Lee’s favorite opening, but it seems that he was trying to clear his mind by playing something different. As far as openings go, the Chinese Opening is relatively straightforward and dependable.
+
+**Variation 1** (for White 6)
+
+[v3-1]
+
+On the other hand, Gu Li likes to play the two star formation against the Chinese Opening, and he usually continues with the corner enclosure at White 1.
+
+This is a firm way to reduce Black’s potential at the bottom of the board.
+
+From 2005 onwards, Gu often played White 1 and it became quite popular amongst professionals. We’ll discuss this ‘Gu Li style’ opening in Chapter 5 (May).
+
+**Variation 2** (for White 6)
+
+[v3-2]
+
+Approaching from the wider side with White 1 is another popular strategy for reducing the potential of Black’s Chinese Opening.
+
+If Black encloses the corner with 2, extending to White 3 is natural and now it’s Black’s turn to reduce White’s moyo with Black 4.
+
+White can continue with A or B next, and aims to invade at C later. Instead of White 1, White D is a similar idea which leads to another game.
+
+**Variation 3** (for White 6)
+
+[v3-3]
+
+Extending immediately to White 1 is a more flexible strategy because White avoids exchanging A for B. This retains the possibility of entering Black’s Chinese formation at B later.
+
+Depending on how the game develops, White might still approach at A, but for now his strategy is to wait and see. Of course, this also gives Black the option of approaching at C to expand his moyo at some point.
+
+We’ll revisit this move in Chapter 8 (September).
+
+**Variation 4** (for White 6)
+
+[v3-4]
+
+Approaching from the inside with White 1 goes against the direction of play.
+
+It’s better for White to approach from the wider side with A (as in the game). This is because White’s potential on the right side is already limited by Black B.
+
+After Black pressures White with Black 2 to 6, White feels cramped and Black is developing potential on both sides. White’s group still isn’t settled and he should defend at C or D next. Black aims to enlarge his moyo at E soon.
+
+In conclusion, it’s too early to play at White 1. White should wait until the areas around the top and the bottom of the board are more settled, at which point 1 might become playable.
+
+**Variation 5** (for White 6)
+
+[v3-5]
+
+The low approach at White 1 is the worst option we will consider in this discussion.
+
+Black can make White heavy by kicking with Black 2, and White can’t establish a comfortable base because Black A is already pincering him.
+
+Black will develop his positions on both sides while White runs out into the center. Most of the stones White plays in this area will end up occupying dame.
+
+You may recall that the *Ten Golden Rules of Go* advise us to “Be unhurried about invading.”
+
+This is exactly the kind of situation the proverb cautions against. Always be careful not to enter your opponent’s sphere of influence rashly, or too deeply.
+
+**Variation 6** (for White 6)
+
+[v3-6]
+
+White 5 and 7 comprise a more sophisticated technique for managing White’s weak group flexibly, but Black is still able to develop on both sides while attacking.
+
+White’s original invasion at 1 betrayed a jealous attitude, and no degree of tactical brilliance can make up for a fundamental strategic error of this nature.
+
+**Variation 7** (for White 6)
+
+[v3-7]
+
+Approaching at White 1 is another example of playing on the narrow side. Black A is already acting as a pincer, so White’s potential here is very small.
+
+Black 2 is the most common response when Black has a stone at Black A, and 6 maintains the pressure.
+
+White can establish a small base with 7, and the moves from Black 8 to White 17 form a middle game joseki. However, the result favors Black, because once again it’s too early to enter his sphere of influence.
+
+Black 18 is a steady way to develop Black’s top right area, and the result favors Black. Instead of Black 18, Black also wants to extend at B, but his advantage will be less certain if he allows White to approach at Black 18.
+
+**Variation 8** (for White 6)
+
+[v3-8]
+
+Black 2 is another good idea, because after White 7 Black has already closed the door to his territory in the bottom right.
+
+This gives Black a free hand to develop a moyo in the top right.
+
+If White doesn’t move out with 9, Black can seal him in at A.
+
+Note how A would loosely connect Black 2 and 8 with a two space jump and large knight’s move. This is what to look for when aiming or threatening to seal a group in.
+
+There are whole books dedicated to the Chinese Opening, so we won’t go into more detail here.
+
+## There Are Many Paths to Success
+
+**Diagram 4** (Moves 7–8)
+
+[d3-4]
+
+Black defended at 7, which is common in this opening, and White simply extended to 8 at the top.
+
+Most professionals stopped playing White 8 because it makes it easy for Black to invade at A later. However, that doesn’t mean White 8 is a bad move—professionals just tend to place a premium on cash in the bank.
+
+If Black has a stone around B later, he can also exchange C for D as part of a large moyo strategy. In contrast, if the players follow the prevalent joseki with White 8 at E, Black F and White D, Black can’t invade and can only develop the center later (e.g. by pressing at G). This limits Black’s options.
+
+There are many effective ways of playing Go, and so many unexplored avenues. Even in the middle game, the kaleidoscopic selection of possible strategies is breathtaking, so you should never allow yourself to be fooled into believing there’s only one possible move.
+
+Perhaps we Go players are excessively fond of the phrase, ‘the only move’. In practice, the number of situations where there really is just one viable move are far fewer than those where there are choices.
+
+There are many paths to success and they are always branching. Let’s see some concrete examples...
+
+**Variation 9** (for Black 7)
+
+[v3-9]
+
+...but first let’s address Black 1, which doesn’t harmonize with the standard Chinese Opening. It’s difficult to find a good response after White invades at 2.
+
+Blocking at Black 3 seems to help Black to develop the right side, but White will be able to reduce with A, B or C, so Black’s right side moyo feels out of kilter.
+
+This joseki is usually played when Black has a high stone on the right side around C. It doesn’t work as well when Black’s stone is low (at D or E).
+
+**Variation 10** (for Black 7)
+
+[v3-10]
+
+Blocking on the other side with Black 3 isn’t good either, and that’s why Black prefers to play 1 at A.
+
+The joseki up to White 10 is natural, but Black B ends up in an awkward position. Black wishes Black B were at C now.
+
+Even though joseki are said to provide an even result, that’s only true in the local context.
+
+Your strategy must be flexible, and should take all the stones that are already on the board into account.
+
+Having a rigid approach—perhaps with a favorite joseki—isn’t good, because it may not suit the position and your stones will easily become inefficient.
+
+If you keep your mind open to the existence of many paths, you will have the freedom to try new things. This is both challenging and exciting.
+
+**Variation 11** (for White 8)
+
+[v3-11]
+
+Sliding at White 1 was the most common move in this opening for a long time. Black can choose between local responses like A, B and C later, depending on the overall situation.
+
+It’s not clear yet what the best response in the top right is, so Black might tenuki now and play around D or E. The idea is to see how White responds.
+
+This is an important and subtle point; since there are many paths, it’s sometimes better not to commit to any particular path, or settle the shape, until you see how the board develops elsewhere.
+
+Since ignoring White 1 proved effective for Black, some players began to experiment with White 1 at A...
+
+**Variation 12** (for White 8)
+
+[v3-12]
+
+White’s invasion at 1 is very severe, which makes it hard to ignore. Splitting White’s stones with Black 2 is a common sense response.
+
+If Black plays 2 at A, White will simply connect at Black 2. In that case, Black’s play would be considered slack and Black B would end up being over-concentrated.
+
+The variation up to Black 10 is a fragment of a well known joseki.
+
+**Variation 13** (for White 8)
+
+[v3-13]
+
+White 11 is the result of recent research, and can be regarded as something of a prototype joseki.
+
+Joseki books tell us that White needs to live in the corner with A now, but the board is wider than just the corner and developing rapidly with 11 and 13 is also conceivable.
+
+After Black 14, White can tenuki and the result is even.
+
+Since White has mostly settled the shape of the top right corner in sente, he now has more information about how to play elsewhere on the board...
+
+**Variation 14** (for White 8)
+
+[v3-14]
+
+For example, White might use sente to limit Black’s large moyo and develop rapidly with White 15 and 17.
+
+White’s marked group is more resilient than it looks, because descending at A is sente, but what if Black wants to capture the corner, to ‘punish’ White?
+
+One Go proverb tells us “There is death in the hane,” so Black 18 appears to be the vital point for life and death, but White still isn’t completely captured.
+
+White can ignore Black 18 in exchange for another big point at White 19, and he still has a chance of living in the corner later (see the variation below).
+
+Black 20 captures the corner, but White takes sente again and has the better position. Even giving up five stones and a corner is possible if you take enough compensation! There are many paths to success.
+
+**Variation 15** (for White 8)
+
+[v3-15]
+
+It’s too early to play in the corner right now, but later White can still make a ko with 19 to 23.
+
+The ko is heavy for Black so, if White does play 19 now, Black shouldn’t rush to start the ko either.
+
+Even if Black wins the ko, the result won’t be that impressive because White will be able to play two moves elsewhere.
+
+Meanwhile, if White wins the ko (at A) his marked weak groups will become connected and strong.
+
+White also has some local ko threats, starting at B.
+
+**Variation 16** (for White 8)
+
+[v3-16]
+
+If Black doesn’t want to fight the ko he can play 20 to 26 in the endgame, but it’s not good to do this too early, because White’s marked stones become strong.
+
+Instead of White 25, if White connects at Black 26 Black will take a liberty at A. White’s liberties will then be too short to cut at 25, and his corner stones will be captured.
+
+**Variation 17** (for White 8)
+
+[v3-17]
+
+Since playing to capture the corner with A doesn’t work properly at this stage, it’s better for Black to invade around 18.
+
+Black’s position in the top right is quite solid and powerful, so Black wants to use it to attack.
+
+After Black plays at 18, we can see that White’s marked stones are relatively thin and weak. Black plans to attack the marked stones, or (if White defends them), use Black 18 to take profit in the top left.
+
+We called Black 18 an invasion, but when an invasion is backed by nearby power like this it’s possible to gradually turn the tables and take the initiative from your opponent. You want to shift from defending to attacking, when you can.
+
+**Variation 18** (for White 8)
+
+[v3-18]
+
+If Black descends at 12, instead of playing the hane at A, the variations we just explored no longer work. This is because B isn’t sente for White.
+
+In this case, White should reinforce the corner with 13.
+
+Now there are many possible choices. For example, Black can pincer with 14 and steel himself to fight after White cuts at 17.
+
+The moves up to Black 22 are playable for both sides.
+
+**Variation 19** (for White 8)
+
+[v3-19]
+
+Defending the cutting point with Black 14 is also possible.
+
+White will be happy to extend along the top with 15, but Black will have sente to expand his moyo at the bottom.
+
+This variation is playable too.
+
+**Variation 20** (for White 8)
+
+[v3-20]
+
+If Black plays at 8 immediately, instead of attaching at A, White can kick at 9 in sente before approaching at 11.
+
+This variation is still playable for Black, but since the right side is left open most players wouldn’t be as happy with this as they would with Variation 12.
+
+Instead of Black 8, approaching at B is also conceivable.
+
+**Variation 21** (for White 8)
+
+[v3-21]
+
+Pushing underneath with Black 6 is also possible.
+
+The idea behind Black 6 is that it prevents White from blocking at the same point.
+
+White will still play 7 to 9, and extending at 13 is an interesting move which exposes cutting points in Black’s position.
+
+White takes sente after Black 16, and it’s another game.
+
+**Variation 22** (for White 8)
+
+[v3-22]
+
+The tiger’s mouth at White 5 feels somewhat out of place in this opening, because Black can exchange 6 to White 13 in sente before extending to Black 14.
+
+Notice how the exchange of Black 6 for White 7 means that A is no longer sente for White. Moreover, while White B will be big later, it’s too slow to play right now.
+
+We’ve merely scratched the surface in the preceding analysis, but hopefully this practical illustration of the many paths will help you to expand your perception of the countless possibilities in Go.

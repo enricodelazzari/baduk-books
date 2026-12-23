@@ -1,0 +1,287 @@
+# February (4): Fix Your Roof While the Sun Is Shining
+
+**Diagram 21** (Moves 75–80)
+
+[d2-21]
+
+*The wise do sooner what fools do later. Both do the same; all that differs is the when. The former act at the right moment, the latter at the wrong.*
+
+—Baltasar Gracián, *The Art of Worldly Wisdom*
+
+A and B were miai for White after 78, and the game became favorable for White up to 80. White had successfully managed both his weak groups, and consolidated the top left corner, without sustaining any serious damage.
+
+Capturing a stone with C would have been too slow, so Black played 79 with the aim of swallowing up White’s marked stones on a large scale.
+
+White 80 looked small, but it was actually very big. White could now play in the center without having to worry about any other weak groups.
+
+**Variation 61** (for Black 79)
+
+[v2-61]
+
+White can connect under at A if necessary, so Black might think about plans involving the hane at 1. If White responds to Black 1 at 3, Black can harass White’s lower left group with B or C.
+
+However, White would calmly reinforce his lower left group with 2 and would answer Black 3 with White 4.
+
+Since it isn’t easy to continue attacking, Black has been keeping his options open. For example, he may prefer to exchange Black at White 4 for White A later.
+
+**Variation 62** (for White 80)
+
+[v2-62]
+
+To see the value of White 80 in the game, imagine that White reduces at 1 instead. If the game continues up to White 7, White’s lower right group has been isolated.
+
+*Note: these moves are hypothetical and not ideal.*
+
+Now White has to answer Black 8 with White 9, and while neither of White’s groups can be captured, it’s good enough for Black to bully White and force him to live small up to 15.
+
+Since Black can now capture White’s marked cutting stones with A at any time, White’s cutting stone at B becomes dead weight.
+
+Because of this, Black’s marked stones are stronger than before and Black can start to attack White’s center group with Black 16.
+
+**Variation 63** (for White 80)
+
+[v2-63]
+
+Flying out with White 1 is also conceivable, but Black’s push at A or hane at B might still be annoying for White later.
+
+Since neither of the strategies in these two variations seemed promising, Lee chose to put his affairs in order with White 80 in the game.
+
+**Variation 64** (for White 80)
+
+[v2-64]
+
+After White 80 in the game (1 in this variation), if Black separates White with Black 2, White will capture at 3 and can easily live because A and B are miai.
+
+Since playing Black 2 in sente is Black’s right at any time, it’s better for him to hold it in abeyance for the time being.
+
+This is because Black might prefer to capture a stone with B later (forcing White to play Black 2) and he might also want to use 2 as a ko threat at some point.
+
+As we discussed in Chapter 1 (January), it’s usually better to keep your options open for as long as possible in Go.
+
+## Fight from a Position of Strength
+
+**Diagram 22** (Moves 81–98)
+
+[d2-22]
+
+Black 81 showed us Gu Li’s keen intuition for play in the center. The center area was neither strong nor solid, so Gu played Black 81—a flexible move which aimed to take control of one part or the other.
+
+White’s reduction at 82 was a balanced response, and Black developed the right side with 83. The reduction was going well up until White 90, which was heavy. Lee had a specific plan in mind when he played there, but he’d made a small oversight, as we’ll see in a moment.
+
+Since Black had patiently strengthened his positions, with 83 and 85, he could now attack forcefully with 91 and 93. This allowed Black to consolidate a large territory on the right, while attacking.
+
+**Variation 65** (for Black 81)
+
+[v2-65]
+
+Jumping to Black 1 is also conceivable, but then White can reduce the center with 2 to 6, which is an easier continuation for White than the moves in the game.
+
+It’s hard for Black to attack this group severely, because White’s stones are light and flexible.
+
+White 6 makes miai of A and B, neatly raising White’s flag in the center either way.
+
+**Variation 66** (for Black 83)
+
+[v2-66]
+
+If Black plays 83 at 1, to isolate the marked stones, White will reduce the right side with 2 and 4.
+
+After White 4, White’s stones in the center look quite difficult to attack, and Black has surrounded the marked stones on a relatively small scale.
+
+**Variation 67** (for Black 89) – 18 at a
+
+[v2-67]
+
+Instead of Black 89, fighting with 1 and 3 is also possible, but the result up to White 12 is satisfactory for White.
+
+It may seem like Black can complete a large territory with 13, but he has a weakness at White 14. Even if Black cuts at 15, White 16 is an excellent counter which exploits Black’s thinness mercilessly.
+
+After White connects at 18 (a), A and B are miai. If Black reinforces around 15, instead of playing 13, White will push up at C and the result is still better for White.
+
+**Variation 68** (for White 90)
+
+[v2-68]
+
+Instead of White 90 in the actual game, jumping at 1 would have been lighter and more flexible.
+
+If Black tries to attack White with Black 2 and 4, White can easily manage his stones up to 5. Black needs to look after his stone at Black A now, because the cutting point at B has been exposed.
+
+This variation is slightly better for White.
+
+**Variation 69** (for White 98)
+
+[v2-69]
+
+If White tries to reduce the right side more aggressively, with 1 and 3, Black will cut White’s group in two with Black 4 to 8.
+
+White’s center group is now in serious danger and this is too risky for White.
+
+## Strong Players Love Ko
+
+**Diagram 23** (Moves 99–105)
+
+[d2-23]
+
+A ko at White 102 was inevitable after White played 100. Lee had been planning this since he played at White A.
+
+Many Go players hate fighting ko and seem to avoid it at all costs, but all the best players are masters of ko. If you practice fighting ko, and learn to love it, you will earn yourself a powerful weapon.
+
+In this case, Lee thought that the ko would quickly resolve things in his favor, so he actively sought it out. However, it appears that he overlooked one small detail while analyzing the upcoming ko fight.
+
+**Variation 70** (for White 100)
+
+[v2-70]
+
+White should have played at 1, instead of 100 above.
+
+If Black continues to attack White’s center group with Black 2 and 4, White can counter-attack with 5 and 7.
+
+Black is in deep trouble after White cuts with 9.
+
+**Variation 71** (for White 100)
+
+[v2-71]
+
+Blocking at Black 6 is another possibility, but it leads to an enormous ko at White 7.
+
+White captures first and Black doesn’t have enough ko threats, so the ko is too heavy for Black.
+
+**Variation 72** (for White 100)
+
+[v2-72]
+
+If Black wants to hane at 4, exchanging 2 for White 3 first is the correct move order.
+
+White needs to save his marked stones with 3, so Black can return to the center and play 4.
+
+Black looks after his left side group in sente up to White 11, but the overall result still favors White because his center stones become strong after capturing Black’s marked cutting stones.
+
+**Variation 73** (for White 100)
+
+[v2-73]
+
+Reinforcing at Black 2 is the best move for Black, and White can calmly manage his center group up to 5.
+
+Black A is looking precarious, so Black should spend another move to prevent White from cutting at B next. This is more flexible for White than his play in the game.
+
+If Black defends at B next, White can push up at C.
+
+## Every Ko Threat Costs You Something
+
+**Diagram 24** (Moves 106–118) – 111, 117 at a; 114 at 108
+
+[d2-24]
+
+After exchanging a ko threat at White 106, White cut at 110 to make the ko bigger. Everything was still going according to Lee’s plan.
+
+Black had to answer White’s ko threat at 112. For his next ko threat, White chose 118 instead of A, because the latter would lose more points on the right side. Professionals are sensitive about territory.
+
+Every ko threat has its price, and there’s little value in winning a ko if it costs you much more than you gain.
+
+**Variation 74** (for Black 113) – 15 at 2; 17 at a
+
+[v2-74]
+
+If Black ignores White’s ko threat at White A, the wedge at 2 is a sacrifice tesuji which gains ground by squeezing Black with White 4 and 6.
+
+After White connects at 8, Black can connect under with 9. White 12 to 16 are well timed forcing moves, played before defending at 18.
+
+The result up to White 20 is good for White and he’s still in the lead.
+
+**Variation 75** (for Black 113) – 15 at 2; 17 at a
+
+[v2-75]
+
+Connecting at White 18 is also conceivable, but then Black will cut in sente with 19 and reinforce his position with 23.
+
+The result is a large scale trade of the marked groups. Black captures the center stones and White captures the top right, but the result is better for Black.
+
+This means that White’s connection at 18 is too greedy.
+
+**Variation 76** (for White 118)
+
+[v2-76]
+
+If White ataris at 1 instead, he can win the ko fight, but this ko threat loses points.
+
+White was reluctant to play like this.
+
+Continuing...
+
+**Variation 77** (for White 118) – 9 at a
+
+[v2-77]
+
+After White 9 (at a), Black has to fall back to 10.
+
+Black can’t make a ko threat elsewhere because his whole top left group is at risk. He doesn’t have any more local threats and his other threats are too small.
+
+Even though White wins the ko fight with 11, the game becomes even again up to Black 16. That’s because White’s ko threat at White A loses four or five points.
+
+To understand how White loses points in this variation, consider the fact that White could play White A as the double atari at Black B instead. In that case, White would be able to capture Black C and Black’s right side territory would be smaller than it is after White A.
+
+## Count Your Ko Threats Carefully
+
+**Diagram 25** (Moves 119–122)
+
+[d2-25]
+
+Defending at White 122 was necessary, and this is the move that Lee overlooked earlier.
+
+When he played at White A (90), he thought that he could simplify the game and consolidate his advantage by winning the ko after White B to C.
+
+Unfortunately for Lee, he misjudged the effectiveness of Black’s ko threat at 121.
+
+**Variation 78** (for White 122)
+
+[v2-78]
+
+Originally, Lee thought that Black would have to defend at White 1, rather than playing at Black A.
+
+Lee’s plan was to capture at White 1 now, but Black 2 and 4 are more powerful than Lee initially expected.
+
+The trade up to Black 8 hurts White, because he doesn’t actually make much territory in the center, he only makes his group strong.
+
+Meanwhile, losing the marked stones is a big loss.
+
+**Variation 79** (for White 122) – 11 at a; 13 at b
+
+[v2-79]
+
+If White plays at 5, to cut off Black’s marked stone, his squared group will be captured up to 14.
+
+Continuing...
+
+**Variation 80** (for White 122)
+
+[v2-80]
+
+White can build a huge territory spanning the top and the center of the board up to 23, but the game is still better for Black.
+
+Letting Black capture White’s marked stones is too big, and Black establishes a clear lead.
+
+## Something Is Better than Nothing
+
+**Diagram 26** (Moves 123–134)
+
+[d2-26]
+
+There were no appropriate ko threats left for White, so he played at 124. It wasn’t good enough, but it was better than nothing. Sometimes you just have to take what you can, in order to stay in the game.
+
+The result up to Black 129 was very successful for Black and the game was reversed again. White’s marked stones were all wasted, and they had only helped to make Black’s position stronger in the center.
+
+Lee played at White 130 to support his center group, but it didn’t make any points. He should have played at A instead, which would have been slightly better for White.
+
+Black 133 was a large sente endgame move at this stage, and White’s response at 134 was forced.
+
+**Variation 81** (for White 124)
+
+[v2-81]
+
+White 1 looks like it could be a ko threat, but Black will ignore it and capture at 2.
+
+After White cuts at 5, Black 6 makes miai of White 7 and Black 8.
+
+Black and White trade the marked groups up to Black 12, but the result is good for Black.
+
+White’s squared stones are worth much more than Black’s five triangled stones at the bottom.

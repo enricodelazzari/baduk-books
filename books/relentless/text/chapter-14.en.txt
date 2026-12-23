@@ -1,0 +1,291 @@
+# January (5): The Beauty of Omission
+
+**Diagram 22** (Moves 97–99)
+
+[d1-22]
+
+Pushing at Black 97 was still sente and descending to White 98 was necessary.
+
+Capping at Black 99 followed the direction of play, by driving White’s marked group against Black’s powerful wall in the center. Black’s strategy was to take profit at the top and simultaneously look after his lower left group, while harassing White.
+
+This kind of haengma (the elephant’s step, formed by the diagonal jump from Black A to 99) is often used to attack, but it’s especially powerful when Black can exchange B for C in sente. Since B is sente, you can imagine that it’s already on the board and view Black 99 as an abstraction of the knight’s move (from B to 99).
+
+It’s better style to omit the exchange of B for C and play Black 99 directly, because doing so keeps Black’s options open and makes his position more flexible.
+
+**Variation 108** (for White 98)
+
+[v1-108]
+
+If White plays elsewhere after Black A, Black can play 1 to 3 and White’s whole lower right group finds itself in danger.
+
+Cutting at White 4 would have worked earlier, but because of Black A White is too short of liberties to cut at B.
+
+The marked stones are captured and the rest of White’s lower right group is also in trouble.
+
+Instead of White 6, cutting at B leads to ko, but this is a picnic ko for Black.
+
+**Variation 109** (for Black 99)
+
+[v1-109]
+
+The cap at Black 1 attacks from the wrong direction.
+
+Black can develop the top right area up to 7, but he has to worry about his marked dragon after White 8.
+
+White can still invade or reduce Black’s top right moyo with moves like A, B and C later, so this variation isn’t promising for Black.
+
+The difference between the capping plays at Black 1 and White 2 is that the elephant’s step to 2 (Black 99 in the game) positions Black’s marked dragon in front of White’s and seizes the high ground, while Black 1 in this variation helps White to escape and attack Black.
+
+Black 99 in the game also makes better use of Black’s wall than 1 in this variation does, but the most important thing to focus on is the shifting power dynamics between the two weak groups.
+
+**Variation 110** (for Black 99)
+
+[v1-110]
+
+The knight’s move at Black 1 is usually a strong attacking haengma, but it’s not the best move in this situation.
+
+White can make shape in the center up to 8, and Black’s marked wall is in danger of becoming a liability as its power gradually evaporates.
+
+When you have a source of power that isn’t independently alive (usually an eyeless wall), you need to watch out for this kind of situation.
+
+In general, you want to do one of two things while using your wall to attack:
+
+1. Ideally, enclose your opponent’s group while connecting your wall to other friendly stones. In this scenario, you connect around the outside of the enclosed group, but this isn’t always possible and can backfire if you’re not careful.
+
+2. Failing that, develop your wall while attacking, so that it can’t be surrounded. Black’s play in Diagram 23 (below) is a good example of this.
+
+## A Rich Man Shouldn’t Pick Quarrels
+
+**Diagram 23** (Moves 100–103)
+
+[d1-23]
+
+Black continued to attack naturally with 101 and 103. Black 103 served a dual purpose, defending Black’s marked group while denying White access to the eye potential at the edge of the board. If a weak group can make it to the edge, it generally becomes easier for it to make eyes. Therefore, if you can confine a group to the center, you can usually take more profit while it slowly makes life.
+
+There was no need for Black to try to capture White’s dragon, because his measured attack followed a safer, more reliable path. The player who’s behind is the one who needs to take risks, and games are often reversed when we focus obsessively on capturing a group. As Lao Zi says in the *Dao De Jing*, “If you rejoice in victory, then you delight in killing; if you delight in killing, you cannot fulfill yourself.”
+
+**Variation 111** (for White 100)
+
+[v1-111]
+
+If White moves out at 1, Black can continue to attack with 2. The progression up to Black 4 is good enough for Black.
+
+This strategy is patient and flexible; Black doesn’t need to wedge and cut immediately with A, and doing so would make Black’s position heavier.
+
+White can still play either B or C in sente, so there’s some bad aji here if Black plays too aggressively.
+
+Extending to D is sente for Black because it aims to push in at A next, making miai of E and F.
+
+**Variation 112** (for Black 103)
+
+[v1-112]
+
+Black could also consider attacking with 1 to 9.
+
+Despite being somewhat thin, the shape formed by Black A, 1 and 9 is often useful when attacking or enclosing a group.
+
+The forcing exchanges of Black 3, 5 and 7 make White’s group heavier, but they also remove aji.
+
+A player like Lee Sedol would be reluctant to expend aji like this. He would only do so if he was sure that he could capture White’s group.
+
+**Variation 113** (for Black 103) – 19 at 12
+
+[v1-113]
+
+White still has some aji in the cut at 10.
+
+After the exchanges from White 10 to 20, Black hanes at 21 to protect his cutting point (after 21, Black can answer White A, with B to H) and White gets sente.
+
+Up to White 32, White’s center dragon is far from captured and the game has become very complicated.
+
+**Variation 114** (for Black 103) – 19 at 12
+
+[v1-114]
+
+Connecting immediately at Black 25, instead of playing at White 28 as in the previous variation, doesn’t work very well either.
+
+Black’s shape will crumple under the force of White 26 to 30 and the push at 32 will become more powerful than before.
+
+This variation is needlessly risky for Black.
+
+**Variation 115** (for Black 103)
+
+[v1-115]
+
+Cutting at Black 11 is a dangerous overplay for Black.
+
+The atari at White 12 and the moves to 18 are sente, and White can extend his liberties with 20 and 22.
+
+A and B are miai for White, so Black has to choose between saving one marked dragon or the other. He cannot save both.
+
+Lee probably considered fighting with Black C and D, but decided that the move he played in the game was simpler and clearer, because of the bad aji of White 10.
+
+**Variation 116** (for Black 103)
+
+[v1-116]
+
+It’s not easy for White to separate Black with White 10.
+
+The double hane at Black 15 is an interesting counter, and 19 makes miai of A and B, so Black’s groups are connected.
+
+White can’t start a ko now, because both his stones are in atari.
+
+This is an unusual example, but Black 15 follows the principle of sacrificing on the less important side first.
+
+Instead of Black 15, playing the immediate atari at 19 allows White to start a huge ko with C. Black can still dodge with the atari at 15, but White D gains more.
+
+If White connects at Black 19 after Black plays 15, Black connects under with White 18 and White’s gain is minimal.
+
+## Hunt for Weaknesses
+
+**Diagram 24** (Moves 104–110)
+
+[d1-24]
+
+White poked his head out with 106 because he decided that continuing to thrash around on the right side would just let Black solidify his territory, as planned.
+
+When one of your groups is under attack, you should hunt for weaknesses in your opponent’s position and seek to enlarge or exploit them. This attitude is better than only thinking about running away.
+
+Black’s position was too thin to cut with A to E (Variation 115 showed the danger of such tactics), so Black switched with 109 to developing his moyo in the top right. Playing Black 109 at F was still possible, but Lee thought 109 was bigger at this stage.
+
+White 110 was a clever sacrifice tesuji. White wanted to sacrifice this stone in order to repair his potential cutting points in sente, before moving out.
+
+After the game, Lee said that he regretted omitting the exchange of A for B before he played Black 109, because that would have prevented White 110. Either way, the position was still favorable for Black.
+
+**Variation 117** (for White 110)
+
+[v1-117]
+
+If White simply pushes at 1, he’ll need to come back and defend with 3 after Black 2 (to prevent Black A).
+
+Black 4 brings a powerful leaning attack to bear against the marked stones, and the game becomes hopeless for White.
+
+White’s development here is too heavy and slow.
+
+## Sacrifice Stones to Gain Sente
+
+**Diagram 25** (Moves 111–121)
+
+[d1-25]
+
+White completed his one stone sacrifice up to 114 and escaped with 116. Sacrificing White A was a good idea, which earned White a tempo in the center, but it also made Black’s dragon stronger.
+
+Black’s press at 117 was a textbook example of a leaning attack and Black was satisfied to take profit with 119. White had little choice but to strengthen himself with 118, leaving White B at Black’s mercy.
+
+As we saw in Variation 92, pushing with White at Black 119, Black C, and so on would only strengthen Black at the expense of White’s desperate center group.
+
+Gu later said that he thought the position up to White 118 was still playable, because White may yet have an opportunity to complicate the game, after strengthening his group.
+
+White’s last hope was to start a complicated fight in the top right, and 120 was a good way to begin. Black pushed at 121, apparently confident about fighting here.
+
+**Variation 118** (for Black 121)
+
+[v1-118]
+
+Cutting at Black 1 is also conceivable, and White will attach at 2 next.
+
+White eventually needs to come back to defend at 6, which gives Black time to atari and connect with 7 and 9.
+
+However, the game becomes closer up to White 16, so this isn’t a very good option for Black.
+
+## Find Balance Amidst Chaos
+
+**Diagram 26** (Moves 122–133)
+
+[d1-26]
+
+Rather than retreating, Lee cut with Black 123 and 125. Defending at White 124 was efficient, because it allowed White to play 128 and 130 next, and Black 131 was the right technique for defending Black’s center dragon. Some readers might be alarmed at this development, but to Lee it was the clearest path to success. Such apparent chaos is essential to Go, and possesses its own point of balance for you to discover.
+
+Strive to understand the relationships between stones, the way strengths and weaknesses are counterpoised against one another, and the natural cause and effect of fighting. While the winds of chaos may seem intimidating, you will find peace in the eye of the storm. Should your opponent overstep in a moment of greed, it takes only the lightest of movements to turn their momentum against them.
+
+**Variation 119** (for White 124)
+
+[v1-119]
+
+If White connects at 1, Black will cut with 2 and the game will become much easier for Black.
+
+White wants to complicate the game and look for an opportunity to reverse it. This can be regarded as a failure to do so.
+
+**Variation 120** (for Black 131)
+
+[v1-120]
+
+If Black ataris at 1, White will extend to 2.
+
+A and B are miai for White next and Black’s center dragon is in danger.
+
+**Variation 121** (for Black 133)
+
+[v1-121]
+
+If Black uses 133 to cut with 1 and 3, White will play 4 to 8 in sente and then connect at 10.
+
+Black A is paralyzed, and Black’s center group is in trouble.
+
+It’s worth observing how the forcing exchange of White 6 for Black 7 prepares a defense against Black B.
+
+If Black plays B, White can respond with C and meet D with E to I. White is intending to trade here.
+
+Even though Black can capture three stones with J, immediately exchanging K for L exploits shortage of liberties to protect the cutting point at M in sente.
+
+In conclusion, Black saves his marked stones with B to L, but he does so at the expense of his top and top right groups. This renders Black 1 and 3 useless.
+
+## Appearances Can Be Deceiving
+
+**Diagram 27** (Moves 134–139)
+
+[d1-27]
+
+*The truth is not always beautiful, nor are beautiful words always the truth.*
+
+—Lao Zi, *Dao De Jing*
+
+White 138 looked like a sharp tesuji, but simplifying the game with Black 139 was good enough for Black.
+
+Even though White could attack Black’s marked stones next, they were stronger than they looked.
+
+**Variation 122** (for Black 137)
+
+[v1-122]
+
+If Black simply takes care of his top group, with 1, White will fight with 2 to 8 and entangle the marked groups in a capturing race.
+
+This variation is very complicated, which is what White wants.
+
+**Variation 123** (for White 138)
+
+[v1-123]
+
+When Black peeped at Black A, White should have connected at 1. In that case, reinforcing at Black 2 would still be good for Black.
+
+Both Black and White can live at the top up to 15. The result in the top right is fairly similar to the game, but the overall result is an improvement for White.
+
+This would have been the best option for White.
+
+**Variation 124** (for White 138)
+
+[v1-124]
+
+Black might be tempted to try something like 2.
+
+Black 2 destabilizes White’s marked group while also preparing a strong resistance against 3 and 5.
+
+However...
+
+**Variation 125** (for White 138)
+
+[v1-125]
+
+White can still pressure Black with White 3 and sacrifice the cutting stones in sente (after first enlarging them with 13).
+
+Black has to take the time to capture White’s cutting stones with Black 20, to avoid a difficult capturing race.
+
+After White lives with 23, we can see that Black’s failed attack loses points.
+
+**Variation 126** (for Black 139)
+
+[v1-126]
+
+If Black cuts immediately at 1, White will answer with 2 and 4.
+
+The exchanges from Black 1 to White 4 are bad for Black.

@@ -1,0 +1,289 @@
+# March (4): Use Power to Conquer Foreign Territories
+
+**Diagram 16** (Moves 87–98)
+
+[d3-16]
+
+Black couldn’t find a good response to White A, so he came back to the lower right corner with Black 87 and 89. Lee must have felt that it was too hard for Black to fight properly on the left side while the burden of the ko remained in the bottom right corner.
+
+Since Black had to come back to the corner like this, we can conclude that the game wasn’t good for him. As a corollary, we can also infer that Black’s attachment at Black B (37) was a questionable move.
+
+White 90 demonstrated Gu’s delicate sense of play once again. This jump was excellent because it reduced Black’s right side influence while maintaining White’s potential to play at C later.
+
+Black was still struggling to respond to White A, and the knight’s move at Black 91 was questionable. Mount Fuji suddenly erupted with White 92 and 94! This crosscut unleashed a severe counter-attack, and it was hard for Black to fight back because White’s marked positions at the top and bottom were so powerful.
+
+After White 98, we can see the results of White’s invasion at White A. Rather than surrounding territory, as in Variation 67, he used his power to conquer Mount Fuji and transform it into his own territory.
+
+**Variation 68** (for White 90)
+
+[v3-68]
+
+Instead of White 90 above, if White simply extends to 1, Black will play the nose tesuji at 2.
+
+If White hanes at 3 in response, Black will counter-hane at 4, threatening to play atari at A next.
+
+As we’ll see below, all of White’s right side stones are in danger of being swallowed up in sente.
+
+Preventing this is what made White 90 in the game so exquisite.
+
+**Variation 69** (for White 90) – 9 at a
+
+[v3-69]
+
+Even after Black exchanges Black A and B, there’s still some bad aji in the bottom right.
+
+After White 1 and 3, Black 4 is necessary in order to stop White from connecting under, and White can create a seki in the corner with 5 and 7.
+
+If Black tries to capture White’s group with Black 8, White will be able to start a ko by playing at a later on, which will be a heavy burden for Black.
+
+**Variation 70** (for White 90)
+
+[v3-70]
+
+If Black wants to avoid the seki or ko in the corner, he can live with 4. This allows White to connect under with 5 and 7.
+
+If Black tries to capture White with Black 8 and 10, the sequence through to 18 flows naturally.
+
+Next...
+
+**Variation 71** (for White 90)
+
+[v3-71]
+
+Cutting at White 21 is the decisive tesuji, and it’s very hard for Black to continue.
+
+Eventually, White rescues the whole group, after 33 captures Black’s marked cutting stones in a net.
+
+If Black extends with 26 at White 27 instead, White will push at Black 26 and 28, White 29, Black at White 21, and the cut at 31 can be expected to follow. Black is in deep trouble.
+
+**Variation 72** (for White 90)
+
+[v3-72]
+
+Based on the previous variations, we can conclude that if White doesn’t play at A (90 in the actual game), Black will immediately atari at 2 and capture White’s lower right group on a large scale.
+
+If White still tries to mobilize his corner group with 3 and 5, Black can now calmly play at 6.
+
+Up to Black 12, White’s group is dead, because Black’s stone at 2 invalidates White’s decisive tesuji in the previous variation.
+
+This is a clear example of the value of reading.
+
+Practicing life and death problems doesn’t just help you to rescue or capture stones. It allows you to glean information from below the surface, which can form the basis of a coherent whole board strategy.
+
+**Variation 73** (for Black 91)
+
+[v3-73]
+
+If Black attaches at 1, aiming to cut off White’s group, White will play 2 to 8.
+
+White 6 is a relaxed move, which makes miai of A and 8 next.
+
+Black finally captures White’s marked stones, but Black’s territory is all in the top right and bottom right corners, and White has the advantage on the left side.
+
+Having investigated the aji on the right side, let’s return our attention to White B and see how White can use his powerful influence to conquer Mount Fuji.
+
+**Variation 74** (for Black 91)
+
+[v3-74]
+
+After White A, Black would usually try to connect his stones with 1, but in this case it’s difficult to find a good continuation after White wedges at 2.
+
+Sometimes playing Black 3 and 5 is good enough, but in this case White will headbutt at 6 instead of playing atari at Black 7 (if White 6 is at Black 7, Black plays B).
+
+White 6 and 8 are severe, because White’s position at the top is extremely powerful.
+
+White’s tactics from 2 to 12 are very successful.
+
+**Variation 75** (for Black 91) – 9 at a
+
+[v3-75]
+
+The atari at Black 5 can be expected. It’s hard for Black to start a ko with 9 at A, because White has more ko threats around 14 and B.
+
+If Black just connects with 9 at a, White will reduce Black’s left side in sente with White 10 to Black 13.
+
+Next, White can return to the right side with 14 and this variation favors him.
+
+**Variation 76** (for Black 91)
+
+[v3-76]
+
+If Black pushes up with 5, White can still play 6 and 8 because his cutting stones at 2 and 4 can’t be captured in a ladder.
+
+This sequence is similar to Variation 74 and is based on the same strategy—to exploit White’s power at the top to the maximum extent possible, instead of following typical patterns of play.
+
+Up to White 14, it’s very hard for Black to fight, because his groups are too weak and White’s position at the top is too powerful.
+
+**Variation 77** (for Black 91)
+
+[v3-77]
+
+If Black pushes up with 5, White can atari at 6.
+
+Cutting at Black 9 doesn’t lead to a good result because all the ladders favor White.
+
+After White 10, A and B are miai.
+
+**Variation 78** (for Black 91)
+
+[v3-78]
+
+Playing atari at Black 3 isn’t good either.
+
+White can easily settle on the left side up to 8, and the cutting point at A is a serious problem for Black.
+
+Can you feel the way White’s powerful influence makes its presence felt in these variations?
+
+In some positions, exchanging territory for influence with Black 1 to 7 would give Black a reasonable result, but here White’s marked power is so overwhelming that Black’s wall ends up being thin and heavy.
+
+This variation illustrates the principle of *using power to conquer foreign territories* even more clearly than the game does.
+
+Invading and fighting like this is one strategy for converting the power stored in your stones into territory.
+
+**Variation 79** (for Black 91)
+
+[v3-79]
+
+Blocking at Black 5 is also conceivable, but White will be happy to swallow Black A along with the corner territory, with White 6 to 10.
+
+Since we can’t find a good continuation for Black after he attaches at 1, we can understand why Lee didn’t play 1 in the game.
+
+**Variation 80** (for Black 91)
+
+[v3-80]
+
+Creating an iron pillar at Black 1 would have been the best move for Black in this case.
+
+White will kick at 2, and Black can settle the position and consolidate territory with 3 and 5.
+
+Up to Black 13, the game is still slightly better for White, but the gap is closing.
+
+**Variation 81** (for White 92)
+
+[v3-81]
+
+Perhaps Lee expected White to move out with 1.
+
+In that case, Black can reinforce his position with 2 and 4, and this development is satisfactory for Black.
+
+Of course, Gu didn’t follow Black’s plan in the game.
+
+Continuing...
+
+**Variation 82** (for White 92)
+
+[v3-82]
+
+Jumping with Black 6 is calm and solid, and the result through to 8 is acceptable.
+
+Perhaps you feel that Black should try to stretch his stones to accomplish more though? In that case...
+
+**Variation 83** (for White 92)
+
+[v3-83]
+
+The attachment at Black 6 and counter-hane at 8 appeared in Variation 80, and it may seem like Black can still play this way.
+
+If Black could play like this and solidify his territory up to 16 it would be even better than the previous variations. As we’ll see, however, Black 6 is an overplay.
+
+White could connect at A instead of playing 9, but Black would make shape with 12 and be satisfied.
+
+**Variation 84** (for White 92)
+
+[v3-84]
+
+White won’t meekly connect at Black 12. He will push through and fight with White 11.
+
+Cutting at Black 12 is natural, but White can extend his liberties with 13 to 19 in sente, before winning the capturing race in the corner with 21 and 23.
+
+Note that if Black A were at B, as in Variation 80, Black would be able to play 20 at C, and White would have one fewer liberty. In that case, Black would win the capturing race.
+
+**Variation 85** (for White 92) – 28 at 23
+
+[v3-85]
+
+Black can still consider the hane at 20, but his position is too thin to make it work properly.
+
+White 21 is an interesting move, which makes miai of Black 22 and White 29.
+
+Cutting at White 23 and squeezing up to Black 28 is a tight sequence which prepares to net Black’s cutting stones with White 29 and 31.
+
+This result is very good for White.
+
+**Variation 86** (for White 92)
+
+[v3-86]
+
+Black can avoid the net in the previous variation by extending to 22.
+
+The problem is that if White 21 is sente, White can then descend to 23 without connecting at A.
+
+This means Black also has one fewer liberty than in Variation 84, so 20 has gained nothing.
+
+White wins the capturing race with 25.
+
+**Variation 87** (for White 92)
+
+[v3-87]
+
+If Black allows the pressure to slacken, by gripping a stone with 18, White can relax and connect at 19.
+
+A and B are miai for White.
+
+**Variation 88** (for White 92)
+
+[v3-88]
+
+Inserting the atari at Black 18 changes nothing of consequence.
+
+White can extend his liberties in sente with 21 and 23, before saving his stone from atari with 25.
+
+Once again, White wins the capturing race.
+
+**Variation 89** (for Black 95)
+
+[v3-89]
+
+Returning to the game, if Black tries to fight with 1 instead of 95 (at White 8), White plans to counter with 2 and 4.
+
+Even though Black can capture White 2 and 4, White can move out at 12 after exchanging 8 and 10 in sente.
+
+Black A and the marked stones have been forsaken inside White’s sphere of influence.
+
+Note how the exchanges of White B and 6 make it harder for Black to sacrifice Black A effectively. Compare this with Variation 81.
+
+**Variation 90** (for Black 95)
+
+[v3-90]
+
+If Black extends at 1 instead, White will break through with the moves from 2 to 12.
+
+Black A is isolated and the result is good for White.
+
+**Variation 91** (for Black 95) – 29 at 16
+
+[v3-91]
+
+You might wonder whether Black can resist with the extreme tactic of 11 and 13.
+
+Black 13 appears to simultaneously guard against the ladders starting at both A and White 14.
+
+White is, however, unperturbed. He can manage both his groups with White 14 to 20, and connect under with 22, 24 and 26.
+
+After White evades the immediate danger, Black’s giant dumpling finds itself predigested inside White’s stomach. This is thanks to White’s power at the top.
+
+All of Black’s stones after 13 are captured.
+
+**Variation 92** (for Black 97)
+
+[v3-92]
+
+Fighting with Black 1, after exchanging Black A for White B, is an alternative tactic.
+
+White will play 2 in sente and move out with 4.
+
+Black 5 and 7 start a promising counter-attack. The net at Black 7 doesn’t technically work, but that doesn’t usually matter with this shape because Black can damage White’s corner with Black 21 if he escapes.
+
+The humble push at White 22 is nevertheless a strong move.
+
+White’s squared sphere of influence is huge and Black’s triangled stones find themselves adrift and without hope, amidst a sea of white.

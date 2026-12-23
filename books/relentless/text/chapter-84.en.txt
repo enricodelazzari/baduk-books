@@ -1,0 +1,283 @@
+# September (5): The Simplest Things Are Difficult
+
+**Diagram 16** (Moves 118–131)
+
+[d8-16]
+
+Clamping at White 120 was a misstep which allowed Black to play 125 in sente. White had to play once more at 126 to live. Connecting at Black 131 was big, but playing at A would have been slightly better.
+
+As Clausewitz laments in *On War*, “Everything in war is very simple, but the simplest thing is difficult.”
+
+**Variation 92** (for White 120)
+
+[v8-92]
+
+White should have sacrificed a stone with 1 to 3, and then made shape with 5.
+
+Now White is completely alive, because he already has an eye at A and can make another at B or C.
+
+In this variation, if Black cuts at D, White can tenuki. This is better for White than the sequence in the game.
+
+**Variation 93** (for Black 125)
+
+[v8-93]
+
+Instead of cutting at A (Black 125 above), 1 and 3 is a tesuji combination for stealing White’s eye shape.
+
+White would like to protect his eye by answering Black 5 with White 6, but he can’t do so because Black will atari the marked stones with 7.
+
+**Variation 94** (for Black 125) – 13, 19 at a; 16, 22 at 10
+
+[v8-94]
+
+Consequently, White should exchange 6 for Black 7 and create a ko with White 8.
+
+Once the players start down this path, a ko fight is unavoidable, but Black doesn’t have enough ko threats to win.
+
+Even if Black captures White’s marked stones up to Black 23, the result favors White, because Black’s marked stones are worth more.
+
+**Variation 95** (for Black 125) – 13, 19 at a; 16, 22 at 10; 24 at b
+
+[v8-95]
+
+If Black falls back to 23, White recaptures the ko with 24 (at b) and Black runs out of steam.
+
+If Black plays elsewhere, White will capture the corner stones with A; and if Black connects at B, White can live with C.
+
+**Variation 96** (for Black 125) – 13, 19 at a; 16 at 10
+
+[v8-96]
+
+If Black eliminates the ko with 21, White will capture the corner stones with 22.
+
+Even if Black captures the marked White stones with A later, he doesn’t gain enough profit to catch up.
+
+**Variation 97** (for Black 125)
+
+[v8-97]
+
+The hane at Black 3 doesn’t work.
+
+White can live outright with 4 and 6.
+
+**Variation 98** (for White 126)
+
+[v8-98]
+
+Attempting to save White’s cutting stones with 1 is too greedy.
+
+Black can simply extend from 2 to 8 and Black’s existing stone at Black A encloses White perfectly.
+
+White can’t escape and he can’t win the capturing race between the marked groups either.
+
+Black can extend his liberties with moves like B and C if he has to.
+
+**Variation 99** (for Black 131)
+
+[v8-99]
+
+Black 1 would have been slightly better than 131 in the game. Let’s evaluate the position after Black 1 to White 10.
+
+**Black:**
+
+Top: 37, left side: 27, and bottom: 6.
+
+Total: *70 points*.
+
+**White:**
+
+Top left: 22, bottom right: 34, bottom left: 5, top right: 7, and komi: 7.5.
+
+Total: *75.5 points*.
+
+It’s Black’s turn and he has more potential in the center, so the game is closer than it looks, but White still has a very small lead.
+
+## Avoiding Complications Is Costly
+
+**Diagram 17** (Moves 132–156)
+
+[d8-17]
+
+The endgame proceeded from White 132 to 144, and connecting at Black 145 aimed to exploit White’s weakness at Black 149. White’s attachment at 150 was flexible, but Black’s peep at 151 and the continuation to 155 were sharp.
+
+White wanted to connect at A, but doing so was risky. The hane at White 156 was the best way to manage the situation (giving up A), but it only bought a temporary reprieve at a cost of about four points.
+
+Avoiding complications is rarely free. As Niccolò Machiavelli observes in the *The Prince*, “The Romans, therefore, foreseeing evils while they were yet far off, always provided against them . . . since they knew that war is not so to be avoided, but is only postponed to the advantage of the other side.”
+
+**Variation 100** (for Black 133)
+
+[v8-100]
+
+There’s bad aji on the right side.
+
+If Black doesn’t defend (e.g. at 133 in the game), White can start a ko with 4 to 8.
+
+If Black connects at White 4, White will cut at A and the marked stones will be captured.
+
+**Variation 101** (for Black 135)
+
+[v8-101]
+
+Instead of Black 135 (at 5 in this variation), Black should have exchanged 1 to White 4 in sente.
+
+If White hanes at Black 3, instead of White 2, Black can crosscut at White 2 and the resultant fighting will suit Black nicely.
+
+If White plays 2 and 4, as expected, Black can return to the bottom to capture at 5.
+
+**Variation 102** (for Black 141)
+
+[v8-102]
+
+Black could also play 141 at 1.
+
+In that case, White 2 and 4 are sente and White will simplify the game up to 6.
+
+Allowing White to simplify the position is bad for Black, because he’s behind.
+
+**Variation 103** (for Black 145)
+
+[v8-103]
+
+Black 145 connected at White 12 in the game, but Black can also think about enlarging his center territory with 1 to 7.
+
+However, cutting at White 12 nets White adequate compensation, and White’s hane at A will be sente later.
+
+Instead of Black 5, if Black backtracks to connect at White 12, White will capture Black 3 in a ladder with B to D.
+
+If Black 3 is at B instead, White still cuts at 12.
+
+**Variation 104** (for Black 149)
+
+[v8-104]
+
+Cutting at Black 1 is also conceivable, but it’s dangerous.
+
+Even though the ladder starting at White 2 doesn’t completely work for White, he can still manage the situation up to 12.
+
+Black’s marked stones will suddenly find themselves under attack.
+
+**Variation 105** (for White 150)
+
+[v8-105]
+
+If White tries to save all his stones with 1 and 3, Black 4 and 6 unleash a severe attack.
+
+White’s whole group is in danger after Black 10, so this variation is too risky for White to entertain.
+
+**Variation 106** (for Black 155) – 13 at a
+
+[v8-106]
+
+If Black pokes at 1, instead of connecting at 3 (155 in the game), White will connect with 2 and 4.
+
+Black still wants to cut with 9 and 15, but White can sacrifice from 6 to 16.
+
+After White connects at 18, Black’s marked stones are in danger yet again.
+
+## Lead Away a Goat in Passing
+
+**Diagram 18** (Moves 157–174)
+
+[d8-18]
+
+Extending with Black 157 to 163 was unavoidable, and White connected with 164 and 166. Black finally captured the marked stones while separating White with Black 173. This made A and B miai, so White couldn’t connect.
+
+White 174 was an exemplary indirect defense; grabbing some quick profit before returning to defend the center more firmly. It was difficult for Black to resist because of his weakness around C and D.
+
+The *Thirty-six Stratagems* advise us to, “Lead away a goat in passing.” While this may sound strange to contemporary ears, it means that we should always be on the lookout for opportunities to take small profits, in the course of managing our overall strategy. White 174 was an excellent example of this.
+
+**Variation 107** (for White 174)
+
+[v8-107]
+
+If White pushes from behind at 1, Black will attach at 4 to enlarge his center area.
+
+However, before that, he can exchange Black 2 for White 3 in sente and White didn’t want to see that happen.
+
+This is why White interposed a quick jab at A (174) in the game.
+
+## When Riding the Tiger, It’s Difficult to Get Off
+
+**Diagram 19** (Moves 175–190)
+
+[d8-19]
+
+Gu Li was in byo-yomi at this stage, so he had five overtime periods of one minute each. Lee Sedol still had about half an hour left on the clock. Gu exchanged Black 175 to 181 in sente to give himself more time to think. His next move was important, so buying time with sente endgame moves was sensible.
+
+Gu was reading the hane at Black 183 carefully, because if he played elsewhere it would be very difficult for Black to catch up after White reinforced at 184.
+
+Extending to White 188 was a startling yet powerful move. Korean professionals who were watching the game were surprised and worried when Lee played here, because they hadn’t read as deeply as Lee yet.
+
+Since White played at 188 instead of A, Black had to make something happen inside White’s lower right area. His plan began with Black 189.
+
+There’s a Chinese proverb warning us that when we ride on the back of a tiger, it’s difficult to get off. Sometimes, once you commit yourself to an action, you can’t afford to stop halfway. At this point in the game, both players were holding on for dear life, white-knuckled, on the back of the tiger.
+
+**Variation 108** (for White 186) – 12 at a
+
+[v8-108]
+
+Attaching at White 1, instead of pushing at 3 (186), is a crude technique.
+
+Black will cut at 8, and White’s shape is riddled with weaknesses.
+
+If White reinforces with 11 and 13, Black will attach at 18 to capture White’s marked cutting stones.
+
+**Variation 109** (for White 186) – 12 at a
+
+[v8-109]
+
+If White takes care of his center stones with 13, Black will push at 14.
+
+Connecting at White 15 is meaningless, because Black 16 and 18 capture all the marked stones anyway.
+
+If White plays at Black 16, instead of White 15, Black will be satisfied with cutting at White 15 and capturing White’s four stones at the bottom.
+
+**Variation 110** (for White 186)
+
+[v8-110]
+
+Even if White doesn’t exchange A for Black at White B, Black can still cut at 14 and capture White’s marked stones.
+
+**Variation 111** (for White 188)
+
+[v8-111]
+
+Rather than playing Lee’s bold move at White 3 (188 in the game), most professionals would cut at 1 to simplify the game.
+
+The atari at Black 2 is the only move and White can save White A with 3 and 5.
+
+Even though Black captures White’s marked stones, White has a comfortable half point lead up to 11.
+
+Because the games in this match were played using Chinese rules, area scoring was used. Counting when using area scoring is a bit different, and at this stage it seems likely that White will win by 0.5 or 2.5.
+
+The difference depends on who gets to play the last move, because every stone played is worth a point.
+
+Therefore, even if we count White as leading by 1.5 points, he still may only win by half a point, but that’s more comfortable than a mere half point lead.
+
+**Variation 112** (for White 188) – 5 at a
+
+[v8-112]
+
+Playing atari at White 1 is a mistake.
+
+Black can connect to his main group with 2 to 6, and the game will be reversed.
+
+Instead of White 3, it might appear that White can still cut by playing at Black 4, but he’ll be caught in a snapback after Black ataris at 6.
+
+**Variation 113** (for Black 189)
+
+[v8-113]
+
+After White A (188), if Black still plays at 1, White will follow the same sequence as in Variation 111 above.
+
+White saves two points compared to the earlier variation, because he avoids exchanging B for C.
+
+White would surely win the game if this happened.
+
+**Variation 114** (for White 190)
+
+[v8-114]
+
+White doesn’t have time to capture the marked stones with 1 after Black A (189), because Black can trade up to 4.
+
+Black is satisfied with this result and the game is reversed.

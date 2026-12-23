@@ -1,0 +1,279 @@
+# August (1): Lhasa
+
+**August 31, 2014, Lhasa, Tibet:** *Lee Sedol 9d (Black) vs Gu Li 9d*
+
+**Diagram 1** (Moves 1–237) – 113 at 96; 219 at 170
+
+[d7-1]
+
+## Lhasa
+
+The seventh game of the MLily Gu vs Lee Jubango was played in Lhasa, Tibet, on August 31, 2014. Lee Sedol played black.
+
+Lee Sedol was leading 4–2 going into this game, so it was very important for Gu Li to win. If he lost, Lee would extend his lead to 5–2, meaning that a draw would be the best result Gu could hope for.
+
+In game six, Gu had a good chance near the very end, after Lee allowed him to complicate the game. Unfortunately, he failed to take full advantage of it and his prospects declined from a possible 3–3 score, to being two games behind.
+
+Like Shangri-La, Lhasa is more than 3,000 meters above sea level, so the players were once again subjected to extreme conditions. In an interview after the previous game, Lee was asked how he would prepare for the high altitude. Buoyed by his win, Lee lightheartedly quipped that he would smoke less in the lead up to the game.
+
+Some journalists and Go fans were concerned that the players would suffer from altitude sickness again, and questioned the choice of location, but both players learned from game five and traveled to the venue several days earlier to acclimatize.
+
+## The High Enclosure
+
+**Diagram 2** (Moves 1–7)
+
+[d7-2]
+
+Black exchanged 5 for White 6, and formed a high corner enclosure with Black 3 and 7. Compared to the standard enclosure, when Black 7 is at A, the high enclosure is thicker and more center-oriented.
+
+When Black encloses with A instead, it’s possible for White to press the corner down with the shoulder hit at B, but pressing Black 7 at C gives Black more territory (after Black B) and is usually bad for White.
+
+This enclosure focuses more power towards the right side—because the shape is tighter—and less power towards the bottom, because the corner is open and White can approach at D. Black’s potential on the right side is similar, but his potential at the bottom is larger after 7.
+
+**Variation 1** (for Black 5)
+
+[v7-1]
+
+Lee Sedol played the moves up to White 14 in the final of the 26th Asian TV Cup, against Kono Rin 9 dan. The game was about a two weeks before this one, on August 19, 2014.
+
+This is another game, but since Lee played like this as White, Gu probably didn’t want to follow this path. He would expect Lee to have researched this opening after the game and prepared some new moves.
+
+It appears that Lee thought that exchanging A for B before playing the moves in the top right was good for Black. He was probably worried that if he approached at A later, White might pincer at C or D.
+
+In Chapter 6 (July), we criticized the pincer at D when combined with the star point, but this situation is different because White primarily wants to split the bottom and reduce the potential of Black’s corner.
+
+## Loose Pincers Discourage Sacrifice
+
+**Diagram 3** (Moves 8–9)
+
+[d7-3]
+
+White immediately reduced Black’s potential at the bottom with White 8. After making a fist with White A, the loose pincer at 8 actually put more pressure on Black than C would have, because it made it harder to sacrifice Black B and reduced the potential of Black’s marked enclosure. If White 8 were at C, Black would counter-pincer at White 8 and develop the potential of Black’s high enclosure on a larger scale.
+
+**Variation 2** (for White 8)
+
+[v7-2]
+
+The three space high pincer at White 1 also feels nice in this position.
+
+Compared to the low pincer at A (White 8 in the game), 1 is lighter and moves into the center more quickly.
+
+However, it doesn’t attack Black B as severely, and it’s harder for White aim at moves like C or D later.
+
+The sequence up to Black 10 is natural, and E and F are both good continuations for White.
+
+**Variation 3** (for White 8)
+
+[v7-3]
+
+After White 1, sliding to Black 2 is natural and this variation shows the most common continuation.
+
+If White defends the corner submissively at A, Black is planning to complete his base with B. This would be good for Black because it makes White 1 weak and out of place.
+
+White 3 and 5 are tesuji which allow White to connect his stones while pressing Black down. The result up to White 9 is acceptable for both players.
+
+**Variation 4** (for White 8)
+
+[v7-4]
+
+Since the crosscut tesuji (White 5) in the previous variation helps Black to make eye shape, professionals started to experiment with White 5 in 2012.
+
+This move was practically never played before, because in basic shape terms the exchange of White 3 for Black 4 becomes bad for White after Black extends to 6.
+
+However, White 7 to 13 comprise a strong continuation and the result is reasonable for both players.
+
+White can play A (or in rare cases B) in sente later.
+
+**Variation 5** (for White 8)
+
+[v7-5]
+
+Jiang Weijie 9 dan played White 5 against Lee Sedol in the 1st Bailing Cup, in 2012.
+
+At the time, Lee tried to resist by pushing up with Black 6, but White 7 and 9 were strong.
+
+Black 12 was a creative and flexible looking move, but it proved to be too thin after White cut at 13.
+
+When Jiang tried White 5 against Lee once again in June 2014, Lee played as in the previous variation instead.
+
+**Variation 6** (for White 8)
+
+[v7-6]
+
+Instead of the pincer at White 8 in the game, splitting at 1 is also possible. In response, Black will most likely play 2 with an eye towards approaching at A later.
+
+This opening strategy was discussed in detail in Chapter 6 (July), so we won’t repeat it here.
+
+**Variation 7** (for Black 9)
+
+[v7-7]
+
+If Black counter-pincers at 1, White can kick at 2 to make Black heavy, and the moves up to White 6 flow naturally. This leads to another game.
+
+Instead of White 2, the iron pillar at A avoids helping Black to move into the center and is also possible, but it gives Black time to play the shoulder hit at B.
+
+Using White 2 to press at C is a little slack, especially when it isn’t easy to invade the bottom right later.
+
+## Develop Towards the Wider Side
+
+**Diagram 4** (Moves 10–15)
+
+[d7-4]
+
+White attached at 10 to enlarge his territory in the corner, and starting the avalanche joseki with Black 11 and 13 followed the direction of play. This shape is named ‘avalanche’ because the colors were inverted when it was first played, and Black 11 and 13 (when white stones) resemble snow rolling down the mountain.
+
+The top is more valuable than the left side in this opening, because Black has already exchanged Black A for the low enclosure at White B on the left, whereas the top is completely open and untouched. In other words, there is greater potential at the top than on the left side.
+
+The tenuki and enclosure at Black 15 were typical of the modern style of play. Black regarded his moves in the top left as forcing exchanges and treated them lightly (for now), while making miai of D and E.
+
+We discussed the merits of the star point corner enclosure (Black 15 and C) in Chapter 5 (May).
+
+With respect to the right side, Black D (instead of 15) would form an ideal shape with the marked stones. However, as we’ve already discussed, modern Go focuses more on creating balance across the whole board.
+
+We’ll investigate what happens if Black plays 15 at D below.
+
+**Variation 8** (for White 10)
+
+[v7-8]
+
+Pincering at White 1 (or A) appears to work well with White’s bottom left corner, but it’s not particularly interesting for White.
+
+The large knight’s press at Black 2 is elastic, and White 3 to 5 can be expected.
+
+Attaching at Black 6 is a flexible technique which aims to live in the corner and take sente.
+
+Even though the result is even, Black is fleet of foot up to 16 and his position feels more active.
+
+**Variation 9** (for White 10)
+
+[v7-9]
+
+The counter-hane at White 9 is also conceivable, but cutting at 9 in the previous variation is generally thought to be better.
+
+In the final analysis, White has exchanged 9 for Black 12, which is slightly better for Black.
+
+Black retains sente once again and takes the big point at 16, so this opening favors Black.
+
+**Variation 10** (for Black 11)
+
+[v7-10]
+
+The hane at Black 1 isn’t ideal in this opening.
+
+White has already closed off the left side with White H, so the potential on the left side is small.
+
+However, Black 1 to 5 are reasonable locally speaking and the main issues are that Black isn’t developing his potential on the right side or making his unusual enclosure at Black J work efficiently.
+
+White can kick at 6 and extend to 8, which is an excellent move. White settles at the bottom and develops rapidly, while reducing Black’s potential in the corner and on the right.
+
+It’s as if the opening had been played as Black A, White B, Black C, White D, Black E, White F, Black 1, White 2, Black G, White H, Black 3, White 4, Black 5, White I and Black J. All the moves in this sequence are good except for Black J, which becomes bad after White 6 to 8.
+
+**Variation 11** (for Black 15)
+
+[v7-11]
+
+The key point at Black 1 is also playable, and White 2 follows.
+
+Even though Black’s position on the right side is ideal, there’s a vague feeling that he doesn’t have any particularly effective way to bring his force to bear on White 2.
+
+Pincering with Black 3 and dodging into the corner with White 4 are tactics we’re quite familiar with by now. When Black already has a stone at 1, he can develop towards the wider side with 5, but White 8 can be expected.
+
+We first discussed this shape in Chapter 3 (March), and you may recall that White takes the corner in sente, while leaving defects in Black’s moyo around A and B.
+
+Extending to White 20 is important, because it limits Black’s right side moyo. White can wait until later in the game to invade at A or B.
+
+**Variation 12** (for Black 15) – 32 at 26
+
+[v7-12]
+
+Let’s investigate White’s aji on the right side.
+
+White 22 hits the vital point and makes miai of 24 and A. After Black 23, White unleashes a fierce tesuji combination from 24 to 28.
+
+White won’t play these moves at this stage in the game, because they make Black very thick, but this tactic will be available later on.
+
+If Black plays 27 at B, White will crush his resistance with C, Black D, White at Black 27, Black at White 24, and 28.
+
+Instead of Black 29, if Black descends to White 30, White will start a ko with Black 33. In most cases the ko is too heavy for Black to fight, so White can reduce the right side in sente with the moves in this variation.
+
+**Variation 13** (for Black 15)
+
+[v7-13]
+
+If Black prevents White from connecting under, by playing the kosumi at Black 23, White can sacrifice and settle on the right side with 24 to 28.
+
+Extending at White 26 in this variation makes miai of Black 27 and White 28, so White’s stones are flexible.
+
+**Variation 14** (for Black 15)
+
+[v7-14]
+
+If Black’s position in the bottom right is too thick, White can also crosscut at 26 and propel himself into the center by sacrificing 24.
+
+Black’s moyo on the right side has been dramatically reduced up to White 32, and there’s still a little aji in 24.
+
+White’s tesuji at 22 is quite effective and, as you can see, these tactics are flexible and annoying for Black.
+
+This is why many professionals, including Lee Sedol, think twice about setting up this kind of formation with Black A and B (at the time of writing).
+
+**Variation 15** (for Black 15)
+
+[v7-15]
+
+Answering White 2 at Black 3 is also possible, but White will be happy to take the key point at 4.
+
+Black cobbles together a makeshift position in the top left with 5 to 7, but White 8 is a calm move which closes the door to White’s eyespace and aims to attach at A next.
+
+Reinforcing at Black 9 prepares to resist White A with B to D. After Black 9, White can peep at E, but Black will make shape with Black B, White F and Black A. Instead of Black 9, C leaves a vital point at E exposed.
+
+White takes sente and occupies the big point at 10. If you look at the whole board, White has potential in several places, while Black is concentrated on the right side and White can still invade at G or H later.
+
+**Variation 16** (for Black 15)
+
+[v7-16]
+
+If Black tries to make shape with 5 to 7, White 8 hits the vital point and Black’s group is a little heavy.
+
+If you review the example variations from the large avalanche joseki (given below), you’ll be able to see that White 4 will end up being a useful pincer if Black tries to continue with those patterns.
+
+Therefore, continuing with Black 5 at A, after White plays around 4, isn’t a good idea either.
+
+**Variation 17** (for Black 15)
+
+[v7-17]
+
+Instead of A, continuing the large avalanche joseki with Black 1 isn’t interesting in this opening.
+
+The result up to White 26 is slightly better for White, because he can easily remove Black’s eye shape on the left with B to D.
+
+Because of that, Black doesn’t like to play the avalanche when White has a stone around E.
+
+This is another example of why you should consider all your stones and strive to make them work together efficiently, instead of just sleepwalking through a joseki.
+
+In this sequence, Black started out developing towards the wider side, but became preoccupied with tactics and ended up playing on the narrow side with 17, 19 and 23.
+
+**Variation 18** (for Black 15)
+
+[v7-18]
+
+The variation up to White 24 is also slightly better for White.
+
+Since White A is already on the board, White can induce 24 by exchanging 22 for Black 23, and Black ends up with two weak groups.
+
+The large avalanche joseki was very popular in the late 1990s and early 2000s, but its popularity has declined since then.
+
+These sorts of large scale josekis cover too much of the board. It’s as if two elephants came and trampled all over the left side; crushing the buds of the opening before they had a chance to flower.
+
+Contemporary players prefer wider and more flexible openings, and dislike this kind of large, settled shape.
+
+**Variation 19** (for Black 15)
+
+[v7-19]
+
+Making shape with Black 1 and 3 is also possible, and is a good way to simplify the position in the top left.
+
+If White approaches at 4, the pincer at Black 5 is a well balanced move and trading with White 6 is natural. It’s another game up to White 14.
+
+If White plays 4 at Black 5; Black A, White 4, Black 13, White B and Black C is another path. If White 4 pincers around A instead, Black counter-pincers around 5 and fights.
+
+Black 15 in the game aimed to play 1 and 3 next.

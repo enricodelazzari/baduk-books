@@ -1,0 +1,317 @@
+# February (2): Pincer When It Strengthens Existing Stones
+
+**Diagram 7** (Moves 12–13)
+
+[d2-7]
+
+Lee took sente and approached at White 12.
+
+Black 13 assisted Black’s three stones in the bottom right corner, while simultaneously pincering White 12.
+
+Since the right side wasn’t particularly interesting anymore, Black’s plan was to take sente from the negotiations in the top right and play a big move in one of the more open areas on the board.
+
+The fewer stones there are in a particular section of the board the more untapped potential it has.
+
+**Variation 18** (for White 12)
+
+[v2-18]
+
+Rushing to the bottom with White 1 is gote now, so White should consider other ideas after Black plays at Black A.
+
+Black’s lower left corner is already solid, with its doors closed on both sides. That means that, even though White 1 is a big point, this variation lacks punch.
+
+Black can develop a framework at the top with 2, 4 and B, and the opening still looks slightly better for Black.
+
+**Variation 19** (for White 12)
+
+[v2-19]
+
+Continuing to exchange moves in the bottom right is unnecessary right now. If White continues with 1, Black will develop rapidly with 2.
+
+Because Black 2 is fast, and also develops a framework with Black’s top right star point at Black A, the exchange of White 1 for Black 2 is generally regarded as better for Black.
+
+This is a typical example of one difference between modern and classical opening theory. It used to be common for Black to make shape with Black B at C. That move is stronger with regards to the corner territory, but slower with regards to the overall game. Black B and 2 represent a larger scale view of the opening.
+
+After White 1 and Black 2, White has a nice tesuji at C, but it’s too slow to play there now, because White’s lower right group is already strong. If White plays at C next, Black will tenuki and take another big point.
+
+**Variation 20** (for Black 13)
+
+[v2-20]
+
+Defending the corner with the knight’s move at Black 1 is the most basic response to White’s approach at White A.
+
+Black 1 is usually a very sound move, because it ensures a base for Black while dissuading White from invading the corner at Black 3. It also quietly stores power, preparing to attack White A if White tenukis. This is why White often settles his group with 2 to 4.
+
+However, the result up to White 6 would be quite satisfactory for White, because 4 invalidates the previous variation and Black is compelled to reinforce with 5.
+
+If Black omits 5, White plays at B and aims to attack with either C or White at Black 5 next.
+
+As we’ve discussed, Black would prefer not to exchange 5 for White 6 yet, because he might want to play in the vicinity of 6 himself.
+
+**Variation 21** (for Black 13)
+
+[v2-21]
+
+Usually, White shouldn’t invade at 2, because the knight’s move at Black 1 helps Black to tightly enclose him, while developing power on both sides up to 13.
+
+Using White 12 to cut at A takes out a loan against the corner, which isn’t yet alive. Black B to D may follow, but White will eventually have to repay his debt with 12, to stop Black from foreclosing on his corner at E.
+
+Black will take territory on both sides, while White manages his cutting stones (and tenukis to play 12). If White’s cut is a problem, Black can play 9 at White 10.
+
+## When in Danger, Sacrifice
+
+**Diagram 8** (Moves 14–22)
+
+[d2-8]
+
+Lee chose the simplest and most common continuation with White 14. When White plays at 3-3 in response to a pincer (Black B), he’s offering to trade White A for the corner territory.
+
+This tactic works because the presence of White A curtails Black’s ability to play aggressively against White 14, as you can see in the variation below. This gives White adequate compensation in the corner.
+
+Instead of sacrificing White A, doggedly running away with C would only provoke Black’s jump to D. Because Black’s marked group supports Black B, it’s likely that Black would take territory on both sides.
+
+The moves up to White 22 completed a fundamental star point joseki, and Black took sente as planned.
+
+**Variation 22** (for Black 17)
+
+[v2-22]
+
+When White has a stone at White A, Black 1 is usually an overplay. White’s simplest response is to descend to 2, which makes miai of Black 3 and White 4.
+
+White 4 likewise makes miai of Black 5 and White 6. After White 6, Black B will be met by C, and Black can’t save his marked cutting stones.
+
+Instead of Black 5, if Black rescues his marked stones somehow, White 6 at Black 5, Black D, White E captures Black’s cutting stones at the top.
+
+Rather than courting disaster with Black 3, Black should connect at White 4 and exchange White at Black 3 for Black F. Instead of White 2, White at Black 3 (followed by Black C, White 2, Black G and White at Black 5) would be more refined, but White 2 is simpler and is still good for White.
+
+## Settle the Shape Once the Path Is Clear
+
+**Diagram 9** (Moves 23–25)
+
+[d2-9]
+
+Once the negotiations in the top right drew to a close, the direction of play in the bottom right became quite clear: playing at the bottom was more valuable than tightening Black’s grip on the corner at A.
+
+Black’s pincer at 23 was an unusual, but excellent, move for developing the bottom. After applying pressure to White’s bottom right group and settling the shape, Black aimed to expand further with B.
+
+Even though we said Black could ignore White 24 in Variation 19, Black 25 became an important move after Black pincered at 23. By keeping White’s group unstable, Black 25 worked in concert with 23 and made it stronger.
+
+There is often a relationship like this between the eyespace in the corner and a seemingly distant pincer, which makes moves like Black 25 larger and more strategically relevant than appearances would indicate.
+
+**Variation 23** (for Black 23)
+
+[v2-23]
+
+Pincering on the fourth line with Black 1 is more common in this kind of position.
+
+However, White will respond with 2 through to 6 and Black will feel compelled to extend at 7. That’s because allowing White to “Hane at the head of two stones,” (White at Black 7) is very painful for Black.
+
+As a result, White will have time to extend to 8, which prevents Black from enlarging the bottom left with A. White will be happy with this result.
+
+**Variation 24** (for Black 23)
+
+[v2-24]
+
+If Black pincers more tightly at 1, it will become easier for White to counter-attack and manage his group flexibly.
+
+Attaching with White 2 seems like a good way for White to continue in this opening (although, there are so many possible continuations that a whole book could be written about it).
+
+Let’s just look at one possible continuation, so you can get a feeling for the nature of the position...
+
+**Variation 25** (for Black 23) – 26, 29 at 6; 27 at 4
+
+[v2-25]
+
+This particular variation is one that Lee has played in several other games, and it works well with the rest of the board in this opening.
+
+White develops influence and takes sente, while Black takes territory in exchange. A and B are miai, so White can take a big point with 34.
+
+Black would feel that his advantage had been lost.
+
+**Variation 26** (for White 24)
+
+[v2-26]
+
+White could also think about the knight’s move at 1, which makes miai of A and B. This technique requires the potential ladder to favor White.
+
+If Black defends his corner with A, White will press at B and Black C is likely. It’s another game, but White’s group is still floating in the center and it seems like Lee didn’t like that prospect.
+
+**Variation 27** (for White 24)
+
+[v2-27]
+
+If Black defends the bottom with 2, White will harass Black in the corner.
+
+Because the ladder favors White, he can capture Black 6 while Black connects along the edge. White’s group becomes strong and solid and Black’s corner territory is greatly reduced.
+
+Instead of Black 8, Black A would allow White to descend to Black 8. The descent makes miai of White 9 and B, so Black collapses.
+
+## Chase Two Rabbits, but Catch One
+
+**Diagram 10** (Moves 26–27)
+
+[d2-10]
+
+When White sought to settle his group with the solid haengma of 26, the knight’s move at Black 27 surprised onlookers. It was a highly flexible technique which made miai of A and B, and demonstrated Gu Li’s extraordinary intuition for the opening. There’s a proverb which claims “If you chase two rabbits, you catch none,” but in Go we regularly chase two rabbits. Just be sure to catch one.
+
+**Variation 28** (for Black 27)
+
+[v2-28]
+
+Pushing up with Black 1 is the most common response to a shoulder hit against a stone on the third line.
+
+However, this is a transposition of Variation 23 (where Black pincered at 1). We already know that this is good for White.
+
+Instead of Black 1, Black at White 2, White A, Black 1, White B and Black C is possible, but White will still take sente and extend to 4.
+
+**Variation 29** (for Black 27)
+
+[v2-29]
+
+Taking away White’s base with Black 1 is also conceivable, but White can fight back with 2 and 4, and Black’s three stones feel a little heavy and low.
+
+If Gu had felt that this fight would be good for Black, he might have played like this, because it fits well with his style. However, the move Black played in the actual game was superior.
+
+## Play at the Intersection of Two Spheres of Influence
+
+**Diagram 11** (Moves 28–30)
+
+[d2-11]
+
+Defending at White 28 was necessary and the opening up to Black 29 was better for Black. It can only be said that Gu Li’s sense of play in the opening is superior to Lee Sedol’s.
+
+Jumping to White 30 reinforced White’s moyo in the top left, while restricting Black’s potential in the bottom left and creating several possible followups there for White (e.g. A, B or C later). It’s often efficient to play at the intersection of two spheres of influence like this (both spheres of influence are marked).
+
+Instead of White 30, enclosing the corner with D appears to make an ideal formation in the top left quadrant, but in this case it would allow Black to attach at E, at the intersection of the two spheres of influence.
+
+**Variation 30** (for White 28)
+
+[v2-30]
+
+If White ignores Black A and takes the big point at White 1, sliding to Black 2 will set White’s lower right group adrift.
+
+Black will be happy to take territory on the right side and at the bottom, while attacking White.
+
+This is an example of the way in which a weak group allows your opponent to profit.
+
+Black can look forward to more profit in the future, because White’s lower right group still isn’t completely settled.
+
+## The Ideal Moment to Probe
+
+**Diagram 12** (Moves 31–33)
+
+[d2-12]
+
+White’s attachment at 32 was a probe. After Black reinforced his moyo with 31, other possible moves, like the invasion at A, became less interesting. Therefore, it was a good time to probe with White 32.
+
+White wasn’t worried about making Black’s position stronger and erasing possibilities like A, because Black had already reinforced at 31, making A a dull aim. Moreover, if White probes here later on, Black might resist powerfully with B and capture any group White tries to establish in this area.
+
+Black’s response at 33 was par for the course, and confirmed that White’s probe at 32 was well timed.
+
+In summary, this is an opportune moment to probe, because Black’s moyo has already been reinforced, but isn’t yet strong enough for Black to resist aggressively.
+
+The best way to develop your sense of timing for probes is to replay professional games and experiment with probes in your own games.
+
+**Variation 31** (for Black 33)
+
+[v2-31]
+
+If Black wants to resist, he can hane with 1.
+
+White’s crosscut at 2 is a useful sabaki tesuji which has frequent applications in real games (especially on the second line).
+
+Black can seal White into the corner through to 8, but White can live (in ko), because A and B are miai.
+
+Instead of Black 3, if Black ataris White C at Black 7 or White 8, White can tenuki and come back to atari at Black 5 later. The result would end up being very similar to what happened later in the game, so it would be as if Black 1 were at 7.
+
+**Variation 32** (for Black 33)
+
+[v2-32]
+
+Descending at Black 9 is often a powerful technique where life and death is concerned, and White 10 to Black 17 leads to ko.
+
+Winning this ko by capturing at Black A leaves Black with a strong shape, and no bad aji in the corner.
+
+Black can also create a ko with 11 at White 14, White at Black 11 and Black at White 16, but this leaves more aji in White B.
+
+Before Black 11, exchanging C for D is sometimes good for the endgame, but in this case Black doesn’t want to reduce his own liberties because it would make it easier to move White B out with E (if White wins the ko).
+
+**Variation 33** (for Black 33)
+
+[v2-33]
+
+If Black captures at 9, White can make life with 12 to 14.
+
+Black has already invested many stones in the bottom left and now his outside position feels somewhat over-concentrated, so White can be satisfied with living small in the corner.
+
+**Variation 34** (for Black 33)
+
+[v2-34]
+
+Black’s position isn’t thick enough to capture White with Black 13 and 15.
+
+White can break out with 16 to 24 and even though a potential ko remains at A, this result is good for White.
+
+**Variation 35** (for Black 33)
+
+[v2-35]
+
+If Black wants to capture, he can take at 7 and extend stoutly to 9. This is an aggressive strategy.
+
+For now, White can move out with 10 through to 14, and Black is too thin to contain him. If Black plays 11 at B, White will push at C and can still escape.
+
+However, if Black has stones around the triangled points later, capturing White’s group will be plausible. This shows why the timing of White’s probe at White A was very important in the actual game.
+
+## Context Is Everything to the Star Point
+
+**Diagram 13** (Moves 34–35)
+
+[d2-13]
+
+It’s always difficult to choose the best way to reinforce a star point corner, because the choice depends largely on the broader circumstances of the overall game.
+
+The knight’s enclosure at White 34 was questionable, because the left side was weak and it was hard for White to develop the top. Since White 34 and A were both low, White’s potential at the top of the board was limited.
+
+Approaching with a move like Black 35 is generally a poor tactic when there are already opposing stones like White B and C in the area, because it’s like playing into a pincer. However, it was conceivable in this situation, partly because Black’s marked stones in the bottom left were already quite thick.
+
+Even though Black 35 is outnumbered locally, Black can aim to use his power in the lower left to gradually turn the tables on White’s stones at White B and C. Black just needs to be able to withstand White’s initial attack for long enough to bring his power to bear.
+
+**Variation 36** (for White 34)
+
+[v2-36]
+
+The one space enclosure at White 1 is also possible.
+
+With this move, White establishes an efficient formation with the marked stones and the left side is more secure than when he plays at A or B.
+
+On the other hand, the corner and the top are now more open to Black, so there are pros and cons.
+
+**Variation 37** (for White 34)
+
+[v2-37]
+
+White could also consider playing 1, to secure the left side more firmly.
+
+If Black invades at 2, White can cap with 3 and attack Black.
+
+Even though Black can live on the left side in sente up to 16, White’s outside becomes very solid and powerful, and the potential of Black’s lower left corner is considerably reduced by White 11 and 15.
+
+**Variation 38** (for Black 35)
+
+[v2-38]
+
+After the knight’s enclosure at White A, the submarine approach at Black 1 is a common tactic, but White 6 and 8 are forceful moves which seal Black in.
+
+Black won’t have any problems living on the inside, but the result up to White 12 is satisfactory for White.
+
+White aims to push up at B soon, to develop the top.
+
+**Variation 39** (for Black 35)
+
+[v2-39]
+
+Attaching at Black 1 is also conceivable, but it’s poorly suited to the overall position.
+
+That’s because White will develop power on the outside with 2 to 8, and then push up at 10.
+
+White’s potential at the top is very large and his marked stones are well balanced with the top left.

@@ -1,0 +1,365 @@
+# July (4): Adapt to Changing Circumstances
+
+**Diagram 12** (Moves 46–61)
+
+[d6-12]
+
+*Moreover, I believe that he will prosper most whose mode of acting best adapts itself to the character of the times.*
+
+—Niccolò Machiavelli, *The Prince*
+
+White’s counter-attack from 46 and 52 was to be expected. Black maintained the pressure with 49 and 51, but these moves felt strained. If Black 51 were at 53, White at Black 59 would ladder Black’s cutting stones.
+
+Cutting at Black 53 is usually bad style because Black’s corner will be damaged after White 54, Black 55 and White B, but Black had to connect his weak groups. After Black C (45) to 55, White had to reassess his strategy.
+
+It was a choice between isolating Black’s corner with B, and continuing his indirect attack on Black’s marked group with White 56 to 60. He chose the latter, bolstering his own marked stones at the same time.
+
+**Variation 73** (for Black 49)
+
+[v6-73]
+
+Extending to Black 1 is the normal technique for this shape, and the shoulder hit at White 2 is a standard haengma for moving a weak group into the center.
+
+It appears to be a busy fight, with weak groups for both players, but the natural flow through to White 8 leads to an easy game for White.
+
+It’s difficult for Black to save the marked cutting stones, because he already has a weak group on the left side and another at the bottom. If he pulls the marked stones out he will have three weak groups.
+
+**Variation 74** (for Black 53)
+
+[v6-74]
+
+If Black plays the hanging connection at 1 instead of cutting at A, White 2 is a powerful empty triangle which protects the cutting point while putting pressure on Black.
+
+Black needs to seal White in with Black 3, so that White doesn’t run out and isolate his marked stones, but 4 is a sharp continuation which shows the effectiveness of 2 in this position.
+
+After White 4, B and C are miai. If Black plays 3 at B instead, White will casually walk out with D.
+
+**Variation 75** (for White 56)
+
+[v6-75]
+
+Blocking at White 1 is usually an excellent move, because it drills straight through Black’s shape at the bottom and leaves the marked stones vulnerable.
+
+However, Black will take sente to reinforce his left side group with 4 and White can’t capture the marked stones.
+
+A and B are miai for Black in the bottom right, so White doesn’t have a severe attack in the corner.
+
+**Variation 76** (for Black 57)
+
+[v6-76]
+
+If Black immediately takes a liberty at 1, White will tenuki and play 2 while aiming to atari at A later.
+
+This variation is similar to the actual game, but not as good for Black because White had cutting points around B and C in the game diagram above (and the variation below).
+
+All other things being equal, if there are cutting points for Black to aim at, that is better than if there are no weaknesses in White’s position.
+
+**Variation 77** (for Black 61)
+
+[v6-77]
+
+If Black extends at 1, all of White’s marked stones become beneficial forcing moves and Black’s shape has been crumpled.
+
+White will tenuki and attack Black with White 2 for now, and can still choose between sente exchanges at A or B later.
+
+If White has an opportunity to capture Black on the left side, he may even attach at C instead of A or B (but that is an extreme tactic, to be used only in moments of great need, or when the path is certain).
+
+## Catch Rain Where Rain Falls
+
+**Diagram 13** (Moves 62–72)
+
+[d6-13]
+
+Attaching to weak stones, as White did with 62, is generally discouraged because it makes the opponent’s stones stronger. However, Lee’s moves were practical and efficient in this game.
+
+White’s marked center influence wasn’t strong enough to attack the entire Black group severely, so Lee used it to take profit with the tesuji combination of White 62 and 64 instead. Black’s center stones were still unsettled up to White 72. This is another example of attacking loose stones tightly.
+
+Principles of play are incredibly useful, but they can only take you so far and *they are not laws*. Eventually two principles overlap or contradict one another, and you need to rely on your experience and reading ability to determine what is really happening. Catch rain where rain falls, rather than clinging to idealized theories.
+
+Black’s forcing exchange at 65 was cute, because it protected the cutting point at A indirectly. This move avoided exchanging B for C, so it also efficiently preserved the aji of the marked stones.
+
+The game became slightly better for White here. This was because of Black’s overplays at Black D and E (43 and 45 in the game).
+
+**Variation 78** (for White 62)
+
+[v6-78]
+
+Reinforcing White’s weaknesses with 1 and 3 is a good continuation locally, but it’s slack in this situation.
+
+Black is pleased to take care of his weak group with 4 and White has missed his opportunity to attack.
+
+The possibility of playing White 1 in sente is quite useful in terms of attacking Black’s group on the left side, but it’s too early to make this exchange now.
+
+**Variation 79** (for White 62)
+
+[v6-79]
+
+The conventional wisdom is that White should attack with a non-contact move, and the knight’s move at 1 seems to fit the bill.
+
+The only problem is that it doesn’t work properly in this game.
+
+Black can settle his group easily with the expedient of 2 and 4, and take sente to cap at 6.
+
+It’s hard to attack Black’s left side group further, and the game is comfortable for Black.
+
+**Variation 80** (for White 64)
+
+[v6-80]
+
+After White A and Black B, extending at White 1 is the usual technique, but it’s not good enough in this situation.
+
+It’s once again easy for Black to settle his group up to 6, and White doesn’t profit from the attack.
+
+The principle which warns against using contact moves to attack refers to precisely this kind of situation. If you attach and then play a normal continuation, you will make your opponent stronger.
+
+Only break principles when you have a clear plan.
+
+**Variation 81** (for Black 65)
+
+[v6-81]
+
+After White attaches at White A, probing with the cut at Black 1 is a great tactical resource for Black, but White can simplify the game with the continuation to Black 9.
+
+Pressing at White 10 becomes an excellent move and the game is better for White.
+
+It has become difficult for Black to invade White’s top left area so Black can’t use 1, however tempting it may seem.
+
+Instead of Black 1, if Black tries to cut immediately with 5, his marked stones will be captured after White 6, Black 7 and White at Black 9.
+
+After Black exchanges 1 for White 2; Black 7 makes miai of the atari at 9, and capturing White B with Black at White 8, White C and Black D. That’s why Black probes at 1 first in this variation.
+
+**Variation 82** (for Black 65)
+
+[v6-82]
+
+The atari and connection, at Black 1 and 3, is also possible.
+
+If Gu had thought the game still favored Black, he probably would have played like this. He didn’t choose this variation, because the position wasn’t good for him anymore.
+
+**Variation 83** (for Black 65)
+
+[v6-83]
+
+If Black doesn’t exchange A for B, he needs to exchange 5 for White 6 instead (to protect the cutting point at C).
+
+However, Gu didn’t want to make that exchange, because it smothers Black’s marked stones. He chose to play A in the actual game to avoid this.
+
+**Variation 84** (for White 72) – 9 at a
+
+[v6-84]
+
+Cutting at White 1 doesn’t work after Black’s attachment at Black A.
+
+Black 4 and 6 are the key moves in this splendid continuation, and White’s cutting stones are captured in a ladder up to Black 10.
+
+Note the role that Black B plays in ensuring this ladder works for Black. Interestingly, even if Black B were removed from the board, the ladder would still work as long as Black had remembered to make the forcing exchange at Black C.
+
+Reading out the ladder is left as an exercise for the reader.
+
+## Timing is Everything
+
+**Diagram 14** (Moves 73–84)
+
+[d6-14]
+
+Black took sente up to White 74, and attacked White on the right side with the cut at Black 75.
+
+However, reducing White’s top left area with A was urgent at this point, so Black 75 arrived a little too early.
+
+Nevertheless, the atari and extension of Black 79 and 81 were nice haengma and reinforcing White’s right side group with 84 was necessary. Black’s marked corner stones were further weakened by this sequence.
+
+**Variation 85** (for Black 75)
+
+[v6-85]
+
+If Black focuses on attacking White’s marked stones with Black 1 and 3, White will discard them and resume his attack on Black’s left side group with White 4.
+
+When you want to attack, you should first check whether you have any weaknesses of your own, and then make sure that what you attack is large enough to retain the initiative. Otherwise, your opponent may counter-attack or sacrifice (or do both).
+
+The atari at A is always sente for White, and there’s bad aji at B later.
+
+This variation is good for White.
+
+**Variation 86** (for Black 75)
+
+[v6-86]
+
+Capping at Black 1 was urgent.
+
+It’s not easy for White to attack Black’s left side group severely after 1, because the presence of 1 and White’s thinness around A leaves Black with several escape routes.
+
+If White defends around B, Black can go back and cut at A later.
+
+This would be better for Black than the actual game.
+
+**Variation 87** (for Black 81)
+
+[v6-87]
+
+Extending at A in the game was good style. Black’s atari at Black B was played to induce Black A and make the marked stones heavy.
+
+However, Black shouldn’t continue to atari with 1 and 3, because the ladder doesn’t work and it leaves behind too many cutting points.
+
+**Variation 88** (for White 84)
+
+[v6-88]
+
+White would like to atari at 1 and aim to attack Black’s marked stones further if possible.
+
+However, Black will cut White’s marked groups in two with a razor sharp combination from Black 2 to 6, and White will be in serious trouble.
+
+## The Better Part of Valor Is Discretion
+
+**Diagram 15** (Moves 85–97)
+
+[d6-15]
+
+Connecting at White 86 was necessary, to prevent Black from cutting as in the previous variation, and White A (84) was well placed to maintain White’s connection. This was White’s plan when he played White A. Lee defended patiently from White 88 to 96, because there wasn’t a good way to resist and Black was making himself too busy anyway. He knew that there would be an opportunity to attack in the near future.
+
+**Variation 89** (for White 88)
+
+[v6-89]
+
+Cutting at White 1 would be an overplay.
+
+Black 6 and 8 form a delicate combination, and A and B are miai to rescue Black’s cutting stones.
+
+If Black doesn’t exchange 6 for White 7 before playing at Black 8, White will be able to atari at C and trap Black’s stones against the edge of the board.
+
+**Variation 90** (for White 88)
+
+[v6-90]
+
+The atari at White 9 doesn’t work after Black A.
+
+White is in deep trouble up to Black 12.
+
+**Variation 91** (for White 88)
+
+[v6-91]
+
+Playing atari at White 7 is the proper move after Black 6, but Black will be very happy to capture White’s marked stones with Black 8.
+
+These stones are very important, because they separate several of Black’s groups, so White can’t afford to lose them.
+
+**Variation 92** (for White 88)
+
+[v6-92]
+
+If White ataris at 3, Black can once again capture White’s marked stones up to Black 6.
+
+As we’ve just discussed, White shouldn’t sacrifice these stones.
+
+**Variation 93** (for Black 91)
+
+[v6-93]
+
+If Black doesn’t exchange A for B, White can attach at 2 and capture Black’s marked stones up to White 6.
+
+It’s too late to peep at A now, because White will connect at C instead of B.
+
+**Variation 94** (for Black 97)
+
+[v6-94]
+
+Looking after the corner stones with Black 1 is slack.
+
+White will be happy to take the initiative in the center with 2, and now Black has two weak groups.
+
+White’s shape looks a little unusual after 2, but White can play the double atari at A at any time, so 2 is stronger than it looks.
+
+## Divide Your Opponent’s Forces
+
+**Diagram 16** (Moves 98–102)
+
+[d6-16]
+
+Black’s lower right corner wasn’t easy to capture, so White didn’t touch it for the time being. The shape in the corner would be resolved in the endgame.
+
+Jumping to White 98 was an exquisite haengma, which aimed to separate Black’s marked groups.
+
+White had managed his weak group on the right side very smoothly, and Black didn’t gain any profit from cutting at A.
+
+Pushing at Black 99 was inflexible. Black should have played at B instead.
+
+Black couldn’t find a better move after White 100, so he pushed at Black 101, but switching to White 102 was superb.
+
+If Black continues with C, White can block at D and Black’s lower left group will be trapped.
+
+**Variation 95** (for White 98)
+
+[v6-95]
+
+If White attacks the corner with 1, Black 2 and 4 are flexible responses, and Black can still live in the corner up to 8.
+
+This could be a good sente endgame sequence for White later, but it’s too early to settle the position now because there are other possibilities too.
+
+White’s moves in this variation might also make good ko threats if needed.
+
+**Variation 96** (for White 98)
+
+[v6-96]
+
+Attaching at White 1 doesn’t work either. Black can live in the corner up to 4.
+
+Locally speaking, Black’s corner shape is unsettled, but it’s alive here because Black can clamp at A.
+
+If White already has a stone at A, he can capture the corner with B to D. However, playing at A isn’t a good endgame move for White, because Black will be able to harass him at E before living with D.
+
+**Variation 97** (for Black 99)
+
+[v6-97]
+
+Stepping out with at Black 1 is gentle and flexible.
+
+If White pushes through and cuts with 2 and 4, Black can simply extend at 5.
+
+If White pushes at A next Black can hane at B, so it won’t be difficult for Black to manage the center.
+
+Instead of Black 1, pushing at C is careless. Black needs to remember that the double atari at D is always sente for White.
+
+**Variation 98** (for Black 101)
+
+[v6-98]
+
+After White A (100 in the game), the hane at Black 1 doesn’t work. White can break into the center after exchanging 6 to 10.
+
+Black can’t stop White from breaking through with 12 to 16, and Black’s marked stones are captured after White 18.
+
+**Variation 99** (for White 102)
+
+[v6-99]
+
+If White connects at 1, Black will capture White’s three stones in the center with Black 2.
+
+Even if White tries to attack Black’s left side group severely, with White 3, Black can still move out up to 6 and it’s not easy for White to capture the whole group.
+
+Continuing...
+
+**Variation 100** (for White 102)
+
+[v6-100]
+
+White can cut with 7 and 9, but Black’s stones are difficult to capture after 10 and 12.
+
+If White continues with 13, Black can connect with the sequence to 18.
+
+Instead of White 11, if White pushes at A Black can extend to B and even if there’s a ko, it’s small (meaning Black doesn’t risk much).
+
+**Variation 101** (for White 102)
+
+[v6-101]
+
+White 13 and 15 look like sharp moves, but Black can manage the situation with the cut at 16 and the calm connection at 18.
+
+After Black 18, A and B are miai.
+
+**Variation 102** (for White 102) – 13 at 4
+
+[v6-102]
+
+Black wants White to attempt to save the marked stones with 1 and 3.
+
+In response, Black can squeeze White’s center stones in sente from Black 4 to 12.
+
+Black will be very happy with the result after 14.

@@ -1,0 +1,233 @@
+# March (6): Always Try One Last Time
+
+**Diagram 23** (Moves 154–162)
+
+[d3-23]
+
+White 154 and 156 were well timed moves, and Black played 157 to capture White’s lower right stones without a ko fight or seki.
+
+Black 159 and 161 were strong, insistent moves, which showed that Black was going all out.
+
+If Black couldn’t capture White’s group, the game would be hopeless for him, so he had to play severely. Even when a game seems lost, you should always try one last time before giving in.
+
+Gu didn’t keep playing on the right side. He came back to White 162 to attack Black’s marked stones in sente and planned to return to the right side later. This was a great idea and Lee was in trouble.
+
+**Variation 114** (for White 162)
+
+[v3-114]
+
+White would like to deform Black’s shape in sente, before clamping at A, but this is too optimistic.
+
+Black will resist with 2. After this, White B is captured and Black’s group is strong.
+
+Black C isn’t very important anymore, because White has captured the marked stones.
+
+White cannot trade White B for Black C like this, and should clamp at A without delay.
+
+## Use Miai to Maintain Your Lead
+
+**Diagram 24** (Moves 163–174)
+
+[d3-24]
+
+White 166 was a gentle yet effective move, which made miai of A and B. White didn’t need to save or capture anything, he just needed to maintain his lead.
+
+Black 167 was played not only to save Black’s left side group, but to keep the possibility of D alive. White 168 and 172 were the correct responses, and now B and C were miai.
+
+Black 173 was a diabolical move, typical of Lee Sedol. Attaching at White 174 was the proper response, and B and C were still miai for White.
+
+**Variation 115** (for White 166)
+
+[v3-115]
+
+If White tries to save his right side stones with 1, Black can play to capture them with 2 and 4.
+
+Continuing...
+
+**Variation 116** (for White 166)
+
+[v3-116]
+
+It’s a long sequence, but Black manages to hold everything together through to 26.
+
+All of White’s marked stones are captured.
+
+**Variation 117** (for Black 173)
+
+[v3-117]
+
+If Black reinforces his group on the left with 1, White can save his right side stones with 2.
+
+Black 3 doesn’t work anymore and the game will finish here.
+
+This variation makes the effect of White’s gentle knight’s move at White A easier to understand, as it’s now blockading Black’s escape route.
+
+**Variation 118** (for White 174)
+
+[v3-118]
+
+If White doesn’t defend the center with 174, and tries to capture Black’s group with White 1, Black can cut at 2 and White’s marked center stones will be captured.
+
+## There’s No Easy Road to Success
+
+**Diagram 25** (Moves 175–178)
+
+[d3-25]
+
+White A (174) and 176 formed a tight combination, and the game was nearing its end.
+
+However, cutting at White 178 was a serious mistake. It seems that Gu wanted to ensure that everything was tidy, before capturing Black’s group with B, but this cut became a bad exchange.
+
+As victory nears, it’s incredibly tempting to try to wrap things up as quickly as possible. In this moment, all players face a crucial struggle against the vicissitudes of human nature. There are no shortcuts, however, and you have to continue to read and play with the same intensity that brought you this far, right until the last stone touches the board and settles into stillness.
+
+**Variation 119** (for Black 177)
+
+[v3-119]
+
+If Black cuts at 1 first, White 4 is a good move and Black 7 and White 8 are still miai for White.
+
+After White 20, White has enough liberties to win a capturing race with the marked stones, so Black collapses.
+
+**Variation 120** (for Black 177)
+
+[v3-120]
+
+If Black reinforces at 1 now, White can still connect at 2.
+
+As you can see from these variations, there’s no way for Black to win the capturing race.
+
+**Variation 121** (for White 178)
+
+[v3-121]
+
+Instead of cutting at A (White 178), Gu would have won the game easily if he’d attacked at 1.
+
+Black can’t make two eyes, and cutting at 6 doesn’t work either.
+
+If Black plays 10 at B, White can turn at C. White will answer Black’s bulge at D with the cut at A.
+
+## Be Slow to Anger
+
+**Diagram 26** (Moves 179–185)
+
+[d3-26]
+
+*A good soldier is not violent. A good fighter is not angry. A good winner is not vengeful.*
+
+—Lao Zi, *Dao De Jing*
+
+Despite stumbling at White A, Gu stayed calm and maintained his balance with 182. You mustn’t become flustered or angry when you err, or you will pile mistake upon mistake. Even though Black lived with 183, 185 was questionable. There were no more chances for Black afterwards.
+
+**Variation 122** (for White 182)
+
+[v3-122]
+
+Instead of White 182, if White attacks at 1 to capture Black’s group, cutting at 2 is the beginning of an elaborate counter.
+
+Up to White 9, Black has managed to capture White’s marked stones in sente.
+
+After this, Black can return to the left side and create a ko with 10 to 14. White might still be winning, but the game has become quite complicated.
+
+*Note: In actual play, White would take the ko at A before continuing with each of 5, 7 and 9. This makes Black spend ko threats. Those moves are only omitted here to make the overall strategy clearer.*
+
+**Variation 123** (for Black 185) – 8 at a
+
+[v3-123]
+
+Black should have lived with 1, instead of A (185).
+
+Reinforcing at White 2 is necessary, to erase bad aji at B, and Black can create ko on the left side with 3 to 9.
+
+It’s still very difficult for Black to catch up at this stage, but he might have had a chance with this variation. Something is better than nothing.
+
+If Black 5 is the hane at White 6 instead, White hits the vital point at Black 5 and it becomes a “One eye beats no eye,” capturing race. Black loses such a capturing race.
+
+**Variation 124** (for Black 185)
+
+[v3-124]
+
+If Black just plays at 7 immediately, White can play at 8 to avoid the ko.
+
+Black’s stones are captured in a “One eye beats no eye,” capturing race once again.
+
+The reason why a one-eyed group usually beats an eyeless group in a capturing race is that the group with an eye counts all the shared liberties as its own.
+
+This means that the eyeless group needs to have more outside liberties than the total of the one-eyed group’s outside and inside (shared) liberties to win.
+
+Because of this, one eye nearly always beats no eye (hence the proverb), but it’s not an ironclad rule.
+
+## A Flawless Endgame
+
+**Diagram 27** (Moves 186–219) – 195, 203 at a; 198 at 192
+
+[d3-27]
+
+White 186 and 188 dissolved the possibility of a ko on the left side and tidied up the corner. The endgame was proceeding smoothly for White, and 204 was the right way to deal with the ko in the center.
+
+The jump at Black 207 and the knight’s move at White 208 were miai. White’s hane at 210 was a neat tesuji, which ensured that the stone at 208 was connected.
+
+Black couldn’t capture White 208, so he went back to the bottom with Black 211. White 218 was another skillful endgame tesuji and Black 219 was the best response. Gu Li’s endgame was flawless.
+
+**Variation 125** (for White 204)
+
+[v3-125]
+
+If White cuts at 1 instead, Black can block with 2 and 6 in sente.
+
+Black will jump at A next, and the game will become quite close again.
+
+**Variation 126** (for White 210)
+
+[v3-126]
+
+White should be careful not to push at 1 first.
+
+White can’t save the stone at White A now, because if he ataris at B, Black will threaten a snapback with C.
+
+**Variation 127** (for Black 211)
+
+[v3-127]
+
+If Black goes all out to capture White A, White can respond with 2 to 8.
+
+Black can’t connect with 9 at White 10, because he’s short of liberties.
+
+After White double ataris at 10, his marked stones have been rescued and the game is over (B and White C are miai).
+
+**Variation 128** (for Black 219)
+
+[v3-128]
+
+If Black ataris at 1 after White A (218), 2 and 4 are sente.
+
+The sequence up to White 10 would be a disaster for Black.
+
+## Gu Li Grasps His First Win
+
+**Diagram 28** (Moves 220–222)
+
+[d3-28]
+
+**222 moves: White won by resignation.**
+
+White gained some points up to 222, and was about five points ahead on the board when Black resigned.
+
+This was a fascinating game, from the very beginning through to the end. The first battle began when Black played at 17 (A) and the result up to 31 (B) favored White slightly.
+
+Black’s attachment at 37 (C) was very interesting, but it should have been at Black D instead. In the sequence following Black C, sacrificing with White 62 (E) was a brilliant idea and White established a clear lead.
+
+Black 91 (F) was questionable, and White had a winning position after 102 (G). Lee tried very hard to reduce White’s lower left corner, and Gu played too cautiously. This gave Lee a chance to catch up.
+
+However, Black 135 (H) was a crucial mistake and the game soon became difficult for Black again. Black 147 (I) was another careless error, and it became the losing move. Black didn’t get another chance.
+
+It still wasn’t easy for White to wrap up the game, but Gu was able to carry his lead to the very end.
+
+With his first win under his belt, Gu had made an important step towards catching up. The score was now 2–1 in Lee’s favor.
+
+It would have become a very difficult match for Gu if he’d lost this game too, but this victory restored his confidence in his endgame against Lee and relieved some mental pressure.
+
+On the other hand, Lee’s psyche was taking a beating—losing three games in a row, in the space of a week. Fortunately, the next game was a month away, so Lee had time to recover from this rout.
+
+At the beginning of 2014, Lee said that the tournament schedule was too tight. Gu probably felt the same. There have been more and more new tournaments in recent years and the professional circuit is tiring for top players. We saw some careless moves in this game, which is unusual for Lee and Gu.
+
+The next game was to be in Korea, and the atmosphere would be very different...

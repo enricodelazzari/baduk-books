@@ -1,0 +1,297 @@
+# May (5): Attack Loose Stones Tightly
+
+**Diagram 18** (Moves 81–85)
+
+[d5-18]
+
+The knight’s move at Black 81 looked sharp, but White 82 clamped down tightly on Black’s loose connection.
+
+Attaching at White 84 maintained the pressure and wedging at Black 85 was the strongest defense. Lee seemed to recover from his momentary daze and the masters exchanged a series of subtle moves in the fallout.
+
+**Variation 106** (for Black 81)
+
+[v5-106]
+
+The kosumi at Black 1 looks passive, because it moves out slowly and helps White to become stronger in the center, but it’s the proper move in this situation.
+
+Since Black 1 appears to be the vital point, Black had best play there himself and then skip away with 3.
+
+**Variation 107** (for Black 81)
+
+[v5-107]
+
+If Black attaches at 1, White can simply capture the cutting stones with 2 and 4.
+
+If Black ataris at A next, White B sets up a snapback.
+
+**Variation 108** (for White 82)
+
+[v5-108]
+
+The moves up to Black 6 are what Lee wanted.
+
+After exchanging Black A for White 1, Black can move out more actively with the attachment at 2.
+
+Bumping with White 3 at B (as in the previous variation) doesn’t work anymore. Black will respond at 4 and, after White pinches at C, he can connect at D.
+
+The cut at E is now protected by a ladder at F, thanks to Black A.
+
+**Variation 109** (for White 82)
+
+[v5-109]
+
+Attacking with the knight’s move at White 1 also looks severe, but Black 2 is a good way to defend and Black breathes a sigh of relief up to 4.
+
+White’s tight kosumi at A puts more pressure on Black’s loose shape than White 1 does.
+
+**Variation 110** (for White 82)
+
+[v5-110]
+
+Even if White skips to 3, Black can break into the center with 4 to 8.
+
+**Variation 111** (for White 82)
+
+[v5-111]
+
+If White tries to attack Black’s shape with White 3 and 5, Black can deflect with 6.
+
+A and B are miai for Black next.
+
+**Variation 112** (for White 82)
+
+[v5-112]
+
+Given the results of the last three variations, White might decide that 3 is the vital point and pull back there immediately. This makes miai of A and White 5.
+
+White can capture Black’s marked stones with White 5, but Black can counter-attack with 6 to 14 and White’s marked stones are in trouble.
+
+In conclusion, we can see that White 3 is the key point and that White should get there quickly, rather than exchanging 1 for Black 2 first.
+
+**Variation 113** (for White 82)
+
+[v5-113]
+
+Jumping to White 1 doesn’t apply enough pressure to Black’s shape, and he moves out smoothly up to 4.
+
+An ancient Go proverb tells us to attack tight stones loosely and loose stones tightly.
+
+It means that against a solid, heavy group we should keep our distance, outflank, and avoid a contact fight.
+
+Against thin positions, however, we should hit vital points severely, to exploit weaknesses or make groups heavy. White 1 attacks a loose group loosely...
+
+**Variation 114** (for Black 83)
+
+[v5-114]
+
+After White A points a dagger at Black’s throat, trying to stay connected with 1 is naive.
+
+White can completely surround Black with White 2, and there’s no way to escape.
+
+There’s little point staying connected if you don’t avoid being surrounded!
+
+**Variation 115** (for White 84)
+
+[v5-115]
+
+After Black A, defending at White 1 (instead of attaching at B) allows Black more leeway up to 4.
+
+After this, White’s attack runs out of steam and his marked center stones are weaker than they were in the game.
+
+**Variation 116** (for White 84)
+
+[v5-116]
+
+Grasping for the marked stones without enough preparation allows Black to trade with 2.
+
+White succeeds in capturing the triangled stones, but only at the expense of his squared stones.
+
+The result up to Black 8 favors Black. If White doesn’t reinforce, Black’s stones can wriggle free with A later (if White B, Black C makes D and E miai), because exchanging 6 for White 7 leaves White short of liberties.
+
+**Variation 117** (for White 84)
+
+[v5-117]
+
+Pinching at White 1 is very severe, and allows White to capture the marked stones.
+
+However, White will lose more points than he gains up to Black 6, because White’s marked stones are also captured.
+
+**Variation 118** (for Black 85)
+
+[v5-118]
+
+When White attaches at White A (84 in the game), Black must be careful not to hane carelessly at 1.
+
+If he does so, White will be able to pinch at 2.
+
+Even if Black captures the marked stones with B, he no longer receives enough compensation for his own marked stones, so it’s not a fair trade.
+
+Compare this with the previous variation.
+
+**Variation 119** (for Black 85)
+
+[v5-119]
+
+Extending carefully to Black 1 is too slow.
+
+White will reinforce the lower side with 2 and the weaknesses we’ve seen in the previous variations remain in Black’s shape.
+
+If Black patches up his thin shape with 3, White moves into the center up to 8 and is satisfied with the result.
+
+## Form Follows Function
+
+**Diagram 19** (Moves 86–89)
+
+[d5-19]
+
+Black’s shape up to 87 was ugly, but it couldn’t be helped. Practical lines of play are more important than shape. What makes a shape good is the effect it has. When a shape is effective most of the time we call it ‘good shape’, but good shape without purpose is empty. The results are what’s important. As Deng Xiaoping said, “It doesn’t matter whether a cat is white or black, as long as it catches mice.”
+
+**Variation 120** (for Black 89)
+
+[v5-120]
+
+Wedging with Black 89 in the game was good style.
+
+Thrashing around Black 1 and 3 is what White wants.
+
+You should generally avoid playing a series of ataris like this unless there’s no other way to escape.
+
+White can force at 6 in sente and capture the marked cutting stones with 8.
+
+**Variation 121** (for Black 89)
+
+[v5-121]
+
+Even if Black plays to capture White’s three cutting stones with Black 7 and 9, White will gratefully capture Black’s marked stones with White 10.
+
+## Cut Off the Tail Once the Head Escapes
+
+**Diagram 20** (Moves 90–105)
+
+[d5-20]
+
+Once Black’s small dragon broke free, White cut off the tail with 96 (if Black A, B is snapback). White could have captured the marked stones earlier, but attacking the whole group first was more efficient.
+
+The marked stones weren’t completely captured yet, so Black sought compensation with 97 to 105.
+
+**Variation 122** (for White 90)
+
+[v5-122]
+
+Connecting at White 1 leaves a cutting point behind at A, and this will become a burden for White.
+
+White’s connection at A (90) in the game was better.
+
+If White 1 ataris at Black 2 instead, Black double ataris at White 1.
+
+**Variation 123** (for White 96)
+
+[v5-123]
+
+Exchanging the atari at White 1 before snipping off the tail with 3 doesn’t help White.
+
+Black can connect at 10 after exchanging 4 to White 9, and insisting on cutting with 11 and 13 leads White to disaster up to Black 14 (A and B are miai for Black).
+
+This happened because White exchanged 1 for Black 2. If not for Black 2, Black wouldn’t be able to cut at 12 because it would be self-atari.
+
+**Variation 124** (for White 96)
+
+[v5-124]
+
+If White realizes that Black can escape and goes back to defend at White 9, Black will show no mercy with 10 and 12.
+
+White’s marked stones are all captured and Black has gained more profit than in the game.
+
+**Variation 125** (for White 102)
+
+[v5-125]
+
+Even if White blocks on the other side with 1, Black can still capture the marked stones with 4 after playing atari at 2.
+
+If White pushes at A, Black can block at B and White is too short of liberties to atari at C.
+
+**Variation 126** (for Black 105)
+
+[v5-126]
+
+Connecting at Black 105 in the game (3 in this variation) looked strange, but it was the most efficient move (preparing a strong response to A later).
+
+If Black plays elsewhere—at 1 for example—White will revive his dead stones with 2 and 4.
+
+Blocking at Black 1 is quite large, but White 2 is even more valuable.
+
+## If You Cannot Succeed, Die Gloriously
+
+**Diagram 21** (Moves 106–117)
+
+[d5-21]
+
+The moves from Black A to 117 saw White’s situation improve. White was ahead, but the game was close. Gu Li’s endgame from White 106 to 112 was sharp, and defending at Black 113 was unavoidable for Black.
+
+The hane at White 116 was a sente endgame move and if White didn’t play there, Black’s descent at White 116 would also be sente later. Black 117, however, was very risky.
+
+Lee must have felt that he was behind, so he tried to make the game complicated. This was actually an overplay, but if you don’t punish this sort of overplay swiftly, it can easily turn into a good move.
+
+We’ve already talked about how the player who is behind needs to play unexpected moves and look for ways to turn the tide. In Korean, this is called ‘shaking’ the game, and Lee Sedol is a master of it.
+
+However, Lee’s judgment seems to have been affected by the altitude once again. He wasn’t as far behind as he thought and it was too early for such desperate measures.
+
+If you overplay, you give your opponent an opportunity to land a knockout punch. It’s much better and more effective (though more difficult) to gradually complicate the game, while dancing just out of reach. If you really believe you cannot succeed, then die gloriously, but save that as the last resort.
+
+**Variation 127** (for Black 113)
+
+[v5-127]
+
+If Black doesn’t defend his territory at the top, White 4 and 6 are annoying for Black.
+
+A and B are miai next, and the loss is too big for Black to tolerate.
+
+**Variation 128** (for White 116)
+
+[v5-128]
+
+Instead of White 116 in the game (9 in this diagram), the atari at 1 is another possible tactic for White.
+
+If Black ignores White 1 (to play Black 2 for example), White’s aji around 3 is rekindled, and White can aim to play 3 to 9 later.
+
+White has a comfortable lead up to 9, so 1 is sente on the left side.
+
+**Variation 129** (for Black 117)
+
+[v5-129]
+
+If Black connects solidly at 1, which is the right move, it will still be a very close game.
+
+White is slightly ahead up to 4.
+
+## Prepare Ko Threats Before Committing to Ko
+
+**Diagram 22** (Move 118)
+
+[d5-22]
+
+White’s attachment at 118 was razor sharp. When this move was played, it felt like the game was about to become very difficult for Black, and that Black would be forced to resign soon.
+
+The purpose of White 118 was to prepare some large ko threats before starting the ko fight at A. When you have time to do so, it’s much better to consider what sort of ko threats you have before starting a ko. If you don’t have enough ko threats of a sufficient size, look for a way to create some in sente.
+
+**Variation 130** (for White 118)
+
+[v5-130]
+
+If White connects passively at 1, Black 2 will save a few precious points. Can White play like this?
+
+**Black:**
+
+Bottom right: 40, left side: 21, and top: 19.
+
+Total: *80 points*.
+
+**White:**
+
+Bottom left to center: 35, top left: 26, right side: 8, and komi 7.5.
+
+Total: *76.5 points*.
+
+It’s White’s turn, and White has more center potential, but we can’t say he has a certain lead.
+
+We can also see after counting that insisting on Black A was logical, even though it was too much in this case.

@@ -1,0 +1,277 @@
+# September (6): Lee Sedol’s Ghost Move
+
+**Diagram 20** (Moves 191–198)
+
+[d8-20]
+
+Black went all out, and 195 appeared to be a brilliant move. Most observers thought Lee had collapsed, but, when Black cut at 197, pushing on the first line with White 198 was an amazing ‘ghost move’. This technique is incredibly rare and hardly anyone saw it before it was played. It appears that Lee had already found this move when he played White 188 (or even earlier), which is remarkable.
+
+**Variation 115** (for White 196)
+
+[v8-115]
+
+If White connects at 1, he’ll fall into Black’s trap.
+
+Cutting at Black 2 is tesuji and Black can create a favorable one-move approach ko up to 12.
+
+**Variation 116** (for White 198)
+
+[v8-116]
+
+Threatening to cut with White 1 doesn’t work.
+
+Even though White removes Black’s eye shape with White 3 and 5, Black can make another eye in the corner with 6 to 10.
+
+Instead of White 1, if White plays at A, Black will atari at B and the sequence is practically the same afterwards.
+
+## After Victory, Tighten Your Helmet
+
+**Diagram 21** (Moves 199–214)
+
+[d8-21]
+
+White 200 was the coup de grâce. When Black haned at 203, White 204 captured the marked stones without fighting a ko. The result up to White 212 was excellent for White and the Jubango was practically over.
+
+Even though Black made a small life in the corner, he lost almost 10 points in the negotiations.
+
+However, after Black 213, White should have defended at A. Had he done so, he would have won without question, and this game would have become Lee Sedol’s masterpiece.
+
+White 214 was a huge oversight. This kind of situation, where an important game is practically over, is the most critical time to maintain your attention. This is true for professionals and amateurs alike.
+
+At the conclusion of the Battle of Sekigahara in Japan, while surveying what remained of the battlefield, the future shogun Tokugawa Ieyasu requested that his helmet be brought to him. This seemed an odd request, as he had not worn his helmet in the heat of battle, but Tokugawa purportedly uttered a phrase which would become famous throughout Japan, “After victory, tighten the cords of your helmet.”
+
+**Variation 117** (for Black 199)
+
+[v8-117]
+
+If Black attaches at 1 (for 199), White extends to 2.
+
+After White 10, Black can’t make another eye in the corner because White A ensures that he only has a false eye at B.
+
+**Variation 118** (for Black 199)
+
+[v8-118]
+
+Black can also think about cutting at 1 and 3, but there are no moves left at all after White 8 crushes him.
+
+**Variation 119** (for White 202)
+
+[v8-119]
+
+Extending to White 1 before playing the hane at 7 (202) is clumsy.
+
+Black’s hane at 2 is diabolical, and he manages to eke out a ko with 4 and 8.
+
+This is an absolute disaster for White.
+
+**Variation 120** (for White 202) – 11 at a
+
+[v8-120]
+
+If White cuts at 3 instead, Black will come back to 4 to extend his liberties.
+
+White steals Black’s second eye with White 5 and 7, but Black can squeeze from 8 to White 11 and White will be in deep trouble after Black 12.
+
+We can expect a direct ko after A to C, but Black has some good ko threats around D, so it’s another disaster for White.
+
+**Variation 121** (for White 204)
+
+[v8-121]
+
+If White connects at 1, rather than extending to A, Black can push and cut with 4 and 6 in sente.
+
+White’s marked group is in serious trouble after Black 8, and White will have to fight a very disadvantageous ko at B.
+
+**Variation 122** (for White 204)
+
+[v8-122]
+
+White may try to extend his liberties with 7, but Black will be unperturbed.
+
+Black 8 and 10 comprise a severe tesuji combination and White’s marked stones are captured up to Black 14 (remember that A and B are miai).
+
+Instead of White 9, if White captures immediately at 11, Black will still hane with 12 and the situation is about the same.
+
+**Variation 123** (for White 206) – 5 at a
+
+[v8-123]
+
+White might consider extending to 1 in an attempt to capture everything, but this is an overplay.
+
+Black can squeeze in sente with 2 and 4, and White’s marked stones are captured up to Black 8.
+
+If White plays 7 at A, Black will exchange Black at White 7 for White B in sente, and then play C to G as in the previous variation.
+
+**Variation 124** (for White 214)
+
+[v8-124]
+
+White should have played 214 in the game at 1.
+
+Let’s count together one last time...
+
+**Black:**
+
+Top: 27, left side: 32, bottom: 10, bottom right: 3, and prisoners at A, B and C: 3.
+
+Total: *75 points*.
+
+**White:**
+
+Top left: 16, bottom right: 50, bottom left: 5, top right: 8, and komi: 7.5.
+
+Total: *86.5 points*.
+
+White is clearly ahead on the board, so the game would have been over.
+
+## Scour the Board for Aji When Behind
+
+**Diagram 22** (Moves 215–232) – 229 at 223; 232 at 224
+
+[d8-22]
+
+Gu Li had been scouring the board for a way to catch up, and when White extended to White A he pounced.
+
+Black 215 was razor sharp, and 217 was a tight followup. Black exploited White’s bad aji ruthlessly, and the game suddenly became tense again.
+
+Connecting at White 218 was a good move, but White’s shape had already become brittle. Black separated White’s marked stones from the right side with Black 219 and 221, and White 222 became necessary in order to connect.
+
+An unlikely ko began with Black 223, providing a feasible resistance for Black. It’s very difficult to come up with this sort of move here, but since White didn’t have many liberties at the bottom it worked surprisingly well.
+
+Black was trying to make the game complicated, and he was succeeding so far. White didn’t have enough ko threats, so he connected at 230, but Black maintained the pressure at 231.
+
+**Variation 125** (for White 218)
+
+[v8-125]
+
+Instead of connecting at White 218 above, responding at 1 is also conceivable.
+
+If Black plays at 2, White will gladly manage the center up to 7, but Black has a better plan...
+
+**Variation 126** (for White 218)
+
+[v8-126]
+
+Clamping at Black 2 reduces White’s liberties, and White eventually finds himself in trouble.
+
+Black can come back to 6 after exchanging 2 to White 5, and White should be wary of his shortage of liberties.
+
+If White still ataris at 7, Black will revive his dead group with a snapback at 18.
+
+**Variation 127** (for White 218) – 24 at a
+
+[v8-127]
+
+If White connects at 15 instead, Black will save his cutting stones with 16.
+
+White should connect his center group with 17 and 19, but Black can block at 20 while White connects his stones.
+
+As you can see, White’s enormous dragon at the bottom is in deep trouble up to Black 24 (taking the ko at a).
+
+There are no ko threats for White, but Black still has some ko threats at A and B.
+
+**Variation 128** (for White 218)
+
+[v8-128]
+
+White should reinforce his weakness with 5, but Black will cut at 6 and the marked stones will be wasted.
+
+This would be a big loss for White, but he can still play like this because he was winning by more than 10 points earlier.
+
+**Variation 129** (for White 222)
+
+[v8-129]
+
+If White cuts with 1 and 3, instead of connecting at A (222), Black will clamp at 4 and threaten to cut.
+
+Even if White connects at 5, Black can still cause trouble with a snapback up to 14.
+
+In the end, the result is the same as in Variation 126.
+
+**Variation 130** (for White 222)
+
+[v8-130]
+
+Connecting at White 3 is also conceivable, and the result will be a one-move approach ko for Black up to 14.
+
+However, Lee thought that the moves in the game were safer than this variation and he was right.
+
+**Variation 131** (for Black 223)
+
+[v8-131]
+
+Pushing and cutting with Black 1 and 3 is premature. White can connect at 6 in sente, and connect his center group with 8.
+
+White 6 in this sequence fixes White’s liberty problem at the bottom and makes miai of Black 7 and White 8.
+
+After White 8, A and B are miai.
+
+If Black omits 7 to connect at B, White at Black 7 captures the marked stones. If liberties are ever an issue, turning at C captures them more quickly.
+
+**Variation 132** (for White 232) – 8 at a; 10 at 5
+
+[v8-132]
+
+After Black pushes at Black A (231), White really wants to extend at 1, but it doesn’t work.
+
+Black can isolate White’s center group with Black 2 and 4, and White can’t win the ko at 5 because Black has more ko threats.
+
+As you can see, B and C are miai for Black, so White’s marked stones die after Black 16.
+
+## Battles Are Not Won by Strength Alone
+
+**Diagram 23** (Moves 233–270) – 238, 244, 258 at a; 241, 247 at 235; 260 at b; 261 at c
+
+[d8-23]
+
+The game had become complicated again, because of White’s overplay at White A (214). The atari at White 248 was the right move, but White had already lost a lot of points here.
+
+However, Lee stayed calm, even though the game took a disappointing turn, and eliminating the ko with White 252 ensured his lead. Battles are not won by strength alone; your mental state is also important.
+
+**Variation 133** (for White 248) – 4 at a
+
+[v8-133]
+
+If White connects at 1, Black will be able to create a more serious ko up to 6.
+
+This is a one-move approach ko, and it’s a heavy burden for White.
+
+Black still has some large ko threats, like A, B and C, but White has only one at D.
+
+## A Relentless Endgame
+
+**Diagram 24** (Moves 271–314) – 274, 280, 286, 292, 298, 304, 310 at a; 277, 283, 289, 295, 301, 307, 313 at 271
+
+[d8-24]
+
+Gu Li fought on relentlessly, even though his flame was waning. Given the importance of the game, his fighting spirit was understandable. Chinese culture places a high value on perseverance.
+
+**Diagram 25** (Moves 315–349) – 320 at a; 322 at 317; 332 at b; 339 at c; 341 at 336
+
+[d8-25]
+
+The game continued all the way to the end, as in this diagram.
+
+## Lee Sedol Wins the Match
+
+**Diagram 26** (Move 350)
+
+[d8-26]
+
+**350 moves: White won by 2.5 points.**
+
+Lee Sedol won the MLily Gu vs Lee Jubango with a 6–2 score! Since Lee won after eight games, the last two scheduled games were not played, which was a little disappointing for Go fans. These were the rules agreed upon at the start of the match.
+
+Lee Sedol received a prize of 5,000,000 RMB, which was worth more than $800,000 USD at the time. It was the largest prize for any Go match in the world to date.
+
+Lee made a small mistake at White 120 (A), but he was able to maintain his lead, and his play in this game was almost flawless up until 214 (B). If he’d played B at White C, the game would have been over much earlier and it would have been his masterpiece.
+
+The overall match must have been very disappointing for Gu Li by this stage, but he maintained his fighting spirit until the very end and never let up on Lee.
+
+The guest became the host with White 30 (D) and White was leading up to 34 (E). Black 51 (F) was an excellent move and White 52 (G) was a very clever response, which incited a complicated trade. White didn’t sacrifice perfectly, but he maintained his lead with 66 (H).
+
+White 92 and 94 (I and J) formed a razor sharp combination and White pulled ahead up to 98 (K). Black 107 (L) was a brilliant tesuji, and Black gained ground up to 125 (M), but White was still ahead.
+
+Black 131 (N) was a small mistake, which should have been at White O. White 174 (P) was a clever jab and White established a clear lead. Black resisted with 183 and 185 (Q and R), which was appropriate because he was behind. However, White 188 (at Black S) was powerful and unexpected, and it became the winning move. White’s ghost move at 198 (T) delivered the coup de grâce.
+
+The game should have been over after White played at 212 (at Black U), but White momentarily faltered with 214 (B) and Gu was able to complicate the game again with his sharp and forceful play. Black earned almost 10 points afterwards, but it wasn’t enough to change the result.

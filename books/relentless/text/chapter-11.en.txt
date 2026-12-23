@@ -1,0 +1,335 @@
+# January (2): Get to the Key Points Quickly
+
+**Diagram 8** (Moves 15–16)
+
+[d1-8]
+
+Black jumped out from the middle with 15 because it split and weakened both White A and B, while also indirectly helping his marked stones. Pressuring Black’s triangled stones with White 16, and developing his pincer stone at White A, was more important than defending White B. Both players seized the key points.
+
+**Variation 21** (for Black 15)
+
+[v1-21]
+
+Strengthening Black’s corner with 1 is also possible.
+
+White might continue with a leaning attack, starting at 4, and both players can fight with Black 5 to White 16.
+
+White can aim at moves like A or B next and it’s another game.
+
+Instead of White 2, capping at Black 15 is also conceivable.
+
+**Variation 22** (for White 16)
+
+[v1-22]
+
+If White plays around 1, Black will move his lower left group out with 2, while also applying pressure to White A.
+
+Black B is light and flexible, so Black is able to take the initiative in the center. This isn’t good for White.
+
+## Size Matters in Go
+
+**Diagram 9** (Moves 17–19)
+
+[d1-9]
+
+After Black 17, White A was still light. There was no way for Black to swallow the whole lower right area (including White A) in a single move. For example, even if Black encloses White with B, White still has some aji in the corner with C to E. White 18 was bold. By threatening to capture the marked stones on the largest possible scale it induced Black into moving them out with 19.
+
+**Variation 23** (for Black 17)
+
+[v1-23]
+
+If Black slides underneath at 1, White can play a move around 2 and is able to manage his groups on both sides.
+
+Black shouldn’t just follow White around the board like this.
+
+**Variation 24** (for Black 19)
+
+[v1-24]
+
+If Black just pushes from behind with 1, the fight is very difficult for Black after White 6.
+
+Playing Black 1 at White 6, as in the actual game, was skillful.
+
+## Speech Is Silver and Silence Is Golden
+
+**Diagram 10** (Move 20)
+
+[d1-10]
+
+Extending calmly to White 20 was the right answer for White.
+
+When you’re attacking, quiet moves like this are often the strongest way of playing, because they don’t help your opponent to make shape, trade or move out.
+
+It’s one of the paradoxes of Go that contact moves tend to be ineffective when attacking, but good when defending. This is because they usually force the situation to be resolved quickly, and both players’ positions become stronger as a result. Most people tend to assume the opposite when they first start playing.
+
+Black’s group in the lower left is weak and he’d like nothing more than to provoke a complicated contact fight here. The best response for White is to remain silent and aloof from the bickering.
+
+**Variation 25** (for White 20)
+
+[v1-25]
+
+If White cuts at 1, returning the favor with Black 6 is a good counter and White has to connect at 7.
+
+Black gives up the marked stones, but White’s territory in the lower left is greatly reduced and White A becomes weak.
+
+This result is good for Black.
+
+**Variation 26** (for White 20)
+
+[v1-26]
+
+If White saves the cutting stone with 7, Black will atari at 8.
+
+A and B are miai for Black next.
+
+**Variation 27** (for White 20) – 7 at a
+
+[v1-27]
+
+If White pushes and cuts from the other side, with 1 and 3, Black will dodge White’s attack up to Black 10.
+
+This is a relatively simple continuation and the result is reasonable for Black.
+
+**Variation 28** (for White 20) – 7 at a
+
+[v1-28]
+
+Saving the cutting stone with White 9 isn’t a good idea. Black will sacrifice three stones up to 16 and White’s marked stones are as good as dead.
+
+If White plays at A later, playing B to D is a safe response for Black and White can’t separate Black’s stones.
+
+**Variation 29** (for White 20)
+
+[v1-29]
+
+Extending at Black 4 is also conceivable, but the position becomes quite complicated after this, so Black needs to come up with a clear continuation first.
+
+Since the last two variations were clear, and satisfactory for Black, not many players would choose 4.
+
+If you make a habit of choosing straightforward, reasonable sequences that are within the horizon of your reading ability whenever possible, your game will become more stable and you’ll win more often.
+
+**Variation 30** (for White 20)
+
+[v1-30]
+
+If White hanes at 1, Black can just extend to 2. This creates a bad relationship between White 1 and A, which is another reason why Gu’s quiet extension in the game was better style.
+
+Black doesn’t have to worry about White’s push and cut, with 3 and 5, because the trade up to Black 10 still works for Black. This is even better for Black than Variation 25.
+
+**Variation 31** (for White 20)
+
+[v1-31]
+
+If White connects at 3, then it’s time for Black to exchange 4 for White 5. Black might regret removing the aji in the corner (at A), but sometimes you just have to let your misgivings go and play down to earth moves.
+
+Black’s capping play at 6 is severe and provides adequate compensation.
+
+White’s marked stones are quite weak now.
+
+**Variation 32** (for White 20)
+
+[v1-32]
+
+If White pushes with 7, Black can just walk out in front of White up to Black 10. Black has the high ground in this fight and White’s group feels a little heavy.
+
+Black A occupies a vital point and the overall result is bad for White.
+
+**Variation 33** (for White 20)
+
+[v1-33]
+
+If White tries to fight with 7, Black 8 is a sharp tesuji. The hane at Black 16 prevents White from cutting at A, and White is too thin to seal Black in after 20.
+
+White is enclosed and in urgent need of life.
+
+If he makes two eyes with White 21 to 25, B fades away as Black takes the initiative in the center up to 30.
+
+If White surrounds Black with White 25 at Black 30 instead, Black C to E, White 25 and F to H sees White lose the race.
+
+## Maintain the Pressure
+
+**Diagram 11** (Moves 21–22)
+
+[d1-11]
+
+Moving out with Black 21 may seem premature, but there weren’t any satisfactory alternatives. Jumping to White 22 was a powerful move, which kept the pressure on Black’s triangled group, while helping White’s squared stones.
+
+The opening up to White 22 seems slightly better for White, but it’s difficult to find any questionable moves by Black.
+
+After the game, Lee Sedol lamented choosing the Micro-Chinese Opening (with Black B) after White’s high enclosure at White A. That’s because Black would prefer to move Black B to C after White D. Therefore, instead of Black B, E or Black F could be better for Black when White plays White A instead of G. Black F is shown in Chapter 45.
+
+However, that’s a very subtle point and it doesn’t fully explain White’s advantage at this stage of the game. Gu Li’s intuition for the opening is extraordinary, even amongst professionals, and he’s usually ahead in the opening when he plays against Lee Sedol.
+
+**Variation 34** (for White 22)
+
+[v1-34]
+
+Cutting at White 1 still doesn’t work. Countering with the cut at Black 6 is good, and Black can pursue a sacrifice strategy with 16 to 22.
+
+Even though White captures many Black stones, the result still favors Black. White’s lower left group is (for the most part) buried deep within the corner, so those stones have little future potential in the game.
+
+The long term effectiveness of stones is a factor in their overall efficiency. White’s corner stones cannot be expected to continue working hard after this.
+
+**Variation 35** (for White 22)
+
+[v1-35]
+
+White can’t block at 9, because five of White’s stones (3, 7, 11 and the two marked ones) will be captured after Black 10 to 12.
+
+**Variation 36** (for White 22)
+
+[v1-36]
+
+If White hanes at 1, Black’s wedge at 2 repairs his weaknesses in sente. After that, Black will be happy to take the key point for attack and defense with 6.
+
+In the game, White didn’t waste any time in taking the key point at Black 6 for himself.
+
+**Variation 37** (for White 22)
+
+[v1-37]
+
+Resisting with White 3 is what Black wants. Black can dodge White’s punch with Black 4 and 6.
+
+This result is even worse for White than the previous variation, because the marked stone is damaged.
+
+**Variation 38** (for White 22)
+
+[v1-38]
+
+If White tries to cut with 1, the hane at Black 2 shows excellent timing.
+
+White 3 is necessary, because if White blocks at A instead Black will exchange 4 for White 5 and double atari at B.
+
+Black’s best continuation is 4 to 8. White 9 doesn’t work because Black’s counter from 10 to 16 makes miai of C and D.
+
+If White 3 is at Black 4, Black can live in the corner with E.
+
+## Know When to Hold ‘Em...
+
+**Diagram 12** (Moves 23–26)
+
+[d1-12]
+
+*Note of this edition: here the book quotes the song* The Gambler *by Don Schlitz, about a card player who knows when to keep the cards, when to give them up, and when to leave the table.*
+
+Lee exchanged Black 23 to White 26 to settle the shape and prevent White from cutting at Black 25.
+
+In the variations from Black 19 to 25, offering to trade was the key to managing Black’s marked group. At this point though, Black wanted to stop drawing cards and hold what he already had in his hand. It’s usually good to keep the possibility of a trade open for as long as you think you can negotiate an acceptable result. The nature of each trade and your planned counter often changes with each move.
+
+White 26 was another move that epitomized Gu Li’s style. It was slow, because it didn’t complete the corner, but it created power in the center and set up a potential leaning attack for White at A.
+
+**Variation 39** (for Black 23)
+
+[v1-39]
+
+Simply extending to Black 1 is slack. Pushing and cutting with White 2 and 4 is now a strong tactic, because White A defends the cutting point at B.
+
+The moves up to Black 7 might seem natural for Black, but White’s extension at 8 makes miai of C and D, and Black collapses.
+
+**Variation 40** (for White 24)
+
+[v1-40]
+
+Cutting at White 1 doesn’t lead to a good result, because Black can fight back with 2 to 6. After Black lives in the corner with 8 and 10, White still needs to worry about Black’s marked cutting stones.
+
+Black will take sente and suppress White A with Black 12. This result is bad for White because Black can still connect under with B, and White has some bad aji in the proximity of Black’s marked stones.
+
+Instead of White 5, White at Black 6 will be met by Black’s tesuji at White 7—capturing White’s marked stones.
+
+**Variation 41** (for White 24)
+
+[v1-41]
+
+If White blocks at 3, Black will play 4 to 6.
+
+White 7 protects the marked stones, but Black will connect with the wedge at 8. After Black 10, A and B are miai for Black.
+
+If White uses 7 to cut at Black 10, Black will capture White’s marked stones with C. Either way, the result is satisfactory for Black.
+
+**Variation 42** (for White 26)
+
+[v1-42]
+
+Reinforcing with White 1 is common, and White’s position is still fine after this move.
+
+If Black jumps out to 2, White can simply separate Black’s groups with White 3, and the game is progressing smoothly for White.
+
+**Variation 43** (for White 26)
+
+[v1-43]
+
+It appears that Gu disliked the prospect of Black 2.
+
+If White moves out with 3, which is natural, Black can continue up to 6.
+
+It’s difficult for White to cut at A, because White has a weakness at B...
+
+**Variation 44** (for White 26)
+
+[v1-44]
+
+Rushing to cut with White 7 is foolhardy.
+
+After Black 8, White 9 avoids Black’s loose net at A, but this leaves Black with the atari at 10.
+
+Up to Black 12, White’s marked stones are trapped and (since they no longer help to cut or exert pressure on anything) 7 and 9 have become dead weight.
+
+**Variation 45** (for White 26)
+
+[v1-45]
+
+Cutting with White 7 and 9 is a better idea, but Black can still fight back with 10 and 12.
+
+After Black 12, White’s cutting stones at 9 and 11 are quite weak, and could easily become a liability.
+
+White can’t aim to cut with A, because Black can stay connected with B.
+
+Furthermore, the hane at C will be sente for Black later, because of the cutting point at D, so the overall result is good for Black.
+
+**Variation 46** (for White 26)
+
+[v1-46]
+
+If White separates Black with White 3, Black can develop his group with 4 to 8.
+
+Gu may have preferred to avoid this sort of development, because Black is moving into the center ahead of White.
+
+## Tread Lightly
+
+**Diagram 13** (Moves 27–29)
+
+[d1-13]
+
+After reinforcing his shape, Black moved out with 27. White played the hane at 28 to enlarge the corner and erase Black’s aji around A, but that was a mistake.
+
+Jumping straight to Black 29—omitting the exchange of B for C—was a brilliant idea which preserved Black’s aji in the lower left corner.
+
+Aji is a precious resource. You need to cultivate a light touch to make the most of it.
+
+**Variation 47** (for White 28)
+
+[v1-47]
+
+Descending at White 1 would have been better for White. If Black still jumps to 2, White makes shape with 3.
+
+There are no weaknesses in the lower left corner now and White’s center stones are flexible.
+
+Instead of White 3, White A is another possible shape. However, White 3 aims to fly out at B later (forming the horse’s head haengma, with 3, C and B).
+
+Even when you’re defending, you should look for the move that offers you the best possible followups.
+
+**Variation 48** (for White 28)
+
+[v1-48]
+
+If Black just jumps at 2, White can attach at A, or move White B out.
+
+White can connect under with C, to help the marked stones, at any time.
+
+**Variation 49** (for Black 29)
+
+[v1-49]
+
+Almost everyone would have expected Black to block at 1, but this is what Gu wanted.
+
+Now Black’s aji in the corner has been erased and White’s center group can move out in good shape with 4.

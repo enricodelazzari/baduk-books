@@ -1,0 +1,319 @@
+# February (3): The Opponent’s Key Point Is Your Own
+
+**Diagram 14** (Moves 36–38)
+
+[d2-14]
+
+White kicked Black with White 36 to make Black heavy and obstruct his access to the corner in sente, before tightening the screws with White 38.
+
+‘Double pincering’ with White 38 looks small, and may seem redundant in the presence of the squared stones. However, it was an important move in this game, because White’s marked group wasn’t very strong.
+
+White 38 is the key point for the eyespace of both the marked groups. If Black plays there, his group will instantly become much richer in eye potential, while White’s marked stones become thin.
+
+**Variation 40** (for White 36)
+
+[v2-40]
+
+Playing White 1 before exchanging the kick at 5 lacks severity.
+
+Black 2 and the counter-hane at 4 form a practical tesuji combination, helping to settle Black’s stones. Black will be happy to trade and live in the corner up to 14.
+
+You can see that White 1 ends up looking over-concentrated by the end of this variation. If possible, White would prefer to remove 1 from the board and place it elsewhere now.
+
+**Variation 41** (for White 38)
+
+[v2-41]
+
+White can also consider attacking from above at 1.
+
+Sealing a weak group in and forcing it to live locally is usually a good strategy, but in this case Black will resist with 2 to 6.
+
+White’s marked group is heavy, and finds itself in trouble once Black breaks through the containment line. If the surrounding position isn’t strong enough to hold a group in, insisting on sealing it in anyway often backfires.
+
+**Variation 42** (for White 38)
+
+[v2-42]
+
+You may wonder whether White can resist with 5 and 7. In that case, Black can fight back with 8, 10 and 12.
+
+Black 14 is a tesuji that makes miai of A and B, which are both strong moves for Black.
+
+Continuing...
+
+**Variation 43** (for White 38)
+
+[v2-43]
+
+White should defend at 15, because Black’s push and cut with A to C will be severe if he plays elsewhere.
+
+Next, Black pokes his head into the center up to 20, before taking the eyespace in the corner with 22.
+
+Up to Black 26, it’s hard to tell who’s attacking whom.
+
+**Variation 44** (for White 38)
+
+[v2-44]
+
+White could also play 13, instead of White at Black 14, but it doesn’t greatly alter Black’s tactics. Black 16 is still a clever tesuji, which makes miai of White 19 and Black 20.
+
+The sequence up to Black 22 is powerful. Even though Black’s cutting stones seem to be very short of liberties, you’ll find that White can’t capture them. That’s because trying to capture them in a ladder would put one of White’s cutting stones into atari.
+
+The presence of Black 16 ensures that White can’t capture Black 2 and 20 with A, because it will be met by B to F.
+
+## Sometimes You Have to Choose Between Key Points
+
+**Diagram 15** (Moves 39–40)
+
+[d2-15]
+
+Since Black couldn’t settle his group locally, he moved the marked stones into the center with 39. White’s vital point on the left side was A, but playing Black 39 at A invites a counter-strike at B.
+
+White 40 occupied a key point. This kind of move is usually good because it prevents Black from pressing White down, by playing at 40 himself. It also looks forward to exploiting the thinness of Black’s two space jump later.
+
+**Variation 45** (for White 40)
+
+[v2-45]
+
+The situation in the game is somewhat unusual, but it seems like it would have been better for White to look after his left side group with 1.
+
+The merit of White 1 is that it creates ‘depth’ for White’s weak group (marked), while reducing the depth of Black’s group. As with territory, four stones are needed to establish a base in the center, so White needs to create a box like shape.
+
+In contrast, after White 1, Black’s weak group starts to resemble a ‘stick’. This sort of one-dimensional group doesn’t have much eye potential and often finds itself under attack. The connection between B and C becomes thin, and White can aim to cut at D later.
+
+If you think about this, you’ll realize that White A (38 in the game) and 1 are similar moves. The purpose of both of them is to occupy the key point for eyespace between two weak groups.
+
+**Variation 46** (for White 40)
+
+[v2-46]
+
+Nevertheless, Black 2 is a good move which presses White down, while dealing with the thinness between Black B and C.
+
+White 7 may look small, but it’s important because it denies Black access to the rich eye potential at the edge of the board (after Black D). It also ensures that White’s corner group is completely comfortable.
+
+This means that Black will have to make do in the center and the continuation up to 8 can be expected.
+
+**Variation 47** (for White 40)
+
+[v2-47]
+
+Next, if White swings into motion with 9 to 13, as he did in the game, we can see that the position will be much easier for White to play.
+
+White’s marked stones are strong, so Black only has one weak group to aim at. This means the fight between Black’s bottom group (marked) and White’s lower left group becomes more balanced.
+
+Try to remember that depth creates eyespace when playing in the center and that eyespace is a source of power. The process of establishing a base in the center like this is called *raising a flag*.
+
+**Variation 48** (for White 40)
+
+[v2-48]
+
+Some players doubt the value of sliding on the second line, with White at Black 16, and think that attacking from the outside with something like White 7 and 9 is superior.
+
+This kind of strategy no doubt has its place, but it loses territory and is generally unsuccessful, because White hasn’t established a strong foundation for his attack.
+
+For example, Black can harass White’s corner with Black 10, 12 and 14. White can tide things over with 15 to 21, but the exchanges of Black 14, 16 and 18 weaken White’s outside groups and obviate the intent of 7 and 9. Meanwhile, White’s corner keeps shrinking.
+
+To make things clearer, we can observe that Black can bully White with Black 24 and 26 in sente, which makes a counter-attack with 28, 30 and 32 conceivable.
+
+## Raise a Flag When Your Group Is Floating
+
+**Diagram 16** (Moves 41–43)
+
+[d2-16]
+
+The knight’s move at Black 41 started a flow which made excellent shape for Black and left White thin. Gu didn’t just run away, but struck at the vital point and counter-attacked White’s marked group.
+
+Up to Black 43, we can clearly see that Black created depth for his group, while starting to turn White’s marked group into a stick.
+
+When Black raised his flag with 43, the balance of power shifted in his favor.
+
+**Variation 49** (for Black 43)
+
+[v2-49]
+
+If Black jumps to 1, White can occupy the vital point at 2.
+
+Black’s top left group suddenly becomes weak and heavy, and White moves into the center ahead of Black up to White 6.
+
+## Use Power to Exploit Weakness
+
+**Diagram 17** (Moves 44–45)
+
+[d2-17]
+
+When you have a powerful position, you should look for ways to use that power to obtain some sort of benefit or profit.
+
+Black used his newfound power to exploit the thinness of White’s marked one space jumps with Black 45. White’s left side group became weaker and a potential cutting point at A was exposed in the process.
+
+While threatening White, Black 45 expanded Black’s moyo in the bottom left, so it was an excellent move.
+
+**Variation 50** (for White 44)
+
+[v2-50]
+
+White would like to make shape by attaching at 1, but it isn’t possible in this game.
+
+Black can resist with 2, 4, and 6. After Black 8, Black has miai to cut at A or B, and White’s position is in tatters.
+
+Instead of White 5, White can also form a bamboo joint with White A, Black 8 and White B. Black will skip lightly to C next and Black’s moyo in the bottom left is becoming very big.
+
+## Invade Just Before Territory Is Completed
+
+**Diagram 18** (Moves 46–51)
+
+[d2-18]
+
+When Black enlarged his lower left area with Black A, his prospective territory in the bottom left was almost complete. Since White was already slightly behind, he needed to do something about the lower left corner before it became too big and solid to deal with.
+
+Usually the ideal time to invade is *just* before territory is completed, and no sooner. If your opponent has already invested many stones in an area, your goals can be modest when invading.
+
+Once you live successfully, their stones will generally be working less efficiently than if you had invaded earlier. If there’s no way to live though, it means your invasion came too late. Timing is the hard part.
+
+White’s asking move at 46 was a good way to start, and when Black secured the corner with 47, White began to settle his group with 48 and 50.
+
+Black 51 was a dual purpose move which defended Black’s marked stones and attacked White’s group simultaneously.
+
+**Variation 51** (for Black 47)
+
+[v2-51]
+
+If Black extends at 1, White will be able to create a ko fight in the corner with 2 to 8 at any time.
+
+Even if Black wins the ko, White will be satisfied with gaining two moves in a row in another part of the board.
+
+White has too many possible ko threats, so Black can’t play like this.
+
+**Variation 52** (for Black 47)
+
+[v2-52]
+
+If Black descends to 3, White will still be able to create a ko in the corner later, and the best strategy for now is to tenuki and take the key point for power at 4.
+
+White 4 might look pedestrian, but it’s a formidable move which casts an imposing shadow over Black.
+
+It nips any plans Black may have had of capping at White 4 in the bud, and radiates power across the whole board.
+
+In more practical terms, the power White accumulates with 4 can be used immediately to invade at A, or start a fight at B. In fact, A and B are miai.
+
+Should White decide that he no longer wishes to fight with B, he can always start a ko with C later.
+
+**Variation 53** (for Black 47)
+
+[v2-53]
+
+If White decides to fight the ko in the corner, he can do so with 4 to 6 at any time.
+
+Once the shape is settled up to Black 3, the option of the ko is always there and isn’t affected by anything that happens in the center afterwards. That means this variation can be played much later in the game, if that’s what the situation demands.
+
+Instead of White 6, White A would die after Black B, White 10, Black at White 8, White at Black 9, Black C, White at Black 7 and Black D.
+
+**Variation 54** (for Black 51)
+
+[v2-54]
+
+It’s too early to wedge at Black 1 right now. White will respond with 2 to 8 and break through Black’s shape.
+
+Even though Black can play 7 and 9 in the process, he’s still not thick enough to use that power effectively against White’s marked stones at the bottom.
+
+However, we can see from this sequence that if Black is able to place more stones within the vicinity of 7 in sente, then cutting at 1 becomes a stronger aim.
+
+Therefore, a better strategy for Black is to attack White’s marked stones first, and look forward to cutting at Black 1 or attacking at A later, depending on how White plays at the bottom.
+
+## Some Things Are Too Good to Be True...
+
+**Diagram 19** (Moves 52–64)
+
+[d2-19]
+
+White 52 was a surprising and interesting move, typical of Lee Sedol’s style of play.
+
+Bumping with Black 55 was questionable, and led to an unsatisfactory result for Black. It would have been better for Black to bulge at A.
+
+White settled very easily at the bottom and the game became even again up to 64. Note that White can connect under at B if he has to.
+
+Black was still focusing on the wedge at C. He thought that reinforcing with Black 59 and taking sente to cut at C would be good enough. Unfortunately for Black, White’s responses in the actual game demonstrated the flaw in this plan, as we’ll see shortly.
+
+Even when you have mouthwatering tesuji in mind, it’s critical to maintain a detached and clear view of the whole board.
+
+**Variation 55** (for White 52)
+
+[v2-55]
+
+White 1 is the first move most players would think of to try to settle White’s group at the bottom, but the moves up to Black 12 show that it doesn’t work here.
+
+However, imagine for a moment that White already has a stone on the board at A (52 in the game). In that case White will be able to atari at B and capture Black’s cutting stone after 8.
+
+This was one of Lee’s aims when he played White 52 in the actual game. This is also the thought process that will enable you to find such moves yourself!
+
+**Variation 56** (for Black 55)
+
+[v2-56]
+
+Black 1 is better than A (55 in the game).
+
+White 2 and 4 are an interesting combination, but Black can still cut off the tail with 7 and capture the marked stones.
+
+This result would be good enough for Black.
+
+**Variation 57** (for Black 55)
+
+[v2-57]
+
+White can try to live by cutting at 4, but it’s very difficult to make two eyes up to Black 11.
+
+**Variation 58** (for Black 55)
+
+[v2-58]
+
+Sliding with White 2 looks like the best solution for White, but Black will be able to accumulate power with the moves to 11.
+
+White has to defend in gote with 12 (to prevent Black C), and that gives Black time to cap at 13.
+
+Black 13 attacks White’s marked group from above, while starting to develop a large moyo on the right side.
+
+Instead of Black 3, the bump at A is often good technique when White slides on the second line (e.g. at 2).
+
+However, if Black plays 3 at A in this case, White lives in style with 6, Black 7, White 4, Black B and White 10, so we can see that Black’s bump would be slack.
+
+## Strategy and Tactics Are Inseparable
+
+**Diagram 20** (Moves 65–74)
+
+[d2-20]
+
+Gu took sente and wedged with Black 65 (all according to plan), but the wedge wasn’t as powerful as it initially seemed. White’s atari at Black 67 no longer worked after Black C, so White 66 to 72 was the best option.
+
+However, when White haned at 74 the problem became clear. White was able to complete his corner territory and look after his weak group at the same time! It seems that Gu overlooked this possibility when planning to wedge at Black 65, and this was what caused his strategy to fall to shreds.
+
+Earlier in this chapter, we discussed how *strategy always trumps tactics*, but that doesn’t mean that tactics are unimportant. In fact, proficiency in tactics informs strategy by helping us to glean what is possible and dismiss ideas that are impossible. This may sound obvious once it is stated, but it is a critically important point where many players go wrong, and affects the clarity of your perception.
+
+You can envision the most wonderful strategy ever conceived, but if there’s no practical way to execute it you might as well be building castles in the sky. A curious corollary of this is that one way to improve your strategic planning is to focus on tactical skills—tesuji, life and death, haengma and fighting.
+
+Of course, strategy still trumps tactics, so you need to arm yourself with knowledge of strategic principles and experience in applying them, otherwise you won’t be able to make effective use of your tactical skills. If this all sounds very circular, that’s because it is. The distinction between strategy and tactics is useful, but arbitrary. They are two inseparable halves.
+
+Therefore, in Go and all other pursuits, the best approach is to focus on neither the big picture nor the details, but both. Don’t allow your thinking to be constrained just because others expect it of you.
+
+Above, we saw Variation 58, where Black took sente and capped at A. Attacking White’s entire group instead of slicing it in two would have been a better strategy in this game. Unfortunately, because of the cutting stone at White B, Black’s marked stones were now thin and attacking on a large scale was no longer viable. Knowing this, Black had to reconsider the whole board and form a new plan.
+
+**Variation 59** (for White 66)
+
+[v2-59]
+
+If White ataris at 1, he can still break through Black’s shape with the moves up to White 9. However, Black 10 is powerful and Black can prevent White’s groups from connecting in the continuation up to Black 18.
+
+White has to capture a stone with 19, after which Black 20 is a perfectly timed asking move. If White defends at 21, Black will have time to defend too, at 22.
+
+Now both of White’s groups are unsettled, so A and B are miai and one of White’s groups will die.
+
+If White plays 21 at A, Black at White 21 and Black 22 will be miai, so Black will play at B immediately and White’s left side group will still die.
+
+**Variation 60** (for White 74)
+
+[v2-60]
+
+If White simply plays 1, aiming to live, the descent at Black 2 makes miai of White 3 and Black 4.
+
+White can’t defend the corner at 3, because Black 4 and 6 are a powerful combination and White’s marked group will die.
+
+Therefore, White would have to play 3 at Black 4 instead, and the corner would be left open to a reduction or invasion later on.
+
+White would not be happy with this result.
