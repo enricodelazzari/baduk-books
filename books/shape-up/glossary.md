@@ -16,7 +16,7 @@ The terms of the translations of Shape Up!
 | arrowhead | punta di freccia | |
 | atari | atari | italic where the book has it |
 | attach-block shape | forma contatto-blocco | |
-| attach-extend pattern | schema contatto-estensione | as in glossary-5.md |
+| attach-extend pattern | schema contatto-estensione | |
 | attachment on top | attacco a contatto dall'alto | |
 | attachment, contact play | attacco a contatto, giocare a contatto | diagonal attachment = attacco a contatto in diagonale |
 | attack / defence | attacco / difesa | |
@@ -86,7 +86,7 @@ The terms of the translations of Shape Up!
 | edge | bordo | |
 | efficiency | efficienza | |
 | empty triangle | triangolo vuoto | |
-| enclosure | chiusura d'angolo, chiusura | one-point, two-point enclosure = chiusura con salto di uno, di due (as in glossary-15.md) |
+| enclosure | chiusura d'angolo, chiusura | one-point, two-point enclosure = chiusura con salto di uno, di due |
 | enclosure, enclose the corner | chiusura, chiudere l'angolo | one-point enclosure = chiusura con salto di uno |
 | endgame | finale | |
 | endgame play | mossa di finale | |
@@ -171,9 +171,8 @@ The terms of the translations of Shape Up!
 | outer strength | forza esterna | |
 | outnumbered | in inferiorità numerica | |
 | outside attachment | attacco a contatto dall'esterno | |
-| overconcentrated | troppo concentrato | as in glossary-5.md |
+| overconcentrated | troppo concentrato | |
 | overplay | mossa eccessiva | |
-| overplay, footsweep, follow-up | as in glossary-6.md | |
 | pancake | frittella | |
 | peep | peep | masculine, plural unchanged; to peep = fare un peep |
 | peep / clamp / throw-in | il peep / il clamp / il throw-in | to peep = fare un peep; plural unchanged |
@@ -186,7 +185,7 @@ The terms of the translations of Shape Up!
 | placement | piazzamento | |
 | play (noun) | mossa | |
 | play at A | giocare in A | |
-| play away | giocare altrove | as in glossary-5.md |
+| play away | giocare altrove | |
 | play down towards the edge | scendere verso il bordo | |
 | play hane at the head of two stones | gioca hane in testa a due pietre | proverbs use "tu"; the book speaks to the reader with "voi" |
 | point (score) | punto | |
@@ -215,7 +214,7 @@ The terms of the translations of Shape Up!
 | sabaki | sabaki | masculine, italic |
 | sacrifice | sacrificare, sacrificio | |
 | seal (the edge) | sigillare | |
-| seal off (the edge) | sigillare | as in glossary-6.md |
+| seal off (the edge) | sigillare | |
 | sector line | linea di settore | |
 | sente, atari, dan | unchanged | italic |
 | set pattern | schema fisso | |
