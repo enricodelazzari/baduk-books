@@ -1,0 +1,323 @@
+# Marzo (2): Un approccio tattico
+
+**Diagramma 5** (mosse 9–12)
+
+[d3-5]
+
+Avvicinarsi in basso, con Nero 9 in Bianco 12, è più comune, ma Lee scelse di ridurre Bianco con Nero 9.
+
+Nero 11 fu un modo tattico di affrontare l'apertura. Nero poteva anche continuare con 11 in A o in B, il che sarebbe stato più semplice. Giocare Nero 11 in Bianco 12, seguito da Bianco in Nero 11 e da Nero C, è un'altra tattica possibile.
+
+**Variante 23** (per Bianco 10)
+
+[v3-23]
+
+Giocare la pinza in Bianco 1 è un'altra strategia.
+
+Questo è un joseki ben noto e il risultato è soddisfacente per entrambi i giocatori, ma possiamo pensare che Lee avrebbe invece spinto verso il centro con Nero 6 in A.
+
+Rispetto alla forma della variante successiva, la posizione di Nero nell'angolo è più sottile, con un po' meno territorio, e le mosse intorno a B sono una potenziale minaccia per Nero.
+
+Anche la posizione esterna di Bianco, però, è più sottile, quindi ciascuno dei due joseki ha i suoi pro e contro.
+
+Più avanti, se Nero è nei guai nell'angolo o la zona a sinistra diventa piccola, Nero può giocare a contatto in C per allargare il suo spazio per gli occhi. Di solito Bianco risponde a C in D, perché se gioca hane in E il taglio incrociato di Nero in D è difficile da affrontare.
+
+**Variante 24** (per Bianco 10)
+
+[v3-24]
+
+Dopo le mosse da Bianco 1 a 5, possiamo aspettarci che Nero spinga verso il centro con 6. In questa situazione è la mossa più appropriata.
+
+Le mosse da Bianco 1 a 17 formano un altro joseki, ma il risultato è leggermente migliore per Nero rispetto alla variante precedente.
+
+Il motivo è che più avanti Nero può invadere il lato superiore in A o in B. Esamineremo A nel capitolo 7 (agosto).
+
+Dopo Bianco 17, Nero può prendere il sente e sviluppare il suo moyo in basso.
+
+**Variante 25** (per Bianco 12)
+
+[v3-25]
+
+Bianco potrebbe anche considerare di stringere in una pinza Nero A (11 nella partita) con Bianco 1.
+
+Dopo le mosse fino a Nero 8, però, Nero ha buone continuazioni in B e in 10, e le mosse fino a 12 sono giocabili per Nero.
+
+La sequenza da Nero 2 a 8 fa parte di un joseki superato, e Bianco di solito completerebbe il joseki giocando 9 come atari in C.
+
+Il risultato locale dopo C è considerato leggermente migliore per Bianco, perché Bianco ha spessore e più avanti avvicinarsi con Bianco D sarà potente.
+
+Ricordate però che il goban è vasto, e se Bianco completa il joseki in C, Nero sarà contento di scivolare in B. Bianco 9 in questa variante lo impedisce, ma Nero è comunque soddisfatto.
+
+**Variante 26** (per Bianco 12)
+
+[v3-26]
+
+Bianco 1 si gioca spesso nelle partite con handicap, perché prende in pinza contemporaneamente A e B e impedisce a Nero di stabilire una formazione ideale sul lato sinistro.
+
+A prima vista sembra una tattica eccellente, ma l'esperienza pratica mostra che manca di severità.
+
+Nero risponderà con le mosse da 2 a 14 e, dopo che Bianco ha rinchiuso Nero con Bianco 15, Nero può svilupparsi rapidamente con 16.
+
+La pietra di Nero in A è ancora leggera e questo risultato è buono per Nero.
+
+Se studiate nel dettaglio le tattiche che riguardano gli angoli con il punto stella, scoprirete che *ai punti stella piace una pinza stretta*, a uno o a due punti (nella maggior parte dei casi). Ne parleremo ancora nel capitolo 6 (luglio).
+
+**Variante 27** (per Bianco 12)
+
+[v3-27]
+
+Bianco potrebbe considerare la pinza in 13, per evitare la variante precedente, ma Nero 14 è un punto chiave per la forza e Nero può contrattaccare con 18.
+
+Nella variante precedente, Bianco occupava il punto chiave per la forza in Nero 14 e connetteva Bianco 1 al resto del suo gruppo. Inoltre rinchiudeva Nero, il che di solito promette un profitto futuro anche se il gruppo non si può catturare.
+
+In questa variante, Bianco 1 è isolato e sotto attacco, e Bianco non ha un compenso sufficiente.
+
+**Variante 28** (per Bianco 12)
+
+[v3-28]
+
+Come abbiamo visto nel capitolo 2 (febbraio), rispondere alla pinza di Bianco in 1 proponendo uno scambio con Nero 2 è spesso una strategia semplice ed efficace.
+
+In questo caso, però, è troppo semplice e consegna l'iniziativa a Bianco. Ciò significa che in questa situazione è una cattiva strategia.
+
+Le mosse da Bianco 1 a Nero 10 seguono il joseki di base, ma le pietre di Nero in A e in B restano abbandonate a sé stesse.
+
+Invece di giocare honte in C, Bianco darà un calcio a Nero A con Bianco 11 e, se Nero estende in 12, prenderà il punto vitale in Bianco 13. Questo risultato è buono per Bianco.
+
+Ricordatevi di cercare il modo di far lavorare insieme le vostre pietre, come fa Nero nella variante precedente.
+
+**Variante 29** (per Bianco 12)
+
+[v3-29]
+
+È concepibile anche la pinza bassa di Bianco 1. È un tentativo un po' più forte di togliere a Nero lo spazio per gli occhi, ma rende anche più difficile muoversi verso il centro in seguito.
+
+Ci si possono aspettare le mosse fino a Nero 10, dopo le quali è difficile dire chi stia attaccando chi. Questo risultato è accettabile per Nero.
+
+Se più avanti Nero spinge in A, Bianco giocherà le mosse da B a F e scambierà 3 e 5 con Nero 2 e un po' di territorio.
+
+## Il monte Fuji è un vulcano
+
+**Diagramma 6** (mosse 13–18)
+
+[d3-6]
+
+Nero 13 e le pietre contrassegnate completarono una formazione ideale nota come monte Fuji. Ciononostante, Bianco era contento di giocare in alto e in basso, e l'apertura fino a 16 era ben equilibrata.
+
+Anche se la formazione del monte Fuji ha un bell'aspetto, in realtà è ancora piuttosto debole. Bianco può facilmente scompigliare la forma, più avanti, con mosse come A, B, C o D. Tecnicamente, il monte Fuji è ancora un vulcano attivo.
+
+In questa apertura giocare Bianco 14 in basso funzionava bene. Bianco poteva anche giocare in E, ma 14 nella partita era più pratico e rendeva più facile per Bianco assicurarsi il territorio in basso.
+
+Nero occupò i lati sinistro e destro, mentre Bianco prese il lato superiore e quello inferiore. Questo tipo di apertura, in cui i giocatori si limitano a prendere tutti i punti grossi, è piuttosto noioso. È insolito vedere aperture del genere nelle partite dei migliori professionisti, perché di solito cercano di ostacolare l'uno i piani dell'altro e giocano in modo più attivo.
+
+Nero 17 fu la prima mossa a contatto della partita. Lee Sedol era pronto a combattere e Gu Li ora aveva diverse opzioni. Estendere tranquillamente in Bianco 18 era la risposta migliore.
+
+**Variante 30** (per Bianco 18)
+
+[v3-30]
+
+Poiché anche la forma di Bianco in alto assomiglia al monte Fuji, le varianti seguenti vi daranno qualche idea su come si possa scompigliare una formazione del genere. Torneremo sull'argomento più avanti nel corso della partita.
+
+Se Bianco gioca hane in 1, ci si possono aspettare le mosse fino a Nero 8. Questa variante è concepibile per entrambi i giocatori.
+
+Poi Bianco può considerare di connettere in Nero 2, oppure di giocare atari in A...
+
+**Variante 31** (per Bianco 18)
+
+[v3-31]
+
+Connettere in Bianco 9 è un po' passivo.
+
+Nero sarà contento di catturare Bianco A in scala.
+
+**Variante 32** (per Bianco 18)
+
+[v3-32]
+
+In questo caso l'atari di Bianco 9 è la mossa corretta per Bianco, e il risultato fino a 13 è giocabile per entrambe le parti.
+
+Tuttavia...
+
+**Variante 33** (per Bianco 18) – 13 in a
+
+[v3-33]
+
+In questa partita, per Nero è meglio rispondere in Nero 12.
+
+Giocando così, Nero riesce a fare due mosse di seguito in basso, mentre Bianco risolve il ko.
+
+Questa variante favorisce Nero.
+
+**Variante 34** (per Bianco 18)
+
+[v3-34]
+
+Per Bianco è concepibile anche spingere verso il centro con Bianco 5.
+
+In generale, è buona tecnica spingere dal lato in cui si trova la propria pietra di taglio, invece che in A. Non è però una regola ferrea.
+
+Nero può costruire un muro al centro con 10 e 12, che funziona bene con il moyo che ha già.
+
+In questa apertura, questa non è una buona strategia per Bianco.
+
+**Variante 35** (per Bianco 18) – 19 in 12
+
+[v3-35]
+
+Giocare atari in Bianco 9 è un errore, perché Nero 12 è un abile tesuji di sacrificio.
+
+Il risultato dopo Bianco 19 (in Nero 12) è pessimo per Bianco, perché Nero diventa forte e potente al centro, in sente.
+
+Invece di Bianco 15, se Bianco prova a resistere con il triangolo vuoto in Nero 16, la sequenza Nero in Bianco 15, Bianco 17 e Nero A lascerà Bianco in una brutta situazione.
+
+**Variante 36** (per Bianco 18)
+
+[v3-36]
+
+In questo caso connettere in Bianco 5 non è una buona scelta.
+
+Fino a Bianco 9, Nero ha di fatto chiuso con un muro il lato superiore in sente, e può sviluppare un moyo profondo sul lato destro con 10.
+
+Se Bianco omette 9 e prende il sente per ridurre in anticipo il lato destro, Nero può iniziare in qualsiasi momento un ko con Nero A, Bianco 9 e Nero B.
+
+Per Nero è un ko da picnic. Perdere il ko non danneggerà gravemente la posizione di Nero, mentre Bianco soffrirà molto se lo perde: pessime notizie per Bianco.
+
+Dopo Nero 10, Nero può mirare a giocare in C più avanti.
+
+## Usa la forza per invadere
+
+**Diagramma 7** (mosse 19–35)
+
+[d3-7]
+
+Nero 21 era l'haengma corretto dopo 19 e Bianco 20. Se Nero si limita a estendere in Bianco 28, Bianco giocherà hane in A e lo scambio di 20 con Nero in Bianco 28 sarà buono per Bianco.
+
+Il tesuji incalzante di Nero in 23 è di solito buona tecnica, ma in questa partita sarebbe stato meglio giocare semplicemente in 25. Nero 31 si assicurò il territorio d'angolo e ridusse intanto lo spessore di Bianco verso il centro.
+
+Il grande territorio d'angolo di Nero può sembrare buono, ma il risultato complessivo favoriva Bianco. Bianco ottenne in alto grande spessore e molta forza, e questo rese sottili le pietre contrassegnate di Nero.
+
+Bianco usò la forza appena acquisita per invadere in 32. Dopo Nero 33, Bianco 34 fu un'abile mossa e Nero 35 era naturale.
+
+Invadere il lato sinistro non era urgente, perché c'erano debolezze sia in B sia in C, e Nero non poteva ripararle in modo efficiente con una sola mossa.
+
+La zona di Nero in basso a destra, invece, era quasi completa, e come già sappiamo il momento migliore per invadere è appena prima che il territorio sia completato.
+
+**Variante 37** (per Nero 19)
+
+[v3-37]
+
+L'hane di Nero in A (19 nella partita) fu abile.
+
+Il colpo di spalla in Nero 1 è troppo ordinario, e Bianco 2 e 4 formano una combinazione potente.
+
+Poi B e C sono miai per Bianco. Dopo Bianco 4, Nero non può ottenere un risultato decente.
+
+**Variante 38** (per Bianco 20)
+
+[v3-38]
+
+Se Bianco taglia in 1, ci si può aspettare la variante fino a Nero 16 e il risultato è equilibrato. Gu, però, forse pensò che il territorio d'angolo di Nero fosse troppo grande.
+
+Se Bianco gira in A, invece di giocare 11, Nero giocherà un doppio hane in B e il risultato sarà simile alla Variante 35 (che era buona per Nero).
+
+Al posto di Bianco 1, se Bianco gioca hane in 15 possiamo aspettarci Nero in Bianco 1, Bianco C, Nero 6 e Bianco in Nero 14, dopo di che Nero sarà felice di dare un calcio in D per attaccare Bianco E.
+
+**Variante 39** (per Nero 23)
+
+[v3-39]
+
+Se Nero si limita a spingere verso il bordo con 1, Bianco estenderà in 2 e Nero può assicurarsi l'angolo con l'hane in 3.
+
+Questo risultato è migliore per Nero rispetto a quello della partita, perché Bianco non acquista altrettanto spessore in alto.
+
+Al posto di Nero 1, connettere in A è *troppo* semplice, perché Bianco può collegarsi da sotto con un elegante kosumi in B.
+
+**Variante 40** (per Nero 35)
+
+[v3-40]
+
+Passando all'invasione di Bianco, se Nero connette in 1 (invece di 35 nella partita), Bianco può giocare la sequenza da 2 a 10 e ottenere un risultato soddisfacente.
+
+È importante notare come l'angolo di Nero diventi debole dopo che il kosumi di Bianco in 8 ha tolto la base a Nero.
+
+La cosa è un po' scomoda per Nero, perché ci sono punti di taglio in A e in B.
+
+**Variante 41** (per Nero 35)
+
+[v3-41]
+
+Se Nero blocca in 1, Bianco creerà delle debolezze con 2, per poi vivere con le mosse da 4 a 10.
+
+Il punto di taglio in A sarebbe fastidioso per Nero, quindi Lee non scelse questa variante.
+
+Al posto di Bianco 10, Bianco può anche giocare prima atari in B, ma Nero C renderebbe Nero più forte in basso e lascerebbe Bianco più sottile intorno a D.
+
+## In combattimento non esistono mosse forzanti
+
+**Diagramma 8** (mosse 36–37)
+
+[d3-8]
+
+Bianco 36 fu una mossa insolita e interessante. A quanto pare Nero voleva scambiare in sente 37 con A, prima di giocare in B. Nero 37 aveva qualcosa della mossa forzante, o della mossa che interroga l'avversario.
+
+Una volta che il combattimento è cominciato sul serio, però, non si può contare sulle mosse forzanti: si può solo proporre uno scambio.
+
+**Variante 42** (per Bianco 36)
+
+[v3-42]
+
+Se Bianco si limita a connettere in 1, il che è normale, Nero può prendere il sente con le mosse fino a Bianco 9 e rinforzare la sua posizione sul lato sinistro con Nero 10.
+
+Se più avanti Bianco gioca hane in A, il blocco di Nero in B mira a giocare in C. Questo significa che l'angolo di Nero è più forte, con più spazio per gli occhi di quanto ne avesse nella Variante 40.
+
+A quanto pare questa variante non piaceva a Gu, che giocò invece in D (Bianco 36 nella partita).
+
+**Variante 43** (per Nero 37)
+
+[v3-43]
+
+Se Nero risponde a Bianco A con la connessione di Nero 1, le mosse fino a Bianco 8 riconducono alla forma che abbiamo visto nella Variante 40.
+
+Per Bianco questa variante è migliore che giocare Bianco A in B (come sopra), perché la base di Nero è stata erosa.
+
+Ora, se Nero gioca hane in C, Bianco può rispondere con D, il che è più severo che nella variante precedente.
+
+È ciò in cui spera Bianco.
+
+**Variante 44** (per Nero 37)
+
+[v3-44]
+
+Invece di A (Nero 37), Lee avrebbe dovuto giocare in 1.
+
+Se Bianco scambia le mosse fino a Nero 7 e poi gioca a contatto in Bianco 8, Nero può resistere con 9 e 11.
+
+In questo modo Nero può catturare le pietre contrassegnate di Bianco con l'aiuto della sua pietra in Nero 1.
+
+**Variante 45** (per Nero 37)
+
+[v3-45]
+
+Per Bianco l'ordine delle mosse giusto è spingere prima verso il centro in Bianco 2.
+
+Se Nero gioca hane in 3, la mossa a contatto in Bianco 4 funziona di nuovo.
+
+Bianco sarà contento di questo risultato, che è simile a quelli delle Varianti 40 e 43.
+
+**Variante 46** (per Nero 37)
+
+[v3-46]
+
+Se Nero resiste ancora con l'hane in 5, Bianco sacrificherà le sue pietre con le mosse fino a 10.
+
+Questo risultato è giocabile per Bianco, perché Bianco ha evitato i cattivi scambi delle mosse da A a D, che abbiamo visto nella variante precedente.
+
+**Variante 47** (per Nero 37)
+
+[v3-47]
+
+Per Nero la strategia giusta è fare uno scambio con Nero 3.
+
+Bianco uscirà verso il centro con 4 e 6, ma il risultato complessivo non è cattivo per Nero.
+
+Nero avrà il sente per rinforzare il lato sinistro in A.

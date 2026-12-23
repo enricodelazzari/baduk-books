@@ -1,0 +1,233 @@
+# Marzo (6): Fai sempre un ultimo tentativo
+
+**Diagramma 23** (mosse 154–162)
+
+[d3-23]
+
+Bianco 154 e 156 furono mosse giocate al momento giusto, e Nero giocò 157 per catturare le pietre di Bianco in basso a destra senza un combattimento di ko né un seki.
+
+Nero 159 e 161 furono mosse forti e insistenti, che mostravano che Nero stava dando tutto.
+
+Se Nero non fosse riuscito a catturare il gruppo di Bianco, la partita sarebbe stata senza speranza per lui, quindi doveva giocare in modo severo. Anche quando una partita sembra persa, dovreste sempre fare un ultimo tentativo prima di arrendervi.
+
+Gu non continuò a giocare sul lato destro. Tornò con Bianco 162 ad attaccare in sente le pietre contrassegnate di Nero, con l'intenzione di rientrare più tardi sul lato destro. Era un'ottima idea, e Lee era nei guai.
+
+**Variante 114** (per Bianco 162)
+
+[v3-114]
+
+A Bianco piacerebbe deformare in sente la forma di Nero, prima di giocare il clamp in A, ma è troppo ottimistico.
+
+Nero resisterà con 2. Dopo di che, Bianco B è catturato e il gruppo di Nero è forte.
+
+Nero C non è più molto importante, perché Bianco ha catturato le pietre che stavano nei punti contrassegnati.
+
+Bianco non può scambiare così Bianco B con Nero C, e dovrebbe giocare il clamp in A senza indugio.
+
+## Usa il miai per mantenere il vantaggio
+
+**Diagramma 24** (mosse 163–174)
+
+[d3-24]
+
+Bianco 166 fu una mossa gentile ma efficace, che rese miai A e B. Bianco non aveva bisogno di salvare o catturare nulla, gli bastava mantenere il vantaggio.
+
+Nero 167 fu giocato non solo per salvare il gruppo di Nero sul lato sinistro, ma per tenere viva la possibilità di D. Bianco 168 e 172 erano le risposte corrette, e ora B e C erano miai.
+
+Nero 173 fu una mossa diabolica, tipica di Lee Sedol. L'attacco a contatto in Bianco 174 era la risposta giusta, e B e C erano ancora miai per Bianco.
+
+**Variante 115** (per Bianco 166)
+
+[v3-115]
+
+Se Bianco cerca di salvare le sue pietre sul lato destro con 1, Nero può giocare per catturarle con 2 e 4.
+
+Continuando...
+
+**Variante 116** (per Bianco 166)
+
+[v3-116]
+
+È una sequenza lunga, ma Nero riesce a tenere tutto insieme fino a 26.
+
+Tutte le pietre contrassegnate di Bianco sono catturate.
+
+**Variante 117** (per Nero 173)
+
+[v3-117]
+
+Se Nero rinforza il suo gruppo a sinistra con 1, Bianco può salvare le sue pietre sul lato destro con 2.
+
+Nero 3 non funziona più e la partita finirà qui.
+
+Questa variante rende più facile capire l'effetto della gentile mossa del cavallo di Bianco in Bianco A, che ora blocca la via di fuga di Nero.
+
+**Variante 118** (per Bianco 174)
+
+[v3-118]
+
+Se Bianco non difende il centro con 174 e cerca di catturare il gruppo di Nero con Bianco 1, Nero può tagliare in 2 e le pietre contrassegnate di Bianco al centro saranno catturate.
+
+## Non ci sono scorciatoie per il successo
+
+**Diagramma 25** (mosse 175–178)
+
+[d3-25]
+
+Bianco A (174) e 176 formarono una combinazione serrata, e la partita si avvicinava alla fine.
+
+Il taglio in Bianco 178 fu però un grave errore. Sembra che Gu volesse assicurarsi che tutto fosse in ordine prima di catturare il gruppo di Nero con B, ma questo taglio diventò un cattivo scambio.
+
+Quando la vittoria si avvicina, è incredibilmente forte la tentazione di chiudere la faccenda il più in fretta possibile. In quel momento, tutti i giocatori affrontano una lotta cruciale contro le debolezze della natura umana. Non ci sono scorciatoie, però, e dovete continuare a leggere e a giocare con la stessa intensità che vi ha portati fin lì, fino a quando l'ultima pietra tocca il goban e si posa nell'immobilità.
+
+**Variante 119** (per Nero 177)
+
+[v3-119]
+
+Se Nero taglia prima in 1, Bianco 4 è una buona mossa, e i punti di Nero 7 e Bianco 8 sono ancora miai per Bianco.
+
+Dopo Bianco 20, Bianco ha abbastanza libertà per vincere una corsa alle libertà contro le pietre contrassegnate, quindi Nero crolla.
+
+**Variante 120** (per Nero 177)
+
+[v3-120]
+
+Se Nero rinforza ora in 1, Bianco può comunque connettere in 2.
+
+Come potete vedere da queste varianti, Nero non ha alcun modo di vincere la corsa alle libertà.
+
+**Variante 121** (per Bianco 178)
+
+[v3-121]
+
+Invece di tagliare in A (Bianco 178), Gu avrebbe vinto facilmente la partita se avesse attaccato in 1.
+
+Nero non può fare due occhi, e neanche il taglio in 6 funziona.
+
+Se Nero gioca 10 in B, Bianco può girare in C. Al rigonfiamento di Nero in D, Bianco risponderà con il taglio in A.
+
+## Sii lento all'ira
+
+**Diagramma 26** (mosse 179–185)
+
+[d3-26]
+
+*Il buon soldato non è violento. Il buon combattente non è iroso. Il buon vincitore non è vendicativo.*
+
+—Lao Zi, *Dao De Jing*
+
+Nonostante il passo falso in Bianco A, Gu rimase calmo e mantenne l'equilibrio con 182. Quando sbagliate non dovete agitarvi o arrabbiarvi, o accumulerete errore su errore. Anche se Nero visse con 183, 185 era discutibile. In seguito non ci furono più occasioni per Nero.
+
+**Variante 122** (per Bianco 182)
+
+[v3-122]
+
+Se al posto di Bianco 182 Bianco attacca in 1 per catturare il gruppo di Nero, il taglio in 2 è l'inizio di un elaborato contrattacco.
+
+Con la sequenza fino a Bianco 9, Nero è riuscito a catturare in sente le pietre contrassegnate di Bianco.
+
+Dopo di che, Nero può tornare sul lato sinistro e creare un ko con le mosse da 10 a 14. Bianco potrebbe essere ancora in vantaggio, ma la partita è diventata molto complicata.
+
+*Nota: in una partita reale, Bianco prenderebbe il ko in A prima di proseguire con ciascuna delle mosse 5, 7 e 9. Così Nero è costretto a spendere minacce di ko. Quelle mosse sono state omesse qui solo per rendere più chiara la strategia complessiva.*
+
+**Variante 123** (per Nero 185) – 8 in a
+
+[v3-123]
+
+Nero avrebbe dovuto vivere con 1, invece che con A (185).
+
+È necessario rinforzare in Bianco 2, per cancellare il cattivo aji in B, e Nero può creare un ko sul lato sinistro con le mosse da 3 a 9.
+
+A questo punto per Nero è ancora molto difficile recuperare, ma con questa variante avrebbe potuto avere una possibilità. Qualcosa è meglio di niente.
+
+Se invece Nero 5 è l'hane in Bianco 6, Bianco colpisce il punto vitale in Nero 5 e ne nasce una corsa alle libertà del tipo “un occhio batte zero occhi”. Nero perde una corsa alle libertà di questo genere.
+
+**Variante 124** (per Nero 185)
+
+[v3-124]
+
+Se Nero si limita a giocare subito in 7, Bianco può giocare in 8 per evitare il ko.
+
+Le pietre di Nero sono catturate, ancora una volta, in una corsa alle libertà del tipo “un occhio batte zero occhi”.
+
+Il motivo per cui in una corsa alle libertà un gruppo con un occhio di solito batte un gruppo senza occhi è che il gruppo con l'occhio conta come proprie tutte le libertà in comune.
+
+Questo significa che, per vincere, il gruppo senza occhi deve avere più libertà esterne del totale delle libertà esterne e interne (in comune) del gruppo con un occhio.
+
+Per questo un occhio batte quasi sempre zero occhi (da cui il proverbio), ma non è una regola ferrea.
+
+## Un finale impeccabile
+
+**Diagramma 27** (mosse 186–219) – 195, 203 in a; 198 in 192
+
+[d3-27]
+
+Bianco 186 e 188 eliminarono la possibilità di un ko sul lato sinistro e misero in ordine l'angolo. Il finale procedeva liscio per Bianco, e 204 era il modo giusto di trattare il ko al centro.
+
+Il salto di Nero 207 e la mossa del cavallo di Bianco 208 erano miai. L'hane di Bianco in 210 fu un tesuji pulito, che garantiva il collegamento della pietra in 208.
+
+Nero non poteva catturare Bianco 208, quindi tornò sul lato inferiore con Nero 211. Bianco 218 fu un altro abile tesuji di finale e Nero 219 era la risposta migliore. Il finale di Gu Li fu impeccabile.
+
+**Variante 125** (per Bianco 204)
+
+[v3-125]
+
+Se invece Bianco taglia in 1, Nero può bloccare in sente con 2 e 6.
+
+Poi Nero salterà in A, e la partita tornerà piuttosto serrata.
+
+**Variante 126** (per Bianco 210)
+
+[v3-126]
+
+Bianco deve stare attento a non spingere prima in 1.
+
+Ora Bianco non può salvare la pietra in Bianco A, perché se gioca atari in B, Nero minaccerà uno snapback con C.
+
+**Variante 127** (per Nero 211)
+
+[v3-127]
+
+Se Nero dà tutto per catturare Bianco A, Bianco può rispondere con le mosse da 2 a 8.
+
+Nero non può connettere con 9 in Bianco 10, perché è a corto di libertà.
+
+Dopo che Bianco ha giocato doppio atari in 10, le sue pietre contrassegnate sono salve e la partita è finita (B e Bianco C sono miai).
+
+**Variante 128** (per Nero 219)
+
+[v3-128]
+
+Se Nero gioca atari in 1 dopo Bianco A (218), 2 e 4 sono sente.
+
+La sequenza fino a Bianco 10 sarebbe un disastro per Nero.
+
+## Gu Li afferra la sua prima vittoria
+
+**Diagramma 28** (mosse 220–222)
+
+[d3-28]
+
+**222 mosse: Bianco ha vinto per abbandono.**
+
+Bianco guadagnò qualche punto fino a 222, ed era in vantaggio di circa cinque punti sul goban quando Nero abbandonò.
+
+Fu una partita affascinante, dal primo momento fino alla fine. La prima battaglia cominciò quando Nero giocò in 17 (A), e il risultato fino a 31 (B) favoriva leggermente Bianco.
+
+L'attacco a contatto di Nero in 37 (C) fu molto interessante, ma avrebbe dovuto essere invece in Nero D. Nella sequenza che seguì Nero C, sacrificare con Bianco 62 (E) fu un'idea brillante, e Bianco si assicurò un netto vantaggio.
+
+Nero 91 (F) era discutibile, e Bianco aveva una posizione vincente dopo 102 (G). Lee si sforzò moltissimo di ridurre l'angolo in basso a sinistra di Bianco, e Gu giocò con troppa cautela. Questo diede a Lee la possibilità di recuperare.
+
+Nero 135 (H) fu però un errore cruciale, e la partita tornò presto difficile per Nero. Nero 147 (I) fu un altro errore di disattenzione, e diventò la mossa perdente. Nero non ebbe più occasioni.
+
+Per Bianco non fu comunque facile chiudere la partita, ma Gu riuscì a portare il vantaggio fino in fondo.
+
+Con la sua prima vittoria in tasca, Gu aveva fatto un passo importante verso la rimonta. Il punteggio era ora di 2–1 a favore di Lee.
+
+Se Gu avesse perso anche questa partita, per lui sarebbe diventata una sfida molto difficile, ma questa vittoria gli restituì fiducia nel suo finale contro Lee e gli tolse un po' di pressione mentale.
+
+La psiche di Lee, invece, stava subendo duri colpi: tre partite perse di fila, nel giro di una settimana. Per fortuna la partita successiva era di lì a un mese, quindi Lee aveva il tempo di riprendersi da questa disfatta.
+
+All'inizio del 2014, Lee aveva detto che il calendario dei tornei era troppo fitto. Probabilmente Gu la pensava allo stesso modo. Negli ultimi anni i nuovi tornei sono sempre di più, e il circuito professionistico è stancante per i migliori giocatori. In questa partita abbiamo visto alcune mosse disattente, cosa insolita per Lee e Gu.
+
+La partita successiva si sarebbe giocata in Corea, e l'atmosfera sarebbe stata molto diversa...

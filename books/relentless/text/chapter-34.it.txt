@@ -1,0 +1,281 @@
+# Marzo (5): Gioca con attenzione, non agire in fretta
+
+**Diagramma 17** (mosse 99–111)
+
+[d3-17]
+
+Il risultato fino a Bianco 100 era soddisfacente per Bianco. Se Bianco avesse giocato 100 in A, Nero avrebbe potuto fare buona forma con B, quindi in questa situazione la connessione solida in Bianco 100 era appropriata.
+
+Lee prese il sente e tornò ad attaccare Bianco sul lato destro con Nero 101, ma la cosa non preoccupò Gu.
+
+Girare con Bianco 102 dava un bello spessore, e Bianco era chiaramente in vantaggio. Poiché il risultato fino a Bianco 102 era un successo per Bianco, Lee disse in seguito che con Nero 101 avrebbe dovuto prima spingere nel punto di Bianco 102, e solo dopo giocare nel punto di Nero 101.
+
+Nero doveva sfruttare in qualche modo Nero C, prima che Bianco lo inghiottisse tutto intero. Nero 103 e 105 erano tipici dello stile di gioco di Lee, ma in questo caso il taglio in Bianco 106 era un forte contrattacco.
+
+Se al posto di Nero 101 Nero gioca in B, Bianco spingerà comunque verso il centro in 102 e mirerà ad attaccare più avanti il gruppo di Nero con il clamp in D.
+
+**Variante 93** (per Nero 103)
+
+[v3-93]
+
+Se Nero fa tenuki dopo Bianco A, per esempio per giocare in Nero 1, B è praticamente catturato dopo che Bianco rinforza l'angolo con 2.
+
+Anche se Nero cerca di scappare con 3, Bianco può facilmente tagliargli la fuga con 4 e Nero non potrà salvare il suo gruppo, perché Bianco è troppo spesso sul lato inferiore.
+
+**Variante 94** (per Nero 103)
+
+[v3-94]
+
+Nero può vivere facilmente nell'angolo dopo aver invaso in 1, ma Bianco contrattacca con 12 e il gruppo contrassegnato di Nero è sotto attacco.
+
+In questo caso Bianco non ha bisogno di preoccuparsi del punto di taglio in A, perché la sua posizione sul lato inferiore è già molto forte.
+
+**Variante 95** (per Bianco 106)
+
+[v3-95]
+
+Dopo l'attacco a contatto e il contro-hane di Nero con Nero A e B, Bianco 1 e 3 sono più comuni dell'atari di Bianco in Nero 2 (Bianco 106 nella partita), ma in questa situazione non vanno bene.
+
+Nero può vivere nell'angolo con le mosse da 4 a 10, e ha più punti che nella variante precedente.
+
+Questa variante è insoddisfacente per Bianco.
+
+**Variante 96** (per Nero 111)
+
+[v3-96]
+
+Se Nero gioca atari in 1, Bianco 2 è il punto vitale.
+
+Nero può cercare di gestire la situazione con 3, ma Bianco sarà felice di catturare le pietre contrassegnate senza alcuna difficoltà.
+
+**Variante 97** (per Nero 111)
+
+[v3-97]
+
+Catturare con Nero 3 è una mossa fiacca, che invita Bianco a farsi valere con 4.
+
+Sembra che Nero possa avere qualche possibilità contro l'angolo con 7 e 9, ma Bianco 10 e 12 sono mosse ingegnose, che difendono indirettamente l'angolo e intanto assestano colpi severi.
+
+Se Nero connette in A, Bianco toglie una libertà in B e le pietre di Nero in basso a sinistra sono tutte morte.
+
+**Variante 98** (per Nero 111) – 19 in 12
+
+[v3-98]
+
+Vale la pena di considerare anche Nero 11, ma Bianco 12 e 14 sono una combinazione di tesuji per collegarsi lungo il bordo.
+
+Anche dopo Bianco 20 il gruppo contrassegnato di Nero resta catturato.
+
+Per completezza: Nero spera di catturare l'angolo di Bianco con qualcosa come le mosse da A a E, ma 10 garantisce che Bianco possa collegarsi lungo il bordo, se ne ha bisogno.
+
+**Variante 99** (per Nero 111)
+
+[v3-99]
+
+Preoccuparsi troppo dell'angolo mette Bianco in ogni sorta di guai.
+
+Difendere in Bianco 10 lascia a Nero troppo margine, e 13 è un punto vitale.
+
+Nero ha due mezzi occhi dopo aver scambiato in sente 15 con Bianco 16, e può formare un occhio completo con le mosse da Nero 17 a 21.
+
+Se Bianco continua a cercare di catturare Nero con Bianco 22, il risultato fino a Nero 25 è un ko per la vita di entrambi i gruppi.
+
+**Variante 100** (per Nero 111)
+
+[v3-100]
+
+Poiché Nero 9 è un punto vitale in questa posizione, Nero dovrebbe pensare a scambiare prima 9 con Bianco 10.
+
+Tuttavia, Bianco 12 basta a distruggere la forma d'occhio di Nero, e Bianco 14 funziona ancora.
+
+Qui ci sono molte varianti possibili, ma Nero non può vivere dopo che Bianco lo ha accerchiato con 4.
+
+## Il caos sorride a chi è in svantaggio
+
+**Diagramma 18** (mosse 112–118)
+
+[d3-18]
+
+Nero A (111 nella partita) fu giocato con un tempismo molto sottile e Gu ripiegò con Bianco 112, che era un po' passivo ma comunque solido. La posizione era favorevole a Bianco, quindi qui giocò sul sicuro.
+
+Nero 113 e 115 erano inaspettati. Non è facile pensare di tagliare e combattere qui, perché la posizione di Bianco è già piuttosto forte. Lee è uno specialista di questo tipo di combattimento ravvicinato all'interno della sfera d'influenza dell'avversario.
+
+Bianco 116 fu lento, e Lee poté cominciare a complicare la partita. È esattamente quello che volete fare quando siete in svantaggio. Una partita caotica e imprevedibile favorisce il giocatore che sta già perdendo.
+
+Gu giocò con grande cautela per conservare il vantaggio, ma era troppo prudente.
+
+A Nero 117 era difficile rispondere. L'atari al centro, in Bianco 118, era la risposta corretta.
+
+**Variante 101** (per Bianco 112)
+
+[v3-101]
+
+Non c'è niente di sbagliato in Bianco 1.
+
+Nella partita, Gu può aver temuto che il peep in Nero 8 fosse sente.
+
+In quel caso, più avanti Nero potrebbe provare qualcosa come le mosse da 2 a 10. Pare che a Gu questa prospettiva non piacesse.
+
+**Variante 102** (per Bianco 116)
+
+[v3-102]
+
+Invece di catturare con Bianco 116 come nella partita, Bianco avrebbe dovuto giocare l'atari in 1.
+
+Se Nero estende in 2, Bianco può persino considerare di attaccare il gruppo contrassegnato di Nero con Bianco 5.
+
+Nero ha due gruppi deboli, e non sembra possibile che riesca a gestirli entrambi.
+
+**Variante 103** (per Bianco 118)
+
+[v3-103]
+
+Bianco non dovrebbe rispondere direttamente a Nero A.
+
+Se Bianco risponde in 1, Nero ha in serbo l'hane in 2 e il risultato fino a 14 è un grande successo per Nero.
+
+Nero ha ridotto in sente l'angolo in basso a sinistra e ha sviluppato la propria forza al centro.
+
+Bianco non può salvare 7 con B, perché Nero può fare una rete con C.
+
+**Variante 104** (per Bianco 118)
+
+[v3-104]
+
+Nel mezzo di questa sequenza, neanche il taglio in Bianco 3 porta a un buon risultato.
+
+Nero può giocare un doppio atari con 4 e scappare con 6 e 8.
+
+Qui Bianco non ha nulla da guadagnare dopo Nero 8.
+
+## Giocare troppo sul sicuro è rischioso
+
+**Diagramma 19** (mosse 119–126)
+
+[d3-19]
+
+Nero 123 fu una brillante mossa a più scopi e Bianco 124 avrebbe dovuto essere in A. Gu si concentrò troppo sul proteggere il suo vantaggio, lasciando che la partita si complicasse. Come fa notare Niccolò Machiavelli nel *Principe*, non riusciamo mai a “. . . sfuggire a un male senza cadere in un altro. La prudenza consiste dunque nel saper distinguere i gradi dello svantaggio, e nell'accettare come un bene il male minore.”
+
+**Variante 105** (per Nero 123)
+
+[v3-105]
+
+Nero può provare a salvare le sue pietre con 1, ma Bianco risponderà con 4 e 6.
+
+Tutte le pietre contrassegnate di Nero saranno catturate, perché Nero non ha dove andare sul lato inferiore.
+
+**Variante 106** (per Bianco 126)
+
+[v3-106]
+
+Se Bianco spinge verso il centro in 1, catturare con Nero 2 è una grossa mossa sente.
+
+È necessario rinforzare con Bianco 3, e dopo Nero 4 la partita sarebbe piuttosto serrata.
+
+C'è ancora un'ombra di cattivo aji sul lato sinistro, se più avanti Nero gioca in A.
+
+## Non cantare vittoria troppo presto
+
+**Diagramma 20** (mosse 127–135)
+
+[d3-20]
+
+Nero A, 129 e 131 formarono una combinazione delicata, e la partita diventò all'improvviso equilibrata. Il modo in cui Nero rese di nuovo giocabile la partita fu incredibile.
+
+Potete confrontare la situazione a Bianco 114 e a Nero 131, per vedere la differenza. Solo Lee Sedol poteva riuscire in un ribaltamento così magico contro Gu Li.
+
+Bianco 132 e 134 mostrarono il corretto ordine delle mosse in questo tipo di situazione, ma ormai il clima della partita era cambiato.
+
+Nero adesso aveva il morale alle stelle, perché il risultato fino a qui era un grande successo. Inoltre Gu si trovava ora sotto una certa pressione psicologica, per via dei suoi precedenti di “partite vinte” poi perse contro Lee.
+
+La connessione pendente di Nero in 135 fu però un errore. Nel go è di importanza cruciale non cantare vittoria troppo presto. Il momento in cui vi rilassate e vi crogiolate nel vostro vantaggio è il momento in cui lo perdete.
+
+**Variante 107** (per Bianco 132) – 7 in a
+
+[v3-107]
+
+È sbagliato che Bianco connetta in 1 senza prima spingere lui stesso nel punto di Nero 2.
+
+Nero 8 è una buona mossa per rinchiudere Bianco, e il risultato fino a Nero 10 è molto buono per Nero.
+
+Più avanti Bianco sarà costretto a togliere dal goban il gruppo contrassegnato di Nero con una corsa alle libertà, e perderà punti nell'angolo mentre Nero diventerà spesso al centro.
+
+**Variante 108** (per Nero 135) – 6 in a
+
+[v3-108]
+
+Prima Nero deve giocare in 1.
+
+Se Bianco gioca le stesse mosse della partita, girare con Nero 9 preparerà una strizzata e Nero prende il sente per giocare 15.
+
+Come potete vedere, Nero riesce a sigillare il centro in sente e intanto cancella anche l'aji sul lato destro.
+
+Questo risultato è ovviamente buono per Nero.
+
+**Variante 109** (per Nero 135) – 6 in a
+
+[v3-109]
+
+Saltare in Bianco 10 è la mossa giusta per Bianco, ma la partita è ancora giocabile per Nero.
+
+Rinforzare con Nero 15 è ottimo, e A non funziona più per Bianco.
+
+## Basta un attimo perché la speranza crolli
+
+**Diagramma 21** (mosse 136–146) – 142 in a
+
+[d3-21]
+
+Ora possiamo vedere che, rispetto alle varianti precedenti, Nero A era stato un errore. Nero avrebbe dovuto semplicemente giocare subito in 137.
+
+La spinta di Bianco 136 e l'hane in 146 furono mosse forti. Pare che Lee non avesse previsto Bianco 146.
+
+Tutto il duro lavoro di Lee Sedol andò in fumo quando inciampò in Nero A. Era tornato al punto di partenza.
+
+Potete recuperare con fatica, punto dopo punto, e afferrare l'occasione a due mani, ma se la vostra attenzione vacilla anche solo per un momento vi scivolerà tra le dita come polvere.
+
+**Variante 110** (per Bianco 146)
+
+[v3-110]
+
+Lee forse si aspettava che Bianco saltasse fuori con 1. In questo caso, Nero può mantenere una buona forma sul lato sinistro.
+
+Gu aveva giocato diverse mosse passive in basso a sinistra, ma giocò con vigore con l'hane in Nero 2 (Bianco 146 nella partita).
+
+Il clima della partita cambiò ancora una volta, a favore di Bianco.
+
+## Il go è un amico che non perdona
+
+**Diagramma 22** (mosse 147–153)
+
+[d3-22]
+
+La spinta di Nero in 147 fu un altro errore di disattenzione, e diventò la mossa perdente. Pare che a questo punto Lee fosse troppo stanco per mantenere la concentrazione. Aggiunse errore a errore.
+
+Il taglio in Bianco 148 era la risposta giusta per Bianco, e tutto il suo cattivo aji era scomparso.
+
+Nero riuscì a ridurre il territorio di Bianco con Nero 149 e 151, ma non bastava. Oltre al danno la beffa: Nero 153 diventò necessario, e così Bianco prese il sente.
+
+**Variante 111** (per Nero 147)
+
+[v3-111]
+
+Nero dovrebbe tagliare in 1, poi può ancora tornare a giocare 5.
+
+La partita però è di nuovo favorevole a Bianco, perché nella posizione di Nero ci sono debolezze in A e B.
+
+Da questo possiamo concludere che Nero C fu un grosso errore.
+
+**Variante 112** (per Bianco 148)
+
+[v3-112]
+
+Il piano di Lee era scambiare Nero A con Bianco 1, prima di tornare a Nero 2.
+
+In questa variante, Nero riesce a ridurre il territorio di Bianco di altri due punti con Nero A, ma questa lettura a senso unico era troppo ottimistica.
+
+**Variante 113** (per Nero 153)
+
+[v3-113]
+
+Se Nero non rinforza in Bianco 4 (Nero 153 nella partita), Bianco taglierà in 2 e per Nero sarà difficile gestire il suo gruppo sul lato inferiore.

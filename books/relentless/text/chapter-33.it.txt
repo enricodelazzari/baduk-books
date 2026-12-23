@@ -1,0 +1,289 @@
+# Marzo (4): Usa la forza per conquistare terre straniere
+
+**Diagramma 16** (mosse 87–98)
+
+[d3-16]
+
+Nero non riusciva a trovare una buona risposta a Bianco A, così tornò nell'angolo in basso a destra con Nero 87 e 89. Lee dovette ritenere che era troppo difficile per Nero combattere a dovere sul lato sinistro finché il peso del ko restava nell'angolo in basso a destra.
+
+Dato che Nero dovette tornare nell'angolo in questo modo, possiamo concludere che la partita non gli andava bene. Come corollario, possiamo anche dedurre che l'attacco a contatto di Nero in Nero B (37) era stato una mossa discutibile.
+
+Bianco 90 mostrò ancora una volta il delicato senso del gioco di Gu. Questo salto era eccellente perché riduceva l'influenza di Nero sul lato destro e insieme conservava a Bianco la possibilità di giocare più avanti in C.
+
+Nero faticava ancora a rispondere a Bianco A, e la mossa del cavallo di Nero 91 era discutibile. Il monte Fuji eruttò all'improvviso con Bianco 92 e 94! Questo taglio incrociato scatenò un severo contrattacco, ed era difficile per Nero reagire perché le posizioni contrassegnate di Bianco in alto e in basso erano fortissime.
+
+Dopo Bianco 98, possiamo vedere i risultati dell'invasione di Bianco in Bianco A. Invece di circondare territorio, come nella Variante 67, Bianco usò la sua forza per conquistare il monte Fuji e trasformarlo in proprio territorio.
+
+**Variante 68** (per Bianco 90)
+
+[v3-68]
+
+Se al posto di Bianco 90 qui sopra Bianco estende semplicemente in 1, Nero giocherà il tesuji al naso in 2.
+
+Se Bianco risponde con l'hane in 3, Nero farà contro-hane in 4, minacciando di giocare poi atari in A.
+
+Come vedremo qui sotto, tutte le pietre di Bianco sul lato destro rischiano di essere inghiottite in sente.
+
+È impedire tutto questo che rese così squisito Bianco 90 nella partita.
+
+**Variante 69** (per Bianco 90) – 9 in a
+
+[v3-69]
+
+Anche dopo che Nero ha giocato in A e in B, in basso a destra resta del cattivo aji.
+
+Dopo Bianco 1 e 3, Nero 4 è necessario per impedire a Bianco di collegarsi da sotto, e Bianco può creare un seki nell'angolo con 5 e 7.
+
+Se Nero cerca di catturare il gruppo di Bianco con Nero 8, Bianco potrà più avanti cominciare un ko giocando in a, e per Nero sarà un fardello pesante.
+
+**Variante 70** (per Bianco 90)
+
+[v3-70]
+
+Se Nero vuole evitare il seki o il ko nell'angolo, può vivere con 4. Questo permette a Bianco di collegarsi da sotto con 5 e 7.
+
+Se Nero cerca di catturare Bianco con Nero 8 e 10, la sequenza fino a 18 scorre in modo naturale.
+
+Poi...
+
+**Variante 71** (per Bianco 90)
+
+[v3-71]
+
+Il taglio in Bianco 21 è il tesuji decisivo, e per Nero è molto difficile continuare.
+
+Alla fine Bianco salva l'intero gruppo, dopo che 33 cattura in rete la pietra di taglio contrassegnata di Nero e Nero 30.
+
+Se invece Nero estende con 26 in Bianco 27, Bianco spingerà in Nero 26; dopo Nero 28, Bianco 29 e Nero in Bianco 21, ci si può aspettare che segua il taglio di Bianco in 31. Nero è in guai seri.
+
+**Variante 72** (per Bianco 90)
+
+[v3-72]
+
+Sulla base delle varianti precedenti, possiamo concludere che se Bianco non gioca in A (90 nella partita), Nero farà subito atari in 2 e catturerà su vasta scala il gruppo di Bianco in basso a destra.
+
+Se Bianco cerca ancora di mobilitare il suo gruppo nell'angolo con 3 e 5, ora Nero può giocare con calma in 6.
+
+Dopo Nero 12 il gruppo di Bianco è morto, perché la pietra di Nero in 2 rende inefficace il tesuji decisivo di Bianco della variante precedente.
+
+Questo è un chiaro esempio del valore della lettura.
+
+Esercitarsi con i problemi di vita e morte non aiuta soltanto a salvare o a catturare pietre. Permette di raccogliere informazioni sotto la superficie, che possono costituire la base di una strategia coerente su tutto il goban.
+
+**Variante 73** (per Nero 91)
+
+[v3-73]
+
+Se Nero gioca a contatto in 1, mirando a tagliare fuori il gruppo di Bianco, Bianco risponderà con la sequenza da 2 a 8.
+
+Bianco 6 è una mossa tranquilla, che poi rende miai A e 8.
+
+Nero alla fine cattura le pietre contrassegnate di Bianco, ma il territorio di Nero è tutto negli angoli in alto a destra e in basso a destra, e Bianco ha il vantaggio sul lato sinistro.
+
+Ora che abbiamo esaminato l'aji sul lato destro, torniamo a occuparci di Bianco B e vediamo come Bianco può usare la sua potente influenza per conquistare il monte Fuji.
+
+**Variante 74** (per Nero 91)
+
+[v3-74]
+
+Dopo Bianco A, di solito Nero cercherebbe di collegare le sue pietre con 1, ma in questo caso è difficile trovare un buon seguito dopo che Bianco si incunea in 2.
+
+A volte Nero può accontentarsi di giocare 3 e 5, ma in questo caso Bianco darà una testata in 6 invece di giocare atari in Nero 7 (se Bianco 6 è in Nero 7, Nero gioca B).
+
+Bianco 6 e 8 sono severi, perché la posizione di Bianco in alto è fortissima.
+
+La tattica di Bianco con le mosse da 2 a 12 riesce molto bene.
+
+**Variante 75** (per Nero 91) – 9 in a
+
+[v3-75]
+
+Ci si può aspettare l'atari di Nero 5. Per Nero è difficile cominciare un ko con 9 in A, perché Bianco ha più minacce di ko attorno a 14 e B.
+
+Se Nero si limita a connettere con 9 in a, Bianco ridurrà in sente il lato sinistro di Nero con le mosse da Bianco 10 a Nero 13.
+
+Poi Bianco può tornare sul lato destro con 14, e questa variante gli è favorevole.
+
+**Variante 76** (per Nero 91)
+
+[v3-76]
+
+Se Nero spinge verso il centro con 5, Bianco può ancora giocare 6 e 8, perché le sue pietre di taglio in 2 e 4 non possono essere catturate in scala.
+
+Questa sequenza è simile alla Variante 74 e si basa sulla stessa strategia: sfruttare il più possibile la forza di Bianco in alto, invece di seguire gli schemi di gioco consueti.
+
+Dopo Bianco 14 per Nero è molto difficile combattere, perché i suoi gruppi sono troppo deboli e la posizione di Bianco in alto è troppo potente.
+
+**Variante 77** (per Nero 91)
+
+[v3-77]
+
+Se Nero spinge verso il centro con 5, Bianco può giocare atari in 6.
+
+Il taglio in Nero 9 non porta a un buon risultato, perché tutte le scale sono favorevoli a Bianco.
+
+Dopo Bianco 10, A e B sono miai.
+
+**Variante 78** (per Nero 91)
+
+[v3-78]
+
+Neanche giocare atari in Nero 3 va bene.
+
+Bianco può facilmente sistemarsi sul lato sinistro con le mosse fino a 8, e il punto di taglio in A è un serio problema per Nero.
+
+Vi accorgete di come la potente influenza di Bianco si fa sentire in queste varianti?
+
+In certe posizioni, scambiare territorio con influenza con le mosse da Nero 1 a 7 darebbe a Nero un risultato ragionevole, ma qui la forza delle pietre contrassegnate di Bianco è così schiacciante che il muro di Nero finisce per essere sottile e pesante.
+
+Questa variante illustra il principio di *usare la forza per conquistare terre straniere* in modo ancora più chiaro di quanto faccia la partita.
+
+Invadere e combattere così è una strategia per trasformare in territorio la forza accumulata nelle vostre pietre.
+
+**Variante 79** (per Nero 91)
+
+[v3-79]
+
+È concepibile anche bloccare in Nero 5, ma Bianco sarà felice di inghiottire Nero A insieme al territorio d'angolo, con le mosse da Bianco 6 a 10.
+
+Poiché non riusciamo a trovare un buon seguito per Nero dopo l'attacco a contatto in 1, possiamo capire perché Lee non giocò 1 nella partita.
+
+**Variante 80** (per Nero 91)
+
+[v3-80]
+
+In questo caso, creare un pilastro di ferro in Nero 1 sarebbe stata la mossa migliore per Nero.
+
+Bianco darà un calcio in 2, e Nero può sistemare la posizione e consolidare il territorio con 3 e 5.
+
+Fino a Nero 13, la partita è ancora leggermente migliore per Bianco, ma il distacco si sta riducendo.
+
+**Variante 81** (per Bianco 92)
+
+[v3-81]
+
+Forse Lee si aspettava che Bianco uscisse con 1.
+
+In quel caso, Nero può rinforzare la sua posizione con 2 e 4, e questo sviluppo è soddisfacente per Nero.
+
+Naturalmente, nella partita Gu non seguì il piano di Nero.
+
+Continuando...
+
+**Variante 82** (per Bianco 92)
+
+[v3-82]
+
+Saltare con Nero 6 è calmo e solido, e il risultato fino a 8 è accettabile.
+
+Forse però pensate che Nero dovrebbe osare di più, per far rendere meglio le sue pietre? In quel caso...
+
+**Variante 83** (per Bianco 92)
+
+[v3-83]
+
+L'attacco a contatto in Nero 6 e il contro-hane in 8 sono comparsi nella Variante 80, e può sembrare che Nero possa ancora giocare così.
+
+Se Nero potesse giocare in questo modo e consolidare il suo territorio con le mosse fino a 16, sarebbe ancora meglio che nelle varianti precedenti. Come vedremo, però, Nero 6 è una mossa eccessiva.
+
+Bianco potrebbe connettere in A invece di giocare 9, ma Nero farebbe forma con 12 e sarebbe soddisfatto.
+
+**Variante 84** (per Bianco 92)
+
+[v3-84]
+
+Bianco non connetterà docilmente in Nero 12. Spingerà attraverso e combatterà con Bianco 11.
+
+Il taglio in Nero 12 è naturale, ma Bianco può aumentare in sente le sue libertà con le mosse da 13 a 19, prima di vincere la corsa alle libertà nell'angolo con 21 e 23.
+
+Notate che se Nero A fosse in B, come nella Variante 80, Nero potrebbe giocare 20 in C, e Bianco avrebbe una libertà in meno. In quel caso, Nero vincerebbe la corsa alle libertà.
+
+**Variante 85** (per Bianco 92) – 28 in 23
+
+[v3-85]
+
+Nero può ancora considerare l'hane in 20, ma la sua posizione è troppo sottile perché funzioni a dovere.
+
+Bianco 21 è una mossa interessante, che rende miai Nero 22 e Bianco 29.
+
+Tagliare in Bianco 23 e strizzare fino a Nero 28 è una sequenza serrata, che prepara la cattura in rete delle pietre di taglio di Nero con Bianco 29 e 31.
+
+Questo risultato è molto buono per Bianco.
+
+**Variante 86** (per Bianco 92)
+
+[v3-86]
+
+Nero può evitare la rete della variante precedente estendendo in 22.
+
+Il problema è che, se Bianco 21 è sente, Bianco può poi scendere in 23 senza connettere in A.
+
+Questo significa che anche Nero ha una libertà in meno che nella Variante 84, quindi 20 non ha guadagnato nulla.
+
+Bianco vince la corsa alle libertà con 25.
+
+**Variante 87** (per Bianco 92)
+
+[v3-87]
+
+Se Nero lascia che la pressione si allenti, bloccando una pietra con 18, Bianco può rilassarsi e connettere in 19.
+
+A e B sono miai per Bianco.
+
+**Variante 88** (per Bianco 92)
+
+[v3-88]
+
+Inserire l'atari in Nero 18 non cambia nulla di importante.
+
+Bianco può aumentare in sente le sue libertà con 21 e 23, prima di salvare la sua pietra dall'atari con 25.
+
+Ancora una volta, Bianco vince la corsa alle libertà.
+
+**Variante 89** (per Nero 95)
+
+[v3-89]
+
+Tornando alla partita, se Nero cerca di combattere con 1 invece di 95 (in Bianco 8), Bianco ha in programma di rispondere con 2 e 4.
+
+Anche se Nero può catturare Bianco 2 e 4, Bianco può uscire in 12 dopo aver giocato in sente 8 e 10.
+
+Nero A e le pietre contrassegnate sono stati abbandonati all'interno della sfera d'influenza di Bianco.
+
+Notate come gli scambi di Bianco B e 6 rendano più difficile per Nero sacrificare Nero A in modo efficace. Confrontate con la Variante 81.
+
+**Variante 90** (per Nero 95)
+
+[v3-90]
+
+Se invece Nero estende in 1, Bianco sfonderà con le mosse da 2 a 12.
+
+Nero A è isolato e il risultato è buono per Bianco.
+
+**Variante 91** (per Nero 95) – 29 in 16
+
+[v3-91]
+
+Potreste chiedervi se Nero possa resistere con la tattica estrema di 11 e 13.
+
+Nero 13 sembra difendere contemporaneamente dalle scale che partono sia in A sia in Bianco 14.
+
+Bianco, però, non si scompone. Può gestire entrambi i suoi gruppi con le mosse da Bianco 14 a 20, e collegarsi da sotto con 22, 24 e 26.
+
+Dopo che Bianco è sfuggito al pericolo immediato, il raviolo gigante di Nero si ritrova predigerito dentro lo stomaco di Bianco. Il merito è della forza di Bianco in alto.
+
+Tutte le pietre giocate da Nero dopo 13 sono catturate.
+
+**Variante 92** (per Nero 97)
+
+[v3-92]
+
+Combattere con Nero 1, dopo aver scambiato Nero A con Bianco B, è una tattica alternativa.
+
+Bianco giocherà 2 in sente e uscirà con 4.
+
+Nero 5 e 7 danno inizio a un contrattacco promettente. La rete di Nero 7 tecnicamente non funziona, ma con questa forma di solito non importa, perché Nero può danneggiare l'angolo di Bianco con Nero 21 se Bianco scappa.
+
+Ciononostante, l'umile spinta di Bianco 22 è una mossa forte.
+
+La sfera d'influenza di Bianco segnata con il quadrato è enorme, e le pietre di Nero segnate con il triangolo si ritrovano alla deriva e senza speranza, in mezzo a un mare di bianco.

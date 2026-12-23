@@ -20,7 +20,7 @@ White would like to deform Black’s shape in sente, before clamping at A, but t
 
 Black will resist with 2. After this, White B is captured and Black’s group is strong.
 
-Black C isn’t very important anymore, because White has captured the marked stones.
+Black C isn’t very important anymore, because White has captured the stones that were on the marked points.
 
 White cannot trade White B for Black C like this, and should clamp at A without delay.
 

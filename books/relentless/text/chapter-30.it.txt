@@ -1,0 +1,333 @@
+# Marzo (1): Chengdu
+
+**30 marzo 2014, Chengdu, Cina:** *Lee Sedol 9d (Nero) contro Gu Li 9d*
+
+**Diagramma 1** (mosse 1–222) – 142 in 109; 195, 203 in 173; 198 in 192
+
+[d3-1]
+
+## Chengdu
+
+La terza partita della sfida si giocò a Chengdu, nella provincia cinese del Sichuan, il 30 marzo 2014. Lee Sedol aveva il nero.
+
+Chengdu è una grande città della Cina occidentale, con una lunga storia di centro regionale: più di 2000 anni. Marco Polo la visitò nel XIII secolo, e oggi ospita grattacieli svettanti, una cucina infuocata e l'irresistibilmente tenero panda.
+
+Poiché Lee Sedol aveva vinto le prime due partite, avrebbe dovuto affrontare la terza con un vantaggio psicologico, ma poco prima di questa partita l'atmosfera della sfida cambiò bruscamente.
+
+Una settimana prima c'era stata una partita tra Gu Li e Lee Sedol alla 4ª Coppa Zhaoshang (vedi il capitolo 45). Il modo di giocare di Lee in quella partita mostrava che era in cattiva forma, e Gu vinse.
+
+Quando Lee non è in forma tende ad avere fretta e gioca mosse sottili e troppo orientate al territorio, invece di mosse solide che puntano sulla forza. Se guardate quella partita, avrete la sensazione che il gioco di Lee fosse diverso da quello della sfida presente. La Coppa Zhaoshang è un torneo a squadre, e probabilmente a nessuno dei due giocatori il risultato importava quanto di solito. Poco dopo, però, ci fu un'altra partita che cambiò l'andamento del Jubango in modo ancora più drastico.
+
+Gli ottavi di finale della 10ª Coppa Chunlan si svolsero appena due giorni prima di questa partita, e Gu e Lee furono di nuovo abbinati (per sorteggio). Quella partita fu diversa. Entrambi diedero il meglio e si poteva sentire l'intensità del loro spirito combattivo dall'inizio alla fine (vedi il capitolo 46).
+
+Nella Coppa Chunlan, Gu Li passò in vantaggio dopo un grosso scambio sul lato destro e conservò il vantaggio per quasi tutta la partita. Come al solito Lee Sedol recuperò verso la fine, con le sue caratteristiche mosse feroci e potenti, e quasi la ribaltò. Gu riuscì comunque, in mezzo al caos, a mantenere il più esiguo dei vantaggi. Lee sapeva che stava perdendo di mezzo punto e che non c'era modo di recuperare, quindi abbandonò.
+
+Vincere quelle due partite sembrò restituire fiducia a Gu Li e alleviare la pressione mentale che sentiva nel giocare contro Lee Sedol in questa sfida. Lee Sedol, al contrario, subì un duro colpo psicologico ed ebbe solo un giorno per ritrovare la calma prima che il Jubango riprendesse.
+
+Noi esseri umani siamo creature emotive. Anche per i professionisti può essere difficile scacciare dalla mente una sconfitta precedente ed essere completamente nel presente, soprattutto quando tra una partita e l'altra non c'è molto tempo. Se non ci riuscite, però, continuerete a giocare la partita precedente in qualche angolo della mente, consumando energie e distraendovi dalla partita in corso. Essere un forte giocatore di go, specialmente un professionista, significa anche sviluppare la solidità mentale necessaria per riuscirci, ma siamo tutti umani.
+
+Alla luce delle sue due sconfitte recenti, alcuni commentatori sostenevano che Lee stesse risparmiando energie e resistenza per il Jubango e che, se avesse vinto quello, il dolore dei recenti fallimenti si sarebbe semplicemente dissolto...
+
+## Ciò che si piega non è sempre debole
+
+**Diagramma 2** (mosse 1–4)
+
+[d3-2]
+
+*Cedi e vincerai; piegati e sarai diritto; svuotati e sarai pieno.*
+
+—Lao Zi, *Dao De Jing*
+
+Nel capitolo 2 (febbraio), Nero giocò 3 in A e abbiamo discusso la possibile risposta di Bianco in B. In questa partita Nero giocò 3 rivolto verso il suo punto stella in 1, e Bianco cambiò di conseguenza la sua impostazione con 4. Creare una formazione a due stelle con Bianco 4 è la scelta più popolare in questa apertura.
+
+Dopo Nero 3, Bianco non si preoccupa più tanto che Nero si avvicini in C, e la sua attenzione si sposta invece sul potenziale del moyo che Nero presumibilmente costruirà (per esempio, se Nero gioca l'apertura cinese in D).
+
+Abbiamo accennato ai vantaggi strategici di Bianco 2 nei capitoli 1 (gennaio) e 2 (febbraio), e se avete esplorato le varianti di quei capitoli forse la flessibilità di 2 vi è già evidente.
+
+La cosa importante da capire è il modo in cui Bianco, con 2, si tiene aperte le possibilità. Se Nero gioca 3, Bianco 4 si adatta bene alla posizione. Se invece Nero 3 è in A, Bianco 4 in B è una risposta armoniosa. Naturalmente sono possibili anche altre mosse. Il go non è così semplice.
+
+Influire sulla forma dell'apertura è un privilegio di chi muove per primo, ma qualche lettore potrebbe non gradire che Bianco balli al passo di Nero. Forse preferireste che Bianco 4 fosse un avvicinamento immediato dalle parti di E?
+
+In apertura c'è grande libertà, quindi potete scegliere qualsiasi mossa vi attragga. Capite però che adattarsi con naturalezza alle scelte di Nero non è debolezza. Una strategia del genere ha un suo sottile potere, come l'acqua che consuma lentamente la pietra.
+
+Nelle aperture contemporanee Nero usa di rado la formazione a due stelle, perché i professionisti la trovano troppo semplice. È comunque una formazione agile per Bianco, che gli lascia le mani libere per affrontare qualunque cosa accada. Poiché Nero ha la prima mossa e Bianco ha il komi, la tendenza è che Bianco punti su equilibrio e flessibilità, più che sul territorio immediato.
+
+## L'apertura cinese
+
+**Diagramma 3** (mosse 5–6)
+
+[d3-3]
+
+Lee Sedol iniziò la partita con la forma classica dell'apertura cinese, con Nero A, B e 5.
+
+Non è l'apertura preferita di Lee, ma a quanto pare cercava di schiarirsi le idee giocando qualcosa di diverso. Tra le aperture, quella cinese è relativamente semplice e affidabile.
+
+**Variante 1** (per Bianco 6)
+
+[v3-1]
+
+A Gu Li, invece, piace giocare la formazione a due stelle contro l'apertura cinese, e di solito continua con la chiusura d'angolo di Bianco 1.
+
+È un modo solido di ridurre il potenziale di Nero nella parte bassa del goban.
+
+Dal 2005 in poi Gu giocò spesso Bianco 1, che diventò piuttosto popolare tra i professionisti. Parleremo di questa apertura “alla Gu Li” nel capitolo 5 (maggio).
+
+**Variante 2** (per Bianco 6)
+
+[v3-2]
+
+Avvicinarsi dal lato più ampio con Bianco 1 è un'altra strategia popolare per ridurre il potenziale dell'apertura cinese di Nero.
+
+Se Nero chiude l'angolo con 2, è naturale estendere in Bianco 3, e ora tocca a Nero ridurre il moyo di Bianco con Nero 4.
+
+Poi Bianco può continuare con A o B, e mira a invadere più avanti in C. Al posto di Bianco 1, Bianco D è un'idea simile che porta a un'altra partita.
+
+**Variante 3** (per Bianco 6)
+
+[v3-3]
+
+Estendere subito in Bianco 1 è una strategia più flessibile, perché Bianco evita di scambiare A con B. Così conserva la possibilità di entrare più avanti in B nella formazione cinese di Nero.
+
+A seconda di come si sviluppa la partita, Bianco potrebbe ancora avvicinarsi in A, ma per ora la sua strategia è aspettare e vedere. Naturalmente, questo lascia a Nero anche la possibilità di avvicinarsi in C, a un certo punto, per espandere il suo moyo.
+
+Torneremo su questa mossa nel capitolo 8 (settembre).
+
+**Variante 4** (per Bianco 6)
+
+[v3-4]
+
+Avvicinarsi dall'interno con Bianco 1 va contro la direzione di gioco.
+
+Per Bianco è meglio avvicinarsi dal lato più ampio con A (come nella partita). Il motivo è che il potenziale di Bianco sul lato destro è già limitato da Nero B.
+
+Dopo che Nero ha messo sotto pressione Bianco con le mosse da Nero 2 a 6, Bianco si sente alle strette e Nero sta sviluppando potenziale da entrambe le parti. Il gruppo di Bianco non è ancora sistemato e Bianco dovrebbe poi difendere in C o in D. Nero mira a ingrandire presto il suo moyo in E.
+
+In conclusione, è troppo presto per giocare in Bianco 1. Bianco dovrebbe aspettare che le zone in alto e in basso sul goban siano più definite, e a quel punto 1 potrebbe diventare giocabile.
+
+**Variante 5** (per Bianco 6)
+
+[v3-5]
+
+L'avvicinamento basso di Bianco 1 è l'opzione peggiore che prenderemo in esame in questa discussione.
+
+Nero può rendere pesante Bianco dandogli un calcio con Nero 2, e Bianco non può stabilire una base comoda perché Nero A lo stringe già in una pinza.
+
+Nero svilupperà le sue posizioni da entrambe le parti mentre Bianco fugge verso il centro. La maggior parte delle pietre che Bianco gioca in questa zona finirà per occupare dei dame.
+
+Forse ricorderete che le *Dieci regole d'oro del go* ci consigliano: “Non avere fretta di invadere”.
+
+È proprio il tipo di situazione da cui il proverbio mette in guardia. Fate sempre attenzione a non entrare nella sfera d'influenza dell'avversario in modo avventato, o troppo in profondità.
+
+**Variante 6** (per Bianco 6)
+
+[v3-6]
+
+Bianco 5 e 7 costituiscono una tecnica più raffinata per gestire in modo flessibile il gruppo debole di Bianco, ma Nero riesce comunque a svilupparsi da entrambe le parti mentre attacca.
+
+L'invasione iniziale di Bianco in 1 tradiva un atteggiamento invidioso, e nessuna brillantezza tattica può rimediare a un errore strategico di fondo di questa natura.
+
+**Variante 7** (per Bianco 6)
+
+[v3-7]
+
+Avvicinarsi in Bianco 1 è un altro esempio di gioco sul lato stretto. Nero A fa già da pinza, quindi qui il potenziale di Bianco è molto piccolo.
+
+Nero 2 è la risposta più comune quando Nero ha una pietra in Nero A, e 6 mantiene la pressione.
+
+Bianco può stabilire una piccola base con 7, e le mosse da Nero 8 a Bianco 17 formano un joseki di mediogioco. Il risultato, però, favorisce Nero, perché anche qui è troppo presto per entrare nella sua sfera d'influenza.
+
+Nero 18 è un modo tranquillo di sviluppare la zona di Nero in alto a destra, e il risultato favorisce Nero. Invece di Nero 18, Nero vorrebbe anche estendere in B, ma il suo vantaggio sarà meno sicuro se permette a Bianco di avvicinarsi in Nero 18.
+
+**Variante 8** (per Bianco 6)
+
+[v3-8]
+
+Nero 2 è un'altra buona idea, perché dopo Bianco 7 Nero ha già chiuso la porta del suo territorio in basso a destra.
+
+Così Nero ha mano libera per sviluppare un moyo in alto a destra.
+
+Se Bianco non esce con 9, Nero può rinchiuderlo in A.
+
+Notate come A collegherebbe in modo largo Nero 2 e 8 con un salto di due e una grande mossa del cavallo. Questo è ciò che bisogna cercare quando si mira a rinchiudere un gruppo, o si minaccia di farlo.
+
+All'apertura cinese sono dedicati interi libri, quindi qui non entreremo in altri dettagli.
+
+## Molte sono le vie del successo
+
+**Diagramma 4** (mosse 7–8)
+
+[d3-4]
+
+Nero difese in 7, cosa comune in questa apertura, e Bianco estese semplicemente in 8 in alto.
+
+La maggior parte dei professionisti smise di giocare Bianco 8 perché rende facile per Nero invadere più avanti in A. Questo però non significa che Bianco 8 sia una cattiva mossa: i professionisti tendono solo a dare molto valore ai contanti in banca.
+
+Se più avanti Nero ha una pietra intorno a B, può anche scambiare C con D nel quadro di una strategia di grande moyo. Se invece i giocatori seguono il joseki prevalente, con Bianco 8 in E, Nero F e Bianco D, Nero non può invadere e può solo sviluppare il centro più tardi (per esempio con una pressione in G). Questo limita le opzioni di Nero.
+
+Ci sono molti modi efficaci di giocare a go, e moltissime strade inesplorate. Anche nel mediogioco, il caleidoscopio di strategie possibili lascia senza fiato, quindi non dovreste mai lasciarvi ingannare e credere che esista una sola mossa possibile.
+
+Forse noi giocatori di go siamo troppo affezionati all'espressione “l'unica mossa”. In pratica, le situazioni in cui c'è davvero una sola mossa praticabile sono molte meno di quelle in cui si può scegliere.
+
+Molte sono le vie del successo, e si ramificano di continuo. Vediamo qualche esempio concreto...
+
+**Variante 9** (per Nero 7)
+
+[v3-9]
+
+...ma prima occupiamoci di Nero 1, che non si armonizza con l'apertura cinese standard. È difficile trovare una buona risposta dopo che Bianco ha invaso in 2.
+
+Bloccare in Nero 3 sembra aiutare Nero a sviluppare il lato destro, ma Bianco potrà ridurre con A, B o C, quindi il moyo di Nero sul lato destro dà l'impressione di essere sbilanciato.
+
+Questo joseki si gioca di solito quando Nero ha una pietra alta sul lato destro, dalle parti di C. Non funziona altrettanto bene quando la pietra di Nero è bassa (in D o in E).
+
+**Variante 10** (per Nero 7)
+
+[v3-10]
+
+Neppure bloccare dall'altra parte con Nero 3 è buono, ed è per questo che Nero preferisce giocare 1 in A.
+
+Il joseki fino a Bianco 10 è naturale, ma Nero B finisce in una posizione scomoda. Ora Nero vorrebbe che Nero B fosse in C.
+
+Anche se si dice che i joseki diano un risultato pari, questo è vero solo nel contesto locale.
+
+La vostra strategia dev'essere flessibile e deve tener conto di tutte le pietre che sono già sul goban.
+
+Un approccio rigido, magari con un joseki preferito, non è buono, perché può non adattarsi alla posizione e le vostre pietre diventeranno facilmente inefficienti.
+
+Se terrete la mente aperta all'esistenza di molte vie, avrete la libertà di provare cose nuove. È una cosa impegnativa ed entusiasmante insieme.
+
+**Variante 11** (per Bianco 8)
+
+[v3-11]
+
+Scivolare in Bianco 1 fu a lungo la mossa più comune in questa apertura. Nero può scegliere più tardi tra risposte locali come A, B e C, a seconda della situazione generale.
+
+Non è ancora chiaro quale sia la risposta migliore in alto a destra, quindi ora Nero potrebbe fare tenuki e giocare dalle parti di D o di E. L'idea è vedere come risponde Bianco.
+
+È un punto importante e sottile: dato che le vie sono molte, a volte è meglio non impegnarsi in nessuna via particolare, né sistemare la forma, finché non si vede come si sviluppa il goban altrove.
+
+Poiché ignorare Bianco 1 si rivelò efficace per Nero, alcuni giocatori cominciarono a sperimentare Bianco 1 in A...
+
+**Variante 12** (per Bianco 8)
+
+[v3-12]
+
+L'invasione di Bianco in 1 è molto severa, il che la rende difficile da ignorare. Dividere le pietre di Bianco con Nero 2 è una risposta di buon senso.
+
+Se Nero gioca 2 in A, Bianco si limiterà a connettere in Nero 2. In tal caso il gioco di Nero sarebbe considerato lento e Nero B finirebbe per essere troppo concentrato.
+
+La variante fino a Nero 10 è un frammento di un joseki ben noto.
+
+**Variante 13** (per Bianco 8)
+
+[v3-13]
+
+Bianco 11 è il frutto di ricerche recenti e si può considerare una specie di prototipo di joseki.
+
+I libri di joseki ci dicono che ora Bianco deve vivere nell'angolo con A, ma il goban è più vasto del solo angolo ed è concepibile anche svilupparsi rapidamente con 11 e 13.
+
+Dopo Nero 14, Bianco può fare tenuki e il risultato è equilibrato.
+
+Poiché Bianco ha in gran parte sistemato in sente la forma dell'angolo in alto a destra, ora ha più informazioni su come giocare altrove sul goban...
+
+**Variante 14** (per Bianco 8)
+
+[v3-14]
+
+Per esempio, Bianco potrebbe usare il sente per limitare il grande moyo di Nero e svilupparsi rapidamente con Bianco 15 e 17.
+
+Il gruppo contrassegnato di Bianco è più resistente di quanto sembri, perché scendere in A è sente, ma cosa succede se Nero vuole catturare l'angolo, per “punire” Bianco?
+
+Un proverbio del go ci dice che “nell'hane c'è la morte”, quindi Nero 18 sembra essere il punto vitale per la vita e la morte, eppure Bianco non è ancora del tutto catturato.
+
+Bianco può ignorare Nero 18 in cambio di un altro punto grosso in Bianco 19, e più avanti ha ancora una possibilità di vivere nell'angolo (vedi la variante qui sotto).
+
+Nero 20 cattura l'angolo, ma Bianco riprende il sente e ha la posizione migliore. È possibile perfino rinunciare a cinque pietre e a un angolo, se si ottiene un compenso sufficiente! Molte sono le vie del successo.
+
+**Variante 15** (per Bianco 8)
+
+[v3-15]
+
+In questo momento è troppo presto per giocare nell'angolo, ma più avanti Bianco può ancora fare un ko con le mosse da 19 a 23.
+
+Il ko è pesante per Nero, quindi, se Bianco gioca 19 adesso, neppure Nero dovrebbe affrettarsi a iniziare il ko.
+
+Anche se Nero vincesse il ko, il risultato non sarebbe così impressionante, perché Bianco potrebbe giocare due mosse altrove.
+
+Se invece è Bianco a vincere il ko (in A), i suoi gruppi deboli contrassegnati diventeranno collegati e forti.
+
+Bianco ha anche alcune minacce di ko locali, a cominciare da B.
+
+**Variante 16** (per Bianco 8)
+
+[v3-16]
+
+Se Nero non vuole combattere il ko, può giocare le mosse da 20 a 26 nel finale, ma non è bene farlo troppo presto, perché le pietre contrassegnate di Bianco diventano forti.
+
+Se al posto di Bianco 25 Bianco connette in Nero 26, Nero toglierà una libertà in A. Bianco sarà allora troppo a corto di libertà per tagliare in 25, e le sue pietre d'angolo saranno catturate.
+
+**Variante 17** (per Bianco 8)
+
+[v3-17]
+
+Poiché in questa fase giocare in A per catturare l'angolo non funziona come si deve, per Nero è meglio invadere dalle parti di 18.
+
+La posizione di Nero in alto a destra è piuttosto solida e potente, quindi Nero vuole usarla per attaccare.
+
+Dopo che Nero ha giocato in 18, si vede che le pietre contrassegnate di Bianco sono relativamente sottili e deboli. Nero progetta di attaccare le pietre contrassegnate oppure (se Bianco le difende) di usare Nero 18 per trarre profitto in alto a sinistra.
+
+Abbiamo chiamato Nero 18 un'invasione, ma quando un'invasione è sostenuta da tanta forza nelle vicinanze è possibile ribaltare gradualmente la situazione e strappare l'iniziativa all'avversario. Quando potete, dovete passare dalla difesa all'attacco.
+
+**Variante 18** (per Bianco 8)
+
+[v3-18]
+
+Se Nero scende in 12, invece di giocare hane in A, le varianti che abbiamo appena esplorato non funzionano più. Il motivo è che B non è sente per Bianco.
+
+In questo caso Bianco dovrebbe rinforzare l'angolo con 13.
+
+Ora le scelte possibili sono molte. Per esempio, Nero può giocare la pinza di 14 e farsi forza per combattere dopo il taglio di Bianco in 17.
+
+Le mosse fino a Nero 22 sono giocabili per entrambe le parti.
+
+**Variante 19** (per Bianco 8)
+
+[v3-19]
+
+È possibile anche difendere il punto di taglio con Nero 14.
+
+Bianco sarà contento di estendere lungo il lato superiore con 15, ma Nero avrà il sente per espandere il suo moyo in basso.
+
+Anche questa variante è giocabile.
+
+**Variante 20** (per Bianco 8)
+
+[v3-20]
+
+Se Nero gioca subito in 8, invece della mossa a contatto in A, Bianco può dare un calcio in 9 in sente prima di avvicinarsi in 11.
+
+Questa variante è ancora giocabile per Nero ma, dato che il lato destro resta aperto, la maggior parte dei giocatori non ne sarebbe contenta quanto della Variante 12.
+
+Invece di Nero 8, è concepibile anche avvicinarsi in B.
+
+**Variante 21** (per Bianco 8)
+
+[v3-21]
+
+È possibile anche spingere da sotto con Nero 6.
+
+L'idea di Nero 6 è che impedisce a Bianco di bloccare nello stesso punto.
+
+Bianco giocherà comunque le mosse da 7 a 9, ed estendere in 13 è una mossa interessante che mette a nudo dei punti di taglio nella posizione di Nero.
+
+Bianco prende il sente dopo Nero 16, ed è un'altra partita.
+
+**Variante 22** (per Bianco 8)
+
+[v3-22]
+
+La bocca di tigre di Bianco 5 dà l'impressione di essere un po' fuori posto in questa apertura, perché Nero può giocare in sente la sequenza da 6 a Bianco 13 prima di estendere in Nero 14.
+
+Notate come, per via dello scambio di Nero 6 con Bianco 7, A non sia più sente per Bianco. Inoltre, anche se Bianco B sarà grosso più avanti, giocarlo adesso è troppo lento.
+
+Nell'analisi precedente abbiamo appena scalfito la superficie, ma speriamo che questa illustrazione pratica delle molte vie vi aiuti ad allargare la percezione delle innumerevoli possibilità del go.
