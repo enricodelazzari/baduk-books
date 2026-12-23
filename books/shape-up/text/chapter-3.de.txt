@@ -1,0 +1,493 @@
+# Kapitel Drei: Spiel auf engem Raum 1
+
+Stellen Sie sich vor, Sie ziehen in eine große Stadt. Anfangs legen Sie jeden Weg mit dem Auto oder zu Fuß zurück. Nach einer Weile finden Sie heraus, wie man die öffentlichen Verkehrsmittel benutzt, und Ihr Leben wird ein wenig leichter, wenn auch weniger individualistisch. Das gehört zu der Erfahrung, in Ihrer städtischen Umgebung heimisch zu werden.
+
+Dieses Kapitel und die beiden folgenden bilden das Herzstück unserer Auffassung von Form. Danach, in den Kapiteln 6 bis 12, behandeln wir besondere Themen, die zu bestimmten Arten des Kampfes gehören. Zuerst aber versuchen wir, die Grundprinzipien des Spiels auf engem Raum festzuhalten. Um sich als Go-Spieler „zu Hause“ zu fühlen, muss man nach und nach die verborgene Landkarte kennenlernen, nach der die Steine aufeinander wirken. Wie unser Bild andeutet, kann das ein langsamer Vorgang sein, bei dem man manche Gewohnheiten ändern und sich stärker den üblichen Mustern anpassen muss.
+
+Die Vorstellung vom Kämpfen, die wir in Kapitel 2 verwendet haben, muss erweitert werden, um zu zeigen, wie Form wirklich funktioniert. In diesem Kapitel konzentrieren wir uns auf die einfarbigen Aspekte der Entwicklung von Steinen (nur Steine derselben Farbe). Davon gibt es zwei Arten:
+
+• die eindimensionale, d. h. sich weiter ausdehnen und dabei verbunden bleiben;
+
+• die zweidimensionale Entwicklung, zu der die künftige Augenform gehört, aber auch Formen, die indirekt gegen Schnitte, Biegungen und Beulen schützen, sowie gebietsbildende Formen.
+
+In Kapitel 4 liegt das Gewicht auf Zügen auf Schlüsselpunkten der gegnerischen Form (*Hane*-Züge, die Mitte von drei Steinen, Winkelzüge, die die Augenform verderben). Wenn Sie diese Punkte konsequent besetzen, oder vielmehr wenn Ihr Gegner sie Ihnen überlässt, gewinnen Sie im örtlichen Kampf große Vorteile, ohne schlagen oder auch nur schneiden zu müssen. Wenn die beiden Spieler diese vitalen Punkte nicht vergleichbar gut kennen, kann es schnell nach einer Partie zwischen ungleichen Gegnern aussehen: Die Formationen des einen sind in sich zurückgebogen und arm an Freiheiten und Augen; kurz, es sieht wie eine Vorgabepartie aus.
+
+Kapitel 5 behandelt die Formen, die nach den wichtigsten Arten von Kontaktzügen entstehen. Kontaktkämpfe bringen gewöhnlich eine rasche Entscheidung, aber dafür gibt es viele Wege. Wir legen Wert darauf, in solchen Kämpfen gut zu beginnen.
+
+## 3.1 Taktische Aspekte von Verbindungen
+
+Dieses Kapitel befasst sich mit den Problemen bei der Entwicklung der eigenen Steine und berücksichtigt dabei die Wirkungen auf kurze Entfernung. Wenn es um Treppen, lockere Treppen oder Netze geht, darf man den „engen Raum“ nicht ganz wörtlich nehmen.
+
+[p34-1]
+
+[p34-2]
+
+In diesen einfachen Fällen scheitern die Schnittversuche an elementarer Taktik.
+
+[p34-3]
+
+Wenn Sie genau hinsehen, besteht diese Form aus zwei Paaren von Steinen, die jeweils im Rösselsprung zueinander stehen. Ein einzelner Rösselsprung kann geschnitten werden, je nachdem, wie eine Treppe läuft. Die Beispiele oben zeigen, dass der dritte Stein der Formation für diese Treppen gut steht (daraus werden eine sehr kurze Treppe und ein Netz). Natürlich kann man noch weitere Schnitte probieren.
+
+[p34-4]
+
+Manchmal muss man viel tiefer lesen. Funktioniert Schwarz 1 in diesem Beispiel?
+
+[p34-5]
+
+Zwei wichtige Varianten sind zu berücksichtigen. Schwarz muss Weiß 8 mit 9 beantworten, nicht mit A, sonst kann Weiß mit 12 und B in einer lockeren Treppe fangen. Weiß 10 verlangt eine Antwort, da damit Weiß A droht. Am Ende überlebt Schwarz, und Weiß ist tatsächlich geschnitten.
+
+[p35-1]
+
+Ein Beispiel für die Art von Ideen, mit denen Profis „ihre Steine härter arbeiten lassen“, um mehr Effizienz herauszuholen. Dies ist eine weitere mögliche 3-3-Variante, die in eine andere Richtung baut als die in der Einführung gezeigten Folgen (in der Hauptvariante springt Weiß 1 in die andere Richtung, die obere Seite entlang). Weiß hat hier Einfluss auf das Zentrum und die Chance, die linke Seite zu beherrschen.
+
+[p35-2]
+
+Aber wie solide ist der Zug 5?
+
+[p35-3]
+
+Hier gibt es eine Treppe, die Weiß nutzen könnte, falls Schwarz zu schneiden versucht. Das Spiel von Weiß hängt jedoch nicht unbedingt von einer Treppe ab.
+
+[p35-4]
+
+Wenn Schwarz schneidet, hat Weiß für den Fall, dass die Treppe schlecht ist, diese mögliche Opferfolge im Sinn. So viel Stärke im Zentrum für Weiß würde das Mittelspiel völlig verändern. Das ist eine Einbahnstraße; es ist natürlich, dass Schwarz mit 15 hinausdrückt, um Schnittpunkte für später zurückzulassen. Schwarz 17 darf selbstverständlich nicht fehlen, und dann macht Weiß mit 18 gute Form.
+
+Wer solche Folgen sehen kann, spielt viel beweglicher; Weiß braucht sich zum Beispiel weniger Sorgen um einen Treppenbrecher zu machen. Es können Treppen, lockere Treppen, Netze und Netzzüge vorkommen, die in ein Auspressen übergehen. In diesem Sinne greifen die grundlegende Fangtaktik und die grundlegende Formfrage von Abschnitt 2.5, „Wie verbinde ich?“, ineinander.
+
+Der nächste Abschnitt betrachtet ein vielschichtiges Beispiel dieser Art.
+
+## 3.2 Der Ein-Punkt-Sprung: eine ausführliche Studie
+
+Fragen nach der Breite der Auswahl stellen sich ebenso oft wie Fragen nach der Lesetiefe. Die Komplexität des Go ist nicht aus einem Guss. Wenn es Sie ärgert, gesagt zu bekommen, „gute Form erkennt man intuitiv“, hilft Ihnen vielleicht die ausführliche Analyse.
+
+Hier folgt eine recht vollständige Erörterung einer Stellung, die sich aus der Keilschwäche des Ein-Punkt-Sprungs ergibt. Treppen, Netze, Auspressen und Opfer, die Wahl der Verbindung, Taktiken gegen das Auspressen und Fragen der Richtung – alles wird vorgeführt.
+
+[p36-1]
+
+Dies ist unser Thema. Weiß hat den hier markierten Stein zur Unterstützung, und Schwarz versucht den Keil. Für Weiß 4 gibt es eine ganze Reihe von Antworten zu probieren. Selbst wenn wir uns, wie wir es tun werden, darauf beschränken, dass Weiß von oben *Atari* gibt, sind ein halbes Dutzend zu betrachten.
+
+[p36-2]
+
+**A**
+
+[p36-3]
+
+**B**
+
+[p36-4]
+
+**C**
+
+[p36-5]
+
+**D**
+
+[p36-6]
+
+**E**
+
+[p36-7]
+
+**F**
+
+Weiß kann sich jeden der Züge A bis F vorstellen, wenn es darum geht, die beiden Schnittpunkte zu decken.
+
+[p37-1]
+
+Dieser Schnitt scheitert an A.
+
+[p37-2]
+
+Dieses Peep dagegen ist für Schwarz nützlich.
+
+[p37-3]
+
+Wenn Schwarz nach rechts drückt, steht A nicht gut.
+
+[p37-4]
+
+B steht besser, um dem schwarzen Drücken auf 1 standzuhalten.
+
+[p37-5]
+
+Der Zug deckt mit einem Netz auch den Schnitt auf 1 hier.
+
+[p37-6]
+
+C ist nach 1 und 3 eine interessante Studie.
+
+[p37-7]
+
+Weiß weicht einer Treppe aus und kann eine starke Form machen.
+
+[p37-8]
+
+Das Ziel ist ein Opfer.
+
+[p37-9]
+
+Weiß kann auch planen, Schwarz auszupressen, um Einfluss zu gewinnen.
+
+[p37-10]
+
+[p37-11]
+
+Schwarz 9 hier hilft Weiß, eine Mauer nach außen zu bauen.
+
+[p37-12]
+
+Angesichts der Schwächen von Weiß sollte es für Schwarz besser sein, mit 9 zu schlagen.
+
+[p38-1]
+
+Weiß kann in der Stellung des vorigen Diagramms auf 12 verbinden.
+
+[p38-2]
+
+Was, wenn Schwarz hier auf 1 schneidet, um den Einfluss von Weiß zu verderben? Nach 2 und 4 kann Weiß auf 6 verbinden und hart kämpfen. Zu bedenken ist auch Weiß 6 auf 7, Schwarz A, Weiß B. In dieser Variante kann Weiß durch Opfern von Steinen solide Dicke aufbauen, verliert aber die Initiative.
+
+[p38-3]
+
+Fall D: Der Schnitt von Schwarz auf 1 läuft in ein Netz, das wir schon gesehen haben.
+
+[p38-4]
+
+Weiß auf E führt zu zwei weiteren Arten des Auspressens. Zuerst betrachten wir Schwarz 5 hier.
+
+[p38-5]
+
+Weiß erhält mit 8 ein zumindest ausreichendes Ergebnis. Tatsächlich hat das Schlagen eines weißen Steins Schwarz nicht besonders viel eingebracht.
+
+[p38-6]
+
+Schwarz 5 hier ist notwendig und führt zur Stellung des nächsten Diagramms.
+
+[p38-7]
+
+Dies ist eine weitere Stellung, in der der Schnitt auf A durch eine Treppe oder ein Auspressen mit B gedeckt ist.
+
+[p38-8]
+
+Weiß auf F führt zu einem weiteren Auspressen, hinterlässt bei Weiß aber ernste Schnittpunkte.
+
+Die 20 angegebenen Varianten erschöpfen die Stellung vielleicht nicht. Lässt sich eine Zusammenfassung geben? Der Kasten unten erzählt die Geschichte rein unter dem Gesichtspunkt der Form, zum Vergleich mit all dieser taktischen Analyse.
+
+### Kurz gesagt
+
+[p39-1]
+
+[p39-2]
+
+Für die Formen B und C spricht am meisten. Aus ihnen können die hier gezeigten Tischformen werden.
+
+## 3.3 Eine Studie zur Spielrichtung
+
+Dieses Beispiel ähnelt in mancher Hinsicht dem aus Abschnitt 3.2, aber diesmal betrachten wir es im größeren Zusammenhang.
+
+[p39-3]
+
+Man darf annehmen, dass auf Schwarz 4 Weiß 5 und Schwarz 6 folgen (ein *Beulenpunkt*, falls Weiß dort spielt): Wie das Sprichwort sagt, **der vitale Punkt meines Gegners ist mein vitaler Punkt**. Nun liegt der Ball bei Weiß. Gefragt ist ein effizienter Zug wie einer von A bis D, bevor Weiß Schwarz auf der einen oder der anderen Seite abblockt.
+
+Mehr über die Beule in den Abschnitten 3.5G und 4.4.
+
+[p39-4]
+
+Weiß 7 bildet die Tischform A, die in Kapitel 1 besprochen wurde. Hier scheint sie etwas weniger effizient als B (nächstes Diagramm), falls Schwarz genauso fortsetzt.
+
+[p39-5]
+
+Hier ist 7 anscheinend weniger solide, bringt aber beim Abschließen der linken Seite einen Gewinn von einer Linie, weil der Dreieck-Stein leicht behandelt wird. Schwarz hat auch die Möglichkeit, auf der linken Seite hinauszuspringen, um 9 zu verhindern (nächstes Diagramm).
+
+[p40-1]
+
+Wir haben gesehen, dass B die interessante Wahl ist. Schwarz 8 gegen Weiß 9 prüft, wie sehr Weiß an den beiden Steinen hängt, bevor Schwarz 10 spielt (zu diesem Gedanken siehe Abschnitt 13.6). Später könnte Weiß sie stattdessen opfern. Schwarz 12 ist gute Form auf der linken Seite, und die Ecke ist groß. Wohin 13 gehört, ist eine knifflige Frage, wenn man den Endspielzug Schwarz 14 berücksichtigt. Dies ist ein Beispiel für „lebendiges Go“.
+
+[p40-2]
+
+Dies ist eine weitere lebhafte Variante, in der Schwarz 12 eine Herausforderung an Weiß ist. Mit 13 und 15 wird Weiß die linke Seite abschließen können. Der markierte Stein im Zentrum macht diese starke Taktik für Weiß möglich.
+
+[p40-3]
+
+[p40-4]
+
+Die anderen beiden Züge, C und D, haben gemeinsam, dass sie mit Hilfe von Treppen gegen den Schnitt schützen, der eine mit einer kurzen, der andere mit einer langen. Sie zielen darauf, auf der einen oder anderen Seite zu blocken. Die Wahl zwischen ihnen lässt sich nicht allein nach örtlichen Gesichtspunkten treffen.
+
+## 3.4 Zusammengesetzte Formen
+
+[p41-1]
+
+Stellen Sie sich einen einzelnen Stein irgendwo in der Mitte des Brettes vor. Die für ihn wichtigsten eigenen und gegnerischen Steine sind jene, die so nah stehen wie die beiden markierten, oder auf den anderen „x“-Punkten.
+
+Eine *zusammengesetzte Form*, wie wir sie nennen, ist eine Form aus drei Steinen derselben Farbe, ohne feste Verbindung, die man erhält, indem man zum Stein in der Mitte zwei Züge wie die markierten hinzufügt. Alle 15 Typen sind im nächsten Abschnitt zum Nachschlagen aufgeführt.
+
+### Katastrophen durch Auswendiglernen
+
+Wer zusammengesetzte Formen als verbunden oder nicht verbunden auswendig lernt, setzt sich einigen elementaren taktischen Gefahren aus.
+
+[p41-2]
+
+[p41-3]
+
+In diesen Beispielen ist eine zugrunde liegende weiße Form (die markierten Steine) ordentlich verbunden, solange Schwarz in der Nähe nicht stark ist. Weiß hat diese Formen vermutlich gebildet, als das zutraf, und einfach versäumt nachzuprüfen, ob spätere Entwicklungen die taktische Lage nicht verändert haben.
+
+Tatsächlich schneiden die Züge Schwarz 1, wenn man sie ausführt, Weiß eindeutig. Diese Art Fehler ist bei Weiß recht häufig.
+
+## 3.5 Nachschlagesammlung der zusammengesetzten Formen
+
+### A: Zwei Ein-Punkt-Sprünge
+
+[p42-1]
+
+*Dies ist die häufigste Form, um ins Zentrum hinauszulaufen. Die Formation hat verborgene Tiefen.*
+
+Bei dieser Form ist eine ganze Reihe von Schnitttaktiken zu bedenken. Im Allgemeinen kann Weiß nur dann auf Erfolg mit einer von ihnen hoffen, wenn andere Steine in dieser Gegend Unterstützung geben.
+
+[p42-2]
+
+Schwarz kann auf den Keilzug Weiß 1 mit 2 und 4 antworten, auf der Seite, die Schwarz wählt. Gewöhnlich funktioniert eine der beiden Arten, 2 zu spielen, gut für Schwarz. Deshalb muss Weiß beide Kreuzschnittkämpfe untersuchen, die mit einem Zug 5 beginnen.
+
+[p42-3]
+
+Schwarz hat außerdem die Möglichkeit, den markierten Stein zu opfern und mit A fortzusetzen, oder mit B für ein Netz und ein Auspressen.
+
+Geben wir Weiß weitere Steine, so wächst die Auswahl an möglichen Gewalttaktiken.
+
+[p42-4]
+
+Mit diesem zusätzlichen markierten Stein kann Weiß irgendwo mit mehr Unterstützung schneiden.
+
+[p42-5]
+
+Der doppelte Keil 1 und 3 kann sehr scharf sein, vorausgesetzt, das Schneiden von Schwarz ist den Tausch gegen ein *Ponnuki* wert. In diesem Fall kann Weiß dank der zwei markierten weißen Steine Schwarz 4 einplanen (spielt Schwarz auf der anderen Seite mit C, so ist Weiß D ein spektakulärer Schnitt).
+
+### B: Die große Biegung
+
+[p43-1]
+
+*Die andere Art, zwei Ein-Punkt-Sprünge zu kombinieren. Man sieht sie sehr oft mit einem weißen Stein an der vierten Ecke des Quadrats.*
+
+[p43-2]
+
+Die offensichtliche Schwäche dieser Form ist das doppelte Peep Weiß 1.
+
+[p43-3]
+
+Wenn diese Stellung an der Seite des Brettes entsteht, hat Schwarz mit 6 ein taktisches Mittel. Dann kann es sein, dass sich für Weiß aus dem Schnitt auf 5 kein Gewinn mehr ziehen lässt.
+
+[p43-4]
+
+Wenn Weiß mit 7 und 9 ins Zentrum hinauszieht, kann Schwarz mit 12 unten durch verbinden. Normalerweise geht dieser Kampf für Schwarz gut aus.
+
+[p43-5]
+
+Offener Widerstand mit Weiß 7 wie in diesem Diagramm scheitert schlicht.
+
+[p43-6]
+
+Die Biegung selbst, wie Schwarz 1 in diesem Diagramm, ist eine Grundform, die jeder früh in seiner Go-Laufbahn lernt. Sie kann viel verändern, sowohl beim Gebiet als auch im Gleichgewicht des Einflusses.
+
+### C: Der Diagonalzug als Schutz gegen den Keil
+
+[p44-1]
+
+*Ein zusätzlicher Diagonalzug deckt normalerweise die Keilschwäche des Ein-Punkt-Sprungs und erlaubt außerdem einen Richtungswechsel. Aber gut ist diese Form nicht immer.*
+
+[p44-2]
+
+Dies ist das Grundmuster, wenn man einem Ein-Punkt-Sprung einen Diagonalzug hinzufügt. Nach den Zügen bis 4 bleibt Schwarz verbunden.
+
+[p44-3]
+
+In diesem Fall ist jedoch Schwarz 1 schlechter als Schwarz auf A (siehe Form J). Weiß kann auf 2 spielen, auf den Schlüsselpunkt, den *Winkelpunkt*. Als Nächstes ist Weiß auf A gut, oder ein Peep einen Punkt weiter links.
+
+### D: Die Deckung durch den Rösselsprung
+
+[p44-4]
+
+*Diese Form wird im Allgemeinen nicht empfohlen; sie hat aber einen besonderen Nutzen als Alternative zur großen Biegung (B).*
+
+[p44-5]
+
+Hier ist ein nützlicher Punkt für den Kampf im Zentrum.
+
+[p44-6]
+
+Weiß kann ein Peep spielen und dann Schwarz schneiden. Der Rösselsprung von Schwarz hat jedoch den Vorteil, dass Schwarz 4 mit dem Stein daneben verbunden ist, der deshalb dort, wo er steht, besser platziert ist als auf A. Nach Schwarz 6 ist es ein harter Kampf, aber Schwarz steht gut. Weiß kann nicht damit rechnen, sofort auf A durchzustoßen und zu schneiden.
+
+### E: Die leichte Rösselsprung-Erweiterung
+
+[p45-1]
+
+*Diese Form ist leicht zu schneiden. Ob sie ein Erfolg wird, hängt davon ab, ob man das vorausgesehen hat.*
+
+[p45-2]
+
+Gewöhnlich ist es für Schwarz verheerend, so geschnitten zu werden wie in diesem Diagramm. Weiß 2 folgt dem Sprichwort aus Abschnitt 7.5 und trifft den Rösselsprung an der Taille.
+
+[p45-3]
+
+Schwarz kann verstärken, aber der Abtausch von 1 gegen 2 ist hier ein Verlust (siehe Abschnitt 5.4). Vergleichen Sie mit Form I.
+
+### F: Zwei Diagonalzüge zum Hinauslaufen
+
+[p45-4]
+
+*Dies ist ein zurückhaltender Zug, um ins Zentrum zu laufen.*
+
+[p45-5]
+
+Weiß 1 kommt ins Zentrum heraus. Schwarz hat sich auf beiden Seiten entwickelt, aber Weiß wird als Nächstes auf A oder B spielen können.
+
+[p45-6]
+
+Diese Formation der *drei Krähen* in der Ecke hat einen Schwachpunkt auf dem 3-3-Punkt. Nach Schwarz 2 ist Weiß A ein großer *Sente*-Zug im Endspiel; Schwarz kann sich ihm kaum widersetzen. Dies ist ein Beispiel für eine große Ecke, die vielleicht ein wenig zu groß ist, um bequem zu sein.
+
+### G: Die Beule
+
+[p46-1]
+
+*Diese Form ist in der einen Richtung sehr stark, hat aber in der anderen eine offensichtliche Schwäche, und zwar auf dem Punkt, der das mögliche Auge vervollständigt. Ihre Ausrichtung zum Rand kann eine Rolle spielen. Auch „das Katzengesicht“ genannt.*
+
+Diese Form ist zu 75 % ein *Ponnuki*, aber daraus folgt nicht, dass man sie zu einem ausbauen sollte.
+
+[p46-2]
+
+Hier ist Weiß 1 gut, obwohl Schwarz dann ein Peep auf A spielen kann.
+
+[p46-3]
+
+Weiß 1 und 3 ergeben eine widerstandsfähige Form, um mit 5 ein *Ko* auszukämpfen.
+
+[p46-4]
+
+Diese hängende Verbindung Weiß 1 ist eine ausgezeichnete Form als Auftakt zu einem Kampf im Zentrum, bei dem beide Seiten drücken.
+
+[p46-5]
+
+Weiß 5 schafft die Beulenform. Weiß wird auf Schwarz 6 auf A oder B antworten und so Weiß C und ein leeres Dreieck vermeiden.
+
+[p46-6]
+
+Schwarz 5 ist hier sehr stark und hindert Weiß daran, eine Beulenform zu bilden (aus einer Partie Sakata–Takemiya).
+
+### H: Die Maximalform
+
+[p47-1]
+
+*Dies ist eine dünne, aber effiziente Form, die man für einen Angriff mit maximalem Ertrag verwenden kann, ausgehend vom diagonalen Kontaktzug.*
+
+[p47-2]
+
+Schwarz greift Weiß an und nutzt dabei den Zangenstein auf der linken Seite.
+
+[p47-3]
+
+Die Verstärkung mit 5 im vorigen Diagramm verhindert den hier gezeigten Schnitt Weiß 1.
+
+Wohlgemerkt: „Maximal“ heißt hier am besten geeignet, um beim Angreifen Gebiet zu nehmen, nicht um zu töten.
+
+### I: Diagonale Verbindung zum laufenden Rösselsprung
+
+[p47-4]
+
+*Diese Form wird häufig in laufenden Kämpfen verwendet, als verbesserte Fassung der Form E.*
+
+[p47-5]
+
+Dieses Diagramm zeigt, dass der Schnitt durch eine Treppe abgewehrt wird. Hier ist der Diagonalzug im Vergleich zur Form E von Vorteil.
+
+[p47-6]
+
+Schwarz spielt 1, um eine Treppe vorzubereiten, die den im vorigen Diagramm gezeigten Schnitt deckt. Diese Form funktioniert in einem solchen Zusammenhang gut, vorausgesetzt, Schwarz kann auf der linken Seite angreifen. Sie ist besser als die unter Form E erwähnte Folge Schwarz A, Weiß B, Schwarz C, Weiß D, um den Schnitt zu decken.
+
+### J: Die große Beule
+
+[p48-1]
+
+*Von den Mustern aus zwei Rösselsprüngen ist dies das einzige, das eine vielseitige gute Form ist.*
+
+[p48-2]
+
+So verbindet man hier richtig unten durch. Weiß 2 mag mit Weiß A bis Schwarz E drohen, aber Schwarz 3 (gerade unter I gesehen) ist gut. Vergleichen Sie mit C.
+
+[p48-3]
+
+Eine gute Art, beim Angreifen Gebiet zu nehmen. Schwarz kann nach Weiß A mit B und dann D einen Stein opfern.
+
+### K: Das Hundegesicht
+
+[p48-4]
+
+*Andersherum betrachtet auch als* Sake-*Flasche bekannt. Gut verbunden, aber für die Augenform schlechter als die große Biegung. (Die Reihe der Gesichter geht übrigens so weiter: Katze, Hund, Pferd, Ungeheuer von Loch Ness ...)*
+
+[p48-5]
+
+Wenn der markierte weiße Stein Schwarz eine Kappe aufsetzt, ist die Kombination aus dem Peep auf 1 und dem Kontaktzug auf 3 eine gute Art zu kämpfen. Mehr Material dieser Art in Abschnitt 9.2.
+
+[p48-6]
+
+Wie spielt man, wenn Schwarz nicht von einer Kappe bedeckt ist? Eine interessante Formfrage. Wird nach 1 mit 3 das Hundegesicht gespielt, so wird es zu guter Form, falls Schwarz 5 auf der dritten Linie spielt.
+
+[p48-7]
+
+Hinausspringen wird zu guter Form, wenn Schwarz 5 auf der fünften Linie steht. Gewöhnlich sollte Schwarz jedoch das Peep weglassen und zuerst hinausspringen.
+
+### L: Der merkwürdige Diagonalzug
+
+[p49-1]
+
+*Eine Form für besondere Zwecke. Sie neigt dazu, bei den Schlüsselpunkten etwas preiszugeben, und braucht deshalb eine Rechtfertigung aus der örtlichen Lage.*
+
+[p49-2]
+
+Den Grund für den Namen zeigt dieses Diagramm. Nach Weiß 2 ist weder A noch B noch C eine vollkommene Form für Schwarz.
+
+[p49-3]
+
+Ein sehr häufiges Beispiel. Schwarz tritt mit der *Pfeilspitzen*-Form 3 ins Zentrum hinaus. Steht Weiß 2 stattdessen auf A, ist Schwarz B gut.
+
+### M: Angriff mit dem Rösselsprung
+
+[p49-4]
+
+*Dies ist das klassische Angriffsmuster für die Fälle, in denen der Gegner keine Zeit hat durchzuschneiden.*
+
+Es gibt eigentlich zwei Arten, sich bei einem solchen Angriff anzulehnen.
+
+[p49-5]
+
+Schwarz baut sich durch unmittelbaren Druck rechts einen Rahmen auf.
+
+[p49-6]
+
+Schwarz scheint vielleicht zurückzuweichen, greift aber in Wirklichkeit an und bleibt Weiß dabei immer voraus (vgl. Abschnitt 4.9).
+
+Schnelle Angriffe wie diese lassen natürlich einige Schwächen für Schwarz zurück.
+
+### N: Das fliegende V
+
+[p50-1]
+
+*Normalerweise ist dies nur eine Gebietsform aus der Familie der Beulen, aber dank der Lehren von Bruce Wilcox hat sie den Ruf einer Angriffsform.*
+
+[p50-2]
+
+Hier ist 1, nicht A, die richtige Form – der Zug vervollständigt das Gebiet und stabilisiert eine Gruppe.
+
+[p50-3]
+
+Der Anfang des fliegenden V, das später wie im Muster M nach beiden Seiten erweitert werden kann.
+
+### O: Die namenlose Form
+
+[p50-4]
+
+*Diese vervollständigt die Liste; man sieht sie im Kampf nicht oft.*
+
+[p50-5]
+
+Dies ist ein Zug auf einem Schlüsselpunkt, dem Brennpunkt zweier Rahmen.
+
+[p50-6]
+
+Eine häufige Entwicklung an der Seite während eines laufenden Kampfes. Der nächste Zug von Weiß in dieser Gegend wäre auf A und auf nichts anderes. Diese Form kann mit Schwarz B geschnitten werden. Normalerweise genügt es aber für Weiß, als Antwort auf C zurückzulaufen.

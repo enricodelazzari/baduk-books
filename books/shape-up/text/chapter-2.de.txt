@@ -1,0 +1,361 @@
+# Kapitel Zwei: Grundlagen der Form
+
+## 2.1 Einleitung: Funktionen und Vergleiche
+
+Kapitel 1 hat einige starke und nützliche Formen gezeigt, aber Sie brauchen auch Grundsätze. Die ersten Schritte zum Verständnis der Form führen nicht über die Betrachtung bestimmter Muster, sondern über den Gedanken, dass gewisse Züge gut funktionieren, wo andere enttäuschen.
+
+[p18-1]
+
+Der Ein-Punkt-Sprung Weiß 1 in diesem Diagramm erlaubt es Weiß nicht, die beiden schwarzen Steine getrennt zu halten: Nach Schwarz 6 wird Schwarz auf A oder B spielen können.
+
+[p18-2]
+
+Der Diagonalzug 1 dagegen funktioniert tadellos.
+
+[p18-3]
+
+Der Ein-Punkt-Sprung ist der richtige Weg, die beiden markierten Steine zu verteidigen,
+
+[p18-4]
+
+denn der Diagonalzug erlaubt Schwarz, mit 2 eine Mausefalle zu drohen.
+
+[p19-1]
+
+Schwarz sollte den Diagonalzug 1 verwenden, um die beiden weißen Steine zu fangen.
+
+[p19-2]
+
+Zum Rand hinunterzuspielen ist plump: Schwarz 3 wird wegen der Drohung von Weiß bei A nötig. Nun entgeht Schwarz die Möglichkeit, am Rand einen weißen Stein zu schlagen – ein großer Endspielzug, der auch einen Schnittpunkt schafft.
+
+## 2.2 Leere Dreiecke – jeder hat einmal seinen großen Tag
+
+[p19-3]
+
+Wer als unumstößlich gelernt hat, dass das *leere Dreieck* – diese markierte schwarze Form, bei der der Punkt A nicht von einem weißen Stein besetzt ist – eine schlechte Form sei, wird vielleicht später überrascht feststellen, dass es einige mögliche Vorteile hat. Vom Standpunkt von Abschnitt 2.1 aus kommt es darauf an zu sehen, wie es zu den Erfordernissen der Stellung passt.
+
+Zunächst zwei Gründe, warum das leere Dreieck als schlechte Form gilt.
+
+[p19-4]
+
+Erstens ist es ineffizient. Wenn Schwarz die Diagonalform in diesem Diagramm macht, sind die beiden Steine bereits verbunden.
+
+[p19-5]
+
+Spielt Weiß hier auf 1, so kann Schwarz mit 2 verbinden; und *umgekehrt*.
+
+[p20-1]
+
+Zweitens fehlt es der entstandenen Form an Freiheiten. Drei Steine in einer Linie haben anfangs acht Freiheiten.
+
+[p20-2]
+
+Im leeren Dreieck haben sie nur sieben. Dieser Unterschied mag recht klein erscheinen, macht sich aber in jedem Nahkampf bald bemerkbar.
+
+[p20-3]
+
+Diese Form enthält zwei leere Dreiecke und hat für den vierten Stein keine zusätzliche Freiheit vorzuweisen.
+
+[p20-4]
+
+Dem 2x2-Block fehlt es genauso an Freiheiten, er ist aber auch ganz offensichtlich eine ineffiziente Form, die Steine schlecht einsetzt.
+
+[p20-5]
+
+Einige Fälle aus der Praxis. Grobe Ineffizienz: Schwarz sollte einfach 1 bei 7 spielen.
+
+[p20-6]
+
+Schwarz 1 ist falsch, und Weiß 2 tötet die Ecke; mit einem Zug auf den Schlüsselpunkt 2 könnte Schwarz leben (vgl. Abschnitt 4.6).
+
+[p21-1]
+
+Zum Kontrast zwei Beispiele für leere Dreiecke als feine Form. Mit 2 vermeidet Schwarz, eingeschlossen zu werden.
+
+[p21-2]
+
+Kann Schwarz das *Ko* nicht ausfechten, so sieht dieser Zug 1 nach Weiß A, Schwarz B allmählich gut aus.
+
+Obwohl ein leeres Dreieck häufiger schlechte Form ist als nicht, scheint es unmöglich, eine erschöpfende Liste der Fälle zu geben, in denen es als gute Form gelten kann. Beispiele finden sich auf den S. 12, 26, 49, 55, 105, 117, 171, 188, 192 und 195 des Buches.
+
+## 2.3 Rund um die Tischform
+
+Die Tischform aus Abschnitt 1.1 wurde ohne viel Erklärung vorgestellt. Das ist typisch für schmucklose Kommentare wie „das ist gute Form“. Dieser Abschnitt betrachtet zwei Wege, von dort aus weiterzukommen.
+
+**Einen einzelnen Stein verschieben**
+
+[p21-3]
+
+Der markierte schwarze Stein steht meistens dort, wo er ist, besser als bei irgendeinem der Punkte A, B, C, D. Warum ist das so? A ergibt zum Beispiel die Form eines leeren Dreiecks, an sich keine gute Idee.
+
+Die Form, die mit D entsteht, ist mit der Bambusverbindung vergleichbar. Man könnte sagen, dass A und D zu nahe an den anderen schwarzen Steinen liegen und deshalb weniger effizient sein dürften als die anderen drei Züge. Andererseits könnten sich B und C als zu weit entfernt erweisen. Wenn das so ist, dann erreicht der markierte Stein eine Art Gleichgewicht.
+
+Das ist jedoch noch nicht die ganze Geschichte. Die Form, die mit C entsteht, hat sich in den Abschnitten 1.4 und 1.5 als gute Form erwiesen. Sie kommt auch später in den Aufgaben vor. Die Form, die mit A entsteht, steht in Abschnitt 3.5L, in einem ganz besonderen Muster. Die Form, die mit D entsteht, ist sehr wichtig (zum Beispiel in Kapitel 8). Vielleicht ist nur die Form nach B wirklich ungewöhnlich und relativ selten eine gute Form; wenn sie etwas weiter hinten vorkommt, ist sie zu locker.
+
+**Entwicklung und Voraussicht**
+
+Die Steine werden einer nach dem anderen aufs Brett gesetzt. Jede Form, die komplexer ist als der Diagonalzug oder die Sprünge, muss in dem vollen Bewusstsein zusammengefügt werden, dass der Gegner dazwischentreten kann. Die ersten Ideen zur Form mögen von statischen Mustern kommen; man muss sich aber auch um den zugrunde liegenden Ablauf kümmern.
+
+[p22-1]
+
+Wir studieren diesen Teil der Tischform. Er enthält drei Steine, wirkt aber so, wie er ist, unvollständig. Es ist zu erwarten, dass er zusammen mit einigen weißen Steinen vorkommt, die auf verschiedene Weise um ihn verteilt sein könnten. Die Erörterung, ob die schwarzen Steine richtig gesetzt und verbunden sind, wird interessant und nicht allzu simpel.
+
+[p22-2]
+
+Fügen wir nun einige weiße Steine hinzu, um weniger abstrakt zu sein und mögliche taktische Varianten ins Spiel zu bringen. Die Entwicklung in diesem Diagramm ist ganz normal (mehr dazu in Kapitel 5).
+
+[p22-3]
+
+Schwarz 5 macht eine sehr solide Form, was sich nur bestätigt, wenn Weiß 6 spielt und Schwarz bei 7 mit einer Bambusverbindung antwortet.
+
+[p23-1]
+
+Der hier gewählte lockerere Zug Schwarz 5 kann eine gewisse Redundanz mit sich bringen oder künftigen Ärger hinterlassen. Hier stehen 5 und 7 zu nahe beieinander, und die Form von Schwarz ist etwas ineffizient.
+
+[p23-2]
+
+Der Einsetzzug 8 springt ins Auge. Er ist ein geschickter Weg für Weiß, Schwarz später zu schneiden.
+
+Fragen wir aber, warum dieser Zug Weiß 8 so sichtbar auf einem vitalen Punkt liegt. Es könnte einer von zwei Gründen sein:
+
+• Dies ist der Punkt, um die Doppeltisch-Form aus Abschnitt 1.1 zu vollenden.
+
+• Dies ist der Weg, mit dem als 6 gespielten weißen Stein eine augenstehlende Beziehung herzustellen.
+
+Wenn Sie darüber nachdenken, hat auch der erste Grund mit der Augenform zu tun. Hier zeigt sich also ein Punkt, in dem das Studium der Form nicht so einfach ist: Die Augenform kann an etwas beteiligt sein, das auf den ersten Blick vor allem eine Frage des Verbundenbleibens ist.
+
+[p23-3]
+
+Hätte Weiß hier passiver mit 2 reagiert, könnte Schwarz nach 3 springen. Ein effizientes Ergebnis für Schwarz. Wie gefährlich ist 3?
+
+[p23-4]
+
+Vielleicht leistet Weiß mit 4 Widerstand. Der Sinn der Züge bis 14 ist nicht schwer zu verstehen. Wer ist in diesem Kampf im Vorteil? Nach Schwarz 15 sieht es so aus, als würden die beiden schwarzen Gruppen besser entwickelt sein; dass Schwarz einen Stein geopfert hat, ist nicht so wichtig.
+
+Wenn es in der Brettmitte mehrere schwache Gruppen gibt, ist das Gleichgewicht der dynamischen Faktoren im Kampf das Wichtigste. Einer dieser Faktoren ist die gute Form der Gruppen, zum Davonlaufen oder für Augen.
+
+[p24-1]
+
+Hier ist 3 seltsam: Weiß wird den Schlüsselpunkt 4 nehmen.
+
+[p24-2]
+
+Ein grauenhaftes Ergebnis. Zwar bleibt Schwarz verbunden, doch diese Form hat ein leeres Dreieck, das Ineffizienz signalisiert, und außerdem sitzt ein weißer Stein auf einem Schlüsselpunkt der Augenform, der in Bezug auf Schwarz 5 allgemein *Winkelpunkt* genannt wird (Abschnitte 4.8, 4.9).
+
+## 2.4 Kämpfen: das Problem mit den Freiheiten
+
+[p24-3]
+
+Hier eine traurige Geschichte in vier Teilen. Schwarz bemüht sich sehr auszubrechen, hat aber einfach zu wenige Freiheiten. Sobald Weiß 5 spielt, fehlt es der Form von Schwarz an Freiheiten.
+
+[p24-4]
+
+[p24-5]
+
+[p24-6]
+
+Das Ende kommt, nachdem Schwarz 20 verbunden hat und nur drei Freiheiten bleiben. Man kann sich nicht darauf verlassen, dass das Schlagen eines einzelnen Steins mit 16 Freiheiten einbringt, wenn es nur ein falsches Auge ergibt. Im Kampf zählt jede einzelne Freiheit.
+
+*Anmerkung dieser Ausgabe: Schwarz 16 gibt nur Atari: Geschlagen wird der Stein mit 18.*
+
+[p25-1]
+
+Allein nach den Freiheiten betrachtet ist Schwarz 1 der Schlüsselpunkt; er gibt Schwarz fünf Freiheiten, während sowohl Schwarz A als auch Schwarz B leere Dreiecke ergeben und nur vier Freiheiten.
+
+[p25-2]
+
+Aus diesem Grund ist Weiß 1 ein guter Weg anzugreifen.
+
+[p25-3]
+
+Manchmal gibt man dem Ziel, einer Gruppe eine zweite Dimension hinzuzufügen, höheren Vorrang. Schwarz 1 hier zielt darauf ab, 3 zu spielen.
+
+[p25-4]
+
+Antwortet Weiß aber bei 2, so ist die Form von Schwarz schlaff, mit einer Schwachstelle bei A. Schwarz 1 ist also schlechte Form.
+
+[p25-5]
+
+Es wäre besser, nach 1 zu springen. Spielt Weiß einen der Schlüsselpunkte, in diesem Diagramm 2, so wird die Tischform von Schwarz mit 3 sehr gut und lässt als Nächstes die Wahl zwischen A und B.
+
+[p25-6]
+
+Schwarz 3 ist immer noch meistens gut, doch Schwarz wird im weiteren Verlauf der Partie auf die mögliche Schwäche bei C achten müssen, weil Weiß 2 einen Freiheitsmangel verursacht hat. In diesem Fall möchte Schwarz manchmal vielleicht stattdessen 3 bei C spielen, eine Bambusverbindung. (Vgl. Abschnitt 1.3).
+
+[p26-1]
+
+Die in diesem und im nächsten Diagramm gezeigten Züge sind für Schwarz die einzigen Wege, die Fangwettläufe zu gewinnen. Hier gewinnt Schwarz zwei Freiheiten durch das Strecken von einer Kette aus. (Dies ist ein Nasenzug im Sinne von Abschnitt 4.3).
+
+[p26-2]
+
+Schwarz verknüpft zwei Ketten: Andere verbindende Züge, zum Beispiel die Bambusverbindung, bringen weniger Freiheiten. Beim Zählen der Freiheiten gilt für leere Dreiecke: *Man bekommt, was man sieht*.
+
+[p26-3]
+
+In diesem Fall liegt Schwarz beim Zählen der Freiheiten zurück. Wie wäre es mit Schwarz 1?
+
+[p26-4]
+
+Kann Schwarz nach 5 am Rand entlang genügend Freiheiten gewinnen?
+
+[p26-5]
+
+Nach dem Einwurf 6 wird klar, dass Schwarz im Wettlauf zurückliegt (9 verbindet bei 6).
+
+[p26-6]
+
+In Wirklichkeit sollte sich Schwarz darauf konzentrieren, die Freiheiten von Weiß zu verringern. Hier gewinnt Schwarz, weil Weiß verbinden muss. Schwarz 1 oder 3 ist der Schlüsselpunkt in diesem Fangwettlauf.
+
+### Zusammenfassung zur Form im Kampf
+
+Beim Studium der Form geht es nicht darum, wie man Kämpfe vermeidet, sondern wie man sie nur zu eigenen, gut vorbereiteten Bedingungen beginnt.
+
+Die entscheidenden Faktoren im Nahkampf sind Freiheiten, Augenform und Verbindungen. Der schnellste Weg, einen lokalen Kampf zu verlieren, ist, die eigenen Freiheiten durch plumpes Spiel zu verringern. Die üblichen Muster des Freiheitsmangels sind ziemlich leicht zu erlernen. Die ausführliche Erörterung der Verbindungen dagegen nimmt in einer Einführung in die Form viel Zeit in Anspruch.
+
+Einige Grundsätze zu den Freiheiten im Nahkampf:
+
+• ein weiterer Stein an einer Kette bringt normalerweise ein oder zwei zusätzliche Freiheiten, von denen Ihr Gegner im nächsten Zug eine besetzen kann;
+
+• vom Verlust einer Freiheit erholt man sich unter Umständen schwer; vermeiden Sie deshalb jedes unmotivierte Drücken in den Gegner hinein;
+
+• falsche Augen und hängende Verbindungen können dazu führen, dass scheinbare Freiheiten verloren gehen, wie im letzten Beispiel; dasselbe gilt für Bambusverbindungen.
+
+Zu verschiedenen Zeitpunkten Ihrer Partien werden Sie sich darum sorgen müssen:
+
+• ob Sie verbinden können (viele schwierige Gesichtspunkte);
+
+• ob Sie verbinden sollten, und wie Sie es dann tun;
+
+• ob Sie schneiden können, und wie Sie am besten schneiden;
+
+• um Schnitte, die zu schwachen Gruppen und laufenden Kämpfen führen;
+
+• um Peeps, also Schnittdrohungen, und wie man sie beantwortet.
+
+All das kann Überlegungen zur Form einschließen. Der Ehrgeiz streckt sich immer weiter aus, um mehr Effizienz zu erreichen; was ihn zurückhält, ist gewöhnlich die Gefahr, geschnitten zu werden. (Auch die Angst vor einer Invasion gibt es.)
+
+Eine Form, die Augen bilden kann, zieht die Aufmerksamkeit aller erfahrenen Spieler auf sich. Etwas Augenform als Reserve in den Gruppen erweitert die Möglichkeiten, in einem bestimmten Teil des Bretts zu kämpfen; sich dagegen um eine Gruppe zu kümmern, die nur gerade eben lebt, kann Ihre anderen Vorhaben ziemlich einschränken.
+
+Das Thema Augenform ist kompliziert. Es gibt gute Gründe, warum ganze Bücher dem Leben und Tod gewidmet sind, besonders an den Seiten und in den Ecken – und im Zentrum wird der Zusammenhang entscheidend.
+
+Achten Sie in Kämpfen immer genau auf den Zusammenhang (benachbarte Steine, Einfluss, die Seite des Bretts); theoretisch gute Form ist eine große Hilfe, reicht aber allein nicht aus.
+
+## 2.5 Wie man verbindet
+
+[p28-1]
+
+Was ist an Weiß 1 hier falsch, wenn überhaupt etwas?
+
+[p28-2]
+
+Eine grundlegende Frage lautet: Wie verbindet man, wenn eine Reihe von Zügen wie A bis D möglich ist? Weiß sollte sich hier in der Gegend gewiss nicht schneiden lassen, aber welcher Zug ist der richtige? Die feste Verbindung A zeigt keinerlei Ehrgeiz, effizient zu sein, erlaubt Schwarz aber später nicht den geringsten Zwangszug.
+
+[p28-3]
+
+[p28-4]
+
+Die hängenden Verbindungen C (erstes Diagramm) und B (zweites Diagramm) erlauben beide Schwarz das Peep 2. Ist Weiß rechts stark, so kann B besser sein; das Peep ist verschwendet, wenn es verschluckt wird. Nach C hat Weiß keinen Grund, mit 3 zu verbinden.
+
+[p28-5]
+
+Die Wahl D ist die normale gute Form. Diese indirekte Verbindung wird durch zwei Treppen gestützt (und hier auch durch ein Netz).
+
+[p28-6]
+
+Der Zwangszug von Schwarz ist nicht sehr viel wert: Es gibt keine gute Art, daran anzuknüpfen.
+
+## 2.6 Kämpfen: die Augenform
+
+Zu einzelnen Augen gibt es Beispiele wie die folgenden.
+
+**Einzelne Augen am Rand**
+
+[p29-1]
+
+Halbe Augen zu erkennen ist nicht so leicht, wie man meinen könnte. Schwarz 3 vollendet ein Auge.
+
+[p29-2]
+
+Weiß scheitert.
+
+[p29-3]
+
+Schwarz 1 macht das Auge: Nun wird Weiß A mit Schwarz B beantwortet, und nach Weiß C als Nächstem ist Schwarz D gut genug.
+
+[p29-4]
+
+Schwarz 1 scheitert hier; Schwarz braucht sowohl E als auch F, um das Auge zu machen.
+
+Leben und Tod veranschaulicht den alten Grundsatz: *Schwierige Fälle ergeben schlechtes Recht*.
+
+**Die Augenform angreifen**
+
+[p29-5]
+
+[p29-6]
+
+Nur in der Brettmitte folgt die Augenform relativ einfachen Regeln. Die grundlegenden Formen für den Angreifer sind der *Augendiebstahl* (erstes Diagramm) und der *Klammerzug* (zweites Diagramm), in Bezug auf die markierten weißen Steine.
+
+Die Begeisterung dafür, Augen zu zerstören oder zu machen, kann zu weit gehen, wie wir sehen werden. Diese Züge sind eine Art von *suji* (Spielweise, grundlegende Taktik oder Technik). Der Zug im ersten Diagramm wird oft als das Augendiebstahl-*Tesuji* bezeichnet, wenn er in dünner besetzten Stellungen gespielt wird, in denen das mögliche Auge noch nicht ausgebildet ist.
+
+**Die Augenform verteidigen oder hinauslaufen**
+
+Es ist falsch anzunehmen, die erste Aufgabe bei der Verteidigung einer schwachen Gruppe sei, Augenform aufzubauen. Wenn die Steine es wert sind, gerettet zu werden, kann die erste Pflicht sein, mit ihnen hinauszulaufen: Das macht es leichter, sich mit einer anderen Gruppe zu verbinden, und bringt auch zusätzliche Freiheiten für den Fall, dass es am Ende zu einem Fangwettlauf kommt.
+
+[p30-1]
+
+Der Verteidiger muss entscheiden, wie viel relatives Gewicht dem Bauen von Augen und wie viel dem Hinauslaufen zukommen soll. Weiß macht ein sicheres Auge. Dieser Zug könnte in manchen Fällen schwer wirken (siehe den Kasten unten).
+
+[p30-2]
+
+Lässt Weiß zu, dass das Auge zerstört wird, so kann sich die Gruppe rascher entwickeln. Wenn Schwarz 2 spielt, opfert Weiß einen Stein (Schwarz 6 verbindet). Das ist im Allgemeinen das bessere Spiel.
+
+### Leicht und schwer
+
+Zwei der wichtigsten Eigenschaften, die man einer Form zuschreiben kann, sind *leicht* und *schwer*.
+
+Leichte Form zu machen heißt, künftige Bequemlichkeit und Flexibilität höher zu bewerten als kurzfristige Festigkeit und die Sicherheit jedes einzelnen Steins.
+
+[p30-3]
+
+Leichte Form erkennt man gewöhnlich an ihrer Beweglichkeit und daran, dass sie feste Verbindungen vermeidet. Flexibilität gewinnt man durch die Bereitschaft, Steine zu opfern. Weiß 1 „löst“ hier das Verbindungsproblem durch die Bereitschaft, einen Stein zu opfern, falls Schwarz bei B schneidet, und dabei mit A oder C zu zwingen.
+
+Schwere Form dagegen betont den augenblicklichen Gewinn und die Verbindung und stellt die längerfristigen Sorgen um die Verteidigung und die mögliche Notwendigkeit, später einige der eigenen Steine zu opfern, hintan. Die Verbindungen von Weiß bei A, B oder C sind relativ schwere Züge.
+
+Schweres Spiel ist vielleicht der Fehler, den alle *Kyu*-Spieler gemeinsam haben.
+
+Angriffe, die zu ehrgeizig sind oder einen Spieler darauf festlegen, große Gruppen zu töten, bringen oft die Notwendigkeit mit sich, jeden einzelnen angreifenden Stein zu retten, um dem Verteidiger die Augenform zu verwehren. Das wiederum kann zu Freiheitsmangel und zu vielen Schnittpunkten in der Form des Angreifers führen. Zwei japanische Fachausdrücke, die aus der Sicht der Profis sehr wichtig, aber weniger bekannt sind, als sie es sein sollten, sind *amarigatachi* und *amashi*. *Amarigatachi* ist die Art geschwächter oder überdehnter Form, die dem Angreifer nach einem zu weit getriebenen Angriff bleibt. *Amashi* ist eine Verteidigungsstrategie auf hohem Niveau, bei der man eine Gruppe so schwach lässt, dass der Gegner zum Angriff verlockt wird; entsteht dann *amarigatachi*, so ist der Plan gelungen.
+
+**Fixierung auf die Augenform**
+
+[p31-1]
+
+Der Klammerzug in Aktion. Greift Weiß mit einem entfernteren Zug wie A an, so kann Schwarz mit Leichtigkeit ein Auge im Zentrum bekommen. Das heißt nicht, dass Weiß 1 unbedingt gut ist. Weiß sollte eigentlich zuerst einen der „x“-Punkte spielen, für einen weniger direkten Plan eines Angriffs auf Umwegen.
+
+[p31-2]
+
+Die markierten Steine stehlen ein Auge, sodass die schwarze Gruppe unter Druck zu stehen scheint. Wenn Weiß jedoch 5 spielt, was die Folgerichtigkeit verlangt, ist das ein schwerer Zug: Er legt Weiß darauf fest, diese beiden Steine zu retten. Dies ist typisch dafür, wohin der natürliche Wunsch, entscheidend anzugreifen, führen kann.
+
+[p32-1]
+
+Ersetzen Sie nun Weiß 5 des vorigen Diagramms durch 1 hier. Der anschließende Zug Weiß 3 kostet Punkte. Sofern Weiß Schwarz nicht tötet, wird dies ein offensichtlich schlechter Zug sein. Die Vorstellung von Weiß, wie zu kämpfen sei, ist zu direkt. Fortgeschrittener und angemessener ist es, zuerst den markierten schwarzen Stein auf irgendeinem Umweg anzugreifen.
+
+[p32-2]
+
+Ein schwarzer Zug auf dem markierten Punkt ist *Sente* gegen die Ecke, weil Schwarz 1 (ein weiterer Augendiebstahl) stark ist.
+
+[p32-3]
+
+Hier stirbt Weiß zum Beispiel. Trotzdem sollte Weiß sich nicht beeilen, dieses halbe Auge wegzunehmen.
+
+### Der Flexibilität wegen sollten Angreifer und Verteidiger leicht bleiben
+
+Die letzten Diagramme zeigen schwere oder verschwenderische Züge, mit denen ein Angriff in Gang gehalten wird.
+
+Leichte Form ist sowohl für den Verteidiger als auch für den Angreifer sehr wichtig:
+
+• der Verteidiger hat den Vorteil, ein paar Steine aufgeben zu können und dabei den größten Teil einer Gruppe zu retten;
+
+• der Angreifer sollte so angreifen, dass sein Plan nicht den Tod der schwachen Gruppe voraussetzt, und dabei eine Form behalten, die gut dafür ist, Gebiet oder Einfluss aufzubauen.
+
+Vielleicht laufen diese Schlussfolgerungen der Intuition von Anfängern zuwider.

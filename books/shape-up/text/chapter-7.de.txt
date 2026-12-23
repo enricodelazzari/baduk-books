@@ -1,0 +1,251 @@
+# Kapitel Sieben: Acht Gesichter des Schneidens
+
+## 7.1 Von Windmühlen bis Pfannkuchen
+
+[p103-1]
+
+[p103-2]
+
+In Kreuzschnittkämpfen gibt es eine Reihe von Grundmustern. Das erste ist das schlichte Strecken Schwarz 1 hier. Dem Sprichwort nach ist es für Schwarz besser als jede der vier Arten, *Atari* zu geben: **Kreuzschnitt? Strecke!**
+
+[p103-3]
+
+Der Punkt ist, dass Schwarz 1 in diesem Diagramm schlecht ausgeht, wenn Schwarz auch 3 braucht und Weiß in einer Treppe fangen kann.
+
+[p103-4]
+
+Die *Windmühle*.
+
+[p104-1]
+
+Schwarz 2 ist ein überzogener Zug, sofern Schwarz nicht schon örtlich stark ist. Schwarz 6 vervollständigt die Windmühlenform, die jeder der ringenden Gruppen vier Freiheiten gibt.
+
+[p104-2]
+
+Weiß kommt in Vorteil, einfach durch Entwicklung auf beiden Seiten. Schwarz 14 lässt die schwarze Ecke klein und verwundbar zurück (Weiß auf A ergibt *Ko*), während Schwarz sich außerdem um eine schwache Gruppe im Zentrum kümmern muss.
+
+[p104-3]
+
+Auch hier ist Schwarz 2 normalerweise ein überzogener Zug.
+
+[p104-4]
+
+Steht allerdings der markierte Zangenstein schon da, so ist Weiß 1 fragwürdig. Das *Ponnuki* plus ein Stein ist nicht effizient. Spielte Weiß 5 auf 6 und Schwarz 6 auf 5, so wäre die Windmühlen-Entwicklung zugunsten von Schwarz zu bewerten (die untere weiße Gruppe muss hart um ihr Leben arbeiten, die schwarze Gruppe in der Mitte ist verhältnismäßig stark).
+
+[p104-5]
+
+[p104-6]
+
+Auch diese T-Form (erstes Diagramm) und diese asymmetrische Form (zweites Diagramm) kommen im Nahkampf vor. Natürlich schafft Schwarz 3 Freiheitsmangel, für beide Seiten.
+
+[p105-1]
+
+Hier ist Weiß 1 eindeutig besser, als Schwarz auf 3 spielen zu lassen. Soll Schwarz als Nächstes A, B oder C spielen?
+
+[p105-2]
+
+Die Idee von Schwarz auf A: einen Stein opfern und im Zentrum angreifen. Weiß 2 ist schlecht, wenn Weiß schon lebt.
+
+[p105-3]
+
+Das Problem mit der hängenden Verbindung auf B ist, dass Schwarz womöglich ohnehin auch auf A spielen muss.
+
+[p105-4]
+
+Lässt Schwarz im vorigen Diagramm 3 aus, so sind Weiß 2 und 4 sehr stark. (Mehr über dieses Muster in Abschnitt 9.1.)
+
+[p105-5]
+
+Daher ist in manchen Fällen (wenn auch nicht in diesem, wo Weiß am Rand schon stark ist) die feste Verbindung C vielleicht am besten. Sie hält Weiß auf beiden Seiten schwach, obwohl sie an sich keine gute Form ist.
+
+[p105-6]
+
+Dieses extreme Beispiel von Freiheitsmangel nennen wir einen *Pfannkuchen*. Die nächsten Diagramme zeigen einige Fälle, die darauf zuführen. Naturgemäß kann der Kampf äußerst schwierig werden.
+
+[p106-1]
+
+[p106-2]
+
+Das könnte im Beispiel aus Abschnitt 5.6 geschehen. Weiß kann jedoch den Freiheitsmangel von Schwarz leicht ausnutzen, deshalb ist Schwarz 1 die falsche Art zu kämpfen.
+
+[p106-3]
+
+[p106-4]
+
+Kämpfe dieser Art können in mehreren verschiedenen Eröffnungen ausbrechen und zu pfannkuchenartigen Fortsetzungen führen. Um den Schnitt auf 2 zu spielen, braucht Schwarz wirklich einen Stein zur Unterstützung wie gezeigt, oder auf einem der „x“-Punkte, und außerdem eine günstige Treppe. Der Plan von Weiß mit 5 und 7, bis 17 (und im Vertrauen auf A), muss scheitern. Muss Schwarz 8 auf 9 spielen, um hinauszuziehen, so kann nichts Gutes daraus werden.
+
+[p106-5]
+
+[p106-6]
+
+Wenn Weiß 5 auf diese Weise spielt, ist die Absicht, Schwarz in eine tiefe Stellung zu zwingen. Der markierte schwarze Stein steht nach 18 am Ende auf einem guten Punkt; hätte er stattdessen auf der vierten Linie gestanden, so wäre diese Variante für Schwarz fragwürdig. Dies ist ein Beispiel für einen Kampf, der stark vom Zusammenhang abhängt: Eine Treppe nach Nordosten und Steine im Westen sind von großer Bedeutung.
+
+## 7.2 Kreuzschnitte: Ausnahmen
+
+[p107-1]
+
+[p107-2]
+
+*Atari* nach einem Kreuzschnitt ist häufig, wenn andere Steine in der Nähe stehen. Nimmt es die Form einer „treibenden“ Folge an, einer Art kurzer gebrochener Treppe oder lockerer Treppe, der es gelingt, die anderen Steine des Gegners zu schwächen, so kann es sehr gut sein. In diesem Fall geht Schwarz 1 in eine Falle: Weiß 2 ist stark. Weiß kann nun die beiden markierten schwarzen Steine angreifen.
+
+[p107-3]
+
+[p107-4]
+
+Diagonalzug nach einem Kreuzschnitt. Dieser besondere Eröffnungszug von Schwarz wurde in Abschnitt 5.3 erwähnt. Weiß nutzt die gestreckte Form von Schwarz so gut wie möglich aus.
+
+[p107-5]
+
+[p107-6]
+
+Ein-Punkt-Sprung nach einem Kreuzschnitt: ein sehr nützliches *Tesuji*. Die Idee von Weiß ist, eine Ko-Sperre aufzubauen (Abschnitt 5.6). Schwarz 6 wehrt sich, aber Weiß 5 steht am Ende ohnehin auf einem guten Punkt (vgl. Abschnitt 7.1).
+
+## 7.3 Spielen Sie leicht, um Einfluss zu begegnen
+
+[p108-1]
+
+Leicht zu spielen heißt anscheinend oft, Schnittpunkte zurückzulassen. Weiß 6 ist eine passende Idee für Partien mit hoher Vorgabe. Fest zu verbinden, ergäbe eine schwere Form.
+
+[p108-2]
+
+Weiß gibt für gute Form gern einen Stein her.
+
+[p108-3]
+
+Verteidigt Schwarz einfach das Gebiet, so kann Weiß zwei Steine opfern und die linke Seite öffnen.
+
+[p108-4]
+
+Dies ist die falsche Gelegenheit für Schwarz 3.
+
+[p108-5]
+
+Schneidet Schwarz auf der anderen Seite, so kann Weiß mit 8 zurückschlagen (mit Blick auf A für später) und dann mit 10 hinausziehen.
+
+[p108-6]
+
+Weiß 1 ist schwer. Schwarz 4 und 6 sind eine gute Art, die Form von Weiß anzugreifen. Nach 8 ist Weiß in Schwierigkeiten.
+
+## 7.4 Stufenverbindungen
+
+[p109-1]
+
+Fest zu verbinden, um keine Schwäche zurückzulassen, ist gewöhnlich das Vorrecht des Angreifers. Die Form in diesem Diagramm nennen wir eine *Stufenverbindung*.
+
+[p109-2]
+
+Dieses Ergebnis haben wir schon in Abschnitt 7.1 gesehen. Der Gedanke ist daher mit dem Strecken nach einem Kreuzschnitt verwandt (siehe auch Abschnitt 13.2): Je nach Treppe kann sich Schwarz 1 hier als überflüssig erweisen oder besser als *Atari* auf 2 gespielt werden.
+
+[p109-3]
+
+Vergleichen wir Schwarz 10 hier, das langsam erscheinen mag, mit einem doppelten *Hane* auf 11 (nächstes Diagramm). Tatsächlich ist Weiß nach Schwarz 16 in einem Schlamassel, und Schwarz steht solide.
+
+[p109-4]
+
+Abschnitt 4.1 blind zu folgen, ist in diesem Fall nicht so gut. Nach 10 lebt Weiß und kann auf den Schnitt auf A zielen. Will Schwarz doppeltes *Hane* spielen, so muss zuerst ein zweiter *Hane*-Zug auf 7 kommen, am anderen Ende der weißen Zwei-Steine-Kette.
+
+## 7.5 Triff den Rösselsprung an der Taille
+
+[p110-1]
+
+Dies ist ein einzelnes Sprichwort mit zwei Empfehlungen. Hat Schwarz die Wahl, wie man den Rösselsprung von Weiß schneidet, so rät das Sprichwort zu dem gezeigten Schnittzug an der „Taille“.
+
+[p110-2]
+
+Das hängt allerdings von der Treppe ab: Schwarz braucht eine gute Treppe oder muss bereit sein, den gespielten Stein zu opfern (z. B. in Abschnitt 7.1).
+
+[p110-3]
+
+Dies ist der andere Schnitt an einer „Taille“ (ein falsch übersetzter japanischer Ausdruck, der sich eingebürgert hat); auch hier kann eine Treppe eine Rolle spielen.
+
+[p110-4]
+
+In diesem Fall ist jedoch auch der andere Schnitt gute Form.
+
+[p110-5]
+
+Der Fußfeger, den wir in den Abschnitten 5.4 und 6.4 gesehen haben, ist oft der Anlass für dieses Muster. In diesem Fall ist bei Schwarz 2 auf 3 der Zug Weiß A für Schwarz gefährlich.
+
+[p110-6]
+
+Ein festes Muster in der chinesischen Eröffnung. Nun ist A der Schlüsselpunkt für beide.
+
+## 7.6 In einen Rösselsprung hineindrücken
+
+[p111-1]
+
+Eine notwendige Bemerkung zu Abschnitt 7.5 ist, dass die Art, wie Weiß in diesem Diagramm schneidet, mit 1 und 3, schlechte Form ist. Weiß 8 schafft ein leeres Dreieck.
+
+*Anmerkung dieser Ausgabe: Im Diagramm werden 1 und 3 von Schwarz gespielt.*
+
+[p111-2]
+
+Schwarz 7 verliert hier jedoch nach 8 den markierten Stein.
+
+[p111-3]
+
+Im Allgemeinen ergibt es hässliche Form, in den Rösselsprung hineinzudrücken, ohne zu schneiden. Schwarz 1 sollte unterbleiben; Weiß A ist zu einem möglichen guten Zug geworden.
+
+[p111-4]
+
+Einfach so zu spielen, ist für Schwarz normalerweise besser. Es bleibt eine Chance, später auf A zu schneiden.
+
+[p111-5]
+
+In diesen Fällen ist das Hineindrücken in den Rösselsprung annehmbar. Weiß 1 ist schlechte Form, und Schwarz 2 ist angemessen. Weiß hat keine gute Antwort.
+
+[p111-6]
+
+In dieser Eröffnung spielt Schwarz normalerweise 1 vor 3 und legt damit die Form hier fest.
+
+## 7.7 Peeps direkt und diagonal
+
+[p112-1]
+
+Im normalen Verlauf des Kampfes sollte man ein Peep direkt gegen den Schnittpunkt spielen. Weiß 1 ist richtig, und dann 3 statt des schwereren A.
+
+[p112-2]
+
+Es ist ein Verlust, Schwarz hier den Punkt 2 zu überlassen.
+
+[p112-3]
+
+Ein Schnittpunkt auf der dritten Linie ist eine Ausnahme. Weiß 1 ist hier gut; steht Schwarz 2 auf A, so spielt Weiß B, und *vice versa*.
+
+[p112-4]
+
+Spielt Weiß das Peep auf diese Weise, so spielt Schwarz einen der Züge 3 und 4. Das ist für Weiß eindeutig schlechter.
+
+[p112-5]
+
+Weiß 1 ist die richtige Art zu drohen, Schwarz zu schneiden, und Schwarz 2 die korrekte Form als Antwort.
+
+[p112-6]
+
+In diesem Kampf ist Schwarz 1 eine gute Beulenform. Damit wird der Zug auf A vorbereitet, der Schwarz ein *Ko* gibt, um Weiß zu schneiden, und außerdem eine Fortsetzung am rechten Rand.
+
+## 7.8 Gegen ein Peep verbindet jeder Dummkopf
+
+[p113-1]
+
+Schwarz kann hier fast ohne nachzudenken auf 4 verbinden, und Weiß wird je nach der Lage außerhalb mit A oder B fortfahren.
+
+[p113-2]
+
+Spielt Schwarz hier stattdessen auf 1, so nimmt Weiß die Ecke und ist ganz zufrieden. Weiß A wäre jetzt gierig (Schwarz spielt C), also wählt Weiß 8 unter B und C.
+
+[p113-3]
+
+Verbinden sollte nicht automatisch geschehen. Schwarze Züge auf A, B oder C kann man in Betracht ziehen.
+
+[p113-4]
+
+Weiß 2 ist schwer; Schwarz hat im Kampf Schwung gewonnen.
+
+[p113-5]
+
+Dieser Gedanke ist weniger ein Standardmuster als eine Ergänzung des Repertoires, etwas, das man für eine gute Gelegenheit im Hinterkopf behält.
+
+[p113-6]
+
+Schwarz 1, mit den Drohungen A oder B, ist eine gute Antwort auf den markierten Stein.

@@ -1,0 +1,183 @@
+# Problemserie 3: Formaufgaben für Fortgeschrittene
+
+## Aufgabe 1
+
+[p205-1]
+
+Schwarz am Zug.
+
+[right]
+
+[p206-1]
+
+[p206-2]
+
+Der Schulterzug Schwarz 1 stabilisiert zuerst die Form an der oberen Seite. In beiden Diagrammen ist Schwarz in der Lage, die rechte Seite abzuriegeln.
+
+## Aufgabe 2
+
+[p205-2]
+
+Schwarz am Zug.
+
+[right]
+
+[p206-3]
+
+Das schlichte Strecken ist ein guter Zug. Danach kann Schwarz an der rechten Seite angreifen.
+
+[wrong]
+
+[p206-4]
+
+Schwarz 1 ist hier schwer und lässt trotzdem den Schnitt bei A offen.
+
+## Aufgabe 3
+
+[p205-3]
+
+Schwarz am Zug.
+
+[right]
+
+[p206-5]
+
+In diesem Fall sollte Schwarz eng am Beulenpunkt spielen. Nach 5 kann Weiß nicht zugleich die Ecke halten und die Seite verteidigen.
+
+[wrong]
+
+[p206-6]
+
+In der Ecke zu spielen, ist locker; Schwarz braucht auch noch 3.
+
+## Aufgabe 4
+
+[p205-4]
+
+Schwarz am Zug.
+
+[right]
+
+[p206-7]
+
+[p206-8]
+
+Dies ist ein Beispiel für eine schwache Form von Weiß. Schwarz spielt mit 1 und 3 einen Kreuzschnitt und kann einbrechen.
+
+## Aufgabe 5
+
+[p207-1]
+
+Schwarz am Zug.
+
+[right]
+
+[p208-1]
+
+Der Sprung von der Mitte der drei Steine aus ist korrekt und führt zu einem *Ko*. Schwarz 11 ist eine örtliche Drohung.
+
+[wrong]
+
+[p208-2]
+
+Schwarz spielt sich in eine schlechte Form und in Schwierigkeiten.
+
+## Aufgabe 6
+
+[p207-2]
+
+Schwarz am Zug.
+
+[right]
+
+[p208-3]
+
+[p208-4]
+
+Schwarz sollte auf 1 schneiden und so das Aktionsfeld erweitern. In beiden Varianten wird Schwarz 5 zu einem guten Zug. Schwarz 1 wirkt als nützlicher Sondierungszug.
+
+## Aufgabe 7
+
+[p207-3]
+
+Schwarz am Zug.
+
+[right]
+
+[p208-5]
+
+[p208-6]
+
+Der Klammerzug Schwarz 1 macht eine gute Form. Die Versuche von Weiß, Schwarz danach zu schneiden, sind fruchtlos: In beiden Fällen kommt Weiß bis Schwarz 9 nicht voran.
+
+## Aufgabe 8
+
+[p207-4]
+
+Schwarz am Zug.
+
+[right]
+
+[p208-7]
+
+[p208-8]
+
+Der Zwei-Punkt-Sprung auf 1 ist in diesem Fall gut. Die Diagramme zeigen zwei Arten, wie sich die Angriffe von Weiß abwehren lassen.
+
+## Aufgabe 9
+
+[p209-1]
+
+Schwarz am Zug.
+
+[right]
+
+[p210-1]
+
+[p210-2]
+
+Der Diagonalsprung 1 macht A und 3 des ersten Diagramms zu *Miai*.
+
+## Aufgabe 10
+
+[p209-2]
+
+Schwarz am Zug.
+
+[right]
+
+[p210-3]
+
+[p210-4]
+
+Der Rösselsprung 1 schafft *Miai* an der linken und der oberen Seite.
+
+## Aufgabe 11
+
+[p209-3]
+
+Schwarz am Zug.
+
+[right]
+
+[p210-5]
+
+Schwarz sollte die feste Stufenverbindung 1 spielen. Dann kann Schwarz schneiden und in guter Form gegen Weiß kämpfen.
+
+[p210-6]
+
+Weiß kann stattdessen auch so spielen. Beide Ergebnisse sind vernünftig; nur sollte Schwarz Weiß keine Gelegenheit geben, zu schneiden oder Zwangszüge zu spielen.
+
+## Aufgabe 12
+
+[p209-4]
+
+Schwarz am Zug.
+
+[right]
+
+[p210-7]
+
+[p210-8]
+
+Der Kontaktzug Schwarz 1 funktioniert gut für *Sabaki*. In diesen beiden Varianten wird Schwarz stark.

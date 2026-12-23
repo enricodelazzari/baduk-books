@@ -1,0 +1,147 @@
+# Kapitel Dreizehn: Theorie zum wirksamen Spiel
+
+## 13.1 Das Nötige tun oder den Faden verlieren?
+
+Die Hauptfigur in Puschkins *Pique Dame* stürzt ins Verderben, weil sie ihren hochgehaltenen Grundsatz über den Haufen wirft, „nicht das Nötige aufs Spiel zu setzen, um das Überflüssige zu gewinnen“. Im Go ist es oft schwer zu verstehen, wie man die beiden unterscheidet. Ein Aspekt des Stärkerwerdens besteht darin, alle unnötigen Züge abzulegen. In gewissem Sinn ist das wichtiger, als eine gute Form zu machen. Der Gewinn durch die richtige Form beträgt vielleicht nur ein paar Punkte, verglichen mit dem zweitbesten Zug. Manche fehlgeleiteten Züge sind fast völlig verschwendet.
+
+Es ist üblich, schwächere Züge mit 80 % oder 50 % des vollen Werts anzusetzen und so weiter. Ein 1-*Dan*-Amateur spielt wahrscheinlich im Durchschnitt über die Partie 90-%-Züge; Spitzenspieler erreichen eine Effizienz von etwa 98 % oder 99 %. Diese Zahlen setzen allerdings voraus, dass das perfekte Spiel im Go dem ähnelt, was man im Profi-Go sehen kann. Das ist schlicht eine Hypothese, eine Hochrechnung aus dem gegenwärtigen Wissensstand, und wie man sie prüfen sollte, ist schwer zu sagen.
+
+Was sind die häufigsten Ursachen für verschwendete Züge? Weit oben auf der Liste stehen:
+
+• spielen, um eine Gruppe zu retten, die bereits lebt;
+
+• eine Gruppe mit einem Zug bedrohen, der in Wirklichkeit kein *Sente* ist;
+
+• Steine schlagen, die keine strategische Bedeutung haben;
+
+• Gebiet verteidigen, das schlecht gelegen ist (z. B. mit offenem Rocksaum);
+
+• eine feststehende Folge aus bloßem Schwung weiterspielen.
+
+Allgemeine Klassen von Fehlern sind *Sicherheitszüge* (an schlechtem Spiel ist nichts sicher), *Fehlurteile über die Beweislast* (wenn ein Zwangszug nicht eindeutig zwingt und nicht eindeutig jetzt gleich nötig ist, ist er sehr wahrscheinlich schlecht) und *falsche Vorstellungen* davon, welches die entscheidenden Gebiete oder Steine sind.
+
+## 13.2 123 und der Gebrauch von Drohungen
+
+[p178-1]
+
+[p178-2]
+
+In beiden Folgen kann Weiß entkommen. Aber im ersten Diagramm gewinnt Schwarz mehr Einfluss nach außen. Da der Abtausch von Weiß 1 gegen Schwarz 2 in jenem Diagramm nicht nötig ist, sollte man ihn weglassen.
+
+### Das 123-Prinzip
+
+Spiele nicht 1-2-3, spiele einfach auf 3.
+
+[p178-3]
+
+Es gibt keinen guten Grund, hier 1 zu spielen. Das kostet Schwarz eine Freiheit und eine *Ko*-Drohung; und außerdem Möglichkeiten für später, wenn Schwarz auf 2 oder einen Punkt darüber spielt.
+
+[p178-4]
+
+Ein Kreuzschnitt: Zum festen Verbinden mit Schwarz 3 nach dem *Atari* von Schwarz 1 siehe Abschnitt 7.1. Ein sehr häufiger Fall des Prinzips ist: „Spiele nicht *Atari*, um dann zu verbinden.“ Das kann wie planloses Spiel aussehen. Schwarz 3 in diesem Diagramm ist Teil eines Plans, einen Stein zu opfern, mit Weiß A, Schwarz B, Weiß C, Schwarz D. Das baut für Schwarz in einer Richtung eine starke Form auf. Ganz allgemein gilt: Hat Ihr Zug 1 eine offensichtliche Antwort, sollten Sie Zug 3 schon bereithaben.
+
+Eines der wichtigsten Sprichwörter ist: **Geh nicht zurück, um Löcher zu flicken**. Wirksames Spiel zielt normalerweise darauf, einen Vorwärtsschwung zu erzeugen, der sich aufrechterhalten lässt.
+
+## 13.3 Miai und ABC
+
+[p179-1]
+
+[p179-2]
+
+Eine häufige Erscheinung beim Kämpfen. Weiß 1 bereitet eine von zwei Fortsetzungen mit guter Form durch 3 vor (mehr zum zweiten Fall in Abschnitt 15.1).
+
+[p179-3]
+
+[p179-4]
+
+Der Mechanismus hinter solchen Zügen ist ein Aspekt des japanischen Begriffs *Miai*. Hat Schwarz in dieser Stellung, die zuerst in Abschnitt 9.1 zu sehen war, 1 gespielt, wird er mit jedem der beiden Züge 3 zufrieden sein.
+
+[p179-5]
+
+Zusammengefasst: Der Zug von Schwarz auf C macht A und B zu *Miai*, einem Paar von Punkten, von denen Schwarz einen sicher bekommt. Wir können ein weiteres nützliches Prinzip formulieren:
+
+Spiele weder A-B-C noch B-A-C, spiele einfach C.
+
+## 13.4 Züge mit doppeltem Zweck
+
+**Zwei Fliegen mit einer Klappe schlagen** ist in vielen Sprachen ein Sprichwort. Wenn Ihre Steine mehr für Sie leisten sollen, setzen Sie sie dorthin, wo ihr Zweck im Leben (oder im Tod) nicht auf nur eine einzige künftige Spielrichtung beschränkt ist.
+
+[p180-1]
+
+In diesem Diagramm hat Schwarz nur ein einziges Ziel: Weiß anzugreifen.
+
+[p180-2]
+
+Hier bereitet Schwarz 2 spätere Züge auf A zum Angriff oder auf B zum Bau eines Rahmens vor. Das ist vernünftiger. Die Punkte A und B sind wie *Miai* (Abschnitt 13.3).
+
+[p180-3]
+
+Fordert Weiß Schwarz an der oberen Seite mit 3 heraus, hat Schwarz 4 einen doppelten Zweck (Weiß angreifen, rechts oben aufbauen), und Schwarz 6 hat drei Ziele (die weißen Gruppen links und rechts angreifen und vermeiden, eingeschlossen zu werden).
+
+[p180-4]
+
+[p180-5]
+
+Eine gut getarnte Falle im Endspiel (Weiß 4 gehört auf 7). Schwarz 9 baut zwei *Kos* auf, beide gefährlich für Weiß (der die erste *Ko*-Drohung finden muss).
+
+## 13.5 Zwingen: auf eine bestimmte Wirkung spielen
+
+[p181-1]
+
+Ein Zwangszug ist ein Zug, den der Gegner in der Praxis beantworten wird. Hier ist Weiß 1 ein Zwangszug auf Profiniveau. Wenn Schwarz auf 2 antwortet, hat Weiß mit A und B *Miai*-Punkte, um zu leben.
+
+[p181-2]
+
+Ohne diesen Abtausch kann es für Schwarz später möglich sein, Weiß zu töten, wie in diesem Diagramm. Ist er aber einmal gespielt, so lebt die weiße Gruppe mit Sicherheit. (Aus der Analyse der Britischen Meisterschaft 1999.)
+
+Es ist daher recht verlockend für Schwarz, Weiß 1 zu ignorieren, wenn der Zug gespielt wird. Dann aber ist die Form von Schwarz voller Schnittpunkte. Setzt Weiß nach, indem er im ersten Diagramm auf 2 durchstößt, bekommt Schwarz eine sehr ungünstige Kampfstellung.
+
+Zwangszüge sind höchst wirksam, wenn sie etwas Bestimmtes erreichen, die Initiative behalten und, einmal gespielt, aufgegeben werden können.
+
+Sie sollten den Wert eines Zwangszugs in Frage stellen, wenn etwas vom Folgenden zutreffen könnte:
+
+• ihn zu ignorieren ist für den Gegner eine echte Option;
+
+• er führt zu einem Abtausch von Zügen, der für Sie nichts Eindeutiges bewirkt oder sogar dem Gegner nützt;
+
+• später könnte es besser sein, in diesem Teil des Bretts auf andere Weise zu spielen;
+
+• er verschwendet eine *Ko*-Drohung;
+
+• er könnte auf eine Weise beantwortet werden, die Ihrer Absicht zuwiderläuft oder die Partie auf einen unerwarteten Weg führt;
+
+• Sie fühlen sich irgendwie verpflichtet, den gespielten Stein zu retten, oder werden womöglich in einen örtlichen Kampf hineingezogen, in dem Sie die Initiative verlieren.
+
+Alle starken Spieler scheinen sich in Fragen der Form im Allgemeinen einig zu sein, von den Zwangszügen kann man das aber nicht sagen. Spielen Sie Ihre Zwangszüge früh, und die Partie wird reich an *festen Formen* sein, die keine weitere Flexibilität haben. Feste Formen waren ein Merkmal der Partien des großen Meisters Sakata Eio.
+
+## 13.6 Sondierungszüge: Wirkung durch Information
+
+Ein Sondierungszug ist ein Zug, der den Gegner dazu bringt, Information preiszugeben. In gewissem Sinn ist er ein Zwangszug, aber von anderer Art. Nach einem erfolgreichen Sondierungszug sollten Sie das Gefühl haben, dass Ihr Gegner sich irgendwie festgelegt oder ein Zugeständnis gemacht hat, worüber Sie sich vorher nicht sicher waren.
+
+[p182-1]
+
+Auf Weiß 1 folgt die Antwort Schwarz 2, was bedeutet, dass Weiß später vielleicht mit B in der Ecke leben kann. Schwarz hätte auch auf A, B oder C antworten können. Nachdem Weiß die Absicht von Schwarz entdeckt hat, die Außenseite zu betonen, kann er sich vielleicht einem anderen Teil des Bretts zuwenden. Ob Weiß zurückkehrt, um auf B zu spielen, bevor Schwarz den weißen Stein mit C unterdrückt, hängt vom übrigen Brett ab.
+
+[p182-2]
+
+Dieses Diagramm zeigt einen weiteren Sondierungszug, Weiß 3. Antwortet Schwarz mit 4, kann Weiß leben, indem er auf D spielt (dann Schwarz F, Weiß G). Sollte Schwarz im Zentrum stark geworden sein, ist es denkbar, dass Schwarz später Weiß 3 mit Schwarz D beantwortet. Dann folgen Weiß auf 4 und Schwarz auf E, und Weiß muss ins Zentrum davonlaufen. Ist das eine reale Möglichkeit, kann Weiß 3 spielen, um die Reaktion von Schwarz zu testen, ohne unbedingt in *Gote* in der Ecke Leben zu machen.
+
+## 13.7 Zählen und Selbstkritik
+
+Unwirksam spielt man, wenn man eine Strategie beginnt oder fortsetzt, die keine Chance hat, die Partie zu gewinnen, selbst wenn sie für sich genommen aufgeht.
+
+Das mag so selbstverständlich erscheinen, dass man es nicht zu sagen braucht. Andererseits können Sie, wenn Sie die Partie nicht auszählen, in diese Falle tappen, ohne es zu merken. Wenn Sie sorgfältig genug zählen, um festzustellen, dass Sie in einer Partie ein wenig zurückliegen, bleibt immer noch die Frage, was Sie dagegen tun. In der Hoffnung weiterzuspielen, dass der Gegner einen Fehler macht, ist eine praktische Strategie; aber keine, die Sie zu großen Fortschritten führen wird (außer im Endspiel). Alles in allem gilt: Bietet sich die Gelegenheit, einen Plan zu verfolgen, der in eine *Sackgasse* führt, sollten Sie die Finger davon lassen. Jeder Ihrer Züge sollte darauf zielen, Sie vor den Gegner zu bringen, sodass es für die andere Seite keine Option ist, einfach passiv einen großen Punkt zu spielen oder die Dinge zu vereinfachen, indem sie das Endspiel beginnt.
+
+### Die Wirkungen von Plänen im Mittelspiel bewerten
+
+Betrachten Sie drei Arten von kraftvollem Spiel im Mittelspiel, die früher in diesem Buch zu sehen waren: *Kreuzschnittkämpfe*, *Invasionen* und *Reduktionszüge*. Sie sind typisch für das, was man unternehmen kann, wenn man in der Partie anscheinend zurückliegt. Trotzdem muss man ein wenig zählen, um ihre Ergebnisse einzuschätzen.
+
+Am deutlichsten ist das bei Reduktionszügen nötig (siehe Abschnitt 9.3). Wenn der tiefste Reduktionszug, den man sicher machen kann, dem Gegner immer noch genug sicheres Gebiet zum Gewinnen lässt, muss dieser Plan verworfen werden. Andere Möglichkeiten, die in Betracht kommen: mit einem tieferen Zug reduzieren und das Beste hoffen (amateurhaft), tief eindringen und den Gegner herausfordern, Sie glatt zu töten, oder zuerst versuchen, durch einen Angriff in einem anderen Teil des Bretts Stärke aufzubauen.
+
+Bei Invasionen in Erweiterungen an der Seite, dem Thema von Kapitel 10, fördert der Gesichtspunkt des Zählens ein lehrreiches Paradox zutage. Das Gebiet, das die Gruppe umreißt, in die man eindringt, beträgt vielleicht nur sechs oder acht Punkte. Die Schaffung einer kleinen lebenden Gruppe darin ist vielleicht noch einmal so viel wert: zusammen etwa 12 bis 15 Punkte. Das ist der Wert eines großen Endspielzugs, mehr nicht. Der Wert der größten Eröffnungspunkte ist doppelt so hoch, und Züge im Mittelspiel sinken selten viel unter 20 Punkte (und sind oft erheblich mehr wert).
+
+Man muss allerdings auch negative Werte für alle entstandenen schwachen Gruppen ansetzen, in der Größenordnung von 10 bis 20 Punkten. Diese Zahl lässt sich erklären: Nehmen Sie an, dass der Gegner den Gegenwert eines gewichtigen Endspielzugs in *Sente* gegen sie spielt, bevor sie stabil sind. Eine Invasion, die eine schwache Gruppe schafft, ist etwas ganz anderes als eine, die nur das Gebiet betrifft.
+
+Vor diesem Hintergrund sieht man, dass es bei der wahren Einschätzung von Kreuzschnittkämpfen, wie sie in Abschnitt 7.1 zu sehen waren, vor allem darum geht, bis zu vier dabei entstandene schwache Gruppen zu bewerten. Eines der Beispiele aus Abschnitt 7.1 endete mit zwei stabilen Gruppen für Weiß, einer kleinen unsicheren Ecke und einer schwachen Gruppe im Zentrum für Schwarz. Es war daher günstig für Weiß.
+
+Es scheint, dass ein scharfer Sinn für die Stellungsbeurteilung ganz natürlich damit zusammenhängt, die Stellung auf dem Brett objektiv zu sehen und einen wirksamen Spielplan zu finden, einen, der eine gewisse Chance hat, die Partie zu gewinnen, wenn er gelingt.

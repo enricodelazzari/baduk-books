@@ -1,0 +1,273 @@
+# Einleitung: Was alles zur Form gehört
+
+## Was ist Form?
+
+Starke Go-Spieler haben in ihrem Arsenal viele feste Spielmuster. Mit Form (japanisch *katachi*) könnte jedes Muster gemeint sein, das auf dem Go-Brett regelmäßig vorkommt, doch es ist nützlich, den Begriff etwas enger zu fassen. Am unmittelbarsten wertvoll sind jene Formideen, die zeigen, wo die *vitalen Punkte* liegen. Ein vitaler Punkt ist eine Schlüsselstelle. Wenn Sie ihn besetzen, bringt Ihnen allein das ein gutes Ergebnis – nicht durch Zauberei, sondern weil die Stellung nun einmal so beschaffen ist.
+
+In der Praxis ist das sehr wichtig: Vom Lesen her betrachtet schaut man, wenn man den vitalen Punkt spielt, nur einen einzigen Zug voraus! Starke Spieler können ohne viel sichtbares Nachdenken gut spielen, einfach indem sie sich auf die richtige Form konzentrieren (was nicht heißen soll, dass tiefes Lesen im Go keine Rolle spielt).
+
+Für den Anfang gibt es eine kleine Sammlung von Go-Sprichwörtern, die helfen, diese vitalen Punkte der Form zu erkennen. (Siehe das Verzeichnis der Sprichwörter auf S. 216 des Buches.) Sie sind Faustregeln, keine strengen Gesetze, und deshalb studiert man sie am besten zusammen mit ihren Ausnahmen: Das Meta-Sprichwort sagt: „Hüte dich davor, Sprichwörter blind anzuwenden“.
+
+## Was haben Joseki und Tesuji mit Form zu tun?
+
+Wer die Grundlagen der Go-Taktik lernt, erkennt schon früh, dass Schnittpunkte entscheidend sind. Einige Zeit später zeigt das Studium von *Tesuji*-Aufgaben, dass bestimmte Standardzüge große taktische Gewinne bringen können, vor allem solche, die den Freiheitsmangel ausnutzen. Gute Formzüge sind vielleicht weniger extrem oder dramatisch als die, die unter der Überschrift *Tesuji* behandelt werden, und bieten dennoch wichtige Vorteile. Gelegenheiten für ein *Tesuji* ergeben sich in einer Partie zwischen gleich starken Spielern nur wenige Male, gute Form dagegen ist ständig gefragt.
+
+Bevor sie sich mit Form beschäftigen, begegnen die meisten Spieler einigen festen Eröffnungen, japanisch *Joseki* genannt. *Joseki* sind Standardfolgen, darunter die üblichen Eckeröffnungen. Es sind Muster, die nach übereinstimmendem Urteil der Profis bewertet worden sind.
+
+Eine bestimmte *Joseki*-Folge bahnt sich ihren Weg durch viele mögliche Varianten, von denen manche als offensichtliche taktische Fehlschläge verworfen werden. Normalerweise werden viele weitere Varianten wegen schlechter Form abgelehnt: Einige Steine eines Spielers sind ineffizient oder überflüssig, eine der entstandenen Gruppen hat nicht genug Augenform oder lässt sich nur schwer weiterentwickeln, und so weiter.
+
+## Ziele dieses Buches
+
+• Zu erklären, welche Punkte in gegebenen Formen vital sind.
+
+• Zu zeigen, wie man im Kampf gute Form erreicht und schlechte Form ausnutzt.
+
+• Die Sprichwörter zur Form in Ihr Go-Wissen einzubauen.
+
+• Hinter die Sprichwörter zu schauen, auf eine weitere Ebene mit deutlicher benannten Mechanismen, ergänzendes Material zu liefern und Ausnahmen zu erklären.
+
+• Die Schranke zwischen der Sicht des *Tesuji* und der des *Joseki* niederzureißen und reine Intuition mit erlerntem Wissen zu verbinden.
+
+• Vielen häufigen *Tesuji* das Geheimnisvolle zu nehmen.
+
+• Den Lesern zu helfen, sich vorzustellen, wie und wo sich künftig ein *Tesuji* ergeben könnte – eine Voraussetzung für einen *Dan*-Spieler.
+
+• Die Wahl der Variante an einer Stelle eines *Joseki* zu erörtern, wenn taktische Gründe allein keine ausreichende Orientierung bieten.
+
+• Nebenbei auch Fragen des *suji*, des korrekten Stils, anzusprechen und damit einen Teil des Inhalts der vielen Werke über „*kata* und *suji*“ in der japanischen Literatur abzudecken.
+
+• Zur lokalen, kritischen Theorie des Go beizutragen, indem versucht wird, die Möglichkeiten in einem Muster systematisch aufzulisten, mit Kriterien für die Wahl zwischen ihnen.
+
+• In den Lesern einen tief verwurzelten Respekt vor den Grundsätzen guter Form zu entwickeln (zum Beispiel: verbinden, aber leicht und flexibel bleiben; die eigenen Freiheiten nicht ohne sehr guten Grund zusetzen; sich rasch entwickeln, aber auch die Augenform berücksichtigen).
+
+• Ein Nachschlagewerk zur Form zu bieten (am Ende stehen ein Verzeichnis der Formen und eines der Sprichwörter, damit Sie bestimmte Muster nachschlagen können).
+
+• Die vergleichende Methode des Go-Studiums in Aktion zu zeigen.
+
+## Was sollte ich bei meiner Spielstärke studieren?
+
+Von 10 *Kyu* bis 5 *Kyu* sollten Sie sich wahrscheinlich darauf konzentrieren, Standardformen zu erkennen, wenn sie in Ihren eigenen Partien auftauchen, oder Profipartien auf der Suche nach ihnen nachspielen. Es mag schwer zu verstehen sein, warum Formfehler schlechtes Spiel sind, solange man nicht auch die Grundbegriffe der Form studiert hat. Besonders das Studium von *Joseki* kann auf dieser Stufe wenig lohnend erscheinen, wie bloßes Auswendiglernen.
+
+Das Lösen von Aufgaben, zuerst zu den Grundlagen von Leben und Tod und dann zur allgemeineren Taktik unter der Überschrift *Tesuji*, dürfte Spielern, die über 10 *Kyu* hinauskommen wollen, reizvoller erscheinen. Wenn Sie genügend Aufgaben aus der Go-Literatur gelöst haben, sollten Sie beginnen, in den Formationen die vitalen Punkte zu finden. Dieses Buch kann als Nachschlagewerk für diese Standardformen dienen.
+
+Das ausführliche *Joseki*-Beispiel, das in dieser Einleitung untersucht wird, eignet sich für Spieler ab etwa 5 *Kyu*. Sie können es als Einstufungstest dafür benutzen, was Sie schon wissen. Wenn Sie zunächst nicht viel damit anfangen können, sollten Sie vermutlich erst einige der einfacheren Abschnitte lesen (siehe unten).
+
+## Der Ansatz dieses Buches
+
+Bücher über *Joseki* sind nach Varianten geordnet; Bücher über *Tesuji* sind auf eine von zwei Arten aufgebaut: nach der zugrunde liegenden Form oder nach der Funktion (wie im *Fujisawa Shuko Tesuji Dictionary*, dem derzeitigen Standardwerk). Keine dieser Gliederungen sorgt für Lesbarkeit, für Nachschlagewerke aber sind sie geeignet. Wir wählen in der Regel eine Kombination aus Form- und Funktionsansatz.
+
+## Wie man dieses Buch studiert
+
+Manche werden dieses Werk wie ein Buch durchlesen (wenn Sie *Dan*-Stärke haben, macht Ihnen das vielleicht Spaß), etwa abwechselnd mit einem Buch über *Tesuji*. Es gibt fünf Hauptteile, von denen jeder mit einem neuen Gebiet beginnt; innerhalb der Teile werden die Kapitel im Allgemeinen schwieriger. Auch die Teile selbst werden im Verlauf des Buches anspruchsvoller. Jedes Kapitel ist in kurze Abschnitte zu jeweils einem bestimmten Thema gegliedert. Außerdem gibt es drei Problemserien, wobei die dritte viel schwerer ist als die anderen.
+
+Andernfalls kann es hilfreich sein, einen dieser Form-„Kurse“ durchzuarbeiten. Sie können diese Abschnittslisten als unsere Angaben zum Schwierigkeitsgrad nehmen.
+
+**Erste Lektüre (10-Kyu-Kurs):**
+
+• 1.1, 1.2, 1.3.
+
+• 2.1 bis 2.5.
+
+• 3.1, 3.4, 3.5B, G und M.
+
+• 4.1, 4.2, 4.4, 4.5, 4.6.
+
+• 5.1, 5.3, 5.4.
+
+• Problemserie 1, erste Hälfte.
+
+• 7.1, 7.4, 7.5, 7.6.
+
+• Problemserie 2, die ersten sechs Aufgaben.
+
+• 11.1.
+
+• 13.1, 13.2, 13.4.
+
+**Zweite Lektüre (5-Kyu-Kurs):**
+
+• Einleitung.
+
+• 1.4, 1.5.
+
+• 2.6.
+
+• 3.2, 3.3.
+
+• 4.3, 4.7, 4.8, 4.9.
+
+• 5.2, 5.5, 5.6.
+
+• 6.1, 6.3.
+
+• Rest der Problemserie 1.
+
+• 7.2, 7.3, 7.7, 7.8.
+
+• 8.1, 8.2, 8.3.
+
+• 9.1.
+
+• Rest der Problemserie 2.
+
+• Kapitel 10.
+
+• 11.2, 11.4.
+
+• 12.4.
+
+• 13.3, 13.7.
+
+• 14.1, 14.2.
+
+**Dritte Lektüre:**
+
+• 3.5.
+
+• 6.2, 6.4.
+
+• 8.4, 8.5.
+
+• 9.2, 9.3.
+
+• 11.3, 11.5.
+
+• Kapitel 12.
+
+• 13.5, 13.6.
+
+• Kapitel 14 und 15.
+
+• Problemserie 3.
+
+**Literatur**
+
+Dieses Buch lässt sich gut parallel zu *Tesuji* von James Davies (Kiseido), *Get Strong at Tesuji* von Richard Bozulich (Kiseido; dieses Buch enthält viele Beispiele für korrektes *suji*), *Tesuji and Anti-Suji of Go* von Eio Sakata (Yutopian) und *Proverbs*, übersetzt von Max Golem (Yutopian), lesen. Als allgemeine Einführung ins Go lesen Sie *Teach Yourself Go* von Charles Matthews (Hodder & Stoughton/NTC), das genügend Vorwissen vermittelt, um dieses Buch zu beginnen. Im Text beziehen wir uns auf Ideen von Bruce Wilcox; *EZGO – Oriental Strategy in a Nutshell* (Ki Press, ISBN 0-9652235-4-X), gemeinsam mit Sue Wilcox geschrieben, ist ein repräsentatives Buch.
+
+## Ein Beispiel, nach Joseki-Art behandelt
+
+Der Rest dieser Einleitung arbeitet ein einziges Eröffnungsmuster durch. Dieses Vorgehen ist typisch für *Joseki*-Bücher: Man nimmt eine einzelne Eckeröffnung und bespricht eine Reihe von Varianten. Beim Weiterlesen können Sie ein Gefühl dafür bekommen, wie weit die Ideen zur Form insgesamt reichen, und Beispiele für einige grundlegende Sprichwörter im Zusammenhang mit der Entscheidungsfindung sehen. Der Nachteil dabei ist, dass es weder einen einzigen Schluss noch eine Kernaussage gibt. Das erklärt zum Teil, warum im größten Teil des übrigen Buches nicht so vorgegangen wird. In der Regel nehmen wir ein Muster und betrachten es in verschiedenen Zusammenhängen. Dann gibt es eine gewisse Grundlage für vergleichende Überlegungen – und etwas mehr Dogmatismus.
+
+Es gibt Querverweise auf den Haupttext, falls Sie ihnen irgendwann nachgehen möchten, und eine Reihe von Sprichwörtern ist **so** hervorgehoben.
+
+[p4-1]
+
+Dies ist eine reguläre Folge in einer Ecke, die Schwarz zuerst auf dem 3-3-Punkt besetzt hat. Sie ist relativ einfach: Die Herrschaft von Schwarz über die Ecke wird nicht angefochten, während Weiß so spielt, dass keine schwache Gruppe entsteht. Die weiße Gruppe übt dann Einfluss im Zentrum aus.
+
+Schon früh steht fest, dass Schwarz die Ecke bekommt, und danach kann man von beiden Spielern sagen, dass sie „Form machen“.
+
+Selbst hinter einer so gewöhnlichen Entwicklung können Dutzende von Varianten stecken. Im Rest dieser Einleitung werden wir uns eine ganze Anzahl davon ansehen, um so einen Überblick über die Facetten des Formbegriffs zu gewinnen.
+
+Weitere verwandte 3-3-Muster finden sich in den Abschnitten 1.4, 1.5, 3.1 und 3.3.
+
+**Sofortiger Verlust der guten Form**
+
+[p4-2]
+
+Beginnen wir mit einem grundlegenden Beispiel: Die Wahl von Weiß 3 ist hier schlechte Form. Mit 4 wendet Schwarz das Sprichwort **Spiele Hane am Kopf von zwei Steinen** an. Danach kann Weiß in diesem Teil des Bretts kein gutes Ergebnis mehr erzielen.
+
+Wenn Sie oft zulassen, dass Ihren Steinen so etwas passiert, können Sie sich wahrscheinlich sofort verbessern, indem Sie ein solches Ergebnis vermeiden.
+
+Dieses und verwandte Sprichwörter werden in Kapitel 4 untersucht.
+
+**Auf leichte Form spielen**
+
+[p5-1]
+
+Es gibt noch eine weitere anerkannte Möglichkeit für Weiß 3. Weiß kann den Ein-Punkt-Sprung machen, der in diesem Diagramm gespielt wird. Weiß muss den Zweck dieses Zuges verstehen. Wenn Schwarz wie gezeigt 4 spielt, wird Weiß die beiden Steine nicht fest verbinden können. Deshalb ist Weiß 3 eine sogenannte *leichte* Form.
+
+Der Hauptgrund, leichte Form vorzuziehen (Abschnitt 2.6), ist, dass sie die Verteidigung einfacher macht. Ein typischer Fehler von Amateuren ist es, *schwere* Form zu machen: Gruppen zu entwickeln, ohne genügend darauf zu achten, was man später zu ihrer Verteidigung brauchen wird.
+
+Dieses Problem zeigt sich auf verschiedene Weise: im Widerwillen, Steine zu opfern, selbst solche ohne große strategische Bedeutung; in einer gierigen Einstellung bei Invasionen, die nicht zugestehen will, dass der Gegner wenigstens etwas Gebiet verdient; in zu tiefen Reduktionszügen, die dann um ihr Leben kämpfen müssen; in zu vielen festen Verbindungen und unterentwickelten Gruppen aus unvernünftiger Angst vor späteren Schnitten oder Invasionen.
+
+Starke Spieler opfern gern Steine. Das gelingt ihnen aus mehreren Gründen: Sie verstehen, welche Steine geopfert werden können und welche unverzichtbar sind; sie haben eine gute Technik, um aus einem Opfer das Meiste herauszuholen; sie beurteilen die entstehende Stellung genau; und sie haben ein scharfes Auge dafür, wie die aufgegebenen Steine später noch zu nutzen sind.
+
+[p5-2]
+
+Normalerweise spielt Weiß 5 und 7 außen, wie in diesem Diagramm, und behandelt den markierten weißen Stein als mögliches Opfer.
+
+[p5-3]
+
+Würde sich Weiß stärker bemühen, ihn zu retten, wie in diesem Diagramm, so geriete Weiß sofort in einen schwierigen Kampf, wenn Schwarz mit 8 schneidet.
+
+**Taktik im Spiel auf engem Raum**
+
+[p6-1]
+
+Eine andere Möglichkeit für Schwarz, der Klammerzug 2, ergibt nicht immer eine verlässliche, starke Form.
+
+[p6-2]
+
+Weiß kann 3 und 5 versuchen. Was nun für Schwarz?
+
+[p6-3]
+
+Schwarz 10 in diesem Diagramm gerät sofort in Schwierigkeiten. Er steht einfach zu nahe. Weiß 23 fängt Schwarz im Netz.
+
+[p6-4]
+
+Es wäre besser zurückzuspringen. Hier ist der Kampf komplizierter, doch es scheint, dass der Plan von Weiß unvernünftig ist.
+
+Mehr über den Klammerzug auf den S. 29, 31, 62 des Buches.
+
+**Welche Möglichkeiten habe ich?**
+
+[p6-5]
+
+Kehren wir nun zurück: Welche Wahl hatte Schwarz bei der Antwort auf den „Schulterzug“ von Weiß bei 1? Wie wäre es stattdessen mit A, B oder C?
+
+Das sind Beispiele für Züge, die in Büchern selten betrachtet werden. Zwei davon sind ziemlich schlecht, einer ist in einer Partie auf höchstem Niveau vorgekommen, gespielt von einem Meister des 3-3-Punkts.
+
+Es wäre eine gewaltige Aufgabe, alle denkbaren Abweichungen in *Joseki* aufzulisten, oder auch nur alle vernünftigen Fragen, die man stellen kann. Sicher sein kann man nur, dass die Züge, die in einer bestimmten Epoche in Profipartien üblich sind, sorgfältig erwogen worden sind.
+
+**Die orthodoxe Erweiterung**
+
+[p7-1]
+
+Schwarz 2 stammt aus dem Profispiel, ist aber nicht sehr häufig. Diese Entwicklung ist zu erwarten. Weiß 5 **erweitert von einer Zwei-Steine-Mauer um drei**, ganz nach dem Sprichwort; er könnte manchmal auch bei A gespielt werden. So spielte Sakata, 9. *Dan*, im Titelkampf um den Judan 1969 gegen Otake. In jener Stellung war Weiß 5 nicht möglich.
+
+**Einen Schnittstein fangen**
+
+[p7-2]
+
+Wahl B ist schlechte Form. Weiß kann mit 3 zwei Schnittpunkte schaffen. Schwarz bleibt nichts anderes übrig, als 4 zu spielen, um nicht glatt entzweigeschnitten zu werden.
+
+Weiß kann nun je nach Gesamtstellung auf der einen oder der anderen Seite schneiden. Hier kann Weiß die Ecke nehmen.
+
+[p7-3]
+
+Wenn die Treppe günstig ist, kann Weiß auch auf die Außenseite spielen. Beide Ergebnisse sind gut, wenn man bedenkt, dass Schwarz hier zuerst gespielt hat.
+
+[p7-4]
+
+Schwarz tut gut daran, dem Sprichwort **Fange den Schnittstein** zu folgen. Wenn Schwarz 6 wie hier gezeigt verbindet, ist das Ergebnis eine schlechtere Form, als wenn Schwarz den Stein schlägt und die Außenseite aufgibt.
+
+Das Schlagen eines einzelnen Steins, oft *Ponnuki* genannt, kann sehr wertvoll sein. Es kann Augenform oder Einfluss aufbauen und lässt sich normalerweise leicht in mehr als eine Richtung entwickeln.
+
+Wir haben das Spiel von Schwarz als fehlerhaft bezeichnet. Das ist es auch. Die Ecke aufzugeben ist ein schwerer Verlust, und die gute Form von Weiß ist zu teuer erkauft.
+
+Der Kasten in Abschnitt 1.2 erörtert den sprichwörtlichen Wert (30 Punkte) des *Ponnuki*.
+
+**Ein listiger Gebrauch der Symmetrie**
+
+[p8-1]
+
+Antwort C ist in Wirklichkeit ein ausgesprochener Trickzug. Er zielt auf diese Stellung ab, in der Schwarz mit 6 in der Ecke lebt (ein Fall des Sprichworts **Bewahre die Symmetrie**).
+
+Nun kann Weiß weder das Leben von Schwarz noch die Verbindung nach außen verhindern. Schwarz hofft, dass Weiß außen in Schwierigkeiten gerät.
+
+[p8-2]
+
+Die Form *Anlegen-Blocken* ist in diesem Fall gut, wenn Weiß auf Gebiet spielen will. Weiß kann am Ende die Ecke nehmen, muss aber sehr darauf achten, nicht eingeschlossen zu werden.
+
+[p8-3]
+
+Weiß kann diesem Trickzug auch anders begegnen: mit der Form *Anlegen-Strecken* durch 5 und 7 und einer Zange mit 15. Allerdings ist Weiß 13 ein *Drücken von hinten*, was im Allgemeinen schlechter Stil ist; und der schwarze Stein auf der linken Seite könnte sich irgendwann später heftig zur Wehr setzen.
+
+**Eine Erörterung über die Zukunft**
+
+[p8-4]
+
+[p8-5]
+
+Sie können den Gegner nicht zwingen zu antworten. Die Form, die Schwarz im ersten Diagramm mit 1 und 3 macht, wenn Weiß 1 ignoriert, ist besser als die Form im zweiten. Dort ist eine wirkliche Schwachstelle „x“ zu erkennen, die damit zusammenhängt, dass Weiß vielleicht auf A spielt, was Schwarz gern fest bei B beantworten möchte.

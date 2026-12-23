@@ -1,0 +1,257 @@
+# Kapitel Vier: Ausgehend vom Hane
+
+## 4.1 Spiele Hane am Kopf von zwei Steinen
+
+[p53-1]
+
+Der mit einem Dreieck markierte schwarze Stein ist ein Beispiel für den *Hane*-Zug (sprich „Ha-ne“), der um das Ende der gegnerischen Steine herumgreift und dabei einen Schnittpunkt zurücklässt.
+
+[p53-2]
+
+Schwarz 1 ist *Hane* am Kopf von zwei weißen Steinen, und Schwarz 3 ist ein zweites *Hane*. Wenn es funktioniert, ist dieses doppelte *Hane* eine wirkungsvolle Spielweise.
+
+[p53-3]
+
+Weiß muss auf 6 verteidigen, also hat Schwarz Erfolg und biegt Weiß um 90 Grad zurück.
+
+[p53-4]
+
+Nach einer 3-3-Invasion kann Schwarz mit 4 und 6 doppeltes *Hane* spielen, denn Schwarz B nimmt die Ecke zurück, falls Weiß jetzt auf A spielt.
+
+## 4.2 Spiele Hane am Kopf von drei Steinen
+
+[p54-1]
+
+Der *Hane*-Zug Schwarz 1 taugt auch dazu, die weißen Steine in schlechte Form zu bringen,
+
+[p54-2]
+
+besonders wenn Schwarz, wie in diesem Diagramm, an beiden Enden spielen kann.
+
+[p54-3]
+
+Sehen wir uns die Wirkung des doppelten *Hane* in diesem Diagramm an. Es ist weniger kraftvoll als im Beispiel von Abschnitt 4.1, bereitet Weiß aber dennoch einiges Unbehagen.
+
+[p54-4]
+
+Weiß kann mit 4 und 6 schlagen, aber 7 dringt in die Ecke ein. Nach 12 lässt Schwarz diese Gegend für später liegen. Auf Weiß A kann Schwarz mit B antworten und um ein *Ko* kämpfen, doch normalerweise würde Schwarz von der anderen Seite *Atari* geben und ohne großes Bedauern opfern.
+
+[p54-5]
+
+Hier ist eine typische Anwendung des *Hane*, um den unteren Rand abzuriegeln.
+
+[p54-6]
+
+Bis 5 stellt Schwarz Weiß vor ein Problem.
+
+[p55-1]
+
+Gewöhnlich kommt es für Weiß nicht in Frage, diesen Weg zu gehen und dabei drei Steine zu verlieren und geschnitten zu werden.
+
+[p55-2]
+
+Weiß kann diese Art wählen, 6 zu opfern, je nachdem, wie nützlich ein Treppenbrecher ist.
+
+[p55-3]
+
+Ist die Treppe für Schwarz schlecht oder unangenehm, so gibt es einen anderen Zug zu probieren. Schwarz 5 ist hier scharf: Widerstand mit Weiß 6 (Weiß 10 verbindet) sieht nach Schwarz 11 normalerweise dürftig aus.
+
+[p55-4]
+
+Daher gelingt es Schwarz vielleicht, mit 7 den Rand abzuriegeln, um den Preis, dass Weiß eine bessere Augenform erhält.
+
+[p55-5]
+
+Schwarz 9 im vorigen Diagramm wird im Allgemeinen einer hängenden Verbindung vorgezogen, um Weiß möglichst wenige Peeps wie hier 1 und A zu bieten.
+
+[p55-6]
+
+Manchmal kann Weiß 2 so spielen, zwar ein leeres Dreieck, aber kein so schlechtes, um *Sente* zu bekommen und sich gegen die Schnittfolge Schwarz A, Weiß B, Schwarz C auf der anderen Seite zu schützen.
+
+## 4.3 Nasenzüge und zusätzliche Freiheiten
+
+[p56-1]
+
+Hier ist 1 ein entscheidender *Nasenzug* in einem wilden Kampf. Wehrt sich Schwarz mit 2, so fängt Weiß auf A oder B.
+
+[p56-2]
+
+Weiß kommt verbunden heraus.
+
+Es hat einen guten Grund, dass Anfänger oft Nasenzüge probieren; aber man muss recht stark sein, um sie richtig einzusetzen. Dahinter steckt ein lohnender allgemeiner Gedanke.
+
+[p56-3]
+
+Die beiden mit N (für Nase) bezeichneten Freiheiten der schwarzen Kette spielen eine besondere Rolle. Ein schwarzer Zug auf einer von ihnen erhöht die Zahl der Freiheiten von derzeit fünf auf sieben. Fügt Schwarz auf den anderen Freiheiten einen Stein hinzu, so hat die Kette am Ende sechs oder nur fünf Freiheiten. Die Punkte N sind die Richtungen, in denen die Freiheiten am schnellsten wachsen.
+
+[p56-4]
+
+Ein weiteres Beispiel, in dem der Punkt N die einzige „Nase“ ist: Nur durch einen Zug dort kann Schwarz sieben Freiheiten an dieser Kette aufbauen.
+
+Offensichtlich lassen sich die Nasenpunkte durch einfaches Zählen finden. Es erfordert allerdings beträchtliches Können, erfolgreich auf ihnen anzugreifen. Hier helfen die *Hane*-Sprichwörter.
+
+Ein Computer könnte Nasenzüge viel schneller erkennen als ein Mensch. Menschliche Go-Spieler haben den Vorteil, dass sie weiter blicken, auf den gesamten Zusammenhang des Kampfes, und dass sie sehr wählerisch sind, welche Arten von Mustern und Faustregeln sie anwenden. Das scheint tatsächlich mehr zu zählen.
+
+[p57-1]
+
+Hier, in einem Kreuzschnittkampf, hat die weiße Kette einen Nasenpunkt auf N. Im Allgemeinen ist es ein Anfängerfehler, wenn Schwarz dort sofort angreift.
+
+[p57-2]
+
+Nach Schwarz 1 ist Weiß 2 ein sehr guter Zug. Nun hat Schwarz plötzlich eine zusätzliche (dritte) Gruppe zu versorgen. Mit 4 kann Weiß wie gezeigt spielen, falls Schwarz keine Treppe hat, um den einzelnen weißen Stein zu fangen. In jedem Fall wird Weiß ein gutes Ergebnis erhalten.
+
+„Sei klug und verallgemeinere“, heißt es, aber es gibt kein Sprichwort „Spiele *Hane* am Kopf von vier Steinen“. Man sieht, dass dies mit dem Gedanken „fünf Freiheiten an einer Kette genügen für die taktische Lebensfähigkeit“ und mit dem Begriff des Nasenzugs zusammenhängt.
+
+Die Kraft des *Hane* am Kopf von vier Steinen können wir durch einfaches Zählen einschätzen.
+
+[p57-3]
+
+Beachten Sie, dass Weiß 1 acht Freiheiten ergibt. Die weiße Kette ist dann zweifellos vor Freiheitsmangel sicher.
+
+[p57-4]
+
+Der schwarze *Hane*-Zug verringert hier die Freiheiten von Weiß von sechs auf fünf.
+
+Wahrscheinlich wird Weiß auf Schwarz 1 antworten, aber um des Gebiets und des Einflusses willen. Gegen Ketten mit fünf Freiheiten erwartet man keine scharfe Taktik; sie ist gegen Ketten mit vier Freiheiten schon schwer genug zu finden, wie das Kreuzschnitt-Beispiel oben zeigt. Eine Kette von sechs auf fünf Freiheiten zu bringen, ist nicht immer schnell genug.
+
+## 4.4 Lassen Sie die Beule nicht zu
+
+[p58-1]
+
+[p58-2]
+
+Diese Formation, die überall auf dem Brett vorkommen kann, ist, was die Form angeht, hochexplosiv. Die Züge 1 machen netto einen Unterschied von vier Schnittpunkten aus.
+
+[p58-3]
+
+Die Beule aus Abschnitt 3.5G, das heißt der markierte weiße Stein, ist in vielen Formen ein Schlüsselpunkt.
+
+[p58-4]
+
+Steht Schwarz 1 dort, so bürdet die Folge Schwarz A, Weiß B dem weißen Spieler zwei gefährliche Schnittpunkte auf. Vergleichen Sie mit den vorigen Diagrammen.
+
+[p58-5]
+
+Schwarz 4 sollte in diesem Fall eigentlich auf 5 stehen, aber Schwarz 6 ist ein schwerer Formfehler. Weiß 7 bereitet einen weißen Zug auf A vor, auf den Schwarz keine besonders gute Antwort hat. Dies ist die Art Beule, die man dem Gegner nicht erlauben sollte.
+
+[p58-6]
+
+Schwarz 6, auf den Beulenpunkt gespielt, schützt die Form von Schwarz und greift die von Weiß an. Spielt Weiß 7 und 9, so stellt Schwarz Weiß bis 16 vor ein Problem. Die Zange von Schwarz stünde jetzt besser auf A, und deshalb ist Schwarz 4 falsch.
+
+[p59-1]
+
+In dieser Stellung ist der Beulenpunkt A jedoch für keinen der beiden Spieler wichtig. Schwarz sollte wie gezeigt auf 1 spielen; Schwarz A, Weiß B, Schwarz C bringt ein leeres Dreieck zum Vorschein.
+
+[p59-2]
+
+Weiß 1 überschneidet sich in der Wirkung mit dem Dreieck-Stein und verstößt gegen ein weiteres Sprichwort: **Spiele nicht auf beiden Seiten einer Bambusverbindung ein Peep**. Der Stein stünde besser auf D, denn Schwarz hat kein Interesse daran, auf 1 zu spielen.
+
+## 4.5 Stoßen Sie nicht zum Zentrum hin
+
+[p59-3]
+
+Weiß 3 ist ein *Stoßzug*, der einen schwarzen Stein frontal trifft.
+
+[p59-4]
+
+Bis 12 ist die Form von Weiß sehr schlecht. Weiß hat zweimal dieselbe Art von Fehler gemacht.
+
+[p59-5]
+
+Im Allgemeinen ist Weiß 2, ein Stoß zum Zentrum hin, ein Muster schlechter Form.
+
+[p59-6]
+
+Die Form von Weiß ist hier dürftig. Nach dem doppelten *Hane* von Schwarz mit 6 muss Weiß verteidigen, statt 9 auf A zu spielen.
+
+## 4.6 Spiele in die Mitte von drei Steinen
+
+[p60-1]
+
+Die nächsten Abschnitte sind der Angelpunkt und führen Gedanken aus allen vier bisherigen Kapiteln zusammen. Weiß 1 ist gute Form, um hinauszuziehen. Der Zug kommt dem doppelten *Hane* zuvor und bereitet eine Tischform vor. Dieser Stein, symmetrisch in die Mitte von drei Steinen gesetzt, verteidigt einen vitalen Punkt.
+
+[p60-2]
+
+Der einzelne markierte weiße Stein ist auch effizienter als die zwei markierten schwarzen Steine.
+
+[p60-3]
+
+[p60-4]
+
+Die Dreiecke, die diese markierten Steine bilden, sind ideale Beispiele für eine angreifende Form (erstes Diagramm) und für die Verteidigung auf dem Schlüsselpunkt (zweites Diagramm).
+
+[p60-5]
+
+Schwarz nimmt den Schlüsselpunkt, und die Augenform von Weiß ist dahin (Weiß A, Schwarz B lässt ein falsches Auge zurück, Schwarz 3 könnte entfallen).
+
+[p60-6]
+
+Vergleichen Sie mit diesem Grundmuster des Augendiebstahls und dem Doppeltisch (Abschnitt 1.1).
+
+## 4.7 Muster des Augendiebstahls
+
+[p61-1]
+
+[p61-2]
+
+Nach Abschnitt 4.6 betrachten wir noch einmal Gedanken, die in Abschnitt 2.6 angesprochen wurden. Hier sind zwei Arten, sich gegen einen Augendiebstahl zu wehren. Im zweiten Diagramm wird Schwarz A mit Weiß B beantwortet, Schwarz C mit Weiß D.
+
+[p61-3]
+
+In diesem Kampf hätte Weiß mit 12 auf 13 spielen sollen. Sobald Schwarz mit 13 die Form des hohen Tisches bildet, ist Schwarz stark und Weiß in Schwierigkeiten.
+
+[p61-4]
+
+Der schlichte Zug auf Weiß 2, verwandt mit den Nasenzügen aus Abschnitt 4.3, ist in einer Partie vielleicht leicht zu übersehen. Er berichtigt die schlechte Form von Weiß, die auf der Lage des markierten schwarzen Steins beruht.
+
+[p61-5]
+
+Weiß 2 gerät hier in Schwierigkeiten, denn Schwarz kann gefahrlos auf 3 schneiden, ohne den als 1 gespielten Stein zu verlieren. Der markierte schwarze Stein verursacht bei Weiß Freiheitsmangel.
+
+## 4.8 Die Wahl der Klammer
+
+[p62-1]
+
+Die Verbindung von Schwarz auf A, ein leeres Dreieck, ist schlechter als 2, in der Mitte von drei Steinen.
+
+[p62-2]
+
+Nach 3 ist die Klammer auf 4 gute Form, ebenso wie es ein Zug auf B wäre.
+
+[p62-3]
+
+Hier ist Weiß 7, eine Tischklammer, wie man sagen könnte, sehr gute Form. Weiß spielt 11 in Erwartung eines laufenden Kampfes, in dem Weiß A nützlich sein wird.
+
+[p62-4]
+
+Weiß 3 ist eine gute Klammer, die sowohl auf A als auch auf B zielt. Schwarz 4 ist eine stilvolle Antwort. Weiß 5 ist eine leichte Entwicklung.
+
+[p62-5]
+
+Die gewaltsamere Klammer schneidet im Vergleich mit dem Diagonalsprung ungünstig ab, wenn Weiß durchschneidet. Die schwarzen Steine werden durch 2 geschwächt. Schwarz muss einen guten Grund haben, so zu spielen.
+
+[p62-6]
+
+Die schwarzen Steine stehen auf den entscheidenden Winkelpunkten der weißen Augenform und verlieren nach 2 keine Freiheiten.
+
+## 4.9 Der Diagonalsprung: Aussichten für den Angriff
+
+[p63-1]
+
+Wenn Weiß durch den Diagonalsprung kommt, zeigt dieses Diagramm gutes Spiel von Schwarz. Schwarz 4 ist ein leichter Zug, um den Angriff aufrechtzuerhalten.
+
+[p63-2]
+
+Schwarz 2 ist hier eine schlechte Idee, denn Weiß spielt 3 sowieso. Zwingen Sie Ihren Gegner nicht, gute Züge zu machen!
+
+[p63-3]
+
+[p63-4]
+
+Um es noch einmal zu betonen: Die markierten Steine stehen auf vitalen Winkelpunkten für die Augenform von Weiß. Wenn Schwarz Weiß angreift, macht das einen gewaltigen Unterschied.
+
+[p63-5]
+
+[p63-6]
+
+In diesen beiden Fällen aus der Praxis lässt Schwarz zu, dass Weiß verbindet (auf 5, A), aber nur mit dürftiger Augenform. Man sagt, die Winkelzüge *entwerten* die Diagonalverbindung des Diagonalsprungs. Mehr über den Diagonalsprung finden Sie in den Abschnitten 11.2 und 14.3.

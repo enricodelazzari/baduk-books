@@ -1,0 +1,171 @@
+# Kapitel Zehn: Erweiterungen und Invasionspunkte
+
+## 10.1 Die Zwei-Punkt-Erweiterung ist stabil
+
+[p151-1]
+
+Diese Erweiterung mit zwei Punkten Abstand ist der grundlegende Baustein für das Spiel an den Seiten. Ein großer Teil der üblichen Überlegungen, wie man in der Eröffnung eine Basis für Gruppen findet, dreht sich darum, so zu erweitern.
+
+Von allen Arten, an der Seite eine Gruppe aus zwei Steinen zu bilden, ist diese die stabilste. Im Rest dieses Kapitels werden wir sehen, dass jedes andere Mitglied der Familie der gängigen Erweiterungen irgendeinen Nachteil hat.
+
+Das heißt keineswegs, dass die Zwei-Punkt-Erweiterung die einzige Form ist, die Sie kennen müssen. In manchen Fällen kann man niedrig spielen, um sofort Leben zu bekommen. Bei anderen Gelegenheiten verlangt die Gesamtstrategie Züge auf der vierten Linie, mit denen man rasch zu Angel- oder Brennpunkten aufsteigt.
+
+Die Besonderheit, die wir in diesem Kapitel herausarbeiten, ist die Existenz von *Invasionspunkten*, vitalen Punkten der Form, an denen eine Invasion möglich ist (oder später möglich werden kann). Ob sich solche Invasionen auf engem Raum lohnen, wird in Abschnitt 13.7 ein wenig erörtert.
+
+Auch die Zwei-Punkt-Erweiterung ist vor Angriffen nicht gefeit. Mit diesem Thema befassen wir uns in Kapitel 11.
+
+## 10.2 Die Drei-Punkt-Erweiterung
+
+[p152-1]
+
+Die Drei-Punkt-Erweiterung auf der dritten Linie ist in einer Situation dieser Art nützlich. Schwarz baut eine sichere Gruppe.
+
+[p152-2]
+
+Für sich betrachtet ist die Drei-Punkt-Erweiterung eine leichte Form, das heißt eine, die man mit Opfern verteidigen kann. Bei A gibt es einen Invasionspunkt.
+
+[p152-3]
+
+Je nach Zusammenhang kommt Schwarz gewöhnlich auf diese Weise zurecht und gibt dabei einen Stein her.
+
+[p152-4]
+
+Im Profi-Go würde man meinen, dass Weiß in der Folge vom Anfang dieses Abschnitts nicht scharf genug spielt. Stattdessen erwartet man, dass Weiß sofort eindringt und den Invasionsstein dann vorläufig aufgibt, wie hier. Dieser Stein hat sehr gute Chancen, später wieder aufzuleben, sofern Schwarz nicht noch einen Zug spielt, um ihn zu unterdrücken.
+
+## 10.3 Auf der dritten und vierten Linie
+
+[p153-1]
+
+Strategisch hat Schwarz 3 die Bedeutung, die Züge auf den mit „x“ bezeichneten Punkten weniger wichtig zu machen. Der Zug wirkt also einer auf das Zentrum gerichteten Strategie entgegen.
+
+[p153-2]
+
+Isoliert betrachtet hat die Form bei A einen Invasionspunkt.
+
+[p153-3]
+
+Wenn der markierte weiße Stein vorhanden ist, kann man normalerweise eindringen. Die Taktik kann schwierig sein.
+
+[p153-4]
+
+Dieser Weg ist einfach, aber Schwarz verliert Gebiet und bekommt wenig dafür.
+
+[p153-5]
+
+Leistet Schwarz mit 4 Widerstand, wird der Kampf kompliziert, denn Weiß muss den Augenraum (Zug auf B) und die Schnitte C und D berücksichtigen.
+
+[p153-6]
+
+Schwarz kann es auch mit 2 und 4 versuchen. Weiß kann mit 5 und 7 entkommen, muss aber auf den richtigen Zeitpunkt achten.
+
+[p154-1]
+
+Im Gegensatz dazu lässt Schwarz 3 hier für Schwarz einen guten Zug auf A und für Weiß einen auf B offen. In einer Partie mit großräumigen Rahmen wären beide Spieler darauf erpicht, in diesem Bereich um den Brennpunkt zu spielen.
+
+[p154-2]
+
+Weiß kann auf C eindringen oder auf D einen Kontaktzug spielen.
+
+[p154-3]
+
+[p154-4]
+
+Weiß kann mit einer Invasion auf der dritten Linie ein gutes Ergebnis erzielen, wenn diese beiden Treppen für ihn günstig sind. Wie in Abschnitt 5.3 gilt: Spielt Schwarz 4 auf 5, bekommt Weiß eine gute Form. Beginnt Weiß auf 3, Schwarz 4, Weiß 1, kann es zu denselben Ergebnissen kommen.
+
+[p154-5]
+
+Ein Beispiel für das Denken in Formen in einer großräumigen Stellung. Schwarz hat einen Zug von Weiß auf den Brennpunkt ignoriert. Weiß 1 verhindert hier, dass Schwarz sich auf A verbindet (vgl. Abschnitt 2.1). Schwarz kann in der linken oberen Ecke eine 3-3-Invasion spielen, um diese örtliche Situation zu meistern. Weiß wird jedoch eine sehr solide Stellung entwickeln, und der Einfluss von Schwarz auf die obere Seite wird stark vermindert. Weiß kann künftigen Kämpfen mit Zuversicht entgegensehen.
+
+## 10.4 Auf der zweiten und dritten Linie
+
+[p155-1]
+
+Man kann sagen, dass ein früh in der Partie gespielter Zug auf der zweiten Linie immer einen strategischen Zweck hat, der seine niedrige Lage aufwiegt. Hier ist Schwarz 1 ein „Maulwurfszug“ (Abschnitt 6.2), der versucht, in einem weißen Rahmen zu leben.
+
+[p155-2]
+
+Der Buchstabe A markiert den normalen Invasionspunkt in dieser Form.
+
+[p155-3]
+
+Dies ist ein Eröffnungsmuster mit effizienter Form für beide Seiten.
+
+[p155-4]
+
+Weiß kann Profit machen, indem er später hier eindringt; aber Schwarz steht am Ende gestärkt da.
+
+[p155-5]
+
+Dies ist eine Idee für eine Invasion in den weißen Rahmen, der im Stil der abgewandelten oder hohen chinesischen Eröffnung aufgebaut ist. Schwarz hat Platz, um auf 3 zu erweitern. Die entstehende Stellung ist kompliziert; Weiß muss Züge auf A, B oder C in Betracht ziehen. Warum sollte Schwarz so spielen? Mit einem weiteren Zug auf B ist Schwarz stabil. Aber Weiß kann dazwischengehen, worauf schon in Abschnitt 2.3 hingewiesen wurde.
+
+[p156-1]
+
+[p156-2]
+
+Möglich sind diese *Ko*-Kämpfe (beide sind Beispiele für die Idee der *Ko*-Sperre aus Kapitel 5). Das sind große Kämpfe, die schwer zu beurteilen sind.
+
+[p156-3]
+
+Weiß hat auch diesen Angriff. Bis 10 ist Schwarz am Leben und hat es außerdem vermieden, eingeschlossen zu werden.
+
+[p156-4]
+
+Schwarz würde wahrscheinlich auch ohne Schwarz 10 aus dem letzten Diagramm nicht sterben. Trotzdem ist es wichtig, den Zug zu spielen, um den Zugang zum Zentrum zu behalten und sich einen großen Endspielzug in der Ecke auf A zu bewahren. Jetzt, wo der markierte Stein gespielt ist, wäre es von Weiß unvernünftig, Schwarz zu schneiden.
+
+[p156-5]
+
+Der sofortige Klammerzug Weiß 1 ist zu einfältig, um Schwarz zu töten (vgl. Abschnitt 2.6), und bedeutet einen Verlust. Schwarz könnte wie gezeigt spielen und auf 4 schneiden, um einen Freiheitsmangel herbeizuführen, oder sich 2 und 4 für später aufheben, da Schwarz 2 hier im Endspiel normalerweise schlechter ist als ein Sprung hinein auf 3. Aber Schwarz kann sich nicht darauf verlassen, dass Weiß so plump angreift: Weiß wird auf einen ungelegenen Moment warten.
+
+## 10.5 Auf der vierten Linie
+
+[p157-1]
+
+Wenn eine Partie in sehr großem Maßstab gespielt wird, sieht man Züge auf der vierten Linie wie 1, auf die 3 auf einem Schlüsselpunkt folgt. In diesem Fall denkt Schwarz mehr an die Entwicklung zum Zentrum hin als an Punkte an der oberen Seite.
+
+[p157-2]
+
+3 und so weiter zu spielen, bevor man auf 7 springt, ist groß, aber es besteht ein gewisses Risiko, dass Weiß auf A statt auf 6 spielt, ein Plan, den Spitzenprofis ausprobiert haben.
+
+[p157-3]
+
+Springt Schwarz sofort auf 3, könnte Weiß 4 und 6 spielen, worauf Schwarz keine sehr gute Antwort hat (eine Verbindung auf 8 ist überkonzentriert). Spielt Schwarz mit 7 woanders, kann Weiß auf 8 schneiden. Schwarz 9 zielt darauf, Schwarz 5 zu opfern, um äußere Stärke aufzubauen.
+
+[p157-4]
+
+Ein seltenes Beispiel (in diesem Buch, nicht in Partien) dafür, wie man sich in eine sehr schlechte Form hineinspielt. Schwarz 9 ist fürchterlich. Alles, was Schwarz dafür bekommt, ist eine schwache Gruppe.
+
+[p158-1]
+
+In die Drei-Punkt-Erweiterung kann man auf A oder B eindringen. Sie ist eine lockere Erweiterung, sodass diese Invasionen wahrscheinlich leben, sofern Schwarz in der Umgebung nicht stark ist.
+
+[p158-2]
+
+In der Zwei-Punkt-Erweiterung auf der vierten Linie gibt es keinen eindeutigen Invasionspunkt. Allerdings sichert sie auch kein Gebiet wirklich ab.
+
+[p158-3]
+
+An der oberen Seite bieten sich vielleicht Schwarz 1 und 3 an. Weiß 4 ist, früher oder später, ein Brennpunkt. Die normale Denkweise für Schwarz ist, sich zurückzuhalten, also 3 und nicht A. Stünde Schwarz 3 auf A, hätte Weiß 4 mehr Wirkung auf Schwarz; die oben vorgeschlagenen Invasionen wären schärfer.
+
+[p158-4]
+
+[p158-5]
+
+Man muss verstehen, dass Schwarz in erster Linie auf Einfluss aus ist, wenn er zwei Steine auf die vierte Linie setzt. Die Zahl der später möglichen taktischen Folgen wie der hier gezeigten ist ziemlich groß. In Ergänzung zur Erörterung in Abschnitt 10.1 können wir in diesem Fall sagen: Die schwarze Formation auf der vierten Linie ist nicht von sich aus stabil.
+
+## 10.6 Die Drohung, sich nach außen zu verbinden
+
+[p159-1]
+
+Die taktischen Ideen aus diesem Kapitel lassen sich in viel mehr Situationen anwenden, von denen einige gründlich studiert werden müssen. Weiß 1 liegt hier auf einem Schlüsselpunkt für die Invasion, und Weiß A oder B wird folgen.
+
+[p159-2]
+
+In diesem Fall macht der markierte weiße Stein die Invasion auf 1 möglich. Nach 2 gibt es feststehende Folgen für Weiß. Vorrangig ist aber, Weiß 1 als vitalen Punkt zu erkennen, der droht, sich nach links hinaus zu verbinden.
+
+[p159-3]
+
+Zwei weitere häufige Beispiele für vitale Punkte. Weiß 1 beruht auf der doppelten Drohung, sich mit A oder B nach außen zu verbinden.
+
+[p159-4]
+
+Das steht nicht wirklich im Widerspruch zu dem Sprichwort in Abschnitt 7.7 darüber, wie man ein Peep spielt, denn hier ist es groß, wenn sich Weiß 3 nach Schwarz 2 unten durch verbindet. Schwarz hat allerdings andere Möglichkeiten (zum Beispiel mit Schwarz 2 fest verbinden oder damit auf 3 spielen, um Weiß nach dem Schnitt auszupressen).

@@ -1,0 +1,175 @@
+# Kapitel Vierzehn: Haengma
+
+Die letzten beiden Kapitel dieses Buches haben etwas gemeinsam. Beide berühren fortgeschrittenere Themen, von denen man sagen kann, dass sie Mittelspieldenken erfordern. Das heißt, sie stoßen über den Gedankenkreis der Einleitung und der frühen Kapitel hinaus zu tieferen Seiten des Kämpfens vor. Außerdem geht es in ihnen um Spielweisen, die denen gefährlich erscheinen mögen, die sie nicht studiert haben.
+
+In diesem Kapitel sehen wir uns Beispiele für das an, was koreanische Spieler *Haengma* nennen (wörtlich: das sich bewegende Pferd), eine Art Destillat des Gefühls für die Bewegung auf dem Brett, das die Entwicklung von Gruppen begleitet.
+
+## 14.1 Die nächsten Formen
+
+Wir sehen uns die „nächsten“ Formen nach denen aus Kapitel 3 an.
+
+[p184-1]
+
+Von links nach rechts sind dies: der *große Rösselsprung*, der *Diagonalsprung*, der *Zwei-Punkt-Sprung*. Diese Formen sind schwer zu handhaben. Typischerweise können sie auf mehrere Arten geschnitten werden. Sie haben durchaus Vorteile: Sie entwickeln sich rasch (wichtig in einem laufenden Kampf: Eine Linie weiter zu springen, kann sofortigen Gewinn bringen); sie erhalten die Flexibilität Ihrer Stellung und sind von Natur aus leichte Züge; und sie bieten Gelegenheiten, mit ein oder zwei weiteren Zügen eine gute Form aufzubauen.
+
+## 14.2 Der große Rösselsprung
+
+Eine typische Überlegung zur Form sieht man in diesem Beispiel.
+
+[p185-1]
+
+Diese Folge macht für Weiß eine leichte Form (die große Beule, Form J aus Abschnitt 3.5). Weiß wird den Stein 1 leicht behandeln können, wenn Schwarz hier zu schneiden versucht.
+
+[p185-2]
+
+Wie wäre es, direkt auf 1 zu springen und sich das Peep auf A aufzusparen (123-Prinzip)? Schließlich verlieren Zwangszüge im Allgemeinen etwas; und man kann nicht völlig sicher sein, dass der Gegner wie vorhergesagt antworten wird.
+
+[p185-3]
+
+Dieses Diagramm und das nächste sind typisch für das, was man bedenken muss. Hier schneidet Schwarz und macht für die Steine rechts eine starke Form. Weiß 7 sollte ein guter Zug für Weiß sein; wenn nicht, ist der Plan von Weiß schlecht.
+
+[p185-4]
+
+Dieses Diagramm zeigt eine grobe Schnittfolge für Schwarz, und normalerweise wird das Ergebnis von Weiß in Ordnung sein.
+
+### Haengma als dynamische Form
+
+Die lockereren Formen können auf mehrere Arten festgelegt werden. Ein erfolgreicher Einsatz von *Haengma* kann davon abhängen, dass die für Ihren Gegner beste Art, die Form festzulegen, auch für Sie gut ist, vom Standpunkt des Kampfes im Ganzen aus betrachtet.
+
+[p186-1]
+
+Hier, in einer Profipartie, wird die Form sofort festgelegt. Schwarz 2 liegt auf einem Schlüsselpunkt der Form: Auch ein weißer Stein würde hier eine gute Form machen. Weiß 3 verbindet sicher, und nun ist Weiß 1 gut platziert (Weiß möchte sich auf die schwarze Gruppe an der unteren Seite zu und vom markierten Stein rechts weg bewegen, um einen doppelten Angriff zu vermeiden). In diesem Fall ist es für Weiß nicht so interessant, mit Ein-Punkt-Sprüngen ins Zentrum hinauszuziehen.
+
+[p186-2]
+
+Hier verbindet Weiß in einer weiteren Partie auf höchstem Niveau Angriff und Verteidigung, indem er die markierten Steine leicht behandelt. Weiß hofft, die schwachen Punkte „x“ durch einen Angriff auf die schwarze Gruppe zu decken.
+
+### Der Stil von Go Seigen
+
+Diese Beispiele stammen aus den Partien von Go Seigen (geb. 1915), dem chinesischen Spieler Wu Qingyuan, der als junger Teenager nach Japan zog, dort eingebürgert wurde und allgemein als der herausragende Spieler des zwanzigsten Jahrhunderts gilt. Neben seinen zahlreichen Neuerungen in der Eröffnung pflegte Go Seigen einen leichten Stil im Mittelspiel. Der freie Gebrauch des großen Rösselsprungs ist typisch für seine Brillanz.
+
+Der koreanische Spieler Cho Hun-hyeon, wie Go Seigen ein Schüler von Segoe Kensaku, ist derzeit der führende Vertreter des *Haengma*.
+
+## 14.3 Der Diagonalsprung
+
+[p187-1]
+
+Beim Einsatz des Diagonalsprungs stellt sich sofort und ganz natürlich eine taktische Frage: Was, wenn der Gegner mitten hindurchspielt?
+
+[p187-2]
+
+Hier hilft Weiß 3 über die Krise hinweg; Schwarz hat keine entscheidende Fortsetzung.
+
+[p187-3]
+
+Zum Beispiel führt eine Art, wie Schwarz schneiden kann, dazu, dass der anfängliche Stein gefangen wird;
+
+[p187-4]
+
+und eine andere gibt die Ecke her.
+
+[p187-5]
+
+Dieses Beispiel zeigt einen klassischen Einsatz des Diagonalsprungs (es stammt aus den Partien des Meijin Shusai, des Protagonisten in Kawabatas Roman *The Master of Go*). Weiß hat in dieser Stellung einmal woanders gespielt. Schwarz greift mit dem diagonalen Kontaktzug 1 an. Weiß 4 ist eine Art, die Gruppe zu behandeln.
+
+[p187-6]
+
+Bis 11 hat Weiß so etwas wie eine Form gemacht.
+
+[p188-1]
+
+[p188-2]
+
+Dann schneidet Weiß quer durch die schwarzen Steine (vgl. Abschnitt 3.5H). Beide Seiten leben am linken Rand. Mit dem Kappenzug 33 kehrt der Kampf ins Zentrum zurück.
+
+[p188-3]
+
+Dieses Beispiel stammt aus einer neueren Partie (Cho Chikun-Yamabe). Diesmal steht der Zangenstein auf der vierten Linie.
+
+[p188-4]
+
+Schwarz versucht, die Form von Weiß zu ruinieren. Das Ergebnis bis 16 ist jedoch ausgeglichen; Weiß kann darauf abzielen, auf A zu schneiden.
+
+Hier sind zwei Varianten, die diese Manöver erklären.
+
+[p188-5]
+
+Weiß will den Kontaktzug 1 nicht spielen. Nach der Antwort Schwarz 2 bestünde für Weiß kaum noch eine Chance, mit dem Zug auf A quer durch die schwarzen Steine zu schneiden. In der Folge aus der Partie droht Weiß dies mit 14 noch immer; deshalb entscheidet sich Schwarz mit 15, eine solide Form zu machen.
+
+[p188-6]
+
+Weiß verschmäht die Gelegenheit, so die Tischform zu machen, und zieht das leere Dreieck auf A vor. Der eine Grund wurde eben erklärt; außerdem will Weiß, dass der Schnitt an der Außenseite *Atari* ist.
+
+## 14.4 Der Zwei-Punkt-Sprung
+
+Der Zwei-Punkt-Sprung kann auf recht viele Arten geschnitten werden.
+
+[p189-1]
+
+Das läuft auf eine Art Kreuzschnittkampf hinaus.
+
+[p189-2]
+
+Weiß besetzt einen *Ohr*-Punkt (die anderen sind mit „x“ markiert); das ist eine gute Vorbereitung für den Schnitt (vgl. die letzten Diagramme in Abschnitt 1.4).
+
+[p189-3]
+
+So schneidet Weiß im Allgemeinen in guter Form; als Nächstes nimmt er A oder B.
+
+[p189-4]
+
+Bei falscher Reihenfolge kann Schwarz vielleicht auf 2 Widerstand leisten (später gibt es die Möglichkeit Schwarz C, Weiß D).
+
+[p189-5]
+
+Dieser Einsatz des Zwei-Punkt-Sprungs mag locker erscheinen. Solange aber in der Ecke Schwarz A, Weiß B, Schwarz C möglich bleibt, ist er nicht sehr gefährlich für Schwarz.
+
+[p189-6]
+
+Diese Fortsetzung ist für beide eine gute Form. Nun muss Weiß mit Blick auf den Zangenstein sorgfältig überlegen, bevor er quer durch den Sprung schneidet.
+
+[p190-1]
+
+Will Weiß sofort schneiden, sind 4 und 6 in diesem Diagramm korrekt.
+
+[p190-2]
+
+6 auf diese Weise zu spielen, schadet dem markierten Zangenstein.
+
+## 14.5 Vierecke als ideale Formen
+
+[p190-3]
+
+[p190-4]
+
+Das lockerere *Haengma* kann dazu dienen, Formen zu bauen, die sehr gut, ja ausgezeichnet sind, wenn der Gegner ihre Bildung nicht verhindert. Dieses *Trapez* ist eine ideale Art, einen Zwei-Punkt-Sprung oder eine Zwei-Punkt-Erweiterung zu stärken.
+
+[p190-5]
+
+Eine normale Eröffnungsfolge, nach der Weiß die linke Seite abriegeln oder an der oberen Seite angreifen kann.
+
+[p190-6]
+
+Diese Peeps von Schwarz werden im laufenden Kampf viel ausmachen, weil sie den markierten Steinen Form geben. Weiß sollte daher Widerstand leisten und 2 auf A spielen.
+
+[p191-1]
+
+Dieser Zug 1 zielt auf die Trapezform bei A; wenn Weiß B, dann Schwarz C.
+
+[p191-2]
+
+Weiß 1 liegt auf dem Schlüsselpunkt dieser Form, und Schwarz kann nun mit diesen Steinen Schwierigkeiten haben.
+
+[p191-3]
+
+Weiß 1 macht 2 und 3 zu *Miai* für ein Parallelogramm, das auf den markierten Steinen aufbaut, im Allgemeinen eine effiziente Art, die Schwäche bei A zu decken.
+
+[p191-4]
+
+Dieses große Quadrat ist im Profispiel vorgekommen; es ist eine leichte Form.
+
+[p191-5]
+
+[p191-6]
+
+Diese weiteren Beispiele sind robuste, einflussreiche Formen, die in echten Partien gelegentlich tatsächlich vorkommen. Normalerweise wird der Gegner eingreifen, um ihre Vollendung zu verhindern. Die erste ist eine Kombination aus zwei Formen der „großen Beule“, ausgehend von einem anfänglichen großen Rösselsprung. Als allgemeine Bemerkung zu starken Formen: Ihre Effizienz hängt vom Stand des Kampfes ab.

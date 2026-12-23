@@ -1,0 +1,523 @@
+# Problemserie 1: Gute Form schaffen
+
+## Aufgabe 1
+
+[p81-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p82-1]
+
+Antwort B ist richtig. Schwarz sollte einfach die Drei-Steine-Kette strecken.
+
+[p82-2]
+
+Dann ist der stärkste Zug, der Weiß zur Verfügung steht, das *Hane* bei 2, ein Endspielzug im Wert von etwa 13 Punkten.
+
+[wrong]
+
+[p82-3]
+
+Springt Schwarz in die Ecke (Antwort A), so steht Weiß 2 gegenüber den markierten Steinen in der Stellung *Hane* am Kopf von drei Steinen.
+
+[p82-4]
+
+Weiß kann die Ecke mit 4 erobern und droht 5.
+
+## Aufgabe 2
+
+[p81-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p82-5]
+
+Schwarz sollte die hängende Verbindung spielen (Antwort B).
+
+[p82-6]
+
+Dann hat Schwarz die Chance, außen den Schnitt bei 5 zu spielen, bevor Schwarz sich um die Sicherheit der Gruppe sorgen muss.
+
+[wrong]
+
+[p82-7]
+
+Hinabzusteigen (Antwort A) ist schlechte Form. Greift Weiß sofort an, so überlebt Schwarz nur gerade eben, und Weiß gewinnt Einfluss.
+
+[p82-8]
+
+Der Plan von Schwarz, zwei Steine aufzugeben, wie hier, ist schlecht, weil die Schnittpunkte „x“ verschwinden.
+
+## Aufgabe 3
+
+[p83-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p84-1]
+
+Schwarz sollte nach 1 springen (Antwort A). Dies ist ein Beispiel für leichte Form.
+
+[p84-2]
+
+Schneidet Weiß bei 2, so kann Schwarz, unabhängig von jeder Treppe, einen Stein aufgeben und Weiß mit 3 und so weiter auspressen.
+
+*Anmerkung dieser Ausgabe: Im Buch fehlt die Nummer 10. Hier verbindet Weiß 10 dort, wo 8 einen Stein geschlagen hat; das ist der einzige Zug, der Sinn ergibt.*
+
+[wrong]
+
+[p84-3]
+
+Antwort B, die hängende Verbindung, ist eine schwere Form.
+
+[p84-4]
+
+Weiß kann 2 spielen und dann auf eine Gelegenheit warten, mit C zu schneiden, Schwarz D, Weiß E.
+
+## Aufgabe 4
+
+[p83-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p84-5]
+
+Auch hier ist die richtige Antwort B, der Ein-Punkt-Sprung. Schwarz sollte leicht spielen, auf den Punkt C zielen und sich nicht um 2 und 4 im nächsten Diagramm sorgen.
+
+[p84-6]
+
+Die bei D zurückgebliebene Schwachstelle ist nicht so ernst.
+
+[wrong]
+
+[p84-7]
+
+Zu strecken (Antwort A) ist schwere Form.
+
+[p84-8]
+
+Für Weiß ist es leicht, Schwarz im laufenden Kampf vorauszuspringen.
+
+## Aufgabe 5
+
+[p85-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p86-1]
+
+Schwarz sollte die Tischform machen (Antwort B). Das ist gute Form. In dieser Stellung sollte Schwarz zuerst daran denken, ins Zentrum hinauszulaufen.
+
+[p86-2]
+
+Dieses Ergebnis wäre gut für Schwarz (8 verbindet).
+
+[wrong]
+
+[p86-3]
+
+Schwarz A hinterlässt eine unvollständige Form. Weiß 2 ist naheliegend und am besten.
+
+[p86-4]
+
+Dann ist 3 der richtige Zug für Schwarz, aber natürlich ist das keine sehr gute Form.
+
+## Aufgabe 6
+
+[p85-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p86-5]
+
+Richtig ist in diesem Fall der Druck im Rösselsprung (Antwort A).
+
+[p86-6]
+
+Schwarz kommt rasch hinaus und kann bald die markierten weißen Steine angreifen.
+
+[wrong]
+
+[p86-7]
+
+In diesem Fall ist die Tischform A langsam.
+
+*Anmerkung dieser Ausgabe: Die Tischform ist Antwort B; das Buch hat hier irrtümlich A.*
+
+[p86-8]
+
+Weiß springt Schwarz voraus und nimmt Gebiet.
+
+## Aufgabe 7
+
+[p87-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p88-1]
+
+Schwarz sollte den Diagonalzug spielen (Antwort B). Er verteidigt Gebiet.
+
+[p88-2]
+
+Verwendet Weiß Zeit darauf, mit 2 und 4 zwei schwarze Steine zu fangen, so holt sich Schwarz anderswo Gewinn.
+
+[wrong]
+
+[p88-3]
+
+Die Tischform (Antwort A) ist hier ein dürftiger Zug. Die Form von Schwarz ist ineffizient.
+
+[p88-4]
+
+Weiß kann 2 gegen 3 abtauschen und zufrieden sein.
+
+## Aufgabe 8
+
+[p87-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p88-5]
+
+In dieser Aufgabe ist die Tischform (Antwort A) am besten.
+
+[p88-6]
+
+Sie bereitet die hier gezeigte Rettung des isolierten schwarzen Steins vor.
+
+[wrong]
+
+[p88-7]
+
+Nach B zu springen ist in diesem Fall eine lockere Form.
+
+[p88-8]
+
+Weiß drückt bei 2 nach oben und spielt dann 4: Schwarz ist in Schwierigkeiten. Deshalb ist Schwarz 3 schlecht, obwohl er auf einem Beulenpunkt liegt. Da es nun auch so aussieht, als würde der markierte Schnittstein verschluckt, scheint Schwarz die falsche Richtung betont zu haben.
+
+## Aufgabe 9
+
+[p89-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p90-1]
+
+Der Kontaktzug (Antwort B) ist hier für Schwarz der Weg, gute Form zu machen.
+
+[p90-2]
+
+In der gezeigten Fortsetzung ist Schwarz ins Zentrum hinausgekommen, und Weiß hat mit einem Schnittpunkt zurechtzukommen.
+
+[wrong]
+
+[p90-3]
+
+Einfach hinauszuspringen (Antwort A) ist langsam.
+
+[p90-4]
+
+Schwarz läuft ins Zentrum hinaus, ist aber weiteren anhaltenden Angriffen ausgesetzt.
+
+## Aufgabe 10
+
+[p89-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p90-5]
+
+Der Kontaktzug (Antwort B) ist auch hier richtig (der Kontaktzug auf der anderen Seite desselben Steins ist ebenfalls gut).
+
+[p90-6]
+
+Dieser Zug Weiß 2 ist kein Problem, denn Schwarz kommt mit guter Form ins Zentrum hinaus.
+
+[wrong]
+
+[p90-7]
+
+Antwortet Schwarz bei A, so ist es für Weiß leicht, weitere Angriffszüge zu finden, wie im nächsten Diagramm.
+
+[p90-8]
+
+## Aufgabe 11
+
+[p91-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p92-1]
+
+Schwarz fährt hier besser mit dem Kreuzschnitt (Antwort A).
+
+[p92-2]
+
+Durch das Aufgeben eines Steins kann Schwarz sich links etwas Form sichern und dann 7 spielen.
+
+[wrong]
+
+[p92-3]
+
+Das Problem mit Antwort B, hier der Beule, ist, dass Schwarz am Ende eine starre Form hat.
+
+[p92-4]
+
+Schwarz hat nun nicht mehr die Möglichkeit, 2 bei C oder D zu beantworten. Weiß hat außerdem die Möglichkeit, mit 4 bei 5 zu verbinden, für Stärke im Zentrum.
+
+## Aufgabe 12
+
+[p91-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p92-5]
+
+Richtig ist Antwort B, der Kontaktzug unter dem Eckabschluss von Weiß.
+
+[p92-6]
+
+Beim gezeigten Ergebnis sind die beiden markierten Steine von Weiß zum Angriffsziel geworden.
+
+[wrong]
+
+[p92-7]
+
+Einfach zu verbinden (Antwort A) ist schwer und formlos.
+
+[p92-8]
+
+Wenn Weiß 2 spielt, steht Schwarz ein schwieriger Kampf bevor.
+
+## Aufgabe 13
+
+[p93-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p94-1]
+
+Richtig ist Antwort B, die den direkten Weg von Weiß ins Zentrum hinaus versperrt.
+
+[p94-2]
+
+Schwarz hat in diesem Diagramm nichts zu befürchten, auch dann nicht, wenn Weiß 2 einen Punkt weiter links gespielt wird.
+
+[wrong]
+
+[p94-3]
+
+Einfach zurückzustrecken ist eine schlaffe Form.
+
+[p94-4]
+
+Irgendwann später kann Weiß Schwarz womöglich in guter Form schneiden, mit dem Rösselsprung 2.
+
+## Aufgabe 14
+
+[p93-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p94-5]
+
+In diesem Fall sollte Schwarz strecken (Antwort A). Das sichert vorerst die Gruppe auf der linken Seite.
+
+[p94-6]
+
+Wenn etwas wie dieses Diagramm zustande kommt, hat sich Schwarz auf beiden Seiten stabilisiert.
+
+[wrong]
+
+[p94-7]
+
+Hier *Hane* zu spielen heißt, die sofortige Katastrophe heraufzubeschwören.
+
+[p94-8]
+
+Mit 2 droht Weiß eine Mausefalle, um die Schnittsteine zu fangen. Das Ergebnis bis 6 ist sehr schlecht für Schwarz.
+
+## Aufgabe 15
+
+[p95-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p96-1]
+
+Antwort B, mit der Absicht zu opfern, ist hier vom Standpunkt der Form aus richtig.
+
+[p96-2]
+
+In diesem Diagramm hat Weiß bereits schlechte Form.
+
+[wrong]
+
+[p96-3]
+
+Einfach zu strecken ist weniger effizient.
+
+[p96-4]
+
+*Atari* zu spielen ist ein Anfängerfehler: Weiß hat keinen Grund, die beiden markierten Steine zu retten.
+
+## Aufgabe 16
+
+[p95-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p96-5]
+
+In diesem Fall landet der Sprung nach A auf dem Schlüsselpunkt des weißen Eckabschlusses.
+
+[p96-6]
+
+Versucht Weiß sofort, Schwarz zu schneiden, wie hier, so ist Schwarz mit einem Abtausch zufrieden.
+
+[wrong]
+
+[p96-7]
+
+Der Schulterzug Schwarz 1 in diesem Diagramm ist nicht so gut. Weiß nimmt den Schlüsselpunkt 2.
+
+[p96-8]
+
+Sobald Schwarz wie gezeigt Form gemacht hat, flickt Schwarz 1 die Löcher.
+
+## Aufgabe 17
+
+[p97-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p98-1]
+
+Hier ist der Schulterzug A für Schwarz am besten.
+
+[p98-2]
+
+Es ist natürlich, dass Weiß mit 2 drückt; dann aber entwickelt Schwarz mit 3 eine gute Form. Schwarz kann nun bequem Weiß C mit Schwarz D beantworten.
+
+[wrong]
+
+[p98-3]
+
+Der Ein-Punkt-Sprung ist hier eine lockere Form.
+
+[p98-4]
+
+Mit 2 kann Weiß Schwarz eine augenlose und schwere, in der Luft hängende Gruppe hinterlassen. Sogar der scharfe Zug 4 ist möglich.
+
+## Aufgabe 18
+
+[p97-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p98-5]
+
+Antwort B ist der Schlüsselpunkt dieser Form.
+
+[p98-6]
+
+Wie dieses Diagramm zeigt, wäre er auch für Weiß der beste Platz, um sie anzugreifen.
+
+[wrong]
+
+[p98-7]
+
+Hier ist der Schulterzug Schwarz 1 keine gute Idee.
+
+[p98-8]
+
+Einfach durch Drücken nach oben kann Weiß die Form von Schwarz redundant aussehen lassen: Die drei markierten Steine stehen zu dicht beieinander.
+
+## Aufgabe 19
+
+[p99-1]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p100-1]
+
+Der Beulenzug B ist hier gute Form.
+
+[p100-2]
+
+Durch das Opfer eines Steins kann Schwarz aus der Einschließung ausbrechen und zugleich die markierten weißen Steine zu einer schwachen Gruppe machen.
+
+[wrong]
+
+[p100-3]
+
+Steigt Schwarz nach A hinab, um die Verbindung von Weiß am Rand entlang zu verhindern, so bereitet der Keil Weiß 2 sofort Ärger.
+
+[p100-4]
+
+Schwarz kann nicht sowohl C als auch D verteidigen.
+
+## Aufgabe 20
+
+[p99-2]
+
+Schwarz am Zug: A oder B.
+
+[right]
+
+[p100-5]
+
+Schwarz sollte sofort A spielen.
+
+[p100-6]
+
+Spielt Weiß 2, so kann Schwarz bei 3 und 5 antworten. Da die markierten schwarzen Steine nicht sehr wichtig sind, hat Schwarz eine gute Form: Weiß hat keine gute Möglichkeit, die Schnitte C und D zu kombinieren.
+
+[wrong]
+
+[p100-7]
+
+Bei B hinabzusteigen ist kurzsichtig.
+
+[p100-8]
+
+Weiß 2 kann jetzt oder in Zukunft Ärger machen, bei E oder F.

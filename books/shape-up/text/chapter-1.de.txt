@@ -1,0 +1,175 @@
+# Kapitel Eins: Tischformen
+
+## 1.1 Drei starke Formen
+
+Dieses Kapitel stellt eine Reihe starker Formen vor. Starke Form ist nicht die einzige Art guter Form, aber sie ist ein Anfang.
+
+[p11-1]
+
+Die grundlegende *Tischform*.
+
+[p11-2]
+
+Der *Doppeltisch*, eine vollkommene Augenform, zusammengesetzt aus zwei übereinandergelegten Tischformen, die zweite davon markiert.
+
+[p11-3]
+
+Die *Bambusverbindung*, die sich von der Tischform nur wie markiert unterscheidet.
+
+[p11-4]
+
+Wenn Weiß hier 2 spielt, entwickelt die weiße Gruppe eine vollkommene Form.
+
+[p11-5]
+
+Wenn die Strategie von Weiß verlangt, anschließend im Zentrum zu drücken, sind die Züge dafür leicht zu finden, und der markierte Stein steht genau richtig.
+
+## 1.2 Tische bauen
+
+[p12-1]
+
+Schwarz baut eine Tischform. Der Ein-Punkt-Sprung von Schwarz geht verstärkt daraus hervor.
+
+[p12-2]
+
+Nun wird Weiß wahrscheinlich den Schlüsselpunkt für die Augen besetzen.
+
+[p12-3]
+
+Schwarz spielt mit 5 die feste Form der Bambusverbindung, um zu verhindern, dass sich Weiß am Rand entlang verbindet.
+
+[p12-4]
+
+Ohne den weißen Stein an der Seite könnte Schwarz stattdessen so spielen. Der Schnittpunkt bei A bleibt bestehen, Schwarz 5 erfüllt den Zweck, der weißen Zwei-Steine-Kette eine Freiheit zu nehmen, und Schwarz hat die Chance, mit einem Zug bei B ein Auge zu machen.
+
+[p12-5]
+
+Weil Weiß schlechte Form hat, ist Schwarz 1 hier schwer zu beantworten. Weiß kann in diesem Kampf nichts gewinnen. Deshalb muss der Schnittpunkt sofort verteidigt werden.
+
+[p12-6]
+
+In manchen Fällen kann Schwarz sogar ein hartnäckiges *Ko* aufbauen.
+
+[p13-1]
+
+Betrachten Sie dagegen, was geschehen kann, wenn Schwarz 3 wie hier spielt.
+
+[p13-2]
+
+Wenn Weiß mit dem Opfer eines Steins fortfährt, ist das Ergebnis für Schwarz vom Standpunkt der Form aus ein Fehlschlag – der markierte schwarze Stein leistet wenig, er steht viel zu nahe an einer schwarzen Gruppe, die jetzt stark ist. Effizienz ist im Go ein wichtiger Faktor.
+
+[p13-3]
+
+Unter anderen Umständen kann Schwarz einen anderen Plan wählen.
+
+[p13-4]
+
+Die Absicht ist, einen Stein zu opfern. In diesem Diagramm verbindet Weiß 8 unterhalb von 4. Nach Schwarz 9 hat die schwarze Gruppe im Zentrum eine gute Form entwickelt; und der frühere Abtausch der beiden markierten Steine begünstigt eindeutig Schwarz. Das Schlagen eines einzelnen Steins mit 4 und 6 ergibt eine berühmte Form (siehe den Kasten unten).
+
+### Das Ponnuki
+
+[p13-5]
+
+Diese starke Form, die aus dem Schlagen eines einzelnen Steins in der Brettmitte entsteht, heißt *Ponnuki*. Ein Sprichwort sagt: **Ein Ponnuki ist dreißig Punkte wert**.
+
+Grob gesagt heißt das, dass die drei weißen Züge, aus denen die Form besteht (netto – Schwarz hat ja einen Stein verloren), jeweils zehn Punkte wert sind. Das ist für Züge in der Mitte der Partie normal. Ist das *Ponnuki* aber eingeengt, wie im Beispiel unmittelbar oben, so ist sein Einfluss geringer und damit auch sein Wert.
+
+Wenn es in der Brettmitte entsteht, kann ein *Ponnuki* beträchtlichen Einfluss haben.
+
+[p14-1]
+
+Dies ist eine häufige Stellung, in der es für Weiß ein guter Tausch sein kann, um den Preis vieler Punkte in der Ecke ein *Ponnuki* zu machen. Der volle Wert von Weiß 2 und 4 wird sich in den Kämpfen des Mittelspiels zeigen.
+
+[p14-2]
+
+Nach einer 3-3-Invasion dürfte es hier für Weiß besser sein, den einzelnen Stein zu schlagen, wie gezeigt, obwohl Schwarz dann die Ecke zurückerobert. Die durch das *Ponnuki* gebildete weiße Gruppe ist recht robust: Sie hat bereits eine gute Augenform, und Weiß braucht ihr wahrscheinlich nicht sofort einen Stein hinzuzufügen.
+
+[p14-3]
+
+In diesem Diagramm nimmt Weiß die Ecke, aber Schwarz hat guten Einfluss nach außen. Wenn Schwarz mit 6 schlägt, geht es darum, einen in der Treppe gefangenen Stein vom Brett zu nehmen, bevor ein Treppenbrecher gespielt wird. Dabei entsteht auch eine *Ponnuki*-Form. Schwarz hat einen Schnittpunkt, ansonsten aber eine dicke Form, die im Kampf nützlich ist.
+
+Der Wert von 30 Punkten, den das Sprichwort einem *Ponnuki* gibt, muss, wie wir gesehen haben, eingeschränkt werden, wenn es daran gehindert wird, seinen vollen Einfluss auszuüben; aber auch, wenn es zu nahe an anderem Einfluss liegt.
+
+## 1.3 Die Keilschwäche
+
+[p15-1]
+
+Die Tischform ist manchmal schlechter, als es die Bambusverbindung wäre, weil sie eine *Keilschwäche* hat. In diesem Fall ist Schwarz machtlos, wenn Weiß am Schlüsselpunkt 1 einen Keil setzt.
+
+[p15-2]
+
+Es gibt keine Möglichkeit, alle drei Schnitte A, B und C abzudecken.
+
+[p15-3]
+
+Eine verwandte Form sieht man oft bei der Taktik der lockeren Treppe. Weiß kann Schwarz fangen.
+
+[p15-4]
+
+Der Einsetzzug 1 liegt auf dem Punkt, der der Keilschwäche entspricht.
+
+[p15-5]
+
+Angenommen, Weiß verpasst die Gelegenheit zur lockeren Treppe und kriecht stattdessen mit 1 hinaus. Schwarz sollte nun eine Bambusverbindung machen.
+
+[p15-6]
+
+Die Schwäche der Tischform gegen Weiß 5 ist offenkundig. Die Schwachstelle bei 5 ist geblieben: Nur die Methode, sie auszunutzen, ändert sich (Weiß 3 bei 5 ist gute Form, fängt aber die Schnittsteine von Schwarz nicht).
+
+## 1.4 Der hohe Tisch
+
+[p16-1]
+
+Diese weiter gestreckte Form nennen wir den *hohen Tisch*.
+
+[p16-2]
+
+Weiß 4 macht gute Form für die Steine, die ins Zentrum hinauslaufen.
+
+[p16-3]
+
+Der hohe Tisch braucht unter Umständen eine Abwandlung, um seine Stärke von der Seite her zu verbessern. Wenn Weiß die obere Seite betonen will, ist dies ein guter Weg.
+
+[p16-4]
+
+Wird 1 so gespielt, kann Schwarz 2 einige Schwachstellen bloßlegen.
+
+[p16-5]
+
+Hier gerät Schwarz in Schwierigkeiten, sobald Weiß den Schlüsselpunkt 6 spielt.
+
+[p16-6]
+
+Wenn man eine Zwei-Steine-Mauer im Zentrum weiterentwickelt, verlangt der Zwei-Punkt-Sprung mehr Voraussicht als der Ein-Punkt-Sprung. Nach Weiß 2 kann es für Schwarz nötig sein, sich mit einem Zug wie A oder B zu verstärken.
+
+[p16-7]
+
+Springt Schwarz hier nur nach 1, so ergibt als Nächstes sowohl 2 als auch 3 eine gute Form.
+
+## 1.5 Jenseits der Tischformen
+
+[p17-1]
+
+Hier kann Schwarz hinausspringen, statt die Tischform bei A zu vollenden, und den Abtausch der beiden markierten Steine als reinen Gewinn ansehen.
+
+[p17-2]
+
+Diese Folge (Weiß 9 verbindet), die das Schlagen von Steinen betont, ist für Weiß fürchterlich.
+
+[p17-3]
+
+Mit 1, das 2 hervorlockt, und dann 3 statt A macht Weiß eine leichtere Form.
+
+[p17-4]
+
+Schwarz greift weiter am Schlüsselpunkt an, aber Weiß ist bereit, alle markierten Steine für Stärke nach außen zu opfern.
+
+[p17-5]
+
+In diesem Fall kommt Weiß mit 1 schneller ins Zentrum hinaus als mit A.
+
+[p17-6]
+
+Schwarz kann durch einen sofortigen Schnitt nichts gewinnen. Es gibt einen kleinen Gewinn an geschlagenen Steinen, aber oben steht ein großer Verlust bevor.
+
+Das gemeinsame Thema hier ist leichtes Spiel, bei dem geopfert wird, wenn es angebracht ist, und nicht die soliden Tugenden der Tischform.

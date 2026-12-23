@@ -5,7 +5,7 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 
 | Book | Authors | Languages | Licence |
 |---|---|---|---|
-| [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian, German | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian | Public domain |
 | [Relentless: Lee Sedol vs Gu Li](https://gogameguru.com/relentless/) | Younggil An, David Ormerod, Josh Hoak | English, Italian | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
@@ -22,7 +22,7 @@ Changes to the original:
   references to pages became references to sections;
 - a few misprints were corrected, and short notes, which start with "Note of this edition", tell where the
   text and a diagram do not agree;
-- the Italian text is an automatic translation, checked against the English but not by a professional
+- the Italian and German texts are automatic translations, checked against the English but not by a professional
   translator.
 
 The authors of the book did not take part in this edition and have not approved it.
@@ -62,6 +62,7 @@ The authors and the publisher did not take part in this edition and have not app
 Mistakes in a translation or in a diagram can be reported in the
 [issues](https://github.com/enricodelazzari/baduk-books/issues). [FORMAT.md](FORMAT.md) describes the files,
 each book has a glossary with the terms of the translation ([Shape Up!](books/shape-up/glossary.md),
+[in German](books/shape-up/glossary-de.md),
 [The Game of Go](books/game-of-go/glossary.md), [Relentless](books/relentless/glossary.md)), and `python3 check.py` checks
 that the languages and the diagrams agree.
 
@@ -70,7 +71,7 @@ run `python3 check.py --update` after every change to a book.
 
 ## Licence
 
-Shape Up!, its translation and the other files are under the licence [CC BY-SA 4.0](LICENSE).
+Shape Up!, its translations and the other files are under the licence [CC BY-SA 4.0](LICENSE).
 
 Relentless, with its translation, diagrams and notes, is under the licence
 [CC BY-NC-SA 4.0](books/relentless/LICENSE.md): it cannot be used for commercial purposes.

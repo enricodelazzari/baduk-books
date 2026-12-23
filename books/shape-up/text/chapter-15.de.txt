@@ -1,0 +1,181 @@
+# Kapitel Fünfzehn: Sabaki
+
+Das Konzept *Sabaki* ist eines der wichtigsten, die in der japanischen Tradition des Profi-Go entwickelt wurden.
+
+[p192-1]
+
+Dieses Beispiel kam in Abschnitt 13.3 vor. Weiß hätte sein Spiel planen sollen, bevor es zu dieser Stellung kam. Schwarz hat zusätzlich den markierten Stein gespielt, um den möglichen Schnitt in der Anlegen-Strecken-Formation zu decken. Danach sind die markierten weißen Steine aus der Sicht von Weiß *entbehrliche Steine ohne Schlüsselrolle* und können geopfert werden. Denn sie haben nichts mehr mit einem Schnitt zu tun.
+
+[p192-2]
+
+Weiß stellt sich eine Fortsetzung vor, die den schwarzen Stein an der unteren Seite schwächt. Das ist eine *Sabaki*-Idee.
+
+[p192-3]
+
+[p192-4]
+
+Versucht Weiß dagegen, an dem einzelnen Stein festzuhalten, wenn Schwarz *Atari* spielt, ist Schwarz 5 stark. Das Ergebnis von Weiß ist schlechter als vorher.
+
+## 15.1 Ein grundlegendes Muster
+
+[p193-1]
+
+Wenn Schwarz die Ecke auf diese Weise abgeschlossen hat, oder mit einem Stein auf einem der mit „x“ markierten Punkte, dringt Weiß oft auf dem 4-3-Punkt ein. Blockt Schwarz außen (vgl. Abschnitt 11.4), wird Weiß 3 (Gegen-*Hane*) als möglicher entbehrlicher Stein gespielt.
+
+[p193-2]
+
+Dieses sofortige Schlagen durch Schwarz führt zu einem Ergebnis, das insgesamt durchaus schlecht sein kann. Nach 19 wird Weiß auf A ausbrechen oder drei Steine fangen.
+
+In diesem Muster hängt der Zug 3 von Weiß oft von mehreren weiteren *Sabaki*-Ideen ab.
+
+[p193-3]
+
+Diese Spielweise von Schwarz zielt darauf, mehr Steine zu fangen. Weiß behält jedoch nach 6 seine Flexibilität.
+
+[p193-4]
+
+Schlechtes Spiel von Weiß.
+
+[p193-5]
+
+[p193-6]
+
+Je nach den Umständen sollte Weiß das Potenzial der Steine in der Ecke auf eine Weise nutzen, wie sie hier gezeigt ist. Weiß muss all das von Anfang an voraussehen.
+
+[p194-1]
+
+Indem Schwarz auf 4 *Atari* spielt, kann es ihm gelingen, Weiß schwer zu machen; auf jeden Fall wird Weiß die Opfertaktik nicht auf dieselbe Weise einsetzen können wie eben gesehen. Schwarz versucht, Weiß die Chance auf *Sabaki* zu verwehren.
+
+[p194-2]
+
+Schlüsselpunkte in dieser Form sind A, B und C. Weiß braucht einen Plan, der auf einem davon beruht.
+
+[p194-3]
+
+Die Klammer 1 ist für Weiß der Weg, rasch zu leben. Hier lebt Weiß in der Ecke.
+
+[p194-4]
+
+Leistet Schwarz mit 2 Widerstand, bricht Weiß erneut durch den Eckabschluss, und zwar in *Sente*.
+
+[p194-5]
+
+[p194-6]
+
+Da der markierte weiße Stein bereits steht, sind Weiß 1 und 3 eine gute Form. Nun funktioniert keines der beiden hier gezeigten schwarzen *Ataris* auf 4 gut.
+
+Das Muster aus dem markierten Stein und Weiß 1 und 3 (Gegen-*Hane* genannt) sollte man sich merken. Man wird es in Abschnitt 15.2 wiedersehen.
+
+[p195-1]
+
+Andere Ideen hier hängen stark vom Zusammenhang ab. Der Nasenzug baut Einfluss entlang der oberen Seite auf.
+
+[p195-2]
+
+Der Schnitt auf 1 kann ein Weg sein, Einfluss im Zentrum aufzubauen.
+
+[p195-3]
+
+In der Fortführung einer Folge aus dem Profispiel werden die drei markierten Steine als Opfer benutzt, um im Zentrum aufzubauen. Schwarz 12 ist die richtige Form.
+
+[p195-4]
+
+Schwarz 12, hier gespielt, ist gewöhnlich eine schlechte Form, und Weiß wird zusätzliche Züge auf der Außenseite bekommen, weil Schwarz jetzt an Freiheitsmangel leidet.
+
+[p195-5]
+
+Beim Ein-Punkt-Eckabschluss (markierter Stein) schneidet Weiß normalerweise als Allererstes. Die Idee ist, zwei Steine zu opfern und außerdem Weiß 5 außen stehen zu lassen. Nahegelegt wird das durch das leere Dreieck, das Schwarz dabei bleibt.
+
+[p195-6]
+
+Wenn Weiß mit 13 hinausspringt, kann diese Gruppe mit einem weiteren Zug in der Ecke leben und hat dort ein sicheres Auge.
+
+## 15.2 Ein großräumiges Beispiel
+
+[p196-1]
+
+Dies ist eine Stellung aus einer Amateurpartie. Interessant wird sie durch die Kappenzüge von Schwarz (die markierten Steine). Mit ihnen ist Schwarz eine sehr schnelle Ausdehnung des Rahmens an der unteren Seite gelungen. Weiß muss einen Weg finden, sofort mit dessen Größe fertigzuwerden. Weiß A, Schwarz B ist zu gut für Schwarz. Weiß muss einen Invasions- oder Reduktionsplan finden.
+
+Die Idee von Schwarz mag in den Augen von Profis zu locker sein, aber sie setzt Weiß unter Druck, früh in der Partie gute Züge zu finden.
+
+[p196-2]
+
+Angesichts des Themas von Abschnitt 15.1 liegt es nahe, dieser 4-3-Invasion einige Aufmerksamkeit zu schenken. Weiß sollte auch an die 3-3-Invasion denken (Weiß 1 auf 3). Beides sind normale Maßnahmen. Nach Weiß 5 ist die rechte weiße Ecke recht groß geworden. Die Stellung ist nach Schwarz 6 nicht so leicht zu beurteilen; aber wird diese Variante tatsächlich vorkommen?
+
+[p197-1]
+
+Schwarz hat hier die Option, die Invasion wie eine 3-3-Invasion aussehen zu lassen, indem er 4 auf diese Weise spielt. Dann werden die markierten Steine von Weiß schwach. Es sollte für Schwarz leicht sein, das Zentrum aufzubauen, indem er sie angreift.
+
+Wir erkennen also ein Problem bei beiden gängigen Invasionen: Sie bieten Schwarz eine Auswahl an Möglichkeiten, von denen eine leicht zu spielen ist.
+
+[p197-2]
+
+Die Reduktionszüge auf den mit „x“ markierten Punkten haben die Tiefe, die Abschnitt 9.3 nahelegt. Sie scheinen jedoch keine große Wirkung auf Schwarz zu haben.
+
+[p197-3]
+
+Folgt man dem Gedanken, ebenfalls aus Abschnitt 9.3, einen Reduktionszug zur schwächeren Seite hin zu verschieben, könnte man auf diesen Vorschlag kommen. Weiß 1 geht ein wenig tiefer, mit dem Gedanken, mit 3 quer durch den Rösselsprung zu schneiden. Das greift tatsächlich die dünnste Form von Schwarz direkt an. Man muss jedoch sagen, dass auch die Form von Weiß Mängel hat. Schwarz wird sofort nach oben ins Zentrum drücken.
+
+[p198-1]
+
+Dies ist die tatsächliche Folge aus der Partie. Schwarz steht gut da. Weiß 3 auf 4 wäre ein schwerer Zug und würde wahrscheinlich in Schwierigkeiten geraten, weil Schwarz dann Züge spielt, die auch die linke Ecke bedrohen. Auch mit Weiß 3 hier bleibt es jedoch schwierig, die Gruppe zu behandeln. Vom Standpunkt der Richtung aus ist klar, dass der Kampf nahe an der Stärke von Schwarz stattfindet und nicht nahe an der dünneren schwarzen Stellung rechts. Weiß kämpft am falschen Ort.
+
+[p198-2]
+
+Weiß wählte den Kontaktzug 1, aber das Ergebnis war nicht gut. Das hätte man auf der Grundlage von Abschnitt 15.1 voraussehen können: Dieses Muster funktioniert für Weiß wahrscheinlich nur dann richtig gut, wenn bei W ein weißer Stein steht. Das ist ein Hinweis.
+
+Wir werden nun eine „richtige“ Antwort für Weiß in der Ausgangsstellung vorschlagen. Bisher scheinen die für Weiß ausprobierten Züge entweder wirkungslos zu sein oder Schwarz zu viel Auswahl zu bieten. Was gebraucht wird, ist ein Zug auf einen Schlüsselpunkt, der deshalb auf Schwarz wirkt, zugleich aber die spätere Wahl der Spielrichtung für Schwarz weniger wichtig macht als in den bisher gezeigten Varianten. Bei den bislang betrachteten Invasionen konnte Schwarz ein gutes Ergebnis erzielen, indem er auf der richtigen Seite blockte.
+
+Die Wahl zwischen Invasion und Reduktion fällt hier zugunsten der Invasion aus. Zu dieser Entscheidung sollte man gelangen, indem man nach und nach unwirksame Züge aussondert, zum Beispiel Reduktionen, die vom Standpunkt des Zählens (Abschnitt 13.7) zu flach sind, und dafür Invasionen in Betracht zieht, die den Ideen in den Abschnitten 13.2 bis 13.6 entsprechen. Für Spieler unterhalb eines starken Amateurniveaus ist es wahrscheinlich eine echte Schwierigkeit, in einer solchen Stellung methodisch zu spielen.
+
+[p199-1]
+
+Untersuchen wir diese Wahl von Weiß 1. Wir halten diesen Zug von der Idee her für den besten. Ein Ziel ist die gezeigte Folge, die mit Abschnitt 15.1 verwandt ist (Weiß kann auch auf den 10-2-Punkt gleiten). Andererseits bereitet Weiß 1 auch einen Zug auf 2 vor. Schwarz wird nicht verhindern können, dass Weiß *Sabaki* macht.
+
+[p199-2]
+
+Schwarz 6 taugt hier nichts für Schwarz, wenn der markierte weiße Stein schon an seinem Platz ist. Wir können das so sehen, dass Weiß die *Miai*-Idee aus Abschnitt 13.3 benutzt. Weiß 1 ist der Schlüsselpunkt: Er passt gut zu dieser Gegen-*Hane*-Taktik an der Seite und auch zu einer Kreuzschnitt-Taktik in der Ecke. Es ist gar nicht so schlecht, Schwarz Möglichkeiten anzubieten, die echtes *Miai* sind statt einer klaren Wahl.
+
+[p199-3]
+
+Nimmt Schwarz einfältig mit 6 und 8 einen weißen Stein, wird Weiß so ins Zentrum hinausdrücken können. Der Abtausch der markierten Steine ist ein Minus für Weiß, aber der große Verlust von Schwarz links ist offensichtlich.
+
+[p200-1]
+
+[p200-2]
+
+In diesem Fall ist der diagonale Kontaktzug 2 keine gute Form für Schwarz. Weiß 3 und 5 lassen Schwarz keinen sehr guten Weg, sich gegen A und B zugleich zu verteidigen.
+
+[p200-3]
+
+Es ist daher natürlich, dass Schwarz sich von der anderen Seite annähert, wie in diesem Diagramm. Nun hat Weiß eine Chance, die ziemlich dünne Stellung von Schwarz im Zentrum auszunutzen. Direkt durchzuschneiden, ist aber nicht der richtige Weg.
+
+[p200-4]
+
+Weiß spielt mit 3 und 5 einen Kreuzschnitt. Danach stehen die Steine von Weiß gut, und die Steine von Schwarz im Zentrum wirken zu weit vom Geschehen entfernt. Es gibt recht viele Varianten. Aber vielleicht bekommt der Leser das Gefühl, dass die Dinge anfangen, für Weiß gut zu laufen.
+
+Es wäre nicht vernünftig, wenn Weiß hoffte, den ganzen Rahmen zunichtezumachen, aber eine große Ecke zu nehmen, würde die Stellung von Weiß erheblich verbessern.
+
+[p201-1]
+
+Dies ist jetzt die beste Spielweise für Schwarz. Weiß muss 9 spielen, um sich nach außen zu verbinden, und dann nimmt Schwarz 10 sauber Gebiet. Die Ecke von Weiß ist jedoch beträchtlich geworden: fast 20 Punkte.
+
+[p201-2]
+
+Schwarz 10 hier ist ein bedeutender Fehler (er verstößt gegen die Theorie in Abschnitt 13.2 und gegen die Form aus Abschnitt 7.4). Weiß hat einen Endspieltrick: Weiß A, Schwarz B, Weiß C.
+
+### Was Sabaki bedeutet
+
+Vielleicht ist es leichter, *Sabaki* zu erkennen, als es zu definieren. Es ist ein Ziel, keine Art von Form. Sein Hauptmerkmal ist, dass Sie mit einer *Sabaki*-Folge dort spielen können, wo Ihr Gegner schon stark ist, und ein brauchbares Ergebnis erreichen. Die häufigste Technik ist, absichtlich entbehrliche Steine zu schaffen; und das Ziel ist ein Endergebnis (die „Abwicklung“) in Gestalt einer leichten Form, einer lebenden Gruppe oder der Schwächung einiger gegnerischer Steine. Natürlich braucht es dafür auch Können, nicht nur gute Absichten.
+
+Wenn Sie lernen zu schlagen, sind Sie ein Soldat auf dem Go-Brett. Wenn Sie lernen zu zählen, werden Sie ein Geschäftsmann. Die Kenntnis von Form und *Tesuji* macht Sie zu einem Ingenieur, der die statischen Fragen beim Bau von Gruppen kennt. Aber die Meisterschaft im *Sabaki* weist Sie als Alchemisten aus, der das Wesen von Stellungen verwandeln kann.
+
+### Ausblick auf das Ganze
+
+Go-Spieler, oder zumindest die nachdenklicheren unter ihnen, äußern oft eine Sehnsucht nach einem besseren, umfassenderen Verständnis des Spiels. In manchen Fällen läuft das auf einen echten geistigen Hunger nach Erklärungen hinaus. Die Autoren von Go-Büchern können die Haltung einnehmen, dass es ja schön und gut sei, nach den Sternen zu greifen, aber ein klein wenig unrealistisch: Go ist eine komplizierte Sache; es meistern zu wollen, verdrängt zumindest eine Zeit lang meist alles andere im Leben, und einen Königsweg gibt es nicht.
+
+Amateurspieler wie die beiden Autoren dieses Buches können die eigene Spielstärke vergnüglicher betrachten, als es Profis möglich ist, die ja ihren Lebensunterhalt damit verdienen. So werden in einer Profipartie bei beiden Seiten gute Form und Technik vorausgesetzt. Bloß die richtige Form zu machen, reicht normalerweise nicht zum Gewinnen, korrekte Züge allein sind nicht schlagkräftig genug. Ein Spieler wie Otake Hideo, der hohen Wert auf die Form legt, muss dahinter tiefe Reserven an Kampfkraft haben. Tatsächlich bezeugt seine lange Laufbahn an der Spitze die Gültigkeit seines Ansatzes, eine Bemerkung, die man durch den Hinweis auf die Erfolge anderer Spieler einschränken muss, die sich zum Beispiel mehr auf Stellungsbeurteilung oder Lesen verlassen. Aber für Amateure kann es ein großer Schritt vorwärts ins Reich des guten Spiels sein, sich auf gute Form und vitale Punkte zu konzentrieren und den Gegner Formfehler machen oder die Partie fruchtlos in Muster ohne entsprechenden Vorteil treiben zu lassen.
+
+So gehört die Form als Thema zu den großen Aspekten des Go, die für den Fortschritt auf höhere Stufen erforderlich sind, aber für sich allein nicht ausreichen, um stark zu werden. Andere solche Säulen des Spiels sind die Spielrichtung, das Urteilsvermögen, das Lesen, die Bewertung von Abtäuschen, die Eröffnungstheorie. Die Spielstärke fächert sich in viele Fertigkeiten auf. Vielen Spielern mag es scheinen, dass die Kraft im Kampf bis aufs Messer die Meisterin von ihnen allen ist. Wenn Partien zu entscheidenden Konflikten hochkochen, mag das stimmen, sofern die Stellungen der Spieler sonst nichts unterscheidet.
+
+In der Praxis kann es bei einem Kampf auf einen Unterschied von einer Freiheit ankommen, oder auf einen Bruchteil von Augenform, oder auf eine letzte verzweifelte Gelegenheit zu schneiden. Aber daran ist nichts Zufälliges. Man muss die Form nicht meistern, man muss nur ihre Grundprinzipien erfassen, um zu sehen, dass diese Dinge eine Sache guten Wirtschaftens sind und nicht dem Glück überlassen werden sollten.

@@ -1,0 +1,509 @@
+# Problemserie 2: Schnittpunkte
+
+## Aufgabe 1
+
+[p129-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p130-1]
+
+Richtig ist Antwort A. Dies ist eine häufige Stellung, und mit der festen Verbindung lebt Schwarz sofort.
+
+[p130-2]
+
+Der Angriff von Weiß in diesem Diagramm ist erst im Endspiel spielenswert.
+
+[wrong]
+
+[p130-3]
+
+[p130-4]
+
+Die Wahl der hängenden Verbindung mit 1 ist schlecht. Wenn Weiß mit 2 ein Peep spielt, bleibt die schwarze Ecke ohne zwei Augen.
+
+## Aufgabe 2
+
+[p129-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p130-5]
+
+In diesem Fall sollte Schwarz die hängende Verbindung wählen (Antwort B), um mehr Einfluss nach außen zu haben.
+
+[p130-6]
+
+Schwarz 3 ist nun möglich.
+
+[wrong]
+
+[p130-7]
+
+Die feste Verbindung Schwarz 1 ist hier ein relativer Misserfolg.
+
+[p130-8]
+
+Schwarz kann nur bis 3 springen.
+
+## Aufgabe 3
+
+[p131-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p132-1]
+
+[p132-2]
+
+Mit B kann Schwarz die beiden Schnittsteine fangen.
+
+[wrong]
+
+[p132-3]
+
+[p132-4]
+
+Hier *Atari* zu geben (Antwort A), ist ein klarer Misserfolg.
+
+## Aufgabe 4
+
+[p131-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p132-5]
+
+[p132-6]
+
+Wahl B ist richtig und nutzt den markierten Stein, um den Schnittstein zu fangen. (Diese gut versteckte Art von Zug, der aus einem Diagonalzug einen Schnittpunkt macht, heißt auf Japanisch *Atekomi*, „nach innen zielen“.)
+
+[wrong]
+
+[p132-7]
+
+[p132-8]
+
+Der Einsetzzug Schwarz A, auf dem Schlüsselpunkt für die Augenform, hat den Nachteil, dass man damit tatsächlich nichts fangen kann.
+
+## Aufgabe 5
+
+[p133-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p134-1]
+
+Mit der hängenden Verbindung (Antwort A) kann Schwarz hier leben und zwei Steine retten.
+
+[p134-2]
+
+Wenn Weiß 2 spielt, spielt Schwarz 3, um die Mausefalle zu vermeiden.
+
+[wrong]
+
+[p134-3]
+
+[p134-4]
+
+Der Ein-Punkt-Sprung zum Rand scheitert. Schwarz hat keinen Platz für zwei Augen, nachdem Weiß 2 gespielt hat. Von den vier Arten, die zwei Steine zu verteidigen, schafft Antwort A den meisten Augenraum.
+
+## Aufgabe 6
+
+[p133-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p134-5]
+
+In dieser Aufgabe geht es um richtiges Endspiel, nicht um Leben und Tod. In diesem Fall bringt Antwort B, der Ein-Punkt-Sprung, die meisten Punkte.
+
+[p134-6]
+
+Schwarz rechnet damit, hier in *Sente* zu spielen.
+
+[wrong]
+
+[p134-7]
+
+Das Blocken auf 1 erlaubt Weiß 2.
+
+[p134-8]
+
+Weiß wird zwei Punkte Gebiet mehr haben als bei der richtigen Antwort von Schwarz.
+
+## Aufgabe 7
+
+[p135-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p136-1]
+
+Mit Antwort B folgt Schwarz dem Muster aus Abschnitt 7.4. Das ist in diesem Fall am besten.
+
+[p136-2]
+
+Weiß 2 besetzt den Beulenpunkt, aber Schwarz 3 macht gute Form im Zentrum und bereitet vor, die untere Seite abzuriegeln.
+
+[wrong]
+
+[p136-3]
+
+So zu verbinden, ist dürftig. Die schwarze Form ist ineffizient.
+
+[p136-4]
+
+Noch schlimmer: Weiß kann sofort schneiden und einen harten Kampf beginnen; die weiße Ecke ist widerstandsfähig.
+
+## Aufgabe 8
+
+[p135-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p136-5]
+
+Hier sollte Schwarz die Trennung zulassen (Antwort B).
+
+[p136-6]
+
+Weiß nimmt mit 2 und 4 die Ecke, und dann erweitert Schwarz mit 5. (Diese Folge ist in Korea anerkannt; die japanische Profimeinung mag abweichen ...)
+
+[wrong]
+
+[p136-7]
+
+Wer 1 auf diese Weise spielt und am Stein in der Ecke festhält, fordert es heraus, nach unten gedrückt zu werden.
+
+[p136-8]
+
+Die Stellung der Aufgabe entsteht in dieser Eckeröffnung.
+
+## Aufgabe 9
+
+[p137-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p138-1]
+
+Richtig spielt man hier mit der Klammer (Antwort B).
+
+[p138-2]
+
+Bei Weiß 2 ist der Schnitt auf 3 für Weiß schmerzhafter, und Schwarz kann den Druck erhöhen.
+
+[wrong]
+
+[p138-3]
+
+Hier mit 1 ein Peep zu spielen, ist ein grundsätzlicher Fehler.
+
+[p138-4]
+
+Die schwarzen Steine stehen bis 5 nicht in guter Form, und Weiß C, Schwarz D, Weiß E ist eine reizvolle Art, ein Auge zu machen. Schwarz spielt zu nah. (Weiß 6 ist ein geduldiger Zug.)
+
+## Aufgabe 10
+
+[p137-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p138-5]
+
+Richtig zieht Schwarz mit der festen Verbindung hinaus (Antwort B).
+
+[p138-6]
+
+Dann ist die Form von Schwarz gegen Weiß 2 und 4 gefeit.
+
+[wrong]
+
+[p138-7]
+
+Verwendet Schwarz stattdessen den Ein-Punkt-Sprung, so schaffen die beiden „x“-Punkte zusammen eine Schwäche.
+
+[p138-8]
+
+Weiß kann wie in diesem Diagramm schneiden.
+
+## Aufgabe 11
+
+[p139-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p140-1]
+
+Schwarz sollte zuerst ein Peep spielen (Antwort B) und dann mit 3 die Ecke verteidigen.
+
+[p140-2]
+
+Die markierten Steine stehen dann gut, während Weiß eine ineffiziente Form hat und sich später um Schwarz C sorgen muss.
+
+[wrong]
+
+[p140-3]
+
+Mit 1 *Atari* zu geben, ist schlaff.
+
+[p140-4]
+
+Nachdem Schwarz mit 3 verbunden hat, sieht Schwarz 1 nicht wie ein dringender Zug aus: Schwarz hätte diesen Stein lieber für den kommenden Kampf anderswo. Weiß würde gewiss nicht auf 1 spielen.
+
+## Aufgabe 12
+
+[p139-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p140-5]
+
+Die richtige Antwort ist B, um erfolgreich zu schneiden.
+
+[p140-6]
+
+Weiß steckt in einem typischen Freiheitsmangel.
+
+[wrong]
+
+[p140-7]
+
+[p140-8]
+
+Drückt Schwarz sofort mit 1 nach unten, so hat Weiß mit 4 ein Mittel, sich zu wehren.
+
+## Aufgabe 13
+
+[p141-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p142-1]
+
+Da Antwort B eine Mausefalle vorbereitet, um die drei weißen Steine zu fangen, ist sie im Hinblick auf das Endspiel eindeutig die bessere Spielweise.
+
+[p142-2]
+
+Der Abtausch der markierten Steine ist ein Plus für Schwarz.
+
+[wrong]
+
+[p142-3]
+
+Die weißen Steine vom Brett zu nehmen, ist schwächlich: Es kostet die Initiative und außerdem Punkte.
+
+[p142-4]
+
+Dieses zu erwartende Endergebnis zeigt, dass Schwarz einen überflüssigen Stein gespielt und einen Punkt verloren hat.
+
+## Aufgabe 14
+
+[p141-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p142-5]
+
+Es ist richtig, dass Schwarz zuerst ein Peep spielt (Antwort B).
+
+[p142-6]
+
+Dann ist Schwarz 3 eine Vorbereitung für einen Zug auf C, der Weiß einzäunt.
+
+[wrong]
+
+[p142-7]
+
+Es ist ein Fehler in der Zugfolge, zuerst auf der zweiten Linie zu spielen. Weiß kann auf 2 antworten, im Vertrauen auf die Mausefalle Schwarz C, Weiß D.
+
+[p142-8]
+
+Weiß kann ausbrechen und die Vorherrschaft von Schwarz im Zentrum verhindern.
+
+## Aufgabe 15
+
+[p143-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p144-1]
+
+Es ist richtig, dass Schwarz mit B verbindet.
+
+[p144-2]
+
+Weiß hat keine Chance, die Verbindung durch den Affensprung zu schneiden.
+
+[wrong]
+
+[p144-3]
+
+Das Problem mit Antwort A ist, dass Weiß schneiden kann, indem Weiß Züge auf den „x“-Punkten kombiniert.
+
+[p144-4]
+
+Dies ist die falsche Reihenfolge, obwohl sie funktioniert; Weiß sollte auf 4 spielen, um weniger Punkte herzugeben.
+
+## Aufgabe 16
+
+[p143-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p144-5]
+
+Der ruhige Diagonalzug A ist hier mehr wert, weil Weiß mit einem Schnittpunkt auf der zweiten Linie zurückbleibt.
+
+[p144-6]
+
+Weiß 4 ist ratsam, um ein *Ko* zu vermeiden.
+
+[wrong]
+
+[p144-7]
+
+Die andere Spielweise ist nur dann besser, wenn Weiß sie ignoriert.
+
+[p144-8]
+
+Mit der Antwort darauf sorgt Weiß dafür, dass das Ergebnis für Schwarz um ein oder zwei Punkte schlechter ist als im Fall von Antwort A.
+
+## Aufgabe 17
+
+[p145-1]
+
+*Anmerkung dieser Ausgabe: Im Buch fehlt in diesem Diagramm der weiße Stein auf dem Sternpunkt der unteren Seite, den alle Antworten haben.*
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p146-1]
+
+Die Klammer auf A ermöglicht es Schwarz, in das weiße Gebiet einzubrechen.
+
+[p146-2]
+
+Weiß kann Schwarz nicht schneiden, wenn Weiß auf 2 nach unten drückt (spielt Weiß 4 auf 5, so schneidet Schwarz auf 4).
+
+[wrong]
+
+[p146-3]
+
+Die andere mögliche Spielweise ist nur dann besser, wenn es wichtig ist, *Sente* zu behalten.
+
+[p146-4]
+
+Weiß verteidigt viel mehr Gebiet.
+
+## Aufgabe 18
+
+[p145-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p146-5]
+
+Die beste Form ist hier Antwort A, das feste Strecken.
+
+[p146-6]
+
+Weiß wird wahrscheinlich ein wenig später mit 2 darauf antworten.
+
+[wrong]
+
+[p146-7]
+
+Der Diagonalzug 1 ist eine fehlerhafte Form.
+
+[p146-8]
+
+Weiß kann das Gebiet von Schwarz durch einen Opfertrick in *Sente* reduzieren.
+
+## Aufgabe 19
+
+[p147-1]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p148-1]
+
+Mit dem Diagonalzug auf B repariert Schwarz seine Form.
+
+[p148-2]
+
+Weiß kann 2 und 4 in *Sente* spielen, aber Schwarz bleibt das Schlagen auf C (10 Punkte wert).
+
+[p148-3]
+
+Weiß 2 ist eine interessante Taktik in Stellungen dieser Art; aber Schwarz sollte nicht wie hier gezeigt auf 3 spielen, sondern auf 4, dann ist es für Weiß ein wenig schlechter.
+
+[wrong]
+
+[p148-4]
+
+Schwarz 1 hier, Antwort A, ist eindeutig schlecht.
+
+## Aufgabe 20
+
+[p147-2]
+
+Schwarz am Zug: A oder B?
+
+[right]
+
+[p148-5]
+
+Schwarz kann auf A spielen, um verbunden hinauszukommen.
+
+[p148-6]
+
+Weiß leidet unter Freiheitsmangel und kann Schwarz deshalb am Rand entlang nicht trennen.
+
+[wrong]
+
+[p148-7]
+
+Diese Spielweise ist ein Misserfolg.
+
+[p148-8]
+
+Die Form von Schwarz ist zu dünn, um Weiß zu umzingeln.

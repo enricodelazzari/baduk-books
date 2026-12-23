@@ -1,0 +1,169 @@
+# Kapitel Acht: Die Geheimnisse von Anlegen-Strecken
+
+## 8.1 Die üblichen Schnittpunkte
+
+[p114-1]
+
+Dieses Anlegen-Strecken-Muster spielt Schwarz, um solide zu werden und die Gewinnlinie zu überschreiten. In Wirklichkeit lässt es aber eine Reihe von Schnittpunkten zurück (A für Weiß, D nach Weiß B, Schwarz C, und E für Schwarz).
+
+[p114-2]
+
+Trickzüge (der Schnittpunkt von Weiß ist sehr wichtig). Ein *Ko*-Kampf, und Schwarz hat eine Drohung auf A.
+
+[p114-3]
+
+Nach Schwarz 14 ist Weiß hier in Schwierigkeiten.
+
+[p115-1]
+
+Stumpf weiterzudrücken ist für Schwarz gewöhnlich schlecht (es sei denn, ein schwarzer Stein auf einem „x“-Punkt beschert Weiß eine mit dem *Hane* zusammenhängende schlechte Form).
+
+[p115-2]
+
+Der feinere und normalerweise bessere Diagonalzug 1 hier droht, auf 3 zu schneiden.
+
+[p115-3]
+
+Ein taktischer Kniff für Weiß in dieser Form.
+
+[p115-4]
+
+Wenn Weiß die Erweiterung mit dem markierten Stein schon stehen hat, sollte Weiß bei einem Schnitt auf 1 besser 2 als 3 spielen, um Überkonzentration zu vermeiden und Schwarz schlechte Form zu geben. Weiß hat nun Zwangszüge auf A oder B.
+
+[p115-5]
+
+Drückt Weiß ins Zentrum hinauf, so muss Schwarz schon aus Ehrensache 2 spielen. Nun schneidet Weiß mit 3, und Schwarz verteidigt mit 4 in guter Form. Weiß 9 ist eine mögliche Idee, die auf A und B zielt.
+
+[p115-6]
+
+Weiß 5 baut eine Taktik mit einer Ko-Sperre auf (Abschnitt 5.6), aber Schwarz weicht ihr aus. Schwarz muss nun an der oberen Seite kraftvoll angreifen, da Weiß links eine feine Form gemacht hat.
+
+## 8.2 Die Doppelannäherung
+
+[p116-1]
+
+Schwarz 2 als Antwort auf die zweite Annäherung von Weiß auf 1 ist eine altehrwürdige Eröffnung. Schwarz 6 ist ganz sicher, da Weiß 1 auf der dritten Linie steht.
+
+[p116-2]
+
+In den meisten Fällen ist diese Schnittfolge ein Verlust für Weiß.
+
+[p116-3]
+
+Die Standardfolge, mit einer Reihe von Zügen, die man leicht übersehen könnte; Schwarz 10 als Antwort auf Schwarz 9 vermeidet zum Beispiel einen möglichen Schnitt.
+
+*Anmerkung dieser Ausgabe: Im Diagramm wird 9 von Weiß gespielt.*
+
+[p116-4]
+
+Der Sinn von 16 ist, dass der Zug diesen Klammerangriff verhindert.
+
+[p116-5]
+
+Weiß sollte nicht *Atari* geben (markierter Stein), sonst scheitert die Klammer: Schwarz 4 verhindert Weiß A.
+
+[p116-6]
+
+Schwarz kann stattdessen 1 spielen, um den Schwachpunkt in der Ecke zu decken. Weiß auf 2 erlaubt Schwarz daher, *Sente* zu bekommen. Weiß 2 einen Fehler zu nennen, losgelöst vom Rest des Brettes, ist vielleicht schwer.
+
+## 8.3 Der Angriff mit der hohen Zange
+
+[p117-1]
+
+Schwarz 1 ist hier eine grundlegende Angriffsform, wenn Weiß aus irgendeinem Grund die Erweiterung an der oberen Seite versäumt. Weiß muss entscheiden, ob das Leben an der Seite oder das Hinauslaufen wichtiger ist.
+
+[p117-2]
+
+Als Antwort kann gelegentlich jeder der Züge A bis E passen.
+
+[p117-3]
+
+Am üblichsten ist es, wie in diesem Diagramm mit 2 und 4 hinauszulaufen. Das bedarf allerdings einiger Erklärung.
+
+[p117-4]
+
+Sie findet sich im Peep, das im Sinne von Abschnitt 7.7 gespielt wird. Weil Weiß mit 2 und 4 das Mittel hat, *Sente* zu bekommen, findet Weiß sich damit ab, ein leeres Dreieck zu machen. Hier ist ein weiterer Fall, in dem man in einen Rösselsprung hineindrückt (Abschnitt 7.6). Eigentlich sollte Schwarz 3 auf 4 spielen, um Widerstand zu leisten.
+
+[p117-5]
+
+Antwort B hat zur Folge, dass Weiß hier auf 5 passiv reagieren muss,
+
+[p117-6]
+
+denn derselbe Gedanke führt mit 10 zu schlechter Form und einem verzweifelten *Ko*-Kampf.
+
+[p118-1]
+
+Unter den Wegen, Leben zu suchen, ist Weiß C leicht zu verstehen. Weiß schafft Raum für Augen, und bei Schwarz bleiben dabei einige Schnittpunkte zurück.
+
+[p118-2]
+
+Eine andere Möglichkeit ist hier das doppelte *Hane* mit 6, um ins Zentrum hinauszukommen.
+
+[p118-3]
+
+Weiß D hat vor, einen Kreuzschnitt zu setzen und dann am Rand zu leben.
+
+[p118-4]
+
+Da Schwarz 7 auf A ein taktischer Misserfolg ist und 7 auf B Schwarz nach Weiß A in eine dürftige, ziemlich schwere Form führt, ist dies eine vernünftige Taktik; Schwarz sollte sich mit 7 wie gezeigt ruhig strecken und Weiß die Entscheidungen überlassen.
+
+[p118-5]
+
+Bis nach E zu gleiten, ist für Weiß vielleicht die einfachste Spielweise.
+
+[p118-6]
+
+Weiß rechnet dabei mit Schwarz 3 und 5, die einen Stein abschneiden. Weiß hat Schwarz den Einfluss auf das Zentrum überlassen, aber die Punkte A und B sind für Weiß nun nützliche Mittel, die Form von Schwarz anzugreifen. Diese letzte Spielweise kommt dem Gedanken des kalkulierten Risikos am nächsten, der zu Beginn von Kapitel 12 eingeführt wird. Weiß sollte es sich jedenfalls zweimal überlegen, Schwarz einen solchen Angriff zu erlauben.
+
+## 8.4 Die hohe Zange als gute Form
+
+[p119-1]
+
+Die hohe Zange ist vielseitig und taucht auch in anderen Eröffnungen auf. Schwarz 2 ermöglicht hier Schwarz 4 und 6, wonach der Stein ideal steht.
+
+[p119-2]
+
+Diese Variante ist neuere Forschung; Schwarz wird auf A oder B fortsetzen.
+
+[p119-3]
+
+Dringt Weiß 7 stattdessen in die Ecke ein, so steht die Zange nach Schwarz 10 auf einem Punkt in der „Mitte von drei Steinen“ (Abschnitt 4.6),
+
+[p119-4]
+
+wie dieses Diagramm zeigt.
+
+## 8.5 Der Angriff mit der tiefen Zange
+
+[p119-5]
+
+Schwarz könnte 1 auch auf der dritten Linie spielen, vielleicht wenn Schwarz örtlich etwas stärker ist.
+
+[p119-6]
+
+Der Standardweg. Schwarz könnte jetzt auf A oder B ein Peep spielen, scheint aber recht dringend einen Zug auf C zu brauchen.
+
+[p120-1]
+
+Weiß sollte nicht in die Falle gehen, 2 auf diese Weise zu spielen. Der Keil von Schwarz auf 3 ist hier stark.
+
+[p120-2]
+
+Wird Weiß 4 so gespielt, dann schneidet Schwarz auf A oder B.
+
+[p120-3]
+
+Deshalb muss Weiß 4 auf der anderen Seite stehen, was zu Verwicklungen führt. Nach 15 hat Schwarz eine Treppe (A) oder Netz und Auspressen (B).
+
+[p120-4]
+
+In dieser anderen Variante kann Weiß vernünftigerweise nicht ausbrechen.
+
+[p120-5]
+
+Funktioniert nicht: Weiß verschafft Schwarz nur immer mehr Einfluss.
+
+Die tiefe Zange setzt Weiß schärfer zu, ist aber eine schlechtere Form und möglicherweise ein überzogener Zug, da der Zangenstein einem Gegenangriff ausgesetzt sein kann.
+
+Diese taktischen Varianten sind daher vielleicht irreführend. Im Profispiel kann jede der beiden Zangen verwendet werden, je nach den Erfordernissen der Stellung auf dem ganzen Brett.

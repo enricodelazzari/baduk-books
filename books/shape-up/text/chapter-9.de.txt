@@ -1,0 +1,109 @@
+# Kapitel Neun: Entfesselungskunst
+
+**Einen Ausgang finden**
+
+In Kapitel 6 ging es einfach darum, gute Formen zu beschreiben, mit denen man abriegelt oder verhindert, selbst abgeriegelt zu werden. Im Mittelspiel fügt die Notwendigkeit zu entkommen eine weitere Dimension hinzu.
+
+Zum Entkommen gehört mehr, als nur nicht eingeschlossen zu werden. Entkommen heißt, mit einer schwachen Gruppe einen Weg hinaus ins Zentrum zu finden. Kann Ihre schwache Gruppe nicht entkommen, so stirbt sie womöglich tatsächlich. Aber das ist nicht alles. Eingeschlossen zu werden, verursacht normalerweise zumindest einen Verlust im Endspiel: Der Gegner wird einige Züge in *Sente* spielen können, denn Züge zu ignorieren, die den Augenraum einer eingeschlossenen Gruppe bedrohen, kommt normalerweise nicht in Frage. Mit Stil zu entkommen statt nur irgendwie, ist eine Verteidigungsfertigkeit ersten Ranges.
+
+## 9.1 Fluchttaktiken
+
+[p121-1]
+
+In dieser engen Ecke aus Abschnitt 7.1 hat Schwarz auf 1 ein unerwartetes Mittel, das nach 5 die Fortsetzungen auf A oder B vorbereitet. Unter der Sonne des Go gibt es in der Taktik nicht viel Neues: Diese Idee steht schon im *Guanzi Pu* (japanische Lesung *Kanzufu*), das vor vier Jahrhunderten in China erschienen ist.
+
+[p122-1]
+
+Weiß kann Schwarz jedoch stattdessen in sehr tiefer Stellung entkommen lassen. Ohne C hat Schwarz keine Augenform. Schwarz hat hier also wenig, worauf man stolz sein könnte.
+
+**Große Ausbrüche**
+
+[p122-2]
+
+Es gibt einige elegante Ideen, um einem Netz auszuweichen. Schwarz 1 ist gut, wenn Schwarz ohnehin daran interessiert ist, in Richtung 5 hinauszuziehen und die Steine links zu schwächen.
+
+[p122-3]
+
+Die Flucht mit dem Diagonalzug ist genauso schlechte Form wie in Abschnitt 7.6, wo genau dieses Muster durch das Hineindrücken in einen Rösselsprung entstand.
+
+[p122-4]
+
+Für zwei Steine, die gleich im Netz landen, gibt es hier Schwarz 1. Ist Weiß 2 die Biegung, so ist Schwarz 3 gute Form.
+
+[p122-5]
+
+Nehmen Sie wie zuvor an, dass Schwarz Weiß 2 berücksichtigt hat und mit der Wirkung dieses Kampfes zufrieden ist. In Abschnitt 13.3 finden Sie etwas Theorie zu dieser Stellung.
+
+## 9.2 Kappenzüge und Radius-fünf-Formen
+
+[p123-1]
+
+Eine *Radius-fünf-Form* ist die Kombination aus dem markierten schwarzen Stein und einem Zug auf A, B, C oder D (zwischen vier und fünf Einheiten entfernt). Eine der Standardarten anzugreifen besteht darin, den Gegner durch eine Lücke dieser Weite zu treiben.
+
+[p123-2]
+
+Engere Lücken wie diese laden zu einfachen Zügen ein, mit denen man hinausdrückt, denn die schwarzen Steine auf der einen Seite stehen am Ende zu nah.
+
+[p123-3]
+
+Typ A. Weiß kommt mit guter Form heraus.
+
+[p123-4]
+
+Weiß hat mit diesem Kappenzug keine wirklichen Probleme: A, B oder C können ebenso gut sein wie 5. In diesen Fällen scheint die Aufgabe von Weiß leicht.
+
+[p123-5]
+
+Typ B. Vielleicht ist Weiß zu tief hineingegangen.
+
+[p123-6]
+
+Weiß ist in Schwierigkeiten, wenn dies das Beste ist, worauf man hoffen kann.
+
+[p124-1]
+
+[p124-2]
+
+Kämpfe vom Typ C. Schwarz scheint bei der Form im Vorteil zu sein.
+
+[p124-3]
+
+Kämpfe vom Typ D, in denen Weiß gut abschneidet und in diesem Diagramm die Schnittschwäche auf A deckt.
+
+[p124-4]
+
+Kann Schwarz sich gegen Weiß 5 wehren?
+
+[p124-5]
+
+Schwarz kann in der Tat auf 6 das *Hane* innen versuchen, aber es hindert Weiß im Allgemeinen nicht daran, gute Form zu entwickeln.
+
+[p124-6]
+
+In dieser verwandten Formation kann Weiß gewöhnlich die beiden Kontaktzüge 1 und 3 spielen und mit guter Form herauskommen (siehe auch die Aufgaben auf S. 89 des Buches). Schwarz 4 führt zu einer Stellung, in der die Form von Weiß besser ist als die von Schwarz, welche die Art von Schwächen hat, die mit zu hartem Angreifen einhergehen. Diese letzten beiden Diagramme sind Beispiele für das in Abschnitt 2.6 erwähnte Konzept des *Amarigatachi*. Schwarz sollte von angriffslustigen Gesten absehen, wenn sie nicht gut ausgehen.
+
+## 9.3 Über Sektorlinien und den Mittelpunkt
+
+[p125-1]
+
+Ein Aspekt des Mittelspiels, bei dem das Entkommen sehr wichtig ist, ist das Reduzieren. Dies ist ein schematisches Beispiel. Schwarz hat zwei vollkommene Mauern. Wo sollte Weiß spielen, um den Rahmen von Schwarz zu reduzieren? Die Linie mit den Buchstaben ist von beiden Mauern gleich weit entfernt; das ergibt Sinn im Hinblick auf das Sprichwort **Halte dich fern von Dicke**. Die Erfahrung zeigt, dass Punkt C tief genug ist.
+
+[p125-2]
+
+Das unmittelbare Problem bei D ist der Kappenzug. Hier sieht es so aus, als könne Weiß mit 3 und 5 entkommen.
+
+[p125-3]
+
+Schwarz bringt die Stärke der rechten Mauer zur Geltung. Die Kombination aus 8 und 10 ist sehr stark, und es scheint wahrscheinlich, dass Weiß stirbt.
+
+[p126-1]
+
+Der Zug von Weiß auf C ist viel bequemer, wenn Schwarz eine Kappe setzt. Weiß 1, so tief gespielt, kann nicht mit Gewalt eingeschlossen werden.
+
+Das heißt nicht, dass C richtig ist; ein Zug auf B könnte vernünftig sein, wo doch die Mauern von Schwarz so vollkommen sind. Am Ende von Kapitel 13 werden diese Entscheidungen und das Zählen ein wenig erörtert.
+
+[p126-2]
+
+Nun haben wir die Sektorlinie (im Sinne von Bruce Wilcox) eingezeichnet, die die Spitzen der schwarzen Mauern verbindet. Sie verläuft zwischen den Punkten C und D. Sehr oft ist der Zug auf dem Mittelpunkt der Sektorlinie oder knapp außerhalb davon der richtige zum Reduzieren. Es gibt ziemlich viele Konstellationen zu studieren, daher kann diese Art Faustregel hilfreich sein. Sie ergänzt die in Abschnitt 9.2 aufgeführten Varianten.
+
+Eine Sektorlinie ist eine Linie, die zwischen Steinen derselben Farbe gezogen wird, und unterscheidet sich somit von den Gewinnlinien aus Kapitel 5. Kühne Ausbrüche müssen Sektorlinien überqueren. Zwei Teile der Regel sind zu erklären. Ein Aspekt der Mittelpunktregel ist die Achtung vor den bestehenden Linien: Werden Sie von einer Kappe bedeckt, so brauchen Sie also nur die frisch entstandenen zu überqueren. Wer auf den mittleren Punkt schaut, nimmt, solange nichts anderes gesagt ist, an, dass die Mauern von Schwarz gleich stark sind. Gibt es in einer der Mauern eine merkliche Schwäche, so sagt der gesunde Menschenverstand (die Umkehrung von „halte dich fern von Dicke“), dass Sie Ihr Spiel mehr auf diese Seite verlegen sollten. (Ein Beispiel in Abschnitt 15.2.)

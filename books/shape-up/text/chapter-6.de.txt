@@ -1,0 +1,125 @@
+# Kapitel Sechs: Abriegeln
+
+## 6.1 Offene Rocksäume und kriechende Züge
+
+Züge auf der vierten Linie werden im modernen Go viel verwendet, trotz des *offenen Rocksaums*, den sie auf der zweiten Linie hinterlassen. Sie stellen den Einfluss über das Gebiet. Die richtige Form zum Abriegeln ist unverzichtbar, denn angreifendes Spiel allein genügt nicht.
+
+[p72-1]
+
+Weiß ist unter einen Zug auf der vierten Linie geglitten. Wie sollte die Partie weitergehen?
+
+[p72-2]
+
+Schwarz antwortet normalerweise mit einem Diagonalzug bei 1. Dann ist es an Weiß, gute Form zu machen. Der „merkwürdige Diagonalzug“ bei 4 ist angebracht, sobald Schwarz 2 mit 3 beantwortet hat. Er schickt sich an, bei 5 eine gute Augenform zu machen. Wenn Schwarz Weiß wie gezeigt die Chance verwehrt, sichern Weiß 6 und 8 Weiß eine vernünftige Form.
+
+[p73-1]
+
+Es ist ein Anfängerfehler, in einer solchen Stellung bei 2 hineinzuspringen. Bis zum Endspiel ist das Gebiet am Rand weniger wichtig als die Augenform. Schwarz 5 ist stark, und Weiß bleibt eine Schwäche bei A.
+
+[p73-2]
+
+Ein weiterer Fehler ist es, mit Schwarz 1 gewaltsam vorzugehen, um den Rand zu versperren. Weiß wird normalerweise recht gern rechts opfern, um ein *Ponnuki* und Sicherheit für eine Gruppe links innerhalb des früheren Rahmens von Schwarz zu gewinnen.
+
+[p73-3]
+
+Wenn die Lage es verlangt, kann Schwarz das Vordringen von Weiß auf der zweiten Linie blocken. Wie hier gezeigt, hat Schwarz wenig Aussicht, die Gruppe von Weiß anzugreifen, die sich durch Züge rechts verstärkt hat. Es ist deshalb sinnvoll, den markierten Stein mit 1 und 3 leicht zu behandeln. Schwarz begnügt sich damit, in *Sente* die linke Ecke zu sichern.
+
+## 6.2 Maulwürfe und U-Boote
+
+[p74-1]
+
+Ungestützte Züge auf der zweiten Linie, wie hier Weiß 1, A, B oder C, sind im Englischen „U-Boot-Züge“ genannt worden. Sie reichen von Trickzügen bis zu regelrechten Invasionstechniken.
+
+[p74-2]
+
+Die Japaner sprechen von „Maulwurfs“- oder „Saum“-Zügen, Letzteres für Züge wie Schwarz 1 am Saum des Rocks.
+
+[p74-3]
+
+Von oben zu spielen baut eine starke Form auf und hält Schwarz niedrig.
+
+[p74-4]
+
+Mit einem Rösselsprung zurückzulaufen baut Einfluss auf, kostet aber Gebiet.
+
+[p74-5]
+
+Der Diagonalzug kann zu scharfer Taktik führen. Mit 10 bei 15 könnte Schwarz entkommen, hätte aber durch das Schlagen von Weiß 1 nur ein falsches Auge; Schwarz 10 ist hier eine neuartige Idee. Beachten Sie den Zug 7, der weiter reicht, als es eine feste Verbindung täte.
+
+[p74-6]
+
+Die Konfrontation mit Weiß 1 setzt darauf, dass 2 ein Fehlschlag ist. Wenn Weiß 3 eine gute Idee ist, spielt Schwarz vermutlich sofort 2 bei 4. (Vgl. Abschnitt 4.9.)
+
+[p75-1]
+
+Mit diesem anderen Zug, der auf den offenen Rocksaum eines 4-4-Punkts zielt, hat Schwarz in der Ecke Platz für ein bequemes Leben.
+
+[p75-2]
+
+Weiß wird die Ecke gewöhnlich verteidigen, wie hier.
+
+[p75-3]
+
+Weiß kann auch im Kontakt spielen. Hier ist Schwarz dem Leben nahe und spielt als Nächstes A oder B. Weiß hat in dieser Variante die Möglichkeit, 3 bei 4 zu spielen (vgl. Abschnitt 15.1).
+
+[p75-4]
+
+Hier versucht Weiß, Schwarz mit dem diagonalen Anlegen bei 1 schwer zu machen. Der richtige Zug für Schwarz ist hier, 2 bei 3 zu spielen; die Außenseite zu nehmen, birgt die Gefahr einer schweren Gruppe. Nach 5 wählt Schwarz zwischen A, B und C. Ein *Atari* bei D ist zu vermeiden, um der Möglichkeiten in der Ecke willen.
+
+[p75-5]
+
+Es ist selten, dass die Annäherung 1 in diesem Diagramm gut ist; aber in diesem Zusammenhang scheint sie richtig zu sein. Nach Schwarz 1 wäre Schwarz bei A in der Ecke effizient, also versperrt Weiß 2 den Weg. Doch dann vereint Schwarz 3 Angriff und Verteidigung vollkommen und stellt die Sicherheit des markierten weißen Steins in Frage.
+
+## 6.3 Halbabriegelnde Züge
+
+Drohungen abzuriegeln sind eine wichtige Klasse praktischer Züge. Sie zählen oft als *fast Sente*: Sie haben eine bedeutende Fortsetzung.
+
+[p76-1]
+
+In der hier gezeigten Stellung zielt Weiß 1 zunächst auf A und lässt dann, wenn Schwarz bei 2 antwortet, noch einige restliche Möglichkeiten bei B.
+
+[p76-2]
+
+Dieser Zug Schwarz 1 ist ein Fehler.
+
+[p76-3]
+
+Manchmal gewinnt der Diagonalzug Weiß 1 mehr Einfluss als die einfache Biegung einen Punkt weiter links. In diesem Fall aber gibt Weiß die meisten Chancen auf einen späteren Zug bei A auf.
+
+[p76-4]
+
+Die Fortsetzung bei 1 müsste hier mit anderen Steinen in der Nähe der „x“-Punkte zusammenwirken, um diese Wahl zu rechtfertigen.
+
+[p76-5]
+
+Den Rösselsprung Weiß 1 kann man hier als Zentrumsstrategie verstehen. Schwarz gleitet wahrscheinlich nach 2.
+
+[p76-6]
+
+Hier zu schneiden dürfte sich als überzogen erweisen, denn nach 4, 6 und 8 muss Schwarz gut auf die Ecke achtgeben.
+
+## 6.4 Die Nutzung der vierten Linie
+
+[p77-1]
+
+Diese Folge ist im Profispiel oft vorgekommen. Was bedeutet Weiß 3? Die normale Idee ist hier, bei A zu spielen, um der weißen Gruppe eine sichere Basis zu verschaffen; und auch das ist üblich.
+
+[p77-2]
+
+Die Idee ist, als Antwort auf Schwarz 1 nach 2 zu springen. Dann ist Weiß bei A ein halbabriegelnder Zug, den Schwarz fast sicher bei B beantworten wird. Dieser Abtausch würde viel dazu beitragen, den Einfluss des markierten schwarzen Steins zu neutralisieren. Schwarz verteidigt normalerweise die linke Seite, und Weiß übernimmt die Initiative. Jedenfalls sorgt sich Weiß hier nicht so sehr um Punkte am unteren Rand.
+
+[p77-3]
+
+Zur Logik des Spiels auf der vierten Linie gehört auch der Fußfeger aus Abschnitt 5.4, wie hier Schwarz 1, mit dem man den Rand versiegelt, bevor man mit 3 auf einen Rahmen spielt. Sobald Weiß bei A eindringt, wird sich der Unterschied bemerkbar machen.
+
+[p78-1]
+
+Weiß spielt 1, um innerhalb des Rahmens von Schwarz zu leben. Nach Weiß 3 erweitert Schwarz um der guten Form willen nach 4, doch damit wird eine Gelegenheit vergeben. Weiß 5 entwertet in aller Ruhe die Stellung von Schwarz, auch wenn Schwarz die Chance bleibt, bei A zu spielen.
+
+[p78-2]
+
+Schwarz hätte hier den Fußfeger 1 spielen können. Leistet Weiß mit 2 Widerstand, so bringt Schwarz 3 Weiß in Schwierigkeiten. Es gibt für Weiß taktische Chancen bei A und B; aber Weiß kann kein gutes Ergebnis erwarten, wenn schon in einem frühen Stadium der Partie so schwache Steine auftreten.
+
+[p78-3]
+
+Eine Geschichte zur vorigen Stellung, aus der Partie Macfadyen-Matthews von 1997. Matthews hatte Weiß 1 in einer Partie Macfadyen-Janssen gesehen, wo der Zug von Miyamoto Naoki, 9. *Dan*, gelobt wurde. Diese Variante gibt Miyamoto als gut für Weiß an (die sofortige Invasion 4 von Schwarz ist also nicht sinnvoll). Neuartige Formideen zu notieren ist ein Weg, sich auf starke Spieler vorzubereiten.

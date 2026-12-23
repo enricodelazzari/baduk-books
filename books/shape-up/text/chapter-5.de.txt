@@ -1,0 +1,197 @@
+# Kapitel Fünf: Spiel auf engem Raum 2
+
+## 5.1 Annäherungen und Gewinnlinien
+
+Annäherungszüge (japanisch *kakari*) sind das Erste, was man beim Eröffnungsspiel lernt. Sie können überall auf dem Brett vorkommen.
+
+[p64-1]
+
+[p64-2]
+
+Wo sie vorkommen, stehen sich die Seiten an einer *Gewinnlinie* gegenüber, die in diesen Diagrammen eingezeichnet ist. Ein Weg, lokal in Vorteil zu kommen, ist, den Gegner in Bezug auf diese Linien zurückzudrängen.
+
+[p64-3]
+
+[p64-4]
+
+Diese Züge, die üblichen *gestützten Kontaktzüge*, sind dann von vorrangigem Interesse. In beiden Fällen strebt Schwarz 1 nach dem größtmöglichen Vorteil, gemessen daran, die Gewinnlinie zu überschreiten, und bleibt dabei nahe genug am ursprünglichen schwarzen Stein, um von seiner Nähe etwas zu haben. Wegen ihrer Bedeutung und der Vielfalt möglicher Ergebnisse widmen wir jedem von ihnen zwei Seiten.
+
+## 5.2 Die Antwort auf das Anlegen von außen
+
+[p65-1]
+
+Wenn Schwarz 1 spielt, kann Weiß zwischen den Antworten A bis D wählen.
+
+[p65-2]
+
+Dieses Diagramm, in dem Weiß A gespielt hat, führt zu einem Kampf mit Kreuzschnitt (Abschnitt 7.1).
+
+[p65-3]
+
+Antwort B ist ein Stoßzug (Abschnitt 4.5) und deshalb gewöhnlich schlechte Form.
+
+[p65-4]
+
+Nach C kann Schwarz mit P, Q, R, S oder T fortfahren.
+
+[p65-5]
+
+Antwort P erlaubt es Weiß, Schwarz ein leeres Dreieck zu verpassen, festigt aber jenseits der Gewinnlinie. Dieses Muster sieht man manchmal, wenn beide Ausgangssteine auf der dritten Linie stehen.
+
+[p65-6]
+
+Nach Q, was eine normalere Idee ist, kann Weiß fest verbinden; könnte stattdessen aber auch einen der „x“-Punkte spielen, um den Schnitt indirekt zu decken, oder bei „y“ hinausstrecken.
+
+[p66-1]
+
+Eine normale Idee für Schwarz ist, nach 1 zu strecken, ein Weg in das grundlegende Muster Anlegen-Strecken. Schwarz 3 bei A verursacht für beide schlechte Form.
+
+[p66-2]
+
+Antwort S ist eine Technik für besondere Zwecke, die hier dazu dient, rasch zu leben.
+
+[p66-3]
+
+Weiß sollte bei 2 *Atari* spielen und Schwarz klein und in *Gote* leben lassen. Schwarz A wird später groß sein.
+
+[p66-4]
+
+Dies ist ein typischer Fall der Antwort T. Weiß 4 scheint Schwarz allzu leicht leben zu lassen, wenn man bedenkt, dass Schwarz hier woanders gespielt hat. Diese beiden Beispiele gehören zum Stoff von Abschnitt 12.1.
+
+[p66-5]
+
+Bleibt noch Weiß 2 hier zu betrachten, Antwort D aus der ursprünglichen Liste. Wenn Weiß angreift und Schwarz verteidigt, kann Weiß diesen Weg wählen, um Schwarz möglichst wenig Hilfe zu geben. Wenn Weiß den Punkt 2 ohnehin braucht, ist das theoretisch richtig (vgl. Abschnitt 13.2).
+
+[p66-6]
+
+Weiß kann nun mit 4 an einem beliebigen der Punkte A bis D in diesem Diagramm fortfahren; aber Schwarz ist mit 3 zu guter Form verholfen worden, und der Schnittpunkt von Weiß bleibt bestehen.
+
+## 5.3 Die Antwort auf das Anlegen von oben
+
+[p67-1]
+
+Die normalen Antworten von Weiß sind hier A bis D. (Vgl. auch Abschnitt 4.4 für eine Form, die man vermeiden sollte.)
+
+[p67-2]
+
+Man kann sagen, dass Weiß bei A von der Treppe in diesem Diagramm abhängt.
+
+[p67-3]
+
+Ist diese Treppe gut für Weiß und muss Schwarz oben *Atari* spielen, so steht Weiß wegen der mit „x“ markierten Schnittpunkte gut da.
+
+[p67-4]
+
+Weiß bei B vereinfacht die Entwicklung zu einem Tausch von Einfluss.
+
+Antwortet Weiß bei C, so können zwei Standardmuster entstehen.
+
+[p67-5]
+
+Die durch Schwarz 3 gebildete Form Anlegen-Blocken ist eine Eckeröffnung, in der Schwarz 7 wichtig ist, um die „Nasen“-Schwäche in der Ecke zu decken (siehe Abschnitt 4.3).
+
+[p67-6]
+
+Wieder das Muster Anlegen-Strecken, das in Abschnitt 5.2 in anderer Gestalt vorkam.
+
+[p68-1]
+
+[p68-2]
+
+Um das Muster Anlegen-Strecken mit Begriffen der Gewinnlinie zu verstehen, vergleichen Sie es mit dem Kappenzug (markierter Stein). Man kann sagen, Schwarz hat die Gewinnlinie überschritten, hat aber auch eine stärkere Form gemacht und Weiß einen Schnittpunkt gegeben.
+
+[p68-3]
+
+Bevor man im Muster Anlegen-Strecken streckt, kann man den Beulenpunkt spielen (3 in diesem Diagramm). In diesem Fall lässt Schwarz die nützliche Schnittfolge Schwarz A, Weiß B, Schwarz C zurück.
+
+[p68-4]
+
+Dieser mögliche Fangwettlauf steht in Aussicht. Weiß 6 rettet die Ecke, aber Schwarz kann außen nützliche Züge spielen, die den markierten weißen Stein in Mitleidenschaft ziehen.
+
+Die Antwort D von Weiß macht es Schwarz leicht, den Beulenpunkt zu nehmen.
+
+[p68-5]
+
+Schwarz 1 hier ist ein anerkannter Zug, wenn Schwarz versucht, Weiß am unteren Rand überkonzentriert zu machen (mehr dazu in Abschnitt 7.2).
+
+[p68-6]
+
+Schwarz 1 ist eine leichte Idee, die sich für manche Verteidigungskämpfe eignet.
+
+## 5.4 Zurückhaltende Formen
+
+[p69-1]
+
+Dieser Stoßzug dient nur besonderen Zwecken. Er zielt nicht darauf ab, die Gewinnlinie zu überschreiten. Er büßt Einfluss ein, weil Schwarz 1 am Ende so nahe bei Weiß steht.
+
+[p69-2]
+
+Das diagonale Anlegen ist immer noch eine Art Verlust und sollte zum Angreifen verwendet werden. In beiden Fällen ist Schwarz 1 ein lokales Zugeständnis.
+
+[p69-3]
+
+Der *Stahlpfosten* funktioniert manchmal gut, wenn Schwarz links Gebiet verteidigen und zugleich nach rechts angreifen kann.
+
+[p69-4]
+
+Der *Fußfeger* ist ein Zug, der härter arbeitet, hat aber eine Schwäche bei A (siehe Abschnitt 7.5).
+
+[p69-5]
+
+[p69-6]
+
+Dies sind aufbauende Züge für Einfluss oder Gebiet im Zentrum. Sie streben nur ein vernünftiges Ergebnis an, indem sie den Gegner zurückdrängen. Tatsächlich haben Züge, bei denen sich der Gegner fragen muss, wie er Stärke aufbauen soll, echte Vorzüge.
+
+## 5.5 Ungestützte Kontakt- und Winkelzüge
+
+[p70-1]
+
+[p70-2]
+
+Diesen beiden Arten unmittelbarer Annäherung ist gemeinsam, dass eine Antwort sehr dringend ist und die eingezeichneten Gewinnlinien in den meisten Fällen umkämpft werden sollten.
+
+Solche sehr engen Züge sollte man im Allgemeinen weder fürchten noch ignorieren, wenn sie gespielt werden.
+
+[p70-3]
+
+Schwarz 2, ein *Hane*, ist die kämpferische Art zu antworten. Dann ist Schwarz 4 der Weg, den Gebietsgewinn zu festigen.
+
+[p70-4]
+
+Weiß mag sehr wohl einen Kreuzschnitt spielen. Der Kampf nach einem Kreuzschnitt wird in den Abschnitten 7.1 und 7.2 behandelt.
+
+[p70-5]
+
+Im Fall des Winkelzugs kann Schwarz wiederum über die Gewinnlinie drücken.
+
+[p70-6]
+
+Wieder ein Kreuzschnitt; normalerweise sieht Weiß 3 unvernünftig aus.
+
+## 5.6 Ko-Sperre
+
+Dies ist ein neuer Name, aus China über Südafrika gekommen, für eine alte Idee.
+
+[p71-1]
+
+Das Grundmuster. Das Doppel-*Atari* Weiß 2 lässt Schwarz gewöhnlich kaum eine andere Wahl, als den weißen Stein zu schlagen; und dann kann Weiß das Vordringen von Schwarz nach oben blocken.
+
+[p71-2]
+
+Weiß 7 vollendet das Muster und schließt Schwarz ein.
+
+[p71-3]
+
+Im Grunde dieselbe Form kann durch eine andere Zugfolge entstehen. Weiß 1 ist ein *Tesuji* für manche Kämpfe mit Kreuzschnitt.
+
+[p71-4]
+
+Weiß 7 schlägt im *Ko*. Schwarz 8 lässt Weiß darüber grübeln, was zu tun ist: mit A, Schwarz B, auf Einfluss spielen; mit C kämpfen; oder die Idee mit Weiß D wiederholen.
+
+[p71-5]
+
+Weiß 1 ist hier beinahe ein Trickzug. Mit 6 fällt Schwarz auf die *Ko*-Sperre herein.
+
+[p71-6]
+
+Schwarz sollte stattdessen entschlossen schneiden und kämpfen. (Siehe auch Abschnitt 7.1.)

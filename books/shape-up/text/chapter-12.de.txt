@@ -1,0 +1,149 @@
+# Kapitel Zwölf: In der Unterzahl
+
+## 12.1 Kalkulierte Risiken
+
+Es gibt mehrere gute Gründe, aus denen Sie eine Situation auf dem Brett vielleicht stehen lassen und woanders spielen wollen. Im Reich der Taktik möchten Sie vielleicht eine *Ko*-Drohung oder einen Treppenbrecher ignorieren. Das heißt, Sie versprechen sich einen größeren Vorteil davon, woanders zu spielen. Es kann auch gute strategische Gründe geben. In den Eröffnungsstrategien von vor Hunderten von Jahren ignorierten beide Spieler die Züge des anderen. Tatsächlich hat sich die gewaltige Entwicklung der Theorie der Eckeröffnungen wahrscheinlich nachteilig auf das Amateurspiel ausgewirkt, und zwar insofern, als die Spieler sich scheuen, die Züge des anderen zu ignorieren. Das kann zu dem Fehler führen, *dem Gegner übers Brett nachzulaufen*.
+
+Natürlich ist es viel leichter, die Strategie anzuwenden, Situationen unfertig stehen zu lassen, wenn man die damit verbundenen Risiken im Voraus berechnen kann.
+
+[p169-1]
+
+Wenn Schwarz Weiß 1 ignoriert, spielt Weiß normalerweise als Nächstes auf 3.
+
+[p169-2]
+
+Dann kann Schwarz mit 4 aus der Ecke schlüpfen, um mit 6 an der Seite eine Gruppe zu errichten. Der schwarze Eckstein kann noch nützlich sein. Weiß hat eine andere Angriffsmöglichkeit, nämlich 3 auf A zu spielen. Schwarz auf B ist jedoch eine normale Antwort (vgl. Abschnitt 3.5L), und Schwarz wird überleben, sofern Weiß nicht in der Umgebung sehr stark ist.
+
+## 12.2 Eine Ein-Punkt-Zange ignorieren
+
+Die Beispiele in diesem Abschnitt haben ein gemeinsames Thema: was geschieht, wenn man eine Ein-Punkt-Zange ignoriert.
+
+[p170-1]
+
+Weiß kann leben, indem er auf 2 einen Keil setzt. Weiß auf 8 ist korrekt; mit einem Zug auf A lebt Weiß auch, aber nach Schwarz B wird der Schnittpunkt bei C unwichtig.
+
+[p170-2]
+
+Weiß 4 droht sowohl mit A als auch mit B.
+
+[p170-3]
+
+Weiß sollte es vermeiden, die hohe Zange zu ignorieren.
+
+[p170-4]
+
+Schwarz wird sehr dick. Ein Abtausch dieser Art früh in der Partie wird das Kämpfen für Weiß schwer machen.
+
+Bei einer hohen Annäherung ist es die niedrige Zange, die am dringendsten eine Antwort braucht.
+
+[p170-5]
+
+Schwarz steht mit 1 gut da, denn Weiß kann die Verbindung nicht verhindern. Weiß spielt den Beulenpunkt 2 und wartet dann auf einen Moment, um auf A zu spielen.
+
+[p170-6]
+
+Eine andere Spielweise für Schwarz, nach der die weißen Steine ziemlich schwer sind.
+
+[p171-1]
+
+Wenn der Zangenstein auf der vierten Linie steht, kann Weiß einen weiteren Zug ignorieren und dann mit 4 und 6 in der Ecke Leben suchen. Dies ist ein Beispiel für *Sabaki* (Kapitel 15).
+
+[p171-2]
+
+Schwarz 1 ist hier eine schlechte Idee. Weiß schlägt mit 6 ein *Ponnuki* und erhält eine widerstandsfähige Form.
+
+Die Ein-Punkt-Zange nach dem 4-4-Punkt ist im modernen Profi-Go häufig.
+
+[p171-3]
+
+Die übliche Fortsetzung beruht auf Abschnitt 5.3.
+
+[p171-4]
+
+Die 3-3-Invasion ist eine weitere einfache Art, Schwarz 1 zu beantworten. Schwarz wird dick, aber in *Gote*; Schwarz 9 könnte auch auf 10 stehen.
+
+[p171-5]
+
+Wenn Weiß den Gleitzug in die Ecke gespielt und dann die Zange ignoriert hat, ist der merkwürdige Diagonalzug 2 der Weg, um nach Schwarz 1 Form zu machen.
+
+[p171-6]
+
+Beide Varianten sind für Weiß in der örtlichen Stellung vernünftig. Schwarz 7 auf 8 wäre passiv, und Weiß würde mit der Drohung A leicht eine gute Form machen.
+
+## 12.3 Rund um Eckabschlüsse
+
+Wer nahe an einem gut befestigten Eckabschluss spielt, spürt unvermeidlich einen gewissen örtlichen Nachteil. In diesen Beispielen geht es darum, eine lebensfähige Form zu bauen.
+
+[p172-1]
+
+Der Kontaktzug Weiß 2 ist ein gutes Verteidigungsmittel.
+
+[p172-2]
+
+Schwarz 3 in diesem Diagramm ist ein wenig passiv. Weiß 6 und 8 sind leicht.
+
+[p172-3]
+
+Spielt Schwarz 3 als *Hane* von oben, kann Weiß zu einem *Ko* greifen.
+
+[p172-4]
+
+Eine weitere passive Antwort von Schwarz. Weiß springt hinaus und zielt auf A und B.
+
+[p172-5]
+
+Wenn Schwarz hier auf 5 antwortet, ist Weiß 6 gut. Schwarz 7 und Weiß 8 in diesem Diagramm sind natürlich; Weiß behält eine gewisse Hoffnung, später auf A zu spielen. Weiß ist froh, beim Sprung ins Zentrum die Nase vorn zu haben.
+
+[p172-6]
+
+Dieser sofortige Schnitt von Schwarz ist ein großer Fehlschlag.
+
+[p173-1]
+
+Dieses Diagramm und die nächsten zeigen direkte, frontale Annäherungen an andere Eckabschlüsse. In diesem Fall ist Weiß 3 ein vitaler Punkt, um Form zu machen (nach außen, vgl. Abschnitt 10.3; Weiß kann auch auf A spielen, um in der Ecke zu leben, je nach der Gesamtstellung).
+
+[p173-2]
+
+Weiß kann mit der guten Form zufrieden sein, die in diesem Diagramm entsteht.
+
+[p173-3]
+
+Beim Zwei-Punkt-Eckabschluss kann Weiß mit 3 und 5 sofort handeln.
+
+[p173-4]
+
+Weiß wird leben, auch wenn Schwarz dabei dick wird.
+
+[p173-5]
+
+Beim Ein-Punkt-Eckabschluss ist Weiß 1 keine gute Idee. Weiß 3 auf dem 3-3-Punkt sieht interessant aus, aber Weiß sollte kein gutes Ergebnis erwarten.
+
+[p173-6]
+
+Schwarz kann die Ecke sichern und *Sente* nehmen, um sich um die linke Seite zu kümmern. Verglichen mit der eben gezeigten Variante zum Zwei-Punkt-Eckabschluss hat Weiß schlecht abgeschnitten. Auf jeden Fall muss sich Weiß beim Planen einer Verteidigung der Schlüsselpunkte des jeweiligen Eckabschlusses sehr genau bewusst sein.
+
+## 12.4 Zwei Züge gegen den Sternpunkt
+
+Normalerweise entstehen diese Formen, weil *Ko*-Drohungen oder Treppenbrecher ignoriert wurden.
+
+[p174-1]
+
+[p174-2]
+
+Nach 1 und 3 kann Schwarz Form machen, indem er mit 4 so spielt, dass die Symmetrie bewahrt bleibt. Dann verbindet Weiß einfach mit 5. Der springende Punkt ist, dass weder das *Atari* auf A noch das auf B sehr gut ist. Schwarz nutzt das aus, indem er auf 6 hinausgleitet.
+
+[p174-3]
+
+Spielt Weiß doch das *Atari*, können wir ein Ergebnis wie in diesem Diagramm erwarten. Weiß hat aus dieser Stellung nicht das Beste gemacht.
+
+[p174-4]
+
+Wäre Schwarz nach unten gegangen, würde sich Weiß auf ähnliche Weise entwickeln, aber mit viel mehr Einfluss.
+
+[p174-5]
+
+Das bedeutet auch, dass Weiß 3 hier fragwürdig ist.
+
+[p174-6]
+
+Schwarz kann mit 4 antworten. Weiß A, Schwarz B führt uns zu einer früheren Variante zurück. Aber Weiß B, Schwarz A ist ein harter Kampf, und Weiß möchte hier doch einen klaren Vorteil haben.
