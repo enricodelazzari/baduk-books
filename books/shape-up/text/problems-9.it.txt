@@ -1,0 +1,509 @@
+# Serie di problemi 2: Punti di taglio
+
+## Problema 1
+
+[p129-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p130-1]
+
+La risposta giusta è A. È una posizione comune, e connettendo solidamente Nero vive subito.
+
+[p130-2]
+
+L'attacco di Bianco in questo diagramma vale la pena di essere giocato solo nel finale.
+
+[wrong]
+
+[p130-3]
+
+[p130-4]
+
+La connessione pendente con 1 è una cattiva scelta. Quando Bianco fa un peep con 2, l'angolo nero resta senza due occhi.
+
+## Problema 2
+
+[p129-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p130-5]
+
+In questo caso Nero dovrebbe giocare la connessione pendente (risposta B), per avere più influenza esterna.
+
+[p130-6]
+
+Ora Nero 3 è possibile.
+
+[wrong]
+
+[p130-7]
+
+Qui la connessione solida Nero 1 è un relativo fallimento.
+
+[p130-8]
+
+Nero può saltare solo fino a 3.
+
+## Problema 3
+
+[p131-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p132-1]
+
+[p132-2]
+
+Giocando in B, Nero può catturare le due pietre di taglio.
+
+[wrong]
+
+[p132-3]
+
+[p132-4]
+
+Giocare *atari* (risposta A) qui è un chiaro fallimento.
+
+## Problema 4
+
+[p131-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p132-5]
+
+[p132-6]
+
+La scelta giusta è B, che sfrutta la pietra contrassegnata per catturare la pietra di taglio. (Questo tipo di mossa ben nascosta, che crea un punto di taglio da una mossa diagonale, in giapponese si chiama *atekomi*, “mirare all'interno”.)
+
+[wrong]
+
+[p132-7]
+
+[p132-8]
+
+Il piazzamento di Nero in A, sul punto chiave per la forma d'occhio, ha lo svantaggio che in realtà non riesce a catturare nulla.
+
+## Problema 5
+
+[p133-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p134-1]
+
+La connessione pendente (risposta A) è il modo in cui qui Nero può vivere e salvare due pietre.
+
+[p134-2]
+
+Quando Bianco gioca 2, Nero gioca 3 per evitare lo snapback.
+
+[wrong]
+
+[p134-3]
+
+[p134-4]
+
+Il salto di uno verso il bordo fallisce. Dopo Bianco 2, Nero non ha spazio per due occhi. Dei quattro modi di difendere le due pietre, la risposta A è quella che crea più spazio per gli occhi.
+
+## Problema 6
+
+[p133-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p134-5]
+
+Questo problema riguarda il modo corretto di giocare il finale, non la vita e morte. In questo caso la risposta B, il salto di uno, è quella che prende più punti.
+
+[p134-6]
+
+Nero conta di giocare qui in *sente*.
+
+[wrong]
+
+[p134-7]
+
+Bloccare in 1 permette Bianco 2.
+
+[p134-8]
+
+Bianco avrà due punti di territorio in più, rispetto alla risposta corretta di Nero.
+
+## Problema 7
+
+[p135-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p136-1]
+
+Con la risposta B Nero segue lo schema della sezione 7.4. In questo caso è la scelta migliore.
+
+[p136-2]
+
+Bianco 2 occupa il punto del rigonfiamento, ma Nero 3 fa una buona forma al centro e si prepara a chiudere la strada sul lato inferiore.
+
+[wrong]
+
+[p136-3]
+
+Connettere in questo modo è una mossa scadente. La forma nera è inefficiente.
+
+[p136-4]
+
+Peggio ancora, Bianco può tagliare subito e iniziare un duro combattimento; l'angolo bianco è resistente.
+
+## Problema 8
+
+[p135-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p136-5]
+
+Qui Nero dovrebbe accettare di essere separato (risposta B).
+
+[p136-6]
+
+Bianco prende l'angolo con 2 e 4, poi Nero estende con 5. (Questa variante è accettata in Corea; l'opinione dei professionisti giapponesi può essere diversa...)
+
+[wrong]
+
+[p136-7]
+
+Giocare 1 in questo modo, restando aggrappati alla pietra nell'angolo, è un invito a farsi schiacciare in basso.
+
+[p136-8]
+
+La posizione del problema nasce da questa apertura d'angolo.
+
+## Problema 9
+
+[p137-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p138-1]
+
+Il modo corretto di giocare qui è il clamp (risposta B).
+
+[p138-2]
+
+Se Bianco gioca 2, il taglio in 3 è più doloroso per Bianco, e Nero può aumentare la pressione.
+
+[wrong]
+
+[p138-3]
+
+Fare un peep con 1 qui è un errore di principio.
+
+[p138-4]
+
+Le pietre nere fino a 5 non sono in buona forma, e Bianco C, Nero D, Bianco E è un modo attraente di fare un occhio. Nero gioca troppo vicino. (Bianco 6 è una mossa paziente.)
+
+## Problema 10
+
+[p137-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p138-5]
+
+Per Nero il modo corretto di uscire è la connessione solida (risposta B).
+
+[p138-6]
+
+Così la forma di Nero resiste a Bianco 2 e 4.
+
+[wrong]
+
+[p138-7]
+
+Se invece Nero usa il salto di uno, i due punti “x” insieme creano una debolezza.
+
+[p138-8]
+
+Bianco può tagliare come in questo diagramma.
+
+## Problema 11
+
+[p139-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p140-1]
+
+Nero dovrebbe prima fare un peep (risposta B), e poi difendere l'angolo con 3.
+
+[p140-2]
+
+Le pietre contrassegnate sono allora ben piazzate, mentre Bianco ha una forma inefficiente e più avanti deve preoccuparsi di Nero C.
+
+[wrong]
+
+[p140-3]
+
+Giocare *atari* con 1 è lento.
+
+[p140-4]
+
+Dopo che Nero connette con 3, Nero 1 non sembra una mossa urgente: Nero preferirebbe spostare questa pietra, in vista del combattimento che verrà. Di certo Bianco non giocherebbe in 1.
+
+## Problema 12
+
+[p139-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p140-5]
+
+La risposta corretta è B, per tagliare con successo.
+
+[p140-6]
+
+Bianco cade in una tipica scarsità di libertà.
+
+[wrong]
+
+[p140-7]
+
+[p140-8]
+
+Se Nero spinge subito verso il basso con 1, Bianco ha modo di resistere con 4.
+
+## Problema 13
+
+[p141-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p142-1]
+
+Dato che la risposta B prepara uno snapback per catturare le tre pietre bianche, in termini di finale è chiaramente il modo migliore di giocare.
+
+[p142-2]
+
+Lo scambio delle pietre contrassegnate è un vantaggio per Nero.
+
+[wrong]
+
+[p142-3]
+
+Togliere le pietre bianche dal goban è una mossa fiacca: perde l'iniziativa, e anche dei punti.
+
+[p142-4]
+
+Questo risultato finale prevedibile mostra che Nero ha giocato una pietra superflua, perdendo un punto.
+
+## Problema 14
+
+[p141-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p142-5]
+
+Per Nero è corretto fare prima un peep (risposta B).
+
+[p142-6]
+
+Poi Nero 3 prepara una mossa in C, che rinchiude Bianco.
+
+[wrong]
+
+[p142-7]
+
+Giocare prima sulla seconda linea è un errore nell'ordine delle mosse. Bianco può rispondere in 2, contando sullo snapback Nero C, Bianco D.
+
+[p142-8]
+
+Bianco può uscire e impedire a Nero di dominare il centro.
+
+## Problema 15
+
+[p143-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p144-1]
+
+Per Nero è corretto collegarsi con B.
+
+[p144-2]
+
+Bianco non ha alcuna possibilità di tagliare il collegamento dato dal salto della scimmia.
+
+[wrong]
+
+[p144-3]
+
+Il problema della risposta A è che Bianco può tagliare combinando le mosse nei punti “x”.
+
+[p144-4]
+
+Questo è l'ordine sbagliato, anche se funziona; Bianco dovrebbe giocare in 4, per regalare meno punti.
+
+## Problema 16
+
+[p143-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p144-5]
+
+La tranquilla mossa diagonale A qui vale di più, perché a Bianco resta un punto di taglio sulla seconda linea.
+
+[p144-6]
+
+Bianco 4 è consigliabile, per evitare un *ko*.
+
+[wrong]
+
+[p144-7]
+
+L'altro modo di giocare sarà migliore solo se Bianco lo ignora.
+
+[p144-8]
+
+Rispondendo, Bianco fa in modo che il risultato di Nero sia peggiore di uno o due punti rispetto alla risposta A.
+
+## Problema 17
+
+[p145-1]
+
+*Nota di questa edizione: nel libro a questo diagramma manca la pietra bianca sul punto stella del lato inferiore, che è in tutte le risposte.*
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p146-1]
+
+Il clamp in A permette a Nero di irrompere nel territorio bianco.
+
+[p146-2]
+
+Bianco non può tagliare Nero spingendo verso il basso in 2 (se Bianco 4 in 5, Nero taglia in 4).
+
+[wrong]
+
+[p146-3]
+
+L'altro modo di giocare sarà migliore solo quando è importante mantenere il *sente*.
+
+[p146-4]
+
+Bianco difende molto più territorio.
+
+## Problema 18
+
+[p145-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p146-5]
+
+Qui la forma migliore è la risposta A, l'estensione solida.
+
+[p146-6]
+
+Probabilmente Bianco risponderà giocando 2 un po' più tardi.
+
+[wrong]
+
+[p146-7]
+
+La mossa diagonale 1 è una forma difettosa.
+
+[p146-8]
+
+Bianco può ridurre in *sente* il territorio di Nero con un trucco di sacrificio.
+
+## Problema 19
+
+[p147-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p148-1]
+
+La mossa diagonale in B è il modo di riparare la forma di Nero.
+
+[p148-2]
+
+Bianco può giocare 2 e 4 in *sente*, ma a Nero resta la cattura in C (vale 10 punti).
+
+[p148-3]
+
+Bianco 2 è una tattica interessante in posizioni di questo tipo; Nero però non dovrebbe giocare in 3 come mostrato qui, ma in 4, e allora per Bianco è un po' peggio.
+
+[wrong]
+
+[p148-4]
+
+Qui Nero 1, la risposta A, è chiaramente cattiva.
+
+## Problema 20
+
+[p147-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p148-5]
+
+Nero può giocare in A per collegarsi verso l'esterno.
+
+[p148-6]
+
+Bianco ha un problema di scarsità di libertà, e quindi non può separare Nero lungo il bordo.
+
+[wrong]
+
+[p148-7]
+
+Questo modo di giocare è un fallimento.
+
+[p148-8]
+
+La forma di Nero è troppo sottile per circondare Bianco.

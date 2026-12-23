@@ -1,0 +1,523 @@
+# Serie di problemi 1: Fare una buona forma
+
+## Problema 1
+
+[p81-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p82-1]
+
+La risposta B è corretta. Nero dovrebbe semplicemente estendere la catena di tre pietre.
+
+[p82-2]
+
+A quel punto la mossa più forte a disposizione di Bianco è *hane* in 2, una mossa di finale che vale circa 13 punti.
+
+[wrong]
+
+[p82-3]
+
+Se Nero salta nell'angolo (risposta A), Bianco 2 si trova nella posizione di *hane* in testa a tre pietre rispetto alle pietre contrassegnate.
+
+[p82-4]
+
+Bianco può catturare l'angolo con 4, che minaccia 5.
+
+## Problema 2
+
+[p81-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p82-5]
+
+Nero dovrebbe giocare la connessione pendente (risposta B).
+
+[p82-6]
+
+Così Nero ha la possibilità di giocare il taglio all'esterno in 5, prima di preoccuparsi della sicurezza del gruppo.
+
+[wrong]
+
+[p82-7]
+
+Scendere (risposta A) è cattiva forma. Se Bianco attacca subito, Nero sopravvive a malapena e Bianco guadagna influenza.
+
+[p82-8]
+
+Il piano di Nero di cedere due pietre, come qui, è cattivo, perché i punti di taglio “x” spariscono.
+
+## Problema 3
+
+[p83-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p84-1]
+
+Nero dovrebbe saltare in 1 (risposta A). È un esempio di forma leggera.
+
+[p84-2]
+
+Se Bianco taglia in 2, Nero può, indipendentemente da qualsiasi scala, cedere una pietra e strizzare con 3 e così via.
+
+*Nota di questa edizione: nel libro manca il numero 10. Qui Bianco 10 connette dove 8 ha catturato una pietra, l'unica mossa che abbia senso.*
+
+[wrong]
+
+[p84-3]
+
+La risposta B, la connessione pendente, è una forma pesante.
+
+[p84-4]
+
+Bianco può giocare 2 e poi aspettare l'occasione di tagliare con C, Nero D, Bianco E.
+
+## Problema 4
+
+[p83-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p84-5]
+
+Anche qui la risposta giusta è B, il salto di uno. Nero dovrebbe giocare leggero, mirando al punto C, senza preoccuparsi di 2 e 4 nel prossimo diagramma.
+
+[p84-6]
+
+Il punto debole che resta in D non è così grave.
+
+[wrong]
+
+[p84-7]
+
+Estendere (risposta A) è una forma pesante.
+
+[p84-8]
+
+Per Bianco è facile saltare davanti a Nero nel combattimento in fuga.
+
+## Problema 5
+
+[p85-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p86-1]
+
+Nero dovrebbe fare la forma a tavolo (risposta B). È una buona forma. In questa posizione Nero dovrebbe pensare prima di tutto a uscire verso il centro.
+
+[p86-2]
+
+Questo risultato sarebbe buono per Nero (8 connette).
+
+[wrong]
+
+[p86-3]
+
+Nero A lascia una forma incompleta. Bianco 2 è la mossa ovvia, e la migliore.
+
+[p86-4]
+
+Allora 3 è la mossa corretta per Nero, ma naturalmente non è una forma molto buona.
+
+## Problema 6
+
+[p85-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p86-5]
+
+In questo caso è corretto premere con la mossa del cavallo (risposta A).
+
+[p86-6]
+
+Nero esce rapidamente e può presto attaccare le pietre bianche contrassegnate.
+
+[wrong]
+
+[p86-7]
+
+In questo caso la forma a tavolo A è lenta.
+
+*Nota di questa edizione: la forma a tavolo è la risposta B; qui il libro ha per errore A.*
+
+[p86-8]
+
+Bianco salta davanti a Nero e prende territorio.
+
+## Problema 7
+
+[p87-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p88-1]
+
+Nero dovrebbe giocare la mossa diagonale (risposta B), che difende il territorio.
+
+[p88-2]
+
+Se Bianco impiega tempo a prendere due pietre nere con 2 e 4, Nero ricava profitto altrove.
+
+[wrong]
+
+[p88-3]
+
+La forma a tavolo (risposta A) è qui una mossa scadente. La forma di Nero è inefficiente.
+
+[p88-4]
+
+Bianco può scambiare 2 con 3 ed essere contento.
+
+## Problema 8
+
+[p87-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p88-5]
+
+In questo problema la forma a tavolo (risposta A) è la mossa migliore.
+
+[p88-6]
+
+Prepara il salvataggio della pietra nera isolata, mostrato qui.
+
+[wrong]
+
+[p88-7]
+
+In questo caso saltare in B è una forma larga.
+
+[p88-8]
+
+Bianco spinge in 2 e poi gioca 4: Nero è nei guai. Nero 3 è quindi cattivo, benché sia su un punto di rigonfiamento. Dato che ora anche la pietra di taglio contrassegnata sembra destinata a essere inghiottita, pare che Nero abbia scelto di dare importanza alla direzione sbagliata.
+
+## Problema 9
+
+[p89-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p90-1]
+
+La mossa a contatto (risposta B) è qui il modo giusto per Nero di fare una buona forma.
+
+[p90-2]
+
+Nel seguito mostrato Nero è uscito verso il centro, e Bianco ha un punto di taglio da gestire.
+
+[wrong]
+
+[p90-3]
+
+Saltare semplicemente fuori (risposta A) è lento.
+
+[p90-4]
+
+Nero esce verso il centro, ma resta esposto a un ulteriore attacco prolungato.
+
+## Problema 10
+
+[p89-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p90-5]
+
+Anche qui la mossa a contatto (risposta B) è corretta (è buona anche la mossa a contatto dall'altro lato della stessa pietra).
+
+[p90-6]
+
+Questo Bianco 2 non è un problema, perché Nero esce verso il centro con una buona forma.
+
+[wrong]
+
+[p90-7]
+
+Se Nero risponde in A, per Bianco è facile trovare altre mosse d'attacco, come nel prossimo diagramma.
+
+[p90-8]
+
+## Problema 11
+
+[p91-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p92-1]
+
+Qui Nero fa meglio a giocare il taglio incrociato (risposta A).
+
+[p92-2]
+
+Cedendo una pietra, Nero può assicurarsi un po' di forma a sinistra e poi giocare 7.
+
+[wrong]
+
+[p92-3]
+
+Il problema della risposta B, qui il rigonfiamento, è che Nero finisce con una forma rigida.
+
+[p92-4]
+
+Nero non ha più la possibilità di rispondere a 2 in C o in D. Bianco ha anche l'opzione di connettere in 5 con 4, per avere forza al centro.
+
+## Problema 12
+
+[p91-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p92-5]
+
+È corretta la risposta B, la mossa a contatto sotto la chiusura di Bianco.
+
+[p92-6]
+
+Con il risultato mostrato, le due pietre bianche contrassegnate sono diventate un bersaglio da attaccare.
+
+[wrong]
+
+[p92-7]
+
+Connettere semplicemente (risposta A) è pesante e senza forma.
+
+[p92-8]
+
+Quando Bianco gioca 2, Nero va incontro a un combattimento difficile.
+
+## Problema 13
+
+[p93-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p94-1]
+
+È corretta la risposta B, che sbarra a Bianco la via diretta verso il centro.
+
+[p94-2]
+
+Nero non ha nulla da temere in questo diagramma, né se Bianco 2 viene giocato un punto più a sinistra.
+
+[wrong]
+
+[p94-3]
+
+Estendere semplicemente all'indietro è una forma lenta.
+
+[p94-4]
+
+Più avanti Bianco potrebbe riuscire a tagliare Nero con una buona forma, grazie alla mossa del cavallo 2.
+
+## Problema 14
+
+[p93-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p94-5]
+
+In questo caso Nero dovrebbe estendere (risposta A). Per il momento questo mette al sicuro il gruppo sul lato sinistro.
+
+[p94-6]
+
+Se accade qualcosa di simile a questo diagramma, Nero si è sistemato da entrambe le parti.
+
+[wrong]
+
+[p94-7]
+
+Giocare *hane* qui significa andare incontro a un disastro immediato.
+
+[p94-8]
+
+Con 2 Bianco minaccia uno snapback per catturare le pietre di taglio. Il risultato fino a 6 è pessimo per Nero.
+
+## Problema 15
+
+[p95-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p96-1]
+
+La risposta B, giocata con l'intenzione di sacrificare, è qui corretta dal punto di vista della forma.
+
+[p96-2]
+
+In questo diagramma Bianco ha già una cattiva forma.
+
+[wrong]
+
+[p96-3]
+
+Estendere semplicemente è meno efficiente.
+
+[p96-4]
+
+Giocare *atari* è un errore da principianti: Bianco non ha motivo di salvare le due pietre contrassegnate.
+
+## Problema 16
+
+[p95-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p96-5]
+
+In questo caso il salto in A cade sul punto chiave della chiusura di Bianco.
+
+[p96-6]
+
+Se Bianco cerca subito di tagliare Nero, come qui, Nero sarà contento di uno scambio.
+
+[wrong]
+
+[p96-7]
+
+Il colpo di spalla Nero 1 di questo diagramma non è così buono. Bianco prende il punto chiave 2.
+
+[p96-8]
+
+Una volta che Nero ha fatto forma come mostrato, Nero 1 mette una toppa.
+
+## Problema 17
+
+[p97-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p98-1]
+
+Qui il colpo di spalla A è la mossa migliore per Nero.
+
+[p98-2]
+
+È naturale che Bianco spinga con 2, ma allora Nero sviluppa una buona forma con 3. Ora Nero può tranquillamente rispondere a Bianco C con Nero D.
+
+[wrong]
+
+[p98-3]
+
+Il salto di uno è qui una forma larga.
+
+[p98-4]
+
+Con 2 Bianco può lasciare a Nero un gruppo pesante, senza occhi e senza base. È possibile perfino la mossa incisiva 4.
+
+## Problema 18
+
+[p97-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p98-5]
+
+La risposta B è il punto chiave di questa forma.
+
+[p98-6]
+
+Come mostra questo diagramma, sarebbe anche il punto migliore da occupare per Bianco, per attaccarla.
+
+[wrong]
+
+[p98-7]
+
+Qui il colpo di spalla Nero 1 non è una buona idea.
+
+[p98-8]
+
+Semplicemente spingendo verso l'alto, Bianco può far sembrare ridondante la forma di Nero: le tre pietre contrassegnate sono troppo vicine tra loro.
+
+## Problema 19
+
+[p99-1]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p100-1]
+
+Il rigonfiamento in B è qui una buona forma.
+
+[p100-2]
+
+Sacrificando una pietra, Nero può uscire dall'accerchiamento e allo stesso tempo rendere un gruppo debole le pietre bianche contrassegnate.
+
+[wrong]
+
+[p100-3]
+
+Se Nero scende in A per impedire a Bianco di collegarsi lungo il bordo, il cuneo Bianco 2 crea subito problemi.
+
+[p100-4]
+
+Nero non può difendere sia C sia D.
+
+## Problema 20
+
+[p99-2]
+
+Tocca a Nero, in A o in B.
+
+[right]
+
+[p100-5]
+
+Nero dovrebbe giocare subito A.
+
+[p100-6]
+
+Se Bianco gioca 2, Nero può rispondere in 3 e 5. Dato che le pietre nere contrassegnate non sono molto importanti, Nero ha una buona forma: Bianco non ha un buon modo di combinare i tagli C e D.
+
+[wrong]
+
+[p100-7]
+
+Scendere in B è una mossa miope.
+
+[p100-8]
+
+Bianco 2 può creare problemi, subito o in futuro, in E o in F.

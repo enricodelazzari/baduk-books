@@ -1,0 +1,523 @@
+# Problem Set 1: Creating Good Shape
+
+## Problem 1
+
+[p81-1]
+
+Black to play at A or B.
+
+[right]
+
+[p82-1]
+
+Answer B is correct. Black should simply extend the three-stone chain.
+
+[p82-2]
+
+Then the strongest play available to White is *hane* at 2, an endgame play worth about 13 points.
+
+[wrong]
+
+[p82-3]
+
+If Black jumps into the corner (answer A) White 2 is in the *hane*-at-the-head-of-three-stones position relative to the marked stones.
+
+[p82-4]
+
+White can capture the corner with 4, threatening 5.
+
+## Problem 2
+
+[p81-2]
+
+Black to play at A or B.
+
+[right]
+
+[p82-5]
+
+Black should play the hanging connection (answer B).
+
+[p82-6]
+
+Then Black has a chance to play the cut on the outside at 5, before worrying about the safety of the group.
+
+[wrong]
+
+[p82-7]
+
+Descending (answer A) is bad shape. If White attacks immediately Black only just survives and White gains influence.
+
+[p82-8]
+
+Black's plan of giving up two stones, as here, is bad, since the cutting points “x” disappear.
+
+## Problem 3
+
+[p83-1]
+
+Black to play at A or B.
+
+[right]
+
+[p84-1]
+
+Black should jump to 1 (answer A). This is an example of light shape.
+
+[p84-2]
+
+If White cuts at 2, independently of any ladder Black can give up one stone and squeeze with 3 and so on.
+
+*Note of this edition: in the book the number 10 is missing. Here White 10 connects where 8 took a stone, which is the only move that makes sense.*
+
+[wrong]
+
+[p84-3]
+
+Answer B, the hanging connection, is a heavy shape.
+
+[p84-4]
+
+White can play 2, and then wait for a chance to cut with C, Black D, White E.
+
+## Problem 4
+
+[p83-2]
+
+Black to play at A or B.
+
+[right]
+
+[p84-5]
+
+Here again the right answer is B, the one-point jump. Black should play lightly, aiming at the point C, and not worrying about 2 and 4 in the next diagram.
+
+[p84-6]
+
+The weak point left at D isn't so serious.
+
+[wrong]
+
+[p84-7]
+
+Extending (answer A) is heavy shape.
+
+[p84-8]
+
+It is easy for White to jump ahead of Black in the running fight.
+
+## Problem 5
+
+[p85-1]
+
+Black to play at A or B.
+
+[right]
+
+[p86-1]
+
+Black should make the table shape (answer B). This is good shape. In this position Black should think first about moving out into the centre.
+
+[p86-2]
+
+This result would be good for Black (8 connects).
+
+[wrong]
+
+[p86-3]
+
+Black A leaves an incomplete shape. White 2 is obvious and best.
+
+[p86-4]
+
+Then 3 is the proper play for Black, but naturally this isn't very good shape.
+
+## Problem 6
+
+[p85-2]
+
+Black to play at A or B.
+
+[right]
+
+[p86-5]
+
+Correct in this case is the knight's move press (answer A).
+
+[p86-6]
+
+Black moves out quickly, and can soon attack the marked white stones.
+
+[wrong]
+
+[p86-7]
+
+In this case the table shape A is slow.
+
+*Note of this edition: the table shape is answer B; the book has A here by mistake.*
+
+[p86-8]
+
+White jumps ahead of Black and takes territory.
+
+## Problem 7
+
+[p87-1]
+
+Black to play at A or B.
+
+[right]
+
+[p88-1]
+
+Black should play the diagonal move (answer B). This defends territory.
+
+[p88-2]
+
+If White spends time taking two black stones with 2 and 4, Black takes profit elsewhere.
+
+[wrong]
+
+[p88-3]
+
+The table shape (answer A) is a poor move here. Black's shape is inefficient.
+
+[p88-4]
+
+White can exchange 2 for 3 and be content.
+
+## Problem 8
+
+[p87-2]
+
+Black to play at A or B.
+
+[right]
+
+[p88-5]
+
+In this problem the table shape (answer A) is best.
+
+[p88-6]
+
+It prepares for the rescue of the isolated black stone shown here.
+
+[wrong]
+
+[p88-7]
+
+Jumping to B is a loose shape in this case.
+
+[p88-8]
+
+White pushes up at 2 and then plays 4: Black is in trouble. Therefore Black 3 is bad, though on a bulge point. Since the marked cutting stone also now looks like being swallowed up, it seems that Black has chosen the wrong direction to emphasise.
+
+## Problem 9
+
+[p89-1]
+
+Black to play at A or B.
+
+[right]
+
+[p90-1]
+
+The contact play (answer B) is the way for Black to make good shape here.
+
+[p90-2]
+
+In the continuation shown Black is out into the centre, and White has a cutting point to handle.
+
+[wrong]
+
+[p90-3]
+
+Simply jumping out (answer A) is slow.
+
+[p90-4]
+
+Black runs out into the centre but is subject to further sustained attack.
+
+## Problem 10
+
+[p89-2]
+
+Black to play at A or B.
+
+[right]
+
+[p90-5]
+
+The contact play (answer B) is again correct here (the contact play on the other side of the same stone is also good).
+
+[p90-6]
+
+This White 2 isn't a problem as Black comes out into the centre with good shape.
+
+[wrong]
+
+[p90-7]
+
+If Black answers at A, it is easy for White to find further attacking plays, as in the next diagram.
+
+[p90-8]
+
+## Problem 11
+
+[p91-1]
+
+Black to play at A or B.
+
+[right]
+
+[p92-1]
+
+Black does better here with the cross-cut (answer A).
+
+[p92-2]
+
+By giving up one stone Black can secure some shape on the left and then play 7.
+
+[wrong]
+
+[p92-3]
+
+The problem with answer B, the bulge here, is that Black finishes with rigid shape.
+
+[p92-4]
+
+No longer does Black have the options to answer 2 at C or D. White also has the option to connect at 5 with 4, for central strength.
+
+## Problem 12
+
+[p91-2]
+
+Black to play at A or B.
+
+[right]
+
+[p92-5]
+
+Correct is answer B, the contact play under White's enclosure.
+
+[p92-6]
+
+With the result shown White's two marked stones have become a target for attack.
+
+[wrong]
+
+[p92-7]
+
+Simply connecting (answer A) is heavy and shapeless.
+
+[p92-8]
+
+When White plays 2 Black is in for a difficult fight.
+
+## Problem 13
+
+[p93-1]
+
+Black to play at A or B.
+
+[right]
+
+[p94-1]
+
+Correct is answer B, blocking White's direct path out into the centre.
+
+[p94-2]
+
+Black has nothing to fear in this diagram, or if White 2 is played one to the left.
+
+[wrong]
+
+[p94-3]
+
+Simply extending back is slack shape.
+
+[p94-4]
+
+At some later point White may be able to cut Black in good shape, with the knight's move 2.
+
+## Problem 14
+
+[p93-2]
+
+Black to play at A or B.
+
+[right]
+
+[p94-5]
+
+In this case Black should extend (answer A). This secures for the time being the group on the left side.
+
+[p94-6]
+
+If something like this diagram occurs Black has settled on both sides.
+
+[wrong]
+
+[p94-7]
+
+To play *hane* here is to court immediate disaster.
+
+[p94-8]
+
+With 2 White threatens a snapback to capture the cutting stones. The result to 6 is very bad for Black.
+
+## Problem 15
+
+[p95-1]
+
+Black to play at A or B.
+
+[right]
+
+[p96-1]
+
+Answer B, with a sacrificial intention, is correct here from the point of view of shape.
+
+[p96-2]
+
+In this diagram White is already in bad shape.
+
+[wrong]
+
+[p96-3]
+
+Simply extending is less efficient.
+
+[p96-4]
+
+Playing *atari* is a novice's mistake: there is no reason for White to save the two marked stones.
+
+## Problem 16
+
+[p95-2]
+
+Black to play at A or B.
+
+[right]
+
+[p96-5]
+
+In this case the jump to A lands on the key point of White's enclosure.
+
+[p96-6]
+
+If White immediately tries to cut Black, as here, Black will be happy with an exchange.
+
+[wrong]
+
+[p96-7]
+
+The shoulderhit Black 1 in this diagram isn't so good. White takes the key point 2.
+
+[p96-8]
+
+Once Black has made shape as shown, Black 1 patches up.
+
+## Problem 17
+
+[p97-1]
+
+Black to play at A or B.
+
+[right]
+
+[p98-1]
+
+Here the shoulderhit A is best for Black.
+
+[p98-2]
+
+It is natural for White to push with 2; but then Black develops good shape with 3. Black is now comfortable answering White C with Black D.
+
+[wrong]
+
+[p98-3]
+
+The one-point jump is here loose shape.
+
+[p98-4]
+
+With 2 White can leave Black an eyeless and heavy floating group. The sharp play 4 is even possible.
+
+## Problem 18
+
+[p97-2]
+
+Black to play at A or B.
+
+[right]
+
+[p98-5]
+
+Answer B is the key point of this shape.
+
+[p98-6]
+
+As this diagram shows, it would also be the best place for White to occupy to attack it.
+
+[wrong]
+
+[p98-7]
+
+Here the shoulderhit Black 1 isn't a good idea.
+
+[p98-8]
+
+Simply by pushing up White can make Black's shape look redundant: the three marked stones are too close together.
+
+## Problem 19
+
+[p99-1]
+
+Black to play at A or B.
+
+[right]
+
+[p100-1]
+
+The bulge play B is good shape here.
+
+[p100-2]
+
+By sacrificing one stone Black can break out of confinement, and at the same time make the marked white stones into a weak group.
+
+[wrong]
+
+[p100-3]
+
+If Black descends to A to stop White's connection along the edge, the wedge White 2 causes immediate trouble.
+
+[p100-4]
+
+Black cannot defend both C and D.
+
+## Problem 20
+
+[p99-2]
+
+Black to play at A or B.
+
+[right]
+
+[p100-5]
+
+Black should immediately play A.
+
+[p100-6]
+
+If White plays 2 Black can answer at 3 and 5. Since the marked Black stones aren't very important, Black has good shape: White has no good way to combine the cuts C and D.
+
+[wrong]
+
+[p100-7]
+
+Descending at B is short-sighted.
+
+[p100-8]
+
+White 2 can cause trouble now or in the future, at E or F.

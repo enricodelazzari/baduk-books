@@ -1,0 +1,183 @@
+# Problem Set 3: Advanced Shape Problems
+
+## Problem 1
+
+[p205-1]
+
+Black to play.
+
+[right]
+
+[p206-1]
+
+[p206-2]
+
+The shoulderhit Black 1 settles the shape on the top side first. Both diagrams show Black in a position to block off the right side.
+
+## Problem 2
+
+[p205-2]
+
+Black to play.
+
+[right]
+
+[p206-3]
+
+The plain extension is a good play. After it Black can attack on the right side.
+
+[wrong]
+
+[p206-4]
+
+Black 1 here is heavy, and still leaves the cut at A behind.
+
+## Problem 3
+
+[p205-3]
+
+Black to play.
+
+[right]
+
+[p206-5]
+
+In this case Black should play tightly at the bulge point. After 5 White cannot hold the corner and defend the side.
+
+[wrong]
+
+[p206-6]
+
+Playing in the corner is loose; Black needs 3 also.
+
+## Problem 4
+
+[p205-4]
+
+Black to play.
+
+[right]
+
+[p206-7]
+
+[p206-8]
+
+This is an example of weak shape for White. Black cross-cuts with 1 and 3, and is able to break in.
+
+## Problem 5
+
+[p207-1]
+
+Black to play.
+
+[right]
+
+[p208-1]
+
+The jump at the centre of three stones is correct, leading to a *ko*. Black 11 is a local threat.
+
+[wrong]
+
+[p208-2]
+
+Black plays into bad shape and trouble.
+
+## Problem 6
+
+[p207-2]
+
+Black to play.
+
+[right]
+
+[p208-3]
+
+[p208-4]
+
+Black should cut at 1, widening the field of action. In either variation Black 5 becomes a good play. Black 1 functions as a useful probe.
+
+## Problem 7
+
+[p207-3]
+
+Black to play.
+
+[right]
+
+[p208-5]
+
+[p208-6]
+
+The clamp Black 1 makes good shape. White's attempts to cut Black thereafter are unfruitful: in either case up to Black 9 White is getting nowhere.
+
+## Problem 8
+
+[p207-4]
+
+Black to play.
+
+[right]
+
+[p208-7]
+
+[p208-8]
+
+The two-point jump at 1 is good in this case. The diagrams show two ways in which White's attacks can be held off.
+
+## Problem 9
+
+[p209-1]
+
+Black to play.
+
+[right]
+
+[p210-1]
+
+[p210-2]
+
+The diagonal jump 1 sets up *miai* at A and 3 of the first diagram.
+
+## Problem 10
+
+[p209-2]
+
+Black to play.
+
+[right]
+
+[p210-3]
+
+[p210-4]
+
+The knight's move 1 sets up *miai* on the left and top sides.
+
+## Problem 11
+
+[p209-3]
+
+Black to play.
+
+[right]
+
+[p210-5]
+
+Black should make the solid staircase connection 1. Then Black can cut and fight White in good shape.
+
+[p210-6]
+
+White has this alternative way to play. Both these results are reasonable; what Black should not allow White is the chance to cut or play forcing moves.
+
+## Problem 12
+
+[p209-4]
+
+Black to play.
+
+[right]
+
+[p210-7]
+
+[p210-8]
+
+The contact play Black 1 works well for *sabaki*. In these two variations Black becomes strong.

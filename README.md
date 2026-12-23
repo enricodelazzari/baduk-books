@@ -9,7 +9,8 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 
 ## Shape Up!
 
-The introduction and the 15 chapters. The three problem sets and the indexes are only in the original book.
+The introduction, the 15 chapters and the three problem sets, which are exercises in the app. The indexes are only in
+the original book.
 
 Changes to the original:
 

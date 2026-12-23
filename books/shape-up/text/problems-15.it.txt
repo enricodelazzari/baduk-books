@@ -1,0 +1,183 @@
+# Serie di problemi 3: Problemi di forma avanzati
+
+## Problema 1
+
+[p205-1]
+
+Tocca a Nero.
+
+[right]
+
+[p206-1]
+
+[p206-2]
+
+Il colpo di spalla Nero 1 sistema per prima cosa la forma sul lato superiore. Entrambi i diagrammi mostrano Nero in condizione di chiudere la strada sul lato destro.
+
+## Problema 2
+
+[p205-2]
+
+Tocca a Nero.
+
+[right]
+
+[p206-3]
+
+La semplice estensione è una buona mossa. Dopo, Nero può attaccare sul lato destro.
+
+[wrong]
+
+[p206-4]
+
+Qui Nero 1 è pesante, e lascia comunque dietro di sé il taglio in A.
+
+## Problema 3
+
+[p205-3]
+
+Tocca a Nero.
+
+[right]
+
+[p206-5]
+
+In questo caso Nero dovrebbe giocare stretto, nel punto del rigonfiamento. Dopo 5, Bianco non può tenere l'angolo e insieme difendere il lato.
+
+[wrong]
+
+[p206-6]
+
+Giocare nell'angolo è largo; a Nero serve anche 3.
+
+## Problema 4
+
+[p205-4]
+
+Tocca a Nero.
+
+[right]
+
+[p206-7]
+
+[p206-8]
+
+Questo è un esempio di forma debole per Bianco. Nero gioca il taglio incrociato con 1 e 3, e riesce a sfondare.
+
+## Problema 5
+
+[p207-1]
+
+Tocca a Nero.
+
+[right]
+
+[p208-1]
+
+Il salto al centro di tre pietre è corretto, e porta a un *ko*. Nero 11 è una minaccia locale.
+
+[wrong]
+
+[p208-2]
+
+Nero va a finire in una cattiva forma e nei guai.
+
+## Problema 6
+
+[p207-2]
+
+Tocca a Nero.
+
+[right]
+
+[p208-3]
+
+[p208-4]
+
+Nero dovrebbe tagliare in 1, allargando il campo d'azione. In entrambe le varianti Nero 5 diventa una buona mossa. Nero 1 funge da utile sonda.
+
+## Problema 7
+
+[p207-3]
+
+Tocca a Nero.
+
+[right]
+
+[p208-5]
+
+[p208-6]
+
+Il clamp Nero 1 dà una buona forma. I successivi tentativi di Bianco di tagliare Nero sono infruttuosi: in entrambi i casi, fino a Nero 9, Bianco non arriva a nulla.
+
+## Problema 8
+
+[p207-4]
+
+Tocca a Nero.
+
+[right]
+
+[p208-7]
+
+[p208-8]
+
+Il salto di due in 1 è buono in questo caso. I diagrammi mostrano due modi di respingere gli attacchi di Bianco.
+
+## Problema 9
+
+[p209-1]
+
+Tocca a Nero.
+
+[right]
+
+[p210-1]
+
+[p210-2]
+
+Il salto in diagonale 1 rende *miai* A e 3 del primo diagramma.
+
+## Problema 10
+
+[p209-2]
+
+Tocca a Nero.
+
+[right]
+
+[p210-3]
+
+[p210-4]
+
+La mossa del cavallo 1 rende *miai* le mosse sul lato sinistro e su quello superiore.
+
+## Problema 11
+
+[p209-3]
+
+Tocca a Nero.
+
+[right]
+
+[p210-5]
+
+Nero dovrebbe giocare la solida connessione a gradini 1. Poi può tagliare e combattere contro Bianco con una buona forma.
+
+[p210-6]
+
+Bianco ha quest'altro modo di giocare. Entrambi questi risultati sono ragionevoli; quello che Nero non dovrebbe concedere a Bianco è la possibilità di tagliare o di giocare mosse forzanti.
+
+## Problema 12
+
+[p209-4]
+
+Tocca a Nero.
+
+[right]
+
+[p210-7]
+
+[p210-8]
+
+La mossa a contatto Nero 1 funziona bene per il *sabaki*. In queste due varianti Nero diventa forte.

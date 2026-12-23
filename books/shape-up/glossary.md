@@ -15,6 +15,7 @@ The terms of the translations of Shape Up!
 | approach play | mossa di avvicinamento | |
 | arrowhead | punta di freccia | |
 | atari | atari | italic where the book has it |
+| atekomi | atekomi | italic, "mirare all'interno" |
 | attach-block shape | forma contatto-blocco | |
 | attach-extend pattern | schema contatto-estensione | |
 | attachment on top | attacco a contatto dall'alto | |
@@ -29,6 +30,7 @@ The terms of the translations of Shape Up!
 | Black becomes thick | Nero ottiene spessore | not "molto spesso", which reads as "very often" |
 | block off | chiudere la strada | also "sbarrare la strada" for "block the way"; block = bloccare |
 | board | goban | |
+| break into (territory) | irrompere | |
 | break out | uscire | |
 | bridge under, connect under | collegarsi da sotto | |
 | broken ladder | scala spezzata | |
@@ -136,6 +138,7 @@ The terms of the translations of Shape Up!
 | kill / live | uccidere / vivere | |
 | killing two birds with one stone | prendere due piccioni con una fava | proverb |
 | knight's move | mossa del cavallo | |
+| knight's move press | premere con la mossa del cavallo | problem set 1 |
 | ko | ko | masculine; to set up a ko = impostare un ko |
 | ko lock | blocco a ko | |
 | ko threat | minaccia di ko | |
@@ -157,6 +160,7 @@ The terms of the translations of Shape Up!
 | mid-point | punto medio | |
 | middlegame | mediogioco | "the middle of the game" = fase centrale della partita |
 | mole / hem play | mossa talpa / orlo | |
+| monkey jump | salto della scimmia | |
 | my opponent's vital point is my vital point | il punto vitale del mio avversario è il mio punto vitale | proverb |
 | net | rete | the capturing technique |
 | netting play | mossa a rete | |
@@ -206,13 +210,17 @@ The terms of the translations of Shape Up!
 | reader | voi | chapter 0 speaks to the reader with "voi" |
 | reading | lettura | |
 | reduction play | gioco di riduzione | reduce = ridurre |
+| redundant stone | pietra superflua | |
 | reinforce | rinforzare | |
+| relative failure | relativo fallimento | failure = fallimento, as in the chapters |
 | revised or high Chinese opening | apertura cinese modificata, o alta | |
+| rigid / shapeless | rigida / senza forma | of a shape |
 | roundabout attack | attacco aggirante | |
 | run out, move out | uscire | |
 | running fight | combattimento in fuga | |
 | sabaki | sabaki | masculine, italic |
 | sacrifice | sacrificare, sacrificio | |
+| sacrifice trick | trucco di sacrificio | |
 | seal (the edge) | sigillare | |
 | seal off (the edge) | sigillare | |
 | sector line | linea di settore | |

@@ -1,9 +1,12 @@
 # Format of the books
 
 Each book is a folder of `books`, with two files or more for each chapter; chapter 0 is the introduction.
+A set of problems has files of its own, with the number of the chapter that it follows.
 
     books/<book>/text/chapter-<number>.<language>.txt
     books/<book>/diagrams/chapter-<number>.json
+    books/<book>/text/problems-<number>.<language>.txt
+    books/<book>/diagrams/problems-<number>.json
 
 `books/index.json` has the version of each book, which `python3 check.py --update` writes.
 
@@ -17,6 +20,20 @@ Blocks separated by an empty line, each one on a single line:
 
 The diagrams are shown one below the other, each before the text about it. A translation has the same blocks
 in the same order.
+
+## Problems
+
+A set of problems has the same blocks. After its `# title`, each problem is:
+
+- `## Problem 1`, the title;
+- the diagram of the question, which has no moves, and a paragraph with what to do;
+- `[right]`, alone, and then the diagrams and the paragraphs about the right answer;
+- if the book has them, `[wrong]` and then the diagrams and the paragraphs about the wrong answer.
+
+The answer is a move on the diagram of the question. The right ones are the moves with number 1 in the diagrams
+after `[right]`, and the wrong ones those after `[wrong]`; each part has one at least. Only the diagrams that start
+from the position of the question count, where both show the board: others may show what happens later. If the question has letters, they are the only points to choose from,
+and each one is right or wrong; the book may speak of other moves too.
 
 ## Diagrams
 

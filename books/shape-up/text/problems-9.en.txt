@@ -1,0 +1,509 @@
+# Problem Set 2: Cutting Points
+
+## Problem 1
+
+[p129-1]
+
+Black to play at A or B.
+
+[right]
+
+[p130-1]
+
+Correct is answer A. This is a common position, and by connecting solidly Black makes immediate life.
+
+[p130-2]
+
+White's attack in this diagram is worth playing only in the endgame.
+
+[wrong]
+
+[p130-3]
+
+[p130-4]
+
+The choice of hanging connection with 1 is bad. When White peeps with 2 the Black corner will be left without two eyes.
+
+## Problem 2
+
+[p129-2]
+
+Black to play at A or B.
+
+[right]
+
+[p130-5]
+
+In this case Black should make the hanging connection (answer B) in order to have more outside influence.
+
+[p130-6]
+
+Black 3 is now possible.
+
+[wrong]
+
+[p130-7]
+
+The solid connection Black 1 here is a relative failure.
+
+[p130-8]
+
+Black can only jump as far as 3.
+
+## Problem 3
+
+[p131-1]
+
+Black to play at A or B.
+
+[right]
+
+[p132-1]
+
+[p132-2]
+
+By playing B Black can capture the two cutting stones.
+
+[wrong]
+
+[p132-3]
+
+[p132-4]
+
+To play *atari* (answer A) here is a clear failure.
+
+## Problem 4
+
+[p131-2]
+
+Black to play at A or B.
+
+[right]
+
+[p132-5]
+
+[p132-6]
+
+Choice B is correct, making use of the marked stone to capture the cutting stone. (This well-hidden sort of play, creating a cutting point from a diagonal play, is called *atekomi*, “aim inside”, in Japanese.)
+
+[wrong]
+
+[p132-7]
+
+[p132-8]
+
+The placement Black A, at the key point for eye shape, has the disadvantage that it doesn't actually work to capture anything.
+
+## Problem 5
+
+[p133-1]
+
+Black to play at A or B.
+
+[right]
+
+[p134-1]
+
+The hanging connection (answer A) is the way for Black to live here, and save two stones.
+
+[p134-2]
+
+When White plays 2 Black plays 3 to avoid the snapback.
+
+[wrong]
+
+[p134-3]
+
+[p134-4]
+
+The one-point jump to the edge fails. Black doesn't have room for two eyes after White plays 2. Of the four ways to defend the two stones, answer A makes the most eye space.
+
+## Problem 6
+
+[p133-2]
+
+Black to play at A or B.
+
+[right]
+
+[p134-5]
+
+This problem is about correct endgame play, not life-and-death. In this case answer B, the one-point jump, takes most points.
+
+[p134-6]
+
+Black expects to play here in *sente*.
+
+[wrong]
+
+[p134-7]
+
+Blocking at 1 allows White 2.
+
+[p134-8]
+
+White will have two extra points of territory, compared to Black's correct answer.
+
+## Problem 7
+
+[p135-1]
+
+Black to play at A or B.
+
+[right]
+
+[p136-1]
+
+With answer B Black obeys the pattern of section 7.4. That is best in this case.
+
+[p136-2]
+
+White 2 occupies the bulge point, but Black 3 makes good shape in the centre and prepares to block the lower side.
+
+[wrong]
+
+[p136-3]
+
+Connecting in this way is poor. The Black shape is inefficient.
+
+[p136-4]
+
+Even worse, White can cut at once and start a tough fight; the White corner is resilient.
+
+## Problem 8
+
+[p135-2]
+
+Black to play at A or B.
+
+[right]
+
+[p136-5]
+
+Here Black should allow disconnection (answer B).
+
+[p136-6]
+
+White takes the corner with 2 and 4, and then Black extends with 5. (This line is accepted in Korea; Japanese professional opinion may differ...)
+
+[wrong]
+
+[p136-7]
+
+To play 1 in this fashion, hanging onto the stone in the corner, invites being pressed low.
+
+[p136-8]
+
+The position of the problem arises in this corner opening.
+
+## Problem 9
+
+[p137-1]
+
+Black to play at A or B.
+
+[right]
+
+[p138-1]
+
+The correct way to play here is the clamp (answer B).
+
+[p138-2]
+
+If White 2, the cut at 3 is more painful for White and Black can pile on the pressure.
+
+[wrong]
+
+[p138-3]
+
+To peep with 1 here is a mistake of principle.
+
+[p138-4]
+
+Black's stones up to 5 aren't in good shape, and White C, Black D, White E is an attractive way to make an eye. Black is playing too close. (White 6 is a patient play.)
+
+## Problem 10
+
+[p137-2]
+
+Black to play at A or B.
+
+[right]
+
+[p138-5]
+
+The correct way for Black to move out is with the solid connection (answer B).
+
+[p138-6]
+
+Then Black's shape is proof against White 2 and 4.
+
+[wrong]
+
+[p138-7]
+
+If Black uses the one-point jump instead, the two “x” points combined create a weakness.
+
+[p138-8]
+
+White can cut as in this diagram.
+
+## Problem 11
+
+[p139-1]
+
+Black to play at A or B.
+
+[right]
+
+[p140-1]
+
+Black should peep first (answer B), and then defend the corner with 3.
+
+[p140-2]
+
+The marked stones then are well placed, while White has an inefficient shape, and has to worry about Black C later.
+
+[wrong]
+
+[p140-3]
+
+Playing *atari* with 1 is slack.
+
+[p140-4]
+
+After Black connects with 3, Black 1 doesn't look like an urgent play: Black would prefer to move this stone for the fighting to come. White certainly wouldn't play at 1.
+
+## Problem 12
+
+[p139-2]
+
+Black to play at A or B.
+
+[right]
+
+[p140-5]
+
+The correct answer is B, to cut successfully.
+
+[p140-6]
+
+White is caught in a typical shortage of liberties.
+
+[wrong]
+
+[p140-7]
+
+[p140-8]
+
+If Black pushes down with 1 immediately, White has a way to resist with 4.
+
+## Problem 13
+
+[p141-1]
+
+Black to play at A or B.
+
+[right]
+
+[p142-1]
+
+Since answer B sets up a snapback to capture the three white stones, it is clearly the better way to play in endgame terms.
+
+[p142-2]
+
+The exchange of marked stones is a plus for Black.
+
+[wrong]
+
+[p142-3]
+
+To take the white stones off is feeble: it loses the initiative, and also points.
+
+[p142-4]
+
+This expected final result shows Black having played a redundant stone losing a point.
+
+## Problem 14
+
+[p141-2]
+
+Black to play at A or B.
+
+[right]
+
+[p142-5]
+
+It is correct for Black to peep first (answer B).
+
+[p142-6]
+
+Then Black 3 is a preparation for a play at C, fencing White in.
+
+[wrong]
+
+[p142-7]
+
+It is a mistake in order to play first on the second line. White can answer at 2, relying on the snapback Black C, White D.
+
+[p142-8]
+
+White can break out and prevent Black's central dominance.
+
+## Problem 15
+
+[p143-1]
+
+Black to play at A or B.
+
+[right]
+
+[p144-1]
+
+It is correct for Black to connect with B.
+
+[p144-2]
+
+White has no chance of cutting the monkey-jump relation.
+
+[wrong]
+
+[p144-3]
+
+The problem with answer A is that White can cut by combining plays at the “x” points.
+
+[p144-4]
+
+This is the wrong order, though it works; White should play at 4 to give fewer points away.
+
+## Problem 16
+
+[p143-2]
+
+Black to play at A or B.
+
+[right]
+
+[p144-5]
+
+The quiet diagonal play A is worth more here, because White is left with a cutting point on the second line.
+
+[p144-6]
+
+White 4 is advisable, to avoid a *ko*.
+
+[wrong]
+
+[p144-7]
+
+The other way to play will only be better if White ignores it.
+
+[p144-8]
+
+By replying to it White makes sure Black's result is one or two points worse than in the case of answer A.
+
+## Problem 17
+
+[p145-1]
+
+*Note of this edition: in the book this diagram lacks the white stone on the star point of the lower side, which all the answers have.*
+
+Black to play at A or B.
+
+[right]
+
+[p146-1]
+
+The clamp at A enables Black to break into the White territory.
+
+[p146-2]
+
+White cannot cut Black by pushing down at 2 (if White 4 at 5, Black cuts at 4).
+
+[wrong]
+
+[p146-3]
+
+The other choice of way to play will only be better when it is important to retain *sente*.
+
+[p146-4]
+
+White defends much more territory.
+
+## Problem 18
+
+[p145-2]
+
+Black to play at A or B.
+
+[right]
+
+[p146-5]
+
+The best shape here is answer A, the solid extension.
+
+[p146-6]
+
+White will probably answer it by playing 2 a little later.
+
+[wrong]
+
+[p146-7]
+
+The diagonal play 1 is a flawed shape.
+
+[p146-8]
+
+White can reduce Black's territory in *sente* by a sacrifice trick.
+
+## Problem 19
+
+[p147-1]
+
+Black to play at A or B.
+
+[right]
+
+[p148-1]
+
+The diagonal play at B is the way to repair Black's shape.
+
+[p148-2]
+
+White can play 2 and 4 in *sente*, but Black is left the capture at C (worth 10 points).
+
+[p148-3]
+
+White 2 is an interesting tactic in positions of this type; but Black shouldn't play at 3 as shown here, rather at 4, when it is a little worse for White.
+
+[wrong]
+
+[p148-4]
+
+Black 1 here, answer A, is clearly bad.
+
+## Problem 20
+
+[p147-2]
+
+Black to play at A or B.
+
+[right]
+
+[p148-5]
+
+Black can play at A to connect out.
+
+[p148-6]
+
+White has a problem with shortage of liberties, meaning White can't disconnect Black along the edge.
+
+[wrong]
+
+[p148-7]
+
+This way of playing is a failure.
+
+[p148-8]
+
+Black's shape is too thin to surround White.
