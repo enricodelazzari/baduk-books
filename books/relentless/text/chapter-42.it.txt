@@ -322,7 +322,7 @@ Se cerca di farlo, Bianco risponderà con 22 e sarà Nero a essere catturato, fi
 
 Passare all'atari con Nero 9 non aiuta Nero.
 
-La sequenza fino a Bianco 16 è severa, e se poi Nero collega in A, Bianco può catturare con B l'intero raviolo di Nero (contrassegnato).
+La sequenza fino a Bianco 16 è severo, e se poi Nero collega in A, Bianco può catturare con B l'intero raviolo di Nero (contrassegnato).
 
 **Variante 82** (per Nero 89)
 
