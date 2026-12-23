@@ -31,6 +31,9 @@ Mistakes in a translation or in a diagram can be reported in the
 the [glossary](books/shape-up/glossary.md) has the terms of the translation, and `python3 check.py` checks
 that the languages and the diagrams agree.
 
+The app downloads the books from here, and offers an update when their version in `books/index.json` changes:
+run `python3 check.py --update` after every change to a book.
+
 ## Licence
 
 The books here, their translations and the other files are under the licence

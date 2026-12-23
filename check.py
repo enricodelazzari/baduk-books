@@ -1,4 +1,8 @@
-"""Checks that every language of a book has the same blocks, and that all the diagrams exist and are used."""
+"""Checks that every language of a book has the same blocks, and that all the diagrams exist and are used.
+
+With --update it also writes the versions of the books in books/index.json, which tell the app what is new.
+"""
+import hashlib
 import json
 import re
 import sys
@@ -36,6 +40,23 @@ for book in sorted(Path(__file__).parent.glob("books/*")):
             if not re.fullmatch(r"\(;SZ\[19\](?:;?(?:[A-Z]+(?:\[[^\]]*\])+))*\)", sgf):
                 errors.append(f"{path}: {name} is not valid")
         print(f"{book.name} {path.stem}: {len(diagrams)} diagrams, {len(texts)} languages")
+
+
+
+def version(book):
+    """It changes with the contents."""
+    digest = hashlib.sha256()
+    for path in sorted([*book.glob("text/*.txt"), *book.glob("diagrams/*.json")]):
+        digest.update(path.relative_to(book).as_posix().encode() + b"\0" + path.read_bytes() + b"\0")
+    return digest.hexdigest()[:12]
+
+
+index = Path(__file__).parent / "books" / "index.json"
+versions = {book.name: version(book) for book in sorted(index.parent.iterdir()) if book.is_dir()}
+if "--update" in sys.argv:
+    index.write_text(json.dumps(versions, indent=1) + "\n", encoding="utf-8")
+elif not index.exists() or json.loads(index.read_text(encoding="utf-8")) != versions:
+    errors.append("books/index.json is old: run python3 check.py --update")
 
 print("\n".join(errors) or "Everything agrees.")
 sys.exit(bool(errors))

@@ -5,6 +5,8 @@ Each book is a folder of `books`, with two files or more for each chapter; chapt
     books/<book>/text/chapter-<number>.<language>.txt
     books/<book>/diagrams/chapter-<number>.json
 
+`books/index.json` has the version of each book, which `python3 check.py --update` writes.
+
 ## Text
 
 Blocks separated by an empty line, each one on a single line:
