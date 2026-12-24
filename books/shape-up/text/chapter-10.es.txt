@@ -1,0 +1,171 @@
+# Capítulo diez: Extensiones y puntos de invasión
+
+## 10.1 La extensión de dos es estable
+
+[p151-1]
+
+Esta extensión con un hueco de dos puntos es la pieza fundamental del juego en los lados. Buena parte del razonamiento habitual sobre cómo encontrar una base para los grupos en la apertura gira en torno a extenderse de esta manera.
+
+De todas las maneras de construir un grupo de dos piedras en el lado, esta es la más estable. Veremos en el resto de este capítulo cómo cada uno de los demás miembros de la familia de las extensiones corrientes tiene algún inconveniente.
+
+Eso no quiere decir en absoluto que la extensión de dos sea la única forma que hace falta conocer. En algunos casos se puede jugar bajo, con miras a vivir de inmediato. En otras ocasiones la estrategia general exige jugadas en la cuarta línea, que suben deprisa hacia puntos pivote o puntos focales.
+
+El rasgo que ponemos de relieve en este capítulo es la existencia de *puntos de invasión*, puntos vitales de la forma en los que es posible una invasión (o puede llegar a serlo más tarde). En la sección 13.7 se trata en parte la cuestión de si esas invasiones en espacios pequeños valen la pena.
+
+La extensión de dos tampoco está libre de ataques. Tratamos este tema en el Capítulo 11.
+
+## 10.2 La extensión de tres
+
+[p152-1]
+
+La extensión de tres en la tercera línea es útil en este tipo de situación. Negro construye un grupo seguro.
+
+[p152-2]
+
+Considerada por sí sola, la extensión de tres es una forma ligera, es decir, una forma que puede defenderse recurriendo al sacrificio. Hay un punto de invasión en A.
+
+[p152-3]
+
+Según el contexto, Negro normalmente puede arreglárselas de este modo, entregando una piedra.
+
+[p152-4]
+
+En el go profesional se consideraría que la secuencia del principio de esta sección carece de severidad por parte de Blanco. Lo que se espera, en cambio, es ver a Blanco invadir enseguida y luego abandonar por el momento la piedra invasora, como aquí. Esta tiene muy buenas posibilidades de revivir más adelante, a menos que Negro juegue una vez más para neutralizarla.
+
+## 10.3 En la tercera y la cuarta línea
+
+[p153-1]
+
+En términos estratégicos, Negro 3 tiene el sentido de restar importancia a las jugadas en los puntos «x». Es decir, va contra la estrategia central.
+
+[p153-2]
+
+Considerada de forma aislada, esta forma tiene un punto de invasión en A.
+
+[p153-3]
+
+Cuando la piedra blanca marcada está presente, normalmente es posible invadir. La táctica puede ser difícil.
+
+[p153-4]
+
+Esta manera es sencilla, pero Negro pierde territorio a cambio de poca cosa.
+
+[p153-5]
+
+Si Negro resiste con 4, el combate se vuelve complejo, y Blanco tiene que tener en cuenta el espacio para ojos (jugada en B) y los cortes C y D.
+
+[p153-6]
+
+Negro también puede probar 2 y 4. Blanco puede escapar con 5 y 7, pero debe elegir con cuidado el momento.
+
+[p154-1]
+
+En cambio, aquí Negro 3 deja a Negro una buena jugada en A, y a Blanco una en B. En una partida de marcos a gran escala, los dos jugadores estarían deseosos de jugar en esta zona focal.
+
+[p154-2]
+
+Blanco puede invadir en C o jugar en contacto en D.
+
+[p154-3]
+
+[p154-4]
+
+Blanco puede obtener un buen resultado invadiendo en la tercera línea, si estas dos escaleras le son favorables. Como en la sección 5.3, si Negro juega 4 en 5, Blanco consigue buena forma. Cuando Blanco empieza en 3, Negro 4, Blanco 1, se puede llegar a los mismos resultados.
+
+[p154-5]
+
+Un ejemplo de razonamiento basado en la forma en una posición a gran escala. Negro ha pasado por alto una jugada focal de Blanco. Aquí Blanco 1 impide la conexión de Negro en A (compárese con la sección 2.1). Negro puede hacer una invasión en 3-3 en la esquina superior izquierda para ocuparse de esa situación local. Sin embargo, Blanco desarrollará una posición muy sólida, y la influencia de Negro sobre el lado superior quedará muy mermada. Blanco puede afrontar con confianza los combates futuros.
+
+## 10.4 En la segunda y la tercera línea
+
+[p155-1]
+
+Puede decirse que una jugada en la segunda línea al principio de la partida tiene siempre algún propósito estratégico que compensa su posición baja. Aquí Negro 1 es una jugada «topo» (sección 6.2), que intenta vivir dentro de un marco blanco.
+
+[p155-2]
+
+La letra A señala el punto de invasión normal en esta forma.
+
+[p155-3]
+
+Este es un esquema de apertura con una forma eficiente para ambos bandos.
+
+[p155-4]
+
+Blanco puede sacar ganancia invadiendo aquí más tarde; pero Negro acaba fortalecido.
+
+[p155-5]
+
+Esta es una idea para invadir el marco de Blanco, preparado al estilo de la apertura china revisada o alta. Negro tiene sitio para extenderse a 3. La posición resultante es compleja; Blanco tiene que considerar jugadas en A, B o C. ¿Por qué jugaría Negro de esta manera? Con otra jugada en B, Negro queda estabilizado. Pero Blanco puede intervenir, algo que ya se señaló en la sección 2.3.
+
+[p156-1]
+
+[p156-2]
+
+Existen estos posibles combates de *ko* (ambos son ejemplos de la idea del cerrojo de *ko* del Capítulo 5). Son combates grandes y difíciles de juzgar.
+
+[p156-3]
+
+También existe este ataque de Blanco. Hasta 10, Negro ha vivido y además ha evitado quedar encerrado.
+
+[p156-4]
+
+Probablemente Negro no moriría sin Negro 10 del último diagrama. Pero aun así es importante jugarla, para conservar el acceso al centro y preservar una gran jugada de final de partida en la esquina, en A. Una vez jugada la piedra marcada, no es razonable que Blanco corte a Negro.
+
+[p156-5]
+
+La jugada inmediata de abrazadera, Blanco 1, es demasiado simplona para matar a Negro (compárese con la sección 2.6), y supone una pérdida. Negro podría jugar como se muestra, cortando en 4 para crear una falta de libertades, o reservarse 2 y 4 para más tarde, ya que aquí Negro 2 es normalmente peor, en términos de final de partida, que saltar dentro hasta 3. Pero Negro no puede contar con que Blanco ataque con tan poca sutileza: Blanco esperará al momento más inoportuno.
+
+## 10.5 En la cuarta línea
+
+[p157-1]
+
+Cuando una partida se juega a una escala muy grande, se ven jugadas en la cuarta línea como 1, seguidas de 3 en un punto clave. En este caso Negro piensa más en el desarrollo central que en los puntos del lado superior.
+
+[p157-2]
+
+Jugar 3 y lo que sigue antes de saltar a 7 es grande, pero existe cierto riesgo de que Blanco juegue en A en lugar de 6, un plan que han probado profesionales de primera fila.
+
+[p157-3]
+
+Si Negro salta a 3 de inmediato, Blanco podría jugar 4 y 6, a lo que Negro no tiene una respuesta muy buena (conectar en 8 queda sobreconcentrado). Si Negro juega 7 en otra parte, Blanco puede cortar en 8. Negro 9 busca sacrificar Negro 5 para acumular fuerza exterior.
+
+[p157-4]
+
+Un raro ejemplo (en este libro, más que en las partidas) de cómo meterse en una forma pésima. Negro 9 es terrible. Negro solo obtiene un grupo débil.
+
+[p158-1]
+
+La extensión de tres puede invadirse en A o en B. Es una extensión floja, de modo que, a menos que Negro sea localmente fuerte, estas invasiones probablemente viven.
+
+[p158-2]
+
+No hay un punto de invasión claro en la extensión de dos en la cuarta línea. Sin embargo, no asegura con firmeza ningún territorio.
+
+[p158-3]
+
+En el lado superior, Negro 1 y 3 pueden parecer lo más indicado. Blanco 4, tarde o temprano, es un punto focal. La forma normal de pensar de Negro es contenerse, con 3 y no A. Si Negro 3 estuviera en A, Blanco 4 tendría más efecto sobre Negro; las invasiones antes sugeridas serían más severas.
+
+[p158-4]
+
+[p158-5]
+
+Hay que entender que Negro, al colocar dos piedras en la cuarta línea, busca ante todo influencia. El número de secuencias tácticas posibles más adelante, como estas, es bastante grande. Para añadir a lo dicho en la sección 10.1: podemos afirmar que en este caso la formación negra en la cuarta línea no es intrínsecamente estable.
+
+## 10.6 La amenaza de conectar hacia fuera
+
+[p159-1]
+
+Las ideas tácticas de este capítulo se aplican en muchas más situaciones, algunas de las cuales hay que estudiar a fondo. Aquí Blanco 1 está en un punto clave para la invasión, y le seguirá Blanco A o B.
+
+[p159-2]
+
+En este caso la piedra blanca marcada hace posible la invasión en 1. Después de 2 hay secuencias establecidas para Blanco. Pero lo prioritario es reconocer Blanco 1 como un punto vital, que amenaza conectar hacia fuera por la izquierda.
+
+[p159-3]
+
+Otros dos ejemplos frecuentes de puntos vitales. Blanco 1 se basa en la doble amenaza de A o B para conectar hacia fuera.
+
+[p159-4]
+
+No contradice realmente el proverbio de la sección 7.7 sobre cómo hacer peep, puesto que aquí Blanco 3, que conecta por debajo después de Negro 2, es grande. Negro sí tiene otras opciones (por ejemplo, conectar sólidamente con Negro 2, o jugarla en 3 para estrujar una vez cortado).

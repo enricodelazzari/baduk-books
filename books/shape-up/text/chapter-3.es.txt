@@ -1,0 +1,493 @@
+# Capítulo tres: Juego a corta distancia 1
+
+Imagine que se muda a una gran ciudad. Al principio va a todas partes en coche o a pie. Al cabo de un tiempo descubre cómo usar el transporte público, y la vida se le vuelve un poco más fácil, aunque menos individualista. Es parte de la experiencia de llegar a sentirse de allí, en su entorno urbano.
+
+Este capítulo y los dos que le siguen constituyen el núcleo de nuestra concepción de la forma. Después, en los Capítulos 6 a 12, veremos temas especiales relacionados con tipos concretos de combate. Pero antes intentamos establecer los principios básicos del juego a corta distancia. Para sentirse «en casa» como jugador de go, uno tiene que ir aprendiendo el mapa subyacente de cómo interactúan las piedras. Como sugiere nuestra metáfora, puede ser un proceso lento, que depende de cambiar algunos hábitos y amoldarse más a los esquemas habituales.
+
+La idea del combate empleada en el Capítulo 2 necesita ampliarse para mostrar cómo funciona de verdad la forma. En este capítulo nos concentramos en los aspectos monocromos (de un mismo color) del desarrollo de las piedras. Son de dos tipos:
+
+• unidimensional, es decir, estirarse más lejos permaneciendo conectado;
+
+• desarrollo bidimensional, que incluye la futura forma de ojos, pero también la forma para protegerse indirectamente contra los cortes, los giros y los bultos, y las formas que hacen territorio.
+
+En el Capítulo 4 el énfasis está en las jugadas en los puntos clave de la forma del rival (las jugadas de *hane*, el centro de tres piedras, las jugadas angulares que estropean la forma de ojos). Si usted ocupa sistemáticamente esos puntos, o más bien si su rival le permite tenerlos, obtendrá una gran ventaja en el combate local sin tener que capturar, ni siquiera cortar. A menos que los dos jugadores tengan un conocimiento comparable de estos puntos vitales, la partida puede parecer pronto desigual, con las formaciones de uno de ellos dobladas sobre sí mismas y cortas de libertades y de ojos; en resumen, como una partida con hándicap.
+
+El Capítulo 5 continúa con las formas que siguen a los principales tipos de jugadas de contacto. Es normal que los combates de contacto resuelvan las cosas con rapidez, pero hay muchas maneras. Insistimos en empezar con buen pie en esos combates.
+
+## 3.1 Aspectos tácticos de las conexiones
+
+Este capítulo entra en los problemas de desarrollar las piedras teniendo en cuenta los efectos de corto alcance. Cuando se trata de escaleras, escaleras flojas o redes, lo de «corta distancia» hay que tomarlo con pinzas.
+
+[p34-1]
+
+[p34-2]
+
+En estos casos sencillos, los intentos de corte fracasan ante la táctica básica.
+
+[p34-3]
+
+Si se fija, esta forma se compone de dos parejas de piedras separadas por un salto de caballo. Un solo salto de caballo se puede cortar, según cómo vaya una escalera. Los ejemplos anteriores muestran que la tercera piedra de la formación está bien situada para estas escaleras (que se convierten en una escalera muy corta y en una red). Quedan otros cortes por probar, por supuesto.
+
+[p34-4]
+
+A veces se requiere una lectura mucho más profunda. En este ejemplo, ¿funciona Negro 1?
+
+[p34-5]
+
+Hay dos variantes importantes que tener en cuenta. Negro debe responder a Blanco 8 en 9, no en A, pues de lo contrario Blanco puede capturar en una escalera floja con 12 y B. Blanco 10 exige respuesta, ya que amenaza Blanco A. Al final Negro sobrevive y Blanco queda efectivamente cortado.
+
+[p35-1]
+
+Un ejemplo del tipo de idea que usan los profesionales para «hacer trabajar más a sus piedras», para exigirles eficiencia. Esta es otra posible variante del 3-3, que construye en una dirección distinta de la de las secuencias mostradas en la Introducción (en la variante principal, Blanco 1 salta hacia el otro lado, a lo largo del lado superior). Aquí Blanco tiene influencia central y la posibilidad de controlar el lado izquierdo.
+
+[p35-2]
+
+Pero ¿hasta qué punto es fiable la jugada 5?
+
+[p35-3]
+
+Aquí hay una escalera que Blanco podría usar si Negro intenta cortar. La jugada de Blanco, sin embargo, no depende estrictamente de ninguna escalera.
+
+[p35-4]
+
+Si Negro corta, Blanco tiene en mente esta posible secuencia de sacrificio, por si la escalera le es desfavorable. Tanta fuerza central para Blanco cambiaría por completo el medio juego. Es una calle de sentido único; es natural que Negro empuje hacia fuera con 15 para dejar puntos de corte para más adelante. Por supuesto, Negro 17 no se puede omitir, y entonces Blanco hace buena forma con 18.
+
+Ser capaz de ver secuencias como estas permite una flexibilidad mucho mayor; por ejemplo, Blanco no necesita preocuparse tanto por un rompeescaleras. Pueden intervenir escaleras, escaleras flojas, redes y jugadas de red que se convierten en estrujamientos. En ese sentido, las tácticas fundamentales de captura se entrelazan con la cuestión fundamental de forma de la sección 2.5, «¿cómo conecto?».
+
+La sección siguiente examina un ejemplo complejo de este tipo.
+
+## 3.2 El salto de uno: un estudio a fondo
+
+Las cuestiones de amplitud de opciones se plantean tanto como las de profundidad de lectura. La complejidad del go no es toda de una sola pieza. Si le irrita que le digan que «la buena forma es intuitiva», quizá le resulte útil el análisis detallado.
+
+He aquí un examen bastante completo de una posición que surge de la debilidad ante la cuña del salto de uno. Escaleras, redes, estrujamientos y sacrificios, elección de la conexión, tácticas contra el estrujamiento y cuestiones de dirección: todo está a la vista.
+
+[p36-1]
+
+Este es nuestro texto. Blanco tiene como apoyo la piedra aquí marcada, y Negro prueba la cuña. Hay toda una gama de respuestas que probar como Blanco 4. Incluso con la restricción que vamos a imponer, que Blanco haga *atari* por arriba, hay media docena que considerar.
+
+[p36-2]
+
+**A**
+
+[p36-3]
+
+**B**
+
+[p36-4]
+
+**C**
+
+[p36-5]
+
+**D**
+
+[p36-6]
+
+**E**
+
+[p36-7]
+
+**F**
+
+Blanco puede pensar en jugar cualquiera de las opciones de A a F, a la hora de cubrir los dos puntos de corte.
+
+[p37-1]
+
+Este corte fracasa contra A.
+
+[p37-2]
+
+Sin embargo, este peep es útil para Negro.
+
+[p37-3]
+
+Si Negro empuja hacia la derecha, A no está bien colocada.
+
+[p37-4]
+
+B está mejor colocada para resistir el empujón 1 de Negro.
+
+[p37-5]
+
+También cubre aquí el corte en 1, con una red.
+
+[p37-6]
+
+C es un estudio interesante después de 1 y 3.
+
+[p37-7]
+
+Evitando una escalera, Blanco puede hacer una forma fuerte.
+
+[p37-8]
+
+El objetivo es sacrificar.
+
+[p37-9]
+
+Blanco también puede planear estrujar a Negro, para ganar influencia.
+
+[p37-10]
+
+[p37-11]
+
+Aquí Negro 9 ayuda a Blanco a construir un muro exterior.
+
+[p37-12]
+
+Para Negro debería ser mejor capturar con 9, teniendo en cuenta los defectos de Blanco.
+
+[p38-1]
+
+Blanco puede conectar en 12 en la posición del diagrama anterior.
+
+[p38-2]
+
+¿Y si Negro corta aquí en 1, para estropear la influencia de Blanco? Después de 2 y 4, Blanco puede conectar en 6 y luchar duro. También hay que considerar Blanco 6 en 7, Negro A, Blanco B. En esa variante Blanco puede construir un grosor sólido sacrificando piedras, pero perderá la iniciativa.
+
+[p38-3]
+
+Caso D: el corte de Negro en 1 se mete en una red que ya hemos visto.
+
+[p38-4]
+
+Blanco en E conduce a otro par de estrujamientos. Primero examinamos aquí Negro 5.
+
+[p38-5]
+
+Blanco obtiene con 8 un resultado al menos aceptable. De hecho, capturar una piedra blanca no le ha servido de mucho a Negro.
+
+[p38-6]
+
+Aquí hace falta Negro 5, lo que lleva a la posición del diagrama siguiente.
+
+[p38-7]
+
+Esta es otra posición en la que el corte en A queda cubierto por una escalera o un estrujamiento con B.
+
+[p38-8]
+
+Blanco en F, que conduce a otro estrujamiento, pero con serios puntos de corte para Blanco.
+
+Las 20 variantes presentadas quizá no agoten la posición. ¿Se puede hacer un resumen? El recuadro siguiente cuenta la historia vista desde la pura forma, para compararla con todo este análisis táctico.
+
+### En resumen
+
+[p39-1]
+
+[p39-2]
+
+Las formas B y C son las más recomendables. Tienen el potencial de convertirse en las formas de mesa que aquí se muestran.
+
+## 3.3 Un estudio sobre la dirección de juego
+
+Este ejemplo se parece en algunos aspectos al de la sección 3.2, pero esta vez lo examinamos en un contexto más amplio.
+
+[p39-3]
+
+Es razonable suponer, cuando se juega Negro 4, que seguirán Blanco 5 y Negro 6 (el punto del *bulto*, si Blanco juega allí): como dice el proverbio, **El punto vital de mi rival es mi punto vital**. Ahora la pelota está en el tejado de Blanco. Se requiere una jugada eficiente, como una de las de A a D, antes de que Blanco bloquee a Negro por uno u otro lado.
+
+Vea las secciones 3.5G y 4.4 para más sobre el bulto.
+
+[p39-4]
+
+Blanco 7 compone la forma de mesa A, que se comentó en el Capítulo 1. Aquí parece un poco menos eficiente que B (diagrama siguiente), si Negro continúa exactamente de la misma manera.
+
+[p39-5]
+
+Aquí 7 es en apariencia menos sólida, pero supone una ganancia de una línea al cerrar el lado izquierdo, lograda tratando como ligera la piedra del triángulo. Negro tiene además la opción de saltar hacia fuera en el lado izquierdo para impedir 9 (diagrama siguiente).
+
+[p40-1]
+
+Hemos visto que B es la opción interesante. El intercambio de Negro 8 por Blanco 9 comprueba cuánto apego tiene Blanco a las dos piedras antes de jugar 10 (vea la sección 13.6 sobre este concepto). Más adelante Blanco podría optar por sacrificarlas. Negro 12 es buena forma en el lado izquierdo, y la esquina es grande. Dónde jugar 13 es delicado, teniendo en cuenta la jugada de final de partida Negro 14. Este es un ejemplo de «go vivo».
+
+[p40-2]
+
+Esta es otra variante animada, con Negro 12 como desafío a Blanco. Con 13 y 15 Blanco podrá cerrar el lado izquierdo. La piedra marcada del centro hace posible esta fuerte táctica para Blanco.
+
+[p40-3]
+
+[p40-4]
+
+Las otras opciones, C y D, tienen en común que protegen contra el corte por medio de escaleras, una de corto alcance y la otra larga. Buscan bloquear por un lado o por el otro. La elección entre ellas no puede hacerse solo con consideraciones locales.
+
+## 3.4 Formas compuestas
+
+[p41-1]
+
+Imagine una sola piedra situada en algún lugar en medio del tablero. Las piedras amigas y enemigas más importantes en lo que a ella respecta son las que están tan cerca como las dos marcadas, o en los otros puntos «x».
+
+Lo que llamamos una *forma compuesta* es una forma de tres piedras del mismo color, sin ninguna conexión sólida, que se puede hacer añadiendo dos jugadas como las marcadas a la piedra central. Los 15 tipos se enumeran en la sección siguiente, para consultarlos cuando haga falta.
+
+### Los desastres de aprender de memoria
+
+Aprender las formas compuestas como conectadas o no conectadas entraña algunos peligros tácticos elementales.
+
+[p41-2]
+
+[p41-3]
+
+En estos ejemplos, una forma blanca subyacente (las piedras marcadas) está bien conectada, a menos que Negro sea fuerte en las cercanías. Es de suponer que Blanco las hizo cuando eso era cierto, y que simplemente no comprobó que los acontecimientos posteriores no hubieran cambiado la posición táctica.
+
+De hecho, las jugadas Negro 1, una vez puestas en su sitio, cortan claramente a Blanco. Este tipo de error de Blanco es bastante común.
+
+## 3.5 Colección de referencia de formas compuestas
+
+### A: Dos saltos de uno
+
+[p42-1]
+
+*Esta es la forma más común para salir corriendo hacia el centro. La formación tiene profundidades ocultas.*
+
+En esta forma hay que considerar un buen número de tácticas de corte. Por lo general, Blanco solo puede esperar tener éxito con alguna de ellas si cuenta con el apoyo de otras piedras en esta zona.
+
+[p42-2]
+
+Negro puede responder a la jugada de cuña Blanco 1 con 2 y 4, por el lado que Negro elija. Normalmente una de las maneras de jugar 2 le va bien a Negro. Por tanto, Blanco tiene que examinar los dos combates de corte cruzado que inicia una jugada en 5.
+
+[p42-3]
+
+Negro tiene además la opción de sacrificar la piedra marcada y continuar con A, o con B para hacer una red y un estrujamiento.
+
+Si añadimos piedras para Blanco, se amplía la gama de posibles tácticas de fuerza.
+
+[p42-4]
+
+Con esta piedra marcada adicional, Blanco podrá cortar en algún sitio con más apoyo.
+
+[p42-5]
+
+La doble cuña 1 y 3 puede ser severa, siempre que cortar a Negro valga la pena a cambio de un *ponnuki*. En este caso, gracias a sus dos piedras marcadas, Blanco puede tener prevista una respuesta a Negro 4 (si Negro juega por el otro lado con C, Blanco D es un corte espectacular).
+
+### B: El gran giro
+
+[p43-1]
+
+*La otra manera de combinar dos saltos de uno. Se ve muy a menudo con una piedra blanca en la cuarta esquina del cuadrado.*
+
+[p43-2]
+
+El defecto evidente de esta forma es la jugada de doble peep Blanco 1.
+
+[p43-3]
+
+Cuando esta posición se da en el lado del tablero, Negro dispone del recurso táctico en 6. A Blanco puede entonces resultarle imposible sacar provecho del corte en 5.
+
+[p43-4]
+
+Si Blanco sale hacia el centro con 7 y 9, Negro puede conectar por debajo con 12. Normalmente este combate le irá bien a Negro.
+
+[p43-5]
+
+La resistencia frontal con Blanco 7 en este diagrama es un simple fracaso.
+
+[p43-6]
+
+El giro en sí, como Negro 1 en este diagrama, es una forma básica que se aprende pronto en la carrera de cualquier jugador de go. Puede suponer un gran cambio tanto en términos de territorio como en el equilibrio de la influencia.
+
+### C: La protección con jugada diagonal contra la cuña
+
+[p44-1]
+
+*Añadir una jugada diagonal normalmente cubre la debilidad ante la cuña del salto de uno, y además permite un cambio de dirección. Pero esta forma no siempre es buena.*
+
+[p44-2]
+
+Este es el esquema fundamental que hay detrás de añadir una jugada diagonal a un salto de uno. Después de 4, Negro sigue conectado.
+
+[p44-3]
+
+Sin embargo, en este caso Negro 1 es inferior a Negro en A (vea la forma J). Blanco puede jugar en 2, en el punto clave *angular*. Después es buena Blanco en A, o un peep un punto a la izquierda.
+
+### D: Añadir la cobertura con salto de caballo
+
+[p44-4]
+
+*Esta no es una forma que se recomiende en general; pero tiene un uso especial como alternativa al gran giro (B).*
+
+[p44-5]
+
+He aquí un detalle útil sobre el combate en el centro.
+
+[p44-6]
+
+Blanco puede hacer un peep y luego cortar a Negro. Sin embargo, el salto de caballo de Negro tiene la ventaja de que Negro 4 está conectada con la piedra que tiene al lado, la cual está por tanto mejor colocada donde está que en A. Después de Negro 6 es un combate duro, pero a Negro le va bien. Blanco no puede esperar atravesar de inmediato en A y cortar.
+
+### E: La extensión ligera en salto de caballo
+
+[p45-1]
+
+*Esta forma se corta fácilmente. Que sea un éxito o no dependerá de haber previsto que eso ocurra.*
+
+[p45-2]
+
+Para Negro suele ser desastroso que le corten como en este diagrama. Blanco 2 sigue el proverbio de la sección 7.5, golpear la cintura del salto de caballo.
+
+[p45-3]
+
+Negro puede reforzarse, pero el intercambio de 1 por 2 es aquí una pérdida (vea la sección 5.4). Compare con la forma I.
+
+### F: Dos jugadas diagonales para salir corriendo
+
+[p45-4]
+
+*Esta es una jugada conservadora para correr por el centro.*
+
+[p45-5]
+
+Blanco 1 sale hacia el centro. Negro se ha desarrollado por ambos lados, pero Blanco podrá jugar a continuación en A o en B.
+
+[p45-6]
+
+Esta formación de *tres cuervos* en la esquina tiene un punto débil en el punto 3-3. Después de Negro 2, Blanco A es una gran jugada de final de partida en *sente*; a Negro le cuesta resistirse. Este es un ejemplo de una esquina grande que quizá sea un poco demasiado grande para estar tranquilo.
+
+### G: El bulto
+
+[p46-1]
+
+*Esta forma es potente en una dirección, pero tiene una debilidad evidente en la otra, en el punto que completa el ojo en potencia. Su orientación respecto al borde puede importar. También se la llama «la cara del gato».*
+
+Esta forma es el 75% de un *ponnuki*, pero eso no implica que deba convertirse en uno.
+
+[p46-2]
+
+Aquí Blanco 1 es buena, aunque Negro pueda entonces hacer un peep en A.
+
+[p46-3]
+
+Blanco 1 y 3 hacen una forma resistente para disputar el *ko* con 5.
+
+[p46-4]
+
+Esta conexión colgante Blanco 1 es una forma excelente como preludio de una batalla de empujones en el centro.
+
+[p46-5]
+
+Blanco 5 crea la forma de bulto. Blanco responderá a Negro 6 en A o en B, evitando Blanco C y un triángulo vacío.
+
+[p46-6]
+
+Aquí Negro 5 es potente, pues impide que Blanco forme un bulto (de una partida Sakata-Takemiya).
+
+### H: La forma máxima
+
+[p47-1]
+
+*Esta es una forma delgada pero eficiente que puede usarse para un ataque máximo basado en el contacto en diagonal.*
+
+[p47-2]
+
+Negro ataca a Blanco, aprovechando la piedra de pinza del lado izquierdo.
+
+[p47-3]
+
+El refuerzo en 5 del diagrama anterior impide el corte Blanco 1 que aquí se muestra.
+
+Nota bene: «máximo» quiere decir lo mejor para tomar territorio mientras se ataca, no para matar.
+
+### I: Conexión diagonal para el salto de caballo en fuga
+
+[p47-4]
+
+*Esta forma se usa a menudo en los combates en fuga, como versión corregida de la forma E.*
+
+[p47-5]
+
+Este diagrama muestra que el corte está defendido por una escalera. La jugada diagonal es aquí ventajosa, en comparación con la forma E.
+
+[p47-6]
+
+Negro juega 1 para preparar una escalera que cubra el corte mostrado en el diagrama anterior. Esta forma funciona bien en un contexto así, siempre que Negro pueda atacar en el lado izquierdo. Es mejor que la secuencia Negro A, Blanco B, Negro C, Blanco D para cubrir el corte, que se mencionó al hablar de la forma E.
+
+### J: El gran bulto
+
+[p48-1]
+
+*De los esquemas formados por dos saltos de caballo, este es el único que es una buena forma versátil.*
+
+[p48-2]
+
+La manera correcta de conectar por debajo aquí. Blanco 2 puede amenazar con la secuencia de Blanco A a Negro E, pero Negro 3 (que acabamos de ver en I) es buena. Compare con C.
+
+[p48-3]
+
+Una buena manera de tomar territorio mientras se ataca. Negro puede sacrificar una piedra con B y luego D después de Blanco A.
+
+### K: La cara del perro
+
+[p48-4]
+
+*Conocida también como la botella de* sake, *vista boca abajo. Está bien conectada, pero es peor que el gran giro en cuanto a forma de ojos. (Por cierto, la progresión de las caras es gato, perro, caballo, monstruo del lago Ness...)*
+
+[p48-5]
+
+Cuando la piedra marcada de Blanco le pone el sombrero a Negro, la combinación del peep en 1 y la jugada de contacto en 3 es una buena manera de luchar. Hay más material de este tipo en la sección 9.2.
+
+[p48-6]
+
+¿Cómo jugar cuando a Negro no le han puesto el sombrero? Una interesante cuestión de forma. Después de 1, jugar 3 como la cara del perro resultará buena forma si Negro juega 5 en la tercera línea.
+
+[p48-7]
+
+Saltar hacia fuera resultará buena forma si Negro 5 está en la quinta línea. Sin embargo, por lo general Negro debería omitir el peep y saltar hacia fuera primero.
+
+### L: La extraña diagonal
+
+[p49-1]
+
+*Una forma para fines especiales. Tiende a ceder algo en cuanto a puntos clave, así que requiere una justificación local.*
+
+[p49-2]
+
+La razón del nombre se muestra en este diagrama. Después de Blanco 2, ninguno de A, B o C es una forma perfecta para Negro.
+
+[p49-3]
+
+Un ejemplo muy común. Negro sale al centro con 3, la forma de *punta de flecha*. Si Blanco 2 está en A, Negro B es buena.
+
+### M: Atacar con el salto de caballo
+
+[p49-4]
+
+*Este es el esquema de ataque clásico, en los casos en que el rival no tiene tiempo de cortar atravesando.*
+
+De hecho, hay dos maneras de apoyarse en el rival en un ataque así.
+
+[p49-5]
+
+Negro construye un marco hacia la derecha mediante presión directa.
+
+[p49-6]
+
+Puede parecer que Negro retrocede, pero en realidad está atacando al mantenerse por delante de Blanco (cf. sección 4.9).
+
+Los ataques rápidos como estos dejan naturalmente algunas debilidades a Negro.
+
+### N: La V voladora
+
+[p50-1]
+
+*Normalmente es solo una forma territorial de la familia del bulto, pero tiene fama de atacante gracias a las enseñanzas de Bruce Wilcox.*
+
+[p50-2]
+
+Aquí 1, y no A, es la forma correcta: completa el territorio y estabiliza un grupo.
+
+[p50-3]
+
+El comienzo de la V voladora, que más adelante puede extenderse por ambos lados como en el esquema M.
+
+### O: La forma anónima
+
+[p50-4]
+
+*Esta completa la lista; no se ve mucho en los combates.*
+
+[p50-5]
+
+Esta es una jugada en un punto clave, el foco de dos marcos.
+
+[p50-6]
+
+Un desarrollo habitual en el lado durante un combate en fuga. La siguiente jugada de Blanco por esta zona sería en A, antes que cualquier otra cosa. Esta forma se puede cortar con Negro B. Pero normalmente a Blanco le basta con replegarse en C como respuesta.

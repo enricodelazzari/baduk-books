@@ -1,0 +1,149 @@
+# Capítulo doce: En inferioridad numérica
+
+## 12.1 Riesgos calculados
+
+Hay varias buenas razones por las que uno puede querer dejar una situación tal como está en el tablero y jugar en otra parte. En el terreno de la táctica, puede interesar no responder a una amenaza de *ko* o a un rompeescaleras. Es decir, se espera obtener una ventaja mayor jugando en otro sitio. También puede haber buenas razones estratégicas. En las estrategias de apertura de hace siglos se ve a ambos jugadores haciendo caso omiso de las jugadas del otro. De hecho, el enorme desarrollo de la teoría de las aperturas de esquina probablemente ha perjudicado al juego de los aficionados, en concreto porque estos se resisten a pasar por alto las jugadas del otro. Esto puede desembocar en el defecto de *seguir al rival por el tablero*.
+
+Como es natural, es mucho más fácil emplear la estrategia de dejar situaciones sin terminar si se pueden calcular de antemano los riesgos que ello implica.
+
+[p169-1]
+
+Cuando Negro hace caso omiso de Blanco 1, Blanco normalmente juega a continuación en 3.
+
+[p169-2]
+
+Entonces Negro puede escabullirse de la esquina en 4, para establecer un grupo en el lado con 6. La piedra negra de la esquina todavía puede ser útil. Blanco tiene otra opción de ataque, que es jugar 3 en A. Sin embargo, Negro en B es una respuesta normal (compárese con la sección 3.5L) y Negro sobrevivirá, a menos que Blanco sea muy fuerte localmente.
+
+## 12.2 Hacer caso omiso de una pinza a un punto
+
+Los ejemplos de esta sección tienen un tema común: las consecuencias de hacer caso omiso de una pinza a un punto.
+
+[p170-1]
+
+Blanco puede vivir metiendo una cuña en 2. Jugar en 8 es lo correcto; hacerlo en A también permite vivir, pero después de Negro B el punto de corte en C pierde importancia.
+
+[p170-2]
+
+Blanco 4 amenaza tanto A como B.
+
+[p170-3]
+
+Blanco no debería pasar por alto la pinza alta.
+
+[p170-4]
+
+Negro queda muy grueso. Un intercambio de este tipo al principio de la partida hará que a Blanco le resulte duro combatir.
+
+En el caso de una aproximación alta, es la pinza baja la que más exige una respuesta.
+
+[p170-5]
+
+A Negro le va bien con 1, ya que Blanco no puede impedir la conexión. Blanco juega el punto del bulto, 2, y luego espera el momento de jugar en A.
+
+[p170-6]
+
+Otra manera de jugar para Negro, que deja las piedras blancas bastante pesadas.
+
+[p171-1]
+
+Cuando la piedra de pinza está en la cuarta línea, Blanco puede hacer caso omiso de una jugada más y luego buscar la vida en la esquina con 4 y 6. Este es un ejemplo de *sabaki* (Capítulo 15).
+
+[p171-2]
+
+Aquí Negro 1 es una mala idea. La captura en *ponnuki* de Blanco con 6 hace una forma resistente.
+
+La pinza a un punto tras jugar en el punto 4-4 es frecuente en el go profesional moderno.
+
+[p171-3]
+
+La continuación habitual se basa en la sección 5.3.
+
+[p171-4]
+
+La invasión en 3-3 es otra manera sencilla de responder a Negro 1. Negro queda grueso, pero en *gote*; Negro 9 también podría jugarse en 10.
+
+[p171-5]
+
+Cuando Blanco ha jugado el deslizamiento hacia la esquina y luego ha hecho caso omiso de la pinza, la extraña diagonal 2 es la manera de hacer forma después de Negro 1.
+
+[p171-6]
+
+Estas dos variaciones son razonables para Blanco, en la posición local. Negro 7 en 8 sería pasiva, y Blanco haría buena forma fácilmente usando la amenaza de A.
+
+## 12.3 Alrededor de los cierres de esquina
+
+Es inevitable notar cierta desventaja local al jugar cerca de un cierre de esquina bien fortificado. Estos ejemplos tratan de cómo construir una forma viable.
+
+[p172-1]
+
+La jugada de contacto Blanco 2 es un buen recurso defensivo.
+
+[p172-2]
+
+Negro 3 en este diagrama es un poco pasiva. Blanco 6 y 8 son ligeras.
+
+[p172-3]
+
+Si Negro juega 3 como *hane* por encima, Blanco puede recurrir a un *ko*.
+
+[p172-4]
+
+Otra respuesta pasiva de Negro. Blanco salta hacia fuera, apuntando a A y a B.
+
+[p172-5]
+
+Cuando Negro responde aquí en 5, Blanco 6 es buena. Negro 7 y Blanco 8 en este diagrama son naturales; Blanco conserva cierta esperanza de jugar más adelante en A. Blanco se alegra de poder saltar por delante hacia el centro.
+
+[p172-6]
+
+Este corte inmediato de Negro es un gran fracaso.
+
+[p173-1]
+
+Este diagrama y los siguientes examinan aproximaciones directas, de frente, a otros cierres de esquina. En este caso Blanco 3 es un punto vital para hacer forma (hacia fuera, compárese con la sección 10.3; Blanco también puede jugar en A para vivir en la esquina, según la posición global).
+
+[p173-2]
+
+Blanco puede quedar satisfecho con la buena forma construida en este diagrama.
+
+[p173-3]
+
+Con el cierre de esquina con salto de dos, Blanco puede actuar de inmediato con 3 y 5.
+
+[p173-4]
+
+Blanco vivirá, aunque Negro queda grueso.
+
+[p173-5]
+
+En el caso del cierre de esquina con salto de uno, Blanco 1 no es una buena idea. Blanco 3 en el punto 3-3 parece interesante, pero Blanco no debe esperar un buen resultado.
+
+[p173-6]
+
+Negro puede asegurar la esquina y tomar *sente* para ocuparse del lado izquierdo. En comparación con la variación del cierre con salto de dos que acabamos de dar, a Blanco le ha ido mal. En cualquier caso, al planear una defensa Blanco debe tener muy presentes los puntos clave de cada cierre de esquina concreto.
+
+## 12.4 Dos jugadas contra el punto estrella
+
+Las razones normales de que aparezcan estas formas serían amenazas de *ko* o rompeescaleras pasados por alto.
+
+[p174-1]
+
+[p174-2]
+
+Después de 1 y 3, Negro puede hacer forma jugando en 4 para conservar la simetría. Entonces Blanco simplemente conecta con 5. La cuestión es que ninguno de los dos *atari*, en A o en B, es muy bueno. Negro lo aprovecha deslizándose hacia fuera hasta 6.
+
+[p174-3]
+
+Si Blanco sí hace *atari*, podemos esperar un resultado como el de este diagrama. Blanco no ha sacado el máximo partido de esta posición.
+
+[p174-4]
+
+Si Negro hubiera bajado, Blanco se habría desarrollado de manera parecida, pero con mucha más influencia.
+
+[p174-5]
+
+Eso significa también que aquí Blanco 3 es discutible.
+
+[p174-6]
+
+Negro puede responder con 4. Blanco A, Negro B nos devuelve a una variación anterior. Pero Blanco B, Negro A es un combate duro, y lo que Blanco quiere es una ventaja clara.

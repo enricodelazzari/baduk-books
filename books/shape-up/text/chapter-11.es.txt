@@ -1,0 +1,223 @@
+# Capítulo once: Apreturas
+
+## 11.1 Extensión de dos: la colocación
+
+[p160-1]
+
+Este capítulo presenta la otra cara de la historia de la extensión de dos. Cuando está apretada entre dos piedras blancas, como muestra este diagrama, se la puede atacar de muchas maneras.
+
+[p160-2]
+
+La colocación en 1 o en A es toda una revelación cuando se descubre por primera vez.
+
+[p160-3]
+
+Si a continuación Negro bloquea en 2, Blanco debe jugar 3 en este diagrama;
+
+[p160-4]
+
+la otra opción es criticable.
+
+[p161-1]
+
+Negro no puede aspirar a resistir como en este diagrama.
+
+[p161-2]
+
+¿Y de esta manera?
+
+[p161-3]
+
+Negro hace mejor forma eligiendo este 4. Blanco simplemente debe jugar 5, y no A.
+
+[p161-4]
+
+Esta manera de jugar 3 es un poco vulgar; el intercambio de 3 por 4 beneficia a Negro.
+
+[p161-5]
+
+También cabe que Negro resista, lo que lleva a una posición salvaje, en la que ambos tienen mala forma.
+
+[p161-6]
+
+Si Negro juega 2, Blanco 3 es inevitable.
+
+[p161-7]
+
+Blanco puede conectar hacia fuera por cualquiera de los dos lados, pero queda delgado.
+
+[p161-8]
+
+Negro bloquea con la intención de sacrificar si hace falta.
+
+[p161-9]
+
+Aquí Blanco 5 es razonable.
+
+[p161-10]
+
+Pero cortar en 9 no hace más que ayudar a Negro a hacer buena forma hasta 14. Blanco debería atacar a una escala mayor que esta.
+
+## 11.2 Extensión de dos: ataque de sombrero
+
+[p162-1]
+
+El ataque con la jugada de sombrero Blanco 1 es flexible, y normalmente más equilibrado que la colocación. Negro puede salir con A o B, o intentar construir forma en el borde con una de las jugadas de contacto C.
+
+[p162-2]
+
+Negro salta hacia fuera con 2. Es un planteamiento de sentido común: evitar quedar encerrado.
+
+[p162-3]
+
+Ahora Blanco dispone de una táctica de colocación mejorada en 5 si Negro conecta sólidamente en respuesta al peep en 3.
+
+[p162-4]
+
+El grupo negro ha perdido su base, y se requiere cuidado. Blanco 7 es fuerte si Negro juega 6, así que Negro puede jugar en 7.
+
+[p162-5]
+
+El ataque de sombrero triunfa o fracasa según la respuesta de Blanco cuando Negro se mete por aquí con 2 (compárese con la sección 4.9). La colocación en 3 es excelente.
+
+[p162-6]
+
+En la continuación hasta 13, Blanco construye fuerza central, mientras que Negro sigue teniendo solo un ojo.
+
+Además de la opción de sacrificio que acabamos de ver, Blanco puede atacar la base de Negro.
+
+[p163-1]
+
+La piedra marcada de Negro acaba formando una diagonal comprometida (compárese con la sección 4.9).
+
+[p163-2]
+
+Esto es posible para Negro (Blanco A, Negro B), pero Negro tiene una mala forma de ojo porque la piedra de sombrero está bien situada respecto a la piedra marcada.
+
+[p163-3]
+
+En la práctica, Negro jugará a menudo una de las jugadas de contacto para estabilizarse deprisa.
+
+[p163-4]
+
+En este diagrama Blanco saca algo de ganancia, pero Negro sale con buena forma para huir.
+
+[p163-5]
+
+Las variaciones por el otro lado son parecidas, pero hay una diferencia importante.
+
+[p163-6]
+
+Es menos probable que Blanco siga este diagrama, porque la piedra blanca de sombrero, marcada, acaba demasiado cerca de la fuerza de Negro. Como Negro 10 es buena forma y perjudica a la piedra blanca marcada, Negro debe jugar en contacto de esta manera; y aquí Blanco 3 no es lo mejor.
+
+[p164-1]
+
+En esta partida Blanco ha hecho caso omiso de la jugada de sombrero (la piedra negra marcada) y ha empezado un combate a la izquierda, en el que Negro perdió algunas piedras pero ganó influencia. Cuando Negro jugó 1 para apretar a Blanco, habría estado bien limitarse a defender aquí con 2 y 4.
+
+[p164-2]
+
+Aquí Blanco 2, tomada de la partida, dio pie al ataque de colocación 3. Blanco sobrestimó las posibilidades de hacer ojos en el borde, y las jugadas de ataque sin contemplaciones de Negro consiguieron matar este grupo.
+
+## 11.3 Otras maneras de atacar
+
+[p164-3]
+
+Las jugadas blancas en A, B, C o D pueden ser útiles en otros contextos.
+
+[p164-4]
+
+Aquí Blanco 1 atiende más a la ganancia territorial que al equilibrio de fuerzas.
+
+[p165-1]
+
+El salto de caballo (opción B) sería lo indicado si Blanco desea construir territorio o un marco. Blanco C es parecida en cuanto a la dirección, pero es una jugada de contacto, y por eso probablemente se emplea más como jugada defensiva. Blanco D da preferencia al centro.
+
+[p165-2]
+
+Tanto Negro 2, para saltar hacia fuera, como Blanco 3, para explorar los defectos de la forma negra, son naturales. Blanco no debe esperar demasiado del doble peep en 5.
+
+[p165-3]
+
+Al proseguir el ataque blanco, el intento inmediato de cortar a Negro le sale mal a Blanco, por falta de libertades: después de Negro 12, Blanco perderá algunas piedras.
+
+[p165-4]
+
+Blanco 7 seguida de 9 es una manera más razonable de sostener un ataque provechoso.
+
+Negro puede jugar en contacto para defenderse.
+
+[p165-5]
+
+Negro 2 y 4 son buena forma (sección 14.5), pero Blanco ha conseguido desarrollarse hacia la izquierda.
+
+[p165-6]
+
+Aquí Blanco puede darse por satisfecho con la ganancia obtenida, puesto que Negro 10 es mala forma.
+
+[p166-1]
+
+En esta secuencia de una partida, Blanco debería haber respondido a la extensión 1, que se había quedado una línea corta, extendiéndose en 2. Blanco 2, tal como se muestra, hace territorio, protege la forma de Blanco y prepara una posterior invasión de la parte superior izquierda.
+
+[p166-2]
+
+Tal como fueron las cosas, Blanco usó una jugada para reforzarse en el lado izquierdo, y Negro jugó 3. Esta debería haber sido en 4, a lo que Blanco no tiene ninguna buena respuesta. Blanco 4 es la forma correcta para defender, pero el intercambio fue una ganancia para Negro.
+
+[p166-3]
+
+Más adelante en la partida Blanco invadió en 1. Teniendo en cuenta las piedras de Blanco a izquierda y derecha, Negro 2 (en lugar de A) fue una buena jugada. La razón puede verse después de Blanco 3 y 5. Negro prefiere estar una línea más adentro hacia el centro, ya que la base del grupo negro en el borde es incierta. Las jugadas 2 y 5 conducen al concepto de *haengma* del Capítulo 14. (Shaw-Matthews, British Championship Challenger's League 1997.)
+
+## 11.4 Otro grupo apretado
+
+[p167-1]
+
+Los principios del ataque y la defensa son los mismos en otros ejemplos de grupos en el lado sometidos a apreturas, aunque, como es natural, los detalles varían. Aquí Blanco se mete en problemas con 3 y 5.
+
+[p167-2]
+
+Hay una colocación demoledora en 5, preparada aquí con 1 y 3. Blanco no debería entrar en ese juego, sino jugar 2 directamente en A.
+
+Blanco podría salir primero con el salto de caballo.
+
+[p167-3]
+
+A Blanco le va bien si Negro muerde el anzuelo.
+
+[p167-4]
+
+Negro debe jugar los peeps 2 y 4, y atacar.
+
+[p167-5]
+
+Por tanto, lo mejor para Blanco es jugar aquí 1 antes de extenderse; las variaciones vistas más arriba revelan que este es un punto clave. El sombrero en 4 se responde correctamente con 5, como en la sección 11.2.
+
+[p167-6]
+
+Plantear un *ko* es una manera más ligera de ocuparse del marco de Negro; Blanco 3 es de nuevo el punto vital, que amenaza 4.
+
+## 11.5 Chinerías
+
+Sacar partido de un grupo apretado es la esencia de la apertura china.
+
+[p168-1]
+
+Blanco intenta estabilizarse aquí, pero a continuación Negro en A o B pone a Blanco en una situación incómoda.
+
+[p168-2]
+
+Blanco sale con un sacrificio.
+
+[p168-3]
+
+Cuando Negro salta hacia arriba, a Blanco 2 se puede responder con Negro 3.
+
+[p168-4]
+
+El plan de Negro. Blanco ha quedado confinado y tiene que preocuparse por la forma de ojo.
+
+[p168-5]
+
+Por eso es natural que Blanco haga caso omiso del peep, al menos por un momento.
+
+[p168-6]
+
+Elegir este 1 es otra manera interesante de responder cuando Negro empuja hacia abajo. Ha aparecido en el juego profesional. El insólito corte en 3 funciona bien aquí. Al retar a Negro a un *ko* en el borde, Blanco ha evitado el juego pasivo.

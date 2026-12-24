@@ -1,0 +1,169 @@
+# Capítulo ocho: Los misterios del contacto-extensión
+
+## 8.1 Los puntos de corte comunes
+
+[p114-1]
+
+Negro juega este esquema de contacto-extensión para hacerse sólido y cruzar la línea de ganancia. Pero en realidad deja varios puntos de corte (A para Blanco, D después de Blanco B, Negro C, y E para Negro).
+
+[p114-2]
+
+Jugadas trampa (el punto de corte de Blanco importa mucho). Un combate de *ko*, y Negro tiene una amenaza en A.
+
+[p114-3]
+
+Después de Negro 14, Blanco está aquí en apuros.
+
+[p115-1]
+
+Empujar sin más, avanzando en paralelo, suele ser malo para Negro (a menos que Blanco sufra la mala forma propia del *hane* por una piedra negra en un punto «x»).
+
+[p115-2]
+
+La jugada diagonal 1, más sutil y normalmente mejor, amenaza aquí con cortar en 3.
+
+[p115-3]
+
+Un truco táctico para Blanco en esta forma.
+
+[p115-4]
+
+Cuando Blanco tiene la extensión con la piedra marcada ya colocada, ante el corte en 1 Blanco debe jugar 2 en lugar de 3, para no quedar sobreconcentrado y para dar mala forma a Negro. Blanco tiene ahora jugadas forzantes en A o B.
+
+[p115-5]
+
+Si Blanco empuja hacia arriba, al centro, Negro debe jugar 2 por una cuestión de orgullo. Ahora Blanco corta con 3, y Negro defiende en buena forma con 4. Blanco 9 es una idea posible, que apunta a A y a B.
+
+[p115-6]
+
+Blanco 5 prepara una táctica de cerrojo de ko (sección 5.6), pero Negro la evita. Ahora Negro debe atacar con fuerza en el lado superior, ya que Blanco ha hecho una forma magnífica a la izquierda.
+
+## 8.2 La doble aproximación
+
+[p116-1]
+
+Negro 2 en respuesta a la segunda aproximación de Blanco en 1 es una apertura venerable. Negro 6 es bastante segura, ya que Blanco 1 está en la tercera línea.
+
+[p116-2]
+
+En la mayoría de los casos, esta secuencia de corte es una pérdida para Blanco.
+
+[p116-3]
+
+La secuencia estándar, con varias jugadas que fácilmente se podrían pasar por alto; por ejemplo, Negro 10 en respuesta a Negro 9 evita un posible corte.
+
+*Nota de esta edición: en el diagrama, 9 la juega Blanco.*
+
+[p116-4]
+
+El sentido de 16 es que impide este ataque con abrazadera.
+
+[p116-5]
+
+Blanco no debería hacer *atari* (piedra marcada), o la abrazadera fracasa: Negro 4 impide Blanco A.
+
+[p116-6]
+
+Negro puede jugar en su lugar 1 para cubrir el punto débil de la esquina. Blanco en 2, por tanto, permite a Negro tomar *sente*. Quizá sea difícil calificar Blanco 2 de error, aisladamente del resto del tablero.
+
+## 8.3 El ataque con pinza alta
+
+[p117-1]
+
+Negro 1 es aquí una forma de ataque fundamental, cuando por alguna razón Blanco descuida extenderse a lo largo del lado superior. Blanco tiene que decidir qué es más importante, vivir en el lado o salir corriendo.
+
+[p117-2]
+
+Cualquiera de las respuestas de A a E puede ser adecuada en alguna ocasión.
+
+[p117-3]
+
+Lo más habitual es salir corriendo con 2 y 4 en este diagrama. Esto, sin embargo, requiere cierta explicación.
+
+[p117-4]
+
+La explicación está en el peep, jugado según la sección 7.7. El recurso de Blanco de 2 y 4, para tomar *sente*, es la razón por la que Blanco se resigna a hacer un triángulo vacío. He aquí otro caso en que se empuja dentro de un salto de caballo (sección 7.6). De hecho, Negro debería jugar 3 en 4, para resistir.
+
+[p117-5]
+
+La respuesta B implica que aquí Blanco tendrá que reaccionar pasivamente ante 5,
+
+[p117-6]
+
+ya que la misma idea acaba en mala forma con 10 y en un combate de *ko* desesperado.
+
+[p118-1]
+
+Entre las maneras de buscar la vida, Blanco C es fácil de entender. Blanco hace espacio para ojos, aunque le deja a Negro algunos puntos de corte.
+
+[p118-2]
+
+Otra opción es aquí el doble *hane* con 6, saliendo al centro.
+
+[p118-3]
+
+Blanco D pretende hacer un corte cruzado y después vivir en el borde.
+
+[p118-4]
+
+Como Negro 7 en A es un fracaso táctico, y 7 en B lleva a Negro a una forma pobre y bastante pesada después de Blanco A, esta es una táctica razonable; Negro 7 debe alargar con calma como se muestra, y dejarle las decisiones a Blanco.
+
+[p118-5]
+
+Deslizarse hasta E es quizá la manera más sencilla de jugar para Blanco.
+
+[p118-6]
+
+Cuenta de antemano con Negro 3 y 5, que cortan una piedra. Blanco ha cedido la influencia central a Negro, pero los puntos A y B son ahora recursos útiles para que Blanco ataque la forma de Negro. Esta última manera de jugar es la que más se acerca a la idea de riesgo calculado, que se presentará al comienzo del Capítulo 12. En cualquier caso, Blanco debería pensárselo dos veces antes de permitir que Negro ataque de este modo.
+
+## 8.4 La pinza alta como buena forma
+
+[p119-1]
+
+La pinza alta es versátil, y aparece en otras aperturas. Negro 2 permite aquí Negro 4 y 6, que la dejan perfectamente situada.
+
+[p119-2]
+
+Esta variante es fruto de investigaciones recientes; Negro continuará en A o en B.
+
+[p119-3]
+
+Cuando en cambio Blanco 7 invade la esquina, después de Negro 10 la pinza está en un punto de «centro de tres piedras» (sección 4.6),
+
+[p119-4]
+
+como revela este diagrama.
+
+## 8.5 El ataque con pinza baja
+
+[p119-5]
+
+Negro también podría jugar 1 en la tercera línea, quizá cuando sea algo más fuerte localmente.
+
+[p119-6]
+
+La manera estándar. Negro podría ahora hacer un peep en A o en B, pero parece necesitar con bastante urgencia una jugada en C.
+
+[p120-1]
+
+Blanco no debería caer en la trampa de jugar 2 de esta manera. La cuña de Negro en 3 es aquí fuerte.
+
+[p120-2]
+
+Blanco 4 jugada de esta manera significa que Negro corta en A o en B.
+
+[p120-3]
+
+Por tanto, Blanco 4 debe estar en el otro lado, lo que lleva a complicaciones. Después de 15, Negro tiene una escalera (A) o una red y un estrujamiento (B).
+
+[p120-4]
+
+En esta otra variante, Blanco no puede salir de manera razonable.
+
+[p120-5]
+
+No funciona: Blanco simplemente está creando cada vez más influencia para Negro.
+
+La pinza baja es más severa con Blanco, pero es peor forma y potencialmente una jugada excesiva, ya que la piedra de pinza puede sufrir un contraataque.
+
+Por tanto, estas variantes tácticas son posiblemente engañosas. En el juego profesional se puede emplear cualquiera de las dos pinzas, según las exigencias de la posición en el conjunto del tablero.

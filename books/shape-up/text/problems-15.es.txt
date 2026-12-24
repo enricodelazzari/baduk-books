@@ -1,0 +1,183 @@
+# Serie de problemas 3: Problemas de forma avanzados
+
+## Problema 1
+
+[p205-1]
+
+Juega Negro.
+
+[right]
+
+[p206-1]
+
+[p206-2]
+
+El golpe de hombro Negro 1 estabiliza primero la forma en el lado superior. Los dos diagramas muestran a Negro en posición de bloquear el lado derecho.
+
+## Problema 2
+
+[p205-2]
+
+Juega Negro.
+
+[right]
+
+[p206-3]
+
+La simple extensión es una buena jugada. Después de ella, Negro puede atacar en el lado derecho.
+
+[wrong]
+
+[p206-4]
+
+Aquí Negro 1 es pesada, y además sigue dejando pendiente el corte en A.
+
+## Problema 3
+
+[p205-3]
+
+Juega Negro.
+
+[right]
+
+[p206-5]
+
+En este caso Negro debe jugar de forma compacta, en el punto del bulto. Después de 5, Blanco no puede conservar la esquina y a la vez defender el lado.
+
+[wrong]
+
+[p206-6]
+
+Jugar en la esquina es flojo; Negro necesita también 3.
+
+## Problema 4
+
+[p205-4]
+
+Juega Negro.
+
+[right]
+
+[p206-7]
+
+[p206-8]
+
+Este es un ejemplo de forma débil de Blanco. Negro hace un corte cruzado con 1 y 3, y consigue irrumpir.
+
+## Problema 5
+
+[p207-1]
+
+Juega Negro.
+
+[right]
+
+[p208-1]
+
+El salto al centro de tres piedras es correcto, y lleva a un *ko*. Negro 11 es una amenaza local.
+
+[wrong]
+
+[p208-2]
+
+Negro juega haciendo mala forma y se mete en problemas.
+
+## Problema 6
+
+[p207-2]
+
+Juega Negro.
+
+[right]
+
+[p208-3]
+
+[p208-4]
+
+Negro debe cortar en 1, ampliando el campo de acción. En cualquiera de las dos variaciones, Negro 5 pasa a ser una buena jugada. Negro 1 funciona como un sondeo útil.
+
+## Problema 7
+
+[p207-3]
+
+Juega Negro.
+
+[right]
+
+[p208-5]
+
+[p208-6]
+
+La abrazadera Negro 1 hace buena forma. Los intentos posteriores de Blanco de cortar a Negro son infructuosos: en ambos casos, hasta Negro 9, Blanco no llega a ninguna parte.
+
+## Problema 8
+
+[p207-4]
+
+Juega Negro.
+
+[right]
+
+[p208-7]
+
+[p208-8]
+
+El salto de dos en 1 es bueno en este caso. Los diagramas muestran dos maneras de contener los ataques de Blanco.
+
+## Problema 9
+
+[p209-1]
+
+Juega Negro.
+
+[right]
+
+[p210-1]
+
+[p210-2]
+
+El salto diagonal 1 prepara un *miai* en A y en el 3 del primer diagrama.
+
+## Problema 10
+
+[p209-2]
+
+Juega Negro.
+
+[right]
+
+[p210-3]
+
+[p210-4]
+
+El salto de caballo 1 prepara un *miai* en los lados izquierdo y superior.
+
+## Problema 11
+
+[p209-3]
+
+Juega Negro.
+
+[right]
+
+[p210-5]
+
+Negro debe hacer la sólida conexión escalonada 1. Entonces Negro puede cortar y combatir contra Blanco con buena forma.
+
+[p210-6]
+
+Blanco tiene esta manera alternativa de jugar. Los dos resultados son razonables; lo que Negro no debe permitirle a Blanco es la ocasión de cortar o de hacer jugadas forzantes.
+
+## Problema 12
+
+[p209-4]
+
+Juega Negro.
+
+[right]
+
+[p210-7]
+
+[p210-8]
+
+La jugada de contacto Negro 1 funciona bien para hacer *sabaki*. En estas dos variaciones Negro se hace fuerte.

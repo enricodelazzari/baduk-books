@@ -1,0 +1,175 @@
+# Capítulo catorce: Haengma
+
+Los dos últimos capítulos de este libro tienen algo en común. Ambos abordan temas más avanzados, de los que puede decirse que exigen pensar en términos de medio juego. Es decir, van más allá del círculo de ideas de la Introducción y de los primeros capítulos, hacia aspectos más profundos del combate. También tratan de maneras de jugar que pueden parecer peligrosas a quienes no las han estudiado.
+
+Este capítulo examina ejemplos de lo que los jugadores coreanos llaman *haengma* (literalmente, el caballo en movimiento), una especie de destilado de la sensación de movimiento sobre el tablero que acompaña al desarrollo de los grupos.
+
+## 14.1 Las formas siguientes
+
+Examinaremos las formas «siguientes» a las del Capítulo 3.
+
+[p184-1]
+
+De izquierda a derecha, son: el *gran salto de caballo*, el *salto diagonal* y el *salto de dos*. Estas formas son difíciles de manejar. Por lo general pueden cortarse, y de varias maneras. Sí tienen ventajas: se desarrollan deprisa (algo importante en un combate en fuga: saltar una línea más allá puede suponer una ganancia instantánea); mantienen la flexibilidad de la posición y son jugadas intrínsecamente ligeras; y ofrecen la ocasión de construir buena forma con una o dos jugadas más.
+
+## 14.2 El gran salto de caballo
+
+En este ejemplo puede verse un razonamiento típico sobre la forma.
+
+[p185-1]
+
+Esta secuencia hace una forma ligera para Blanco (el gran bulto, forma J de la sección 3.5). Blanco podrá tratar como ligera la piedra 1 si Negro intenta cortar aquí.
+
+[p185-2]
+
+¿Y si se salta directamente a 1, reservándose el peep en A (principio 123)? Al fin y al cabo, las jugadas forzantes generalmente pierden algo; y no se puede estar del todo seguro de que el rival vaya a responder como está previsto.
+
+[p185-3]
+
+Este diagrama y el siguiente son típicos de lo que hay que considerar. Aquí Negro corta, haciendo una forma fuerte para las piedras de la derecha. Blanco 7 tiene que ser una buena jugada para Blanco; si no lo es, el plan de Blanco es malo.
+
+[p185-4]
+
+Este diagrama es una tosca secuencia de corte para Negro, y normalmente el resultado de Blanco será satisfactorio.
+
+### El haengma como forma dinámica
+
+Las formas más sueltas pueden quedar fijadas de varias maneras. El éxito en el uso del *haengma* puede depender de que la mejor manera que tenga el rival de fijarlas sea también buena para uno, desde el punto de vista del combate en su conjunto.
+
+[p186-1]
+
+Aquí, en una partida profesional, la forma queda fijada de inmediato. Negro 2 está en un punto clave de la forma: una piedra blanca ahí también haría buena forma. Blanco 3 conecta con seguridad y ahora Blanco 1 está bien situada (Blanco desea avanzar hacia el grupo negro del lado inferior, y alejarse de la piedra marcada de la derecha para evitar un doble ataque). En este caso, a Blanco no le interesa tanto hacer saltos de uno hacia el centro.
+
+[p186-2]
+
+Aquí, en otra partida de primer nivel, Blanco combina ataque y defensa, tratando como ligeras las piedras marcadas. Blanco espera cubrir los puntos débiles «x» atacando al grupo negro.
+
+### El estilo de Go Seigen
+
+Estos ejemplos están tomados de las partidas de Go Seigen (n. 1915), el jugador chino Wu Qingyuan, que se nacionalizó en Japón, adonde se trasladó al comienzo de la adolescencia, y a quien se considera generalmente el jugador más destacado del siglo XX. Junto a sus numerosas innovaciones en la apertura, Go Seigen cultivó un estilo de medio juego ligero. El libre empleo del gran salto de caballo es típico de su brillantez.
+
+El jugador coreano Cho Hun-hyeon, discípulo de Segoe Kensaku como Go Seigen, es actualmente el máximo exponente del *haengma*.
+
+## 14.3 El salto diagonal
+
+[p187-1]
+
+El uso del salto diagonal plantea una duda táctica inmediata y natural: ¿qué pasa si el rival se mete por el medio?
+
+[p187-2]
+
+Aquí Blanco 3 supera la crisis; Negro no tiene ninguna continuación decisiva.
+
+[p187-3]
+
+Por ejemplo, una manera que tiene Negro de cortar lleva a la captura de la piedra inicial;
+
+[p187-4]
+
+y otra entrega la esquina.
+
+[p187-5]
+
+Este ejemplo muestra un uso clásico del salto diagonal (está tomado de las partidas del Meijin Shusai, el protagonista de la novela de Kawabata *El maestro de go*). Blanco ha jugado una vez en otra parte, lejos de esta posición. Negro ataca con la jugada de contacto en diagonal 1. Blanco 4 es una manera de manejar el grupo.
+
+[p187-6]
+
+Hasta 11, Blanco ha hecho una forma más o menos aceptable.
+
+[p188-1]
+
+[p188-2]
+
+Después Blanco corta a través de Negro (compárese con la sección 3.5H). Ambos bandos viven en el borde izquierdo. Con la jugada de sombrero 33 el combate vuelve al centro.
+
+[p188-3]
+
+Este ejemplo es de una partida más reciente (Cho Chikun-Yamabe). Esta vez la piedra de pinza está en la cuarta línea.
+
+[p188-4]
+
+Negro intenta destrozar la forma de Blanco. Sin embargo, el resultado hasta 16 es equilibrado; Blanco puede aspirar a cortar en A.
+
+He aquí dos variaciones para explicar estas maniobras.
+
+[p188-5]
+
+Blanco no quiere jugar la jugada de contacto 1. Después de que Negro responda en 2, habría pocas posibilidades de que Blanco usara la jugada en A para cortar a través de Negro. En la secuencia de la partida, Blanco todavía amenaza esto en 14; y por eso Negro, con 15, opta por hacer una forma sólida.
+
+[p188-6]
+
+Blanco rechaza la posibilidad de hacer la forma de mesa de este modo, y prefiere el triángulo vacío en A. Además de la razón que se acaba de explicar, Blanco quiere que el corte por fuera sea *atari*.
+
+## 14.4 El salto de dos
+
+El salto de dos puede cortarse de muchas maneras.
+
+[p189-1]
+
+Esto acaba siendo como un combate de corte cruzado.
+
+[p189-2]
+
+Blanco ocupa un punto de la *oreja* (otros están marcados con «x»); es un buen paso previo al corte (compárese con los diagramas finales de la sección 1.4).
+
+[p189-3]
+
+Esta es en general la manera que tiene Blanco de cortar con buena forma, tomando A o B a continuación.
+
+[p189-4]
+
+Con el orden equivocado, Negro puede quizá resistir en 2 (más tarde está la posibilidad de Negro C, Blanco D).
+
+[p189-5]
+
+Este uso del salto de dos puede parecer flojo. Sin embargo, mientras la secuencia Negro A, Blanco B, Negro C siga disponible en la esquina, no es muy peligroso para Negro.
+
+[p189-6]
+
+Esta continuación es buena forma para ambos. Ahora Blanco tiene que pensárselo bien antes de cortar a través del salto, fijándose en la piedra de pinza.
+
+[p190-1]
+
+Si Blanco quiere cortar de inmediato, 4 y 6 en este diagrama son correctas.
+
+[p190-2]
+
+Esta manera de jugar 6 perjudica a la piedra de pinza marcada.
+
+## 14.5 Los cuadriláteros como formas ideales
+
+[p190-3]
+
+[p190-4]
+
+Los movimientos más sueltos del *haengma* pueden usarse para construir formas muy buenas, incluso excelentes, si el rival no impide que lleguen a formarse. Este *trapecio* es una manera ideal de reforzar un salto o una extensión de dos.
+
+[p190-5]
+
+Una secuencia de apertura normal, tras la cual Blanco podrá bloquear el lado izquierdo, o atacar en el lado superior.
+
+[p190-6]
+
+Estos peeps de Negro supondrán una diferencia importante en el combate en fuga, al hacer forma para las piedras marcadas. Por eso Blanco debe resistir, jugando 2 en A.
+
+[p191-1]
+
+Esta jugada 1 apunta a la forma de trapecio en A; si Blanco B, Negro C.
+
+[p191-2]
+
+Blanco 1 está en el punto clave de esta forma, y ahora Negro puede tener dificultades con estas piedras.
+
+[p191-3]
+
+Blanco 1 convierte 2 y 3 en *miai* para formar un paralelogramo basado en las piedras marcadas, una manera generalmente eficiente de cubrir la debilidad en A.
+
+[p191-4]
+
+Este gran cuadrado ha aparecido en el juego profesional; es una forma ligera.
+
+[p191-5]
+
+[p191-6]
+
+Estos otros ejemplos son de formas robustas e influyentes que sí se dan de vez en cuando en partidas reales. Normalmente el rival intervendrá para impedir que se completen. La primera es una combinación de dos formas de «gran bulto» basadas en un gran salto de caballo inicial. Como comentario general sobre las formas fuertes: su eficiencia depende del estado del combate.

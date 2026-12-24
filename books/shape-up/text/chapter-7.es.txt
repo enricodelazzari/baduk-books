@@ -1,0 +1,251 @@
+# Capítulo siete: Ocho caras del corte
+
+## 7.1 De molinos de viento a tortitas
+
+[p103-1]
+
+[p103-2]
+
+Hay varios esquemas fundamentales en los combates de corte cruzado. El primero es aquí el simple alargamiento Negro 1. Como dice el proverbio, para Negro es mejor que cualquiera de las cuatro maneras de hacer *atari*: **¿Corte cruzado? ¡Alarga!**
+
+[p103-3]
+
+La cuestión es que Negro 1 en este diagrama sale mal, si Negro necesita también 3 y Blanco puede capturar en escalera.
+
+[p103-4]
+
+El *molino de viento*.
+
+[p104-1]
+
+Negro 2 es una jugada excesiva, a menos que Negro ya sea localmente fuerte. Negro 6 completa la forma de molino de viento, que da cuatro libertades a cada uno de los grupos en lucha.
+
+[p104-2]
+
+Blanco saca ventaja simplemente desarrollándose por cada lado. Negro 14 deja la esquina negra pequeña y vulnerable (Blanco en A es *ko*), y además Negro tiene que preocuparse por un grupo débil en el centro.
+
+[p104-3]
+
+Aquí Negro 2 es también normalmente una jugada excesiva.
+
+[p104-4]
+
+Sin embargo, con la piedra de pinza marcada ya colocada, Blanco 1 es discutible. El *ponnuki* más una piedra no es eficiente. Si Blanco jugara 5 en 6, y Negro jugara 6 en 5, el desarrollo en molino de viento se valoraría a favor de Negro (el grupo blanco de abajo tiene que esforzarse mucho para vivir, y el grupo negro del centro es relativamente fuerte).
+
+[p104-5]
+
+[p104-6]
+
+Esta forma en T (primer diagrama) y la forma asimétrica (segundo diagrama) también surgen en el combate cuerpo a cuerpo. Como es natural, Negro 3 crea una falta de libertades, para los dos bandos.
+
+[p105-1]
+
+Aquí Blanco 1 es claramente mejor que permitir que Negro juegue en 3. Y ahora, ¿debe Negro jugar A, B o C?
+
+[p105-2]
+
+La idea de Negro en A: sacrificar una piedra y atacar en el centro. Blanco 2 es mala cuando Blanco ya está vivo.
+
+[p105-3]
+
+El problema de la conexión colgante en B es que Negro quizá tenga que jugar también en A, de todos modos.
+
+[p105-4]
+
+Si Negro omite 3 en el diagrama anterior, Blanco 2 y 4 son potentes. (Vea la sección 9.1 para más sobre este esquema.)
+
+[p105-5]
+
+Por tanto, en algunos casos (aunque no en este en particular, donde Blanco ya es fuerte en el borde), la conexión sólida C puede ser lo mejor. Mantiene a Blanco débil por ambos lados, aunque en sí misma no sea buena forma.
+
+[p105-6]
+
+A este ejemplo extremo de falta de libertades lo llamamos una *tortita*. Los diagramas siguientes muestran algunos casos que llevan a ella. Como es natural, el combate puede volverse dificilísimo.
+
+[p106-1]
+
+[p106-2]
+
+Esto podría ocurrir en el ejemplo de la sección 5.6. Sin embargo, a Blanco le resulta fácil explotar la falta de libertades de Negro, así que Negro 1 es la manera equivocada de luchar.
+
+[p106-3]
+
+[p106-4]
+
+Un combate de este estilo puede estallar en varias aperturas distintas y llevar a continuaciones que acaban en algo parecido a una tortita. Para jugar el corte en 2, Negro necesita en realidad una piedra de apoyo como la que se muestra, o en uno de los puntos «x», y también una escalera favorable. Además, el plan de Blanco con 5 y 7, hasta 17 (y contando con A), tiene que fracasar. Si Negro tiene que jugar 8 en 9 para salir, nada bueno puede resultar de ello.
+
+[p106-5]
+
+[p106-6]
+
+Cuando Blanco juega 5 de esta manera, tiene la intención de forzar a Negro a una posición baja. La piedra negra marcada acaba en un buen punto después de 18; si en cambio hubiera estado en la cuarta línea, esta variante sería discutible para Negro. Este es un ejemplo de combate muy dependiente del contexto, en el que importan mucho una escalera que corre hacia el noreste y las piedras situadas al oeste.
+
+## 7.2 Cortes cruzados: excepciones
+
+[p107-1]
+
+[p107-2]
+
+El *atari* después de un corte cruzado es habitual cuando hay otras piedras cerca. Cuando adopta la forma de una secuencia «de acoso», una especie de escalera corta y rota, o de escalera floja, que consigue debilitar las otras piedras del rival, puede ser muy bueno. En este caso Negro 1 cae en una trampa: Blanco 2 es fuerte. Blanco puede poner bajo ataque las dos piedras negras marcadas.
+
+[p107-3]
+
+[p107-4]
+
+Jugada diagonal después del corte cruzado. Esta jugada de apertura de Negro, para fines especiales, se señaló en la sección 5.3. Blanco saca el máximo partido de la forma estirada de Negro.
+
+[p107-5]
+
+[p107-6]
+
+Salto de uno después del corte cruzado: un *tesuji* muy útil. La idea de Blanco es preparar un cerrojo de ko (sección 5.6). Negro 6 resiste, pero Blanco 5 acaba de todos modos en un buen punto (cf. sección 7.1).
+
+## 7.3 Jugar ligero para contrarrestar la influencia
+
+[p108-1]
+
+A menudo, el significado aparente del juego ligero es que uno deja puntos de corte. Blanco 6 es una idea adecuada para el go con hándicap alto. Conectar sólidamente sería pesado.
+
+[p108-2]
+
+Blanco entregará con gusto una piedra a cambio de buena forma.
+
+[p108-3]
+
+Si Negro se limita a defender territorio, Blanco puede sacrificar dos piedras y abrir el lado izquierdo.
+
+[p108-4]
+
+Esta no es la ocasión adecuada para Negro 3.
+
+[p108-5]
+
+Si Negro corta por el otro lado, Blanco puede contraatacar con 8 (apuntando a A más adelante), y después con 10 para salir.
+
+[p108-6]
+
+Blanco 1 es pesada. Negro 4 y 6 son una buena manera de atacar la forma de Blanco. Después de 8, Blanco está en apuros.
+
+## 7.4 Conexiones escalonadas
+
+[p109-1]
+
+Conectar sólidamente para no dejar ninguna debilidad suele ser prerrogativa del atacante. A la forma de este diagrama la llamamos *conexión escalonada*.
+
+[p109-2]
+
+Este resultado ya se vio en la sección 7.1. Por tanto, la idea está relacionada con alargar después de un corte cruzado (vea también la sección 13.2): según la escalera, aquí Negro 1 puede resultar superflua, o puede ser mejor jugar el *atari* en 2.
+
+[p109-3]
+
+Comparemos Negro 10 aquí, que puede parecer lenta, con el doble *hane* en 11 (diagrama siguiente). De hecho, Blanco está en un lío después de Negro 16, mientras que Negro está sólido.
+
+[p109-4]
+
+Seguir a ciegas la sección 4.1 no es tan bueno en este caso. Después de 10, Blanco está vivo, y tiene el corte en A como objetivo. Si Negro quiere jugar el doble *hane*, antes tiene que venir una segunda jugada de *hane* en 7, en el otro extremo de la cadena blanca de dos piedras.
+
+## 7.5 Golpea la cintura del salto de caballo
+
+[p110-1]
+
+Este es un único proverbio, con un par de recomendaciones. Cuando puede elegir cómo cortar el salto de caballo de Blanco, se aconseja a Negro hacer la jugada de corte que se muestra en la «cintura».
+
+[p110-2]
+
+Esto sí depende de la escalera: Negro necesita tener una escalera favorable, o estar dispuesto a sacrificar la piedra jugada (p. ej. en la sección 7.1).
+
+[p110-3]
+
+Este es el otro corte en una «cintura» (un término japonés mal traducido que ha arraigado); de nuevo, puede importar una escalera.
+
+[p110-4]
+
+En este caso, sin embargo, el corte alternativo también es buena forma.
+
+[p110-5]
+
+El barrido, visto en las secciones 5.4 y 6.4, es a menudo la ocasión para este esquema. En este caso, con Negro 2 en 3, Blanco en A es peligrosa para Negro.
+
+[p110-6]
+
+Un esquema fijo en la apertura china. Ahora A es el punto clave para ambos.
+
+## 7.6 Empujar dentro del salto de caballo
+
+[p111-1]
+
+Un comentario necesario sobre la sección 7.5 es que la manera de cortar de Blanco en este diagrama, con 1 y 3, es mala forma. Blanco 8 crea un triángulo vacío.
+
+*Nota de esta edición: en el diagrama, 1 y 3 las juega Negro.*
+
+[p111-2]
+
+Sin embargo, aquí Negro 7 pierde la piedra marcada después de 8.
+
+[p111-3]
+
+En general, empujar dentro del salto de caballo, sin cortar, produce una forma fea. Negro 1 debería omitirse; Blanco A se ha convertido en una posible buena jugada.
+
+[p111-4]
+
+Jugar sencillamente así es normalmente mejor para Negro. Queda la posibilidad de cortar en A, más adelante.
+
+[p111-5]
+
+En estos casos, empujar dentro del salto de caballo es aceptable. Blanco 1 es mala forma, y Negro 2 es apropiada. Blanco no tiene ninguna buena respuesta.
+
+[p111-6]
+
+En esta apertura, normalmente Negro juega 1 antes que 3, y deja aquí fijada la forma.
+
+## 7.7 Peeps directos y en diagonal
+
+[p112-1]
+
+En el curso normal del combate, los peeps deben jugarse directamente contra el punto de corte. Blanco 1 es correcta, y luego 3 en lugar de la más pesada A.
+
+[p112-2]
+
+Aquí es una pérdida permitir a Negro el punto 2.
+
+[p112-3]
+
+Un punto de corte en la tercera línea es excepcional. Aquí Blanco 1 es buena; si Negro 2 está en A, Blanco juega B, y *viceversa*.
+
+[p112-4]
+
+Si Blanco hace el peep de esta manera, Negro juega una de las dos, 3 o 4. Esto es claramente peor para Blanco.
+
+[p112-5]
+
+Blanco 1 es la manera correcta de amenazar con cortar a Negro, y Negro 2 la forma correcta en respuesta.
+
+[p112-6]
+
+En este combate, Negro 1 hace una buena forma de bulto. Prepara la jugada en A, que da a Negro un *ko* para cortar a Blanco, y además una continuación en el borde derecho.
+
+## 7.8 Hasta un tonto sabe conectar ante un peep
+
+[p113-1]
+
+Aquí Negro puede conectar en 4 casi sin pensar, y Blanco continuará con A o B según la situación exterior.
+
+[p113-2]
+
+Si en cambio Negro juega aquí en 1, Blanco toma la esquina y se queda bien contento. Ahora Blanco A es codiciosa (Negro juega C), así que Blanco elige 8 entre B y C.
+
+[p113-3]
+
+La conexión no debe ser automática. Se pueden considerar las jugadas negras en A, B o C.
+
+[p113-4]
+
+Blanco 2 es pesada; Negro ha ganado impulso en el combate.
+
+[p113-5]
+
+Esta idea no es tanto un esquema estándar como una ampliación del repertorio, algo que guardar en un rincón de la mente para una buena ocasión.
+
+[p113-6]
+
+Negro 1, con las amenazas de A o B, es una buena respuesta a la piedra marcada.

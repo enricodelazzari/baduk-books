@@ -1,0 +1,197 @@
+# Capítulo cinco: Juego a corta distancia 2
+
+## 5.1 Jugadas de aproximación y líneas de ganancia
+
+Las jugadas de aproximación (*kakari* en japonés) son los primeros elementos que se aprenden en el juego de apertura. Pueden darse en cualquier parte del tablero.
+
+[p64-1]
+
+[p64-2]
+
+Allí donde se producen, hay un enfrentamiento a través de una *línea de ganancia*, marcada en estos diagramas. Una manera de obtener una ventaja local es hacer retroceder al rival con respecto a estas líneas.
+
+[p64-3]
+
+[p64-4]
+
+Estas jugadas, que son las *jugadas de contacto apoyadas* convencionales, son entonces las que más interesan. En cada caso, Negro 1 busca la máxima ventaja, medida por cuánto rebasa la línea de ganancia, sin dejar de estar lo bastante cerca de la piedra negra inicial como para sacar algún provecho de su proximidad. Por su importancia, y por la variedad de resultados posibles, dedicamos dos páginas a cada una.
+
+## 5.2 Responder al contacto por fuera
+
+[p65-1]
+
+Cuando Negro juega 1, Blanco puede elegir entre las respuestas de A a D.
+
+[p65-2]
+
+Este diagrama, después de que Blanco juegue en A, conduce a un combate de corte cruzado (sección 7.1).
+
+[p65-3]
+
+La respuesta B es una jugada de tope (sección 4.5) y por lo tanto suele ser mala forma.
+
+[p65-4]
+
+Después de C, Negro puede continuar con P, Q, R, S o T.
+
+[p65-5]
+
+La respuesta P permite a Blanco imponer a Negro un triángulo vacío, pero sí que consolida más allá de la línea de ganancia. Este esquema se ve a veces cuando las dos piedras iniciales están en la tercera línea.
+
+[p65-6]
+
+Después de Q, que es una idea más normal, Blanco puede conectar sólidamente; pero también podría jugar en cualquiera de los puntos «x» para cubrir el corte indirectamente, o asomarse en «y».
+
+[p66-1]
+
+Una idea normal es que Negro alargue en 1, una de las vías hacia el esquema básico de contacto-extensión. Si Negro juega 3 en A, resulta mala forma para ambos.
+
+[p66-2]
+
+La respuesta S es una técnica de uso especial, empleada aquí para vivir rápidamente.
+
+[p66-3]
+
+Blanco debe hacer *atari* en 2 y dejar que Negro viva en pequeño y en *gote*. Más tarde, Negro A será grande.
+
+[p66-4]
+
+Este es un caso típico de la respuesta T. Blanco 4 parece permitir a Negro vivir con demasiada facilidad, teniendo en cuenta que aquí Negro jugó en otra parte. Estos dos ejemplos pertenecen al material de la sección 12.1.
+
+[p66-5]
+
+Queda por ver Blanco 2 aquí, la respuesta D de la lista inicial. Cuando Blanco está atacando y Negro defendiendo, Blanco puede escoger este camino para dar a Negro la mínima ayuda. Si Blanco necesita de todos modos el punto 2, esto es teóricamente correcto (cf. sección 13.2).
+
+[p66-6]
+
+Blanco puede ahora continuar con 4 en cualquiera de los puntos de A a D de este diagrama; pero a Negro se le ha ayudado a conseguir buena forma con 3, y el punto de corte de Blanco sigue ahí.
+
+## 5.3 Responder al contacto por encima
+
+[p67-1]
+
+Las respuestas normales de Blanco aquí son de A a D. (Cf. también la sección 4.4, para ver una forma que conviene evitar).
+
+[p67-2]
+
+Puede decirse que Blanco en A depende de la escalera de este diagrama.
+
+[p67-3]
+
+Si esa escalera es favorable a Blanco, y Negro tiene que hacer *atari* por encima, a Blanco le va bien gracias a los puntos de corte marcados con «x».
+
+[p67-4]
+
+Blanco en B simplifica el desarrollo y lo convierte en un intercambio de influencia.
+
+Cuando Blanco responde en C, pueden darse dos esquemas típicos.
+
+[p67-5]
+
+La forma de contacto-bloqueo que se hace con Negro 3 es una apertura de esquina, en la que Negro 7 es importante para proteger la debilidad de la «nariz» en la esquina (véase la sección 4.3).
+
+[p67-6]
+
+De nuevo el esquema de contacto-extensión, que apareció en la sección 5.2 bajo otra forma.
+
+[p68-1]
+
+[p68-2]
+
+Para entender el esquema de contacto-extensión en términos de la línea de ganancia, compárelo con la jugada de sombrero (piedra marcada). Puede decirse que Negro ha pasado al otro lado de la línea de ganancia, pero también ha hecho una forma más fuerte y ha dejado a Blanco con un punto de corte.
+
+[p68-3]
+
+Antes de alargar en el esquema de contacto-extensión, se puede jugar en el punto del bulto (3 en este diagrama). En este caso, Negro deja pendiente la útil secuencia de corte Negro A, Blanco B, Negro C.
+
+[p68-4]
+
+Existe la perspectiva de esta posible carrera de libertades. Blanco 6 salva la esquina, pero Negro puede hacer por fuera jugadas útiles que afectan a la piedra blanca marcada.
+
+La respuesta D de Blanco facilita que Negro ocupe el punto del bulto.
+
+[p68-5]
+
+Aquí Negro 1 es una jugada reconocida cuando Negro intenta que Blanco quede sobreconcentrado en el borde inferior (hay más sobre esto en la sección 7.2).
+
+[p68-6]
+
+Negro 1 es una idea ligera, apropiada para algunos combates defensivos.
+
+## 5.4 Formas contenidas
+
+[p69-1]
+
+Esta jugada de tope es solo para fines especiales. No pretende rebasar la línea de ganancia. Sale perdiendo en influencia, porque Negro 1 acaba muy cerca de Blanco.
+
+[p69-2]
+
+El contacto en diagonal sigue siendo en cierto modo una pérdida, y debe usarse para atacar. En ambos casos Negro 1 es una concesión local.
+
+[p69-3]
+
+El *poste de acero* funciona bien a veces, cuando Negro puede defender territorio a la izquierda y además atacar a la derecha.
+
+[p69-4]
+
+El *barrido* es una jugada que da más de sí, pero tiene una debilidad en A (véase la sección 7.5).
+
+[p69-5]
+
+[p69-6]
+
+Estas son jugadas constructivas, orientadas a la influencia o al territorio central. Solo aspiran a un resultado razonable, haciendo retroceder al rival. De hecho, tienen auténticas virtudes las jugadas que dejan al rival preguntándose cómo conseguir fuerza.
+
+## 5.5 Contactos sin apoyo y jugadas angulares
+
+[p70-1]
+
+[p70-2]
+
+Estas dos clases de aproximación inmediata tienen en común que es muy urgente responder, y que las líneas de ganancia marcadas deben disputarse en la mayoría de los casos.
+
+Por lo general, estas jugadas tan cercanas no deben ni temerse ni pasarse por alto cuando el rival las hace.
+
+[p70-3]
+
+El *hane* de Negro 2 es la manera combativa de replicar. Luego, Negro 4 es la manera de consolidar la ganancia territorial.
+
+[p70-4]
+
+Bien puede ser que Blanco haga un corte cruzado. El combate tras un corte cruzado se trata en las secciones 7.1 y 7.2.
+
+[p70-5]
+
+En el caso de la jugada angular, Negro puede una vez más empujar a través de la línea de ganancia.
+
+[p70-6]
+
+Otra vez un corte cruzado; normalmente, Blanco 3 parece irrazonable.
+
+## 5.6 Cerrojo de ko
+
+Este es un nombre nuevo, llegado de China por vía de Sudáfrica, para una idea antigua.
+
+[p71-1]
+
+El esquema básico. El doble *atari* de Blanco 2 normalmente dejará a Negro pocas opciones que no sean capturar la piedra blanca; y entonces Blanco puede bloquear el avance de Negro hacia arriba.
+
+[p71-2]
+
+Blanco 7 completa el esquema y deja a Negro encerrado.
+
+[p71-3]
+
+Lo que es en la práctica la misma forma puede surgir con un orden de jugadas diferente. Blanco 1 es un *tesuji* para algunos combates de corte cruzado.
+
+[p71-4]
+
+Blanco 7 toma el *ko*. Negro 8 deja a Blanco cavilando si jugar por la influencia con A, Negro B; combatir con C; o repetir la idea con Blanco D.
+
+[p71-5]
+
+Aquí Blanco 1 es casi una jugada trampa. Con 6, Negro cae en el cerrojo de ko.
+
+[p71-6]
+
+En su lugar, Negro debe cortar con decisión y combatir. (Véase también la sección 7.1).

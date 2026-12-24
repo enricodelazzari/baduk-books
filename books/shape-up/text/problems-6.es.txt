@@ -1,0 +1,523 @@
+# Serie de problemas 1: Crear buena forma
+
+## Problema 1
+
+[p81-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p82-1]
+
+La respuesta B es la correcta. Negro debe simplemente alargar la cadena de tres piedras.
+
+[p82-2]
+
+Entonces la jugada más fuerte de la que dispone Blanco es el *hane* en 2, una jugada de final de partida que vale unos 13 puntos.
+
+[wrong]
+
+[p82-3]
+
+Si Negro salta a la esquina (respuesta A), Blanco 2 queda en la posición de *hane* en la cabeza de tres piedras con respecto a las piedras marcadas.
+
+[p82-4]
+
+Blanco puede capturar la esquina con 4, amenazando 5.
+
+## Problema 2
+
+[p81-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p82-5]
+
+Negro debe jugar la conexión colgante (respuesta B).
+
+[p82-6]
+
+Entonces Negro tiene la ocasión de cortar por fuera en 5, antes de preocuparse por la seguridad del grupo.
+
+[wrong]
+
+[p82-7]
+
+Descender (respuesta A) es mala forma. Si Blanco ataca de inmediato, Negro apenas sobrevive y Blanco gana influencia.
+
+[p82-8]
+
+El plan de Negro de entregar dos piedras, como aquí, es malo, porque los puntos de corte «x» desaparecen.
+
+## Problema 3
+
+[p83-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p84-1]
+
+Negro debe saltar a 1 (respuesta A). Este es un ejemplo de forma ligera.
+
+[p84-2]
+
+Si Blanco corta en 2, Negro puede, con independencia de cualquier escalera, entregar una piedra y estrujar con 3, etcétera.
+
+*Nota de esta edición: en el libro falta el número 10. Aquí Blanco 10 conecta donde 8 capturó una piedra, que es la única jugada que tiene sentido.*
+
+[wrong]
+
+[p84-3]
+
+La respuesta B, la conexión colgante, es una forma pesada.
+
+[p84-4]
+
+Blanco puede jugar 2 y después esperar la ocasión de cortar con C, Negro D, Blanco E.
+
+## Problema 4
+
+[p83-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p84-5]
+
+Aquí de nuevo la respuesta correcta es B, el salto de uno. Negro debe jugar ligero, apuntando al punto C, sin preocuparse por 2 y 4 en el diagrama siguiente.
+
+[p84-6]
+
+El punto débil que queda en D no es tan grave.
+
+[wrong]
+
+[p84-7]
+
+Alargar (respuesta A) es forma pesada.
+
+[p84-8]
+
+A Blanco le resulta fácil adelantarse a Negro en el combate en fuga.
+
+## Problema 5
+
+[p85-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p86-1]
+
+Negro debe hacer la forma de mesa (respuesta B). Es buena forma. En esta posición Negro debe pensar ante todo en salir hacia el centro.
+
+[p86-2]
+
+Este resultado sería bueno para Negro (8 conecta).
+
+[wrong]
+
+[p86-3]
+
+Negro en A deja una forma incompleta. Blanco 2 es la jugada evidente y la mejor.
+
+[p86-4]
+
+Entonces 3 es la jugada apropiada para Negro, pero naturalmente esta no es muy buena forma.
+
+## Problema 6
+
+[p85-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p86-5]
+
+En este caso lo correcto es la presión en salto de caballo (respuesta A).
+
+[p86-6]
+
+Negro sale rápidamente, y pronto puede atacar las piedras blancas marcadas.
+
+[wrong]
+
+[p86-7]
+
+En este caso la forma de mesa A es lenta.
+
+*Nota de esta edición: la forma de mesa es la respuesta B; el libro pone aquí A por error.*
+
+[p86-8]
+
+Blanco se adelanta a Negro y toma territorio.
+
+## Problema 7
+
+[p87-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p88-1]
+
+Negro debe jugar la jugada diagonal (respuesta B). Con ella defiende territorio.
+
+[p88-2]
+
+Si Blanco gasta tiempo en capturar dos piedras negras con 2 y 4, Negro saca provecho en otra parte.
+
+[wrong]
+
+[p88-3]
+
+La forma de mesa (respuesta A) es aquí una mala jugada. La forma de Negro es ineficiente.
+
+[p88-4]
+
+Blanco puede intercambiar 2 por 3 y quedar satisfecho.
+
+## Problema 8
+
+[p87-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p88-5]
+
+En este problema la forma de mesa (respuesta A) es lo mejor.
+
+[p88-6]
+
+Prepara el rescate de la piedra negra aislada que se muestra aquí.
+
+[wrong]
+
+[p88-7]
+
+Saltar a B es en este caso una forma floja.
+
+[p88-8]
+
+Blanco empuja hacia arriba en 2 y luego juega 4: Negro está en apuros. Por lo tanto, Negro 3 es mala, aunque esté en un punto del bulto. Como además la piedra de corte marcada parece ahora a punto de quedar engullida, todo indica que Negro ha elegido dar importancia a la dirección equivocada.
+
+## Problema 9
+
+[p89-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p90-1]
+
+La jugada de contacto (respuesta B) es la manera de que Negro haga buena forma aquí.
+
+[p90-2]
+
+En la continuación mostrada, Negro ha salido al centro y Blanco tiene un punto de corte del que ocuparse.
+
+[wrong]
+
+[p90-3]
+
+Simplemente saltar hacia fuera (respuesta A) es lento.
+
+[p90-4]
+
+Negro sale corriendo hacia el centro, pero queda expuesto a un ataque que no cesa.
+
+## Problema 10
+
+[p89-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p90-5]
+
+La jugada de contacto (respuesta B) es de nuevo la correcta aquí (la jugada de contacto por el otro lado de la misma piedra también es buena).
+
+[p90-6]
+
+Este Blanco 2 no es un problema, ya que Negro sale al centro con buena forma.
+
+[wrong]
+
+[p90-7]
+
+Si Negro responde en A, a Blanco le es fácil encontrar más jugadas de ataque, como en el diagrama siguiente.
+
+[p90-8]
+
+## Problema 11
+
+[p91-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p92-1]
+
+A Negro le va mejor aquí con el corte cruzado (respuesta A).
+
+[p92-2]
+
+Entregando una piedra, Negro puede asegurarse algo de forma a la izquierda y luego jugar 7.
+
+[wrong]
+
+[p92-3]
+
+El problema de la respuesta B, el bulto aquí, es que Negro acaba con una forma rígida.
+
+[p92-4]
+
+Negro ya no tiene las opciones de responder a 2 en C o en D. Blanco tiene además la opción de conectar en 5 con 4, para ganar fuerza en el centro.
+
+## Problema 12
+
+[p91-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p92-5]
+
+Lo correcto es la respuesta B, la jugada de contacto por debajo del cierre de esquina de Blanco.
+
+[p92-6]
+
+Con el resultado que se muestra, las dos piedras marcadas de Blanco se han convertido en objetivo de ataque.
+
+[wrong]
+
+[p92-7]
+
+Simplemente conectar (respuesta A) es pesado y no da forma alguna.
+
+[p92-8]
+
+Cuando Blanco juega 2, a Negro le espera un combate difícil.
+
+## Problema 13
+
+[p93-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p94-1]
+
+Lo correcto es la respuesta B, que bloquea el camino directo de Blanco hacia el centro.
+
+[p94-2]
+
+Negro no tiene nada que temer en este diagrama, ni tampoco si Blanco 2 se juega un punto más a la izquierda.
+
+[wrong]
+
+[p94-3]
+
+Simplemente alargar hacia atrás es forma floja.
+
+[p94-4]
+
+Más adelante Blanco quizá pueda cortar a Negro con buena forma, con el salto de caballo 2.
+
+## Problema 14
+
+[p93-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p94-5]
+
+En este caso Negro debe alargar (respuesta A). Así asegura por el momento el grupo del lado izquierdo.
+
+[p94-6]
+
+Si se produce algo como este diagrama, Negro se ha estabilizado en ambos lados.
+
+[wrong]
+
+[p94-7]
+
+Hacer *hane* aquí es buscarse un desastre inmediato.
+
+[p94-8]
+
+Con 2, Blanco amenaza un snapback para capturar las piedras de corte. El resultado hasta 6 es muy malo para Negro.
+
+## Problema 15
+
+[p95-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p96-1]
+
+La respuesta B, con intención de sacrificio, es aquí la correcta desde el punto de vista de la forma.
+
+[p96-2]
+
+En este diagrama Blanco ya tiene mala forma.
+
+[wrong]
+
+[p96-3]
+
+Simplemente alargar es menos eficiente.
+
+[p96-4]
+
+Hacer *atari* es un error de principiante: Blanco no tiene ningún motivo para salvar las dos piedras marcadas.
+
+## Problema 16
+
+[p95-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p96-5]
+
+En este caso el salto a A cae en el punto clave del cierre de esquina de Blanco.
+
+[p96-6]
+
+Si Blanco intenta cortar de inmediato a Negro, como aquí, Negro aceptará encantado un intercambio.
+
+[wrong]
+
+[p96-7]
+
+El golpe de hombro Negro 1 de este diagrama no es tan bueno. Blanco ocupa el punto clave 2.
+
+[p96-8]
+
+Una vez que Negro ha hecho forma como se muestra, Negro 1 pone un parche.
+
+## Problema 17
+
+[p97-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p98-1]
+
+Aquí el golpe de hombro en A es lo mejor para Negro.
+
+[p98-2]
+
+Lo natural es que Blanco empuje con 2; pero entonces Negro desarrolla buena forma con 3. Ahora Negro puede responder cómodamente a Blanco C con Negro D.
+
+[wrong]
+
+[p98-3]
+
+El salto de uno es aquí una forma floja.
+
+[p98-4]
+
+Con 2, Blanco puede dejar a Negro con un grupo flotante, pesado y sin ojos. Incluso es posible la incisiva jugada 4.
+
+## Problema 18
+
+[p97-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p98-5]
+
+La respuesta B es el punto clave de esta forma.
+
+[p98-6]
+
+Como muestra este diagrama, sería también el mejor lugar que Blanco podría ocupar para atacarla.
+
+[wrong]
+
+[p98-7]
+
+Aquí el golpe de hombro Negro 1 no es una buena idea.
+
+[p98-8]
+
+Simplemente empujando hacia arriba, Blanco puede hacer que la forma de Negro parezca redundante: las tres piedras marcadas están demasiado juntas.
+
+## Problema 19
+
+[p99-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p100-1]
+
+La jugada de bulto en B es aquí buena forma.
+
+[p100-2]
+
+Sacrificando una piedra, Negro puede romper el encierro y, a la vez, convertir las piedras blancas marcadas en un grupo débil.
+
+[wrong]
+
+[p100-3]
+
+Si Negro desciende a A para impedir que Blanco conecte a lo largo del borde, la cuña Blanco 2 causa problemas inmediatos.
+
+[p100-4]
+
+Negro no puede defender a la vez C y D.
+
+## Problema 20
+
+[p99-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p100-5]
+
+Negro debe jugar A de inmediato.
+
+[p100-6]
+
+Si Blanco juega 2, Negro puede responder en 3 y 5. Como las piedras negras marcadas no son muy importantes, Negro tiene buena forma: Blanco no tiene una buena manera de combinar los cortes C y D.
+
+[wrong]
+
+[p100-7]
+
+Descender en B es una jugada corta de miras.
+
+[p100-8]
+
+Blanco 2 puede causar problemas, ahora o en el futuro, en E o en F.

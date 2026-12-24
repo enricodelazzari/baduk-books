@@ -1,0 +1,125 @@
+# Capítulo seis: Cerrar el paso
+
+## 6.1 Faldas abiertas y jugadas de arrastre
+
+Las jugadas en la cuarta línea se usan mucho en el go moderno, a pesar de la *falda abierta* que dejan en la segunda línea. Dan más importancia a la influencia que al territorio. Es esencial tener la forma adecuada para cerrar el paso, porque el juego de ataque por sí solo no basta.
+
+[p72-1]
+
+Blanco se ha deslizado por debajo de una jugada en la cuarta línea. ¿Cómo debe continuar la partida?
+
+[p72-2]
+
+Negro normalmente responde con una diagonal en 1. Entonces le toca a Blanco hacer buena forma. La «extraña diagonal» de 4 es apropiada una vez que Negro ha respondido a 2 con 3. Busca hacer una buena forma de ojos en 5. Si Negro niega a Blanco esa posibilidad, como se muestra, Blanco 6 y 8 aseguran a Blanco una forma razonable.
+
+[p73-1]
+
+Es un error de principiante meterse de un salto en 2 en este tipo de posición. El territorio en el borde es menos importante que la forma de ojos, hasta el final de partida. Negro 5 es fuerte, y Blanco queda con una debilidad en A.
+
+[p73-2]
+
+Otro error es actuar violentamente con Negro 1, para cortar el paso por el borde. Normalmente Blanco sacrificará encantado a la derecha, para conseguir un *ponnuki* y la seguridad de un grupo a la izquierda, dentro del antiguo marco de Negro.
+
+[p73-3]
+
+Si la situación lo exige, Negro puede bloquear el avance de Blanco en la segunda línea. Como se muestra aquí, Negro tiene pocas posibilidades de atacar el grupo de Blanco, que se ha reforzado con jugadas a la derecha. Por eso tiene sentido tratar como ligera la piedra marcada, con 1 y 3. Negro se conforma con asegurar la esquina izquierda, en *sente*.
+
+## 6.2 Topos y submarinos
+
+[p74-1]
+
+A las jugadas sin apoyo en la segunda línea, como Blanco 1, A, B o C aquí, se las ha llamado en inglés «jugadas submarino». Van desde jugadas trampa hasta auténticas técnicas de invasión.
+
+[p74-2]
+
+Los japoneses las llaman jugadas «topo» o «de dobladillo»; este último nombre se aplica a jugadas como Negro 1, en el borde de la falda.
+
+[p74-3]
+
+Jugar desde arriba construye una forma fuerte y mantiene bajo a Negro.
+
+[p74-4]
+
+Retroceder con un salto de caballo construye influencia, pero cuesta territorio.
+
+[p74-5]
+
+La jugada diagonal puede dar lugar a complicaciones tácticas agudas. Negro podría escapar jugando 10 en 15, aunque la captura de Blanco 1 solo le daría un ojo falso; el Negro 10 de aquí es una idea novedosa. Observe la jugada 7, que llega más lejos de lo que lo haría una conexión sólida.
+
+[p74-6]
+
+El enfrentamiento con Blanco 1 se basa en que 2 sea un fracaso. Cuando Blanco 3 es una buena idea, es de suponer que Negro juega 2 en 4 de inmediato. (Cf. sección 4.9).
+
+[p75-1]
+
+Con esta otra jugada, que apunta a la falda abierta de un punto 4-4, Negro tiene espacio para vivir cómodamente en la esquina.
+
+[p75-2]
+
+Blanco normalmente la defenderá, como aquí.
+
+[p75-3]
+
+Blanco también puede jugar en contacto. Aquí Negro está cerca de vivir, jugando después en A o en B. En esta variante Blanco tiene la opción de jugar 3 en 4 (cf. sección 15.1).
+
+[p75-4]
+
+Aquí Blanco intenta hacer pesado a Negro con el contacto en diagonal en 1. La jugada correcta de Negro aquí es jugar 2 en 3; tomar el exterior conlleva el riesgo de un grupo pesado. Después de 5, Negro elige entre A, B y C. Hay que evitar el *atari* en D, para conservar las posibilidades en la esquina.
+
+[p75-5]
+
+Es raro que la aproximación 1 de este diagrama sea buena; pero en este contexto parece ser la correcta. Después de Negro 1, Negro en A, en la esquina, sería eficiente, así que Blanco 2 cierra el paso. Pero entonces Negro 3 combina a la perfección ataque y defensa, y pone en entredicho la seguridad de la piedra blanca marcada.
+
+## 6.3 Jugadas de medio bloqueo
+
+Las amenazas de cerrar el paso son una clase importante de jugadas prácticas. A menudo cuentan como *casi sente*: tienen una continuación de mucho peso.
+
+[p76-1]
+
+En la posición que se muestra aquí, Blanco 1 apunta en primer lugar a A, y después, cuando Negro responde en 2, deja algunas posibilidades residuales en B.
+
+[p76-2]
+
+Este Negro 1 es un error.
+
+[p76-3]
+
+A veces la diagonal Blanco 1 gana más influencia que el simple giro, un punto a la izquierda. Pero en este caso Blanco renuncia a la mayor parte de las posibilidades de jugar más tarde en A.
+
+[p76-4]
+
+La continuación en 1 aquí tendría que combinarse con otras piedras cerca de los puntos «x» para justificar esta elección.
+
+[p76-5]
+
+El salto de caballo Blanco 1 puede considerarse aquí una estrategia central. Negro probablemente se deslizará hasta 2.
+
+[p76-6]
+
+Cortar aquí debería resultar una jugada excesiva, ya que después de 4, 6 y 8 Negro tiene que cuidar bien de la esquina.
+
+## 6.4 El uso de la cuarta línea
+
+[p77-1]
+
+Esta secuencia se ha producido a menudo en el juego profesional. ¿Qué sentido tiene Blanco 3? La idea normal aquí es jugar en A, para asegurar una base clara para el grupo blanco; y esto también es habitual.
+
+[p77-2]
+
+La idea es saltar en 2 como respuesta a Negro 1. Entonces Blanco en A es una jugada de medio bloqueo, a la que Negro casi seguro responderá en B. Ese intercambio contribuiría mucho a neutralizar la influencia de la piedra negra marcada. Negro normalmente defiende el lado izquierdo, y Blanco toma la iniciativa. En cualquier caso, aquí a Blanco no le preocupan tanto los puntos del borde inferior.
+
+[p77-3]
+
+La lógica de jugar en la cuarta línea incluye el uso del barrido de la sección 5.4, como Negro 1 aquí, para sellar el borde, antes de jugar por un marco con 3. En cuanto Blanco invada en A, se notará la diferencia.
+
+[p78-1]
+
+Blanco juega 1 para vivir dentro del marco de Negro. Después de Blanco 3, Negro se extiende hasta 4 para tener buena forma, pero con ello pierde una oportunidad. Blanco 5 devalúa tranquilamente la posición de Negro, aunque a Negro le queda la posibilidad de jugar en A.
+
+[p78-2]
+
+Negro podría haber jugado aquí el barrido 1. Si Blanco resiste con 2, Negro 3 pone a Blanco en apuros. Hay recursos tácticos para Blanco en A y en B; pero Blanco no puede esperar un buen resultado si aparecen piedras tan débiles en una fase temprana de la partida.
+
+[p78-3]
+
+Una historia sobre la posición anterior, de la partida Macfadyen-Matthews de 1997. Matthews había visto Blanco 1 en una partida Macfadyen-Janssen, jugada que Miyamoto Naoki 9 *dan* había elogiado. Este da la presente variante como buena para Blanco (de modo que la invasión inmediata de Negro con 4 no es sensata). Tomar nota de las ideas de forma novedosas es una manera de prepararse contra jugadores fuertes.

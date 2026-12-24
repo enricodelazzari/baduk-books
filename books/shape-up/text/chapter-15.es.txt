@@ -1,0 +1,181 @@
+# Capítulo quince: Sabaki
+
+El concepto de *sabaki* es uno de los más importantes que ha desarrollado la tradición japonesa del go profesional.
+
+[p192-1]
+
+Este ejemplo apareció en la sección 13.3. Blanco debería haber planeado cómo jugar antes de llegar a esta posición. Negro ha jugado una piedra adicional, la marcada, para cubrir el posible corte en la formación de contacto-extensión. Después de eso, las piedras blancas marcadas son, a ojos de Blanco, *piedras prescindibles, que no son clave*, y pueden sacrificarse. Esto se debe a que ya no guardan relación con ningún corte.
+
+[p192-2]
+
+Blanco imagina una continuación para debilitar la piedra negra del lado inferior. Esta es una idea de *sabaki*.
+
+[p192-3]
+
+[p192-4]
+
+En cambio, si Blanco intenta aferrarse a la piedra solitaria cuando Negro hace *atari*, Negro 5 es fuerte. El resultado de Blanco es peor que antes.
+
+## 15.1 Un esquema fundamental
+
+[p193-1]
+
+Cuando Negro ha cerrado la esquina de esta manera, o con una piedra en uno de los puntos «x», Blanco a menudo entra en el punto 4-3. Si Negro bloquea por fuera (compárese con la sección 11.4), se juega Blanco 3 (contra-*hane*) como posible piedra prescindible.
+
+[p193-2]
+
+Esta captura inmediata de Negro lleva a un resultado que bien puede ser malo en conjunto. Después de 19, Blanco romperá el cerco en A, o capturará tres piedras.
+
+En este esquema, la jugada 3 de Blanco depende a menudo de otras varias ideas de *sabaki*.
+
+[p193-3]
+
+Esta manera de jugar de Negro aspira a capturar más piedras. Sin embargo, Blanco conserva la flexibilidad después de 6.
+
+[p193-4]
+
+Mal juego de Blanco.
+
+[p193-5]
+
+[p193-6]
+
+Según las circunstancias, Blanco debe usar el potencial de las piedras de la esquina de maneras como estas. Blanco tiene que prever todo esto desde el principio.
+
+[p194-1]
+
+Haciendo *atari* en 4, Negro puede conseguir que Blanco quede pesado; en cualquier caso, Blanco no podrá usar la táctica del sacrificio de la misma manera que acabamos de ver. Negro intenta negar a Blanco la ocasión de hacer *sabaki*.
+
+[p194-2]
+
+Los puntos clave en esta forma son A, B y C. Blanco necesita un plan basado en uno de ellos.
+
+[p194-3]
+
+La abrazadera 1 es la manera de que Blanco viva deprisa. Aquí Blanco está vivo en la esquina.
+
+[p194-4]
+
+Si Negro resiste con 2, Blanco vuelve a romper a través del cierre de esquina, en *sente*.
+
+[p194-5]
+
+[p194-6]
+
+Con la piedra blanca marcada ya colocada, Blanco 1 y 3 son buena forma. Ahora ninguno de los dos *atari* de Negro en 4, como se muestra, funciona bien.
+
+Vale la pena recordar el esquema de la piedra marcada y Blanco 1 y 3 (llamado contra-*hane*). Volverá a verse en la sección 15.2.
+
+[p195-1]
+
+Las demás ideas dependen aquí mucho del contexto. La jugada a la nariz construye influencia sobre el lado superior.
+
+[p195-2]
+
+El corte en 1 puede ser una manera de construir influencia central.
+
+[p195-3]
+
+Continuando una secuencia del juego profesional, las tres piedras marcadas se usan como sacrificio para construir en el centro. Negro 12 es la forma correcta.
+
+[p195-4]
+
+Negro 12 jugada aquí suele ser mala forma, y Blanco ganará jugadas adicionales por fuera, porque Negro sufre ahora de falta de libertades.
+
+[p195-5]
+
+En el caso del cierre de esquina con salto de uno (piedra marcada), Blanco normalmente corta antes que nada. La idea es sacrificar dos piedras y además dejar Blanco 5 en el exterior. Esto lo sugiere el triángulo vacío que le deja a Negro.
+
+[p195-6]
+
+Cuando Blanco salta hacia fuera en 13, este grupo puede vivir con una jugada más en la esquina, y allí tiene un ojo seguro.
+
+## 15.2 Un ejemplo a gran escala
+
+[p196-1]
+
+Esta es una posición de una partida de aficionados. La hacen interesante las jugadas de sombrero de Negro (las piedras marcadas). Con ellas, Negro logró una expansión rapidísima del marco en el lado inferior. Blanco necesita encontrar una manera inmediata de hacer frente a su tamaño. Blanco A, Negro B es demasiado bueno para Negro. Blanco tiene que encontrar un plan de invasión o de reducción.
+
+La idea de Negro podría ser demasiado floja a ojos de un profesional, pero presiona a Blanco para que encuentre buenas jugadas pronto en la partida.
+
+[p196-2]
+
+Dado el tema de la sección 15.1, es natural prestar cierta atención a esta invasión en 4-3. Blanco también debe pensar en la invasión en 3-3 (Blanco 1 en 3). Ambas son medidas normales. Después de Blanco 5, la esquina blanca de la derecha ha pasado a ser bastante grande. La posición no es tan fácil de evaluar después de Negro 6; pero ¿se producirá realmente esta variación?
+
+[p197-1]
+
+Aquí Negro tiene la opción de hacer que la invasión parezca una invasión en 3-3, jugando 4 de esta manera. Entonces las piedras marcadas de Blanco quedan débiles. A Negro debería resultarle fácil reforzar el centro atacándolas.
+
+Reconocemos por tanto un problema en las dos invasiones habituales: ofrecen a Negro varias opciones entre las que elegir, una de las cuales es fácil de jugar.
+
+[p197-2]
+
+Las jugadas de reducción en los puntos marcados con «x» están a la profundidad que sugiere la sección 9.3. Sin embargo, no parecen tener un gran efecto sobre Negro.
+
+[p197-3]
+
+Siguiendo la idea, también de la sección 9.3, de inclinar la jugada de reducción hacia el lado más débil, se podría llegar a esta propuesta. Blanco 1 va un poco más a fondo, pensando en la jugada 3 para cortar a través del salto de caballo. Esto sí ataca directamente la forma más delgada de Negro. Hay que decir, sin embargo, que la forma de Blanco también tiene defectos. Negro empujará de inmediato hacia arriba, hacia el centro.
+
+[p198-1]
+
+Esta es la secuencia real de la partida. A Negro le va bien. Blanco 3 en 4 sería una jugada pesada, y probablemente acabaría en problemas al hacer Negro jugadas que amenazan también la esquina izquierda. No obstante, Blanco 3 aquí sigue dejando problemas para manejar el grupo. Desde el punto de vista de la dirección, está claro que el combate tiene lugar cerca de la fuerza de Negro, y no junto a la posición negra más delgada de la derecha. Blanco está combatiendo en el sitio equivocado.
+
+[p198-2]
+
+Blanco eligió la jugada de contacto 1, pero el resultado no fue bueno. Eso podría haberse previsto a partir de la sección 15.1: es probable que este esquema le salga realmente bien a Blanco solo si hay una piedra blanca en W. Esto es una pista.
+
+Vamos a ofrecer una respuesta «correcta» para Blanco en la posición de partida. Hasta ahora, las jugadas que se han probado para Blanco parecen o ser ineficaces, u ofrecer a Negro demasiadas opciones. Lo que hace falta es una jugada en un punto clave, que por tanto tenga efecto sobre Negro, pero que haga que la posterior elección de la dirección de juego por parte de Negro sea menos importante que en las variaciones mostradas hasta ahora. En el caso de las invasiones consideradas hasta aquí, Negro ha podido obtener un buen resultado bloqueando por el lado correcto.
+
+La elección entre invasión y reducción se decide aquí a favor de la invasión. Esta decisión debería ser cuestión de ir descartando las jugadas ineficaces, por ejemplo las reducciones demasiado poco profundas desde el punto de vista del conteo (sección 13.7), y de dar más consideración a las invasiones que se ajusten a las ideas de las secciones 13.2 a 13.6. Probablemente, para los jugadores por debajo de la categoría de aficionado fuerte, jugar metódicamente en una posición así presenta una verdadera dificultad.
+
+[p199-1]
+
+Examinemos esta elección de Blanco 1. Consideramos que esta idea es la mejor jugada desde el punto de vista conceptual. Un objetivo es la secuencia mostrada, relacionada con la sección 15.1 (Blanco también puede deslizarse al punto 10-2). Por otra parte, Blanco 1 prepara además una jugada en 2. Negro no podrá impedir que Blanco haga *sabaki*.
+
+[p199-2]
+
+Aquí Negro 6 no le sirve a Negro cuando la piedra blanca marcada ya está en su sitio. Podemos verlo como un uso, por parte de Blanco, de la idea del *miai* de la sección 13.3. Blanco 1 es el punto clave: se relaciona bien con esta táctica de contra-*hane* en el lado, y también con una táctica de corte cruzado en la esquina. No es tan malo ofrecer a Negro opciones que sean auténtico *miai*, en lugar de una elección clara.
+
+[p199-3]
+
+Si Negro, con simpleza, captura una piedra blanca con 6 y 8, Blanco podrá salir empujando hacia el centro así. El intercambio de las piedras marcadas es un punto en contra para Blanco, pero la gran pérdida de Negro a la izquierda es evidente.
+
+[p200-1]
+
+[p200-2]
+
+En este caso la jugada de contacto en diagonal 2 no es buena forma para Negro. Blanco 3 y 5 no dejan a Negro ninguna manera muy buena de defenderse a la vez contra A y B.
+
+[p200-3]
+
+Por eso es natural que Negro se aproxime desde el otro lado, como en este diagrama. Ahora Blanco tiene la ocasión de aprovechar la posición más bien delgada de Negro en el centro. Sin embargo, atravesar y cortar directamente no es la manera de hacerlo.
+
+[p200-4]
+
+Blanco hace un corte cruzado con 3 y 5. Esto deja las piedras de Blanco bien situadas, y las piedras de Negro en el centro parecen demasiado alejadas de la acción. Hay bastantes variaciones. Pero quizá el lector tenga la sensación de que las cosas empiezan a irle bien a Blanco.
+
+No sería razonable que Blanco esperase anular el marco entero, pero tomar una esquina grande mejoraría mucho la posición de Blanco.
+
+[p201-1]
+
+Esta es ahora la mejor manera de jugar para Negro. Blanco tiene que jugar 9 para conectar con el exterior, y entonces Negro 10 toma territorio limpiamente. Sin embargo, la esquina de Blanco se ha vuelto considerable: casi 20 puntos.
+
+[p201-2]
+
+Aquí Negro 10 es un error importante (va contra la teoría de la sección 13.2, y contra la forma de la sección 7.4). Blanco tiene un truco de final de partida: Blanco A, Negro B, Blanco C.
+
+### El sentido del sabaki
+
+Puede que sea más fácil reconocer el *sabaki* que definirlo. Es un propósito, no una clase de forma. Su principal característica es que con una secuencia de *sabaki* se puede jugar donde el rival ya es fuerte y conseguir un resultado útil. La técnica más común es la creación deliberada de piedras prescindibles; y el objetivo es un resultado final (la «resolución»), que puede ser una forma ligera, un grupo vivo o el debilitamiento de algunas de las piedras del rival. Como es natural, esto requiere también habilidad, además de buenas intenciones.
+
+Cuando aprende usted a capturar, es un soldado sobre el tablero de go. Cuando aprende a contar, se convierte en un hombre de negocios. El conocimiento de la forma y del *tesuji* hace de usted un ingeniero, consciente de las cuestiones estructurales en la construcción de grupos. Pero el dominio del *sabaki* lo acredita como alquimista, capaz de transmutar la naturaleza fundamental de las posiciones.
+
+### Visión de conjunto
+
+Los jugadores de go, o al menos los más reflexivos, expresan a menudo el anhelo de una comprensión mejor y más completa del juego. En algunos casos esto equivale a una auténtica hambre intelectual de explicaciones. Los autores de libros de go pueden adoptar la actitud de que pedir la luna está muy bien, pero es una pizca irrealista: el go es un asunto complejo, dominarlo tiende a excluir cualquier otra consideración en la vida, al menos durante un tiempo, y no hay ningún camino real.
+
+Los jugadores aficionados, como los dos autores de este libro, pueden tomarse la habilidad en el go con una actitud más placentera de lo que es posible para los jugadores profesionales, que de hecho dependen de ella para ganarse la vida. Por ejemplo, en una partida profesional se dan por supuestas la buena forma y la buena técnica en ambos bandos. Por lo general no basta con hacer la forma correcta para ganar; las jugadas correctas, por sí solas, no son lo bastante decisivas. Un jugador como Otake Hideo, que concede un gran valor a la forma, tiene que respaldarla con grandes reservas de potencia de combate. De hecho, su larga carrera en la cima da testimonio de la validez de su planteamiento, afirmación que hay que matizar señalando los éxitos de otros jugadores que, por ejemplo, se apoyan más en la evaluación de la posición o en la lectura. Pero para los aficionados, concentrarse en la buena forma y en los puntos vitales, dejando que el rival cometa errores de forma o lleve la partida inútilmente hacia esquemas sin la correspondiente ventaja, puede ser un gran paso adelante hacia el reino del buen juego.
+
+Así pues, la forma como tema pertenece al ámbito de los grandes aspectos del go, necesarios para progresar a niveles más altos, pero no suficientes por sí mismos para hacerse fuerte. Otros pilares semejantes del juego son la dirección de juego, el criterio, la lectura, la evaluación de los intercambios y la teoría de la apertura. La fuerza se despliega en abanico en muchas destrezas. A muchos jugadores puede parecerles que la potencia en el combate sin cuartel es la reina de todas ellas. Cuando las partidas entran en ebullición y desembocan en conflictos decisivos, puede que sea cierto, si no hay ninguna otra diferencia entre las posiciones de los jugadores.
+
+En la práctica, un combate puede reducirse a la diferencia de una libertad, o a una fracción de forma de ojo, o a una última ocasión desesperada de cortar. Pero en esto no hay nada de azar. No hace falta dominar la forma, basta con captar sus principios básicos, para ver que estas cuestiones son asunto de buena gestión y no deben dejarse a la suerte.

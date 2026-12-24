@@ -1,0 +1,509 @@
+# Serie de problemas 2: Puntos de corte
+
+## Problema 1
+
+[p129-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p130-1]
+
+La respuesta correcta es A. Esta es una posición común, y conectando sólidamente Negro vive de inmediato.
+
+[p130-2]
+
+El ataque de Blanco en este diagrama solo vale la pena jugarlo en el final de partida.
+
+[wrong]
+
+[p130-3]
+
+[p130-4]
+
+La elección de la conexión colgante con 1 es mala. Cuando Blanco hace un peep con 2, la esquina negra se quedará sin dos ojos.
+
+## Problema 2
+
+[p129-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p130-5]
+
+En este caso, Negro debe hacer la conexión colgante (respuesta B) para tener más influencia exterior.
+
+[p130-6]
+
+Ahora Negro 3 es posible.
+
+[wrong]
+
+[p130-7]
+
+La conexión sólida Negro 1 es aquí un fracaso relativo.
+
+[p130-8]
+
+Negro solo puede saltar hasta 3.
+
+## Problema 3
+
+[p131-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p132-1]
+
+[p132-2]
+
+Jugando B, Negro puede capturar las dos piedras de corte.
+
+[wrong]
+
+[p132-3]
+
+[p132-4]
+
+Hacer *atari* aquí (respuesta A) es un claro fracaso.
+
+## Problema 4
+
+[p131-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p132-5]
+
+[p132-6]
+
+La opción B es la correcta, pues aprovecha la piedra marcada para capturar la piedra de corte. (Este tipo de jugada bien escondida, que crea un punto de corte a partir de una jugada diagonal, se llama en japonés *atekomi*, «apuntar al interior».)
+
+[wrong]
+
+[p132-7]
+
+[p132-8]
+
+La colocación Negro A, en el punto clave para la forma de ojos, tiene el inconveniente de que en realidad no sirve para capturar nada.
+
+## Problema 5
+
+[p133-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p134-1]
+
+La conexión colgante (respuesta A) es aquí la manera de que Negro viva y salve dos piedras.
+
+[p134-2]
+
+Cuando Blanco juega 2, Negro juega 3 para evitar el snapback.
+
+[wrong]
+
+[p134-3]
+
+[p134-4]
+
+El salto de uno hacia el borde fracasa. Negro no tiene sitio para dos ojos después de que Blanco juegue 2. De las cuatro maneras de defender las dos piedras, la respuesta A es la que crea más espacio para ojos.
+
+## Problema 6
+
+[p133-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p134-5]
+
+Este problema trata del juego correcto en el final de partida, no de vida y muerte. En este caso la respuesta B, el salto de uno, es la que toma más puntos.
+
+[p134-6]
+
+Negro espera jugar aquí en *sente*.
+
+[wrong]
+
+[p134-7]
+
+Bloquear en 1 permite Blanco 2.
+
+[p134-8]
+
+Blanco tendrá dos puntos de territorio más, en comparación con la respuesta correcta de Negro.
+
+## Problema 7
+
+[p135-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p136-1]
+
+Con la respuesta B, Negro sigue el esquema de la sección 7.4. Eso es lo mejor en este caso.
+
+[p136-2]
+
+Blanco 2 ocupa el punto del bulto, pero Negro 3 hace buena forma en el centro y se prepara para bloquear el lado inferior.
+
+[wrong]
+
+[p136-3]
+
+Conectar de esta manera es pobre. La forma negra es ineficiente.
+
+[p136-4]
+
+Peor aún, Blanco puede cortar enseguida y empezar un combate duro; la esquina blanca es resistente.
+
+## Problema 8
+
+[p135-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p136-5]
+
+Aquí Negro debe permitir que lo desconecten (respuesta B).
+
+[p136-6]
+
+Blanco toma la esquina con 2 y 4, y entonces Negro se extiende con 5. (Esta línea se acepta en Corea; la opinión profesional japonesa puede diferir...)
+
+[wrong]
+
+[p136-7]
+
+Jugar 1 de este modo, aferrándose a la piedra de la esquina, invita a que lo presionen hacia abajo.
+
+[p136-8]
+
+La posición del problema surge en esta apertura de esquina.
+
+## Problema 9
+
+[p137-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p138-1]
+
+La manera correcta de jugar aquí es la abrazadera (respuesta B).
+
+[p138-2]
+
+Si Blanco juega 2, el corte en 3 es más doloroso para Blanco y Negro puede aumentar la presión.
+
+[wrong]
+
+[p138-3]
+
+Hacer aquí un peep con 1 es un error de principio.
+
+[p138-4]
+
+Las piedras negras hasta 5 no están en buena forma, y Blanco C, Negro D, Blanco E es una manera atractiva de hacer un ojo. Negro está jugando demasiado cerca. (Blanco 6 es una jugada paciente.)
+
+## Problema 10
+
+[p137-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p138-5]
+
+La manera correcta de que Negro salga es con la conexión sólida (respuesta B).
+
+[p138-6]
+
+Entonces la forma de Negro está a prueba de Blanco 2 y 4.
+
+[wrong]
+
+[p138-7]
+
+Si Negro usa en cambio el salto de uno, los dos puntos «x» combinados crean una debilidad.
+
+[p138-8]
+
+Blanco puede cortar como en este diagrama.
+
+## Problema 11
+
+[p139-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p140-1]
+
+Negro debe primero hacer un peep (respuesta B), y después defender la esquina con 3.
+
+[p140-2]
+
+Entonces las piedras marcadas están bien colocadas, mientras que Blanco tiene una forma ineficiente, y más adelante tiene que preocuparse por Negro C.
+
+[wrong]
+
+[p140-3]
+
+Hacer *atari* con 1 es flojo.
+
+[p140-4]
+
+Después de que Negro conecte con 3, Negro 1 no parece una jugada urgente: Negro preferiría mover esta piedra para el combate que viene. Desde luego, Blanco no jugaría en 1.
+
+## Problema 12
+
+[p139-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p140-5]
+
+La respuesta correcta es B, para cortar con éxito.
+
+[p140-6]
+
+Blanco queda atrapado en una típica falta de libertades.
+
+[wrong]
+
+[p140-7]
+
+[p140-8]
+
+Si Negro empuja hacia abajo con 1 de inmediato, Blanco tiene una manera de resistir con 4.
+
+## Problema 13
+
+[p141-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p142-1]
+
+Como la respuesta B prepara un snapback para capturar las tres piedras blancas, es claramente la mejor manera de jugar en términos de final de partida.
+
+[p142-2]
+
+El intercambio de las piedras marcadas es una ventaja para Negro.
+
+[wrong]
+
+[p142-3]
+
+Retirar las piedras blancas es una jugada débil: pierde la iniciativa, y además puntos.
+
+[p142-4]
+
+Este resultado final previsible muestra que Negro ha jugado una piedra superflua, con lo que pierde un punto.
+
+## Problema 14
+
+[p141-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p142-5]
+
+Lo correcto es que Negro haga primero un peep (respuesta B).
+
+[p142-6]
+
+Entonces Negro 3 prepara una jugada en C, que cerca a Blanco.
+
+[wrong]
+
+[p142-7]
+
+Es un error de orden jugar primero en la segunda línea. Blanco puede responder en 2, contando con el snapback Negro C, Blanco D.
+
+[p142-8]
+
+Blanco puede salir e impedir el dominio central de Negro.
+
+## Problema 15
+
+[p143-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p144-1]
+
+Lo correcto es que Negro conecte con B.
+
+[p144-2]
+
+Blanco no tiene ninguna posibilidad de cortar la relación de salto del mono.
+
+[wrong]
+
+[p144-3]
+
+El problema de la respuesta A es que Blanco puede cortar combinando jugadas en los puntos «x».
+
+[p144-4]
+
+Este es el orden equivocado, aunque funciona; Blanco debería jugar en 4 para regalar menos puntos.
+
+## Problema 16
+
+[p143-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p144-5]
+
+La tranquila jugada diagonal A vale más aquí, porque a Blanco le queda un punto de corte en la segunda línea.
+
+[p144-6]
+
+Blanco 4 es aconsejable, para evitar un *ko*.
+
+[wrong]
+
+[p144-7]
+
+La otra manera de jugar solo será mejor si Blanco la ignora.
+
+[p144-8]
+
+Al responder, Blanco se asegura de que el resultado de Negro sea uno o dos puntos peor que en el caso de la respuesta A.
+
+## Problema 17
+
+[p145-1]
+
+*Nota de esta edición: en el libro, a este diagrama le falta la piedra blanca en el punto estrella del lado inferior, que todas las respuestas tienen.*
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p146-1]
+
+La abrazadera en A permite a Negro irrumpir en el territorio de Blanco.
+
+[p146-2]
+
+Blanco no puede cortar a Negro empujando hacia abajo en 2 (si Blanco 4 en 5, Negro corta en 4).
+
+[wrong]
+
+[p146-3]
+
+La otra opción de juego solo será mejor cuando sea importante conservar el *sente*.
+
+[p146-4]
+
+Blanco defiende mucho más territorio.
+
+## Problema 18
+
+[p145-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p146-5]
+
+La mejor forma aquí es la respuesta A, el alargamiento sólido.
+
+[p146-6]
+
+Blanco probablemente responderá jugando 2 un poco más tarde.
+
+[wrong]
+
+[p146-7]
+
+La jugada diagonal 1 es una forma defectuosa.
+
+[p146-8]
+
+Blanco puede reducir el territorio de Negro en *sente* mediante un truco de sacrificio.
+
+## Problema 19
+
+[p147-1]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p148-1]
+
+La jugada diagonal en B es la manera de reparar la forma de Negro.
+
+[p148-2]
+
+Blanco puede jugar 2 y 4 en *sente*, pero a Negro le queda la captura en C (que vale 10 puntos).
+
+[p148-3]
+
+Blanco 2 es una táctica interesante en posiciones de este tipo; pero Negro no debe jugar en 3 como aquí se muestra, sino en 4, y entonces es un poco peor para Blanco.
+
+[wrong]
+
+[p148-4]
+
+Aquí Negro 1, la respuesta A, es claramente mala.
+
+## Problema 20
+
+[p147-2]
+
+Juega Negro, en A o en B.
+
+[right]
+
+[p148-5]
+
+Negro puede jugar en A para conectar hacia fuera.
+
+[p148-6]
+
+Blanco tiene un problema de falta de libertades, y por eso no puede desconectar a Negro a lo largo del borde.
+
+[wrong]
+
+[p148-7]
+
+Esta manera de jugar es un fracaso.
+
+[p148-8]
+
+La forma de Negro es demasiado delgada para rodear a Blanco.

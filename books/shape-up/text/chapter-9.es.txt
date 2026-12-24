@@ -1,0 +1,109 @@
+# Capítulo nueve: Escapismo
+
+**Buscar la salida**
+
+El punto de vista del Capítulo 6 era simplemente describir la buena forma para cerrar el paso, y para impedir que se lo cierren a usted. En el medio juego, la necesidad de escapar añadirá otra dimensión.
+
+Escapar es algo más que simplemente evitar quedar encerrado. Escapar consiste en encontrar una salida hacia el centro con un grupo débil. Si su grupo débil no puede escapar, puede que llegue a morir. Pero eso no es todo. Quedar encerrado suele causar, como mínimo, una pérdida en términos de final de partida: el rival podrá hacer algunas jugadas en *sente*, ya que ignorar las jugadas que amenazan el espacio para ojos de un grupo que ha quedado encerrado normalmente no es una opción. Escapar con buen estilo, y no de cualquier manera, es una habilidad defensiva de primer orden.
+
+## 9.1 Tácticas de escape
+
+[p121-1]
+
+En este rincón apretado de la sección 7.1, Negro tiene un recurso inesperado en 1, que prepara jugadas en A o B como continuación a partir de 5. No hay nada táctico que sea muy nuevo bajo el sol del go: esta idea está en el *Guanzi Pu* (en lectura japonesa, *Kanzufu*), publicado hace cuatro siglos en China.
+
+[p122-1]
+
+Sin embargo, en lugar de eso Blanco puede dejar que Negro escape en una posición muy baja. Sin C, Negro no tiene forma de ojos. Por tanto, aquí Negro tiene poco de qué estar orgulloso.
+
+**Grandes fugas**
+
+[p122-2]
+
+Hay algunas ideas elegantes para evitar una red. Negro 1 es buena cuando Negro de todos modos tiene interés en salir hacia 5, debilitando las piedras de la izquierda.
+
+[p122-3]
+
+La fuga con la jugada diagonal es tan mala forma como cuando este mismo esquema surgió en la sección 7.6 a partir de un empujón dentro de un salto de caballo.
+
+[p122-4]
+
+Para dos piedras a punto de caer en una red, aquí está el recurso de Negro 1. Si Blanco 2 es el giro, Negro 3 es buena forma.
+
+[p122-5]
+
+Como antes, suponga que Negro ha tenido en cuenta Blanco 2, y que está contento con el efecto de este combate. Vea la sección 13.3 para algo de teoría sobre esta posición.
+
+## 9.2 Jugadas de sombrero y formas de radio cinco
+
+[p123-1]
+
+Una *forma de radio cinco* es la combinación de la piedra negra marcada y una jugada en A, B, C o D (a entre cuatro y cinco unidades de distancia). Una de las maneras estándar de atacar es acosar al rival para que pase por un hueco de este calibre.
+
+[p123-2]
+
+Los huecos más estrechos, como este, invitan a jugadas sencillas para salir empujando, ya que las piedras negras de un lado acabarán demasiado cerca.
+
+[p123-3]
+
+Tipo A. Blanco sale con buena forma.
+
+[p123-4]
+
+Blanco no tiene ningún problema real con esta jugada de sombrero: A, B o C pueden servir tan bien como 5. En estos casos la tarea de Blanco parece fácil.
+
+[p123-5]
+
+Tipo B. Quizá Blanco entró demasiado hondo.
+
+[p123-6]
+
+Blanco está en apuros, si esto es lo mejor que puede esperar.
+
+[p124-1]
+
+[p124-2]
+
+Combates de tipo C. Negro parece tener la ventaja de la forma.
+
+[p124-3]
+
+Combates de tipo D, en los que a Blanco le va bien, al cubrir la debilidad de corte en A en este diagrama.
+
+[p124-4]
+
+¿Puede Negro resistir Blanco 5?
+
+[p124-5]
+
+Negro puede, en efecto, probar el *hane* por dentro en 6, pero por lo general no impide que Blanco desarrolle una buena forma.
+
+[p124-6]
+
+En esta formación emparentada, Blanco normalmente puede hacer las dos jugadas de contacto 1 y 3, para salir en buena forma (vea también los problemas de la p. 89 del libro). Negro 4 lleva a una posición en la que la forma de Blanco es mejor que la de Negro, que tiene el tipo de debilidades asociadas a atacar demasiado fuerte. Estos dos últimos diagramas son ejemplos del concepto de *amarigatachi* mencionado en la sección 2.6. Negro debería abstenerse de gestos agresivos cuando no salen bien.
+
+## 9.3 Sobre las líneas de sector y el punto medio
+
+[p125-1]
+
+Un aspecto del medio juego en el que escapar es muy importante es el juego de reducción. Este es un ejemplo esquemático. Negro tiene dos muros perfectos. ¿Dónde debe jugar Blanco para reducir el marco de Negro? La línea con las letras está a igual distancia de los muros; esto tiene sentido en términos del proverbio **Aléjate del grosor**. La experiencia muestra que el punto C es lo bastante profundo.
+
+[p125-2]
+
+El problema inmediato con D es la jugada de sombrero. Aquí parece que Blanco puede escapar con 3 y 5.
+
+[p125-3]
+
+Negro pone en juego la fuerza del muro de la derecha. La combinación de 8 y 10 es potente, y parece probable que Blanco muera.
+
+[p126-1]
+
+La jugada de Blanco en C es mucho más cómoda cuando Negro pone el sombrero. Blanco 1, jugada a esta profundidad, no se puede encerrar por la fuerza.
+
+Eso no significa que C sea lo correcto; una jugada en B podría ser sensata, dado que los muros de Negro son tan perfectos. Al final del Capítulo 13 se comenta algo sobre estas decisiones y sobre el conteo.
+
+[p126-2]
+
+Ahora hemos trazado la línea de sector (en el sentido de Bruce Wilcox), que une los extremos superiores de los muros de Negro. Pasa entre los puntos C y D. Muy a menudo, la jugada en el punto medio de la línea de sector, o justo por fuera, es la correcta para la reducción. Hay demasiadas configuraciones que estudiar, así que este tipo de regla práctica puede ser útil. Complementa las variantes enumeradas en la sección 9.2.
+
+Una línea de sector, por ser una línea trazada entre piedras del mismo color, es distinta de las líneas de ganancia del Capítulo 5. Las fugas audaces deben cruzar las líneas de sector. La regla tiene dos partes que explicar. Un aspecto de la regla del punto medio es el respeto a las líneas existentes, de modo que cuando le ponen el sombrero, usted solo necesita cruzar las recién creadas. Mirar el punto central supone, mientras no se diga otra cosa, que los muros de Negro son igual de fuertes. Si hay una debilidad apreciable en uno de los muros, el sentido común (el recíproco de «aléjate del grosor») dice que debe inclinar su jugada más hacia ese lado. (Ejemplo en la sección 15.2.)

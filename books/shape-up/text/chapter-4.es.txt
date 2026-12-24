@@ -1,0 +1,257 @@
+# Capítulo cuatro: A partir del hane
+
+## 4.1 Juega hane en la cabeza de dos piedras
+
+[p53-1]
+
+La piedra negra marcada con un triángulo es un ejemplo de la jugada de *hane* (pronunciado «ja-né»), que dobla por el extremo de las piedras del rival dejando un punto de corte.
+
+[p53-2]
+
+Negro 1 es *hane* en la cabeza de dos piedras blancas, y Negro 3 es un segundo *hane*. Cuando funciona, este doble *hane* es una manera potente de jugar.
+
+[p53-3]
+
+Blanco debe defender en 6, así que Negro tiene éxito y dobla a Blanco 90 grados hacia atrás.
+
+[p53-4]
+
+Después de una invasión del 3-3, Negro puede jugar el doble *hane* con 4 y 6, ya que Negro B recupera la esquina si ahora Blanco juega A.
+
+## 4.2 Juega hane en la cabeza de tres piedras
+
+[p54-1]
+
+La jugada de *hane* Negro 1 también sirve para dar mala forma a las piedras blancas,
+
+[p54-2]
+
+sobre todo si, como en este diagrama, Negro puede jugar en ambos extremos.
+
+[p54-3]
+
+Veamos el efecto del doble *hane* en este diagrama. Aunque es menos contundente que en el ejemplo de la sección 4.1, aun así hace que Blanco sienta cierta incomodidad.
+
+[p54-4]
+
+Blanco puede capturar con 4 y 6, pero 7 se infiltra en la esquina. Después de 12, Negro deja esta zona para más tarde. A Blanco A se puede responder con Negro B para disputar un *ko*, pero normalmente Negro haría *atari* por el otro lado, sacrificando sin mayores lamentos.
+
+[p54-5]
+
+He aquí un uso típico del *hane* para sellar el borde inferior.
+
+[p54-6]
+
+Hasta 5, Negro le plantea un problema a Blanco.
+
+[p55-1]
+
+Por lo general, para Blanco estará fuera de cuestión seguir este camino, en el que pierde tres piedras y queda cortado.
+
+[p55-2]
+
+Blanco puede elegir esta manera de sacrificar 6, según lo útil que le sea un rompeescaleras.
+
+[p55-3]
+
+Si la escalera es desfavorable o incómoda para Negro, hay otra jugada que probar. Aquí Negro 5 es afilada: Blanco 6 para resistir (Blanco 10 conecta) normalmente tendrá mal aspecto después de Negro 11.
+
+[p55-4]
+
+Por tanto, Negro puede lograr sellar el borde con 7, al precio de que Blanco mejore su forma de ojos.
+
+[p55-5]
+
+Negro 9 en el diagrama anterior suele preferirse a una conexión colgante, para reducir al mínimo las jugadas de peep de Blanco, como 1 y A aquí.
+
+[p55-6]
+
+A veces Blanco puede jugar 2 de esta manera, un triángulo vacío pero no tan malo, para tomar *sente* y protegerse contra la secuencia de corte Negro A, Blanco B, Negro C por el otro lado.
+
+## 4.3 Jugadas a la nariz y aumento de libertades
+
+[p56-1]
+
+Aquí 1 es una jugada clave *a la nariz* en un combate bastante salvaje. Si Negro resiste jugando 2, Blanco capturará en A o en B.
+
+[p56-2]
+
+Blanco conecta hacia fuera.
+
+Hay una buena razón por la que los principiantes prueban a menudo las jugadas a la nariz; pero hay que ser bastante fuerte para emplearlas como es debido. Aquí hay una idea general que vale la pena.
+
+[p56-3]
+
+Las dos libertades de la cadena de Negro marcadas con N (de nariz) tienen un papel especial. Una jugada negra en cualquiera de ellas aumenta el número de libertades a siete, desde las cinco actuales. Si Negro añade una piedra en las otras libertades, la cadena acabará con seis libertades o con solo cinco. Los puntos N son las direcciones en las que las libertades crecen más deprisa.
+
+[p56-4]
+
+Otro ejemplo, en el que el punto N es la única «nariz»: solo jugando allí puede Negro reunir siete libertades en esta cadena.
+
+Está bastante claro que encontrar los puntos de la nariz es una simple cuestión de contar. Atacar con éxito en ellos exige, en cambio, una habilidad considerable. Aquí ayudan los proverbios del *hane*.
+
+Un programa informático sería capaz de identificar las jugadas a la nariz mucho más deprisa que un ser humano. Los jugadores de go humanos tienen las ventajas de mirar más lejos, al contexto general del combate, y de ser muy selectivos en los tipos de esquemas y heurísticas que aplican. Esto parece pesar más.
+
+[p57-1]
+
+Aquí, en un combate de corte cruzado, la cadena de Blanco tiene un punto de la nariz en N. Es un error de novato, en general, que Negro ataque allí de inmediato.
+
+[p57-2]
+
+Después de Negro 1, Blanco 2 es una jugada muy buena. Ahora Negro tiene de repente un grupo más (el tercero) del que ocuparse. En 4 Blanco puede jugar como se muestra, si Negro no tiene una escalera para capturar la piedra blanca suelta. En cualquier caso, Blanco obtendrá un buen resultado.
+
+«Sé sabio: generaliza», dicen, pero no hay ningún proverbio que diga «juega *hane* en la cabeza de cuatro piedras». Se puede ver que esto se relaciona con la idea de que «cinco libertades en una cadena bastan para la viabilidad táctica», junto con el concepto de la jugada a la nariz.
+
+Podemos evaluar la potencia del *hane* en la cabeza de cuatro piedras simplemente contando.
+
+[p57-3]
+
+Observe que Blanco 1 logra ocho libertades. A partir de ahí, la cadena blanca estará sin duda a salvo de la falta de libertades.
+
+[p57-4]
+
+Aquí la jugada de *hane* negra reduce a Blanco de seis libertades a cinco.
+
+Probablemente Blanco responderá a Negro 1, pero con miras al territorio y la influencia. Contra cadenas con cinco libertades no cabe esperar tácticas afiladas; ya es bastante difícil encontrarlas contra cadenas con cuatro libertades, como ilustra el ejemplo anterior del corte cruzado. Reducir una cadena de seis libertades a cinco no siempre es lo bastante rápido.
+
+## 4.4 No permitas el bulto
+
+[p58-1]
+
+[p58-2]
+
+Esta formación, que puede darse en cualquier parte del tablero, es explosiva en términos de forma. Las jugadas 1 suponen una diferencia neta de cuatro puntos de corte.
+
+[p58-3]
+
+El bulto de la sección 3.5G, es decir, la piedra blanca marcada, es un punto clave en muchas formas.
+
+[p58-4]
+
+Si Negro juega 1 allí, Negro A, Blanco B cargará a Blanco con dos peligrosos puntos de corte. Compare con los diagramas anteriores.
+
+[p58-5]
+
+Negro 4 debería estar en realidad en 5 en este caso, pero Negro 6 es un grave error de forma. Blanco 7 prepara una jugada blanca en A, para la que Negro no tiene ninguna respuesta muy buena. Este es el tipo de bulto que no se le debe permitir al rival.
+
+[p58-6]
+
+Negro 6, jugada en el punto del bulto, protege la forma de Negro y ataca la de Blanco. Si Blanco juega 7 y 9, Negro le plantea a Blanco un problema hasta 16. La pinza de Negro estaría ahora mejor en A, y por eso Negro 4 es errónea.
+
+[p59-1]
+
+Sin embargo, en esta posición el punto del bulto A no es importante para ninguno de los dos jugadores. Negro debe jugar en 1 como se muestra; Negro A, Blanco B, Negro C deja al descubierto un triángulo vacío.
+
+[p59-2]
+
+Blanco 1 se solapa en la práctica con la piedra del triángulo, y viola otro proverbio: **No hagas peep a ambos lados de un nudo de bambú**. Estaría mejor situada en D, ya que Negro no tiene ningún interés en jugar en 1.
+
+## 4.5 No topes hacia el centro
+
+[p59-3]
+
+Blanco 3 es una jugada de *tope*, que golpea de frente a una piedra negra.
+
+[p59-4]
+
+Hasta 12, la forma de Blanco es muy mala. Blanco ha cometido dos veces el mismo tipo de error.
+
+[p59-5]
+
+En general, Blanco 2, que topa hacia el centro, es un esquema de mala forma.
+
+[p59-6]
+
+Aquí la forma de Blanco es pobre. Después del doble *hane* de Negro con 6, Blanco debe defender, en lugar de jugar 9 en A.
+
+## 4.6 Juega en el centro de tres piedras
+
+[p60-1]
+
+Estas próximas secciones son fundamentales, e integran ideas de los cuatro primeros capítulos. Blanco 1 es buena forma para salir. Se anticipa al doble *hane* y prepara una forma de mesa. Esta piedra, colocada simétricamente en el centro de tres piedras, defiende un punto vital.
+
+[p60-2]
+
+La única piedra blanca marcada es además más eficiente que las dos piedras negras marcadas.
+
+[p60-3]
+
+[p60-4]
+
+Los triángulos que forman estas piedras marcadas son ejemplos ideales de forma de ataque (primer diagrama) y de defensa en el punto clave (segundo diagrama).
+
+[p60-5]
+
+Negro toma el punto clave, y la forma de ojos de Blanco desaparece (Blanco A, Negro B deja un ojo falso; Negro 3 se podría omitir).
+
+[p60-6]
+
+Compare con este esquema básico roba-ojos y con la doble mesa (sección 1.1).
+
+## 4.7 Esquemas roba-ojos
+
+[p61-1]
+
+[p61-2]
+
+Después de la sección 4.6, volvemos a examinar ideas planteadas en la sección 2.6. He aquí dos maneras de resistir una jugada roba-ojos. En el segundo diagrama, a Negro A se responde con Blanco B, y a Negro C con Blanco D.
+
+[p61-3]
+
+En este combate, Blanco debería haber jugado 12 en 13. En cuanto Negro juega 13 para hacer una forma de mesa alta, Negro es fuerte y Blanco está en apuros.
+
+[p61-4]
+
+La sencilla jugada Blanco 2, emparentada con las jugadas a la nariz de la sección 4.3, es quizá fácil de pasar por alto en una partida. Corrige la mala forma de Blanco basándose en la posición de la piedra negra marcada.
+
+[p61-5]
+
+Aquí Blanco 2 se mete en problemas, ya que Negro puede cortar sin peligro en 3 sin perder la piedra jugada como 1. La piedra negra marcada le causa a Blanco una falta de libertades.
+
+## 4.8 Elegir la abrazadera
+
+[p62-1]
+
+La conexión de Negro en A, un triángulo vacío, es peor que 2, en el centro de tres piedras.
+
+[p62-2]
+
+Después de 3, la abrazadera en 4 es buena forma, como lo sería una jugada en B.
+
+[p62-3]
+
+Aquí Blanco 7, una abrazadera de mesa, por así llamarla, es muy buena forma. Blanco juega 11 previendo un combate en fuga en el que Blanco A será útil.
+
+[p62-4]
+
+Blanco 3 es una buena abrazadera, que apunta a la vez a A y a B. Negro 4 es una respuesta de buen estilo. Blanco 5 se desarrolla con ligereza.
+
+[p62-5]
+
+La abrazadera más violenta sale perdiendo en comparación con el salto diagonal cuando Blanco corta atravesando. Las piedras de Negro quedan debilitadas por 2. Negro necesita una buena razón para jugar así.
+
+[p62-6]
+
+Las piedras negras están en puntos angulares clave de la forma de ojos de Blanco, y no pierden libertades después de 2.
+
+## 4.9 El salto diagonal: perspectivas de ataque
+
+[p63-1]
+
+Cuando Blanco atraviesa el salto diagonal, este diagrama muestra una buena manera de jugar para Negro. Negro 4 es una jugada ligera, para mantener el ataque.
+
+[p63-2]
+
+Negro 2 es aquí una mala idea, ya que Blanco jugará 3 de todos modos. ¡Evite forzar a su rival a hacer buenas jugadas!
+
+[p63-3]
+
+[p63-4]
+
+Para insistir una vez más: las piedras marcadas están en puntos angulares vitales para la forma de ojos de Blanco. Si Negro está atacando a Blanco, esto supone una diferencia enorme.
+
+[p63-5]
+
+[p63-6]
+
+En estos dos casos prácticos, Negro deja que Blanco conecte (en 5 y en A), pero solo con una pobre forma de ojos. Se suele decir que las jugadas angulares *comprometen* la conexión diagonal del salto diagonal. Hay más sobre el salto diagonal en las secciones 11.2 y 14.3.

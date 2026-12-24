@@ -1,0 +1,175 @@
+# Capítulo uno: Formas de mesa
+
+## 1.1 Tres formas fuertes
+
+Este capítulo presenta varias formas fuertes. La forma fuerte no es la única clase de buena forma, pero es un sitio por donde empezar.
+
+[p11-1]
+
+La forma básica de *mesa*.
+
+[p11-2]
+
+La *doble mesa*, una forma de ojos perfecta, compuesta por dos formas de mesa superpuestas; la segunda está marcada.
+
+[p11-3]
+
+El *nudo de bambú*, que se diferencia de la forma de mesa solo en lo marcado.
+
+[p11-4]
+
+Cuando Blanco juega 2 aquí, el grupo blanco desarrolla una forma perfecta.
+
+[p11-5]
+
+Si la estrategia de Blanco exige empujar después en el centro, esas jugadas son fáciles de encontrar, y la piedra marcada está colocada en el sitio exacto.
+
+## 1.2 Construir mesas
+
+[p12-1]
+
+Negro construye una forma de mesa. El salto de uno de Negro sale de ello reforzado.
+
+[p12-2]
+
+Ahora es probable que Blanco ocupe el punto clave para los ojos.
+
+[p12-3]
+
+Negro juega la firme forma del nudo de bambú con 5, para impedir que Blanco conecte a lo largo del borde.
+
+[p12-4]
+
+Sin la piedra blanca del lado, Negro podría jugar en cambio de esta manera. El punto de corte en A permanece, Negro 5 sirve para quitar una libertad a la cadena de dos piedras de Blanco, y Negro tiene la posibilidad de hacer un ojo jugando en B.
+
+[p12-5]
+
+Como Blanco tiene mala forma, aquí Negro 1 es difícil de responder. Blanco no puede salir bien parado de este combate. Por eso, el punto de corte necesita defensa inmediata.
+
+[p12-6]
+
+En algunos casos Negro puede incluso plantear un obstinado *ko*.
+
+[p13-1]
+
+Considere, en cambio, lo que puede ocurrir si Negro juega 3 como aquí.
+
+[p13-2]
+
+Si Blanco continúa sacrificando una piedra, el resultado de Negro es un fracaso desde el punto de vista de la forma: la piedra negra marcada trabaja poco, está demasiado cerca de un grupo negro que ahora es fuerte. La eficiencia es un factor de primer orden en el go.
+
+[p13-3]
+
+En otras circunstancias Negro puede elegir un plan distinto.
+
+[p13-4]
+
+La intención es sacrificar una piedra. En este diagrama Blanco 8 conecta por debajo de 4. Después de Negro 9, el grupo negro ha desarrollado buena forma en el centro; y el anterior intercambio de las dos piedras marcadas favorece claramente a Negro. La captura de una sola piedra con 4 y 6 es una forma famosa (véase el recuadro siguiente).
+
+### El ponnuki
+
+[p13-5]
+
+Esta forma fuerte, que resulta de la captura de una sola piedra en el centro del tablero, se llama *ponnuki*. Hay un proverbio que dice que **un ponnuki vale treinta puntos**.
+
+A grandes rasgos, esto significa que las tres jugadas blancas (netas: a Negro le han capturado una piedra) que componen la forma valen diez puntos cada una. Eso es normal para las jugadas en plena partida. Pero si el *ponnuki* está confinado, como en el ejemplo que se acaba de mostrar, su influencia es menor, y también su valor.
+
+Cuando se produce en el centro del tablero, un *ponnuki* puede tener una influencia considerable.
+
+[p14-1]
+
+Esta es una posición corriente en la que a Blanco puede convenirle el intercambio de hacer un *ponnuki* a costa de muchos puntos en la esquina. El valor completo de Blanco 2 y 4 se verá en el combate del medio juego.
+
+[p14-2]
+
+Aquí, después de una invasión en 3-3, a Blanco debería convenirle más capturar esa única piedra, como se muestra, aunque Negro recupere entonces la esquina. El grupo blanco formado por el *ponnuki* es bastante robusto: ya tiene una buena forma de ojos, y Blanco probablemente no necesita añadirle una piedra de inmediato.
+
+[p14-3]
+
+En este diagrama Blanco se queda con la esquina, pero Negro tiene buena influencia exterior. Cuando Negro captura con 6, se trata de retirar una piedra atrapada en escalera, antes de que se juegue un rompeescaleras. Además, forma un *ponnuki*. Negro tiene un punto de corte, pero por lo demás una forma gruesa, útil para el combate.
+
+El valor de 30 puntos que el proverbio asigna a un *ponnuki* debe matizarse, como hemos visto, cuando algo le impide ejercer toda su influencia; pero también cuando está demasiado cerca de otra influencia.
+
+## 1.3 La debilidad ante la cuña
+
+[p15-1]
+
+La forma de mesa es a veces peor de lo que sería el nudo de bambú, pues tiene una *debilidad ante la cuña*. En este caso Negro no puede hacer nada cuando Blanco mete una cuña en el punto clave 1.
+
+[p15-2]
+
+No hay manera de cubrir los tres cortes A, B y C.
+
+[p15-3]
+
+Una forma emparentada se ve a menudo en la táctica de la escalera floja. Blanco puede capturar a Negro.
+
+[p15-4]
+
+La colocación 1 está en el punto que corresponde a la debilidad ante la cuña.
+
+[p15-5]
+
+Supongamos que Blanco deja pasar la ocasión de la escalera floja y en su lugar sale arrastrándose en 1. Ahora Negro debe hacer un nudo de bambú.
+
+[p15-6]
+
+La debilidad de la forma de mesa frente a Blanco 5 es evidente. El punto débil en 5 ha permanecido: lo único que cambia es el método para explotarlo (jugar Blanco 3 en 5 es buena forma, pero no captura las piedras de corte de Negro).
+
+## 1.4 La mesa alta
+
+[p16-1]
+
+A esta forma más extendida la llamamos la *mesa alta*.
+
+[p16-2]
+
+Blanco 4 da buena forma a las piedras que salen corriendo hacia el centro.
+
+[p16-3]
+
+La mesa alta puede necesitar una modificación, para mejorar su fuerza por el costado. Cuando Blanco quiere dar importancia al lado superior, esta es una buena manera.
+
+[p16-4]
+
+Jugar 1 de esta manera permite que Negro 2 deje al descubierto algunos puntos débiles.
+
+[p16-5]
+
+Aquí Negro se mete en problemas en cuanto Blanco juega en el punto clave 6.
+
+[p16-6]
+
+Cuando se desarrolla un muro de dos piedras en el centro, el salto de dos exige más previsión que el salto de uno. Después de Blanco 2, Negro puede verse obligado a reforzar, con una jugada como A o B.
+
+[p16-7]
+
+Si aquí Negro salta solo hasta 1, tanto 2 como 3 hacen después buena forma.
+
+## 1.5 Más allá de las formas de mesa
+
+[p17-1]
+
+Aquí Negro puede saltar hacia fuera, en lugar de completar la forma de mesa en A, considerando el intercambio de las dos piedras marcadas como pura ganancia.
+
+[p17-2]
+
+Esta secuencia (Blanco 9 conecta), que pone el acento en capturar piedras, es espantosa para Blanco.
+
+[p17-3]
+
+Con 1, que provoca 2, y luego 3 en vez de A, Blanco hace una forma más ligera.
+
+[p17-4]
+
+Negro sigue atacando en el punto clave, pero Blanco está dispuesto a sacrificar todas las piedras marcadas, a cambio de fuerza exterior.
+
+[p17-5]
+
+En este caso, Blanco 1 sale hacia el centro más rápido que A.
+
+[p17-6]
+
+Negro no puede sacar ventaja con un corte inmediato. Hay una pequeña ganancia en capturas, pero a cambio vendrá una gran pérdida arriba.
+
+El tema común aquí es el juego ligero, sacrificando cuando conviene, más que las sólidas virtudes de la forma de mesa.
