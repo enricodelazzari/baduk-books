@@ -1,0 +1,239 @@
+# Regras do jogo
+
+Os jogadores jogam alternadamente, e o jogador mais fraco fica com as pedras pretas e joga primeiro, a não ser que se tenha concedido um handicap, caso em que o jogador que usa as pedras brancas tem a primeira jogada. (Nos tempos antigos era exatamente o contrário.) Eles colocam as pedras nos pontos vazios de interseção do tabuleiro, ou “Me”, e podem colocá-las onde bem quiserem, com a única exceção do caso chamado “Ko”, que será explicado mais adiante. Uma vez jogadas, as pedras nunca mais são movidas.
+
+O objetivo do jogo de go é assegurar território. Assim como o objetivo do jogo de xadrez não é capturar peças, mas dar xeque-mate no Rei adversário, também no go o objetivo último não é capturar as pedras do adversário, mas dispor as coisas de tal modo que, no fim da partida, as pedras de um jogador cerquem o maior espaço vazio possível. No fim da partida, porém, antes que se calcule a quantidade de espaço vazio, as pedras que foram capturadas são usadas para preencher os espaços vazios reivindicados pelo adversário; isto é, as pedras pretas capturadas são usadas para preencher os espaços cercados pelo jogador que tem as brancas, e vice-versa, e o jogador que tiver a maior quantidade de território depois de usadas dessa maneira as pedras capturadas é o vencedor da partida. Contudo, se os jogadores, temendo um ao outro, apenas cercam partes do tabuleiro sem fazer caso das jogadas do outro, o resultado é uma partida das mais desinteressantes, e os japoneses chamam a isso pelo epíteto desdenhoso de “Ji dori go”, ou “go de tomar terreno”. Tenho notado que os iniciantes deste país às vezes começam a jogar dessa maneira, e é um dos muitos modos pelos quais se pode reconhecer o jogo de um simples novato. As melhores partidas surgem quando os jogadores, em seus esforços para assegurar território, atacam as pedras ou os grupos de pedras um do outro, e precisamos, portanto, saber como uma pedra pode ser capturada.
+
+[pl02-1]
+
+Uma pedra é capturada quando está cercada pelos quatro lados opostos, como se mostra neste diagrama. Quando é capturada, é retirada do tabuleiro.
+
+*Nota desta edição: nos diagramas, as pedras com número são jogadas, na ordem em que são feitas. Aqui Branco 1 é a última das quatro pedras brancas, a que captura; a pedra preta permanece na figura, como no papel. Com os botões abaixo do diagrama, você pode voltar e ver a posição antes da jogada.*
+
+[pl02-4]
+
+Não é necessário que uma pedra esteja cercada também na diagonal, o que tornaria necessárias oito pedras para capturar uma; tampouco quatro pedras colocadas nas interseções diagonais adjacentes fazem que uma pedra seja capturada: elas não atacam diretamente, de modo algum, a pedra no centro. Este diagrama mostra essa situação.
+
+[pl02-2]
+
+[pl02-3]
+
+Uma pedra colocada na borda do tabuleiro pode ser cercada e capturada por três pedras, como se mostra no primeiro destes diagramas, e, se uma pedra é colocada bem no canto do tabuleiro, pode ser cercada e capturada por duas pedras, como se mostra no segundo.
+
+[pl02-5]
+
+[pl02-6]
+
+Na prática, raramente ou nunca acontece que uma pedra ou um grupo de pedras seja cercado pelo número mínimo exigido pela regra, pois nesse caso o jogador cujas pedras estivessem ameaçadas geralmente conseguiria atravessar a linha do adversário. Quase sempre é necessário, para completar a captura, acrescentar pedras de apoio às que são estritamente necessárias. O primeiro destes diagramas mostra quatro pedras cercadas pelo número mínimo de pedras. O segundo mostra o mesmo grupo com o acréscimo de um par de pedras de apoio, que provavelmente se revelariam necessárias numa partida de verdade.
+
+[pl02-7]
+
+[pl02-8]
+
+Segue-se desta regra que as pedras que estão numa mesma linha paralela às bordas do tabuleiro estão conectadas e apoiam-se mutuamente, como no primeiro destes diagramas, ao passo que as pedras que estão numa mesma linha *diagonal* não estão conectadas e não se apoiam, como no segundo. Para cercar pedras que estão na mesma linha, e portanto conectadas, é necessário cercá-las todas a fim de capturá-las, ao passo que pedras dispostas numa linha diagonal, e portanto desconectadas, podem ser capturadas uma de cada vez.
+
+[pl02-3b]
+
+Neste diagrama, se houvesse uma pedra colocada em S 18, ela não estaria conectada com a pedra do canto e não a ajudaria em nada. Por outro lado, como se disse, não é necessário colocar uma pedra branca nesse ponto para completar a captura da pedra do canto.
+
+[pl02-9]
+
+Para capturar um grupo ou uma cadeia de pedras que contenha espaço vazio, é preciso cercá-lo completamente por dentro e por fora; por exemplo, o grupo preto mostrado neste diagrama, embora não tenha esperança de viver se for a vez de Branco, não está, contudo, completamente cercado. Para cercá-lo, é necessário jogar nas três interseções vazias em M 11, N 11 e O 11.
+
+[pl02-10]
+
+O mesmo grupo de pedras é mostrado aqui completamente cercado. (Pode-se dizer de passagem que Branco precisa jogar primeiro em N 11, no diagrama acima, ou as pedras pretas poderão defender-se; compreenderemos isto melhor dentro em pouco.)
+
+Na prática, acontece muitas vezes que uma pedra ou um grupo de pedras seja considerado morto antes de estar completamente cercado, porque, quando se observa que a situação é sem esperança, o jogador em desvantagem o abandona e dirige suas energias a alguma outra parte do tabuleiro. É vantajoso para o jogador em desvantagem abandonar um grupo assim o quanto antes, pois, se continuar a acrescentar pedras ao grupo, perderá não só o território, mas também as pedras acrescentadas. Se as circunstâncias são tais que o adversário tem de responder às suas jogadas no território sem esperança, a perda não é tão grande, pois o adversário vai, entretanto, preenchendo espaços que de outro modo ficariam vazios, e contra um jogador inferior há a possibilidade de que o adversário cometa um descuido e permita que as pedras ameaçadas se salvem. Se, porém, a situação é tão claramente sem esperança que o adversário não está respondendo jogada por jogada, então cada pedra acrescentada a um grupo assim significa uma perda de dois pontos.
+
+No fim da partida, esses grupos de pedras abandonados são retirados do tabuleiro como se tivessem sido completamente cercados e mortos, e não é necessário que o jogador em vantagem de fato cerque e mate um grupo assim. Basta que ele evidentemente possa ser morto. A teoria em que se baseia esta regra é que, se os jogadores jogam alternadamente, nenhum dos lados ganharia vantagem no processo de efetivamente cercar tal grupo, e completá-lo seria apenas perda de tempo. Suponhamos, porém, que um grupo preto se revele, no fim da partida, sem esperança e também completamente cercado, com exceção de um ponto. Surge a questão: pode o jogador das pretas exigir que o adversário jogue no espaço vazio para matar esse grupo? Pois, se pudesse, é evidente que com isso ganharia um “Me”. A resposta é que não pode exigi-lo, e o adversário não é obrigado a jogar nesse ponto, e as pedras sem esperança ou abandonadas são retiradas sem mais jogadas. Poderíamos chamar “mortos” a tais grupos. Podem ser distinguidos das pedras “capturadas”, porque estas últimas são retiradas imediatamente, ao passo que as pedras “mortas” são retiradas apenas no fim da partida.
+
+Como corolário da regra para cercar e capturar pedras, segue-se que um grupo de pedras que contenha duas interseções vazias desconectadas, ou “Me”, não pode ser capturado. Esta não é uma regra à parte. Segue-se necessariamente do método pelo qual as pedras são capturadas. Não obstante, na prática é o *princípio mais importante do jogo*.
+
+[pl03-1]
+
+Para compreender a regra ou o princípio dos dois “Me”, precisamos primeiro examinar a situação mostrada neste diagrama. Ali, se uma pedra preta é jogada em F 15, embora seja jogada numa interseção inteiramente cercada por pedras brancas, ela ainda assim vive, porque, no momento em que é jogada, tem o efeito de matar todo o grupo branco; isto é, uma pedra pode ser jogada numa interseção onde fica completamente cercada se, ao ser jogada, tiver o efeito de cercar completamente as pedras do adversário que já estão no tabuleiro.
+
+[pl03-2]
+
+Se, por outro lado, temos uma situação como a mostrada neste diagrama, uma pedra preta pode, de fato, ser jogada em uma das interseções vazias, mas, quando é assim jogada, o grupo branco não fica completamente cercado, porque ainda resta um espaço por preencher, e a própria pedra preta está morta tão logo toca o tabuleiro, e por isso seria impossível cercar este grupo de pedras brancas a não ser que duas pedras fossem jogadas de uma vez. As pedras brancas, portanto, nunca podem ser cercadas e formam uma posição inexpugnável.
+
+Este é o princípio dos dois “Me”, e, quando o grupo de pedras de um jogador está sob forte pressão e o adversário procura cercá-lo, se ele puder colocar as pedras de modo que restem dois “Me” completos e desconectados, elas estarão salvas para sempre. Não faz diferença se os “Me” vazios estão nas bordas ou nos cantos do tabuleiro, nem quão distantes um do outro possam estar.
+
+[pl03-6]
+
+Este diagrama mostra um grupo de pedras que contém dois “Me” vazios na borda do tabuleiro. Este grupo está perfeitamente a salvo de ataques.
+
+[pl03-5]
+
+Um iniciante poderia perguntar por que o grupo branco mostrado neste diagrama não está a salvo. O problema desse grupo é que, depois que Preto joga em S 9, não há nele “Me” algum, no sentido em que a palavra é usada neste contexto, nem mesmo um “Kageme” como o mostrado no diagrama seguinte, porque um “Me”, para servir à defesa, deve ser uma interseção vazia cercada pelos quatro lados, assim como uma pedra capturada deve estar cercada, e portanto nas bordas do tabuleiro pode ser feito por três pedras, e no canto do tabuleiro por duas pedras, mas é absolutamente necessário, além do número mínimo de pedras que cercam, ter pedras de apoio para guardar contra ataques as pedras que cercam. Isto nos leva àquilo que os japoneses chamam “Kageme”.
+
+[pl03-3]
+
+Nas partidas de verdade, há muitos grupos de pedras que à primeira vista parecem ter dentro de si dois “Me” vazios, mas que, examinados, se revelam vulneráveis a ataques. Um “Me” que tem algo da aparência de completo, mas que é, apesar disso, destrutível, chama-se “Kageme”. “Kage” significa “lascado” ou “incompleto”. Este diagrama é uma ilustração disso. Um iniciante poderia pensar que o grupo branco está a salvo, mas Preto pode matar as seis pedras brancas de cima jogando em E 3, e depois, na jogada seguinte, pode matar as restantes jogando em G 2. Portanto, E 3 não é um “Me” perfeito, mas sim um “Kageme”. G 2 é um “Me” perfeito, mas um só não basta para salvar o grupo. Neste grupo, se a pedra em F 4 ou D 2 fosse branca, haveria dois “Me” perfeitos, e o grupo estaria a salvo. Numa partida disputada, os iniciantes muitas vezes acham difícil distinguir entre um “Me” perfeito e um “Kageme”.
+
+Os grupos de pedras que contêm espaços vazios podem perder-se ou salvar-se conforme se possam ou não formar nesses espaços dois “Me” desconectados, e as jogadas mais interessantes do jogo ocorrem ao longo dos lados e especialmente nos cantos do tabuleiro, na tentativa de formar esses “Me” ou na tentativa de impedir sua formação. O jogador atacante muitas vezes joga dentro do espaço vazio e sacrifica várias pedras com o objetivo último de reduzir o espaço a um só “Me”; e, por outro lado, o jogador que se defende, escolhendo uma interseção feliz, pode tornar impossível que as pedras sejam mortas. Há ocasião para um engenho maravilhoso no ataque e na defesa dessas posições.
+
+[pl03-4]
+
+Um exemplo simples de defesa é mostrado neste diagrama, onde, se for a vez de Branco e ele jogar no canto do tabuleiro em T 19, poderá salvar suas pedras. Se, por outro lado, jogar em qualquer outro lugar, os dois “Me” nunca poderão ser formados. O iniciante faria bem em resolver por si mesmo essa situação.
+
+[pl03-5b]
+
+A série de diagramas que começa aqui mostra o método teórico de reduzir espaços vazios pelo sacrifício de pedras. Esta série é tirada de Korschelt, e a posição tal como surgiu numa partida de verdade é mostrada perto do fim deste capítulo, no diagrama que representa a segunda partida completa. Neste diagrama, o grupo branco é mostrado cercado por fora, e a pedra preta acaba de ser jogada em S 9, deixando o grupo sem esperança.
+
+[pl04-1]
+
+O mesmo grupo é mostrado aqui no lado oposto do tabuleiro, mas Preto acrescentou mais três pedras e poderia matar o grupo branco na jogada seguinte. Portanto, Branco joga em A 12.
+
+[pl04-2]
+
+Surge a situação mostrada neste diagrama, onde o mesmo grupo é mostrado na borda inferior do tabuleiro. Ora, se fosse a vez de Branco, ele poderia salvar seu grupo jogando em J 2.
+
+[pl04-3]
+
+A situação que então surgiria é mostrada aqui, na borda superior do tabuleiro, onde Branco tem três “Me” perfeitos, um a mais do que o necessário.
+
+[pl04-4]
+
+Entretanto, não é a vez de Branco, e Preto joga na interseção cobiçada, e depois acrescenta mais duas pedras, até que surge a situação mostrada neste diagrama. Então Branco precisa outra vez jogar em S 8 para salvar suas pedras da captura imediata.
+
+[pl05-1]
+
+Sobrevém a situação mostrada neste diagrama. Preto joga outra vez em J 18 e acrescenta mais uma pedra.
+
+[pl05-2]
+
+Temos a situação mostrada neste diagrama, onde é evidente que Branco precisa jogar em C 11 para salvar seu grupo da captura imediata, deixando assim apenas dois espaços vazios. É desnecessário levar mais adiante a análise, mas, com o risco de explicar o que é evidente, poder-se-ia observar que Preto jogaria em um desses espaços vazios e, se Branco matasse a pedra (o que não valeria a pena para Branco), Preto jogaria outra vez no espaço assim esvaziado, e cercaria completamente e mataria todo o grupo branco.
+
+Um grupo com cinco “Me” vazios, como se mostra nos diagramas precedentes, é uma situação bem conhecida dos japoneses, a tal ponto que têm uma frase ou um dito especial que se aplica a ela, a saber, “Go moku naka de wa ju san te”, que significa que são precisas treze jogadas para reduzir um grupo que tem cinco desses “Me” no centro.
+
+Como vimos anteriormente, numa partida de verdade este grupo branco seria considerado “morto”, em contraposição a “capturado”, e esta série de jogadas não seria levada a cabo. Branco evidentemente não jogaria dentro do espaço, e não poderia exigir que Preto ali jogasse para completar o cerco efetivo das pedras, e o único propósito de apresentar esta série de diagramas é mostrar teoricamente como as pedras brancas podem ser mortas. No entanto, seria necessário matar essas pedras se a linha preta que as cerca fosse por sua vez atacada (“Semeai”), caso em que poderia haver uma corrida para ver se as pedras brancas de dentro seriam completamente cercadas e mortas antes que o grupo branco de fora conseguisse entrar em contato completo com a linha preta.
+
+As pedras que são sacrificadas para matar um grupo maior são chamadas pelos japoneses “Sute ishi”, de “Suteru”, que significa “lançar ou jogar fora”, e “Ishi”, uma “pedra”.
+
+[pl05-3]
+
+Pode-se notar que, se um grupo contém quatro interseções vazias conectadas em linha, está a salvo, porque, se o adversário tentar reduzi-lo, podem-se formar no espaço dois “Me” desconectados simplesmente jogando uma pedra adjacente à pedra do adversário, como se mostra neste diagrama, onde, se Preto jogar, por exemplo, em K 11, Branco responde em L 11 e assegura os dois “Me”.
+
+[pl05-4]
+
+[pl05-5]
+
+Mesmo que essas quatro interseções vazias conectadas não estejam em linha reta, são, apesar disso, suficientes para o propósito, contanto que o quarto “Me” esteja conectado na extremidade dos três, e os japoneses exprimem isso com o dito “Magari shimoku wa me”, ou quatro “Me” que dobram uma esquina. Tampouco faz diferença se os quatro “Me” conectados estão no centro do tabuleiro ou ao longo da borda. Estes dois diagramas são exemplos de “Magari shimoku wa me”, e ambos estão a salvo.
+
+[pl04-2b]
+
+É interessante, porém, comparar essas situações com a mostrada neste diagrama, que já encontramos, onde a quarta interseção não está conectada na extremidade da linha, grupo que Preto pode matar se for a sua vez, como já vimos.
+
+[pl02-9b]
+
+Se, contudo, um grupo assim contém apenas três interseções vazias conectadas e é a vez do adversário, pode ser morto, porque o adversário, jogando na interseção do meio, pode impedir a formação de dois “Me” desconectados. Já vimos antes um grupo deste tipo, e ele é mostrado aqui outra vez, o qual pode ser morto jogando-se em N 11. Evidentemente, se neste caso for a vez de Preto, o grupo pode ser salvo jogando-se em N 11; evidentemente, também, se Branco, sendo um simples novato, jogar em outro lugar que não N 11, Preto salva as pedras jogando ali e matando a pedra branca.
+
+[pl05-6]
+
+Este diagrama mostra outro grupo que contém apenas três interseções vazias. Estas podem ser mortas, se for a vez de Preto, jogando-se em A 1. Por outro lado, se for a vez de Branco, ele pode salvá-las jogando no mesmo ponto.
+
+Naturalmente, se um grupo de pedras contém um grande número de interseções vazias, está perfeitamente a salvo, a não ser que o espaço vazio seja tão grande que o adversário possa ter a possibilidade de formar dentro dele um grupo vivo de pedras inteiramente novo.
+
+[pl06-1]
+
+Chegamos agora à única exceção à regra de que os jogadores podem colocar suas pedras à vontade em qualquer interseção vazia do tabuleiro. Esta regra é chamada regra do “Ko” e é mostrada neste diagrama. Supondo que seja a vez de Branco, ele pode jogar em D 17 e capturar a pedra preta em C 17, que já está cercada por três lados.
+
+[pl06-2]
+
+Surgiria então a posição mostrada neste diagrama. Agora é a vez de Preto jogar, e, se ele jogar em C 13, a pedra branca que acaba de ser colocada ficará igualmente cercada e poderia ser retirada imediatamente do tabuleiro. A Preto, porém, não é permitido fazê-lo imediatamente; ele precisa primeiro jogar em algum outro lugar, e isso dá a Branco a escolha entre preencher esse espaço (C 13) e defender sua pedra, ou seguir o adversário a alguma outra parte do tabuleiro.
+
+*Nota desta edição: o livro traz “Agora é a vez de Branco jogar”, um erro de impressão, pois é Preto quem jogaria em C 13.*
+
+A razão desta regra a respeito do “Ko” é muito clara. Se fosse permitido aos jogadores capturar e recapturar as pedras como se mostra no diagrama, a série de jogadas seria sem fim, e a partida nunca poderia terminar. É algo como o xeque perpétuo no xadrez, mas os japoneses, em vez de declarar a partida empatada, obrigam o segundo jogador a jogar em outro lugar, permitindo assim que a partida continue. Numa partida de verdade, quando um jogador é impedido pela regra do “Ko” de retomar uma pedra, ele sempre procura jogar em alguma outra parte do tabuleiro onde ameace um grupo de pedras maior do que o envolvido na situação em que ocorre o “Ko”, e assim muitas vezes pode obrigar o adversário a segui-lo até essa outra parte do campo, e depois voltar para retomar o “Ko”. O adversário então jogará em alguma parte do campo, se possível, onde outro grupo possa ser ameaçado, e assim por diante. Às vezes, numa partida renhida, a batalha se trava em torno de um lugar onde ocorre o “Ko”, e o espaço é tomado e retomado várias vezes.
+
+Korschelt afirma que o ideograma de “Ko” significa “talento” ou “habilidade”, no que muito provavelmente se engana, pois ele é traduzido com mais exatidão pela nossa palavra “ameaça”; mas, seja como for, é certamente verdade que a regra do “Ko” dá ocasião para uma grande demonstração de habilidade, e, como os melhores jogadores se aproveitam desta regra com engenho muito maior, é uma boa ideia que o jogador mais fraco evite, tanto quanto possível, as situações em que surge a sua aplicação.
+
+[pl06-3]
+
+[pl06-4]
+
+[pl06-5]
+
+Há uma situação que às vezes surge e que poderia ser confundida com o “Ko”. É quando um jogador captura mais de uma pedra e a pedra atacante fica ameaçada por três lados, ou quando apenas uma pedra é capturada, mas o adversário, ao responder, pode capturar não só a última pedra jogada, mas também outras. Nesses casos, o adversário pode recapturar imediatamente, porque se vê de pronto que não ocorreria uma troca interminável de jogadas (que é o que torna necessária a regra do “Ko”). Uma situação deste tipo é mostrada nestes três diagramas, onde Branco, jogando em C 8 (o primeiro diagrama), captura as três pedras pretas, produzindo a situação mostrada no segundo diagrama, e a Preto é permitido recapturar imediatamente a pedra branca, produzindo o estado de coisas mostrado no terceiro. Os japoneses chamam a essa situação “Ute kaeshi”, que significa “devolver um golpe”. Ela não constitui exceção alguma às regras comuns do jogo, e só precisa ser assinalada porque um iniciante poderia pensar que a regra do “Ko” se aplica a ela.
+
+Trataremos agora da situação chamada “Seki”. “Seki” significa uma “barreira” ou um “impasse”; é uma palavra diferente do “Seki” da expressão “Jo seki”. O “Seki” é também um tanto análogo ao xeque perpétuo. Surge quando um espaço vazio está cercado em parte por pedras brancas e em parte por pedras pretas de tal modo que, se qualquer dos jogadores colocar uma pedra ali dentro, o adversário pode em seguida capturar o grupo inteiro. Nessas circunstâncias, é claro, nenhum dos jogadores deseja colocar uma pedra nessa parte do tabuleiro, e as regras do jogo não o obrigam a fazê-lo. Essa parte do tabuleiro é considerada território neutro, e no fim da partida os “Me” vazios não são contados em favor de nenhum dos jogadores.
+
+[pl06-6]
+
+Este diagrama dá uma ilustração do “Seki”, onde se verá que, se Preto jogar em S 16 ou em T 16, Branco pode matar as pedras pretas do canto jogando no outro ponto, e, se Branco jogar em qualquer dos dois pontos, Preto pode matar as pedras brancas preenchendo o ponto vazio restante.
+
+[pl06-7]
+
+Aqui se mostra o mesmo grupo, no canto inferior, mas a pedra preta do canto foi retirada. A posição agora já não é “Seki”, mas é chamada pelos japoneses “Me ari me nashi”, ou literalmente “tendo ‘Me’, não tendo ‘Me’”. Aqui as pedras brancas estão mortas, porque, se Preto jogar, por exemplo, em T 4, Branco não pode matar as pedras pretas jogando em S 4, pela razão de que o “Me” vazio em T 1 ainda permanece. O iniciante poderia confundir o “Seki” com o “Me ari me nashi”, e, embora um bom jogador não tenha dificuldade em reconhecer a diferença quando a situação surge, às vezes é preciso considerável previdência para jogar de modo a produzir uma ou outra situação.
+
+[pl06-8]
+
+Este diagrama mostra outro grupo que poderia ser confundido com um “Seki”, mas aqui, se Branco jogar em J 19, as pedras pretas podem ser mortas, sendo o que se segue um tanto semelhante ao que vimos na ilustração do “Go moku naka de wa ju san te”.
+
+[pl07-1]
+
+Este diagrama mostra um grande grupo de pedras do qual inevitavelmente resultará um “Seki”. Seria bom que o estudante resolvesse isso por si mesmo. O “Seki” muito raramente ou nunca ocorre em partidas entre bons jogadores, e é raro que ocorra em qualquer partida.
+
+É uma regra do jogo dar aviso quando uma pedra ou um grupo de pedras está a ponto de ser completamente cercado. Para esse fim os japoneses usam a palavra “Atari” (de “ataru”, tocar de leve), que corresponde de muito perto à expressão “gardez” no xadrez. Se esse aviso fosse omitido, o jogador cujas pedras estivessem a ponto de ser capturadas deveria ter o direito de voltar atrás em sua última jogada e salvar, se pudesse, a posição em perigo. Esta regra não é observada tão estritamente como outrora; pertence mais à etiqueta do Japão antigo.
+
+A partida chega ao fim quando as fronteiras dos grupos opostos estão em contato. Isto não significa que o tabuleiro esteja inteiramente coberto, pela razão óbvia de que o espaço dentro dos grupos ou das cadeias de pedras é deixado vazio de propósito, pois essa é a única parte do tabuleiro que conta; mas, enquanto houver algum espaço vazio situado *entre* os grupos opostos, é preciso dispor dele de alguma maneira, e, quando se tiver disposto dele, ver-se-á que os grupos brancos e pretos estão em contato completo.
+
+Bem no fim da partida, encontrar-se-ão nas linhas de fronteira interseções vazias isoladas, ou “Me”, e não faz diferença alguma qual dos jogadores as preenche. São chamadas pelos japoneses “Dame”, que significa “inútil”. (A palavra “Dame” tende a causar confusão quando ouvida pela primeira vez, porque o iniciante logo conclui que se trata de alguma nova espécie de “Me”. Isso nasce apenas de uma coincidência. Tudo o que é inútil ou sem proveito se chama “Dame” em japonês, mas etimologicamente a palavra significa na verdade “olho de cavalo”, pois os japoneses, não sendo admiradores do olhar vazio daquele nobre animal, usaram essa palavra como sinônimo de tudo o que é inútil. Portanto a sílaba “Me” significa de fato um olho, e é a mesma palavra usada para designar as interseções, mas sua presença também aqui é mero acaso.)
+
+É difícil para o iniciante compreender a princípio por que o preenchimento desses “Dame” não traz vantagem alguma a nenhum dos jogadores, e os iniciantes muitas vezes preenchem tais espaços antes mesmo do fim da partida, com o sentimento de que estão ganhando terreno devagar, mas seguramente; e os japoneses têm um dito, “Heta go ni dame nashi”, que significa que não há “Dame” no go dos iniciantes, pois os iniciantes não reconhecem sua inutilidade. Por outro lado, uma jogada necessária às vezes parecerá um “Dame”. As jogadas que podem ser assim confundidas são as jogadas finais de conexão, ou “Tsugu”, onde uma conexão potencial foi feita cedo na partida, mas que precisam ser preenchidas para completar a cadeia. Na Partida ilustrativa número I, os “Dame” são todos indicados, mas é necessário um pouco de prática para que se possa sempre reconhecê-los.
+
+Quando os “Dame” tiverem sido preenchidos, e as pedras mortas retiradas do tabuleiro, não há razão para que os jogadores não passem de imediato a contar qual deles tem a maior quantidade de espaço vazio, descontado, é claro, o número de pedras que perderam, e assim determinem quem é o vencedor. Na prática, porém, os japoneses não o fazem imediatamente, mas, com o fim puramente de facilitar a contagem, o jogador que tem as pedras brancas preenche o território do adversário com as pedras pretas que capturou, até onde elas chegarem, e o jogador que tem as pedras pretas preenche o território do adversário com as pedras brancas que capturou; e em seguida o tabuleiro inteiro é reconstruído, de modo que os espaços vazios formem fileiras de cinco e de dez, para que sejam mais fáceis de contar. Isto na realidade nada tem a ver com o jogo, e é apenas um artifício para tornar mais fácil a contagem dos espaços, mas parece a um novato um processo misterioso, e acrescenta não pouco ao mistério geral de que o fim da partida parece estar cercado quando um ocidental o vê jogado pela primeira vez. Este processo de arrumação chama-se “Me wo tsukuru”. Pode-se acrescentar que, se alguma parte do tabuleiro contém a situação chamada “Seki”, essa parte é deixada como está e não é reconstruída como o resto do tabuleiro.
+
+[pl08-1]
+
+Este diagrama mostra uma partida terminada, na qual os “Dame” foram todos preenchidos, mas as pedras mortas ainda não foram retiradas do tabuleiro. Vejamos primeiro quais das pedras estão mortas. É fácil ver que a pedra branca em N 11 não tem esperança, pois está isolada em todas as direções. O mesmo vale para a pedra branca em B 18. Não é tão fácil ver que as pedras pretas em L e M 18, N, O, P, Q e R 17, N 16 e M e N 15 estão mortas, mas contra um bom jogador elas não teriam esperança de formar os dois “Me” necessários, e por isso se admite que estão mortas; um bom jogador, porém, provavelmente conseguiria defendê-las contra um novato. É ainda mais difícil ver por que o grupo branco irregular de dezoito pedras no lado esquerdo do tabuleiro foi abandonado, mas também ali Branco não tem possibilidade de fazer os dois “Me” necessários. Com o risco de me repetir, assinalarei outra vez que esses grupos de pedras mortas podem ser retirados do tabuleiro sem mais jogadas.
+
+[pl09-1]
+
+Este diagrama mostra a mesma partida depois que as pedras mortas foram retiradas e usadas para preencher os respectivos territórios, e depois que o tabuleiro foi reconstruído de acordo com o método japonês, e ver-se-á que neste caso Preto ganhou por uma pedra. Pode-se chegar igualmente bem a esse resultado contando os espaços no diagrama anterior, mas é mais fácil contá-los neste, depois de feito o “Me wo tsukuru”.
+
+[pl10-1]
+
+Este diagrama mostra outra partida terminada. É de Korschelt, e é interessante porque contém um erro instrutivo. Supõe-se que a partida esteja terminada, e diz-se que a pedra preta em C 18 está morta. Isto não é verdade, porque Preto, jogando em C 17, poderia não só salvar sua pedra, mas matar as quatro pedras brancas do lado esquerdo. Portanto, antes que esta partida esteja terminada, Branco precisa jogar em C 17 para se defender. Isto se chama “Tsugu”. No lado esquerdo do tabuleiro mostra-se um grupo branco que está morto, e cujo método de redução já estudamos em detalhe. No lado direito do tabuleiro há algumas pedras pretas esparsas que estão mortas, porque não têm possibilidade de formar um grupo com os dois “Me” necessários. Pode-se perguntar se é necessário que Branco jogue em C 1 ou E 1 para completar a conexão do grupo no canto, mas ele não é obrigado a fazê-lo, a não ser que Preto resolva jogar em B 1 ou F 1, o que, naturalmente, Preto não faria.
+
+[pl11-1]
+
+Neste diagrama, também esta partida é mostrada tal como reconstruída para a contagem, e ver-se-á que Branco ganhou por duas pedras. Na verdade há aqui um erro de uma pedra, pois Branco deveria ter jogado em C 17, como assinalamos anteriormente.
+
+*Nota desta edição: neste diagrama o livro tem uma pedra preta em G 11, onde na partida terminada há uma branca. Isso não altera a contagem.*
+
+Às vezes, no fim da partida, jogadores de habilidade mediana podem divergir quanto a se resta algo por fazer, e, quando um deles pensa que já não há vantagem a ganhar por nenhum dos lados, diz: “Mo arimasen, aru naraba o yuki nasai”, isto é, “Creio que nada mais há a fazer; se você acha que pode ganhar alguma coisa, pode jogar”, e às vezes permitirá que o adversário jogue duas ou três vezes seguidas, reservando-se o direito de intervir se julgar que há a possibilidade de o adversário reanimar um grupo que aparentemente está morto.
+
+Nenhuma parte das regras do jogo me foi mais difícil de compreender do que os métodos empregados no final, e especialmente a regra a respeito da retirada das pedras mortas sem cercá-las de fato, mas espero ter tornado essa regra suficientemente clara nos exemplos precedentes. Além disso, nem sempre é fácil dizer se as pedras estão mortas ou vivas. Há um pequeno poema, ou “Hokku”, em japonês, que diz assim:
+
+“Iki shini wo / Shiranu nonki no / Go uchi kana”,
+
+o que se poderia traduzir como “Oh! que espécie de jogador de go é aquele que não sabe se suas pedras estão vivas ou mortas!” Mas, embora o autor japonês deste “Hokku” talvez tenha considerado isso coisa simples, o estudante ocidental do jogo provavelmente não compartilharia sua opinião. Um exemplo disso é dado pelas possibilidades da pedra preta supostamente morta em C 18 na segunda das partidas terminadas, e creio que seria mais justo afirmar que a habilidade de um bom jogador de go se mostra com maior clareza em sua capacidade de reconhecer de imediato se um grupo está morto ou pode ser salvo; o estudo do nosso capítulo sobre Problemas dará outras ilustrações da dificuldade e da delicadeza de tais decisões.
+
+[pl12-1]
+
+Chegamos agora à questão dos handicaps. Os handicaps são concedidos pelo jogador mais forte, que permite ao jogador mais fraco colocar um certo número de pedras no tabuleiro antes que a partida comece, e vimos no capítulo sobre a Descrição do tabuleiro que essas pedras são colocadas nas nove interseções marcadas com um ponto. Quando se concede uma pedra, é costume colocá-la no canto superior direito. Quando se concede uma segunda pedra, ela é colocada no canto inferior esquerdo. Quando se concede uma terceira pedra, ela é colocada no canto inferior direito. A quarta é colocada no canto superior esquerdo. A quinta é colocada no centro, ou “Ten gen”. Quando se concedem seis, a do centro é retirada, e a quinta e a sexta são colocadas nas bordas esquerda e direita do tabuleiro, na linha 10. Quando se concedem sete, essas pedras permanecem, e a sétima pedra é colocada no centro. Quando se concedem oito, a pedra do centro é outra vez retirada, e a sétima e a oitava pedras são colocadas nos “Seimoku” da linha K. Quando se concede a nona, ela é de novo colocada no centro do tabuleiro.
+
+*Nota desta edição: no diagrama, os números mostram a ordem das pedras; a quinta, e depois a sétima, são colocadas primeiro no centro, onde está o 9. Os triângulos perto dos cantos são os “Furin”, na ordem R 17, C 3, R 3, C 17, e os que estão em volta do centro são os “Naka yotsu”. O livro traz o terceiro “Furin” em Q 3, um erro de impressão.*
+
+Entre jogadores de habilidade razoável nunca se concedem mais de nove pedras, mas, quando a disparidade entre os jogadores é grande demais, às vezes se concedem outras quatro pedras. São colocadas logo por fora dos “Seimoku” dos cantos, como se mostra no diagrama, e essas pedras extras são chamadas handicaps “Furin”. “Furin” significa “sininho”, pois essas pedras sugerem aos japoneses os sinos que pendem dos beirais nos cantos de um templo japonês. Quando a disparidade entre os jogadores é de fato muito grande, às vezes se concedem ainda quatro pedras, e, quando concedidas, são colocadas na diagonal, a meio caminho entre os “Seimoku” dos cantos e o centro. Essas quatro pedras são chamadas “Naka yotsu”, ou “as quatro pedras do meio”, mas tal handicap só poderia ser dado ao mais simples dos novatos.
+
+Completamos assim um exame de todas as regras propriamente ditas do jogo, e talvez convenha resumi-las para que se veja claramente sua real simplicidade; em poucas palavras, são as seguintes:
+
+1. O objetivo do jogo é obter território vazio.
+
+2. As pedras são colocadas nas interseções e em qualquer interseção vazia que o jogador escolher (exceto no caso do “Ko”). Depois de jogadas, não são movidas outra vez.
+
+3. (*a*) Diz-se que uma ou mais pedras compactamente cercadas pelas pedras do outro lado estão capturadas, e são retiradas imediatamente do tabuleiro.
+
+(*b*) As pedras que, embora não estejam de fato cercadas, podem inevitavelmente ser cercadas, estão mortas e podem ser retiradas do tabuleiro no fim da partida sem mais jogadas.
+
+(*c*) As pedras capturadas ou mortas são usadas para preencher o território do adversário.
+
+4. A partida termina quando os grupos de pedras opostos estão em contato absoluto (sendo o caso do “Seki” a única exceção).
+
+Não é possível imaginar um jogo de regras mais simples, ou cujos elementos sejam mais fáceis de adquirir.
+
+Voltaremos agora nossa atenção para algumas considerações sobre os melhores métodos de jogo, e sobre certas jogadas e formações que ocorrem em toda partida, e também sobre os nomes que em japonês se usam para designar essas coisas.

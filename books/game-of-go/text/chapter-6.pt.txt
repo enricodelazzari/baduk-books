@@ -1,0 +1,157 @@
+# Partida ilustrativa número II
+
+Branco: Murase Shuho, sétimo grau.
+
+Preto: Uchigaki Sutekichi, quinto grau.
+
+Esta partida foi tirada de Korschelt, e as notas são dele. Em algumas destas notas se encontrarão meras repetições de matéria que inseri nos capítulos precedentes, ou que se encontrará mais adiante no capítulo sobre o “Joseki”. Estas notas são, porém, muito completas e valiosas, e um pouco de repetição pode ter o efeito de auxiliar a memória do estudante, e não fará mal. Contrariamente ao costume, esta partida foi jogada sem handicaps.
+
+[pl15-1]
+
+**1.** Preto R 16. No começo da partida ocupam-se primeiro os cantos e as bordas, porque é ali que se podem mais facilmente tomar posições que não podem ser mortas, e que também contêm território. Das bordas e dos cantos o jogador avança em direção ao centro. Este processo se repete em todas as partidas.
+
+**3.** Preto Q 3. Ao tomar um canto que ainda está vazio há uma escolha entre sete pontos; *por exemplo*, no canto designado como D 4, estes pontos são D 3, D 4, D 5, C 4, C 5, E 3 e E 4. Por outro lado, C 3 e E 5 são ruins, porque o território que se obtém com C 3 é pequeno demais, e a E 5 o adversário responderia com D 4, por meio do qual E 5 ficaria isolado da borda. Das jogadas que são boas, D 3–C 4 são as mais seguras e as usadas com mais frequência. E 4–D 5 eram antigamente as jogadas favoritas, mas as precedentes são hoje preferidas a elas. E 3–C 5 raramente são usadas. Tudo isto, naturalmente, aplica-se aos pontos correspondentes nos outros três cantos.
+
+**4.** Branco P 17. O ataque também poderia começar em P 16.
+
+[pl15-2]
+
+**6.** Branco Q 6. Correspondendo à nº 4, esta jogada deveria ter sido feita em R 5 ou Q 5, mas Branco joga em Q 6, porque, se jogasse em Q 5, Preto teria respondido em R 10 ou R 9, e mais tarde se teriam seguido Branco P 5 e Preto O 4, com o resultado de que Branco não tem nada, enquanto Preto obteve duas posições, uma em O–Q e a outra em R.
+
+[pl15-6a]
+
+**7.** Preto O 4. Os iniciantes teriam respondido a Q 6 com Q 5 ou R 5. Atacam o adversário de perto desde o começo, porque não conseguem abarcar de um só olhar o campo inteiro. Todo o seu esforço é absorver a última pedra que ele jogou. Quando dois iniciantes jogam um contra o outro, a batalha avança lentamente de um canto para o resto do tabuleiro, e um lado do tabuleiro fica inteiramente cheio de pedras, enquanto o outro está completamente vazio. Isto é sinal certo de mau jogo. No começo os bons jogadores espalham as suas pedras pelo tabuleiro tanto quanto possível, e evitam os conflitos cerrados.
+
+**8.** Branco D 15. A posição D 15–D 17 é muito forte, e os jogadores gostam de tomá-la. Isto se aplica, naturalmente, às posições correspondentes em outras partes do tabuleiro, das quais há sete; *isto é*, C 16–E 16, Q 3–Q 5 etc. Tão logo um jogador obtém uma posição desse tipo, o seu adversário muitas vezes toma uma posição semelhante na jogada seguinte, a fim de contrabalançar a vantagem assim obtida; isto é algo parecido com o roque no xadrez.
+
+[pl15-3]
+
+**10.** Branco C 10. Se Branco não ocupasse este ponto, poderíamos ter a seguinte continuação:
+
+[pl15-10a]
+
+E Preto leva vantagem, porque as pedras de Branco em C 7–E 7 só podem obter um “Me” na borda do tabuleiro, e mais tarde terão de procurar uma conexão com algum outro grupo. Acossando constantemente tais grupos em perigo, muitas vezes se obtém território.
+
+**11.** Preto R 13. Em vez de tomar esta posição segura na linha R, Preto deveria ter atacado a pedra branca em P 17 com L 17, e desse modo Preto teria obtido posições tanto na linha 17 como na linha R.
+
+**12.** Branco C 5. Branco vê que Preto joga com excessiva cautela, e por isso o desafia com um ataque audaz, mas prematuro, que dá a toda a partida o seu caráter.
+
+[pl15-4]
+
+**20.** Branco H 3. Assim que Preto responder a esta jogada, Branco tomará território à direita ou à esquerda de H 3.
+
+**21.** Preto G 2. É jogada com muita cautela. K 3 teria provavelmente sido melhor. Nesse caso Branco teria jogado em H 5 para salvar H 3, ao que se teria seguido isto:
+
+[pl15-21a]
+
+Ou Branco teria respondido em K 4.
+
+**22.** Branco M 3. Duas pedras que se apoiam mutuamente na borda do tabuleiro e formam uma posição não podem estar separadas por mais de dois espaços; por exemplo, R 13–R 16. Nesse caso o adversário não pode isolar uma da outra. (Korschelt insere aqui continuações semelhantes às que mostramos em um capítulo precedente.) Portanto, as jogadas 20 e 22 de Branco destinam-se apenas a preencher território que de outro modo caberia a Preto, e não têm o propósito de formar um novo grupo.
+
+[pl15-5]
+
+**23.** Preto H 2. A única resposta correta teria sido K 3, que teria separado as pedras nº 20 e 22 de Branco.
+
+**24.** Branco M 5. Branco procura formar uma conexão com a nº 6, o que Preto frustra com a sua jogada vinte e cinco. É da maior importância impedir a união de grupos que o adversário formou na borda, para que permaneçam fracos e exijam defesa contínua.
+
+O jogador que tem o “Sente” a maior parte do tempo será geralmente o vencedor.
+
+**26.** Branco Q 9. É muito necessária para não entregar a Preto todo o lado direito.
+
+**27.** Preto K 17. Todos os bons jogadores concordam que a 27 não deveria ter sido jogada em K 17, mas em L 17. Isto é difícil de entender, porque K 17 pode ser apoiada de ambos os lados em G 17 e N 17, mas L 17 é melhor porque Preto deveria ocupar-se não apenas em tomar uma posição, e sim, mais particularmente, em matar a pedra nº 4, de Branco. Na sequência, K 17 é de fato capturada por Branco.
+
+**28.** Branco H 17. Esta jogada tem o efeito de abandonar a pedra nº 4 em P 17. Depois da jogada vinte e nove de Preto, em N 17, a nº 4 ainda poderia escapar por meio de P 15, mas abandoná-la traz mais território em outra parte do que o que ali se perde. É um recurso favorito dos jogadores fortes abandonar aparentemente uma posição ao adversário depois de primeiro prepará-la de modo que por fim possa viver, ou de modo que possa depois ajudar a cercar um dos grupos do adversário. A posição abandonada muitas vezes desperta de novo para a vida se o adversário mais fraco deixa que o grupo com que a cerca seja ele mesmo cercado e capturado antes de se completar a captura da posição abandonada.
+
+[pl15-6]
+
+**32.** Branco K 3. Talvez tivesse sido melhor jogar em G 8. Então, se Preto respondesse em H 7, Branco poderia jogar em G 10, e o território branco nas vizinhanças da linha D seria muito grande. Certamente nesse caso H 3 teria sido abandonada, mas não M 3–M 5. Como a 32, K 3, é puramente defensiva, Preto passa ao ataque, e reduz consideravelmente o território branco nas vizinhanças da linha D.
+
+[pl15-32a]
+
+*Nota desta edição: o livro traz aqui C 10 em vez de G 10, mas já há uma pedra branca em C 10 (jogada 10); G 10 é a leitura mais provável.*
+
+[pl15-7]
+
+**42.** Branco G 6. Se esta jogada não tivesse dividido os grupos pretos, Preto ter-se-ia tornado poderoso demais.
+
+**44.** Branco E 9. Isto conecta as duas partes da posição de Branco, conexão que estava ameaçada pela pedra nº 33, de Preto. Além disso, o “Sente” permanece com Branco, porque Preto não pode permitir que a sua posição seja invadida por F 10.
+
+[pl15-8]
+
+**52.** Branco R 11. O iniciante estranhará que 52, Q 15, não tenha seguido 51, R 15. É que daí resultaria 53, R 10–54, R 9, e Branco ficaria em desvantagem. As jogadas 46–52 são parte de um plano profundamente meditado da parte de Branco. Preto podia permitir-se não fazer caso da nº 4 enquanto ela estava sozinha. Em seguida Branco a aumenta com as nº 48 e 50, e Preto precisa aceitar o sacrifício, porque do contrário as nº 27–29 ficam ameaçadas. Com este sacrifício Branco obtém o território ao redor da nº 27, e tem também uma oportunidade de aumentar a sua posição na linha Q com a sua jogada cinquenta e dois.
+
+[pl15-52a]
+
+**54.** Branco M 16. Na jogada cinquenta e três Preto procede à captura das nº 4, 48 e 50, enquanto Branco, na sua jogada cinquenta e quatro, encurrala a nº 27.
+
+**55.** Preto H 16. Branco não faz caso desta jogada porque Preto precisa responder às jogadas cinquenta e seis e cinquenta e oito de Branco a fim de salvar as nº 29 e 53.
+
+[pl15-9]
+
+**67.** Preto P 16. Isto é necessário para evitar a seguinte continuação:
+
+[pl15-67a]
+
+E Branco leva vantagem.
+
+[pl15-10]
+
+**73.** Preto E 15. É da máxima importância para Preto ocupar este ponto, pois do contrário Branco penetraria longe no seu território através desta abertura. Ele vai primeiro, porém, na sua jogada setenta e um, a R 5, porque Branco precisa responder, e só então joga a 73, porque com esta jogada perde o “Sente”. Preto poderia também ter ocupado S 5, ao que Branco teria respondido com S 6, porque do contrário teria ocorrido a seguinte continuação:
+
+[pl15-73a]
+
+E a posição de Branco é desfeita. É porque Preto jogou em E 15 com demasiada pressa e sem primeiro ocupar S 5 que Branco pode desfazer a posição de Preto com a série de jogadas nº 74–82.
+
+**74.** Branco Q 5. Murase Shuho pensava que a 74 era uma má jogada e que S 5 teria sido melhor. A partida teria então continuado da seguinte maneira:
+
+[pl15-74a]
+
+Ele pensava também que as jogadas 76–82 de Branco eram ruins, porque nada em particular se conseguia separando O 4 de O 6, visto que era impossível matá-las.
+
+[pl15-11]
+
+[pl15-12]
+
+**91.** Preto E 5. Preto jogou neste ponto porque do contrário E 6–F 6 morreriam; assim: Branco E 5, Preto F 5 captura, Branco E 5 retoma.
+
+[pl15-91a]
+
+**93.** Preto G 4. Isto se destina a assegurar H 2, G 2 e G 3. A maneira mais simples de fazê-lo seria jogar em F 2, mas G 4 ganha mais seis “Me” porque F 3–F 4 podem ser consideradas capturadas.
+
+**94.** Branco H 14. Deste ponto em diante preenche-se o território no centro. Preto e Branco parecem obtê-lo em partes mais ou menos iguais.
+
+[pl15-13]
+
+[pl15-14]
+
+**121.** Preto A 7. Esta jogada é digna de estudo.
+
+[pl15-15]
+
+[pl15-16]
+
+**152.** Branco M 6. Não em M 7, porque isso levaria à perda de K 8–L 8.
+
+[pl15-17]
+
+[pl15-18]
+
+Até aqui vai o registro da partida na revista de go publicada por Murase Shuho. Um bom jogador pode agora prever o resultado ao custo de um pequeno esforço. Preto ganhou por cinco pontos.
+
+Segundo a opinião de Korschelt, o jogo teria prosseguido da seguinte maneira:
+
+[pl15-19]
+
+**203.** Preto J 19. Captura.
+
+[pl15-20]
+
+[pl15-21]
+
+As pedras que ainda se hão de jogar são “Dame”. Ao jogá-las nenhum “Me” pode ser ganho ou perdido, e na maior parte dos casos não faz diferença se são preenchidos por Preto ou por Branco. São os seguintes:
+
+O 15, N 16, H 5, H 6, F 13, E 13, H 9, H 15, F 10, E 12.
+
+*Nota desta edição: a lista do livro repete alguns pontos (H 5, H 15, F 10 e E 13) e omite H 9.*
+
+Preto tem sessenta e quatro “Me” e Branco cinquenta e sete “Me”.

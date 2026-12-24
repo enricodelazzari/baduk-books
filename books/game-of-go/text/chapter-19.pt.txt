@@ -1,0 +1,3 @@
+# Problemas: conectar grupos
+
+O problema aqui é forçar uma conexão entre um grupo pequeno, com “Me” insuficientes, e algum grupo maior.

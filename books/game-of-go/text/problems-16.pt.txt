@@ -1,0 +1,205 @@
+# Exercícios: matar grupos
+
+## Problema 1
+
+[pl41-a]
+
+Branco joga.
+
+[right]
+
+[pl41-a-1]
+
+## Problema 2
+
+[pl41-b]
+
+Preto joga.
+
+[right]
+
+[pl41-b-1]
+
+[pl41-b-2]
+
+## Problema 3
+
+[pl41-c]
+
+Preto joga.
+
+[right]
+
+[pl41-c-1]
+
+## Problema 4
+
+[pl41-d]
+
+Branco joga.
+
+[right]
+
+[pl41-d-1]
+
+## Problema 5
+
+[pr15-5]
+
+Branco joga.
+
+[right]
+
+[pr15-5-1]
+
+## Problema 6
+
+[pr15-6]
+
+Preto joga.
+
+[right]
+
+[pr15-6-1]
+
+[pr15-6-2]
+
+[pr15-6-3]
+
+## Problema 7
+
+[pr15-7]
+
+Branco joga.
+
+[right]
+
+[pr15-7-1]
+
+## Problema 8
+
+[pr15-8]
+
+Preto joga.
+
+[right]
+
+[pr15-8-1]
+
+## Problema 9
+
+[pr15-9]
+
+Branco joga.
+
+[right]
+
+[pr15-9-1]
+
+[pr15-9-2]
+
+## Problema 10
+
+[pr15-10]
+
+Preto joga.
+
+[right]
+
+[pr15-10-1]
+
+[pr15-10-2]
+
+## Problema 11
+
+[pr15-11]
+
+Branco joga.
+
+[right]
+
+[pr15-11-1]
+
+## Problema 12
+
+[pr15-12]
+
+Preto joga.
+
+[right]
+
+[pr15-12-1]
+
+[pr15-12-2]
+
+## Problema 13
+
+[pr15-13]
+
+Branco joga.
+
+[right]
+
+[pr15-13-1]
+
+## Problema 14
+
+[pr15-14]
+
+Preto joga.
+
+[right]
+
+[pr15-14-1]
+
+[pr15-14-2]
+
+## Problema 15
+
+[pr15-15]
+
+Branco joga.
+
+[right]
+
+[pr15-15-1]
+
+## Problema 16
+
+[pr15-16]
+
+Preto joga.
+
+[right]
+
+[pr15-16-1]
+
+## Problema 17
+
+[pr15-17]
+
+Preto joga.
+
+[right]
+
+[pr15-17-1]
+
+## Problema 18
+
+[pr15-18]
+
+Branco joga.
+
+[right]
+
+[pr15-18-1]
+
+## Problema 19
+
+[pr15-19]
+
+Branco joga.
+
+[right]
+
+[pr15-19-1]

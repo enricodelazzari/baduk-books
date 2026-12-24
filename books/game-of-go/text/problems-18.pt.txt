@@ -1,0 +1,123 @@
+# Exercícios: ataques recíprocos (“Semeai”)
+
+## Problema 1
+
+[pl43-a]
+
+Branco joga.
+
+[right]
+
+[pl43-a-1]
+
+## Problema 2
+
+[pl43-b]
+
+Preto joga.
+
+[right]
+
+[pl43-b-1]
+
+## Problema 3
+
+[pl43-c]
+
+Preto joga.
+
+[right]
+
+[pl43-c-1]
+
+## Problema 4
+
+[pl43-d]
+
+Branco joga.
+
+[right]
+
+[pl43-d-1]
+
+## Problema 5
+
+[pr17-5]
+
+Branco joga.
+
+[right]
+
+[pr17-5-1]
+
+## Problema 6
+
+[pr17-6]
+
+Preto joga.
+
+[right]
+
+[pr17-6-1]
+
+## Problema 7
+
+[pr17-7]
+
+Branco joga.
+
+[right]
+
+[pr17-7-1]
+
+## Problema 8
+
+[pr17-8]
+
+Preto joga.
+
+[right]
+
+[pr17-8-1]
+
+## Problema 9
+
+[pr17-9]
+
+Branco joga.
+
+[right]
+
+[pr17-9-1]
+
+*Nota desta edição: o livro traz B 5 para a jogada 9, onde já há uma pedra branca. A 5 protege a pedra em A 4, e o grupo preto está perdido.*
+
+## Problema 10
+
+[pr17-10]
+
+Preto joga.
+
+[right]
+
+[pr17-10-1]
+
+## Problema 11
+
+[pr17-11]
+
+Preto joga.
+
+[right]
+
+[pr17-11-1]
+
+## Problema 12
+
+[pr17-12]
+
+Branco joga.
+
+[right]
+
+[pr17-12-1]

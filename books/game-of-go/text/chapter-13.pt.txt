@@ -1,0 +1,221 @@
+# Aberturas
+
+Apresentaremos agora dez exemplos de *aberturas*, a serem distinguidas dos “Joseki”. Como já foi dito, são de Murase Shuho. Nestes exemplos supõe-se que Preto faça as melhores jogadas possíveis, e por isso Branco se acha sempre em desvantagem.
+
+## Abertura I
+
+Preto tem um handicap de quatro pedras.
+
+[pl25-1]
+
+**8.** Preto R 10. Antigamente, num caso como este, Preto jogava em R 7. Essa jogada respondia à jogada de Branco em O 3 e ao mesmo tempo atacava de longe as pedras de Branco em R 14 e R 15. É melhor encerrar estas duas últimas pedras com a jogada do texto.
+
+[pl25-2]
+
+**16.** Preto P 10. Esta jogada é melhor que R 7.
+
+[pl25-3]
+
+**18.** Preto R 4. Esta jogada é melhor que Q 3, a qual, embora isole O 3 e R 3, deixaria fraca a pedra de Preto em R 10.
+
+**28.** Preto Q 18. Preto se dá por muito satisfeito em ter apenas os dois “Me” necessários neste canto, porque tem um território muito maior à esquerda.
+
+[pl25-4]
+
+**33.** Branco M 4. Esta jogada é melhor que O 7, porque nesse caso Preto poderia continuar em N 3. Q 6 é um “Sute ishi” ou pedra sacrificada. Tem o efeito de forçar Preto a jogar a 34 em O 8, e mais adiante ajudará a estreitar ainda mais o território de Preto. Ao mesmo tempo, todo ataque de fora contra a posição preta se tornaria mais eficaz pela presença desta pedra. É possível que ela também possa ser usada mais tarde num “Ko”. Preto faz suas jogadas 36, 38 e 40 a fim de assegurar sua posição, que está enfraquecida pela presença da pedra branca em Q 6.
+
+[pl25-5]
+
+**49.** Branco R 18. Os iniciantes jogariam em S 16 ou Q 17.
+
+## Abertura II
+
+Preto tem um handicap de quatro pedras.
+
+[pl26-1]
+
+[pl26-2]
+
+**28.** Preto Q 6. Esta jogada tem o mesmo efeito que R 6.
+
+[pl26-3]
+
+**40.** Preto C 11. Esta jogada é muito importante, porque impede que a pedra em C 12 se conecte com a que está em C 8.
+
+[pl26-4]
+
+## Abertura III
+
+Preto tem um handicap de três pedras.
+
+[pl27-1]
+
+**8.** Preto M 5. A seguinte também é boa.
+
+[pl27-v]
+
+Branco joga em Q 8 para impedir que Preto jogue em R 5.
+
+[pl27-2]
+
+**16.** Preto R 11. Preto não pode jogar em R 5 sem ver P 3 e 4 isoladas.
+
+[pl27-3]
+
+*Nota desta edição: na figura do livro, a pedra da jogada 29 é preta por engano.*
+
+[pl27-4]
+
+**39.** Branco B 14. A resposta comum a esta jogada é A 14, mas desta vez Preto não pode jogar assim, visto que Branco continuaria em B 12 e desse modo ameaçaria as pedras pretas em C 8 e D 11.
+
+**45.** Branco A 15. Preto não podia ocupar A 14 nas jogadas 42 e 44.
+
+**50.** Preto G 2. Esta jogada é necessária para a segurança da posição preta, e ao mesmo tempo Preto não perde o “Sente” com ela.
+
+## Abertura IV
+
+Preto tem um handicap de três pedras.
+
+[pl28-1]
+
+**7.** Branco R 7. Antigamente, neste caso, Branco jogava em L 3 e Preto respondia em Q 6.
+
+[pl28-2]
+
+[pl28-3]
+
+**27.** Branco C 14. Com esta jogada Branco abandona P 3 e 4. Se ele respondesse a Preto L 3, a continuação seria:
+
+[pl28-v]
+
+Preto tem uma vantagem decisiva.
+
+[pl28-4]
+
+**44.** Preto K 2. A importância desta jogada, quando um território tem apenas a proteção de L 3–L 5, já foi comentada antes.
+
+## Abertura V
+
+Preto tem um handicap de duas pedras.
+
+[pl29-1]
+
+**9.** Branco C 8. F 17 é igualmente boa. A continuação seria então:
+
+[pl29-v]
+
+*Nota desta edição: daqui em diante a abertura prossegue depois da jogada 12, com Branco C 8 como jogada 9.*
+
+[pl29-2]
+
+**22.** Preto Q 4. Esta jogada e a 24 em R 2 são necessárias por causa das pedras brancas na linha L.
+
+[pl29-3]
+
+**28.** Preto F 12. Esta jogada é muito boa; do contrário Branco joga em E 16 e irrompe na posição preta.
+
+**33.** Branco S 2. Se Preto jogar em R 9, esta jogada é necessária para a segurança do grupo branco.
+
+[pl29-4]
+
+**51.** Branco G 2. Esta é uma bela jogada. Por meio dela Preto é obrigado a jogar em K 2 e Branco pode ocupar F 5 na jogada 53 e assim escapar, ao passo que sem G 2 Branco só poderia ter jogado em F 4, e então Preto poderia ter cortado a retirada em F 6.
+
+## Abertura VI
+
+Preto tem um handicap de duas pedras.
+
+[pl30-1]
+
+**14.** Preto L 17. Preto poderia impedir a jogada seguinte de Branco, em E 15, jogando a 14 em G 15.
+
+[pl30-2]
+
+**19.** Branco F 15. O “Shicho” é impossível porque Branco já ocupa Q 3.
+
+**20.** Preto H 16. Esta jogada torna segura a posição preta.
+
+[pl30-3]
+
+[pl30-4]
+
+**50.** Preto J 3. Branco não podia ocupar este ponto sem pôr em perigo a posição de cima.
+
+**56.** Preto L 5. Preto não precisa defender mais sua posição E 17–P 10, porque ela certamente tem dois “Me”.
+
+## Abertura VII
+
+Sem handicap.
+
+[pl31-1]
+
+**12.** Branco O 3. A partir daqui a partida poderia continuar assim:
+
+[pl31-v]
+
+Mas isto é ruim para Preto.
+
+[pl31-2]
+
+**15.** Preto N 4. M 3 seria igualmente boa.
+
+**20.** Branco C 11. Branco abandona as pedras em E 3 e G 3. Se ele jogasse em G 4, Preto responderia em C 11 com uma vantagem grande demais.
+
+**27.** Preto J 5. Agora as duas pedras brancas estão isoladas.
+
+[pl31-3]
+
+**29.** Preto L 15. Preto não pode se aventurar mais para dentro.
+
+## Abertura VIII
+
+Sem handicap.
+
+[pl32-1]
+
+[pl32-2]
+
+[pl32-3]
+
+**45.** Preto R 11. Captura.
+
+**46.** Branco M 5. Esta jogada é necessária porque a posição de Preto acima dela se tornou forte.
+
+**47.** Preto O 13. A continuação seria agora ou 48 P 13, 49 O 15, ou 48 O 15, 49 P 13.
+
+## Abertura IX
+
+Sem handicap.
+
+[pl33-1]
+
+**10.** Branco C 11. Branco não pode jogar a 10 em G 3 porque Preto então ocuparia C 11.
+
+**18.** Branco C 8. Abandonando a pedra em C 15.
+
+[pl33-2]
+
+**25.** Preto R 9. Se a 25 fosse jogada em Q 8, o resultado seria 26 R 8.
+
+**33.** Preto S 7. Esta jogada garante uma conexão entre as pedras em R 5 e R 9.
+
+[pl33-3]
+
+**34.** Branco E 4. Esta jogada salva a nº 4.
+
+**44.** Branco N 13. Isto impede Preto de cortar em N 15 e Q 13.
+
+## Abertura X
+
+Sem handicap.
+
+[pl34-1]
+
+[pl34-2]
+
+**19.** Preto H 18. Esta jogada é muito melhor que G 17.
+
+[pl34-3]
+
+**33.** Preto G 12. H 14 seria ruim.
+
+**46.** Branco R 17. Um sacrifício.

@@ -1,0 +1,241 @@
+# Partida ilustrativa número III
+
+Preto: Ito Kotaro, quinto grau.
+
+Branco: Karigane Junichi, sexto grau.
+
+Esta partida foi jogada em Tokio por volta de janeiro de 1907, e é uma bela ilustração da regra do “Ko”. Não se deram handicaps.
+
+[g3-1]
+
+**1.** Preto C 4. (“Komoku”.) Preto, sendo o jogador mais fraco, adota uma abertura conservadora.
+
+**5.** Preto E 3. A abertura é convencional até aqui.
+
+**6.** Branco C 9. Esta é uma jogada incomum.
+
+[g3-2]
+
+**18.** Branco D 12. Não é a melhor jogada. P 16 teria sido melhor. Esta parte da partida é geralmente dedicada à distribuição geral das pedras.
+
+**19.** Preto P 16. A pedra de Branco em Q 17 está agora encerrada. Se a pedra preta em N 17 estivesse em M 17, Branco poderia ter escapado.
+
+[g3-3]
+
+**29.** Preto O 19. Provavelmente não é a melhor. O 15 teria tido maiores possibilidades.
+
+**30.** Branco S 19. O canto é um típico problema de go. Branco teve de colocar esta pedra com muito cuidado a fim de providenciar os dois “Me” necessários.
+
+**31.** Preto J 16. Não é a melhor. O 15 teria sido melhor.
+
+[g3-4]
+
+**34.** Branco P 15. Corta a conexão de Preto. A necessidade de uma pedra preta em O 15 é agora evidente.
+
+**43.** Preto R 8. Não é a melhor jogada. N 11 teria sido mais agressiva.
+
+**44.** Branco K 16. Branco começa agora uma série de jogadas para destruir o território de Preto na parte de cima do tabuleiro.
+
+[g3-5]
+
+[g3-6]
+
+**67.** Preto K 12. Uma jogada ineficaz; B 17 teria sido melhor.
+
+**71.** Preto F 18. Preto precisa defender o seu canto, que já está muito reduzido.
+
+**75.** Preto K 14. As três pedras brancas, J 15, K 15 e K 16, estão mortas. Foram sacrificadas a fim de destruir o território de Preto na parte de cima do tabuleiro.
+
+[g3-7]
+
+**83.** Preto Q 9. Captura.
+
+**85.** Preto O 13. Um esforço para privar o grupo branco dos “Me” necessários e envolvê-lo.
+
+[g3-8]
+
+**91.** Preto K 10. K 11 não serviria; Branco poderia atravessar nesse caso.
+
+**98.** Branco S 13. Captura.
+
+**99.** Preto T 13. “Watari”.
+
+[g3-9]
+
+**105.** Preto J 11. Branco está agora encerrado.
+
+**106.** Branco O 12. Branco salva o seu grupo deste modo porque pode obter a posição chamada “Magari shimoku wa me”, faça Preto o que fizer.
+
+[g3-10]
+
+**115.** Preto S 1. O canto de Preto é pequeno, mas viverá com certeza.
+
+**116.** Branco Q 8. Toma o “Ko”.
+
+**119.** Preto R 8. “Ko”.
+
+**120.** Branco T 3. Um esforço para destruir o canto.
+
+[g3-11]
+
+**122.** Branco Q 8. “Ko”.
+
+**124.** Branco N 4. Branco por fim ganha a partida por meio do território que agora delineia.
+
+**127.** Preto D 14. “Nozoku”.
+
+[g3-12]
+
+**135.** Preto G 11. Não é muito boa. Preto deveria ter jogado em K 8.
+
+**139.** Preto L 9. Preto precisa jogar aqui para proteger as suas duas pedras.
+
+[g3-13]
+
+**145.** Preto C 6. Uma maneira incomum de jogar o canto.
+
+[g3-14]
+
+**163.** Preto J 7. Note como o centro se preenche sem que nenhum dos lados obtenha ali território.
+
+[g3-15]
+
+**177.** Preto R 8. “Ko”. Uma jogada fraca. A posição de Branco já é melhor, e Preto deveria jogar em B 14, onde poderia ter uma chance de matar o grupo de Branco no canto superior esquerdo.
+
+**178.** Branco B 14. O grupo de Branco está agora a salvo.
+
+[g3-16]
+
+**182.** Branco B 16. Este é um problema interessante. Se Branco jogasse em B 15, Preto poderia matar o grupo.
+
+**189.** Preto A 4. Captura.
+
+[g3-17]
+
+**193.** Preto A 6. Captura.
+
+**194.** Branco F 2. Defende o seu grande território na borda inferior do tabuleiro.
+
+**196.** Branco Q 8. “Ko”. Ataca o grupo de Preto, que ainda tem de formar os dois “Me” necessários.
+
+**198.** Branco H 9. Branco não pode permitir-se preencher o “Ko” em R 8.
+
+**199.** Preto R 8. “Ko”.
+
+[g3-18]
+
+**202.** Branco Q 8. “Ko”. Volta ao ataque.
+
+**203.** Preto O 9. Captura.
+
+**204.** Branco E 6. Uma conexão necessária.
+
+**205.** Preto G 4. Invade o território de Branco.
+
+**206.** Branco G 5. Captura. Branco precisa fazer isto ou perder dez pedras.
+
+[g3-19]
+
+**214.** Branco M 3. Isto põe fim à invasão de Preto.
+
+**217.** Preto R 13. “Ko”.
+
+**218.** Branco B 19. “Sente”.
+
+**219.** Preto D 18. Preto precisa conectar.
+
+**220.** Branco S 13. “Ko”.
+
+[g3-20]
+
+**223.** Preto R 13. “Ko”. Preto precisa ganhar este “Ko” ou perder cinco pedras.
+
+**226.** Branco S 13. “Ko”.
+
+**227.** Preto L 4. “Sente”.
+
+**229.** Preto R 13. “Ko”. O grupo de Preto está agora a salvo.
+
+**231.** Preto S 13. “Ko tsugu”.
+
+[g3-21]
+
+[g3-22]
+
+**245.** Preto R 8. “Ko”. **248.** Branco Q 8. “Ko”. **251.** Preto R 8. “Ko”. **254.** Branco Q 8. “Ko”. **257.** Preto R 8. “Ko”.
+
+[g3-23]
+
+**258.** Branco G 12. “Sente”.
+
+**260.** Branco Q 8. “Ko”. **263.** Preto R 8. “Ko”.
+
+**265.** Preto T 2. Preto precisa defender o seu grupo.
+
+**266.** Branco Q 8. “Ko”. **269.** Preto R 8. “Ko”.
+
+[g3-24]
+
+**271.** Preto T 5. Preto precisa deter o avanço de Branco.
+
+**272.** Branco Q 8. “Ko”. **275.** Preto R 8. “Ko”. **276.** Branco P 19. “Ko”. **278.** Branco Q 8. “Ko”.
+
+**279.** Preto S 18. Se Preto puder jogar também em T 19, o canto de Branco está morto.
+
+**281.** Preto R 8. “Ko”.
+
+[g3-25]
+
+**283.** Preto L 13. Começa de propósito outro “Ko”.
+
+**284.** Branco K 13. “Ko”.
+
+**286.** Branco L 13. “Ko tsugu”.
+
+**287.** Preto A 11. Captura.
+
+**288.** Branco Q 8. “Ko”.
+
+**290.** Branco R 8. “Ko tsugu”.
+
+[g3-26]
+
+**291.** Preto K 9. Preto precisa formar de imediato outro “Me” para este grupo.
+
+**299.** Preto C 1. Captura.
+
+**301.** Preto T 9. A partida está praticamente terminada neste ponto.
+
+**303.** Preto J 14. Captura três pedras.
+
+[g3-27]
+
+**305.** Preto T 7. Captura.
+
+*Nota desta edição: o livro traz aqui T 19, onde Preto não pode jogar e nada seria capturado. T 7 captura a pedra em T 6, e com isso as pedras mortas e a contagem dadas no final concordam.*
+
+**307.** Preto P 9. Conecta.
+
+**308.** Branco T 15. Captura.
+
+**320.** Branco Q 19. “Ko tsugu”.
+
+A partida, tal como publicada, termina neste ponto, mas ainda restam a fazer jogadas que não são estritamente “Dame”. Branco precisa matar as três pedras pretas em E 8, F 8 e G 8, pois essa porção do tabuleiro não está de todo resolvida, e facilmente poderia ocorrer um “Seki” se Branco jogasse mal. A partida poderia continuar da seguinte maneira:
+
+[g3-28]
+
+**326.** Branco H 10. Branco precisa conectar.
+
+**330.** Branco G 9. Branco precisa capturar as três pedras.
+
+**331.** Preto D 1. Detém o avanço de Branco.
+
+**332.** Branco T 16. “Tsugu”.
+
+As jogadas seguintes são estritamente “Dame”: F 14, H 18, M 8, O 15, T 14. Qualquer dos lados pode preencher estes “Me”.
+
+As pedras seguintes estão mortas e podem agora ser retiradas: Branco: K 8, L 17, T 3, T 4. Preto: N 12, N 13, O 13, S 18.
+
+Branco ganha por quatro pedras. Depois que as pedras mortas forem usadas para preencher os espaços vazios, e o tabuleiro for rearranjado, verificar-se-á que Branco tem catorze “Me” e Preto dez “Me”.
+
+Nesta partida fez-se um número de jogadas maior que o usual.

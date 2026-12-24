@@ -1,0 +1,43 @@
+# Exercícios: cortar
+
+## Problema 1
+
+[pl46-a]
+
+Branco joga.
+
+[right]
+
+[pl46-a-1]
+
+## Problema 2
+
+[pl46-b]
+
+Branco joga.
+
+[right]
+
+[pl46-b-1]
+
+## Problema 3
+
+[pr20-3]
+
+Branco joga.
+
+[right]
+
+[pr20-3-1]
+
+## Problema 4
+
+[pr20-4]
+
+Preto joga.
+
+[right]
+
+[pr20-4-1]
+
+*Nota desta edição: o livro traz F 4 para a jogada 5, mas então Branco conecta em J 5. J 4 isola as cinco pedras brancas de J 3 a M 2, que estão perdidas.*

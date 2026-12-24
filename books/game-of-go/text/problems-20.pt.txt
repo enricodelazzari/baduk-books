@@ -1,0 +1,123 @@
+# Exercícios: “Oi otoshi”
+
+## Problema 1
+
+[pl45-a]
+
+Branco joga.
+
+[right]
+
+[pl45-a-1]
+
+## Problema 2
+
+[pl45-b]
+
+Preto joga.
+
+[right]
+
+[pl45-b-1]
+
+## Problema 3
+
+[pl45-c]
+
+Preto joga.
+
+[right]
+
+[pl45-c-1]
+
+## Problema 4
+
+[pl45-d]
+
+Branco joga.
+
+[right]
+
+[pl45-d-1]
+
+## Problema 5
+
+[pr19-5]
+
+Branco joga.
+
+[right]
+
+[pr19-5-1]
+
+## Problema 6
+
+[pr19-6]
+
+Preto joga.
+
+[right]
+
+[pr19-6-1]
+
+## Problema 7
+
+[pr19-7]
+
+Preto joga.
+
+[right]
+
+[pr19-7-1]
+
+*Nota desta edição: o livro termina aqui, mas a posição ainda é um “Ko”: Branco pode capturar a pedra em T 2 jogando em T 1, e Preto precisa então fazer uma ameaça em outro lugar antes de poder retomar. Se Branco ganhar o “Ko”, o grupo preto está perdido.*
+
+## Problema 8
+
+[pr19-8]
+
+Branco joga.
+
+[right]
+
+[pr19-8-1]
+
+## Problema 9
+
+[pr19-9]
+
+Branco joga.
+
+[right]
+
+[pr19-9-1]
+
+## Problema 10
+
+[pr19-10]
+
+Preto joga.
+
+[right]
+
+[pr19-10-1]
+
+## Problema 11
+
+[pr19-11]
+
+Branco joga.
+
+[right]
+
+[pr19-11-1]
+
+## Problema 12
+
+[pr19-12]
+
+Preto joga.
+
+[right]
+
+[pr19-12-1]

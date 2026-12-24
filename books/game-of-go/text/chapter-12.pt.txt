@@ -1,0 +1,425 @@
+# “Joseki” sem handicap
+
+Chegamos agora aos “Joseki” em que não se dá handicap. Em tais casos, naturalmente, Preto tem a primeira jogada. A primeira pedra é geralmente jogada numa interseção adjacente ao ponto em que a pedra de handicap é colocada quando dada. Há, portanto, oito interseções nas quais a primeira pedra poderia ser jogada. No canto inferior esquerdo, por exemplo, seriam C 3, C 4, C 5, D 3, D 5, E 3, E 4, E 5. Por consenso geral, C 3 foi rejeitada como desvantajosa para o primeiro jogador, porque o território que com ela se obtém é pequeno demais. E 5 foi rejeitada porque permite ao adversário jogar atrás dela e tomar o canto. D 4, ou seja, o ponto de handicap, também não se usa. Os outros seis pontos podem ser divididos em duas séries equivalentes de três cada uma, e, portanto, há apenas três métodos bem reconhecidos de jogar a primeira pedra. São os seguintes: no canto inferior esquerdo, C 4 ou D 3, o mais usual e conservador, que se chama “Komoku”, ou o “pequeno ‘Me’”; E 4 ou D 5, que é mais audaz, chamado “Takamoku”, ou o “‘Me’ alto”; e E 3 ou C 5, que não é tão usado quanto qualquer dos outros, chamado “Moku hadzushi”, ou o “‘Me’ destacado”. Daremos um número mais ou menos igual de exemplos de cada um destes métodos de abrir a partida, começando, como é costume nas obras japonesas, pelo “Takamoku”.
+
+## I. Sem handicap
+
+[pl22-d]
+
+**1.** Preto D 5. “Takamoku”. Este é o mais agressivo dos três métodos de abertura.
+
+**2.** Branco D 3. Esta é a melhor resposta de Branco. E 3 também é boa. C 3 é ruim.
+
+**3.** Preto C 3. Preto joga para obter território à esquerda; ataca por dentro.
+
+**4.** Branco C 2. A melhor; se tentar cortar em C 4, fica com um mau jogo.
+
+**5.** Preto C 4. Preto alonga.
+
+**6.** Branco E 2. Necessária para assegurar a conexão em D 2.
+
+**7.** Preto C 9. Preto toma território no lado esquerdo.
+
+**8.** Branco G 4. Branco toma espaço à direita.
+
+Partida equilibrada.
+
+## II. Sem handicap
+
+[n2-1]
+
+**1.** Preto Q 15. “Takamoku”.
+
+**3.** Preto P 17. Preto ataca por fora.
+
+**6.** Branco O 17. Branco joga para obter território de um lado ou do outro; sacrificará uma das suas pedras na linha 17.
+
+**7.** Preto O 18. Esta pedra destina-se ao sacrifício, para ajudar Preto a obter o canto. É melhor que Q 18.
+
+**8.** Branco N 18. Branco joga para assegurar o lado esquerdo.
+
+[n2-2]
+
+**9.** Preto Q 18. Preto agora assegura o canto.
+
+**10.** Branco O 19. Captura.
+
+**12.** Branco O 16. Uma pedra importante; é jogada para assegurar o território de Branco à esquerda, e também para ajudar num ataque no lado direito.
+
+**13.** Preto P 14. Esta também é importante, pois estende o território de Preto; ele não pode descuidar dela.
+
+**14.** Branco K 16. Branco volta ao seu plano original e assegura território à esquerda.
+
+Partida equilibrada.
+
+Suponhamos que Preto negligencie P 14 na sua jogada treze; teríamos então a seguinte continuação:
+
+[n2-v1]
+
+**13.** Preto “Tenuki”.
+
+[n2-v2]
+
+Branco leva vantagem.
+
+## III. Sem handicap
+
+[pl22-a1]
+
+**1.** Preto P 16. “Takamoku”.
+
+**3.** Preto Q 14. O propósito desta jogada é confinar Branco ao canto.
+
+**4.** Branco P 17. Branco tenta sair à esquerda.
+
+**5.** Preto O 17. Preto impede isto.
+
+[pl22-a2]
+
+**8.** Branco R 14. Branco tenta o outro lado.
+
+**9.** Preto R 13. Preto o detém.
+
+**11.** Preto Q 16. Se Preto deseja um “Tenuki”, esta é boa; do contrário S 13 seria melhor.
+
+**13.** Preto E 17. “Tenuki”, mas, não obstante, jogada em vista das pedras na linha O.
+
+Partida equilibrada. Branco tem o canto, mas Preto tem melhores possibilidades.
+
+## IV. Sem handicap
+
+[n4-1]
+
+**1.** Preto E 16. “Takamoku”.
+
+**5.** Preto D 16. Preto ameaça irromper no canto.
+
+**7.** Preto C 17. Preto repete a sua ameaça; na realidade é uma pedra sacrificada.
+
+[n4-2]
+
+**9.** Preto C 18. Esta pedra pode perder-se, mas ajuda Preto a atacar por fora.
+
+**10.** Branco B 18. Branco precisa jogar aqui para salvar as suas pedras.
+
+**16.** Branco C 19. Captura duas pedras.
+
+Este é um antigo “Joseki” que outrora era popular; caiu em desuso e foi revivido por Murase Shuho. É bastante bom para Branco se ele tiver uma ou duas pedras avançadas nas vizinhanças; do contrário é mau jogo para Branco.
+
+## V. Sem handicap
+
+Supõe-se que as seguintes pedras estejam no tabuleiro: Preto, Q 13, R 13, R 15; Branco, Q 14, P 16, Q 17.
+
+[n5-1]
+
+**1.** Preto Q 5. Preto joga “Takamoku”, pensando em conectar com as pedras na linha 13.
+
+**2.** Branco R 3. Branco planeja impedir a conexão de Preto e reduzir o território preto.
+
+**3.** Preto P 3. Isto é um erro; se Preto deseja frustrar o plano de Branco, R 4 é a jogada correta.
+
+[n5-2]
+
+**12.** Branco S 8. Branco fez agora um formidável ataque ao território preto.
+
+**14.** Branco P 5. Se Preto obtiver este ponto, a sua linha ficará forte demais.
+
+**16.** Branco Q 2. Importante; não serve meramente para atacar Preto na linha P, mas impede Preto de vir a R 2, o que significaria 10 “Me”; também prepara O 2.
+
+Branco leva vantagem.
+
+Variante que começa na jogada dezesseis de Branco:
+
+[n5-v]
+
+**16.** Branco O 5. Não é tão boa quanto a nº 16, Q 2.
+
+**20.** Branco S 4. Branco assegura os dois “Me” necessários.
+
+Preto agora assegurou território na parte de baixo do tabuleiro e confinou Branco ao canto, ficando com o melhor jogo.
+
+## VI. Sem handicap
+
+[pl22-b]
+
+**9.** Preto “Tenuki” em Q 15.
+
+Branco tem o canto; Preto pode permitir-se um “Tenuki” na jogada nove porque, se Branco cortar em Q 6, Preto ainda pode obter um bom jogo. De fato, Q 15 defende indiretamente a conexão em Q 6.
+
+## VII. Sem handicap
+
+[pl22-c1]
+
+**3.** Preto G 16. Antigo “Joseki”, criado por Konno Genko na Idade Média.
+
+[pl22-c2]
+
+**19.** Preto A 16. Isto dá a Preto dois “Me”.
+
+[pl22-c3]
+
+**28.** Branco F 18. Importante jogada de defesa.
+
+Preto leva vantagem.
+
+## VIII. Sem handicap
+
+[pl23-a]
+
+**1.** Preto P 17. “Moku hadzushi”; não é tão usada quanto as outras duas aberturas. É mais conservadora que o “Takamoku”.
+
+**2.** Branco Q 15. Isto se chama “Takamoku kakari”; é um dos dois métodos gerais de responder ao “Moku hadzushi”.
+
+**3.** Preto R 16. Preto joga para assegurar o canto.
+
+**5.** Preto S 16. O canto está agora a salvo.
+
+**6.** Branco R 11. S 15 seria boa também.
+
+Partida equilibrada.
+
+## IX. Sem handicap
+
+[n9-1]
+
+**1.** Preto R 15. “Moku hadzushi”.
+
+**3.** Preto P 15. Preto joga para confinar Branco.
+
+**5.** Preto P 14. Necessária para impedir que Branco irrompa.
+
+**6.** Branco Q 16. Branco joga para obter o canto.
+
+**8.** Branco N 16. Muito importante; se for negligenciada, Preto obtém o canto, e também destrói o território adjacente de Branco.
+
+[n9-2]
+
+O canto está dividido por igual, e nenhum dos lados tem vantagem.
+
+## X. Sem handicap
+
+[n10-1]
+
+**2.** Branco Q 15. “Takamoku kakari”.
+
+**4.** Branco P 16. Esta é uma invenção de Murase Shuho.
+
+**5.** Preto O 16. Preto não pode jogar em Q 16 sem ficar em uma posição muito ruim.
+
+[n10-2]
+
+**16.** Branco N 18. Esta e as duas pedras precedentes são sacrificadas; Preto naturalmente espera que Branco corte em O 15. A jogada do texto é uma brilhante invenção de Murase Shuho.
+
+**17.** Preto M 17. Preto não pode descuidar desta jogada.
+
+**20.** Branco P 14. Captura.
+
+**21.** Preto K 17. Defensiva; Preto perde o “Sente”.
+
+Branco leva clara vantagem.
+
+## XI. Sem handicap
+
+[pl23-b1]
+
+**1.** Preto P 3. “Moku hadzushi”.
+
+**2.** Branco Q 5. “Takamoku kakari”.
+
+**5.** Preto Q 4. Esta não é uma boa jogada para Preto e o deixará em uma posição apertada.
+
+[pl23-b2]
+
+**15.** Preto S 8. Preto não pode jogar em R 8, pois Branco cortaria em R 7.
+
+Branco tem a melhor posição.
+
+## XII. Sem handicap
+
+[pl23-c1]
+
+**2.** Branco D 17. “Komoku kakari”. Este é o método alternativo de defesa contra esta abertura.
+
+**3.** Preto F 17. Preto ataca de ambos os lados.
+
+**4.** Branco E 17. Esta é a jogada crucial. Branco joga assim primeiro para obter uma posição forte na linha 17, e também para preparar a saída em D 15. Duas pedras conectadas sempre formam uma base forte.
+
+[pl23-c2]
+
+**9.** Preto B 16. Preto agora invade o canto; deseja ocupar C 17, um ponto importante.
+
+[pl23-c3]
+
+**19.** Preto D 13. Guarda a conexão em C 14.
+
+Preto tem a melhor posição. Este é um antigo “Joseki”. Não é muito apreciado hoje em dia.
+
+## XIII. Sem handicap
+
+[n13]
+
+**3.** Preto F 16. Esta é uma variante; a intenção é confinar Branco à borda.
+
+**5.** Preto E 15. Isto é para impedir Branco de vir a D 15.
+
+**8.** Branco H 18. Esta é uma jogada correta. H 17 seria inferior.
+
+Partida equilibrada.
+
+## XIV. Sem handicap
+
+[pl23-d]
+
+**5.** Preto C 3. Isto é incomum; E 5 é a jogada costumeira.
+
+Partida equilibrada; o canto fica dividido.
+
+## XV. Sem handicap
+
+[pl24-a]
+
+**1.** Preto R 16. Esta jogada, chamada “Komoku”, é a abertura usada com mais frequência quando não há handicaps; é também a mais segura para o jogador mais fraco.
+
+**2.** Branco P 17. A melhor resposta de Branco.
+
+**3.** Preto N 17. Esta jogada chama-se “Ikken basami”; esta é a maneira mais usual de continuar: dá a Preto um ataque de imediato.
+
+**4.** Branco R 17. Branco joga para obter o canto.
+
+**7.** Preto R 15. Preto precisa alongar; R 18 seria ruim.
+
+**8.** Branco R 18. Branco precisa fazer o mesmo; não pode jogar em S 18.
+
+**10.** Branco S 18. Branco não pode descuidar desta jogada depois que Preto joga em Q 13; se Preto tivesse jogado em R 12, Branco poderia ter jogado em outro lugar.
+
+Preto tem a melhor posição.
+
+## XVI. Sem handicap
+
+[n16-1]
+
+**1.** Preto Q 17. “Komoku”.
+
+**3.** Preto R 13. “Ikken basami”.
+
+**4.** Branco Q 13. Desta vez Branco não tenta obter o canto, mas ataca a pedra preta em R 13.
+
+**7.** Preto N 17. Preto abandona a pedra em R 13 a fim de obter um território maior; se a defender em R 11, Branco joga em N 17 e fica com melhor jogo.
+
+[n16-2]
+
+**11.** Preto Q 11. S 11 seria ruim.
+
+Preto tem a melhor posição.
+
+## XVII. Sem handicap
+
+[n17-1]
+
+**1.** Preto D 3. “Komoku”.
+
+**4.** Branco H 3. Branco por sua vez ataca a pedra preta em D 3; G 3 seria perto demais.
+
+**5.** Preto D 5. Preto conecta as suas pedras e encerra Branco.
+
+[n17-2]
+
+**14.** Branco L 3. Branco pode permitir-se jogar por um espaço maior, pois as suas pedras no canto viverão mesmo que ele perca a pedra em D 2.
+
+**19.** Preto D 1. Captura.
+
+Partida equilibrada.
+
+## XVIII. Sem handicap
+
+[pl24-b1]
+
+**1.** Preto R 4. “Komoku”.
+
+**3.** Preto M 3. “Nikken basami”. Esta é a segunda variante nesta abertura.
+
+**4.** Branco Q 5. Branco joga para sair em direção ao centro.
+
+[pl24-b2]
+
+**10.** Branco S 7. “Sute ishi”.
+
+**13.** Preto R 8. Seria mau jogo capturar imediatamente.
+
+**15.** Preto T 7. Captura.
+
+**18.** Branco S 3. Esta jogada é feita para assegurar “Me” no canto.
+
+A partida está mais ou menos equilibrada.
+
+## XIX. Sem handicap
+
+[n19-1]
+
+**1.** Preto C 4. “Komoku”.
+
+**3.** Preto H 3. “Nikken basami”.
+
+**4.** Branco D 5. Branco ataca a pedra em C 4.
+
+**7.** Preto E 5. Esta é uma má jogada se Branco responder corretamente; do contrário Preto leva vantagem.
+
+[n19-2]
+
+**10.** Branco D 2. Esta é uma jogada importante; ataca as pedras pretas na linha 4 e também prepara a extensão de Branco em G 4. C 2 seria ruim, pois Preto jogaria em F 4.
+
+**11.** Preto B 6. Preto defende a sua posição ameaçada.
+
+**14.** Branco D 8. Branco precisa estender-se.
+
+A pedra nº 3, de Preto, em H 3, chama-se agora “Uke ishi”, ou “pedra flutuante”. Branco tem a melhor posição.
+
+## XX. Sem handicap
+
+[pl24-c]
+
+**1.** Preto D 17. “Komoku”.
+
+**3.** Preto C 12. “Nikken basami”.
+
+**4.** Branco D 12. Branco ataca a pedra em C 12 nesta variante.
+
+**8.** Branco G 17. Branco ataca a outra pedra preta.
+
+**11.** Preto C 16. A antiga jogada dos livros era E 15, mas isso dava “Tenuki” a Branco.
+
+Partida equilibrada.
+
+## XXI. Sem handicap
+
+[n21-1]
+
+**1.** Preto C 4. “Komoku”.
+
+**3.** Preto J 3. “Sangen basami”. Esta jogada ataca a pedra branca, mas não tão diretamente como a variante precedente. É invenção de Honinbo Dosaku.
+
+**4.** Branco R 4. Branco aproveita a sua oportunidade e joga em outro canto.
+
+[n21-2]
+
+**9.** Preto M 3. Ver-se-á nesta variante que as pedras são jogadas mais afastadas umas das outras do que no “Joseki” precedente.
+
+**13.** Preto D 8. Esta é uma jogada importante para Preto.
+
+**16.** Branco L 4. “Nozoku”. Ameaça a conexão de Preto nas linhas M e 3.
+
+**17.** Preto L 3. Se Preto defender em M 4, Branco responde em K 2.
+
+Este “Joseki” na verdade trata de dois cantos.
+
+## XXII. Sem handicap
+
+[pl24-d]
+
+**1.** Preto D 3. “Komoku”.
+
+**3.** Preto C 9. “Sangen basami”.
+
+**9.** Preto E 4. Preparatória para a 11 em C 15; geralmente a nº 9 é jogada em H 3.
+
+**10.** Branco D 6. Uma boa jogada. E 5 seria ruim, porque Preto responderia em D 6 e ficaria com melhor jogo.

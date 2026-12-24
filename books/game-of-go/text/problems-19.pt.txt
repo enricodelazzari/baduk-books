@@ -1,0 +1,125 @@
+# Exercícios: conectar grupos
+
+## Problema 1
+
+[pl44-a]
+
+Preto joga.
+
+[right]
+
+[pl44-a-1]
+
+[pl44-a-2]
+
+## Problema 2
+
+[pl44-b]
+
+Branco joga.
+
+[right]
+
+[pl44-b-1]
+
+## Problema 3
+
+[pl44-c]
+
+Preto joga.
+
+[right]
+
+[pl44-c-1]
+
+## Problema 4
+
+[pl44-d]
+
+Branco joga.
+
+[right]
+
+[pl44-d-1]
+
+## Problema 5
+
+[pr18-5]
+
+Preto joga.
+
+[right]
+
+[pr18-5-1]
+
+## Problema 6
+
+[pr18-6]
+
+Branco joga.
+
+[right]
+
+[pr18-6-1]
+
+## Problema 7
+
+[pr18-7]
+
+Branco joga.
+
+[right]
+
+[pr18-7-1]
+
+## Problema 8
+
+[pr18-8]
+
+Preto joga.
+
+[right]
+
+[pr18-8-1]
+
+## Problema 9
+
+[pr18-9]
+
+Preto joga.
+
+[right]
+
+[pr18-9-1]
+
+## Problema 10
+
+[pr18-10]
+
+Preto joga.
+
+[right]
+
+[pr18-10-1]
+
+## Problema 11
+
+[pr18-11]
+
+Branco joga.
+
+[right]
+
+[pr18-11-1]
+
+## Problema 12
+
+[pr18-12]
+
+Branco joga.
+
+[right]
+
+[pr18-12-1]
+
+[pr18-12-2]

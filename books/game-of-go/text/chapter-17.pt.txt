@@ -1,0 +1,3 @@
+# Problemas: jogar pelo “Ko”
+
+A vantagem obtida por esta operação não é visível no próprio grupo, mas depende de qual dos jogadores tem o maior grupo ameaçado em outro lugar.

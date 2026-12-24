@@ -1,0 +1,99 @@
+# Métodos gerais de jogo e terminologia
+
+Como se mostrará mais detalhadamente no capítulo sobre Aberturas, ou “Joseki”, a partida começa jogando-se nos cantos do tabuleiro, e geralmente em uma das casas vizinhas ao ponto de handicap. A razão disso é que os cantos do tabuleiro são fortalezas naturais e podem ser defendidos mais prontamente contra o ataque. É também mais fácil formar território nos cantos do tabuleiro. Depois dos cantos, os lados do tabuleiro são os mais fáceis de defender, e forma-se território mais facilmente ao longo dos lados do que no centro, e numa partida comum o jogo geralmente avança dos cantos e das bordas para o centro. A importância que os japoneses atribuem aos cantos se mostra pelo dito “Yo sumi torarete go wo utsu na”, ou, “se os quatro cantos forem tomados, pare de jogar”. Contra um bom jogador, é quase impossível formar território no centro do tabuleiro, a não ser que se apoie em um dos lados ou cantos.
+
+Há, contudo, uma velha regra de etiqueta que não é coerente com essa teoria da abertura; costumava-se considerar extremamente descortês e ofensivo jogar a primeira pedra no ponto de handicap do centro do tabuleiro, chamado “Ten gen”. Explicaram-me que a razão desta regra é que se supunha que tal jogada assegurava a vitória ao primeiro jogador, e conta-se que, quando em certa ocasião Murase Shuho havia derrotado um rival muitas vezes seguidas, este, já desesperado, desculpou-se por sua grosseria e colocou sua pedra nesse ponto, e Murase, não obstante, conseguiu ganhar a partida, o que foi considerado prova de sua grande habilidade. Honinbo Dosaku mostrou, porém, que essa jogada não dá ao primeiro jogador nenhuma vantagem decisiva, e disseram-me também alguns japoneses que a razão por que essa jogada é considerada descortês é que se trata de uma jogada desperdiçada, e implica desrespeito pela habilidade do adversário, e, pela experiência que tive do jogo, penso que a segunda explicação é a mais plausível. Em todo caso, tal jogada é muito incomum e só pode ser aproveitada por um jogador da mais alta habilidade.
+
+Quando bons jogadores começam a partida, têm em mente desde o princípio o tabuleiro inteiro, e geralmente jogam uma pedra em cada um dos quatro cantos e uma ou duas ao redor das bordas do tabuleiro, esboçando, por assim dizer, o território que esperam por fim obter. Não atacam de imediato as pedras um do outro, e só quando a partida vai bem avançada ocorre algo como um combate corpo a corpo. Os iniciantes tendem a empenhar-se logo num conflito cerrado. Suas mentes parecem ocupadas por um intenso desejo de cercar e capturar as primeiras pedras que o adversário coloca no tabuleiro, e muitas vezes seus grupos de pedras em luta, partindo de um canto, se espalham numa massa que se debate desde aquele ponto por todo o tabuleiro. Não há indício mais seguro do jogo de um novato do que este. É exatamente como se uma batalha começasse, sem a direção de um oficial no comando, por uma pancadaria indiscriminada entre os soldados rasos. Do extremo oposto, ou “Ji dori Go”, já falamos. Outro modo pelo qual se pode reconhecer o jogo dos peritos é que todas as pedras de um bom jogador tendem a estar conectadas em um ou, no máximo, dois grupos, ao passo que os jogadores mais fracos veem suas pedras divididas em pequenos grupos, cada um dos quais tem de lutar para formar os dois “Me” necessários a fim de assegurar a sobrevivência.
+
+Supondo que tenhamos avançado o bastante para evitar os choques prematuros ou o “Ji dori Go”, e que estejamos colocando nossas pedras em posições vantajosas, decentemente e com ordem, surge a questão: quantos espaços se podem saltar com segurança de pedra a pedra ao avançar nossas fronteiras; isto é, quão separadas podem estar as pedras e ainda assim estar potencialmente conectadas, e portanto a salvo de ataques? A resposta é que se podem deixar com segurança dois espaços, se não houver pedras do adversário na vizinhança imediata. Para demonstrá-lo, suponhamos que Preto tenha pedras em R 13 e R 16, e que Branco procure isolá-las uma da outra. A melhor linha de ataque de Branco seria a seguinte:
+
+[ch4-1]
+
+Preto conseguiu fazer a sua conexão. Ou Preto, em sua quarta jogada, poderia jogar em Q 14:
+
+[ch4-2]
+
+Aqui Branco 11 captura a pedra em Q 14. Há outras continuações, mas são ainda piores para Branco. Se, porém, as pedras do adversário já estão postadas na linha de avanço, às vezes só é seguro saltar um ponto, e naturalmente em posições apertadas as pedras devem ser jogadas de modo que estejam de fato conectadas.
+
+[pl13-1]
+
+[pl13-2]
+
+[pl13-3]
+
+Os japoneses chamam a esse salto de “Me” pelos termos “Ikken tobi”, “Nikken tobi”, “Sangen tobi” etc., que significam literalmente “voar um, dois ou três espaços”. Embora isso seja bastante claro, essas relações são, não obstante, mostradas nestes três diagramas.
+
+[pl13-4]
+
+Quando pedras de cores opostas na mesma linha estão separadas por um espaço vazio de modo semelhante, como neste diagrama, então se usam os termos “Ikken kakari”, “Nikken kakari” etc. “Kakari” significa na verdade “pendurar” ou “estar relacionado”, mas, tal como usado neste sentido, poderia traduzir-se por “atacar”.
+
+[pl13-5]
+
+[pl13-6]
+
+[pl13-7]
+
+Às vezes as pedras são colocadas em relação umas às outras como no salto do cavalo no xadrez. O Cavalo em japonês chama-se “Keima”, ou “o honrado cavalo”, e, se as pedras são da mesma cor, a relação chama-se “Keima” ou “Kogeima”, sendo “Ko” o diminutivo. Se as pedras são de cores opostas, então se usa a expressão “Keima” ou “Kogeima kakari”, como no caso anterior. Os japoneses designam também por palavras especiais uma relação semelhante ao salto do cavalo, porém mais afastada; assim, se as pedras estão um espaço mais afastadas, ela se chama “Ogeima”, ou “o grande salto de cavalo”, e, se a pedra está ainda um passo mais adiante, chama-se “Daidaigeima”, ou “o salto de cavalo muito grande”. Nestes três diagramas mostram-se o “Kogeima”, o “Ogeima” e o “Daidaigeima”.
+
+A próxima questão que há de inquietar o iniciante é onde colocar suas pedras quando o adversário avança sobre o seu território, e os iniciantes tendem a jogar suas pedras em contato direto com as forças que avançam. Isso apenas faz que sejam engolfadas pela linha atacante, e perdem-se tanto as pedras como o território. Se você deseja deter o avanço do adversário, jogue suas pedras a um ou dois espaços das dele, de modo que tenha a possibilidade de reforçar sua linha antes que o ataque dele caia sobre você.
+
+A próxima coisa de que falaremos é o que os japoneses chamam o “Sente”. Esta palavra significa literalmente “a mão que conduz”, mas a melhor tradução são as nossas palavras “ter a iniciativa”. Corresponde bastante de perto à palavra “ataque”, tal como usada no xadrez, mas, ao descrever uma partida de go, é melhor reservar a palavra “ataque” para uma demonstração mais forte do que a indicada pela palavra “Sente”. O “Sente” significa apenas que o jogador que o tem pode obrigar o adversário a responder às suas jogadas, sob pena de sofrer um dano pior, e às vezes um jogador terá o “Sente” numa parte do tabuleiro, e o adversário poderá não fazer caso do ataque e, jogando em alguma outra região, ali tomar o “Sente”. Às vezes o jogador que se defende, por suas jogadas engenhosas, pode virar o jogo contra o adversário e arrancar-lhe o “Sente”. Em todo caso, ter o “Sente” é uma vantagem, e as anotações das partidas ilustrativas estão cheias de referências a ele, e os autores conservadores sobre o jogo aconselham abandonar uma ou duas pedras com o propósito de tomar o “Sente”.
+
+[pl13-8]
+
+Às vezes um jogador tem três pedras cercando um espaço vazio, como se mostra neste diagrama, e surge a questão de como atacar esse grupo. Faz-se isso jogando na quarta interseção. Os japoneses chamam a isso “Nozoku”, ou “espiar”, e, quando uma pedra é jogada desta maneira, geralmente obriga o adversário a preencher aquele “Me”. Pode-se mencionar aqui também que, quando o adversário procura formar “Me” num território disputado, a maneira de frustrá-lo é jogar suas pedras em um dos quatro pontos de que ele evidentemente precisará para completar o seu “Me”, e às vezes isso se faz antes que ele tenha no tabuleiro três das pedras necessárias. O termo “Nozoku” também se aplica a qualquer pedra que seja jogada como jogada preliminar para cortar a conexão entre duas das pedras ou dois grupos de pedras do adversário.
+
+[pl13-9]
+
+Às vezes ocorre uma situação como a mostrada neste diagrama. Aqui se supõe que seja a vez de Branco, e ele precisa, é claro, jogar em K 8, ao que Preto jogaria em K 7 (“Osaeru”), e Branco teria de jogar em L 8 (“Nobiru”), e assim por diante até que, caso se persistisse nessas jogadas, a formação se estenderia numa linha em zigue-zague até a borda do tabuleiro.
+
+[pl13-9b]
+
+Esta situação chama-se “Shicho”, que na verdade significa “um ataque em corrida”. Resulta na captura das pedras brancas quando se alcança a borda do tabuleiro, a não ser que aconteça de elas encontrarem um companheiro postado na linha de retirada, por exemplo, em P 4, caso em que podem ser salvas. Naturalmente, entre bons jogadores o “Shicho” nunca é jogado até o fim, pois eles podem ver de imediato se as pedras viverão ou não, e muitas vezes uma pedra colocada aparentemente ao acaso numa parte distante do tabuleiro é jogada em parte com o fim de apoiar uma linha em retirada, caso ocorra um “Shicho”.
+
+[pl13-10]
+
+Este diagrama mostra uma situação que surge com frequência, na qual o jogador das brancas, colocando sua pedra em M 1, na borda do tabuleiro, pode juntar seus dois grupos de pedras. É assim porque, se Preto jogar em L 1 ou N 1, Branco pode matar imediatamente a pedra. Esta junção na borda do tabuleiro é chamada pelo termo especial “Watari”, que significa “passar para o outro lado”. Às vezes encontramos a palavra “Watari” usada quando a conexão entre dois grupos é feita de modo semelhante, ainda que não na extrema borda do tabuleiro.
+
+[pl13-11]
+
+Uma situação muito mais frequente é mostrada neste diagrama. Não é digna de nota especial, a não ser porque se lhe aplica uma palavra especial. Se Preto joga em S 1, isso se chama “Haneru”, que na verdade significa o floreio que se faz ao terminar um ideograma.
+
+Tomaremos agora algumas das outras palavras que os japoneses usam enquanto jogam. De longe as mais frequentes são “Tsugu”, “Kiru”, “Nobiru” e “Osaeru”.
+
+[pl13-12]
+
+“Tsugu” significa “conectar”, e, quando duas pedras são adjacentes, mas na diagonal, como se mostra neste diagrama, é necessário conectá-las se há ameaça de ataque. Isso pode ser feito jogando-se de qualquer dos lados; isto é, em Q 17 ou R 16. Se, por outro lado, Preto jogar em ambos esses pontos, as pedras brancas ficarão para sempre separadas, e este corte se chama “Kiru”, embora, em regra, quando tal situação é digna de comentário, uma das interseções já tenha sido ocupada pelo jogador atacante.
+
+[pl13-13]
+
+Este diagrama ilustra o “Kiru”, onde, se uma pedra preta é jogada em Q 12, as pedras brancas ficam separadas. “Kiru” significa “cortar”, e pode-se reconhecê-lo como uma das partes componentes daquela palavra tão maltratada e mal pronunciada, “Harakiri”.
+
+[pl13-14]
+
+“Nobiru” significa “alongar”, e, quando há uma linha de pedras, quer dizer o acréscimo de mais uma na extremidade, não saltando um espaço, como no caso do “Ikken tobi”, mas alongando com as pedras absolutamente conectadas. Neste diagrama, se Preto jogar em Q 9, isso se chamará “Nobiru”.
+
+[pl13-15]
+
+“Osaeru” significa “pressionar para baixo”, e é o que fazemos quando desejamos impedir que o adversário alongue sua linha, como se viu no diagrama anterior. Faz-se jogando diretamente na extremidade da linha do adversário, como se mostra neste diagrama, onde se supõe que Preto jogue em Q 6. Aqui Branco precisa jogar de um dos lados da pedra preta, mas deve-se assinalar que, a menos que haja apoio nas vizinhanças para a pedra usada no “Osaeru”, a pedra assim jogada corre o risco de ser capturada. No diagrama que explica o “Shicho” tivemos também uma ilustração de “Nobiru” e “Osaeru”.
+
+Se uma pedra é jogada na interseção diagonalmente adjacente a outra pedra, isso se chama “Kosumu”, mas esta palavra não é nem de longe tão usada quanto as outras quatro.
+
+[pl13-13b]
+
+Às vezes, também, quando é necessário conectar dois grupos de pedras, em vez de colocar a pedra de modo que de fato os conecte, como no caso do “Tsugu”, joga-se a pedra de modo que guarde eficazmente o ponto de conexão e assim impeça a pedra do adversário de separar os dois grupos. Esta jogada chama-se “Kake tsugu”, ou “uma conexão suspensa”; *p. ex.*, no diagrama do “Kiru”, se, como aqui, uma pedra branca fosse jogada em Q 11, seria um caso de “Kake tsugu” e teria impedido a pedra preta de cortar a conexão de Branco em Q 12, pois, se a pedra preta fosse jogada ali depois de colocada uma pedra branca em Q 11, Branco poderia capturá-la na jogada seguinte.
+
+Passando destas palavras, que descrevem as jogadas mais comuns do jogo, mencionaremos a expressão “Te okure” (literalmente “uma mão lenta” ou “uma jogada lenta”), que significa uma jogada desnecessária ou desperdiçada. Muitas das jogadas de um iniciante são dessa natureza, especialmente quando ele tem um território bastante bem cercado e não consegue decidir se é ou não necessário reforçar o grupo antes de passar a outro campo de batalha. Também nas anotações das melhores partidas ela é usada para significar uma jogada que não é a melhor jogada possível, e frequentemente a ouvimos usada pelos japoneses ao criticar o jogo.
+
+“Semeai” é outra palavra com que devemos estar familiarizados. Significa “atacando-se mutuamente”, de “Semeru”, “atacar”, e “Au”, “encontrar”, isto é, se o jogador das brancas ataca um grupo de pedras pretas, o jogador das pretas responde procurando cercar as pedras que as cercam, e assim por diante. Na nossa Partida ilustrativa número I, o jogo no canto superior direito do tabuleiro é um exemplo de “Semeai”. É em posições deste tipo que muitas vezes se produz o estado de coisas chamado “Seki”.
+
+[pl13-16]
+
+Este diagrama mostra uma posição que só é ilustrada porque se lhe aplica um nome especial. Os japoneses chamam a essa relação de pedras “Cho tsugai”, literalmente, “a dobradiça de uma porta”.
+
+*Nota desta edição: o livro traz esta figura na borda do tabuleiro, onde a pedra branca de baixo já estaria capturada.*
+
+A última expressão que daremos é “Naka oshi gatchi”, que é o termo aplicado a uma vitória por larga margem na primeira parte da partida. Estas palavras japonesas significam “conquistar empurrando o centro”. Os iniciantes geralmente desejam obter uma vitória desta maneira, e não se contentam em conceder ao adversário parte alguma do tabuleiro. Uma das primeiras coisas a lembrar é que, por mais habilidoso que seja um jogador, o adversário sempre conseguirá adquirir algum território, e uma das máximas do jogo é não tentar obter uma vitória grande demais.
+
+Antes de prosseguir com os capítulos técnicos sobre as Partidas ilustrativas, as Aberturas etc., convém talvez dizer uma palavra a respeito do método adotado para manter o registro da partida. Os japoneses fazem isso simplesmente mostrando uma figura da partida terminada, na qual cada pedra está numerada na ordem em que foi jogada. Se uma pedra é capturada e outra é posta em seu lugar, faz-se uma anotação acima do diagrama do tabuleiro, com referência àquela interseção, declarando que tal pedra foi capturada em “Ko”. Tal método, com a necessária anotação à margem, é bastante bom, mas é muito difícil de seguir, pois não há como saber onde está uma pedra qualquer sem procurá-la por todo o tabuleiro; e, embora os japoneses sejam muito hábeis nisso, os estudantes ocidentais do jogo não o acham tão fácil. Por isso adotei o método sugerido por Korschelt, que por sua vez se funda no costume de anotação do xadrez em uso no mundo inteiro. As linhas na parte de baixo do tabuleiro são designadas por letras de A a T, omitida a letra I, e nos lados do tabuleiro são numeradas de baixo para cima, de 1 a 19. Assim é sempre fácil localizar qualquer pedra dada. Nos últimos anos os japoneses começaram a adotar um método análogo de notação.

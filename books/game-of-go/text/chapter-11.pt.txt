@@ -1,0 +1,517 @@
+# “Joseki” e aberturas
+
+Desde os tempos mais remotos os japoneses estudam a abertura do jogo. Especialmente desde a fundação da Academia de Go tem havido tratados sistemáticos sobre este assunto, e, pela análise penetrante e completa, estes tratados nada têm a temer de uma comparação com as obras análogas sobre as aberturas do xadrez. Há, porém, uma diferença entre a abertura da partida no xadrez e a abertura no go, porque neste último caso o jogo pode começar em cada um dos quatro cantos sucessivamente, e portanto, em vez de se ter uma só abertura, poder-se-ia dizer que há quatro.
+
+Os mestres japoneses costumam superar esta dificuldade tratando um canto separadamente, como se não sofresse a influência da posição ou da possibilidade de jogar nos cantos adjacentes, e nos seus tratados indicaram onde as primeiras pedras em tal canto isolado podem ser jogadas com vantagem. Estas pedras chamam-se “Joseki”. Na verdade, estas análises separadas, ou “Joseki”, diferem ligeiramente da abertura da partida tal como de fato se joga, porque é costume, ao abrir a partida, saltar de um canto a outro, e no momento em que algumas pedras são jogadas num canto, a situação nos cantos adjacentes fica por isso influenciada. É devido também a este fato que, nos seus tratados sobre os “Joseki”, os autores japoneses não levam a análise tão longe quanto estamos acostumados a fazê-lo nas nossas obras sobre o xadrez. Embora este método de estudar as aberturas persista até o presente, um dos maiores mestres japoneses, Murase Shuho, compilou uma série de aberturas que correspondem mais de perto às nossas aberturas de xadrez; isto é, a partida é começada, como no jogo real, por todo o tabuleiro, e não se limita ao estudo de um só canto, como no caso dos “Joseki” convencionais. Korschelt, na sua obra sobre o jogo, insere cerca de cinquenta destas aberturas de Murase Shuho, com notas que foram preparadas pelo mestre japonês especialmente para o uso de estrangeiros, e selecionei algumas delas, além da coleção de “Joseki” que consideraremos primeiro.
+
+A obra da qual foram selecionados os meus “Joseki” foi compilada por Inouye Hoshin, e publicada em novembro de 1905. Foi originalmente escrita para o “Nippon Shimbun”, um jornal publicado em Tokio. Naturalmente, as anotações que acompanham estes “Joseki” não são as originais do texto japonês. Muitas das coisas que aponto seriam consideradas banais e óbvias por um bom jogador, e as minhas anotações destinam-se unicamente a ajudar os iniciantes a compreender algumas das razões das jogadas dadas. Deve-se entender também que a série de “Joseki” que inseri está muito longe de ser completa. Numa obra japonesa sobre o jogo haveria pelo menos cinco vezes mais.
+
+Embora os “Joseki” tenham sido estudados pelos mestres japoneses desde os tempos mais remotos, isso não significa que o jogador comum no Japão esteja familiarizado com eles; assim como neste país vemos que a maioria dos jogadores de xadrez tem um conhecimento muito limitado das aberturas do xadrez, também no Japão muitos jogadores atingem um razoável grau de habilidade sem um conhecimento completo dos “Joseki”. Certamente ajudaria muito o iniciante a alcançar a proficiência se ele estudasse estes exemplos, e os seguisse tão de perto quanto possível no jogo real.
+
+A nós pareceria que, ao compilar uma obra sobre os “Joseki”, ou aberturas, começaríamos pelas aberturas em que não se dá handicap, e depois estudaríamos aquelas em que há handicaps; é outro exemplo da maneira divergente com que os japoneses fazem as coisas que façam justamente o contrário, e comecem os seus tratados pelo estudo das aberturas em que se dão handicaps. Como este é um livro sobre um assunto japonês, seguirei o exemplo deles e começarei o estudo dos “Joseki” por partidas em que Preto tem um handicap.
+
+Como já vimos, a pedra de handicap é sempre colocada num certo ponto fixo, que é a quarta interseção a partir da borda do tabuleiro em cada direção, e Branco tem cinco métodos reconhecidos de jogar a sua primeira pedra em relação a tal pedra de handicap. Chamam-se “Kogeima kakari”, “Ogeima kakari”, “Daidaigeima kakari”, “Ikken taka kakari”, “Nikken taka kakari”. Examinaremos exemplos destes na sua ordem.
+
+## I. Com handicap
+
+[pl19-a1]
+
+**1.** Branco R 14. “Kogeima kakari”. Esta é a jogada mais usual para atacar o canto. O propósito da primeira jogada de Branco é lançar uma base para a agressão futura; ele não pode, é claro, jogar no canto imediatamente, nem pode jogar mais perto da pedra preta com vantagem.
+
+**2.** Preto N 17. Esta jogada apoia a pedra de handicap e também ganha para Preto o máximo de terreno possível. Os iniciantes geralmente achariam O 17 mais segura e conservadora.
+
+**3.** Branco R 17. Este é um ataque direto ao canto. Branco pode ou conectar com a sua primeira pedra ou formar um grupo vivo no canto.
+
+**4.** Preto R 16. Preto joga para impedir a conexão das pedras brancas.
+
+**5.** Branco S 16. Branco ameaça conectar.
+
+**6.** Preto S 15. Preto rompe a conexão com esta jogada.
+
+**7.** Branco S 17. Branco não pode jogar em R 15 neste momento porque perderia a pedra em S 16.
+
+**8.** Preto R 15. Preto também precisa conectar. Os iniciantes tendem a negligenciar estas necessárias jogadas de conexão.
+
+[pl19-a2]
+
+**9.** Branco P 18. Como Branco não pode conectar, precisa jogar para formar dois “Me” no canto.
+
+**10.** Preto P 17. Preto joga para conectar as suas pedras, e ao mesmo tempo confina Branco ao canto.
+
+**11.** Branco Q 17. Branco torna o seu canto o maior possível. Esta jogada é também “Sente”, porque ameaça atravessar a linha de Preto.
+
+**12.** Preto O 17. Preto precisa conectar para impedir a fuga de Branco.
+
+**13.** Branco S 14. Branco ameaça o “Watari”, e novamente Preto precisa responder de imediato. (“Sente”.)
+
+**14.** Preto T 14. Impede o “Watari”.
+
+**15.** Branco Q 14. Para confinar o grupo de Preto e preparar território no lado direito do tabuleiro.
+
+**16.** Preto P 15. Uma importante jogada defensiva. Do contrário Branco poderia quase envolver as pedras pretas.
+
+Partida equilibrada. Branco tem um pequeno território no canto, mas Preto tem maior possibilidade de expansão.
+
+## II. Com handicap
+
+[h2-1]
+
+**5.** Branco Q 17. Em vez de tentar conectar como antes, Branco ameaça estender-se na outra direção.
+
+**6.** Preto P 16. Preto impede Branco de sair.
+
+**7.** Branco S 16. Ameaça conectar de novo.
+
+**8.** Preto S 15. Preto o detém de novo.
+
+[h2-2]
+
+**11.** Branco O 18. Branco novamente precisa formar “Me” no canto.
+
+**13.** Branco N 18. Branco se estende o mais longe possível.
+
+**14.** Preto M 18. Preto detém o avanço.
+
+**15.** Branco P 17. Branco precisa cuidar da segurança das pedras em N e O 18.
+
+**16.** Preto M 17. Preto precisa conectar.
+
+**17.** Branco P 14. Para impedir a extensão de Preto e formar uma base para território no lado direito.
+
+**18.** Preto O 14. Preto se estende até onde pode.
+
+Novamente Branco tem o canto e Preto tem melhores oportunidades de expansão.
+
+## III. Com handicap
+
+[pl19-b1]
+
+**3.** Branco Q 3. Esta variante chama-se “Kiri Kaeshi”. Esta jogada não ataca o canto tão agressivamente como os exemplos precedentes.
+
+**5.** Branco R 4. Esta é a jogada característica desta variante.
+
+**6.** Preto Q 5. Esta é uma jogada importante para Preto; se jogar em outro lugar, ficará em má posição.
+
+[pl19-b2]
+
+**7.** Branco R 2. Branco ameaça a pedra preta. Se Preto defender, Branco pode dividir o canto.
+
+**9.** Branco P 2. “Kake tsugu”. Se Branco não fizer esta jogada, Preto obterá o “Sente” com uma posição superior.
+
+**10.** Preto S 2. Antigamente dava-se S 4 como a jogada de Preto, mas não é tão boa, porque Branco responde em R 8 com um belo ataque.
+
+**11.** Branco S 1. Branco não pode deixar de fazer esta jogada. Se fosse permitido a Preto jogar em R 1, ele ficaria com o melhor jogo.
+
+Nesta abertura o canto fica dividido mais ou menos por igual.
+
+## IV. Com handicap
+
+[h4-1]
+
+**3.** Branco P 14. Prepara um “Kiri Kaeshi” do outro lado da pedra de handicap.
+
+**4.** Preto R 11. Chamada “Tenuki”. Não é necessariamente jogada em R 11. A palavra significa que Preto “se retira” e joga em outra parte do tabuleiro.
+
+**7.** Branco Q 17. “Kiri Kaeshi”. O efeito desta jogada é geralmente dividir o território.
+
+[h4-2]
+
+Branco tem o canto, mas Preto tem melhores chances de formar território mais tarde.
+
+## V. Com handicap
+
+Supõe-se que Preto tenha outra pedra de handicap em D 4.
+
+[pl19-c1]
+
+**1.** Branco C 14. “Kogeima”.
+
+**2.** Preto F 16. “Ikken taka hiraki”. Este “Joseki” foi uma invenção de Murase Shuho.
+
+**3.** Branco H 17. Branco limita os avanços de Preto.
+
+**4.** Preto C 11. Preto se prepara para obter território no lado esquerdo do tabuleiro.
+
+**5.** Branco B 16. Branco joga para tomar o canto.
+
+**8.** Preto D 13. Melhor que D 15, pois confina Branco mais eficazmente.
+
+[pl19-c2]
+
+**16.** Preto C 13. Uma jogada muito boa; encerra Branco no canto e assegura a Preto um grande território no lado esquerdo do tabuleiro.
+
+*Nota desta edição: na figura do livro as cores das pedras numeradas estão trocadas por engano.*
+
+Esta abertura poderia continuar da seguinte maneira:
+
+[pl19-c-v]
+
+**19.** Branco C 19. Captura.
+
+ou
+
+[pl19-c-w]
+
+## VI. Com handicap
+
+Supõe-se que Preto tenha pedras também em O 4 e Q 4; estas são chamadas os “Shiki ishi”.
+
+[h6-1]
+
+**1.** Branco F 3. “Kogeima”.
+
+**2.** Preto H 3. Com esta jogada Preto ao mesmo tempo ataca a pedra branca e também se prepara para conectar com a pedra em O 4.
+
+**3.** Branco F 5. Branco precisa sair em direção ao meio do tabuleiro.
+
+**4.** Preto L 3. “Tenuki”; isto é, não tem nada a ver com o canto em disputa; Preto sente que tem uma oportunidade de tomar território. É interessante notar que, se o “Shiki ishi” em O 4 estivesse em N 3, então Preto jogaria a nº 4 em H 5.
+
+**5.** Branco D 6. Branco ataca a pedra de handicap.
+
+**6.** Preto D 2. Esta é uma importante jogada defensiva.
+
+**8.** Preto B 5. Preto tenta escapar.
+
+[h6-2]
+
+**11.** Branco C 5. C 7 seria boa também.
+
+**19.** Branco E 6. Branco precisa apoiar a pedra em D 6.
+
+**20.** Preto A 5. Esta é uma jogada muito bem pensada para Preto.
+
+[h6-3]
+
+**23.** Branco A 6. Captura duas pedras.
+
+**25.** Branco A 3. O canto é agora um exemplo de “Semeai”; a questão é qual dos lados pode matar primeiro o outro.
+
+**30.** Preto A 8. Se Preto jogar em C 1, o canto se tornará um “Seki”; tal como está, o grupo branco está morto.
+
+Preto leva clara vantagem nesta variante.
+
+## VII. Com handicap
+
+Supõe-se que Preto tenha uma pedra de handicap também em Q 4.
+
+[pl19-d]
+
+**2.** Preto F 4. “Tsuke te”. Novamente Preto assume a ofensiva desde o começo.
+
+**9.** Branco J 5. A melhor jogada de Branco.
+
+Preto tem a melhor posição.
+
+## VIII. Com handicap
+
+[pl20-a1]
+
+**1.** Branco O 17. “Kogeima”.
+
+**2.** Preto O 16. “Tsuke te”.
+
+[pl20-a2]
+
+**14.** Preto R 10. Preto abandona a pedra em R 17 a fim de obter território; um amador poderia ser tentado a jogar a nº 14 em R 18, mas nesse caso Branco poderia estragar a chance de Preto de obter espaço no lado direito do tabuleiro.
+
+Branco tem o canto, mas Preto praticamente assegurou um grande território à direita.
+
+## IX. Com handicap
+
+[h9]
+
+**2.** Preto Q 14. “Tsuke te”.
+
+**5.** Branco O 17. Branco ataca também do outro lado.
+
+Preto tem o canto. Branco tem uma chance de ambos os lados.
+
+## X. Com handicap
+
+[h10-1]
+
+**1.** Branco R 14. “Kogeima”.
+
+**2.** Preto Q 14. “Tsuke te”.
+
+**5.** Branco O 17. Branco ataca do outro lado, como antes.
+
+**6.** Preto O 16. Preto responde pelo lado de fora, como no caso da jogada nº 2.
+
+[h10-2]
+
+Preto tem o canto e também uma saída para o centro. Branco tem uma chance de formar território de ambos os lados. A posição de Preto é preferível.
+
+## XI. Com handicap
+
+Supõe-se que Preto tenha uma pedra também em D 4.
+
+[pl20-b1]
+
+**2.** Preto K 3. Esta jogada é uma invenção de Murase Shuho; não seria feita a não ser que Preto tivesse uma pedra em D 4. A intenção de Preto é desenvolver território em um ou outro dos cantos, conforme a natureza do ataque de Branco.
+
+**3.** Branco O 3. Branco ataca o canto direito de ambos os lados.
+
+**7.** Branco R 3. Este é um ataque direto ao canto.
+
+**8.** Preto R 5. Preto precisa jogar aqui antes de jogar em Q 3. Isso também dá a Preto o “Sente”.
+
+[pl20-b2]
+
+**9.** Branco R 7. Branco precisa conectar.
+
+**12.** Preto S 2. Esta é uma jogada engenhosa. Os amadores seriam tentados a jogar em P 2, o que seria muito ruim para Preto, pois Branco obteria então todo o lado direito.
+
+**14.** Preto S 3. Assegura a conexão de Preto com R 5.
+
+**15.** Branco M 3. Branco precisa estender as suas fronteiras ou as suas pedras morrerão.
+
+**16.** Preto K 5. Preto joga para encerrar Branco tanto quanto possível; também apoia a sua pedra em D 4.
+
+Preto tem o melhor jogo.
+
+## XII. Com handicap
+
+[pl20-c]
+
+**1.** Branco C 13. “Ogeima Kakari”. Este é outro método de começar o ataque; não ataca o canto tão diretamente, mas dá a Branco uma chance melhor nos lados ou no centro.
+
+**2.** Preto C 15. Isto é para impedir Branco de jogar em B 16.
+
+**3.** Branco G 17. Branco ataca do outro lado da mesma maneira.
+
+**4.** Preto E 17. Impede Branco de entrar em D 18; isto assegura o canto para Preto.
+
+**5.** Branco C 17. Isto é um “Sute ishi”, ou pedra sacrificada. Branco ameaça conectá-la com um lado ou com o outro.
+
+A partida está mais ou menos equilibrada; se Branco não jogar em C 17 na jogada cinco, Preto leva clara vantagem.
+
+## XIII. Com handicap
+
+[h13]
+
+**1.** Branco N 17. “Ogeima Kakari”.
+
+**2.** Preto P 17. Impede a entrada em Q 18.
+
+**3.** Branco R 14. Branco ataca o outro lado com um “Kogeima”.
+
+**4.** Preto S 15. Jogada muito importante para Preto; se Preto jogar em outro lugar neste ponto (“Tenuki”), Branco leva clara vantagem.
+
+## XIV. Com handicap
+
+[pl20-d]
+
+**3.** Branco G 4. “Nikken taka kakari”. Este é outro método de atacar do outro lado.
+
+**4.** Preto E 2. Uma jogada muito importante; se Preto jogar “Tenuki”, Branco pode de imediato entrar no canto.
+
+Suponhamos que Preto não jogue a nº 4, E 2, mas jogue em outro lugar; então poderia ocorrer a seguinte continuação:
+
+[pl20-d-v1]
+
+**4.** Preto “Tenuki”.
+
+[pl20-d-v2]
+
+**16.** Preto D 6. Preto precisa sair em direção ao centro.
+
+**17.** Branco B 6. Ameaça o “Watari”.
+
+**21.** Branco B 1. Por meio desta jogada as pedras brancas no canto vivem.
+
+Branco leva vantagem.
+
+## XV. Com handicap
+
+[h15-1]
+
+**3.** Branco Q 14. Este é outro método de ataque, chamado “Ikken taka kakari”; não dá a Branco uma base para atacar o canto imediatamente.
+
+**4.** Preto O 15. Preto joga para sair em direção ao centro, visto que a jogada três, de Branco, não ameaça o canto.
+
+**5.** Branco N 15. Branco também joga para fora em direção ao centro, do contrário Preto o encerraria em M 16.
+
+**8.** Preto P 13. Os amadores poderiam jogar em O 14; a jogada do texto protege a conexão e também se estende.
+
+[h15-2]
+
+**11.** Branco R 11. Os iniciantes poderiam jogar em Q 12; isto é sempre mau jogo.
+
+**14.** Preto S 15. Protege o canto contra a pedra branca em Q 13.
+
+Partida equilibrada.
+
+## XVI. Com handicap
+
+[pl21-a1]
+
+**1.** Branco M 17. “Daidaigeima”; não é tão usado quanto os outros ataques.
+
+**2.** Preto O 17. Preto defende o canto daquele lado.
+
+**3.** Branco R 14. “Kogeima”. Branco ataca do outro lado.
+
+**4.** Preto S 16. Preto novamente impede o avanço para dentro do canto.
+
+**5.** Branco P 16. Branco ameaça a conexão entre a pedra de handicap e a nº 2; do contrário Preto jogaria em R 12, com vantagem.
+
+**6.** Preto P 15. P 17 parece a defesa óbvia, mas isto encerraria Preto no canto e daria a Branco o melhor jogo.
+
+[pl21-a2]
+
+**13.** Branco N 16. Muito melhor do que capturar imediatamente a pedra preta isolada.
+
+**14.** Preto Q 13. Isto ataca a pedra branca em R 14; também defende a conexão em Q 15.
+
+**15.** Branco R 12. Muito melhor que R 13; nesse caso Branco perderia ambas as pedras.
+
+Preto leva vantagem.
+
+## XVII. Com handicap
+
+[h17-1]
+
+**4.** Preto C 5. Este é um método alternativo de defender o canto.
+
+**6.** Preto F 5. Preto joga para evitar ser encerrado no canto; além disso, pode-se demonstrar que, se negligenciar esta jogada, as suas pedras serão mortas.
+
+[h17-2]
+
+**12.** Preto F 2. Esta é uma boa jogada. F 4 seria fraca. A jogada do texto defende e ao mesmo tempo ameaça as pedras de Branco na linha 3. F 4 daria a Branco uma chance de jogar em outro lugar (“Tenuki”), o que é uma grande vantagem.
+
+**14.** Preto E 5. Preto não pode descuidar desta jogada; do contrário Branco pode irromper com um ataque vitorioso.
+
+Novamente Preto leva vantagem. Tem uma chance de jogar em J 1 na jogada seguinte. A relação desta pedra com a pedra em F 2, quando na borda do tabuleiro, chama-se “Ozaru”, ou o “grande macaco”, e geralmente ganha cerca de oito espaços. Isto também é mostrado entre os exemplos de posições de final.
+
+## XVIII. Com handicap
+
+[h18-1]
+
+**3.** Branco E 2. Este é outro método de tentar entrar no canto.
+
+**6.** Preto E 3. Esta é a jogada crucial desta variante; se Preto jogar a nº 6 em C 3, obtém o canto, mas Branco fica com o melhor jogo.
+
+[h18-2]
+
+Preto leva vantagem.
+
+## XIX. Com handicap
+
+[pl21-b1]
+
+**1.** Branco O 4. “Ikken taka kakari”. Este é o quarto método de começar o ataque.
+
+**2.** Preto Q 6. Esta é a melhor resposta de Preto.
+
+**4.** Preto P 7. Preto tenciona dar seguimento a esta jogada de um lado ou do outro, sendo os dois pontos Q 9 e M 3. Isto se chama “Hibiku”, ou “fazer eco”.
+
+**5.** Branco Q 10. Branco defende de um lado.
+
+**7.** Branco N 5. Branco precisa sair.
+
+[pl21-b2]
+
+**22.** Preto S 2. Preto se prepara para formar “Me” no canto.
+
+Branco precisa agora jogar em O 6 para salvar as suas pedras no lado esquerdo.
+
+Este “Joseki” está muito espalhado; é difícil dizer quem leva vantagem.
+
+## XX. Com handicap
+
+[h20-1]
+
+**2.** Preto C 14. Não é tão boa quanto F 16.
+
+**3.** Branco C 15. Esta não é a melhor jogada de Branco; é feita para confundir Preto, e terá êxito se Preto não souber como responder.
+
+**8.** Preto B 13. D 13 seria ruim.
+
+[h20-2]
+
+**19.** Branco A 17. A 16 não serviria.
+
+**22.** Preto F 18. “Kake tsugu”. Preto precisa proteger a sua conexão; esta situação surge com frequência.
+
+[h20-3]
+
+**23.** Branco B 18. Branco joga no único ponto para salvar o canto.
+
+Preto tem o melhor jogo.
+
+## XXI. Com handicap
+
+[pl21-c]
+
+**1.** Branco D 13. “Nikken taka kakari”; este é o quinto método de abrir o ataque.
+
+**2.** Preto F 16. Preto tem uma variedade de jogadas à sua disposição; a jogada do texto é provavelmente a melhor.
+
+**4.** Preto C 10. Na realidade um “Tenuki”. Preto pode igualmente bem jogar em C 7.
+
+Preto tem o canto e Branco começou a envolver as suas pedras. Poderia ocorrer a seguinte continuação:
+
+[pl21-c-v]
+
+A última jogada de Preto nesta continuação é interessante, porque fará um “Kake tsugu” por qualquer lado que Branco tente atravessar. Se Preto jogasse em D 17, Branco poderia passar por E 16.
+
+## XXII. Com handicap
+
+[h22]
+
+**2.** Preto O 17. Esta é uma defesa alternativa.
+
+**6.** Preto N 18. Esta é a melhor jogada de Preto. Se jogar em P 15, Branco responde em O 18 com um bom ataque.
+
+**10.** Preto N 14. Esta pedra será sacrificada, mas, enquanto Branco a mata, Preto obtém vantagem em outra parte.
+
+**11.** Branco N 15. Branco precisa conectar.
+
+Preto leva vantagem.
+
+## XXIII. Com handicap
+
+[h23-1]
+
+**2.** Preto D 7. Esta é outra jogada defensiva.
+
+**4.** Preto E 3. Isto é melhor que C 3; nesse caso Preto leva a pior.
+
+[h23-2]
+
+**10.** Preto C 4. C 2 não é tão boa.
+
+**13.** Branco E 2. Branco precisa cuidar das suas três pedras. B 1 seria uma má jogada.
+
+O canto fica dividido, mas Preto tem melhores perspectivas.
+
+## XXIV. Com handicap
+
+[h24-1]
+
+**4.** Preto D 3. As três pedras de Preto são agora chamadas “Ogeima shimari”; são tidas por uma formação forte, que protege o canto.
+
+**5.** Branco C 5. O objetivo desta variante é mostrar que Branco pode penetrar com esta jogada e ainda assim viver.
+
+[h24-2]
+
+**15.** Branco E 7. Branco ameaça por fora.
+
+**18.** Preto E 8. Preto não pode aventurar-se a A 8, pois as suas quatro pedras morreriam então.
+
+**19.** Branco A 8. “Watari”.
+
+**20.** Preto F 7. Captura.
+
+Branco entrou no canto e mesmo assim as suas pedras viverão.
+
+## XXV. Com handicap
+
+[pl21-d]
+
+**5.** Branco E 6. Em vez de entrar no canto, Branco ataca de ambos os lados.
+
+**6.** Preto G 5. Preto procura sair em direção ao centro; esta jogada também impede Branco de jogar em E 3.
+
+Preto tem um bom jogo.
