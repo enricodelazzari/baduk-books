@@ -1,0 +1,255 @@
+# Ejercicios: salvar grupos amenazados
+
+## Problema 1
+
+[pl40-a]
+
+Juega Blanco.
+
+[right]
+
+[pl40-a-1]
+
+## Problema 2
+
+[pl40-b]
+
+Juega Negro.
+
+[right]
+
+[pl40-b-1]
+
+## Problema 3
+
+[pl40-c]
+
+Juega Negro.
+
+[right]
+
+[pl40-c-1]
+
+## Problema 4
+
+[pl40-d]
+
+Juega Blanco.
+
+[right]
+
+[pl40-d-1]
+
+## Problema 5
+
+[pr14-5]
+
+Juega Negro.
+
+[right]
+
+[pr14-5-1]
+
+[pr14-5-2]
+
+## Problema 6
+
+[pr14-6]
+
+Juega Blanco.
+
+[right]
+
+[pr14-6-1]
+
+## Problema 7
+
+[pr14-7]
+
+Juega Negro.
+
+[right]
+
+[pr14-7-1]
+
+[pr14-7-2]
+
+[pr14-7-3]
+
+## Problema 8
+
+[pr14-8]
+
+Juega Blanco.
+
+[right]
+
+[pr14-8-1]
+
+## Problema 9
+
+[pr14-9]
+
+Juega Negro.
+
+[right]
+
+[pr14-9-1]
+
+## Problema 10
+
+[pr14-10]
+
+Juega Blanco.
+
+[right]
+
+[pr14-10-1]
+
+## Problema 11
+
+[pr14-11]
+
+Juega Negro.
+
+[right]
+
+[pr14-11-1]
+
+[pr14-11-2]
+
+## Problema 12
+
+[pr14-12]
+
+Juega Blanco.
+
+[right]
+
+[pr14-12-1]
+
+## Problema 13
+
+[pr14-13]
+
+Juega Blanco.
+
+[right]
+
+[pr14-13-1]
+
+## Problema 14
+
+[pr14-14]
+
+Juega Negro.
+
+[right]
+
+[pr14-14-1]
+
+## Problema 15
+
+[pr14-15]
+
+Juega Blanco.
+
+[right]
+
+[pr14-15-1]
+
+[pr14-15-2]
+
+## Problema 16
+
+[pr14-16]
+
+Juega Blanco.
+
+[right]
+
+[pr14-16-1]
+
+[pr14-16-2]
+
+## Problema 17
+
+[pr14-17]
+
+Juega Negro.
+
+[right]
+
+[pr14-17-1]
+
+## Problema 18
+
+[pr14-18]
+
+Juega Blanco.
+
+[right]
+
+[pr14-18-1]
+
+[pr14-18-2]
+
+## Problema 19
+
+[pr14-19]
+
+Juega Negro.
+
+[right]
+
+[pr14-19-1]
+
+## Problema 20
+
+[pr14-20]
+
+Juega Negro.
+
+[right]
+
+[pr14-20-1]
+
+## Problema 21
+
+[pr14-21]
+
+Juega Negro.
+
+[right]
+
+[pr14-21-1]
+
+## Problema 22
+
+[pr14-22]
+
+Juega Blanco.
+
+[right]
+
+[pr14-22-1]
+
+## Problema 23
+
+[pr14-23]
+
+Juega Negro.
+
+[right]
+
+[pr14-23-1]
+
+## Problema 24
+
+[pr14-24]
+
+Juega Blanco.
+
+[right]
+
+[pr14-24-1]

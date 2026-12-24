@@ -1,0 +1,3 @@
+# Problemas: ataques recíprocos («Semeai»)
+
+Esta es una combinación de las dos primeras clases de problemas, y solo se distingue de ellas en que ambos jugadores tienen grupos relativamente fuertes, tan entrelazados que no pueden vivir los dos, y se trata de saber cuál de ellos puede matar antes al otro.

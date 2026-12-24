@@ -1,0 +1,157 @@
+# Partida ilustrativa número II
+
+Blanco: Murase Shuho, séptimo grado.
+
+Negro: Uchigaki Sutekichi, quinto grado.
+
+Esta partida está tomada de Korschelt, y las notas son suyas. En algunas de estas notas se hallarán meras repeticiones de materias que he incluido en los capítulos precedentes, o que se encontrarán más adelante en el capítulo sobre los «Joseki». Estas notas son, sin embargo, muy completas y valiosas, y un poco de repetición puede tener el efecto de ayudar a la memoria del estudiante, y no hará ningún daño. Contra la costumbre, esta partida se jugó sin hándicaps.
+
+[pl15-1]
+
+**1.** Negro R 16. Al comienzo de la partida se ocupan primero las esquinas y los bordes, porque es allí donde más fácilmente pueden tomarse posiciones que no es posible matar, y que además contienen territorio. Desde los bordes y las esquinas el jugador avanza hacia el centro. Este proceso se repite en todas las partidas.
+
+**3.** Negro Q 3. Al tomar una esquina todavía vacante hay elección entre siete puntos; *p. ej.*, en la esquina designada como D 4, estos puntos son D 3, D 4, D 5, C 4, C 5, E 3 y E 4. En cambio, C 3 y E 5 son malos, porque el territorio que se obtiene con C 3 es demasiado pequeño, y a E 5 el adversario respondería con D 4, con lo cual E 5 quedaría cortada del borde. De las jugadas que son buenas, D 3–C 4 son las más seguras, y las empleadas con mayor frecuencia. E 4–D 5 eran antiguamente las jugadas favoritas, pero ahora se prefieren a ellas las precedentes. E 3–C 5 se usan rara vez. Todo esto, por supuesto, se aplica a los puntos correspondientes en las otras tres esquinas.
+
+**4.** Blanco P 17. El ataque también podría comenzarse en P 16.
+
+[pl15-2]
+
+**6.** Blanco Q 6. En correspondencia con la n.º 4, esta jugada debería haberse hecho en R 5 o en Q 5, pero Blanco juega en Q 6, porque, si hubiera jugado en Q 5, Negro habría respondido en R 10 o en R 9, y más tarde habrían seguido Blanco P 5 y Negro O 4, con el resultado de que Blanco no tendría nada, mientras que Negro habría obtenido dos posiciones, una en las líneas O–Q y la otra en la R.
+
+[pl15-6a]
+
+**7.** Negro O 4. Los principiantes habrían respondido a Q 6 con Q 5 o R 5. Atacan a su adversario de cerca desde el principio, porque no pueden abarcar de una ojeada todo el campo. Todo su esfuerzo consiste en absorber la última piedra que ha jugado su adversario. Cuando dos principiantes juegan entre sí, la batalla avanza lentamente desde una esquina por el tablero, y un lado del tablero queda enteramente lleno de piedras, mientras que el otro está completamente vacío. Esto es señal segura de mal juego. Al principio los buenos jugadores reparten sus piedras por el tablero tanto como es posible, y evitan la lucha cuerpo a cuerpo.
+
+**8.** Blanco D 15. La posición D 15–D 17 es muy fuerte, y a los jugadores les gusta tomarla. Esto se aplica, por supuesto, a las posiciones correspondientes en otras partes del tablero, de las que hay siete; *es decir*, C 16–E 16, Q 3–Q 5, etc. En cuanto un jugador consigue una posición de esta clase, su adversario suele tomar una posición semejante en la jugada siguiente para compensar la ventaja ganada por el otro; esto es algo así como el enroque en el ajedrez.
+
+[pl15-3]
+
+**10.** Blanco C 10. Si Blanco no ocupara este punto, podríamos tener la siguiente continuación:
+
+[pl15-10a]
+
+Y Negro tiene ventaja, porque las piedras de Blanco en C 7–E 7 solo pueden obtener un «Me» en el borde del tablero, y más adelante deberán buscar una conexión con algún otro grupo. Hostigando constantemente a grupos así en peligro se obtiene a menudo territorio.
+
+**11.** Negro R 13. En lugar de tomar esta posición segura en la línea R, Negro debería haber atacado la piedra blanca de P 17 con L 17, y de este modo Negro habría obtenido posiciones tanto en la línea 17 como en la línea R.
+
+**12.** Blanco C 5. Blanco ve que Negro juega con demasiada prudencia, y por ello lo desafía con un ataque audaz pero prematuro que da a toda la partida su carácter.
+
+[pl15-4]
+
+**20.** Blanco H 3. En cuanto Negro responda a esta jugada, Blanco tomará territorio a la derecha o a la izquierda de H 3.
+
+**21.** Negro G 2. Está jugada con mucha prudencia. K 3 probablemente habría sido mejor. En ese caso Blanco habría jugado en H 5 para salvar H 3, y la continuación habría sido esta:
+
+[pl15-21a]
+
+O bien Blanco habría respondido en K 4.
+
+**22.** Blanco M 3. Dos piedras que se sostienen mutuamente en el borde del tablero y forman una posición no pueden estar separadas por más de dos espacios; por ejemplo, R 13–R 16. En ese caso el adversario no puede cortar la una de la otra. (Korschelt inserta aquí continuaciones semejantes a las que hemos mostrado en un capítulo precedente.) Por lo tanto, las jugadas veinte y veintidós, de Blanco, tienen meramente la intención de ocupar territorio que de otro modo caería en manos de Negro, y no la de formar un nuevo grupo.
+
+[pl15-5]
+
+**23.** Negro H 2. La única respuesta correcta habría sido K 3, que habría separado las piedras veinte y veintidós, de Blanco.
+
+**24.** Blanco M 5. Blanco trata de formar una conexión con la n.º 6, lo cual Negro frustra con la jugada veinticinco. Es de la mayor importancia impedir la unión de los grupos que el adversario ha formado en el borde, a fin de que permanezcan débiles y requieran una defensa continua.
+
+El jugador que tiene el «Sente» la mayor parte del tiempo será generalmente el vencedor.
+
+**26.** Blanco Q 9. Es muy necesaria para no entregar todo el lado derecho a Negro.
+
+**27.** Negro K 17. Todos los buenos jugadores coinciden en que la 27 no debería haberse jugado en K 17, sino en L 17. Esto es difícil de entender, porque K 17 puede apoyarse desde ambos lados en G 17 y N 17, pero L 17 es mejor porque Negro debe ocuparse no meramente de tomar una posición, sino más particularmente de matar la piedra cuatro, de Blanco. En lo que sigue, K 17 es de hecho capturada por Blanco.
+
+**28.** Blanco H 17. Esta jugada tiene el efecto de abandonar la piedra n.º 4 en P 17. Después de la jugada veintinueve, de Negro, en N 17, la n.º 4 todavía podría escapar por medio de P 15, pero entregarla proporciona en otra parte más territorio del que aquí se pierde. Es un recurso favorito de los jugadores fuertes abandonar en apariencia una posición a su adversario después de haberla preparado primero de modo que con el tiempo pueda vivir, o de modo que más adelante pueda ayudar a rodear uno de los grupos del adversario. La posición abandonada a menudo vuelve a despertar a la vida si el adversario más débil permite que su grupo envolvente sea a su vez rodeado y capturado antes de que se haya completado la captura de la posición abandonada.
+
+[pl15-6]
+
+**32.** Blanco K 3. Quizá habría sido mejor jugar en G 8. Entonces, si Negro respondiera en H 7, Blanco podría jugar en G 10, y el territorio blanco en las cercanías de la línea D sería muy grande. Ciertamente en ese caso se habría abandonado H 3, pero no M 3–M 5. Como la 32, K 3, es puramente defensiva, Negro pasa al ataque, y reduce de manera apreciable el territorio blanco en las cercanías de la línea D.
+
+[pl15-32a]
+
+*Nota de esta edición: el libro pone aquí C 10 en lugar de G 10, pero ya hay una piedra blanca en C 10 (jugada 10); G 10 es la lectura más probable.*
+
+[pl15-7]
+
+**42.** Blanco G 6. Si esta jugada no hubiera dividido los grupos negros, Negro habría llegado a ser demasiado poderoso.
+
+**44.** Blanco E 9. Esto conecta las dos partes de la posición blanca, conexión que estaba amenazada por la piedra treinta y tres, de Negro. Además, el «Sente» permanece en manos de Blanco, porque Negro no puede permitir que irrumpan en su posición por F 10.
+
+[pl15-8]
+
+**52.** Blanco R 11. El principiante se extrañará de que a la 51, R 15, no siguiera la 52 en Q 15. Esto se debe a que resultaría 53 R 10–54 R 9, y Blanco quedaría en desventaja. Las jugadas 46–52 forman parte de un plan de Blanco profundamente meditado. Negro podía permitirse hacer caso omiso de la n.º 4 mientras estuviera sola. Entonces Blanco la refuerza con las n.º 48 y 50, y Negro tiene que aceptar el sacrificio, porque de lo contrario quedan amenazadas las n.º 27–29. Con este sacrificio Blanco obtiene el territorio en torno a la n.º 27, y tiene además la oportunidad de ampliar su posición en la línea Q con la jugada cincuenta y dos.
+
+[pl15-52a]
+
+**54.** Blanco M 16. En la jugada cincuenta y tres Negro procede a capturar las n.º 4, 48 y 50, mientras que Blanco en la jugada cincuenta y cuatro cerca a la n.º 27.
+
+**55.** Negro H 16. Blanco no hace caso de esta jugada porque Negro tiene que responder a las jugadas cincuenta y seis y cincuenta y ocho para salvar las n.º 29 y 53.
+
+[pl15-9]
+
+**67.** Negro P 16. Es necesaria para evitar la siguiente continuación:
+
+[pl15-67a]
+
+Y Blanco tiene ventaja.
+
+[pl15-10]
+
+**73.** Negro E 15. Es de suma importancia para Negro ocupar este punto, pues de lo contrario Blanco penetraría muy adentro en su territorio por esta abertura. Primero va, sin embargo, en la jugada setenta y uno, a R 5, porque Blanco tiene que seguirlo, y solo después juega la 73, porque con esta jugada pierde el «Sente». Negro también podría haber ocupado S 5, a lo cual Blanco habría respondido con S 6, porque de lo contrario se habría producido la siguiente continuación:
+
+[pl15-73a]
+
+Y la posición blanca queda deshecha. Si Blanco puede deshacer la posición negra con la serie de jugadas n.º 74–82, es porque Negro jugó en E 15 demasiado apresuradamente y sin ocupar antes S 5.
+
+**74.** Blanco Q 5. Murase Shuho opinaba que la 74 fue una mala jugada y que S 5 habría sido mejor. La partida habría continuado entonces como sigue:
+
+[pl15-74a]
+
+Opinaba también que las jugadas de Blanco desde la 76 hasta la 82 fueron malas, porque no se conseguía nada en particular separando O 4 de O 6, ya que era imposible matarlas.
+
+[pl15-11]
+
+[pl15-12]
+
+**91.** Negro E 5. Negro ha jugado en este punto porque de lo contrario E 6–F 6 morirán; así: Blanco E 5, Negro F 5 captura, Blanco E 5 retoma.
+
+[pl15-91a]
+
+**93.** Negro G 4. Tiene por objeto asegurar H 2, G 2 y G 3. La manera más sencilla de hacerlo sería jugar en F 2, pero G 4 gana seis «Me» más porque F 3–F 4 pueden darse por capturadas.
+
+**94.** Blanco H 14. A partir de aquí se va ocupando el territorio del centro. Negro y Blanco parecen obtenerlo en partes aproximadamente iguales.
+
+[pl15-13]
+
+[pl15-14]
+
+**121.** Negro A 7. Esta jugada es digna de estudio.
+
+[pl15-15]
+
+[pl15-16]
+
+**152.** Blanco M 6. No en M 7, porque eso conduciría a la pérdida de K 8–L 8.
+
+[pl15-17]
+
+[pl15-18]
+
+Hasta aquí llega el registro de la partida en la revista de go publicada por Murase Shuho. Un buen jugador puede ahora prever el resultado a costa de un pequeño esfuerzo. Negro ha ganado por cinco puntos.
+
+Según el parecer de Korschelt, el juego habría continuado como sigue:
+
+[pl15-19]
+
+**203.** Negro J 19. Captura.
+
+[pl15-20]
+
+[pl15-21]
+
+Las piedras que todavía quedan por jugar son «Dame». Jugándolas no puede ganarse ni perderse ningún «Me», y en su mayor parte da lo mismo que las intersecciones las rellene Negro o Blanco. Son las siguientes:
+
+O 15, N 16, H 5, H 6, F 13, E 13, H 9, H 15, F 10, E 12.
+
+*Nota de esta edición: la lista del libro repite algunos puntos (H 5, H 15, F 10 y E 13) y omite H 9.*
+
+Negro tiene sesenta y cuatro «Me» y Blanco cincuenta y siete «Me».

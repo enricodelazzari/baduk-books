@@ -1,0 +1,241 @@
+# Partida ilustrativa número III
+
+Negro: Ito Kotaro, quinto grado.
+
+Blanco: Karigane Junichi, sexto grado.
+
+Esta partida se jugó en Tokio hacia enero de 1907, y es una excelente ilustración de la regla del «Ko». No se dio ningún hándicap.
+
+[g3-1]
+
+**1.** Negro C 4. («Komoku».) Negro, por ser el jugador más débil, adopta una apertura conservadora.
+
+**5.** Negro E 3. Hasta aquí la apertura es la convencional.
+
+**6.** Blanco C 9. Esta es una jugada poco común.
+
+[g3-2]
+
+**18.** Blanco D 12. No es la mejor jugada. P 16 habría sido mejor. Esta parte de la partida se dedica generalmente a la distribución general de las piedras.
+
+**19.** Negro P 16. La piedra de Blanco en Q 17 está ahora encerrada. Si la piedra negra de N 17 estuviera en M 17, Blanco habría podido escapar.
+
+[g3-3]
+
+**29.** Negro O 19. Probablemente no es la mejor. O 15 habría ofrecido mayores posibilidades.
+
+**30.** Blanco S 19. La esquina es un típico problema de go. Blanco tuvo que colocar esta piedra con mucho cuidado para procurarse los dos «Me» necesarios.
+
+**31.** Negro J 16. No es la mejor. O 15 habría sido mejor.
+
+[g3-4]
+
+**34.** Blanco P 15. Corta la conexión de Negro. Ahora resulta evidente la necesidad de una piedra negra en O 15.
+
+**43.** Negro R 8. No es la mejor jugada. N 11 habría sido más agresiva.
+
+**44.** Blanco K 16. Blanco comienza ahora una serie de jugadas para destruir el territorio de Negro en la parte superior del tablero.
+
+[g3-5]
+
+[g3-6]
+
+**67.** Negro K 12. Una jugada ineficaz; B 17 habría sido mejor.
+
+**71.** Negro F 18. Negro tiene que defender su esquina, que ya está muy reducida de tamaño.
+
+**75.** Negro K 14. Las tres piedras blancas, J 15, K 15 y K 16, están muertas. Fueron sacrificadas para destruir el territorio de Negro en la parte superior del tablero.
+
+[g3-7]
+
+**83.** Negro Q 9. Captura.
+
+**85.** Negro O 13. Un intento de privar al grupo blanco de los «Me» necesarios y de envolverlo.
+
+[g3-8]
+
+**91.** Negro K 10. K 11 no serviría; en ese caso Blanco podría atravesar.
+
+**98.** Blanco S 13. Captura.
+
+**99.** Negro T 13. «Watari».
+
+[g3-9]
+
+**105.** Negro J 11. Blanco está ahora encerrado.
+
+**106.** Blanco O 12. Blanco salva su grupo de este modo porque puede conseguir la posición llamada «Magari shimoku wa me» haga lo que haga Negro.
+
+[g3-10]
+
+**115.** Negro S 1. La esquina de Negro es pequeña, pero sin duda vivirá.
+
+**116.** Blanco Q 8. Captura. «Ko».
+
+**119.** Negro R 8. «Ko».
+
+**120.** Blanco T 3. Un intento de destruir la esquina.
+
+[g3-11]
+
+**122.** Blanco Q 8. «Ko».
+
+**124.** Blanco N 4. Blanco gana finalmente la partida gracias al territorio que ahora delimita.
+
+**127.** Negro D 14. «Nozoku».
+
+[g3-12]
+
+**135.** Negro G 11. No muy buena. Negro debería haber jugado en K 8.
+
+**139.** Negro L 9. Negro tiene que jugar aquí para proteger sus dos piedras.
+
+[g3-13]
+
+**145.** Negro C 6. Una manera poco común de jugar la esquina.
+
+[g3-14]
+
+**163.** Negro J 7. Obsérvese cómo se va llenando el centro sin que ninguno de los dos bandos consiga territorio en él.
+
+[g3-15]
+
+**177.** Negro R 8. «Ko». Una jugada débil. La posición de Blanco es ya mejor, y Negro debería jugar en B 14, donde podría tener una oportunidad de matar el grupo de Blanco en la esquina superior izquierda.
+
+**178.** Blanco B 14. El grupo de Blanco está ahora a salvo.
+
+[g3-16]
+
+**182.** Blanco B 16. Este es un problema interesante. Si Blanco juega en B 15, Negro podría matar el grupo.
+
+**189.** Negro A 4. Captura.
+
+[g3-17]
+
+**193.** Negro A 6. Captura.
+
+**194.** Blanco F 2. Defiende su extenso territorio en el borde inferior del tablero.
+
+**196.** Blanco Q 8. «Ko». Ataca el grupo de Negro, que todavía tiene que formar los dos «Me» necesarios.
+
+**198.** Blanco H 9. Blanco no puede permitirse rellenar el «Ko» en R 8.
+
+**199.** Negro R 8. «Ko».
+
+[g3-18]
+
+**202.** Blanco Q 8. «Ko». Vuelve al ataque.
+
+**203.** Negro O 9. Captura.
+
+**204.** Blanco E 6. Una conexión necesaria.
+
+**205.** Negro G 4. Invade el territorio de Blanco.
+
+**206.** Blanco G 5. Captura. Blanco tiene que hacer esto o perder diez piedras.
+
+[g3-19]
+
+**214.** Blanco M 3. Con esto termina la invasión de Negro.
+
+**217.** Negro R 13. «Ko».
+
+**218.** Blanco B 19. «Sente».
+
+**219.** Negro D 18. Negro tiene que conectar.
+
+**220.** Blanco S 13. «Ko».
+
+[g3-20]
+
+**223.** Negro R 13. «Ko». Negro tiene que ganar este «Ko» o perder cinco piedras.
+
+**226.** Blanco S 13. «Ko».
+
+**227.** Negro L 4. «Sente».
+
+**229.** Negro R 13. «Ko». El grupo de Negro está ahora a salvo.
+
+**231.** Negro S 13. «Ko tsugu».
+
+[g3-21]
+
+[g3-22]
+
+**245.** Negro R 8. «Ko». **248.** Blanco Q 8. «Ko». **251.** Negro R 8. «Ko». **254.** Blanco Q 8. «Ko». **257.** Negro R 8. «Ko».
+
+[g3-23]
+
+**258.** Blanco G 12. «Sente».
+
+**260.** Blanco Q 8. «Ko». **263.** Negro R 8. «Ko».
+
+**265.** Negro T 2. Negro tiene que defender su grupo.
+
+**266.** Blanco Q 8. «Ko». **269.** Negro R 8. «Ko».
+
+[g3-24]
+
+**271.** Negro T 5. Negro tiene que detener el avance de Blanco.
+
+**272.** Blanco Q 8. «Ko». **275.** Negro R 8. «Ko». **276.** Blanco P 19. «Ko». **278.** Blanco Q 8. «Ko».
+
+**279.** Negro S 18. Si Negro puede jugar también en T 19, la esquina de Blanco está muerta.
+
+**281.** Negro R 8. «Ko».
+
+[g3-25]
+
+**283.** Negro L 13. Inicia a propósito otro «Ko».
+
+**284.** Blanco K 13. «Ko».
+
+**286.** Blanco L 13. «Ko tsugu».
+
+**287.** Negro A 11. Captura.
+
+**288.** Blanco Q 8. «Ko».
+
+**290.** Blanco R 8. «Ko tsugu».
+
+[g3-26]
+
+**291.** Negro K 9. Negro tiene que formar enseguida otro «Me» para este grupo.
+
+**299.** Negro C 1. Captura.
+
+**301.** Negro T 9. La partida está prácticamente terminada en este punto.
+
+**303.** Negro J 14. Captura tres piedras.
+
+[g3-27]
+
+**305.** Negro T 7. Captura.
+
+*Nota de esta edición: el libro pone aquí T 19, donde Negro no puede jugar y no se capturaría nada. T 7 captura la piedra de T 6, y con ello las piedras muertas y el recuento que se dan al final concuerdan.*
+
+**307.** Negro P 9. Conecta.
+
+**308.** Blanco T 15. Captura.
+
+**320.** Blanco Q 19. «Ko tsugu».
+
+La partida publicada termina en este punto, pero todavía quedan por hacer jugadas que no son estrictamente «Dame». Blanco tiene que matar las tres piedras negras de E 8, F 8 y G 8, pues esa parte del tablero no está del todo resuelta, y fácilmente podría producirse un «Seki» si Blanco juega mal. La partida podría continuar como sigue:
+
+[g3-28]
+
+**326.** Blanco H 10. Blanco tiene que conectar.
+
+**330.** Blanco G 9. Blanco tiene que capturar las tres piedras.
+
+**331.** Negro D 1. Detiene el avance de Blanco.
+
+**332.** Blanco T 16. «Tsugu».
+
+Las siguientes jugadas son estrictamente «Dame»: F 14, H 18, M 8, O 15, T 14. Cualquiera de los dos bandos puede rellenar estos «Me».
+
+Las siguientes piedras están muertas y ya pueden retirarse: Blanco: K 8, L 17, T 3, T 4. Negro: N 12, N 13, O 13, S 18.
+
+Blanco gana por cuatro piedras. Después de usar las piedras muertas para rellenar los espacios vacantes, y de reordenar el tablero, se hallará que Blanco tiene catorce «Me» y Negro diez «Me».
+
+En esta partida se hicieron más jugadas de las que son habituales.

@@ -1,0 +1,3 @@
+# Problemas: cortar
+
+Este es otro método de escapar, y el problema consiste en aislar y matar una parte de la cadena del adversario que rodea al grupo.

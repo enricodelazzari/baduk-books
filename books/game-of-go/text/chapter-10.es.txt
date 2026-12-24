@@ -1,0 +1,129 @@
+# Partida ilustrativa número VI
+
+Blanco: Inouye Inseki.
+
+Negro: Yasui Shintetsu.
+
+Jugada en diciembre de 1835. No se dio ningún hándicap. Esta partida procede de una obra japonesa llamada «Kachi Sei Kioku». Las notas están tomadas de Korschelt y, como en el caso anterior, entrañan la repetición de algunas cosas que se han tocado en los capítulos precedentes.
+
+[pl18-1]
+
+**6.** Blanco C 14. Tan buena como D 15, que ya conocemos.
+
+**7.** Negro Q 5. Esta es quizá la mejor jugada en las circunstancias presentes. La posición segura Q 3–Q 5 sostiene en igual medida los puestos avanzados en C 4 y en R 16.
+
+[pl18-2]
+
+**18.** Blanco N 17. La octava piedra, jugada en Q 14, no puede salvarse. Si Blanco intenta salvarla, la continuación sería la siguiente, y así sucesivamente:
+
+[pl18-18a]
+
+Si Blanco hubiera tenido ocasión de colocar una piedra en la línea de retirada, digamos en E 3, entonces habría podido salvar la n.º 8. (Esto ya se ha explicado al definir la expresión japonesa «Shicho».)
+
+**19.** Negro P 14. Captura. S 14 probablemente habría sido mejor, porque habría conservado para Negro el «Sente»; es decir, una jugada a la que el adversario está obligado a responder, so pena de sufrir una pérdida demasiado grande. Si Negro hubiera jugado en S 14, Blanco habría tenido que responder en S 16, para no perder las piedras en R 15–S 15, y también la esquina, que vale unos catorce «Me». A la jugada de Blanco en S 16 Negro probablemente habría respondido en R 12, obteniendo así una posición segura.
+
+[pl18-19a]
+
+[pl18-3]
+
+**24.** Blanco D 5. Es análoga a la n.º 8, pero no avanza tanto porque Negro ya ha ocupado J 3.
+
+**32.** Blanco L 3. Blanco ha establecido la larga línea en D y ha permitido a Negro un gran territorio para poder ocupar L 3. Si hubiera jugado allí inmediatamente, en respuesta a la jugada veintitrés, de Negro, entonces L 3 o E 3 habrían estado en gran peligro.
+
+[pl18-4]
+
+**41.** Negro E 4. Negro obliga a Blanco a capturar la 41, y de ese modo logra escapar.
+
+[pl18-5]
+
+**49.** Negro F 6. «Sente».
+
+**50.** Blanco E 5. Captura.
+
+[pl18-6]
+
+**64.** Blanco K 7. Un ataque interesante que determina por largo tiempo el curso de la partida. La 65 en J 8 significaría abandonar la posición de las líneas G–J (26 «Me»), pero daría ocasión para un ataque audaz. Si Negro jugara la 65 en J 6, sus piedras difícilmente sobrevivirían.
+
+[pl18-7]
+
+**65.** Negro K 3. «Sente». Blanco tiene que responder, o se encontraría sin los «Me» necesarios en ese grupo.
+
+**70.** Blanco J 6. Captura.
+
+**71.** Negro K 5. Evita el «Ko» y no obstante asegura una conexión.
+
+**74.** Blanco K 4. Se juega por la misma razón que la n.º 66.
+
+[pl18-8]
+
+**86.** Blanco R 10. Ahora empieza a hacerse patente el efecto del error de la jugada 19.
+
+[pl18-9]
+
+**91.** Negro S 10. Captura.
+
+**93.** Negro R 10. Q 12 probablemente habría sido mejor; en todo caso habría sido más segura, porque asegura la conexión por P 11 después de que Blanco haya capturado. Si Blanco no captura, sino que juega en P 11, sus piedras en el borde del tablero morirán.
+
+**94.** Blanco M 11. Esta jugada separa P 14 de K 11, y es al mismo tiempo «Sente» respecto de las piedras negras cercanas a la línea K, porque si Negro no responde, estas piedras quedarían cortadas por Blanco K 10. Las jugadas n.º 98, 100 y 102 aíslan las piedras negras de las inmediaciones de P 14.
+
+[pl18-10]
+
+**107.** Negro O 11. Es seguro que han de morir o las ocho piedras negras o las cinco piedras blancas, y de esto depende el resultado de la partida, porque supondría una diferencia de unos 40 «Me».
+
+[pl18-11]
+
+**114.** Blanco P 13. Toma el «Ko».
+
+**119.** Negro P 12. «Ko». **122.** Blanco P 13. «Ko».
+
+[pl18-12]
+
+**125.** Negro P 12. «Ko». **128.** Blanco P 13. «Ko». **131.** Negro P 12. «Ko».
+
+**133.** Negro Q 14. Conecta.
+
+**134.** Blanco P 13. «Ko».
+
+[pl18-13]
+
+**136.** Blanco R 18. Captura.
+
+**137.** Negro P 12. «Ko». **140.** Blanco P 13. «Ko».
+
+**142.** Blanco P 12. Conecta. Blanco habría tenido otro «Ko» en M 10.
+
+[pl18-14]
+
+**152.** Blanco B 17. Captura. La serie de jugadas de la 143 a la 152 debe observarse con atención, pues se presentan con frecuencia.
+
+[pl18-15]
+
+**159.** Negro F 14. «Sente».
+
+**163.** Negro B 9. No se juega en B 10, a fin de conservar el «Sente» sin conceder una ventaja demasiado grande.
+
+**164.** Blanco D 9. Habría sido mejor jugar en K 17.
+
+[pl18-16]
+
+[pl18-17]
+
+**198.** Blanco G 2. «Sente». Amenaza las tres piedras negras de las líneas J y K.
+
+[pl18-18]
+
+**208.** Blanco F 10. Primero debería haberse ocupado C 8.
+
+**213.** Negro S 12. Captura.
+
+**216.** Blanco S 11. «Ko».
+
+[pl18-19]
+
+[pl18-20]
+
+**253.** Negro S 12. «Ko».
+
+**255.** Negro S 11. Conecta.
+
+Blanco gana por siete piedras.

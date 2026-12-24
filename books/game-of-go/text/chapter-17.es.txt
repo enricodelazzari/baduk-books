@@ -1,0 +1,3 @@
+# Problemas: jugar por el «Ko»
+
+La ventaja que se gana con esta operación no se aprecia en el grupo mismo, sino que depende de cuál de los jugadores tenga el grupo amenazado más grande en otra parte.

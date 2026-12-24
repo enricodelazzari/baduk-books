@@ -1,0 +1,425 @@
+# «Joseki» sin hándicap
+
+Llegamos ahora a los «Joseki» en los que no se da hándicap. En tales casos, por supuesto, Negro tiene la primera jugada. La primera piedra se juega generalmente en una intersección adyacente al punto en el que se coloca la piedra de hándicap cuando se da. Hay, por tanto, ocho intersecciones en las que podría jugarse la primera piedra. En la esquina inferior izquierda, por ejemplo, serían C 3, C 4, C 5, D 3, D 5, E 3, E 4, E 5. Por común acuerdo C 3 se ha rechazado por desventajoso para el primer jugador, porque el territorio que con él se obtiene es demasiado pequeño. E 5 se ha rechazado porque permite al adversario jugar detrás de él y tomar la esquina. D 4, o el punto de hándicap, tampoco se usa. Los otros seis puntos pueden dividirse en dos juegos iguales de tres cada uno, y por tanto solo hay tres métodos bien reconocidos de jugar la primera piedra. Son estos: en la esquina inferior izquierda, C 4 o D 3, el más habitual y conservador, que se llama «Komoku», o el «pequeño “Me”»; E 4 o D 5, que es más audaz, llamado «Takamoku», o el «“Me” alto»; y E 3 o C 5, que no se usa tanto como ninguno de los otros, llamado «Moku hadzushi», o el «“Me” separado». Daremos un número más o menos igual de ejemplos de cada uno de estos métodos de abrir la partida, comenzando, como es costumbre en las obras japonesas, por «Takamoku».
+
+## I. Sin hándicap
+
+[pl22-d]
+
+**1.** Negro D 5. «Takamoku». Este es el más agresivo de los tres métodos de apertura.
+
+**2.** Blanco D 3. Esta es la mejor respuesta de Blanco. E 3 también es buena. C 3 es mala.
+
+**3.** Negro C 3. Negro juega para obtener territorio a la izquierda; ataca desde dentro.
+
+**4.** Blanco C 2. La mejor; si intenta cortar en C 4, obtiene una mala partida.
+
+**5.** Negro C 4. Negro alarga.
+
+**6.** Blanco E 2. Necesaria para asegurar la conexión en D 2.
+
+**7.** Negro C 9. Negro toma territorio en el lado izquierdo.
+
+**8.** Blanco G 4. Blanco toma espacio a la derecha.
+
+Partida igualada.
+
+## II. Sin hándicap
+
+[n2-1]
+
+**1.** Negro Q 15. «Takamoku».
+
+**3.** Negro P 17. Negro ataca desde fuera.
+
+**6.** Blanco O 17. Blanco juega para obtener territorio por un lado o por el otro; sacrificará una de sus piedras de la línea 17.
+
+**7.** Negro O 18. Esta piedra está destinada a ser un sacrificio para ayudar a Negro a obtener la esquina. Es mejor que Q 18.
+
+**8.** Blanco N 18. Blanco juega para asegurar el lado izquierdo.
+
+[n2-2]
+
+**9.** Negro Q 18. Negro asegura ahora la esquina.
+
+**10.** Blanco O 19. Captura.
+
+**12.** Blanco O 16. Una piedra importante; se juega para asegurar territorio blanco a la izquierda, y también para ayudar a un ataque sobre el lado derecho.
+
+**13.** Negro P 14. También esta es importante, pues extiende el territorio de Negro; no puede descuidarla.
+
+**14.** Blanco K 16. Blanco vuelve a su plan original y asegura territorio a la izquierda.
+
+Partida igualada.
+
+Supongamos que Negro descuida P 14 en la jugada trece; tendríamos entonces la siguiente continuación:
+
+[n2-v1]
+
+**13.** Negro «Tenuki».
+
+[n2-v2]
+
+Blanco tiene ventaja.
+
+## III. Sin hándicap
+
+[pl22-a1]
+
+**1.** Negro P 16. «Takamoku».
+
+**3.** Negro Q 14. El propósito de esta jugada es confinar a Blanco en la esquina.
+
+**4.** Blanco P 17. Blanco trata de salir por la izquierda.
+
+**5.** Negro O 17. Negro lo impide.
+
+[pl22-a2]
+
+**8.** Blanco R 14. Blanco prueba por el otro lado.
+
+**9.** Negro R 13. Negro lo detiene.
+
+**11.** Negro Q 16. Si Negro desea jugar «Tenuki», esta es buena; de lo contrario S 13 sería mejor.
+
+**13.** Negro E 17. «Tenuki», pero, sin embargo, jugada con la mira puesta en las piedras de la línea O.
+
+Partida igualada. Blanco tiene la esquina, pero Negro tiene mejores posibilidades.
+
+## IV. Sin hándicap
+
+[n4-1]
+
+**1.** Negro E 16. «Takamoku».
+
+**5.** Negro D 16. Negro amenaza con irrumpir en la esquina.
+
+**7.** Negro C 17. Negro repite su amenaza; en realidad es una piedra sacrificada.
+
+[n4-2]
+
+**9.** Negro C 18. Esta piedra puede perderse, pero ayuda a Negro a atacar desde fuera.
+
+**10.** Blanco B 18. Blanco tiene que jugar aquí para salvar sus piedras.
+
+**16.** Blanco C 19. Captura dos piedras.
+
+Este es un antiguo «Joseki» que en otro tiempo fue popular; cayó en desuso y fue resucitado por Murase Shuho. Es bastante bueno para Blanco si tiene una o dos piedras avanzadas en las cercanías; de lo contrario es mal juego para Blanco.
+
+## V. Sin hándicap
+
+Se supone que están en el tablero las siguientes piedras: Negro, Q 13, R 13, R 15; Blanco, Q 14, P 16, Q 17.
+
+[n5-1]
+
+**1.** Negro Q 5. Negro juega «Takamoku», con la idea de conectar con las piedras de la línea 13.
+
+**2.** Blanco R 3. Blanco se propone impedir la conexión de Negro y reducir el territorio negro.
+
+**3.** Negro P 3. Esto es un error; si Negro desea frustrar el plan de Blanco, R 4 es la jugada correcta.
+
+[n5-2]
+
+**12.** Blanco S 8. Blanco ha hecho ahora un ataque formidable contra el territorio negro.
+
+**14.** Blanco P 5. Si Negro obtuviera este punto, su línea sería demasiado fuerte.
+
+**16.** Blanco Q 2. Importante; no solo ataca a Negro en la línea P, sino que impide que Negro llegue a R 2, lo que significaría 10 «Me»; además prepara O 2.
+
+Blanco tiene ventaja.
+
+Variante que comienza en la jugada dieciséis, de Blanco:
+
+[n5-v]
+
+**16.** Blanco O 5. No tan buena como la n.º 16 en Q 2.
+
+**20.** Blanco S 4. Blanco asegura los dos «Me» necesarios.
+
+Negro ha asegurado ahora territorio en la parte inferior del tablero y confinado a Blanco en la esquina, con la mejor partida.
+
+## VI. Sin hándicap
+
+[pl22-b]
+
+**9.** Negro «Tenuki» en Q 15.
+
+Blanco tiene la esquina; Negro puede permitirse jugar «Tenuki» en la jugada nueve porque, si Blanco corta en Q 6, Negro todavía puede obtener una buena partida. De hecho, Q 15 defiende indirectamente la conexión en Q 6.
+
+## VII. Sin hándicap
+
+[pl22-c1]
+
+**3.** Negro G 16. Antiguo «Joseki», creado por Konno Genko en la Edad Media.
+
+[pl22-c2]
+
+**19.** Negro A 16. Esta da a Negro dos «Me».
+
+[pl22-c3]
+
+**28.** Blanco F 18. Jugada importante para la defensa.
+
+Negro tiene ventaja.
+
+## VIII. Sin hándicap
+
+[pl23-a]
+
+**1.** Negro P 17. «Moku hadzushi»; no tan usada como las otras dos aperturas. Es más conservadora que «Takamoku».
+
+**2.** Blanco Q 15. Esta se llama «Takamoku kakari»; es uno de los dos métodos generales de responder a «Moku hadzushi».
+
+**3.** Negro R 16. Negro juega para asegurar la esquina.
+
+**5.** Negro S 16. La esquina está ahora a salvo.
+
+**6.** Blanco R 11. S 15 sería buena también.
+
+Partida igualada.
+
+## IX. Sin hándicap
+
+[n9-1]
+
+**1.** Negro R 15. «Moku hadzushi».
+
+**3.** Negro P 15. Negro juega para confinar a Blanco.
+
+**5.** Negro P 14. Necesaria para impedir que Blanco irrumpa.
+
+**6.** Blanco Q 16. Blanco juega para obtener la esquina.
+
+**8.** Blanco N 16. Muy importante; si se descuida, Negro obtiene la esquina, y además destruye el territorio adyacente de Blanco.
+
+[n9-2]
+
+La esquina queda repartida por igual, y ninguno de los dos bandos tiene ventaja.
+
+## X. Sin hándicap
+
+[n10-1]
+
+**2.** Blanco Q 15. «Takamoku kakari».
+
+**4.** Blanco P 16. Esta es una invención de Murase Shuho.
+
+**5.** Negro O 16. Negro no puede jugar en Q 16 sin quedar en una posición muy mala.
+
+[n10-2]
+
+**16.** Blanco N 18. Esta y las dos piedras precedentes se sacrifican; Negro espera naturalmente que Blanco corte en O 15. La jugada del texto es una brillante invención de Murase Shuho.
+
+**17.** Negro M 17. Negro no puede descuidar esta jugada.
+
+**20.** Blanco P 14. Captura.
+
+**21.** Negro K 17. Defensiva; Negro pierde el «Sente».
+
+Blanco tiene clara ventaja.
+
+## XI. Sin hándicap
+
+[pl23-b1]
+
+**1.** Negro P 3. «Moku hadzushi».
+
+**2.** Blanco Q 5. «Takamoku kakari».
+
+**5.** Negro Q 4. Esta no es una buena jugada para Negro y hará que quede en una posición estrecha.
+
+[pl23-b2]
+
+**15.** Negro S 8. Negro no puede jugar en R 8, pues Blanco cortaría en R 7.
+
+Blanco tiene la mejor posición.
+
+## XII. Sin hándicap
+
+[pl23-c1]
+
+**2.** Blanco D 17. «Komoku kakari». Este es el método alternativo de defensa contra esta apertura.
+
+**3.** Negro F 17. Negro ataca desde ambos lados.
+
+**4.** Blanco E 17. Esta es la jugada decisiva. Blanco juega así primero para obtener una posición fuerte en la línea 17, y también para preparar la salida por D 15. Dos piedras conectadas forman siempre una base fuerte.
+
+[pl23-c2]
+
+**9.** Negro B 16. Negro invade ahora la esquina; desea ocupar C 17, un punto importante.
+
+[pl23-c3]
+
+**19.** Negro D 13. Guarda la conexión en C 14.
+
+Negro tiene la mejor posición. Este es un antiguo «Joseki». No goza de mucho aprecio en la actualidad.
+
+## XIII. Sin hándicap
+
+[n13]
+
+**3.** Negro F 16. Esta es una variante; la intención es confinar a Blanco en el borde.
+
+**5.** Negro E 15. Es para impedir que Blanco llegue a D 15.
+
+**8.** Blanco H 18. Esta es una jugada correcta. H 17 sería inferior.
+
+Partida igualada.
+
+## XIV. Sin hándicap
+
+[pl23-d]
+
+**5.** Negro C 3. Esta es poco común; E 5 es la jugada acostumbrada.
+
+Partida igualada; la esquina queda repartida.
+
+## XV. Sin hándicap
+
+[pl24-a]
+
+**1.** Negro R 16. Esta jugada, llamada «Komoku», es la apertura empleada con mayor frecuencia cuando no hay hándicaps; es además la más segura para el jugador más débil.
+
+**2.** Blanco P 17. La mejor respuesta de Blanco.
+
+**3.** Negro N 17. Esta jugada se llama «Ikken basami»; esta es la manera más habitual de continuar: permite a Negro atacar enseguida.
+
+**4.** Blanco R 17. Blanco juega para obtener la esquina.
+
+**7.** Negro R 15. Negro tiene que alargar; R 18 sería mala.
+
+**8.** Blanco R 18. Blanco tiene que hacer lo mismo; no puede jugar en S 18.
+
+**10.** Blanco S 18. Blanco no puede descuidar esta jugada después de que Negro juegue en Q 13; si Negro hubiera jugado en R 12, Blanco habría podido jugar en otra parte.
+
+Negro tiene la mejor posición.
+
+## XVI. Sin hándicap
+
+[n16-1]
+
+**1.** Negro Q 17. «Komoku».
+
+**3.** Negro R 13. «Ikken basami».
+
+**4.** Blanco Q 13. Esta vez Blanco no intenta ganar la esquina, sino que ataca la piedra negra de R 13.
+
+**7.** Negro N 17. Negro abandona la piedra de R 13 para obtener mayor territorio; si la defiende en R 11, Blanco juega en N 17 con una mejor partida.
+
+[n16-2]
+
+**11.** Negro Q 11. S 11 sería mala.
+
+Negro tiene la mejor posición.
+
+## XVII. Sin hándicap
+
+[n17-1]
+
+**1.** Negro D 3. «Komoku».
+
+**4.** Blanco H 3. Blanco ataca a su vez la piedra negra de D 3; G 3 estaría demasiado cerca.
+
+**5.** Negro D 5. Negro conecta sus piedras y encierra a Blanco.
+
+[n17-2]
+
+**14.** Blanco L 3. Blanco puede permitirse jugar por un espacio mayor, pues sus piedras de la esquina vivirán aun si pierde la piedra de D 2.
+
+**19.** Negro D 1. Captura.
+
+Partida igualada.
+
+## XVIII. Sin hándicap
+
+[pl24-b1]
+
+**1.** Negro R 4. «Komoku».
+
+**3.** Negro M 3. «Nikken basami». Esta es la segunda variante en esta apertura.
+
+**4.** Blanco Q 5. Blanco juega para salir hacia el centro.
+
+[pl24-b2]
+
+**10.** Blanco S 7. «Sute ishi».
+
+**13.** Negro R 8. Sería mal juego capturar inmediatamente.
+
+**15.** Negro T 7. Captura.
+
+**18.** Blanco S 3. Esta jugada se hace para asegurar «Me» en la esquina.
+
+La partida está más o menos igualada.
+
+## XIX. Sin hándicap
+
+[n19-1]
+
+**1.** Negro C 4. «Komoku».
+
+**3.** Negro H 3. «Nikken basami».
+
+**4.** Blanco D 5. Blanco ataca la piedra de C 4.
+
+**7.** Negro E 5. Esta es una mala jugada si Blanco responde correctamente; de lo contrario Negro obtiene ventaja.
+
+[n19-2]
+
+**10.** Blanco D 2. Esta es una jugada importante; ataca las piedras negras de la línea 4 y además prepara la extensión de Blanco en G 4. C 2 sería mala, pues Negro jugaría en F 4.
+
+**11.** Negro B 6. Negro defiende su posición amenazada.
+
+**14.** Blanco D 8. Blanco tiene que extenderse.
+
+La piedra tres, de Negro, en H 3, se llama ahora «Uke ishi», o «piedra flotante». Blanco tiene la mejor posición.
+
+## XX. Sin hándicap
+
+[pl24-c]
+
+**1.** Negro D 17. «Komoku».
+
+**3.** Negro C 12. «Nikken basami».
+
+**4.** Blanco D 12. En esta variante Blanco ataca la piedra de C 12.
+
+**8.** Blanco G 17. Blanco ataca la otra piedra negra.
+
+**11.** Negro C 16. La jugada antigua de los libros era E 15, pero esta daba el «Tenuki» a Blanco.
+
+Partida igualada.
+
+## XXI. Sin hándicap
+
+[n21-1]
+
+**1.** Negro C 4. «Komoku».
+
+**3.** Negro J 3. «Sangen basami». Esta jugada ataca la piedra blanca, pero no tan directamente como la variante precedente. Es invención de Honinbo Dosaku.
+
+**4.** Blanco R 4. Blanco aprovecha su oportunidad y juega en otra esquina.
+
+[n21-2]
+
+**9.** Negro M 3. Se verá en esta variante que las piedras se juegan más separadas entre sí que en el «Joseki» precedente.
+
+**13.** Negro D 8. Esta es una jugada importante para Negro.
+
+**16.** Blanco L 4. «Nozoku». Amenaza la conexión de Negro en las líneas M y 3.
+
+**17.** Negro L 3. Si Negro se defiende en M 4, Blanco responde en K 2.
+
+Este «Joseki» trata en realidad de dos esquinas.
+
+## XXII. Sin hándicap
+
+[pl24-d]
+
+**1.** Negro D 3. «Komoku».
+
+**3.** Negro C 9. «Sangen basami».
+
+**9.** Negro E 4. Preparatoria de la 11 en C 15; generalmente la n.º 9 se juega en H 3.
+
+**10.** Blanco D 6. Una buena jugada. E 5 sería mala, porque Negro respondería en D 6 con una mejor partida.

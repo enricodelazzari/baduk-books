@@ -1,0 +1,517 @@
+# «Joseki» y aperturas
+
+Desde los tiempos más remotos los japoneses han estudiado la apertura de la partida. Especialmente desde la fundación de la Academia de Go ha habido tratados sistemáticos sobre este asunto, y por lo que toca a un análisis agudo y minucioso, estos tratados no tienen nada que temer de una comparación con las obras análogas sobre las aperturas del ajedrez. Hay, sin embargo, una diferencia entre la apertura de la partida en el ajedrez y la apertura en el go, porque en este último caso el juego puede comenzar sucesivamente en cada una de las cuatro esquinas, y por tanto, en lugar de haber una apertura, podría decirse que hay cuatro.
+
+Los maestros japoneses suelen vencer esta dificultad tratando una esquina por separado, como si no influyeran en ella la posición ni la posibilidad de jugar en las esquinas adyacentes, y en sus tratados han indicado dónde pueden jugarse con provecho las primeras piedras en una esquina así aislada. Estas piedras se llaman «Joseki». En realidad, estos análisis separados o «Joseki» difieren ligeramente de la apertura de la partida tal como de hecho se juega, porque es costumbre al abrir la partida saltar de una esquina a otra, y en el momento en que se juegan unas pocas piedras en una esquina cualquiera, con ello se influye en la situación de las esquinas adyacentes. A este hecho se debe también que en sus tratados sobre los «Joseki» los escritores japoneses no prosigan el análisis tan lejos como estamos acostumbrados a verlo en nuestras obras sobre ajedrez. Aunque este método de estudiar las aperturas persiste hasta el día de hoy, uno de los más grandes maestros japoneses, Murase Shuho, compiló una serie de aperturas que se corresponden más de cerca con nuestras aperturas de ajedrez; es decir, la partida comienza, como en el juego real, por todo el tablero, y no se limita al estudio de una sola esquina como en el caso de los «Joseki» convencionales. Korschelt, en su obra sobre el juego, inserta unas cincuenta de estas aperturas de Murase Shuho, con notas que el maestro japonés preparó especialmente para uso de los extranjeros, y yo he escogido unas pocas de ellas además de la colección de «Joseki» que examinaremos primero.
+
+La obra de la que se han escogido mis «Joseki» fue compilada por Inouye Hoshin, y publicada en noviembre de 1905. Fue escrita originalmente para el «Nippon Shimbun», un periódico publicado en Tokio. Por supuesto, las anotaciones que acompañan a estos «Joseki» no son las originales del texto japonés. Muchas de las cosas que señalo serían consideradas triviales y evidentes por un buen jugador, y mis anotaciones tienen el solo propósito de ayudar a los principiantes a comprender algunas de las razones de las jugadas que se dan. Debe entenderse asimismo que la serie de «Joseki» que he incluido dista mucho de ser completa. En una obra japonesa sobre el juego habría por lo menos cinco veces más.
+
+Aunque los maestros japoneses han estudiado los «Joseki» desde los tiempos más remotos, ello no significa que el jugador corriente del Japón esté familiarizado con ellos; del mismo modo que en este país hallamos que la mayoría de los jugadores de ajedrez tienen un conocimiento muy limitado de las aperturas del ajedrez, así en el Japón muchos jugadores alcanzan un buen grado de destreza sin un conocimiento a fondo de los «Joseki». Ciertamente ayudaría muchísimo al principiante a alcanzar la maestría que estudiara estos ejemplos y los siguiera tan de cerca como le fuera posible en el juego real.
+
+A nosotros nos parecería que, al componer una obra sobre los «Joseki», o aperturas, comenzaríamos por las aperturas en las que no se da hándicap, y estudiaríamos después aquellas en las que hay hándicaps; es otro ejemplo de la manera tan distinta en que los japoneses hacen las cosas el que hagan justamente lo contrario, y comiencen sus tratados por el estudio de las aperturas en las que se dan hándicaps. Puesto que este es un libro sobre un asunto japonés, seguiré su ejemplo y comenzaré el estudio de los «Joseki» por las partidas en las que Negro tiene un hándicap.
+
+Como ya hemos visto, la piedra de hándicap se coloca siempre en un punto fijo determinado, que es la cuarta intersección a partir del borde del tablero en cada dirección, y Blanco tiene cinco métodos reconocidos de jugar su primera piedra en relación con tal piedra de hándicap. Se llaman «Kogeima kakari», «Ogeima kakari», «Daidaigeima kakari», «Ikken taka kakari», «Nikken taka kakari». Examinaremos ejemplos de ellos por su orden.
+
+## I. Con hándicap
+
+[pl19-a1]
+
+**1.** Blanco R 14. «Kogeima kakari». Esta es la jugada más habitual para atacar la esquina. El propósito de la primera jugada de Blanco es sentar una base para una agresión futura; no puede, por supuesto, jugar inmediatamente en la esquina, ni tampoco puede jugar con provecho más cerca de la piedra negra.
+
+**2.** Negro N 17. Esta jugada apoya la piedra de hándicap y además gana para Negro tanto terreno como es posible. A los principiantes les parecería en general más segura y conservadora O 17.
+
+**3.** Blanco R 17. Este es un ataque directo a la esquina. Blanco puede o bien conectar con su primera piedra, o bien formar un grupo vivo en la esquina.
+
+**4.** Negro R 16. Negro juega para impedir la conexión de las piedras blancas.
+
+**5.** Blanco S 16. Blanco amenaza con conectar.
+
+**6.** Negro S 15. Negro rompe la conexión con esta jugada.
+
+**7.** Blanco S 17. Blanco no puede jugar ahora en R 15 porque perdería la piedra de S 16.
+
+**8.** Negro R 15. Negro también tiene que conectar. Los principiantes son propensos a descuidar estas necesarias jugadas de conexión.
+
+[pl19-a2]
+
+**9.** Blanco P 18. Como Blanco no puede conectar, tiene que jugar para formar dos «Me» en la esquina.
+
+**10.** Negro P 17. Negro juega para conectar sus piedras, y al mismo tiempo confina a Blanco en la esquina.
+
+**11.** Blanco Q 17. Blanco hace su esquina tan grande como es posible. Esta jugada es además «Sente», porque amenaza con atravesar la línea de Negro.
+
+**12.** Negro O 17. Negro tiene que conectar para impedir que Blanco escape.
+
+**13.** Blanco S 14. Blanco amenaza con «Watari», y de nuevo Negro tiene que responder enseguida. («Sente».)
+
+**14.** Negro T 14. Impide el «Watari».
+
+**15.** Blanco Q 14. Para confinar el grupo de Negro y preparar territorio en el lado derecho del tablero.
+
+**16.** Negro P 15. Una importante jugada defensiva. De lo contrario Blanco casi podría envolver las piedras negras.
+
+Partida igualada. Blanco tiene un pequeño territorio en la esquina, pero Negro tiene mayor posibilidad de expansión.
+
+## II. Con hándicap
+
+[h2-1]
+
+**5.** Blanco Q 17. En lugar de intentar conectar como antes, Blanco amenaza con extenderse en la otra dirección.
+
+**6.** Negro P 16. Negro impide que Blanco salga.
+
+**7.** Blanco S 16. Amenaza de nuevo con conectar.
+
+**8.** Negro S 15. Negro vuelve a impedirlo.
+
+[h2-2]
+
+**11.** Blanco O 18. Blanco, de nuevo, tiene que formar «Me» en la esquina.
+
+**13.** Blanco N 18. Blanco se extiende todo lo posible.
+
+**14.** Negro M 18. Negro detiene el avance.
+
+**15.** Blanco P 17. Blanco tiene que velar por la seguridad de las piedras de N y O 18.
+
+**16.** Negro M 17. Negro tiene que conectar.
+
+**17.** Blanco P 14. Para impedir la extensión de Negro y formar una base para un territorio en el lado derecho.
+
+**18.** Negro O 14. Negro se extiende tanto como puede.
+
+De nuevo Blanco tiene la esquina y Negro tiene mejores oportunidades de expansión.
+
+## III. Con hándicap
+
+[pl19-b1]
+
+**3.** Blanco Q 3. Esta variante se llama «Kiri Kaeshi». Esta jugada no ataca la esquina tan agresivamente como los ejemplos precedentes.
+
+**5.** Blanco R 4. Esta es la jugada característica de esta variante.
+
+**6.** Negro Q 5. Esta es una jugada importante para Negro; si juega en otra parte, quedará en una mala posición.
+
+[pl19-b2]
+
+**7.** Blanco R 2. Blanco amenaza la piedra negra. Si Negro la defiende, Blanco puede dividir la esquina.
+
+**9.** Blanco P 2. «Kake tsugu». Si Blanco no hace esta jugada, Negro tomará el «Sente» con una posición superior.
+
+**10.** Negro S 2. Antiguamente se daba S 4 como la jugada de Negro, pero no es tan buena, porque Blanco responde en R 8 con un buen ataque.
+
+**11.** Blanco S 1. Blanco no puede descuidar esta jugada. Si se permitiera a Negro jugar en R 1, obtendría la mejor partida.
+
+En esta apertura la esquina queda repartida más o menos por igual.
+
+## IV. Con hándicap
+
+[h4-1]
+
+**3.** Blanco P 14. Prepara un «Kiri Kaeshi» al otro lado de la piedra de hándicap.
+
+**4.** Negro R 11. Se llama «Tenuki». No se juega necesariamente en R 11. La palabra significa que Negro «se retira» y juega en otra parte del tablero.
+
+**7.** Blanco Q 17. «Kiri Kaeshi». El efecto de esta jugada es generalmente dividir el territorio.
+
+[h4-2]
+
+Blanco tiene la esquina, pero Negro tiene mejores posibilidades de formar territorio más adelante.
+
+## V. Con hándicap
+
+Se supone que Negro tiene otra piedra de hándicap en D 4.
+
+[pl19-c1]
+
+**1.** Blanco C 14. «Kogeima».
+
+**2.** Negro F 16. «Ikken taka hiraki». Este «Joseki» fue una invención de Murase Shuho.
+
+**3.** Blanco H 17. Blanco limita los avances de Negro.
+
+**4.** Negro C 11. Negro se prepara para obtener territorio en el lado izquierdo del tablero.
+
+**5.** Blanco B 16. Blanco juega para tomar la esquina.
+
+**8.** Negro D 13. Mejor que D 15, pues confina a Blanco más eficazmente.
+
+[pl19-c2]
+
+**16.** Negro C 13. Una jugada muy buena; encierra a Blanco en la esquina y asegura a Negro un gran territorio en el lado izquierdo del tablero.
+
+*Nota de esta edición: en la imagen del libro los colores de las piedras numeradas están intercambiados por error.*
+
+Esta apertura podría continuarse como sigue:
+
+[pl19-c-v]
+
+**19.** Blanco C 19. Captura.
+
+o bien
+
+[pl19-c-w]
+
+## VI. Con hándicap
+
+Se supone que Negro tiene además piedras en O 4 y Q 4; estas se llaman «Shiki ishi».
+
+[h6-1]
+
+**1.** Blanco F 3. «Kogeima».
+
+**2.** Negro H 3. Con esta jugada Negro ataca enseguida la piedra blanca y además se prepara para conectar con la piedra de O 4.
+
+**3.** Blanco F 5. Blanco tiene que salir hacia el medio del tablero.
+
+**4.** Negro L 3. «Tenuki»; es decir, no tiene nada que ver con la esquina en disputa; Negro considera que tiene una oportunidad de tomar territorio. Es interesante observar que, si el «Shiki ishi» de O 4 estuviera en N 3, entonces Negro jugaría la n.º 4 en H 5.
+
+**5.** Blanco D 6. Blanco ataca la piedra de hándicap.
+
+**6.** Negro D 2. Esta es una importante jugada defensiva.
+
+**8.** Negro B 5. Negro trata de escapar.
+
+[h6-2]
+
+**11.** Blanco C 5. C 7 sería buena también.
+
+**19.** Blanco E 6. Blanco tiene que apoyar la piedra de D 6.
+
+**20.** Negro A 5. Esta es una jugada muy bien meditada de Negro.
+
+[h6-3]
+
+**23.** Blanco A 6. Captura dos piedras.
+
+**25.** Blanco A 3. La esquina es ahora un ejemplo de «Semeai»; la cuestión es qué bando puede matar primero al otro.
+
+**30.** Negro A 8. Si Negro juega en C 1, la esquina se convertirá en «Seki»; tal como está, el grupo blanco está muerto.
+
+Negro tiene clara ventaja en esta variante.
+
+## VII. Con hándicap
+
+Se supone que Negro tiene además una piedra de hándicap en Q 4.
+
+[pl19-d]
+
+**2.** Negro F 4. «Tsuke te». De nuevo Negro toma la ofensiva desde el principio.
+
+**9.** Blanco J 5. La mejor jugada de Blanco.
+
+Negro tiene la mejor posición.
+
+## VIII. Con hándicap
+
+[pl20-a1]
+
+**1.** Blanco O 17. «Kogeima».
+
+**2.** Negro O 16. «Tsuke te».
+
+[pl20-a2]
+
+**14.** Negro R 10. Negro abandona la piedra de R 17 para obtener territorio; un aficionado podría sentirse tentado de jugar la n.º 14 en R 18, pero en ese caso Blanco podría echar a perder la oportunidad que tiene Negro de obtener espacio en el lado derecho del tablero.
+
+Blanco tiene la esquina, pero Negro se ha asegurado prácticamente un gran territorio a la derecha.
+
+## IX. Con hándicap
+
+[h9]
+
+**2.** Negro Q 14. «Tsuke te».
+
+**5.** Blanco O 17. Blanco ataca también desde el otro lado.
+
+Negro tiene la esquina. Blanco tiene una posibilidad por ambos lados.
+
+## X. Con hándicap
+
+[h10-1]
+
+**1.** Blanco R 14. «Kogeima».
+
+**2.** Negro Q 14. «Tsuke te».
+
+**5.** Blanco O 17. Blanco ataca desde el otro lado como antes.
+
+**6.** Negro O 16. Negro responde desde fuera como en el caso de la jugada n.º 2.
+
+[h10-2]
+
+Negro tiene la esquina y además una salida al centro. Blanco tiene una posibilidad de formar territorio por ambos lados. La posición de Negro es preferible.
+
+## XI. Con hándicap
+
+Se supone que Negro tiene además una piedra en D 4.
+
+[pl20-b1]
+
+**2.** Negro K 3. Esta jugada es una invención de Murase Shuho; no se jugaría a menos que Negro tuviera una piedra en D 4. La intención de Negro es desarrollar territorio en una u otra esquina según la naturaleza del ataque de Blanco.
+
+**3.** Blanco O 3. Blanco ataca la esquina de la derecha desde ambos lados.
+
+**7.** Blanco R 3. Este es un ataque directo a la esquina.
+
+**8.** Negro R 5. Negro tiene que jugar aquí antes de jugar en Q 3. Además, esto da a Negro el «Sente».
+
+[pl20-b2]
+
+**9.** Blanco R 7. Blanco tiene que conectar.
+
+**12.** Negro S 2. Esta es una jugada hábil. Los aficionados se sentirían tentados de jugar en P 2, lo que sería muy malo para Negro, pues Blanco obtendría entonces todo el lado derecho.
+
+**14.** Negro S 3. Asegura la conexión de Negro con R 5.
+
+**15.** Blanco M 3. Blanco tiene que ampliar sus fronteras, o sus piedras morirán.
+
+**16.** Negro K 5. Negro juega para encerrar a Blanco cuanto sea posible; además apoya su piedra de D 4.
+
+Negro tiene la mejor partida.
+
+## XII. Con hándicap
+
+[pl20-c]
+
+**1.** Blanco C 13. «Ogeima Kakari». Este es otro método de comenzar el ataque; no ataca la esquina tan directamente, pero da a Blanco mejores posibilidades en los lados o en el centro.
+
+**2.** Negro C 15. Es para impedir que Blanco juegue en B 16.
+
+**3.** Blanco G 17. Blanco ataca desde el otro lado de la misma manera.
+
+**4.** Negro E 17. Impide que Blanco entre por D 18; esto asegura la esquina para Negro.
+
+**5.** Blanco C 17. Este es un «Sute ishi» o piedra sacrificada. Blanco amenaza con conectarla con un lado o con el otro.
+
+La partida está más o menos igualada; si Blanco no juega en C 17 en la quinta jugada, Negro obtiene clara ventaja.
+
+## XIII. Con hándicap
+
+[h13]
+
+**1.** Blanco N 17. «Ogeima Kakari».
+
+**2.** Negro P 17. Impide la entrada por Q 18.
+
+**3.** Blanco R 14. Blanco ataca el otro lado con «Kogeima».
+
+**4.** Negro S 15. Jugada muy importante para Negro; si Negro hace en este momento una jugada en otra parte («Tenuki»), Blanco obtiene clara ventaja.
+
+## XIV. Con hándicap
+
+[pl20-d]
+
+**3.** Blanco G 4. «Nikken taka kakari». Este es otro método de atacar desde el otro lado.
+
+**4.** Negro E 2. Una jugada muy importante; si Negro juega «Tenuki», Blanco puede entrar enseguida en la esquina.
+
+Supongamos que Negro no juega la n.º 4, E 2, sino que juega en otra parte; entonces podría producirse la siguiente continuación:
+
+[pl20-d-v1]
+
+**4.** Negro «Tenuki».
+
+[pl20-d-v2]
+
+**16.** Negro D 6. Negro tiene que salir hacia el centro.
+
+**17.** Blanco B 6. Amenaza con «Watari».
+
+**21.** Blanco B 1. Por medio de esta jugada las piedras blancas de la esquina viven.
+
+Blanco tiene ventaja.
+
+## XV. Con hándicap
+
+[h15-1]
+
+**3.** Blanco Q 14. Este es otro método de ataque, llamado «Ikken taka kakari»; no da a Blanco una base para atacar inmediatamente la esquina.
+
+**4.** Negro O 15. Negro juega para salir hacia el centro, ya que la jugada tres, de Blanco, no amenaza la esquina.
+
+**5.** Blanco N 15. Blanco también sale hacia el centro; de lo contrario Negro lo encerraría en M 16.
+
+**8.** Negro P 13. Los aficionados quizá jugarían en O 14; la jugada del texto protege la conexión y además se extiende.
+
+[h15-2]
+
+**11.** Blanco R 11. Los principiantes quizá jugarían en Q 12; esto es siempre mal juego.
+
+**14.** Negro S 15. Protege la esquina contra la piedra blanca de Q 13.
+
+Partida igualada.
+
+## XVI. Con hándicap
+
+[pl21-a1]
+
+**1.** Blanco M 17. «Daidaigeima»; no tan usado como los otros ataques.
+
+**2.** Negro O 17. Negro defiende la esquina desde ese lado.
+
+**3.** Blanco R 14. «Kogeima». Blanco ataca desde el otro lado.
+
+**4.** Negro S 16. Negro vuelve a impedir el avance hacia la esquina.
+
+**5.** Blanco P 16. Blanco amenaza la conexión entre la piedra de hándicap y la n.º 2; de lo contrario Negro jugaría en R 12, con ventaja.
+
+**6.** Negro P 15. P 17 parece la defensa evidente, pero esto encerraría a Negro en la esquina y daría a Blanco la mejor partida.
+
+[pl21-a2]
+
+**13.** Blanco N 16. Mucho mejor que capturar inmediatamente la piedra negra suelta.
+
+**14.** Negro Q 13. Esta jugada ataca la piedra blanca de R 14; además defiende la conexión en Q 15.
+
+**15.** Blanco R 12. Mucho mejor que R 13; en ese caso Blanco perdería las dos piedras.
+
+Negro tiene ventaja.
+
+## XVII. Con hándicap
+
+[h17-1]
+
+**4.** Negro C 5. Este es un método alternativo de defender la esquina.
+
+**6.** Negro F 5. Negro juega para evitar quedar encerrado en la esquina; además, puede demostrarse que, si descuida esta jugada, sus piedras morirán.
+
+[h17-2]
+
+**12.** Negro F 2. Esta es una buena jugada. F 4 sería débil. La jugada del texto defiende y al mismo tiempo amenaza las piedras de Blanco en la línea 3. F 4 daría a Blanco la posibilidad de jugar en otra parte («Tenuki»), lo cual es una gran ventaja.
+
+**14.** Negro E 5. Negro no puede descuidar esta jugada, o Blanco puede irrumpir con un ataque victorioso.
+
+De nuevo Negro tiene ventaja. Tiene la posibilidad de jugar en J 1 en la jugada siguiente. La relación de esta piedra con la piedra de F 2, cuando está en el borde del tablero, se llama «Ozaru», o «gran mono», y generalmente gana unos ocho espacios. Esto se muestra también entre los ejemplos de posiciones de final.
+
+## XVIII. Con hándicap
+
+[h18-1]
+
+**3.** Blanco E 2. Este es otro método de intentar entrar en la esquina.
+
+**6.** Negro E 3. Esta es la jugada decisiva de esta variante; si Negro juega la n.º 6 en C 3, obtiene la esquina, pero Blanco obtiene la mejor partida.
+
+[h18-2]
+
+Negro tiene ventaja.
+
+## XIX. Con hándicap
+
+[pl21-b1]
+
+**1.** Blanco O 4. «Ikken taka kakari». Este es el cuarto método de comenzar el ataque.
+
+**2.** Negro Q 6. Esta es la mejor respuesta de Negro.
+
+**4.** Negro P 7. Negro se propone continuar esta jugada por un lado o por el otro; los dos puntos son Q 9 y M 3. Esto se llama «Hibiku», o «hacer eco».
+
+**5.** Blanco Q 10. Blanco defiende por un lado.
+
+**7.** Blanco N 5. Blanco tiene que salir.
+
+[pl21-b2]
+
+**22.** Negro S 2. Negro se prepara para formar «Me» en la esquina.
+
+Blanco tiene ahora que jugar en O 6 para salvar sus piedras del lado izquierdo.
+
+Este «Joseki» está muy disperso; es difícil decir quién tiene ventaja.
+
+## XX. Con hándicap
+
+[h20-1]
+
+**2.** Negro C 14. No tan buena como F 16.
+
+**3.** Blanco C 15. Esta no es la mejor jugada de Blanco; se hace para confundir a Negro, y ganará si Negro no sabe cómo responder.
+
+**8.** Negro B 13. D 13 sería mala.
+
+[h20-2]
+
+**19.** Blanco A 17. A 16 no serviría.
+
+**22.** Negro F 18. «Kake tsugu». Negro tiene que proteger su conexión; esta situación se presenta con frecuencia.
+
+[h20-3]
+
+**23.** Blanco B 18. Blanco juega en el único punto que salva la esquina.
+
+Negro tiene la mejor partida.
+
+## XXI. Con hándicap
+
+[pl21-c]
+
+**1.** Blanco D 13. «Nikken taka kakari»; este es el quinto método de abrir el ataque.
+
+**2.** Negro F 16. Negro tiene a su disposición una variedad de jugadas; la del texto es probablemente la mejor.
+
+**4.** Negro C 10. En realidad es «Tenuki». Negro puede jugar igualmente bien en C 7.
+
+Negro tiene la esquina y Blanco ha comenzado a envolver sus piedras. Podría producirse la siguiente continuación:
+
+[pl21-c-v]
+
+La última jugada de Negro en esta continuación es interesante, porque hará «Kake tsugu» sea cual sea el modo en que Blanco intente atravesar. Si Negro jugara en D 17, Blanco podría pasar por E 16.
+
+## XXII. Con hándicap
+
+[h22]
+
+**2.** Negro O 17. Esta es una defensa alternativa.
+
+**6.** Negro N 18. Esta es la mejor jugada de Negro. Si juega en P 15, Blanco responde en O 18 con un buen ataque.
+
+**10.** Negro N 14. Esta piedra será sacrificada, pero mientras Blanco la mata Negro obtiene ventaja en otra parte.
+
+**11.** Blanco N 15. Blanco tiene que conectar.
+
+Negro tiene ventaja.
+
+## XXIII. Con hándicap
+
+[h23-1]
+
+**2.** Negro D 7. Esta es otra jugada defensiva.
+
+**4.** Negro E 3. Esta es mejor que C 3; en ese caso Negro lleva la peor parte.
+
+[h23-2]
+
+**10.** Negro C 4. C 2 no es tan buena.
+
+**13.** Blanco E 2. Blanco tiene que velar por sus tres piedras. B 1 sería una mala jugada.
+
+La esquina queda repartida, pero Negro tiene mejores perspectivas.
+
+## XXIV. Con hándicap
+
+[h24-1]
+
+**4.** Negro D 3. Las tres piedras de Negro se llaman ahora «Ogeima shimari»; se supone que son una formación fuerte que protege la esquina.
+
+**5.** Blanco C 5. El sentido de esta variante es mostrar que Blanco puede irrumpir con esta jugada y aun así vivir.
+
+[h24-2]
+
+**15.** Blanco E 7. Blanco amenaza desde fuera.
+
+**18.** Negro E 8. Negro no puede aventurarse a jugar en A 8, pues sus cuatro piedras morirían entonces.
+
+**19.** Blanco A 8. «Watari».
+
+**20.** Negro F 7. Captura.
+
+Blanco ha entrado en la esquina y aun así sus piedras vivirán.
+
+## XXV. Con hándicap
+
+[pl21-d]
+
+**5.** Blanco E 6. En lugar de entrar en la esquina, Blanco ataca desde ambos lados.
+
+**6.** Negro G 5. Negro trata de salir hacia el centro; esta jugada además impide que Blanco juegue en E 3.
+
+Negro tiene una buena partida.

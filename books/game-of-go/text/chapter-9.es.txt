@@ -1,0 +1,185 @@
+# Partida ilustrativa número V
+
+Esta es una partida entre un jugador japonés y un principiante. Se incluye únicamente para mostrar el carácter de los errores que los principiantes suelen cometer. Tales errores no se presentan jamás en partidas entre buenos jugadores, y por ello esta partida puede ser más útil para un novato que las disputadas entre jugadores de mayor destreza.
+
+Jugada el 7 de mayo de 1907.
+
+Negro tiene un hándicap de cinco piedras.
+
+[pl17-1]
+
+**2.** Negro E 3. Mala; demasiado cerca de la piedra de hándicap. Además, es mejor responder al ataque de Blanco en la misma parte del tablero.
+
+**4.** Negro C 15. Esto sería demasiado conservador si los jugadores fueran siquiera aproximadamente iguales.
+
+**6.** Negro D 6. Sería mucho mejor jugar en una de las esquinas de la derecha. C 6 también sería mejor.
+
+**8.** Negro P 3. O 4 es mucho mejor.
+
+[pl17-2]
+
+**11.** Blanco S 16. Esto no se jugaría contra un buen jugador.
+
+**12.** Negro O 4. Negro debería responder a la última jugada de Blanco.
+
+**14.** Negro D 8. Innecesaria; sería mucho mejor jugar en una de las esquinas amenazadas.
+
+**16.** Negro C 4. B 4 sería mejor.
+
+[pl17-3]
+
+**26.** Negro D 5. Exceso de cautela.
+
+**28.** Negro D 7. Innecesaria; Negro podría lograr una ventaja decisiva en B 6.
+
+**30.** Negro C 8. Demasiado cerca de la línea blanca, un error común de los principiantes.
+
+[pl17-4]
+
+**34.** Negro C 9. Demasiado cerca; Negro puede saltar uno o dos espacios con un efecto mucho mejor.
+
+**40.** Negro D 12. En este punto la posición de Negro es ya bastante buena, pues su línea en D es muy fuerte.
+
+[pl17-5]
+
+**44.** Negro C 12. Negro gana muy poco con esto.
+
+**48.** Negro B 16. Muy mala; Negro tiene todo el resto del tablero para ganar terreno.
+
+**50.** Negro D 15. Si Negro considera que debe jugar aquí, D 13 es mejor.
+
+[pl17-6]
+
+**60.** Negro F 11. Si Negro espera salvar su grupo de la esquina superior izquierda, tiene que escapar hacia el centro en este momento.
+
+**61.** Blanco F 14. El grupo de Negro está ahora perdido sin remedio.
+
+**62.** Negro A 14. Negro no puede en modo alguno formar «Me»; esta jugada no es más que un desperdicio.
+
+[pl17-7]
+
+**64.** Negro E 9. Demasiado cautelosa.
+
+**68.** Negro F 10. Negro forma «Me» en este grupo mucho antes de que esté amenazado, cuando podría ganar terreno en otra parte.
+
+**70.** Negro A 16. Otra jugada perdida.
+
+[pl17-8]
+
+**82.** Negro G 5. Debería haberse jugado en F 5.
+
+**84.** Negro J 10. Negro debería jugar más cerca del borde del tablero. J 10 es radicalmente errónea.
+
+[pl17-9]
+
+**86.** Negro H 13. Negro trata de formar un grupo vivo en el centro sin apoyo; esto rara vez puede hacerse.
+
+**92.** Negro H 7. Estas piedras están perdidas desde el principio. Negro debería jugar en las esquinas de la derecha.
+
+[pl17-10]
+
+**99.** Blanco G 4. Captura.
+
+[pl17-11]
+
+**102.** Negro N 5. M 5 sería mucho mejor.
+
+**104.** Negro K 4. Negro añade más piedras a su grupo ya perdido. Este es uno de los errores más comunes.
+
+**106.** Negro J 12. Negro debería saltar hacia la derecha, por ejemplo a M 11.
+
+**108.** Negro G 14. F 15 podría haber ayudado a Negro.
+
+[pl17-12]
+
+**113.** Blanco H 3. Captura.
+
+**114.** Negro E 6. Innecesaria. Negro debería jugar en alguna de las partes desocupadas del tablero.
+
+**116.** Negro A 13. Totalmente desperdiciada, a menos que Negro fuera un experto.
+
+[pl17-13]
+
+**123.** Blanco C 19. Captura.
+
+**126.** Negro K 12. Como todos los principiantes, Negro mantiene sus piedras demasiado juntas. M 10 sería mejor.
+
+[pl17-14]
+
+**134.** Negro L 10. Negro vuelve a añadir piedras a un grupo muerto.
+
+[pl17-15]
+
+**142.** Negro O 2. S 4 habría sido mucho mejor.
+
+**144.** Negro N 1. Negro pasa por alto que tiene que conectar en P 2. Este es un error común de los novatos.
+
+[pl17-16]
+
+**150.** Negro K 15. Negro trata de formar otro grupo vivo. Su única posibilidad estaba cerca de Q 14–Q 16.
+
+**158.** Negro G 16. Negro vuelve a añadir piedras a una posición perdida sin remedio.
+
+[pl17-17]
+
+**162.** Negro H 15. Negro cree tener los «Me» necesarios. Dos de ellos, sin embargo, son «Kageme».
+
+**167.** Blanco H 16. Captura, «Ko».
+
+[pl17-18]
+
+**168.** Negro A 2. Negro juega esto correctamente.
+
+**170.** Negro H 17. Captura, «Ko».
+
+**173.** Blanco H 16. Captura, «Ko».
+
+**175.** Blanco H 17. «Ko tsugu».
+
+**176.** Negro M 17. Negro tiene una oportunidad de formar algo de territorio en esta parte del tablero.
+
+[pl17-19]
+
+**194.** Negro O 13. Negro debería vivir, aunque ha ganado poco espacio.
+
+[pl17-20]
+
+**196.** Negro P 12. Negro debería haber ocupado O 14.
+
+**197.** Blanco O 14. Los grupos de Negro están ahora separados.
+
+**201.** Blanco R 18. Captura.
+
+**204.** Negro E 15. Esto es puro desperdicio.
+
+**205.** Blanco M 19. Si Negro hubiera jugado aquí, su grupo habría vivido.
+
+[pl17-21]
+
+**207.** Blanco E 18. Captura.
+
+**210.** Negro O 16. Demasiado tarde; este grupo está ahora perdido sin remedio.
+
+**217.** Blanco O 1. Captura.
+
+**218.** Negro M 1. Esto es un disparate; Negro todavía podría salvar la esquina jugando correctamente.
+
+[pl17-22]
+
+**222.** Negro M 2. Si Negro jugara en S 5, todavía tendría una posibilidad.
+
+**232.** Negro C 1. Negro desperdicia uno de los pocos espacios vacantes que le quedan.
+
+[pl17-23]
+
+**234.** Negro N 19. Blanco permite a Negro volver a jugar.
+
+**235.** Negro L 17. Blanco permite a Negro volver a jugar.
+
+**238.** Negro M 18. Blanco permite a Negro volver a jugar.
+
+**239.** Negro P 19. Blanco permite a Negro volver a jugar.
+
+**240.** Negro N 17. Blanco permite a Negro volver a jugar.
+
+«Dame»: E 5 y C 5. Blanco gana por ciento noventa y siete espacios y ochenta y ocho piedras.

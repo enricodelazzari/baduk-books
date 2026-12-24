@@ -1,0 +1,31 @@
+# Problemas: salvar grupos amenazados
+
+Después de que el estudioso se ha familiarizado con las reglas y los métodos de juego, y quizá ha jugado algunas partidas con otro principiante o con un maestro japonés, es probable que le quede en el ánimo la impresión de que el juego es demasiado vago, y de que hay una libertad demasiado amplia en la elección de las posiciones donde pueden colocarse las piedras. Esta impresión podría corregirse con el estudio de partidas ilustrativas, o de «Joseki» y posiciones de final, pero tal camino es algo árido y poco interesante, y, en opinión del autor, la mejor manera, con mucho, de llegar a una idea correcta del juego es por medio de problemas.
+
+Muchos de nosotros conocemos los problemas de ajedrez, y creo que los ajedrecistas convendrán en que benefician muy poco al que estudia el ajedrez, porque las posiciones que en ellos se suponen no son de las que se presentan con frecuencia en el juego real. Lo contrario sucede con los problemas de go. Estos están tomados en su mayor parte de partidas reales, y el problema típico es una situación que es muy probable que se presente en el juego real, y algunos de ellos son posiciones que se repiten una y otra vez.
+
+Si el estudioso del juego dispone estas posiciones a partir del texto e intenta resolverlas, de preferencia con la ayuda y el aliento de algún amigo, hallará que la tarea es interesante, y quedará impresionado por la gran exactitud que se necesita al atacar y defender posiciones difíciles.
+
+Con el conocimiento así adquirido, podrá juzgar con mucha mayor habilidad qué hacer cuando en el juego real una posición se vea amenazada. Podrá distinguir si el peligro es verdadero, y si, por tanto, es necesario responder al ataque de su adversario, o si puede permitirse desatenderlo y tomar el «Sente» en alguna otra parte del tablero. También podrá percibir cuándo un grupo del adversario es vulnerable, de modo que resulte provechoso atacarlo.
+
+La colección de problemas que he dado en este libro es una reordenación de la que se halla en la obra de Korschelt, y él a su vez los tomó de un tratado japonés llamado «Go Kiyo Shiyu Miyo». La colección que aquí se da es por fuerza muy pequeña, pero si algún lector de este libro llega a interesarse tanto en el juego que desee estudiar otros ejemplos, sin duda hallará algún conocido japonés que pueda proporcionarle más material, pues la literatura japonesa del juego contiene grandes colecciones.
+
+Los problemas más importantes son aquellos en que se trata de cómo matar un grupo del adversario, o de cómo salvar un grupo propio que está amenazado. A menudo es también muy importante saber cómo puede forzarse la conexión entre dos grupos.
+
+Para mayor claridad, estos problemas se disponen bajo siete epígrafes, a saber:
+
+1. Salvar grupos amenazados.
+
+2. Matar grupos.
+
+3. Jugar por el «Ko».
+
+4. Ataques recíprocos o «Semeai».
+
+5. Conectar grupos.
+
+6. «Oi otoshi».
+
+7. Cortar.
+
+En los ejemplos siguientes, el bando que tiene la primera jugada se indica bajo el diagrama.

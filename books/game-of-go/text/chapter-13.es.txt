@@ -1,0 +1,221 @@
+# Aperturas
+
+Insertaremos ahora diez ejemplos de *aperturas*, a diferencia de los «Joseki». Como ya se ha dicho, son de Murase Shuho. En estos ejemplos se supone que Negro hace las mejores jugadas posibles, y por consiguiente Blanco se encuentra siempre en desventaja.
+
+## Apertura I
+
+Negro tiene un hándicap de cuatro piedras.
+
+[pl25-1]
+
+**8.** Negro R 10. Antiguamente, en un caso como este, Negro jugaba en R 7. Esa jugada respondía a la jugada de Blanco en O 3 y al mismo tiempo atacaba desde lejos las piedras de Blanco en R 14 y R 15. Es mejor confinar estas dos últimas piedras con la jugada del texto.
+
+[pl25-2]
+
+**16.** Negro P 10. Esta jugada es mejor que R 7.
+
+[pl25-3]
+
+**18.** Negro R 4. Esta jugada es mejor que Q 3, la cual, aunque corta O 3 y R 3, dejaría débil la piedra de Negro en R 10.
+
+**28.** Negro Q 18. A Negro le basta con tener simplemente los dos «Me» necesarios en esta esquina, porque tiene un territorio mucho mayor a la izquierda.
+
+[pl25-4]
+
+**33.** Blanco M 4. Esta jugada es mejor que O 7, porque en ese caso Negro podría continuar en N 3. Q 6 es un «Sute ishi» o piedra sacrificada. Tiene el efecto de obligar a Negro a jugar la 34 en O 8, y más adelante ayudará a reducir todavía más el territorio de Negro. Al mismo tiempo, todo ataque desde fuera contra la posición negra sería más eficaz por la presencia de esta piedra. Posiblemente podría usarse también más adelante en un «Ko». Negro hace las jugadas 36, 38 y 40 para asegurar su posición, que está debilitada por la presencia de la piedra blanca en Q 6.
+
+[pl25-5]
+
+**49.** Blanco R 18. Los principiantes jugarían en S 16 o en Q 17.
+
+## Apertura II
+
+Negro tiene un hándicap de cuatro piedras.
+
+[pl26-1]
+
+[pl26-2]
+
+**28.** Negro Q 6. Esta jugada tiene el mismo efecto que R 6.
+
+[pl26-3]
+
+**40.** Negro C 11. Esta jugada es muy importante, porque impide que la piedra en C 12 se conecte con la que está en C 8.
+
+[pl26-4]
+
+## Apertura III
+
+Negro tiene un hándicap de tres piedras.
+
+[pl27-1]
+
+**8.** Negro M 5. También es buena la siguiente.
+
+[pl27-v]
+
+Blanco juega en Q 8 para impedir que Negro juegue en R 5.
+
+[pl27-2]
+
+**16.** Negro R 11. Negro no puede jugar en R 5 sin ver cortadas P 3 y 4.
+
+[pl27-3]
+
+*Nota de esta edición: en la figura del libro la piedra de la jugada 29 es negra por error.*
+
+[pl27-4]
+
+**39.** Blanco B 14. La respuesta corriente a esta jugada es A 14, pero esta vez Negro no puede jugar así, puesto que Blanco continuaría en B 12 y amenazaría de ese modo las piedras negras en C 8 y D 11.
+
+**45.** Blanco A 15. Negro no podía ocupar A 14 con las jugadas 42 y 44.
+
+**50.** Negro G 2. Esta jugada es necesaria para la seguridad de la posición negra, y al mismo tiempo Negro no pierde con ella el «Sente».
+
+## Apertura IV
+
+Negro tiene un hándicap de tres piedras.
+
+[pl28-1]
+
+**7.** Blanco R 7. Antiguamente, en este caso, Blanco jugaba en L 3 y Negro respondía en Q 6.
+
+[pl28-2]
+
+[pl28-3]
+
+**27.** Blanco C 14. Con esta jugada Blanco abandona P 3 y 4. Si respondiera a Negro L 3, seguiría entonces:
+
+[pl28-v]
+
+Negro tiene una ventaja decisiva.
+
+[pl28-4]
+
+**44.** Negro K 2. Ya se ha comentado antes la importancia de esta jugada, cuando un territorio tiene meramente la protección de L 3–L 5.
+
+## Apertura V
+
+Negro tiene un hándicap de dos piedras.
+
+[pl29-1]
+
+**9.** Blanco C 8. F 17 es igual de buena. Seguiría entonces:
+
+[pl29-v]
+
+*Nota de esta edición: a partir de aquí la apertura continúa después de la jugada 12, con Blanco C 8 como jugada 9.*
+
+[pl29-2]
+
+**22.** Negro Q 4. Esta jugada y la 24 en R 2 son necesarias a causa de las piedras blancas de la línea L.
+
+[pl29-3]
+
+**28.** Negro F 12. Esta jugada es muy buena; de lo contrario Blanco juega en E 16 e irrumpe en la posición negra.
+
+**33.** Blanco S 2. Si Negro juega en R 9, esta jugada es necesaria para la seguridad del grupo blanco.
+
+[pl29-4]
+
+**51.** Blanco G 2. Esta es una hermosa jugada. Por medio de ella Negro se ve obligado a jugar en K 2 y Blanco puede ocupar F 5 con la jugada 53 y escapar así, mientras que sin G 2 Blanco solo habría podido jugar en F 4, tras lo cual Negro habría podido cortar la retirada en F 6.
+
+## Apertura VI
+
+Negro tiene un hándicap de dos piedras.
+
+[pl30-1]
+
+**14.** Negro L 17. Negro podría impedir la siguiente jugada de Blanco en E 15 jugando la 14 en G 15.
+
+[pl30-2]
+
+**19.** Blanco F 15. El «Shicho» es imposible porque Blanco ya ocupa Q 3.
+
+**20.** Negro H 16. Esta jugada deja segura la posición negra.
+
+[pl30-3]
+
+[pl30-4]
+
+**50.** Negro J 3. Blanco no podía ocupar este punto sin poner en peligro la posición de arriba.
+
+**56.** Negro L 5. Negro no necesita defender más su posición E 17–P 10, porque con seguridad tiene dos «Me».
+
+## Apertura VII
+
+Sin hándicap.
+
+[pl31-1]
+
+**12.** Blanco O 3. A partir de aquí la partida podría continuar así:
+
+[pl31-v]
+
+Pero esto es malo para Negro.
+
+[pl31-2]
+
+**15.** Negro N 4. M 3 sería igual de buena.
+
+**20.** Blanco C 11. Blanco abandona las piedras en E 3 y G 3. Si jugara en G 4, Negro respondería en C 11 con una ventaja demasiado grande.
+
+**27.** Negro J 5. Ahora las dos piedras blancas quedan cortadas.
+
+[pl31-3]
+
+**29.** Negro L 15. Negro no puede aventurarse más adentro.
+
+## Apertura VIII
+
+Sin hándicap.
+
+[pl32-1]
+
+[pl32-2]
+
+[pl32-3]
+
+**45.** Negro R 11. Captura.
+
+**46.** Blanco M 5. Esta jugada es necesaria porque la posición de Negro que está encima se ha hecho fuerte.
+
+**47.** Negro O 13. La continuación sería ahora o bien 48 P 13, 49 O 15, o bien 48 O 15, 49 P 13.
+
+## Apertura IX
+
+Sin hándicap.
+
+[pl33-1]
+
+**10.** Blanco C 11. Blanco no puede jugar la 10 en G 3 porque Negro ocuparía entonces C 11.
+
+**18.** Blanco C 8. Abandonando la piedra en C 15.
+
+[pl33-2]
+
+**25.** Negro R 9. Si la 25 se jugara en Q 8, el resultado sería 26 R 8.
+
+**33.** Negro S 7. Esta jugada asegura una conexión entre las piedras en R 5 y R 9.
+
+[pl33-3]
+
+**34.** Blanco E 4. Esta jugada rescata la n.º 4.
+
+**44.** Blanco N 13. Esto impide que Negro corte en N 15 y Q 13.
+
+## Apertura X
+
+Sin hándicap.
+
+[pl34-1]
+
+[pl34-2]
+
+**19.** Negro H 18. Esta jugada es mucho mejor que G 17.
+
+[pl34-3]
+
+**33.** Negro G 12. H 14 sería mala.
+
+**46.** Blanco R 17. Un sacrificio.

@@ -1,0 +1,173 @@
+# Ejercicios: jugar por el «Ko»
+
+## Problema 1
+
+[pl42-a]
+
+Juega Negro.
+
+[right]
+
+[pl42-a-1]
+
+## Problema 2
+
+[pl42-b]
+
+Juega Negro.
+
+[right]
+
+[pl42-b-1]
+
+[pl42-b-2]
+
+[pl42-b-3]
+
+## Problema 3
+
+[pl42-c]
+
+Juega Blanco.
+
+[right]
+
+[pl42-c-1]
+
+## Problema 4
+
+[pl42-d]
+
+Juega Negro.
+
+[right]
+
+[pl42-d-1]
+
+## Problema 5
+
+[pr16-5]
+
+Juega Blanco.
+
+[right]
+
+[pr16-5-1]
+
+## Problema 6
+
+[pr16-6]
+
+Juega Blanco.
+
+[right]
+
+[pr16-6-1]
+
+## Problema 7
+
+[pr16-7]
+
+Juega Blanco.
+
+[right]
+
+[pr16-7-1]
+
+## Problema 8
+
+[pr16-8]
+
+Juega Blanco.
+
+[right]
+
+[pr16-8-1]
+
+## Problema 9
+
+[pr16-9]
+
+Juega Blanco.
+
+[right]
+
+[pr16-9-1]
+
+## Problema 10
+
+[pr16-10]
+
+Juega Blanco.
+
+[right]
+
+[pr16-10-1]
+
+## Problema 11
+
+[pr16-11]
+
+Juega Negro.
+
+[right]
+
+[pr16-11-1]
+
+[pr16-11-2]
+
+*Nota de esta edición: el libro da T 19 para la jugada 5, pero Blanco capturaría las dos piedras jugando en T 18. Con T 18 la posición es un «Ko», como en las otras dos secuencias.*
+
+[pr16-11-3]
+
+## Problema 12
+
+[pr16-12]
+
+Juega Blanco.
+
+[right]
+
+[pr16-12-1]
+
+*Nota de esta edición: el libro da S 3 para la jugada 2, donde ya hay una piedra negra. S 1 es la jugada que crea el «Ko».*
+
+## Problema 13
+
+[pr16-13]
+
+Juega Negro.
+
+[right]
+
+[pr16-13-1]
+
+## Problema 14
+
+[pr16-14]
+
+Juega Blanco.
+
+[right]
+
+[pr16-14-1]
+
+## Problema 15
+
+[pr16-15]
+
+Juega Negro.
+
+[right]
+
+[pr16-15-1]
+
+## Problema 16
+
+[pr16-16]
+
+Juega Blanco.
+
+[right]
+
+[pr16-16-1]

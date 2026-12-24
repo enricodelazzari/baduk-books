@@ -1,0 +1,193 @@
+# El final de partida
+
+Una obra sobre el juego del go no estaría completa sin un capítulo dedicado especialmente al asunto del final de partida.
+
+Por término medio una partida de go consta de unas doscientas cincuenta jugadas, y podríamos decir que unas veinte de estas jugadas pertenecen a la apertura, unas ciento cincuenta a la parte principal de la partida y las ochenta restantes al final de partida. Las jugadas que pueden considerarse pertenecientes al final son aquellas que conectan los diversos grupos de piedras con el borde, y que rellenan el espacio entre los grupos de piedras enfrentados. Por supuesto, no hay una distinción tajante entre la parte principal de la partida y el final. Mucho antes de que termine la parte principal se presentan jugadas que tienen las características del juego de final, y a medida que avanza la partida las jugadas de esta clase se hacen cada vez más frecuentes, hasta que al fin todas las jugadas son estrictamente parte del final.
+
+Hacia el término de la partida se hace posible calcular el valor de una jugada con mayor exactitud que a mitad de la partida, y en muchos casos el número de puntos que pueden ganarse con cierta jugada puede determinarse con absoluta exactitud. Por ello, cuando la parte principal de la partida se acerca a su terminación, los jugadores examinan el tablero para localizar las jugadas de final más ventajosas, es decir, las posiciones en las que pueden ganar el mayor número de «Me». Al calcular el valor de una posición de final, el jugador debe considerar cuidadosamente si al completarla conservará o perderá el «Sente». Es una ventaja conservar el «Sente», y por lo general es buen juego escoger una posición de final en la que se conserva el «Sente», con preferencia a una posición de final en la que se pierde, aun cuando esta última hiciera ganar unos pocos «Me» más.
+
+El jugador que tiene el «Sente» completaría, pues, una tras otra aquellas posiciones de final que le permitieran conservarlo, comenzando, naturalmente, por las que comprenden el mayor número de «Me». Llegaría al fin, sin embargo, a un punto en el que sería más ventajoso jugar alguna posición de final que le hiciera ganar un buen número de puntos, aunque al completarla se perdiera el «Sente». Su adversario, al obtener con ello el «Sente», jugaría a su vez su serie de posiciones de final hasta que le resultara ventajoso abandonarlo. Por este proceso el valor de las posiciones de final disputadas se haría cada vez menor, hasta que al fin solo quedaría rellenar las intersecciones vacías y aisladas entre las líneas enfrentadas, cuya ocupación no reporta ventaja a ninguno de los dos jugadores. Estas jugadas se llaman «Dame», como ya hemos visto.
+
+Este es el esquema general de un final de partida, pero, por supuesto, en el juego real habría muchas desviaciones de él. A veces puede obtenerse una ventaja haciendo una jugada poco sólida aunque peligrosa, con la esperanza de que el adversario cometa algún error al responder a ella. Además, al jugar contra un jugador falto de iniciativa, no es tan necesario considerar la certeza de conservar el «Sente» como cuando se tiene enfrente a un adversario más agresivo. Con frecuencia, también, los jugadores difieren en su estimación del valor de las diversas posiciones de final, y por tanto no responden el uno a los ataques del otro. De este modo la posesión del «Sente» generalmente cambia con más frecuencia durante el final de partida de lo que es lógicamente necesario.
+
+El proceso de conectar los diversos grupos con el borde del tablero da lugar a posiciones de final en las que hay mayor o menor semejanza en todas las partidas, y la mayoría de las ilustraciones que ahora se dan son ejemplos de esta clase. Las posiciones de final que se presentan en el centro del tablero pueden variar tanto en cada partida que es prácticamente imposible dar ilustraciones típicas de ellas.
+
+Por supuesto, en una obra introductoria de este carácter no es factible dar muchísimos ejemplos de posiciones de final, y he preparado solo doce, que están escogidas de la obra de Inouye Hoshin, y que van anotadas de modo que los principiantes puedan entender las razones de las jugadas. En cada caso se indica el número de «Me» ganados, y también si el «Sente» se pierde o se conserva. A estos doce ejemplos he añadido ocho posiciones de la obra de Korschelt.
+
+## I
+
+[pl35-a]
+
+Si Blanco tiene el «Sente», gana ocho «Me», contando juntos lo que él gana y lo que Negro pierde.
+
+**1.** Blanco S 17. Esta es la única buena jugada de Blanco; S 16 no aprovecha la oportunidad, y no puede arriesgarse a jugar en S 18.
+
+**2.** Negro S 16. Si Negro hubiera tenido la iniciativa, o «Sente», podría haber evitado la invasión de Blanco jugando aquí.
+
+**3.** Blanco T 16. Un caso de «Watari».
+
+**5.** Blanco S 18. Blanco no puede aventurarse a jugar en R 18.
+
+**6.** Negro R 18. Si Negro descuida esto, Blanco saltaría a Q 18.
+
+Blanco conserva el «Sente».
+
+## II
+
+[pl35-b]
+
+Si Blanco tiene la primera jugada, la diferencia es de seis «Me».
+
+**6.** Negro S 2. Negro no puede descuidar esta jugada.
+
+Blanco conserva el «Sente».
+
+[pl35-b2]
+
+Si Negro hubiera tenido la primera jugada, el juego habría sido como en este diagrama.
+
+Y Negro tiene el «Sente».
+
+## III
+
+[pl35-c]
+
+Si juega Blanco, la diferencia es de siete «Me».
+
+**1.** Blanco B 17. Blanco no se atreve a ir a B 18 porque acabaría cortado en B 15.
+
+Blanco conserva el «Sente».
+
+## IV
+
+[pl35-d]
+
+Si juega Blanco, la diferencia es de cuatro «Me».
+
+**1.** Blanco B 4. Esta piedra se sacrifica, pero no hay pérdida, porque es tan amenazadora que Negro tiene que jugar dos veces para asegurar su posición; entretanto Blanco avanza por la línea A.
+
+**2.** Negro B 3. La mejor jugada de Negro, porque defiende la conexión en C 5, e impide además que Blanco intente conectar en D 1.
+
+**3.** Blanco A 7. Blanco gana un «Me» con esta jugada.
+
+**6.** Negro C 4. Necesaria porque la conexión en C 5 está ahora en peligro inmediato, pero con ello Negro rellena otro de sus «Me», y Blanco conserva el «Sente».
+
+## V
+
+[pl36-a]
+
+Si Blanco tiene el «Sente», la diferencia es de seis «Me».
+
+**2.** Negro O 18. Negro no puede detener la invasión en O 19, pues Blanco jugaría entonces en O 18 y mataría las piedras negras de la línea N.
+
+**3.** Blanco O 19. Blanco lleva su invasión más lejos.
+
+**4.** Negro P 19. Negro puede ahora detener el avance.
+
+Blanco conserva el «Sente».
+
+## VI
+
+[pl36-b]
+
+*Nota de esta edición: la lista de piedras del libro omite Negro P 4, que está en su figura y es necesaria aquí.*
+
+Negro tiene el «Sente» y gana nueve «Me».
+
+**2.** Blanco Q 2. La respuesta evidente es en T 2, pero si Blanco juega allí, Negro responde en Q 2 y Blanco pierde todas sus piedras a menos que pueda ganar mediante «Ko». Juega en Q 2 a fin de formar los dos «Me» necesarios.
+
+**3.** Negro S 2. Negro prosigue su invasión.
+
+**4.** Blanco P 1. Si Blanco intenta salvar su piedra jugando en R 3, Negro responde en P 1, y el grupo blanco está muerto.
+
+Negro conserva el «Sente».
+
+## VII
+
+[pl36-c]
+
+**1.** Negro B 14. Esta jugada es en realidad «Go te»; es decir, Blanco no está obligado a responder a ella, pero es muy ventajosa para Negro, pues separa eficazmente las dos piedras de Blanco.
+
+**2.** Blanco C 14. C 15 no es tan buena.
+
+**3.** Negro B 15. La piedra blanca en B 16 está ahora perdida sin remedio.
+
+Negro ha cedido el «Sente», pero ha ganado considerable terreno.
+
+## VIII
+
+[pl36-d]
+
+Juega Negro.
+
+Estas jugadas parecen evidentes, pero es probable que se subestime la importancia de la oportunidad de Negro; Negro gana unos once «Me» con este juego. Si las líneas enfrentadas se extienden un espacio más hacia el borde del tablero, el territorio ganado con un ataque semejante no es ni mucho menos tan grande.
+
+## IX
+
+[pl37-a]
+
+Juega Blanco.
+
+Blanco ha cedido el «Sente», pero estas jugadas suponen a su favor una diferencia de unos catorce «Me».
+
+## X
+
+[pl37-b]
+
+Juega Blanco.
+
+Esta jugada es en realidad «Go te», pero si Negro no responde a ella, Blanco puede entonces saltar a T 5. Este salto recibe un nombre especial, «O zaru», o el «gran mono», y haría ganar a Blanco unos ocho «Me».
+
+## XI
+
+[pl37-c]
+
+Juega Blanco.
+
+Blanco ha cedido el «Sente» y ha ganado algo, pero si ahora Negro no se defiende y juega en otra parte, Blanco puede saltar a B 18, y ganar en total unos diecisiete «Me».
+
+## XII
+
+[pl37-d]
+
+Juega Blanco.
+
+**3.** Blanco A 7. Captura.
+
+Blanco ha cedido el «Sente», pero este modo de jugar hace ganar unos catorce «Me», pues ahora ya no es necesario proteger la conexión en C 8.
+
+## Posiciones de la obra de Korschelt
+
+Insertaremos ahora ocho posiciones del libro de Korschelt. Las notas al pie de los diagramas son suyas.
+
+[pl38-a]
+
+Vale seis «Me» (S 17, 18, 19; T 17, 18, 19); se conserva el «Sente».
+
+[pl38-b]
+
+Vale cinco «Me»; se conserva el «Sente».
+
+[pl38-c]
+
+Vale trece «Me»; se conserva el «Sente».
+
+[pl38-d]
+
+Vale ocho «Me»; se conserva el «Sente».
+
+[pl39-a]
+
+Vale 29 «Me»; se pierde el «Sente».
+
+[pl39-b]
+
+Vale unos 8 «Me»; se conserva el «Sente».
+
+[pl39-c]
+
+Vale 12 «Me»; se conserva el «Sente».
+
+[pl39-d]
+
+Vale 18 «Me»; se pierde el «Sente».

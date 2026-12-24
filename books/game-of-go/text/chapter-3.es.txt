@@ -1,0 +1,239 @@
+# Reglas del juego
+
+Los jugadores juegan alternativamente, y el jugador más débil tiene las piedras negras y juega primero, a menos que se haya concedido un hándicap, en cuyo caso el jugador que usa las piedras blancas tiene la primera jugada. (En los viejos tiempos era justamente al revés.) Colocan las piedras en los puntos vacíos de intersección del tablero, o «Me», y pueden colocarlas donde les plazca, con la única excepción del caso llamado «Ko», que se explicará más adelante. Una vez jugadas las piedras, no vuelven a moverse.
+
+El objeto del juego del go es asegurar territorio. Así como el objeto del juego del ajedrez no es capturar piezas, sino dar jaque mate al rey contrario, así en el go el objeto último no es capturar las piedras del adversario, sino disponer las cosas de tal manera que al final de la partida las piedras de un jugador rodeen el mayor espacio vacío posible. Al final de la partida, sin embargo, antes de calcular la cantidad de espacio vacío, las piedras que se han capturado se usan para llenar los espacios vacíos que reclama el adversario; es decir, las piedras negras capturadas se usan para llenar los espacios rodeados por el jugador que tiene las piedras blancas, y viceversa, y el jugador que tiene la mayor cantidad de territorio después de usadas así las piedras capturadas es el ganador de la partida. Ahora bien, si los jugadores, temiéndose mutuamente, se limitan a cercar partes del tablero sin atender al juego del otro, resulta una partida muy poco interesante, y los japoneses llaman a esto con el epíteto despectivo de «Ji dori go», o «go de tomar terreno». He observado que los principiantes de este país a veces empiezan jugando de esta manera, y es una de las muchas maneras por las que puede reconocerse el juego de un simple novato. Las mejores partidas surgen cuando los jugadores, en sus esfuerzos por asegurar territorio, atacan las piedras o grupos de piedras del otro, y por eso debemos saber cómo puede capturarse una piedra.
+
+[pl02-1]
+
+Una piedra es capturada cuando está rodeada por cuatro lados opuestos, como se muestra en este diagrama. Cuando es capturada se retira del tablero.
+
+*Nota de esta edición: en los diagramas, las piedras con número son jugadas, en el orden en que se juegan. Aquí Blanco 1 es la última de las cuatro piedras blancas, la que captura; la piedra negra permanece en la figura, como en el papel. Con los botones que hay bajo el diagrama puede usted retroceder y ver la posición anterior a la jugada.*
+
+[pl02-4]
+
+No es necesario que una piedra esté rodeada también en diagonal, lo que haría precisas ocho piedras para capturar una; ni tampoco cuatro piedras colocadas en las intersecciones diagonales contiguas hacen que una piedra sea capturada: no atacan en absoluto de manera directa a la piedra del centro. Este diagrama muestra esta situación.
+
+[pl02-2]
+
+[pl02-3]
+
+Una piedra colocada en el borde del tablero puede ser rodeada y capturada por tres piedras, como se muestra en el primero de estos diagramas, y si una piedra se coloca en la esquina extrema del tablero, puede ser rodeada y capturada por dos piedras, como se muestra en el segundo.
+
+[pl02-5]
+
+[pl02-6]
+
+En la práctica real rara vez o nunca sucede que una piedra o un grupo de piedras sea rodeado por el número mínimo que exige la regla, pues en tal caso el jugador cuyas piedras estuvieran amenazadas podría generalmente arreglárselas para atravesar la línea de su adversario. Casi siempre es necesario añadir piedras de apoyo a las estrictamente necesarias para completar la captura. El primero de estos diagramas muestra cuatro piedras rodeadas con el número mínimo de piedras. El segundo muestra el mismo grupo con un par de piedras de apoyo añadidas, que probablemente se hallarían necesarias en el juego real.
+
+[pl02-7]
+
+[pl02-8]
+
+De esta regla se sigue que las piedras que están en una misma línea paralela a los bordes del tablero están conectadas y se apoyan unas a otras, como en el primero de estos diagramas, mientras que las piedras que están en una misma línea *diagonal* no están conectadas y no se apoyan unas a otras, como en el segundo. Para capturar piedras que están en una misma línea, y por tanto conectadas, es necesario rodearlas todas, mientras que las piedras dispuestas en una línea diagonal, y por tanto no conectadas, pueden capturarse de una en una.
+
+[pl02-3b]
+
+En este diagrama, si hubiese una piedra colocada en S 18, no estaría conectada con la piedra de la esquina, y no la ayudaría de ningún modo. Por otra parte, como se ha dicho, no es necesario colocar una piedra blanca en ese punto para completar la captura de la piedra de la esquina.
+
+[pl02-9]
+
+Para capturar un grupo o una cadena de piedras que contiene espacio vacío, hay que rodearlo completamente por dentro y por fuera; por ejemplo, el grupo negro que muestra este diagrama, aunque no tiene esperanza de vida si le toca jugar a Blanco, no está, sin embargo, completamente rodeado. Para rodearlo es necesario jugar en las tres intersecciones vacías de M 11, N 11 y O 11.
+
+[pl02-10]
+
+El mismo grupo de piedras se muestra aquí completamente rodeado. (Puede decirse de paso que Blanco debe jugar primero en N 11, en el diagrama de arriba, o las piedras negras pueden defenderse; comprenderemos esto mejor dentro de un momento.)
+
+En la práctica sucede a menudo que una piedra o un grupo de piedras se considera muerto antes de estar completamente rodeado, porque cuando se ve que la situación es desesperada, el jugador que sale perdiendo lo abandona y dedica sus energías a alguna otra parte del tablero. Le conviene abandonar tal grupo lo antes posible, pues, si sigue añadiendo piedras al grupo, pierde no solo el territorio, sino también las piedras añadidas. Si las circunstancias son tales que su adversario tiene que responder a sus jugadas en el territorio desesperado, la pérdida no es tan grande, pues este está entretanto llenando espacios que de otro modo quedarían vacíos, y contra un jugador inferior cabe la posibilidad de que cometa un descuido y permita que las piedras amenazadas se salven. Si, en cambio, la situación es tan claramente desesperada que el adversario no responde jugada por jugada, entonces cada piedra que se añade a tal grupo significa una pérdida de dos puntos.
+
+Al final de la partida, los grupos de piedras así abandonados se retiran del tablero como si hubieran sido completamente rodeados y muertos, y no es necesario que el jugador que tiene la ventaja llegue a rodear y matar de hecho tal grupo. Basta con que sea evidente que se los puede matar. La teoría en que se funda esta regla es que, si los jugadores juegan alternativamente, ninguno de los bandos ganaría ventaja alguna en el proceso de rodear de hecho tal grupo, y completarlo sería solo una pérdida de tiempo. Pero supongamos que al final de la partida un grupo negro se halla sin esperanza y además completamente rodeado con excepción de un punto. Surge la cuestión: ¿puede el jugador de las negras exigir que su adversario juegue en el espacio vacío para matar este grupo? Porque, si pudiera, es evidente que con ello ganaría un «Me». La respuesta es que no puede exigirlo, y que su adversario no está obligado a jugar en ese punto, y las piedras desesperadas o abandonadas se retiran sin seguir jugando. Podríamos llamar «muertos» a tales grupos. Pueden distinguirse de las piedras «capturadas» porque estas últimas se retiran en el acto, mientras que las piedras «muertas» se retiran solo al final de la partida.
+
+Como corolario de la regla para rodear y capturar piedras, se sigue que un grupo de piedras que contiene dos intersecciones vacías no conectadas, o «Me», no puede ser capturado. Esta no es una regla aparte. Se sigue necesariamente del método por el que se capturan las piedras. Sin embargo, en la práctica es el *principio más importante del juego*.
+
+[pl03-1]
+
+Para comprender la regla o principio de los dos «Me», debemos considerar primero la situación que muestra este diagrama. En él, si se juega una piedra negra en F 15, aunque se la juega en una intersección enteramente rodeada de piedras blancas, vive, sin embargo, porque en el momento en que se juega tiene por efecto matar a todo el grupo blanco; es decir, puede jugarse una piedra en una intersección donde queda completamente rodeada si al jugarse tiene por efecto rodear completamente las piedras del adversario que ya están en el tablero.
+
+[pl03-2]
+
+Si, por el contrario, tenemos una situación como la que muestra este diagrama, puede ciertamente jugarse una piedra negra en una de las intersecciones vacías, pero cuando así se juega, el grupo blanco no queda completamente rodeado, porque todavía resta un espacio por llenar, y la propia piedra negra está muerta en cuanto toca el tablero, y por consiguiente sería imposible rodear este grupo de piedras blancas a menos que se jugasen dos piedras a la vez. Las piedras blancas, por tanto, nunca pueden ser rodeadas, y forman una posición inexpugnable.
+
+Este es el principio de los dos «Me», y cuando el grupo de piedras de un jugador se halla muy apurado y su adversario intenta rodearlo, si puede colocar las piedras de modo que queden dos «Me» completos y no conectados, estas quedan a salvo para siempre. No importa que los «Me» vacíos estén en los bordes o en las esquinas del tablero, ni lo lejos que estén uno de otro.
+
+[pl03-6]
+
+Este diagrama muestra un grupo de piedras que contiene dos «Me» vacíos en el borde del tablero. Este grupo está perfectamente a salvo de un ataque.
+
+[pl03-5]
+
+Un principiante podría preguntar por qué el grupo blanco que muestra este diagrama no está a salvo. El mal de ese grupo es que, cuando Negro ha jugado en S 9, no hay en él ningún «Me», en el sentido en que aquí se usa la palabra, ni siquiera un «Kageme» como el que muestra el diagrama siguiente, porque un «Me», para servir a la defensa, debe ser una intersección vacía que esté rodeada por cuatro lados, del mismo modo que ha de estar rodeada una piedra capturada, y por eso en los lados del tablero puede formarse con tres piedras, y en la esquina del tablero con dos piedras, pero es absolutamente necesario, además del número mínimo de piedras que lo rodean, tener piedras de apoyo que guarden contra el ataque a las piedras que lo rodean. Esto nos lleva a lo que los japoneses llaman «Kageme».
+
+[pl03-3]
+
+En el juego real hay muchos grupos de piedras que a primera vista parecen tener dos «Me» vacíos, pero que al analizarlos resultan vulnerables al ataque. Un «Me» que tiene cierta apariencia de estar completo, pero que, sin embargo, puede ser destruido, se llama «Kageme». «Kage» significa «mellado» o «incompleto». Este diagrama es un ejemplo de ello. Un principiante podría pensar que el grupo blanco está a salvo, pero Negro puede matar las seis piedras blancas de arriba jugando en E 3, y después, en la jugada siguiente, puede matar el resto jugando en G 2. Por tanto, E 3 no es un «Me» perfecto, sino un «Kageme». G 2 es un «Me» perfecto, pero uno no basta para salvar el grupo. En este grupo, si la piedra de F 4 o la de D 2 fuese blanca, habría dos «Me» perfectos, y el grupo estaría a salvo. En una partida reñida, los principiantes hallan a menudo difícil distinguir entre un «Me» perfecto y un «Kageme».
+
+Los grupos de piedras que contienen espacios vacíos pueden perderse o salvarse según que en esos espacios puedan o no formarse dos «Me» no conectados, y el juego más interesante de la partida tiene lugar a lo largo de los lados y especialmente en las esquinas del tablero, al intentar formar estos «Me» o al intentar impedir que se formen. El jugador atacante juega a menudo dentro del espacio vacío y sacrifica varias piedras con el objeto último de reducir el espacio a un solo «Me»; y, por otra parte, el jugador que se defiende puede, escogiendo una intersección afortunada, hacer imposible que se maten sus piedras. Hay ocasión para un ingenio maravilloso en el ataque y la defensa de estas posiciones.
+
+[pl03-4]
+
+En este diagrama se muestra un ejemplo sencillo de defensa, donde, si es el turno de Blanco y este juega en la esquina del tablero, en T 19, puede salvar sus piedras. Si, en cambio, juega en cualquier otro sitio, los dos «Me» nunca podrán formarse. El principiante hará bien en estudiar por sí mismo esta situación.
+
+[pl03-5b]
+
+La serie de diagramas que comienza aquí muestra el método teórico de reducir los espacios vacíos mediante el sacrificio de piedras. Esta serie está tomada de Korschelt, y la posición, tal como se presentó en el juego real, se muestra hacia el final de este capítulo, en el diagrama que representa la segunda partida completa. En este diagrama se muestra el grupo blanco rodeado por fuera, y la piedra negra acaba de jugarse en S 9, con lo que el grupo queda sin esperanza.
+
+[pl04-1]
+
+El mismo grupo se muestra aquí en el lado opuesto del tablero, pero Negro ha añadido tres piedras más y podría matar el grupo blanco en la jugada siguiente. Por tanto, Blanco juega en A 12.
+
+[pl04-2]
+
+Se presenta la situación que muestra este diagrama, donde se ve el mismo grupo en el borde inferior del tablero. Ahora bien, si le tocase jugar a Blanco, podría salvar su grupo jugando en J 2.
+
+[pl04-3]
+
+La situación que entonces se produciría se muestra aquí, en el borde superior del tablero, donde Blanco tiene tres «Me» perfectos, uno más de lo necesario.
+
+[pl04-4]
+
+Sin embargo, no le toca jugar a Blanco, y Negro juega en la codiciada intersección, y añade luego dos piedras más, hasta que se produce la situación que muestra este diagrama. Entonces Blanco debe jugar otra vez en S 8 para salvar sus piedras de una captura inmediata.
+
+[pl05-1]
+
+Se llega a la situación que muestra este diagrama. Negro juega de nuevo en J 18, y añade una piedra más.
+
+[pl05-2]
+
+Tenemos la situación que muestra este diagrama, donde es evidente que Blanco debe jugar en C 11 para salvar su grupo de una captura inmediata, con lo que quedan solo dos espacios vacíos. No es necesario continuar más el análisis, pero, a riesgo de explicar lo que está a la vista, podría señalarse que Negro jugaría en uno de estos espacios vacíos, y que si Blanco matase la piedra (cosa que a Blanco no le convendría hacer), Negro jugaría otra vez en el espacio así desocupado, y rodearía por completo y mataría todo el grupo blanco.
+
+Un grupo con cinco «Me» vacíos, como el que muestran los diagramas anteriores, es una situación bien conocida de los japoneses, tanto que tienen una frase o dicho especial que se le aplica, a saber, «Go moku naka de wa ju san te», que significa que se necesitan trece turnos para reducir un grupo que tiene cinco de tales «Me» en el centro.
+
+Como hemos visto antes, en el juego real este grupo blanco se consideraría «muerto», a diferencia de «capturado», y esta serie de jugadas no llegaría a jugarse. Es evidente que Blanco no jugaría dentro del espacio, y no podría exigir que Negro jugase en él para completar el cerco efectivo de las piedras, y el único propósito de dar esta serie de diagramas es mostrar en teoría cómo pueden matarse las piedras blancas. Sin embargo, sería necesario matar estas piedras si la línea negra que las rodea fuese a su vez atacada («Semeai»), en cuyo caso podría haber una carrera para ver si las piedras blancas de dentro podían ser completamente rodeadas y muertas antes de que el grupo blanco de fuera pudiese entrar en contacto completo con la línea negra.
+
+Las piedras que se sacrifican para matar un grupo mayor son llamadas por los japoneses «Sute ishi», de «Suteru», que significa «arrojar o tirar», e «Ishi», «piedra».
+
+[pl05-3]
+
+Puede observarse que, si un grupo contiene cuatro intersecciones vacías conectadas en línea, está a salvo, porque, si el adversario intenta reducirlo, pueden formarse en el espacio dos «Me» no conectados con solo jugar una piedra contigua a la piedra del adversario, como se muestra en este diagrama, donde, si Negro juega por ejemplo en K 11, Blanco responde en L 11, y asegura los dos «Me».
+
+[pl05-4]
+
+[pl05-5]
+
+Aun cuando estas cuatro intersecciones vacías conectadas no estén en línea recta, bastan, sin embargo, para el propósito, con tal de que el cuarto «Me» esté conectado al extremo de los tres, y los japoneses expresan esto con su dicho «Magari shimoku wa me», o cuatro «Me» que doblan una esquina. Tampoco importa que los cuatro «Me» conectados estén en el centro del tablero o a lo largo del borde. Estos dos diagramas son ejemplos de «Magari shimoku wa me», y los dos grupos están a salvo.
+
+[pl04-2b]
+
+Es interesante, con todo, comparar estas situaciones con la que muestra este diagrama, que ya hemos encontrado, donde la cuarta intersección no está conectada al extremo de la línea, grupo que Negro puede matar si le toca jugar, como ya hemos visto.
+
+[pl02-9b]
+
+Si, en cambio, un grupo de esta clase contiene solo tres intersecciones vacías conectadas, y le toca jugar al adversario, se lo puede matar, porque el adversario, jugando en la intersección de en medio, puede impedir que se formen dos «Me» no conectados. Ya vimos antes un grupo de esta clase, y se muestra de nuevo aquí, que puede matarse jugando en N 11. Es evidente que, si en este caso le toca jugar a Negro, el grupo puede salvarse jugando en N 11; es evidente también que, si Blanco, por ser un simple novato, juega en otro sitio que no sea N 11, Negro salva las piedras jugando allí y matando la piedra blanca.
+
+[pl05-6]
+
+Este diagrama muestra otro grupo que contiene solo tres intersecciones vacías. Si le toca jugar a Negro, puede matar estas piedras jugando en A 1. Por otra parte, si le toca jugar a Blanco, puede salvarlas jugando en el mismo punto.
+
+Por supuesto, si un grupo de piedras contiene un gran número de intersecciones vacías, está perfectamente a salvo, a menos que el espacio vacío sea tan grande que el adversario pueda tener ocasión de formar dentro de él un grupo vivo de piedras enteramente nuevo.
+
+[pl06-1]
+
+Llegamos ahora a la única excepción a la regla de que los jugadores pueden colocar sus piedras a voluntad en cualquier intersección vacía del tablero. Esta regla se llama la regla del «Ko», y se muestra en este diagrama. Suponiendo que le toque jugar a Blanco, puede jugar en D 17 y capturar la piedra negra de C 17, que ya está rodeada por tres lados.
+
+[pl06-2]
+
+Se produciría entonces la posición que muestra este diagrama. Ahora le toca jugar a Negro, y si juega en C 13, la piedra blanca que acaba de colocarse quedará igualmente rodeada y podría retirarse al instante del tablero. Sin embargo, no se permite a Negro hacer esto inmediatamente, sino que debe jugar primero en otro sitio, y esto da a Blanco la opción de llenar este espacio (C 13) y defender su piedra, o de seguir a su adversario a alguna otra parte del tablero.
+
+*Nota de esta edición: el libro dice «Ahora le toca jugar a Blanco», una errata, puesto que es Negro quien jugaría en C 13.*
+
+La razón de esta regla sobre el «Ko» es muy clara. Si se permitiese a los jugadores capturar y recapturar las piedras como se muestra en el diagrama, la serie de jugadas no tendría fin, y la partida no podría terminarse nunca. Es algo parecido al jaque perpetuo en el ajedrez, pero los japoneses, en lugar de declarar tablas, obligan al segundo jugador a jugar en otra parte y permiten así que la partida continúe. En una partida real, cuando la regla del «Ko» impide a un jugador recapturar una piedra, este procura siempre jugar en alguna otra parte del tablero donde amenace un grupo de piedras mayor que el que está en juego en la situación en que se produce el «Ko», y así a menudo puede obligar a su adversario a seguirlo a esa otra parte del campo, y volver después para retomar el «Ko». Su adversario jugará entonces en alguna parte del campo donde, si es posible, pueda amenazar otro grupo, y así sucesivamente. A veces, en una partida muy disputada, la batalla arde en torno a un lugar donde se produce un «Ko», y el espacio se toma y se retoma varias veces.
+
+Korschelt afirma que el ideograma de «Ko» significa «talento» o «destreza», en lo cual muy probablemente se equivoca, pues se traduce con más exactitud por nuestra palabra «amenaza»; pero, sea como fuere, es ciertamente verdad que la regla sobre el «Ko» da ocasión para un gran despliegue de habilidad, y como los mejores jugadores sacan partido de esta regla con un ingenio mucho mayor, es buena idea que el jugador más débil evite en lo posible las situaciones en que haya de aplicarse.
+
+[pl06-3]
+
+[pl06-4]
+
+[pl06-5]
+
+Hay una situación que se presenta a veces y que podría confundirse con un «Ko». Es aquella en que un jugador captura más de una piedra y la piedra atacante queda amenazada por tres lados, o en que se captura una sola piedra, pero el adversario, al responder, puede capturar no solo la última piedra jugada, sino también otras. En estos casos el adversario puede recapturar inmediatamente, porque se verá al momento que no se produciría un intercambio interminable de jugadas (que es lo que hace necesaria la regla del «Ko»). Una situación de esta clase se muestra en estos tres diagramas, donde Blanco, jugando en C 8 (el primer diagrama), captura las tres piedras negras, lo que produce la situación que muestra el segundo diagrama, y se permite a Negro recapturar inmediatamente la piedra blanca, lo que produce el estado de cosas que muestra el tercero. Los japoneses llaman a semejante situación «Ute kaeshi», que significa «devolver un golpe». No constituye excepción alguna a las reglas ordinarias del juego, y solo es preciso señalarla porque un principiante podría pensar que se le aplica la regla del «Ko».
+
+Trataremos ahora de la situación llamada «Seki». «Seki» significa «barrera» o «callejón sin salida» (es una palabra distinta del «Seki» de la expresión «Jo seki»). El «Seki» es también algo análogo al jaque perpetuo. Se produce cuando un espacio vacío está rodeado en parte por piedras blancas y en parte por piedras negras de tal manera que, si cualquiera de los jugadores coloca una piedra en él, su adversario puede a continuación capturar el grupo entero. En estas circunstancias, por supuesto, ninguno de los jugadores desea colocar una piedra en esa parte del tablero, y las reglas del juego no lo obligan a hacerlo. Esa parte del tablero se considera territorio neutral, y al final de la partida los «Me» vacíos no se cuentan en favor de ninguno de los jugadores.
+
+[pl06-6]
+
+Este diagrama ofrece un ejemplo de «Seki», donde se verá que, si Negro juega en S 16 o en T 16, Blanco puede matar las piedras negras de la esquina jugando en el otro punto, y si Blanco juega en cualquiera de los dos puntos, Negro puede matar las piedras blancas llenando el hueco restante.
+
+[pl06-7]
+
+Aquí se muestra el mismo grupo, en la esquina inferior, pero se ha quitado la piedra negra de la esquina. La posición ya no es «Seki», sino que los japoneses la llaman «Me ari me nashi», o literalmente «tener “Me”, no tener “Me”». Aquí las piedras blancas están muertas, porque, si Negro juega por ejemplo en T 4, Blanco no puede matar las piedras negras jugando en S 4, por la razón de que todavía queda el «Me» vacío de T 1. El principiante podría confundir el «Seki» con el «Me ari me nashi», y aunque un buen jugador no tiene dificultad en reconocer la diferencia cuando la situación se presenta, a veces se requiere una previsión considerable para jugar de modo que se produzca una situación o la otra.
+
+[pl06-8]
+
+Este diagrama muestra otro grupo que podría confundirse con un «Seki», pero aquí, si Blanco juega en J 19, las piedras negras pueden matarse, y lo que sigue es algo semejante a lo que vimos en el ejemplo del «Go moku naka de wa ju san te».
+
+[pl07-1]
+
+Este diagrama muestra un grupo grande de piedras del que inevitablemente resultará un «Seki». Convendría que el estudioso lo resolviese por sí mismo. El «Seki» muy rara vez o nunca se da en partidas entre buenos jugadores, y es raro en cualquier partida.
+
+Es regla del juego avisar cuando una piedra o un grupo de piedras está a punto de ser completamente rodeado. Para este fin los japoneses usan la palabra «Atari» (de «ataru», tocar ligeramente), que corresponde muy de cerca a la expresión «gardez» del ajedrez. Si se omitiese este aviso, el jugador cuyas piedras estuvieran a punto de ser capturadas tendría derecho a retirar su última jugada y hacerla de nuevo, y salvar, si pudiera, la posición en peligro. Esta regla no se observa tan estrictamente como antiguamente; pertenece más bien a la etiqueta del viejo Japón.
+
+La partida llega a su fin cuando las fronteras de los grupos enfrentados están en contacto. Esto no quiere decir que el tablero esté enteramente cubierto, por la razón evidente de que el espacio interior de los grupos o cadenas de piedras se deja vacío a propósito, pues esa es la única parte del tablero que cuenta; pero mientras quede algún espacio vacío *entre* los grupos enfrentados, habrá que resolverlo de algún modo, y una vez resuelto se hallará que los grupos blancos y negros están en contacto completo.
+
+Justo al final de la partida se encontrarán intersecciones vacías aisladas, o «Me», en las líneas fronterizas, y no importa cuál de los jugadores las llene. Los japoneses las llaman «Dame», que significa «inútil». (La palabra «Dame» se presta a confusión cuando se la oye por primera vez, porque el principiante se apresura a concluir que es alguna nueva especie de «Me». Esto se debe solo a una coincidencia. En japonés se llama «Dame» a todo lo que es inútil o sin provecho, pero etimológicamente la palabra significa en realidad «ojo de caballo», pues los japoneses, que no son admiradores de la mirada vacía de ese noble animal, han usado esta palabra como sinónimo de todo lo inútil. Por tanto, la sílaba «Me» sí significa ojo, y es la misma palabra que se usa para designar las intersecciones, pero su repetición a este propósito es un mero accidente.)
+
+Al principiante le es difícil comprender al pronto por qué el llenar estos «Dame» no reporta ventaja a ninguno de los jugadores, y los principiantes a menudo llenan tales espacios incluso antes del final de la partida, con la sensación de que están ganando terreno lenta pero seguramente; y los japoneses tienen un dicho, «Heta go ni dame nashi», que quiere decir que en el go de los principiantes no hay «Dame», pues los principiantes no reconocen su inutilidad. Por otra parte, una jugada necesaria parecerá a veces un «Dame». Las jugadas que probablemente se confundan así son las jugadas finales de conexión o «Tsugu», cuando en una fase temprana de la partida se ha hecho una conexión potencial que después es preciso rellenar para completar la cadena. En la Partida ilustrativa número I se dan todos los «Dame», pero hace falta un poco de práctica para poder reconocerlos siempre.
+
+Cuando se han llenado los «Dame» y se han retirado del tablero las piedras muertas, no hay razón para que los jugadores no procedan en seguida a contar cuál de ellos tiene la mayor cantidad de espacio vacío, descontado, por supuesto, el número de piedras que ha perdido, y determinar así quién es el vencedor. En la práctica, sin embargo, los japoneses no hacen esto inmediatamente, sino que, con el solo fin de facilitar el recuento, el jugador que tiene las piedras blancas llena el territorio de su adversario con las piedras negras que ha capturado, hasta donde alcancen, y el jugador que tiene las piedras negras llena el territorio de su adversario con las piedras blancas que ha capturado; y a continuación se reconstruye el tablero entero, de modo que los espacios vacíos queden en filas de cinco y de diez, para que sean más fáciles de contar. Esto en realidad no tiene nada que ver con el juego, y es un mero artificio para hacer más fácil el recuento de los espacios, pero al novato le parece un proceso misterioso, y añade no poco al misterio general de que parece rodeado el final de la partida cuando un occidental la ve jugar por primera vez. Este proceso de disposición se llama «Me wo tsukuru». Puede añadirse que, si alguna parte del tablero contiene la situación llamada «Seki», esa parte se deja como está, y no se reconstruye como el resto del tablero.
+
+[pl08-1]
+
+Este diagrama muestra una partida terminada en la que se han llenado todos los «Dame», pero todavía no se han retirado del tablero las piedras muertas. Veamos primero cuáles de las piedras están muertas. Es fácil ver que la piedra blanca de N 11 no tiene esperanza, pues está cortada en todas direcciones. Lo mismo puede decirse de la piedra blanca de B 18. No es tan fácil ver que las piedras negras de L y M 18, de N, O, P, Q y R 17, de N 16, y de M y N 15 están muertas, pero contra un buen jugador no tendrían esperanza de formar los dos «Me» necesarios, y por eso se conviene en que están muertas; aunque un buen jugador probablemente podría arreglárselas para defenderlas contra un novato. Todavía es más difícil ver por qué se ha abandonado el grupo blanco irregular de dieciocho piedras del lado izquierdo del tablero, pero también allí Blanco carece de posibilidad de hacer los dos «Me» necesarios. A riesgo de repetirme, señalaré de nuevo que estos grupos de piedras muertas pueden retirarse del tablero sin seguir jugando.
+
+[pl09-1]
+
+Este diagrama muestra la misma partida después de que las piedras muertas se han retirado y usado para llenar los territorios respectivos, y después de que el tablero se ha reconstruido según el método japonés, y se verá que en este caso Negro ha ganado por una piedra. A este resultado puede llegarse igualmente contando los espacios en el diagrama anterior, pero son más fáciles de contar en este, después de hecho el «Me wo tsukuru».
+
+[pl10-1]
+
+Este diagrama muestra otra partida terminada. Es de Korschelt, y es interesante porque contiene un error instructivo. Se supone que la partida ha concluido, y se dice que la piedra negra de C 18 está muerta. Esto no es verdad, porque Negro, jugando en C 17, podría no solo salvar su piedra, sino matar las cuatro piedras blancas del lado izquierdo. Por tanto, antes de dar por terminada esta partida, Blanco debe jugar en C 17 para defenderse. Esto se llama «Tsugu». En el lado izquierdo del tablero se muestra un grupo blanco que está muerto, y cuyo método de reducción ya hemos estudiado en detalle. En el lado derecho del tablero hay unas cuantas piedras negras desperdigadas que están muertas, porque no tienen posibilidad de formar un grupo con los dos «Me» necesarios. Puede preguntarse si es necesario que Blanco juegue en C 1 o E 1 para completar la conexión del grupo de la esquina, pero no está obligado a hacerlo, a menos que a Negro se le ocurra jugar en B 1 o F 1, cosa que, por supuesto, Negro no haría.
+
+[pl11-1]
+
+En este diagrama se muestra también esta partida reconstruida para el recuento, y se verá que Blanco ha ganado por dos piedras. En realidad esto es un error de una piedra, pues Blanco debería haber jugado en C 17, como hemos señalado antes.
+
+*Nota de esta edición: en este diagrama el libro tiene una piedra negra en G 11, donde en la partida terminada hay una blanca. Esto no altera el recuento.*
+
+A veces, al final de la partida, jugadores de mediana habilidad pueden discrepar sobre si queda algo por hacer, y cuando uno piensa que ya no hay ventaja que pueda ganar ninguno de los bandos, dice: «Mo arimasen, aru naraba o yuki nasai», es decir, «Creo que no queda nada más que hacer; si usted piensa que puede ganar algo, puede jugar», y a veces permitirá que su adversario juegue dos o tres veces seguidas, reservándose el derecho de intervenir si piensa que hay posibilidad de que el adversario reviva un grupo que aparentemente está muerto.
+
+Ninguna parte de las reglas del juego me ha sido más difícil de comprender que los métodos empleados al final, y especialmente la regla sobre la retirada de las piedras muertas sin llegar a rodearlas, pero confío en que con los ejemplos anteriores he dejado esta regla suficientemente clara. Además, no siempre es fácil saber si unas piedras están muertas o vivas. Hay en japonés un pequeño poema o «Hokku», que dice así:
+
+«Iki shini wo / Shiranu nonki no / Go uchi kana»,
+
+que podría traducirse así: «¡Oh! ¿Qué clase de jugador de go es el que no sabe si sus piedras están vivas o muertas?». Pero aunque el autor japonés de este «Hokku» tal vez lo tuviese por cosa sencilla, no es probable que el estudioso occidental del juego comparta su parecer. Un ejemplo de ello lo ofrecen las posibilidades de la piedra negra supuestamente muerta de C 18 en la segunda de las partidas terminadas, y creo que sería más justo decir que la habilidad de un buen jugador de go se muestra con la mayor claridad en su capacidad de reconocer al instante si un grupo está muerto o puede salvarse; el estudio de nuestro capítulo sobre los problemas dará nuevos ejemplos de la dificultad y delicadeza de tales decisiones.
+
+[pl12-1]
+
+Llegamos ahora a la cuestión de los hándicaps. Los hándicaps los concede el jugador más fuerte permitiendo al más débil colocar cierto número de piedras en el tablero antes de que comience la partida, y hemos visto en el capítulo sobre la descripción del tablero que estas piedras se colocan en las nueve intersecciones marcadas con un punto. Si se concede una piedra, es costumbre colocarla en la esquina superior derecha. Si se concede una segunda piedra, se coloca en la esquina inferior izquierda. Si se concede una tercera piedra, se coloca en la esquina inferior derecha. La cuarta se coloca en la esquina superior izquierda. La quinta se coloca en el centro o «Ten gen». Cuando se conceden seis, se quita la del centro, y la quinta y la sexta se colocan en los bordes izquierdo y derecho del tablero, en la línea 10. Si se conceden siete, estas piedras se quedan, y la séptima piedra se coloca en el centro. Si se conceden ocho, se quita de nuevo la piedra del centro, y las piedras séptima y octava se colocan en los «Seimoku» de la línea K. Si se concede la novena, se coloca otra vez en el centro del tablero.
+
+*Nota de esta edición: en el diagrama los números muestran el orden de las piedras; la quinta, y después la séptima, se colocan primero en el centro, donde está la 9. Los triángulos cercanos a las esquinas son los «Furin», en el orden R 17, C 3, R 3, C 17, y los que rodean el centro son los «Naka yotsu». El libro pone el tercer «Furin» en Q 3, una errata.*
+
+Entre jugadores de habilidad razonable nunca se conceden más de nueve piedras, pero cuando la desigualdad entre los jugadores es demasiado grande, se conceden a veces otras cuatro piedras. Se colocan justo por fuera de los «Seimoku» de las esquinas, como se muestra en el diagrama, y estas piedras adicionales se llaman hándicaps «Furin». «Furin» significa «una campanilla», pues estas piedras sugieren a los japoneses las campanillas que cuelgan de los aleros en las esquinas de un templo japonés. Cuando la desigualdad entre los jugadores es verdaderamente muy grande, a veces se conceden cuatro piedras más, y cuando se conceden se colocan en la diagonal, a medio camino entre los «Seimoku» de las esquinas y el centro. Estas cuatro piedras se llaman «Naka yotsu», o «las cuatro piedras del medio», pero semejante hándicap solo podría concederse al más bisoño de los novatos.
+
+Hemos completado ya un examen de todas las reglas efectivas del juego, y conviene quizá resumirlas para que pueda verse claramente su verdadera sencillez; en breve, son las siguientes:
+
+1. El objeto del juego es obtener territorio vacío.
+
+2. Las piedras se colocan en las intersecciones y en cualquier intersección vacía que el jugador elija (salvo en el caso del «Ko»). Una vez jugadas no vuelven a moverse.
+
+3. (*a*) Una o más piedras que están rodeadas de modo compacto por las piedras del otro bando se dicen capturadas y se retiran en el acto del tablero.
+
+(*b*) Las piedras que, aunque no estén rodeadas de hecho, pueden inevitablemente ser rodeadas, están muertas, y pueden retirarse del tablero al final de la partida sin seguir jugando.
+
+(*c*) Las piedras capturadas o muertas se usan para llenar el territorio del adversario.
+
+4. La partida termina cuando los grupos de piedras enfrentados están en contacto absoluto (con la única excepción del caso del «Seki»).
+
+No es posible imaginar un juego de reglas más sencillas, o cuyos elementos sean más fáciles de adquirir.
+
+Dirigiremos ahora nuestra atención a unas pocas consideraciones sobre los mejores métodos de juego, y sobre ciertas jugadas y formaciones que se presentan en todas las partidas, así como a los nombres que en japonés se usan para designar estas cosas.
