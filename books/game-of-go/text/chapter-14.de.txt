@@ -1,0 +1,193 @@
+# Das Endspiel
+
+Ein Werk über das Go-Spiel wäre nicht vollständig ohne ein Kapitel, das eigens dem Gegenstand des Endspiels gewidmet ist.
+
+Im Durchschnitt besteht eine Partie Go aus ungefähr zweihundertfünfzig Zügen, und wir können sagen, dass etwa zwanzig dieser Züge zur Eröffnung gehören, etwa einhundertfünfzig zum Hauptteil der Partie und die übrigen achtzig zum Endspiel. Als zum Endspiel gehörig mögen jene Züge gelten, welche die verschiedenen Gruppen von Steinen mit dem Rand verbinden und den Raum zwischen den einander gegenüberstehenden Gruppen ausfüllen. Natürlich gibt es keine scharfe Scheidung zwischen dem Hauptspiel und dem Endspiel. Lange bevor das Hauptspiel beendet ist, kommen Züge vor, die die Merkmale der Endspielzüge tragen, und im Fortgang der Partie werden Züge dieser Art immer häufiger, bis zuletzt alle Züge im strengen Sinne zum Endspiel gehören.
+
+Gegen Ende der Partie wird es möglich, den Wert eines Zuges mit größerer Genauigkeit zu berechnen als in der Mitte der Partie, und in vielen Fällen lässt sich die Zahl der Punkte, die durch einen bestimmten Zug gewonnen werden können, mit völliger Genauigkeit feststellen. Wenn daher das Hauptspiel sich seinem Abschluss nähert, überblicken die Spieler das Brett, um die vorteilhaftesten Endspielzüge ausfindig zu machen, das heißt Stellungen, in denen sie die größte Zahl von „Me“ gewinnen können. Bei der Berechnung des Wertes einer Endspielstellung muss ein Spieler sorgfältig erwägen, ob er nach ihrer Erledigung das „Sente“ behalten oder verlieren wird. Es ist ein Vorteil, das „Sente“ zu behalten, und im Allgemeinen ist es gutes Spiel, eine Endspielstellung, bei der das „Sente“ erhalten bleibt, einer solchen vorzuziehen, bei der es verloren geht, selbst wenn die letztere einige „Me“ mehr einbrächte.
+
+Der Spieler, der das „Sente“ innehat, würde daher der Reihe nach jene Endspielstellungen erledigen, die ihm erlauben, es zu behalten, wobei er natürlich mit jenen beginnt, bei denen es um die größte Zahl von „Me“ geht. Schließlich käme er jedoch an einen Punkt, wo es vorteilhafter wäre, eine Endspielstellung zu spielen, die ihm eine ansehnliche Zahl von Punkten einbringt, wenn auch nach ihrer Erledigung das „Sente“ verloren ginge. Sein Gegner, der damit das „Sente“ gewinnt, würde nun seinerseits seine Reihe von Endspielstellungen spielen, bis es für ihn vorteilhaft würde, es abzugeben. Durch diesen Vorgang würde der Wert der umstrittenen Endspielstellungen immer kleiner, bis zuletzt nur noch das Ausfüllen vereinzelter, freier Punkte zwischen den gegnerischen Linien übrig bliebe, deren Besetzung keinem der beiden Spieler einen Vorteil bringt. Diese Züge heißen, wie wir schon gesehen haben, „Dame“.
+
+Dies ist das allgemeine Schema eines Endspiels, doch würde es im wirklichen Spiel natürlich viele Abweichungen davon geben. Bisweilen kann man einen Vorteil gewinnen, indem man einen unsoliden, wenn auch gefährlichen Zug macht in der Hoffnung, dass der Gegner bei der Antwort darauf irgendeinen Fehler begeht. Ferner ist es, wenn man gegen einen Spieler spielt, dem es an Unternehmungsgeist fehlt, nicht so notwendig, auf die Gewissheit, das „Sente“ zu behalten, Bedacht zu nehmen, wie wenn man einem angriffslustigeren Gegner gegenübersteht. Häufig auch weichen die Spieler in ihrer Schätzung des Wertes der verschiedenen Endspielstellungen voneinander ab und antworten daher nicht auf die Angriffe des anderen. Auf diese Weise wechselt der Besitz des „Sente“ während des Endspiels im Allgemeinen häufiger, als logisch notwendig wäre.
+
+Das Verbinden der verschiedenen Gruppen mit dem Rand des Brettes führt zu Endspielstellungen, die in allen Partien mehr oder weniger Ähnlichkeit haben, und die meisten der nun folgenden Darstellungen sind Beispiele dieser Art. Die Endspielstellungen, die in der Mitte des Brettes vorkommen, können in jeder Partie so sehr verschieden sein, dass es praktisch unmöglich ist, typische Darstellungen davon zu geben.
+
+Natürlich ist es in einem einführenden Werk dieser Art nicht durchführbar, sehr viele Beispiele von Endspielstellungen zu geben, und ich habe nur zwölf vorbereitet, die aus dem Werk von Inouye Hoshin ausgewählt und so erläutert sind, dass die Gründe für die Züge von Anfängern verstanden werden können. Die Zahl der in jedem Fall gewonnenen „Me“ ist angegeben, ebenso ob das „Sente“ verloren oder behalten wird. Diesen zwölf Beispielen habe ich acht Stellungen aus Korschelts Werk hinzugefügt.
+
+## I
+
+[pl35-a]
+
+Wenn Weiß das „Sente“ hat, gewinnt er acht „Me“, wobei man das, was er gewinnt, und das, was Schwarz verliert, zusammenzählt.
+
+**1.** Weiß S 17. Dies ist der einzige gute Zug von Weiß; S 16 nutzt die Gelegenheit nicht aus, und S 18 kann er nicht wagen.
+
+**2.** Schwarz S 16. Hätte Schwarz den Zug oder das „Sente“ gehabt, so hätte er das Eindringen von Weiß verhindern können, indem er hier spielte.
+
+**3.** Weiß T 16. Ein Fall von „Watari“.
+
+**5.** Weiß S 18. Weiß kann es nicht wagen, auf R 18 zu spielen.
+
+**6.** Schwarz R 18. Versäumt Schwarz dies, so würde Weiß auf Q 18 springen.
+
+Weiß behält das „Sente“.
+
+## II
+
+[pl35-b]
+
+Wenn Weiß den ersten Zug hat, macht das einen Unterschied von sechs „Me“.
+
+**6.** Schwarz S 2. Schwarz darf diesen Zug nicht versäumen.
+
+Weiß behält das „Sente“.
+
+[pl35-b2]
+
+Hätte Schwarz den ersten Zug gehabt, so wäre das Spiel wie in diesem Diagramm verlaufen.
+
+Und Schwarz hat das „Sente“.
+
+## III
+
+[pl35-c]
+
+Wenn Weiß am Zug ist, macht das einen Unterschied von sieben „Me“.
+
+**1.** Weiß B 17. Weiß wagt nicht, nach B 18 zu gehen, weil er schließlich auf B 15 abgeschnitten würde.
+
+Weiß behält das „Sente“.
+
+## IV
+
+[pl35-d]
+
+Wenn Weiß am Zug ist, macht das einen Unterschied von vier „Me“.
+
+**1.** Weiß B 4. Dieser Stein wird geopfert, doch entsteht kein Verlust, weil er so bedrohlich ist, dass Schwarz zweimal spielen muss, um seine Stellung zu sichern; unterdessen rückt Weiß auf der Linie A vor.
+
+**2.** Schwarz B 3. Der beste Zug von Schwarz, weil er die Verbindung auf C 5 verteidigt und auch Weiß daran hindert, eine Verbindung auf D 1 zu versuchen.
+
+**3.** Weiß A 7. Weiß gewinnt durch diesen Zug ein „Me“.
+
+**6.** Schwarz C 4. Notwendig, weil die Verbindung auf C 5 jetzt in unmittelbarer Gefahr ist, doch füllt Schwarz damit ein weiteres seiner „Me“ aus, und Weiß behält das „Sente“.
+
+## V
+
+[pl36-a]
+
+Wenn Weiß das „Sente“ hat, macht das einen Unterschied von sechs „Me“.
+
+**2.** Schwarz O 18. Schwarz kann das Eindringen nicht auf O 19 aufhalten, da Weiß dann auf O 18 spielen und die schwarzen Steine auf der Linie N töten würde.
+
+**3.** Weiß O 19. Weiß treibt sein Eindringen weiter.
+
+**4.** Schwarz P 19. Schwarz kann nun dem Vordringen Einhalt gebieten.
+
+Weiß behält das „Sente“.
+
+## VI
+
+[pl36-b]
+
+*Anmerkung dieser Ausgabe: Das Verzeichnis der Steine im Buch lässt den schwarzen Stein auf P 4 aus, der auf dem Bild des Buches steht und hier gebraucht wird.*
+
+Schwarz hat das „Sente“ und gewinnt neun „Me“.
+
+**2.** Weiß Q 2. Die naheliegende Antwort ist auf T 2, doch wenn Weiß dort spielt, antwortet Schwarz auf Q 2, und Weiß verliert alle seine Steine, wenn er nicht durch „Ko“ gewinnen kann. Er spielt auf Q 2, um die nötigen zwei „Me“ zu bilden.
+
+**3.** Schwarz S 2. Schwarz setzt sein Eindringen fort.
+
+**4.** Weiß P 1. Versucht Weiß, seinen Stein zu retten, indem er auf R 3 spielt, so antwortet Schwarz auf P 1, und die weiße Gruppe ist tot.
+
+Schwarz behält das „Sente“.
+
+## VII
+
+[pl36-c]
+
+**1.** Schwarz B 14. Dieser Zug ist eigentlich „Go te“; das heißt, Weiß ist nicht gezwungen, darauf zu antworten, doch ist er für Schwarz sehr vorteilhaft, da er die zwei Steine von Weiß wirksam trennt.
+
+**2.** Weiß C 14. C 15 ist nicht so gut.
+
+**3.** Schwarz B 15. Der weiße Stein auf B 16 ist nun hoffnungslos verloren.
+
+Schwarz hat das „Sente“ abgegeben, aber beträchtlich an Boden gewonnen.
+
+## VIII
+
+[pl36-d]
+
+Schwarz am Zug.
+
+Diese Züge scheinen auf der Hand zu liegen, doch wird die Bedeutung der Gelegenheit, die sich Schwarz bietet, leicht unterschätzt; Schwarz gewinnt durch dieses Spiel etwa elf „Me“. Reichen die gegnerischen Linien um einen Punkt näher an den Rand des Brettes, so ist das durch einen ähnlichen Angriff gewonnene Gebiet bei weitem nicht so groß.
+
+## IX
+
+[pl37-a]
+
+Weiß am Zug.
+
+Weiß hat das „Sente“ abgegeben, doch machen diese Züge einen Unterschied von etwa vierzehn „Me“ zu seinen Gunsten.
+
+## X
+
+[pl37-b]
+
+Weiß am Zug.
+
+Dieser Zug ist eigentlich „Go te“, doch wenn Schwarz versäumt, ihn zu beantworten, kann Weiß dann auf T 5 springen. Dieser Sprung wird mit einem besonderen Namen „O zaru“ oder der „große Affe“ genannt und würde Weiß etwa acht „Me“ einbringen.
+
+## XI
+
+[pl37-c]
+
+Weiß am Zug.
+
+Weiß hat das „Sente“ abgegeben und einiges gewonnen, doch wenn Schwarz nun die Verteidigung versäumt und woanders spielt, kann Weiß auf B 18 springen und im Ganzen etwa siebzehn „Me“ gewinnen.
+
+## XII
+
+[pl37-d]
+
+Weiß am Zug.
+
+**3.** Weiß A 7. Schlägt.
+
+Weiß hat das „Sente“ abgegeben, doch gewinnt diese Spielweise etwa vierzehn „Me“, da es nun nicht länger nötig ist, die Verbindung auf C 8 zu schützen.
+
+## Stellungen aus Korschelts Werk
+
+Wir wollen nun acht Stellungen aus Korschelts Buch einfügen. Die Anmerkungen unter den Diagrammen sind von ihm.
+
+[pl38-a]
+
+Sechs „Me“ wert (S 17, 18, 19; T 17, 18, 19); das „Sente“ bleibt erhalten.
+
+[pl38-b]
+
+Fünf „Me“ wert; das „Sente“ bleibt erhalten.
+
+[pl38-c]
+
+Dreizehn „Me“ wert; das „Sente“ bleibt erhalten.
+
+[pl38-d]
+
+Acht „Me“ wert; das „Sente“ bleibt erhalten.
+
+[pl39-a]
+
+29 „Me“ wert; das „Sente“ geht verloren.
+
+[pl39-b]
+
+Ungefähr 8 „Me“ wert; das „Sente“ bleibt erhalten.
+
+[pl39-c]
+
+12 „Me“ wert; das „Sente“ bleibt erhalten.
+
+[pl39-d]
+
+18 „Me“ wert; das „Sente“ geht verloren.

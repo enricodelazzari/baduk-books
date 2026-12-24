@@ -1,0 +1,123 @@
+# Übungen: Gegenseitige Angriffe („Semeai“)
+
+## Aufgabe 1
+
+[pl43-a]
+
+Weiß am Zug.
+
+[right]
+
+[pl43-a-1]
+
+## Aufgabe 2
+
+[pl43-b]
+
+Schwarz am Zug.
+
+[right]
+
+[pl43-b-1]
+
+## Aufgabe 3
+
+[pl43-c]
+
+Schwarz am Zug.
+
+[right]
+
+[pl43-c-1]
+
+## Aufgabe 4
+
+[pl43-d]
+
+Weiß am Zug.
+
+[right]
+
+[pl43-d-1]
+
+## Aufgabe 5
+
+[pr17-5]
+
+Weiß am Zug.
+
+[right]
+
+[pr17-5-1]
+
+## Aufgabe 6
+
+[pr17-6]
+
+Schwarz am Zug.
+
+[right]
+
+[pr17-6-1]
+
+## Aufgabe 7
+
+[pr17-7]
+
+Weiß am Zug.
+
+[right]
+
+[pr17-7-1]
+
+## Aufgabe 8
+
+[pr17-8]
+
+Schwarz am Zug.
+
+[right]
+
+[pr17-8-1]
+
+## Aufgabe 9
+
+[pr17-9]
+
+Weiß am Zug.
+
+[right]
+
+[pr17-9-1]
+
+*Anmerkung dieser Ausgabe: Das Buch gibt als Zug 9 B 5 an, wo bereits ein weißer Stein steht. A 5 schützt den Stein auf A 4, und die schwarze Gruppe ist verloren.*
+
+## Aufgabe 10
+
+[pr17-10]
+
+Schwarz am Zug.
+
+[right]
+
+[pr17-10-1]
+
+## Aufgabe 11
+
+[pr17-11]
+
+Schwarz am Zug.
+
+[right]
+
+[pr17-11-1]
+
+## Aufgabe 12
+
+[pr17-12]
+
+Weiß am Zug.
+
+[right]
+
+[pr17-12-1]

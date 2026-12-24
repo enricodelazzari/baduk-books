@@ -1,0 +1,221 @@
+# Eröffnungen
+
+Wir wollen nun zehn Beispiele von *Eröffnungen* einfügen, im Unterschied zu den „Joseki“. Wie bereits gesagt, stammen sie von Murase Shuho. In diesen Beispielen wird angenommen, dass Schwarz die bestmöglichen Züge macht, und daher befindet sich Weiß stets im Nachteil.
+
+## Eröffnung I
+
+Schwarz hat eine Vorgabe von vier Steinen.
+
+[pl25-1]
+
+**8.** Schwarz R 10. Früher spielte Schwarz in einem solchen Fall wie diesem auf R 7. Dieser Zug antwortete auf den Zug von Weiß auf O 3 und griff zugleich aus der Entfernung die Steine von Weiß auf R 14 und R 15 an. Es ist besser, die beiden letztgenannten Steine durch den Zug im Text einzuengen.
+
+[pl25-2]
+
+**16.** Schwarz P 10. Dieser Zug ist besser als R 7.
+
+[pl25-3]
+
+**18.** Schwarz R 4. Dieser Zug ist besser als Q 3, das zwar O 3 und R 3 abschneidet, aber den schwarzen Stein auf R 10 schwach ließe.
+
+**28.** Schwarz Q 18. Schwarz ist durchaus damit zufrieden, in dieser Ecke bloß die nötigen zwei „Me“ zu haben, weil er zur Linken ein viel größeres Gebiet hat.
+
+[pl25-4]
+
+**33.** Weiß M 4. Dieser Zug ist besser als O 7, weil Schwarz in jenem Fall auf N 3 folgen könnte. Q 6 ist ein „Sute ishi“ oder geopferter Stein. Er hat die Wirkung, Schwarz zum Zug 34 auf O 8 zu zwingen, und wird später helfen, das Gebiet von Schwarz noch weiter einzuengen. Zugleich würde jeder Angriff von außen auf die schwarze Stellung durch die Anwesenheit dieses Steines wirksamer werden. Möglicherweise könnte er auch später im „Ko“ benutzt werden. Schwarz macht die Züge 36, 38 und 40, um seine Stellung zu sichern, die durch die Anwesenheit des weißen Steines auf Q 6 geschwächt ist.
+
+[pl25-5]
+
+**49.** Weiß R 18. Anfänger würden auf S 16 oder Q 17 spielen.
+
+## Eröffnung II
+
+Schwarz hat eine Vorgabe von vier Steinen.
+
+[pl26-1]
+
+[pl26-2]
+
+**28.** Schwarz Q 6. Dieser Zug hat dieselbe Wirkung wie R 6.
+
+[pl26-3]
+
+**40.** Schwarz C 11. Dieser Zug ist sehr wichtig, weil er den Stein auf C 12 daran hindert, eine Verbindung mit dem auf C 8 herzustellen.
+
+[pl26-4]
+
+## Eröffnung III
+
+Schwarz hat eine Vorgabe von drei Steinen.
+
+[pl27-1]
+
+**8.** Schwarz M 5. Das Folgende ist ebenfalls gut.
+
+[pl27-v]
+
+Weiß spielt auf Q 8, um Schwarz daran zu hindern, auf R 5 zu spielen.
+
+[pl27-2]
+
+**16.** Schwarz R 11. Schwarz kann nicht auf R 5 spielen, ohne P 3 und 4 abgeschnitten zu sehen.
+
+[pl27-3]
+
+*Anmerkung dieser Ausgabe: Im Bild des Buches ist der Stein von Zug 29 irrtümlich schwarz.*
+
+[pl27-4]
+
+**39.** Weiß B 14. Die gewöhnliche Antwort hierauf ist A 14, diesmal aber kann Schwarz nicht so spielen, da Weiß auf B 12 folgen und so die schwarzen Steine auf C 8 und D 11 bedrohen würde.
+
+**45.** Weiß A 15. Schwarz konnte A 14 mit den Zügen 42 und 44 nicht besetzen.
+
+**50.** Schwarz G 2. Dieser Zug ist zur Sicherheit der schwarzen Stellung nötig, und zugleich verliert Schwarz durch diesen Zug nicht das „Sente“.
+
+## Eröffnung IV
+
+Schwarz hat eine Vorgabe von drei Steinen.
+
+[pl28-1]
+
+**7.** Weiß R 7. Früher spielte Weiß in diesem Fall auf L 3, und Schwarz antwortete auf Q 6.
+
+[pl28-2]
+
+[pl28-3]
+
+**27.** Weiß C 14. Mit diesem Zug gibt Weiß P 3 und 4 auf. Antwortete er auf Schwarz L 3, so würde folgen:
+
+[pl28-v]
+
+Schwarz hat einen entscheidenden Vorteil.
+
+[pl28-4]
+
+**44.** Schwarz K 2. Die Wichtigkeit dieses Zuges, wenn ein Gebiet bloß den Schutz von L 3–L 5 hat, ist schon früher erörtert worden.
+
+## Eröffnung V
+
+Schwarz hat eine Vorgabe von zwei Steinen.
+
+[pl29-1]
+
+**9.** Weiß C 8. F 17 ist ebenso gut. Dann würde folgen:
+
+[pl29-v]
+
+*Anmerkung dieser Ausgabe: Von hier an geht die Eröffnung nach Zug 12 weiter, mit Weiß C 8 als Zug 9.*
+
+[pl29-2]
+
+**22.** Schwarz Q 4. Dieser Zug und 24–R 2 sind wegen der weißen Steine auf der Linie L notwendig.
+
+[pl29-3]
+
+**28.** Schwarz F 12. Dieser Zug ist sehr gut, sonst spielt Weiß auf E 16 und bricht in die schwarze Stellung ein.
+
+**33.** Weiß S 2. Wenn Schwarz auf R 9 spielt, ist dieser Zug zur Sicherheit der weißen Gruppe nötig.
+
+[pl29-4]
+
+**51.** Weiß G 2. Dies ist ein feiner Zug. Durch ihn wird Schwarz gezwungen, auf K 2 zu spielen, und Weiß kann mit Zug 53 F 5 besetzen und so entkommen, während Weiß ohne G 2 nur auf F 4 hätte spielen können, worauf Schwarz auf F 6 den Rückzug hätte abschneiden können.
+
+## Eröffnung VI
+
+Schwarz hat eine Vorgabe von zwei Steinen.
+
+[pl30-1]
+
+**14.** Schwarz L 17. Schwarz könnte den nächsten Zug von Weiß auf E 15 verhindern, indem er 14–G 15 spielte.
+
+[pl30-2]
+
+**19.** Weiß F 15. „Shicho“ ist unmöglich, weil Weiß schon Q 3 besetzt.
+
+**20.** Schwarz H 16. Dieser Zug sichert die schwarze Stellung.
+
+[pl30-3]
+
+[pl30-4]
+
+**50.** Schwarz J 3. Weiß konnte diesen Punkt nicht besetzen, ohne die obere Stellung zu gefährden.
+
+**56.** Schwarz L 5. Schwarz braucht seine Stellung E 17–P 10 nicht weiter zu verteidigen, weil sie sicher zwei „Me“ hat.
+
+## Eröffnung VII
+
+Ohne Vorgabe.
+
+[pl31-1]
+
+**12.** Weiß O 3. Von hier aus könnte die Partie folgendermaßen fortgesetzt werden:
+
+[pl31-v]
+
+Doch dies ist schlecht für Schwarz.
+
+[pl31-2]
+
+**15.** Schwarz N 4. M 3 wäre ebenso gut.
+
+**20.** Weiß C 11. Weiß gibt die Steine auf E 3 und G 3 auf. Spielte er auf G 4, so würde Schwarz auf C 11 mit zu großem Vorteil antworten.
+
+**27.** Schwarz J 5. Nun sind die beiden weißen Steine abgeschnitten.
+
+[pl31-3]
+
+**29.** Schwarz L 15. Schwarz kann sich nicht weiter hineinwagen.
+
+## Eröffnung VIII
+
+Ohne Vorgabe.
+
+[pl32-1]
+
+[pl32-2]
+
+[pl32-3]
+
+**45.** Schwarz R 11. Schlägt.
+
+**46.** Weiß M 5. Dieser Zug ist nötig, weil die Stellung von Schwarz darüber stark geworden ist.
+
+**47.** Schwarz O 13. Die Fortsetzung wäre nun entweder 48 P 13, 49 O 15 oder 48 O 15, 49 P 13.
+
+## Eröffnung IX
+
+Ohne Vorgabe.
+
+[pl33-1]
+
+**10.** Weiß C 11. Weiß kann 10 nicht auf G 3 spielen, weil Schwarz dann C 11 besetzen würde.
+
+**18.** Weiß C 8. Gibt den Stein auf C 15 auf.
+
+[pl33-2]
+
+**25.** Schwarz R 9. Würde 25 auf Q 8 gespielt, so wäre 26 R 8 die Folge.
+
+**33.** Schwarz S 7. Dieser Zug sichert eine Verbindung zwischen den Steinen auf R 5 und R 9.
+
+[pl33-3]
+
+**34.** Weiß E 4. Dieser Zug rettet Nr. 4.
+
+**44.** Weiß N 13. Dies hindert Schwarz daran, auf N 15 und Q 13 zu schneiden.
+
+## Eröffnung X
+
+Ohne Vorgabe.
+
+[pl34-1]
+
+[pl34-2]
+
+**19.** Schwarz H 18. Dieser Zug ist viel besser als G 17.
+
+[pl34-3]
+
+**33.** Schwarz G 12. H 14 wäre schlecht.
+
+**46.** Weiß R 17. Ein Opfer.

@@ -1,0 +1,425 @@
+# „Joseki“ ohne Vorgabe
+
+Wir kommen nun zu den „Joseki“, bei denen keine Vorgaben gegeben werden. In solchen Fällen hat natürlich Schwarz den ersten Zug. Der erste Stein wird im Allgemeinen auf einen Schnittpunkt gespielt, der an den Punkt angrenzt, auf den der Vorgabestein gesetzt wird, wenn er gegeben ist. Es gibt daher acht Schnittpunkte, auf die der erste Stein gespielt werden könnte. In der linken unteren Ecke wären dies zum Beispiel C 3, C 4, C 5, D 3, D 5, E 3, E 4, E 5. Nach allgemeiner Übereinkunft ist C 3 als unvorteilhaft für den, der den ersten Zug hat, verworfen worden, weil das dadurch erlangte Gebiet zu klein ist. E 5 ist verworfen worden, weil es dem Gegner erlaubt, dahinter zu spielen und die Ecke zu nehmen. D 4, der Vorgabepunkt, wird ebenfalls nicht gebraucht. Die übrigen sechs Punkte lassen sich in zwei einander entsprechende Gruppen zu je dreien teilen, und daher gibt es nur drei wohlanerkannte Arten, den ersten Stein zu spielen. Diese sind in der linken unteren Ecke: C 4 oder D 3, die üblichste und vorsichtigste, die „Komoku“ oder das „kleine ‚Me‘“ genannt wird; E 4 oder D 5, die kühner ist, „Takamoku“ oder das „hohe ‚Me‘“ genannt; und E 3 oder C 5, die nicht so viel gebraucht wird wie die beiden anderen, „Moku hadzushi“ oder das „abgesonderte ‚Me‘“ genannt. Wir werden von jeder dieser Arten, die Partie zu eröffnen, ungefähr gleich viele Beispiele geben und dabei, wie es in den japanischen Werken üblich ist, mit „Takamoku“ beginnen.
+
+## I. Ohne Vorgabe
+
+[pl22-d]
+
+**1.** Schwarz D 5. „Takamoku“. Dies ist die angriffslustigste der drei Arten zu eröffnen.
+
+**2.** Weiß D 3. Dies ist die beste Antwort von Weiß. E 3 ist auch gut. C 3 ist schlecht.
+
+**3.** Schwarz C 3. Schwarz spielt, um auf der linken Seite Gebiet zu erhalten; Schwarz greift von innen an.
+
+**4.** Weiß C 2. Am besten; versucht Weiß, bei C 4 abzuschneiden, so bekommt Weiß ein schlechtes Spiel.
+
+**5.** Schwarz C 4. Schwarz streckt.
+
+**6.** Weiß E 2. Notwendig, um die Verbindung bei D 2 zu sichern.
+
+**7.** Schwarz C 9. Schwarz nimmt Gebiet auf der linken Seite.
+
+**8.** Weiß G 4. Weiß nimmt Raum zur Rechten.
+
+Ausgeglichen.
+
+## II. Ohne Vorgabe
+
+[n2-1]
+
+**1.** Schwarz Q 15. „Takamoku“.
+
+**3.** Schwarz P 17. Schwarz greift von außen an.
+
+**6.** Weiß O 17. Weiß spielt, um auf der einen oder der anderen Seite Gebiet zu erhalten; Weiß wird einen der eigenen Steine auf der Linie 17 opfern.
+
+**7.** Schwarz O 18. Dieser Stein ist als Opfer gedacht, um Schwarz zu helfen, die Ecke zu erhalten. Er ist besser als Q 18.
+
+**8.** Weiß N 18. Weiß spielt, um die linke Seite zu sichern.
+
+[n2-2]
+
+**9.** Schwarz Q 18. Schwarz sichert nun die Ecke.
+
+**10.** Weiß O 19. Schlägt.
+
+**12.** Weiß O 16. Ein wichtiger Stein; er wird gespielt, um das Gebiet von Weiß zur Linken zu sichern und auch um bei einem Angriff auf der rechten Seite zu helfen.
+
+**13.** Schwarz P 14. Auch dies ist wichtig, da es das Gebiet von Schwarz ausdehnt; Schwarz darf es nicht versäumen.
+
+**14.** Weiß K 16. Weiß kehrt zum ursprünglichen Plan zurück und sichert sich Gebiet zur Linken.
+
+Ausgeglichen.
+
+Angenommen, Schwarz versäumt P 14 mit Zug 13, so hätten wir folgende Fortsetzung:
+
+[n2-v1]
+
+**13.** Schwarz „Tenuki“.
+
+[n2-v2]
+
+Weiß steht besser.
+
+## III. Ohne Vorgabe
+
+[pl22-a1]
+
+**1.** Schwarz P 16. „Takamoku“.
+
+**3.** Schwarz Q 14. Der Zweck dieses Zuges ist, Weiß auf die Ecke zu beschränken.
+
+**4.** Weiß P 17. Weiß versucht, zur Linken hinauszukommen.
+
+**5.** Schwarz O 17. Schwarz verhindert dies.
+
+[pl22-a2]
+
+**8.** Weiß R 14. Weiß versucht es auf der anderen Seite.
+
+**9.** Schwarz R 13. Schwarz hält Weiß auf.
+
+**11.** Schwarz Q 16. Wünscht Schwarz „Tenuki“, so ist dies gut, sonst wäre S 13 besser.
+
+**13.** Schwarz E 17. „Tenuki“, aber dennoch mit Rücksicht auf die Steine auf der Linie O gespielt.
+
+Ausgeglichen. Weiß hat die Ecke, aber Schwarz hat bessere Möglichkeiten.
+
+## IV. Ohne Vorgabe
+
+[n4-1]
+
+**1.** Schwarz E 16. „Takamoku“.
+
+**5.** Schwarz D 16. Schwarz droht, in die Ecke einzubrechen.
+
+**7.** Schwarz C 17. Schwarz wiederholt die Drohung; in Wirklichkeit ist es ein geopferter Stein.
+
+[n4-2]
+
+**9.** Schwarz C 18. Dieser Stein mag verloren gehen, aber er hilft Schwarz beim Angriff von außen.
+
+**10.** Weiß B 18. Weiß muss hier spielen, um die eigenen Steine zu retten.
+
+**16.** Weiß C 19. Schlägt zwei Steine.
+
+Dies ist ein altes „Joseki“, das einst beliebt war; es kam außer Gebrauch und wurde von Murase Shuho wiederbelebt. Es ist gut genug für Weiß, wenn Weiß einen oder zwei vorgeschobene Steine in der Nachbarschaft hat, sonst ist es schlechtes Spiel für Weiß.
+
+## V. Ohne Vorgabe
+
+Es wird angenommen, dass folgende Steine auf dem Brett stehen: Schwarz, Q 13, R 13, R 15; Weiß, Q 14, P 16, Q 17.
+
+[n5-1]
+
+**1.** Schwarz Q 5. Schwarz spielt „Takamoku“, in der Absicht, mit den Steinen auf der Linie 13 zu verbinden.
+
+**2.** Weiß R 3. Weiß plant, die Verbindung von Schwarz zu verhindern und das Gebiet von Schwarz zu verkleinern.
+
+**3.** Schwarz P 3. Dies ist ein Irrtum; wenn Schwarz den Plan von Weiß zu vereiteln wünscht, ist R 4 der richtige Zug.
+
+[n5-2]
+
+**12.** Weiß S 8. Weiß hat nun einen gewaltigen Angriff auf das Gebiet von Schwarz geführt.
+
+**14.** Weiß P 5. Erhielte Schwarz diesen Punkt, so wäre die Linie von Schwarz zu stark.
+
+**16.** Weiß Q 2. Wichtig; es greift nicht bloß Schwarz auf der Linie P an, sondern hindert Schwarz auch, nach R 2 zu kommen, was 10 „Me“ bedeuten würde; es bereitet auch O 2 vor.
+
+Weiß steht besser.
+
+Variante ab Zug 16 von Weiß:
+
+[n5-v]
+
+**16.** Weiß O 5. Nicht so gut wie Nr. 16, Q 2.
+
+**20.** Weiß S 4. Weiß sichert die nötigen zwei „Me“.
+
+Schwarz hat nun Gebiet am unteren Rand des Bretts gesichert und Weiß auf die Ecke beschränkt und steht besser.
+
+## VI. Ohne Vorgabe
+
+[pl22-b]
+
+**9.** Schwarz spielt „Tenuki“ auf Q 15.
+
+Weiß hat die Ecke; Schwarz kann sich bei Zug 9 „Tenuki“ erlauben, weil Schwarz noch immer ein gutes Spiel erhalten kann, wenn Weiß auf Q 6 schneidet. In der Tat verteidigt Q 15 mittelbar die Verbindung bei Q 6.
+
+## VII. Ohne Vorgabe
+
+[pl22-c1]
+
+**3.** Schwarz G 16. Altes „Joseki“, im Mittelalter von Konno Genko erfunden.
+
+[pl22-c2]
+
+**19.** Schwarz A 16. Dies gibt Schwarz zwei „Me“.
+
+[pl22-c3]
+
+**28.** Weiß F 18. Wichtiger Zug zur Verteidigung.
+
+Schwarz steht besser.
+
+## VIII. Ohne Vorgabe
+
+[pl23-a]
+
+**1.** Schwarz P 17. „Moku hadzushi“; nicht so viel gebraucht wie die beiden anderen Eröffnungen. Es ist vorsichtiger als „Takamoku“.
+
+**2.** Weiß Q 15. Dies heißt „Takamoku kakari“; es ist eine der beiden allgemeinen Arten, auf „Moku hadzushi“ zu antworten.
+
+**3.** Schwarz R 16. Schwarz spielt, um die Ecke zu sichern.
+
+**5.** Schwarz S 16. Die Ecke ist nun sicher.
+
+**6.** Weiß R 11. S 15 wäre auch gut.
+
+Ausgeglichen.
+
+## IX. Ohne Vorgabe
+
+[n9-1]
+
+**1.** Schwarz R 15. „Moku hadzushi“.
+
+**3.** Schwarz P 15. Schwarz spielt, um Weiß zu beschränken.
+
+**5.** Schwarz P 14. Notwendig, um Weiß am Einbrechen zu hindern.
+
+**6.** Weiß Q 16. Weiß spielt, um die Ecke zu erhalten.
+
+**8.** Weiß N 16. Sehr wichtig; wird dies versäumt, so erhält Schwarz die Ecke und zerstört außerdem das angrenzende Gebiet von Weiß.
+
+[n9-2]
+
+Die Ecke ist gleich geteilt, und keine Seite hat einen Vorteil.
+
+## X. Ohne Vorgabe
+
+[n10-1]
+
+**2.** Weiß Q 15. „Takamoku kakari“.
+
+**4.** Weiß P 16. Dies ist eine Erfindung von Murase Shuho.
+
+**5.** Schwarz O 16. Schwarz kann nicht auf Q 16 spielen, ohne eine sehr schlechte Stellung zu bekommen.
+
+[n10-2]
+
+**16.** Weiß N 18. Dieser und die beiden vorhergehenden Steine werden geopfert; Schwarz erwartet natürlich, dass Weiß bei O 15 schneidet. Der Zug im Text ist eine glänzende Erfindung von Murase Shuho.
+
+**17.** Schwarz M 17. Schwarz darf diesen Zug nicht versäumen.
+
+**20.** Weiß P 14. Schlägt.
+
+**21.** Schwarz K 17. Zur Verteidigung; Schwarz verliert das „Sente“.
+
+Weiß steht deutlich besser.
+
+## XI. Ohne Vorgabe
+
+[pl23-b1]
+
+**1.** Schwarz P 3. „Moku hadzushi“.
+
+**2.** Weiß Q 5. „Takamoku kakari“.
+
+**5.** Schwarz Q 4. Dies ist kein guter Zug für Schwarz und wird dazu führen, dass Schwarz eine beengte Stellung bekommt.
+
+[pl23-b2]
+
+**15.** Schwarz S 8. Schwarz kann nicht auf R 8 spielen, da Weiß bei R 7 schneiden würde.
+
+Weiß hat die bessere Stellung.
+
+## XII. Ohne Vorgabe
+
+[pl23-c1]
+
+**2.** Weiß D 17. „Komoku kakari“. Dies ist die andere Art der Verteidigung gegen diese Eröffnung.
+
+**3.** Schwarz F 17. Schwarz greift von beiden Seiten an.
+
+**4.** Weiß E 17. Dies ist der entscheidende Zug. Weiß spielt so, um zuerst eine starke Stellung auf der Linie 17 zu erhalten und auch um das Hinauskommen bei D 15 vorzubereiten. Zwei verbundene Steine bilden stets eine starke Grundlage.
+
+[pl23-c2]
+
+**9.** Schwarz B 16. Schwarz dringt nun in die Ecke ein; Schwarz wünscht C 17 zu besetzen, einen wichtigen Punkt.
+
+[pl23-c3]
+
+**19.** Schwarz D 13. Schützt die Verbindung bei C 14.
+
+Schwarz hat die bessere Stellung. Dies ist ein altes „Joseki“. Es ist gegenwärtig nicht sehr beliebt.
+
+## XIII. Ohne Vorgabe
+
+[n13]
+
+**3.** Schwarz F 16. Dies ist eine Variante; die Absicht ist, Weiß auf den Rand zu beschränken.
+
+**5.** Schwarz E 15. Dies soll Weiß daran hindern, nach D 15 zu kommen.
+
+**8.** Weiß H 18. Dies ist der richtige Zug. H 17 wäre schlechter.
+
+Ausgeglichen.
+
+## XIV. Ohne Vorgabe
+
+[pl23-d]
+
+**5.** Schwarz C 3. Dies ist ungewöhnlich; E 5 ist der übliche Zug.
+
+Ausgeglichen; die Ecke ist geteilt.
+
+## XV. Ohne Vorgabe
+
+[pl24-a]
+
+**1.** Schwarz R 16. Dieser Zug, „Komoku“ genannt, ist die am häufigsten gebrauchte Eröffnung, wenn keine Vorgaben gegeben sind; er ist auch die sicherste für den schwächeren Spieler.
+
+**2.** Weiß P 17. Die beste Antwort von Weiß.
+
+**3.** Schwarz N 17. Dieser Zug heißt „Ikken basami“; dies ist die üblichste Art fortzufahren: sie gibt Schwarz sogleich einen Angriff.
+
+**4.** Weiß R 17. Weiß spielt, um die Ecke zu erhalten.
+
+**7.** Schwarz R 15. Schwarz muss strecken; R 18 wäre schlecht.
+
+**8.** Weiß R 18. Weiß muss dasselbe tun; Weiß kann nicht auf S 18 spielen.
+
+**10.** Weiß S 18. Weiß darf diesen Zug nicht versäumen, nachdem Schwarz auf Q 13 gespielt hat; hätte Schwarz auf R 12 gespielt, so hätte Weiß anderswo spielen können.
+
+Schwarz hat die bessere Stellung.
+
+## XVI. Ohne Vorgabe
+
+[n16-1]
+
+**1.** Schwarz Q 17. „Komoku“.
+
+**3.** Schwarz R 13. „Ikken basami“.
+
+**4.** Weiß Q 13. Diesmal versucht Weiß nicht, die Ecke zu erlangen, sondern greift den schwarzen Stein auf R 13 an.
+
+**7.** Schwarz N 17. Schwarz gibt den Stein auf R 13 auf, um größeres Gebiet zu erhalten; verteidigt Schwarz ihn auf R 11, so spielt Weiß auf N 17 und steht besser.
+
+[n16-2]
+
+**11.** Schwarz Q 11. S 11 wäre schlecht.
+
+Schwarz hat die bessere Stellung.
+
+## XVII. Ohne Vorgabe
+
+[n17-1]
+
+**1.** Schwarz D 3. „Komoku“.
+
+**4.** Weiß H 3. Weiß greift nun seinerseits den schwarzen Stein auf D 3 an; G 3 wäre zu nahe.
+
+**5.** Schwarz D 5. Schwarz verbindet die eigenen Steine und schließt Weiß ein.
+
+[n17-2]
+
+**14.** Weiß L 3. Weiß kann es sich leisten, um einen größeren Raum zu spielen, da die Steine von Weiß in der Ecke leben werden, selbst wenn Weiß den Stein auf D 2 verliert.
+
+**19.** Schwarz D 1. Schlägt.
+
+Ausgeglichen.
+
+## XVIII. Ohne Vorgabe
+
+[pl24-b1]
+
+**1.** Schwarz R 4. „Komoku“.
+
+**3.** Schwarz M 3. „Nikken basami“. Dies ist die zweite Variante in dieser Eröffnung.
+
+**4.** Weiß Q 5. Weiß spielt, um zur Mitte hin hinauszukommen.
+
+[pl24-b2]
+
+**10.** Weiß S 7. „Sute ishi“.
+
+**13.** Schwarz R 8. Sogleich zu schlagen wäre schlechtes Spiel.
+
+**15.** Schwarz T 7. Schlägt.
+
+**18.** Weiß S 3. Dieser Zug wird gemacht, um „Me“ in der Ecke zu sichern.
+
+Die Partie ist ungefähr ausgeglichen.
+
+## XIX. Ohne Vorgabe
+
+[n19-1]
+
+**1.** Schwarz C 4. „Komoku“.
+
+**3.** Schwarz H 3. „Nikken basami“.
+
+**4.** Weiß D 5. Weiß greift den Stein auf C 4 an.
+
+**7.** Schwarz E 5. Dies ist ein schlechter Zug, wenn Weiß richtig antwortet, sonst steht Schwarz besser.
+
+[n19-2]
+
+**10.** Weiß D 2. Dies ist ein wichtiger Zug; er greift die schwarzen Steine auf der Linie 4 an und bereitet zugleich die Ausdehnung von Weiß nach G 4 vor. C 2 wäre schlecht, da Schwarz auf F 4 spielen würde.
+
+**11.** Schwarz B 6. Schwarz verteidigt die eigene bedrohte Stellung.
+
+**14.** Weiß D 8. Weiß muss sich ausdehnen.
+
+Stein 3 von Schwarz auf H 3 heißt nun „Uke ishi“ oder „schwimmender Stein“. Weiß hat die bessere Stellung.
+
+## XX. Ohne Vorgabe
+
+[pl24-c]
+
+**1.** Schwarz D 17. „Komoku“.
+
+**3.** Schwarz C 12. „Nikken basami“.
+
+**4.** Weiß D 12. Weiß greift in dieser Variante den Stein auf C 12 an.
+
+**8.** Weiß G 17. Weiß greift den anderen schwarzen Stein an.
+
+**11.** Schwarz C 16. Der alte Buchzug war E 15, doch dieser erlaubte Weiß „Tenuki“.
+
+Ausgeglichen.
+
+## XXI. Ohne Vorgabe
+
+[n21-1]
+
+**1.** Schwarz C 4. „Komoku“.
+
+**3.** Schwarz J 3. „Sangen basami“. Dieser Zug greift den weißen Stein an, doch nicht so unmittelbar wie die vorhergehende Variante. Er ist die Erfindung von Honinbo Dosaku.
+
+**4.** Weiß R 4. Weiß nutzt die Gelegenheit und spielt in einer anderen Ecke.
+
+[n21-2]
+
+**9.** Schwarz M 3. Man wird sehen, dass in dieser Variante die Steine weiter auseinander gespielt werden als in dem vorhergehenden „Joseki“.
+
+**13.** Schwarz D 8. Dies ist ein wichtiger Zug für Schwarz.
+
+**16.** Weiß L 4. „Nozoku“. Es bedroht die Verbindung von Schwarz auf den Linien M und 3.
+
+**17.** Schwarz L 3. Verteidigt sich Schwarz auf M 4, so antwortet Weiß auf K 2.
+
+Dieses „Joseki“ handelt in Wirklichkeit von zwei Ecken.
+
+## XXII. Ohne Vorgabe
+
+[pl24-d]
+
+**1.** Schwarz D 3. „Komoku“.
+
+**3.** Schwarz C 9. „Sangen basami“.
+
+**9.** Schwarz E 4. Als Vorbereitung für Nr. 11 auf C 15; im Allgemeinen wird Nr. 9 auf H 3 gespielt.
+
+**10.** Weiß D 6. Ein guter Zug. E 5 wäre schlecht, weil Schwarz dann auf D 6 antworten und besser stehen würde.

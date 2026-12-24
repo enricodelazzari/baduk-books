@@ -1,0 +1,99 @@
+# Allgemeine Spielweise und Fachausdrücke des Spiels
+
+Wie im Kapitel über die Eröffnungen oder „Joseki“ eingehender gezeigt werden wird, beginnt die Partie damit, dass man in den Ecken des Brettes spielt, und zwar gewöhnlich auf eines der Felder neben dem Vorgabepunkt. Der Grund dafür ist, dass die Ecken des Brettes natürliche Festungen sind und sich leichter gegen Angriffe verteidigen lassen. Auch ist es leichter, in den Ecken des Brettes Gebiet zu bilden. Nächst den Ecken des Brettes sind die Seiten am leichtesten zu verteidigen, und längs der Seiten lässt sich Gebiet leichter bilden als in der Mitte, und in einer gewöhnlichen Partie schreitet das Spiel im Allgemeinen von den Ecken und Rändern zur Mitte fort. Welche Bedeutung die Japaner den Ecken beimessen, zeigt ihre Redensart „Yo sumi torarete go wo utsu na“, das heißt: „Sind die vier Ecken genommen, so höre auf zu spielen.“ Gegen einen guten Spieler ist es nahezu unmöglich, in der Mitte des Brettes Gebiet zu bilden, es sei denn, es stützt sich auf eine der Seiten oder Ecken.
+
+Es gibt jedoch eine alte Anstandsregel, die mit dieser Theorie der Eröffnung nicht übereinstimmt: Früher galt es als äußerst unhöflich und beleidigend, den ersten Stein auf den Vorgabepunkt in der Mitte des Brettes zu setzen, der „Ten gen“ heißt. Man hat mir erklärt, der Grund dieser Regel sei, dass man glaubte, ein solcher Zug sichere dem Spieler, der beginnt, den Sieg, und es wird erzählt, dass, als Murase Shuho einmal einen Rivalen viele Male hintereinander besiegt hatte, dieser sich in seiner Verzweiflung für seine Unhöflichkeit entschuldigte und seinen Stein auf diesen Punkt setzte und dass Murase dennoch die Partie gewann, was als Beweis seiner großen Kunst angesehen wurde. Honinbo Dosaku hat jedoch gezeigt, dass dieser Zug dem Beginnenden keinen entscheidenden Vorteil gibt, und einige Japaner haben mir auch gesagt, dieser Zug gelte deshalb als unhöflich, weil er ein vergeudeter Zug ist und eine Missachtung der Kunst des Gegners in sich schließt, und nach der Erfahrung, die ich in dem Spiel gesammelt habe, halte ich die letztere Erklärung für die einleuchtendere. Jedenfalls ist ein solcher Zug höchst ungewöhnlich und kann nur von einem Spieler von höchstem Können genutzt werden.
+
+Wenn gute Spieler eine Partie beginnen, haben sie von Anfang an das ganze Brett im Sinn, und im Allgemeinen setzen sie in jede der vier Ecken einen Stein und einen oder zwei an die Ränder des Brettes, womit sie gleichsam das Gebiet skizzieren, das sie am Ende zu erlangen hoffen. Sie greifen die Steine des anderen nicht sogleich an, und erst wenn die Partie weit vorgeschritten ist, kommt es zu etwas wie einem Handgemenge. Anfänger neigen dazu, sich sogleich in einen Nahkampf einzulassen. Ihr Sinn scheint von dem heftigen Verlangen erfüllt, die ersten Steine, die der Gegner auf das Brett setzt, zu umzingeln und zu schlagen, und oft breiten sich ihre einander bekämpfenden Steingruppen, die in einer Ecke beginnen, als ringende Masse von diesem Punkt über das ganze Brett aus. Es gibt kein sichereres Zeichen für das Spiel eines Neulings als dieses. Es ist gerade so, als begänne eine Schlacht ohne die Führung eines befehlenden Offiziers mit einer regellosen Prügelei unter den gemeinen Soldaten. Von dem anderen Extrem, dem „Ji dori Go“, haben wir schon gesprochen. Man erkennt das Spiel der Könner auch daran, dass alle Steine eines guten Spielers meist in einer oder höchstens zwei Gruppen verbunden sind, während schwächere Spieler ihre Steine in kleine Gruppen zerteilt finden, von denen jede darum kämpfen muss, die nötigen zwei „Me“ zu bilden, um ihr Fortleben zu sichern.
+
+Angenommen, wir seien weit genug vorgeschritten, um voreilige Zusammenstöße oder „Ji dori Go“ zu vermeiden, und setzten unsere Steine ehrbar und ordentlich in vorteilhafte Stellungen, so erhebt sich die Frage, wie viele Punkte man beim Vorschieben seiner Grenzen von Stein zu Stein ohne Gefahr überspringen kann; das heißt, wie weit Steine voneinander entfernt sein können und doch der Möglichkeit nach verbunden und daher vor Angriffen sicher sind. Die Antwort lautet, dass man ohne Gefahr zwei Punkte frei lassen kann, wenn sich keine Steine des Gegners in unmittelbarer Nachbarschaft befinden. Um dies zu beweisen, wollen wir annehmen, Schwarz habe Steine auf R 13 und R 16 und Weiß suche sie voneinander abzuschneiden. Die beste Art des Angriffs für Weiß wäre folgende:
+
+[ch4-1]
+
+Schwarz hat seine Verbindung behauptet. Oder Schwarz könnte mit seinem vierten Zug auf Q 14 spielen:
+
+[ch4-2]
+
+Hier schlägt Weiß 11 den Stein auf Q 14. Es gibt noch andere Fortsetzungen, doch sind sie für Weiß noch schlechter. Stehen indessen die Steine des Gegners schon auf der Linie des Vorrückens, so darf man bisweilen nur einen einzigen Punkt überspringen, wenn man sicher sein will, und in engen Stellungen müssen die Steine natürlich so gesetzt werden, dass sie wirklich verbunden sind.
+
+[pl13-1]
+
+[pl13-2]
+
+[pl13-3]
+
+Die Japaner bezeichnen dieses Überspringen von „Me“ mit den Ausdrücken „Ikken tobi“, „Nikken tobi“, „Sangen tobi“ usw., was wörtlich „ein, zwei oder drei Punkte weit fliegen“ bedeutet. Obwohl dies deutlich genug ist, sind diese Beziehungen doch in diesen drei Diagrammen dargestellt.
+
+[pl13-4]
+
+Sind Steine verschiedener Farbe auf derselben Linie in ähnlicher Weise durch freien Raum getrennt, wie in diesem Diagramm, so gebraucht man die Ausdrücke „Ikken kakari“, „Nikken kakari“ usw. „Kakari“ bedeutet eigentlich „hängen“ oder „in Beziehung stehen“, doch könnte man es, in diesem Sinne gebraucht, mit „angreifen“ übersetzen.
+
+[pl13-5]
+
+[pl13-6]
+
+[pl13-7]
+
+Bisweilen stehen die Steine zueinander wie beim Rösselsprung im Schach. Der Springer heißt auf Japanisch „Keima“ oder „das ehrenwerte Pferd“, und sind die Steine von derselben Farbe, so heißt diese Beziehung „Keima“ oder „Kogeima“, wobei „Ko“ die Verkleinerungsform ist. Sind die Steine von verschiedener Farbe, so gebraucht man wie im vorigen Falle die Wendung „Keima“ oder „Kogeima kakari“. Die Japaner bezeichnen auch eine dem Rösselsprung ähnliche, aber weitere Beziehung mit besonderen Wörtern; stehen die Steine einen Punkt weiter auseinander, so heißt dies „Ogeima“ oder „der große Rösselsprung“, und ist der Stein noch einen Schritt weiter vorgerückt, so heißt es „Daidaigeima“ oder „der ganz große Rösselsprung“. In diesen drei Diagrammen sind „Kogeima“, „Ogeima“ und „Daidaigeima“ dargestellt.
+
+Die nächste Frage, die dem Anfänger zu schaffen machen wird, ist die, wohin er seine Steine setzen soll, wenn sein Gegner in sein Gebiet vorrückt, und Anfänger neigen dazu, ihre Steine in unmittelbare Berührung mit den vorrückenden Streitkräften zu setzen. Dies führt bloß dazu, dass sie von der angreifenden Linie verschlungen werden und Steine wie Gebiet verloren gehen. Wollen Sie das Vorrücken Ihres Gegners aufhalten, so setzen Sie Ihre Steine ein oder zwei Punkte von den seinen entfernt, damit Sie Aussicht haben, Ihre Linie zu verstärken, ehe sein Angriff über Sie kommt.
+
+Als Nächstes wollen wir von dem sprechen, was die Japaner das „Sente“ nennen. Dieses Wort bedeutet wörtlich „die führende Hand“, wird aber am besten durch unsere Worte „die Initiative haben“ wiedergegeben. Es entspricht ziemlich genau dem Wort „Angriff“, wie man es im Schach gebraucht, doch behält man bei der Beschreibung einer Go-Partie das Wort „Angriff“ besser einem stärkeren Vorgehen vor, als es durch das Wort „Sente“ angedeutet wird. Das „Sente“ bedeutet bloß, dass der Spieler, der es hat, seinen Gegner zwingen kann, auf seine Züge zu antworten oder andernfalls größeren Schaden zu erleiden, und bisweilen hat ein Spieler in einem Teil des Brettes das „Sente“, und sein Gegner kann den Angriff unbeachtet lassen und, indem er in einer anderen Gegend spielt, dort das „Sente“ übernehmen. Bisweilen kann der verteidigende Spieler durch sinnreiche Züge den Spieß umdrehen und seinem Gegner das „Sente“ entreißen. In jedem Falle ist es ein Vorteil, das „Sente“ zu besitzen, und die Anmerkungen zu Beispielpartien sind voll von Hinweisen darauf, und vorsichtige Schriftsteller über das Spiel raten, ein paar Steine aufzugeben, um das „Sente“ zu übernehmen.
+
+[pl13-8]
+
+Bisweilen hat ein Spieler drei Steine, die einen freien Platz umgeben, wie in diesem Diagramm, und es erhebt sich die Frage, wie diese Gruppe anzugreifen ist. Dies geschieht, indem man auf den vierten Schnittpunkt spielt. Die Japaner nennen dies „Nozoku“ oder „hineinspähen“, und wird ein Stein auf diese Weise gespielt, so zwingt er den Gegner im Allgemeinen, jenes „Me“ auszufüllen. Hier mag auch erwähnt werden, dass, wenn Ihr Gegner in einem umstrittenen Gebiet „Me“ zu bilden sucht, man dies vereitelt, indem man seine Steine auf einen der vier Punkte setzt, die er offenbar brauchen wird, um sein „Me“ zu vollenden, und bisweilen geschieht dies, noch ehe er drei der nötigen Steine auf dem Brett hat. Der Ausdruck „Nozoku“ wird auch auf jeden Stein angewandt, der als vorbereitender Zug gespielt wird, um die Verbindung zwischen zwei Steinen oder Steingruppen des Gegners zu durchschneiden.
+
+[pl13-9]
+
+Bisweilen tritt eine Lage ein, wie sie dieses Diagramm zeigt. Hier wird angenommen, dass Weiß am Zug ist, und er muss natürlich auf K 8 spielen, worauf Schwarz auf K 7 spielen würde („Osaeru“), und Weiß müsste auf L 8 spielen („Nobiru“), und so fort, bis sich die Formation, wenn man bei diesen Zügen beharrte, im Zickzack bis zum Rand des Brettes erstrecken würde.
+
+[pl13-9b]
+
+Diese Lage heißt „Shicho“, was eigentlich „ein laufender Angriff“ bedeutet. Sie führt dazu, dass die weißen Steine geschlagen werden, wenn der Rand des Brettes erreicht ist, es sei denn, sie fänden zufällig einen Kameraden, der auf der Rückzugslinie aufgestellt ist, zum Beispiel auf P 4, in welchem Falle sie gerettet werden können. Zwischen guten Spielern wird das „Shicho“ natürlich niemals bis zum Ende ausgespielt, denn sie sehen sogleich, ob die Steine leben werden oder nicht, und oft wird ein Stein, der anscheinend aufs Geratewohl in einen entfernten Teil des Brettes gesetzt ist, zum Teil in der Absicht gespielt, eine sich zurückziehende Linie zu unterstützen, falls ein „Shicho“ eintreten sollte.
+
+[pl13-10]
+
+Dieses Diagramm zeigt eine oft vorkommende Lage, in welcher der Spieler mit Weiß seine zwei Steingruppen vereinigen kann, indem er seinen Stein auf M 1 an den Rand des Brettes setzt. Dies ist so, weil Weiß, wenn Schwarz auf L 1 oder N 1 spielt, den Stein sofort töten kann. Diese Vereinigung am Rand des Brettes wird mit dem besonderen Ausdruck „Watari“ bezeichnet, was „hinübergehen“ bedeutet. Bisweilen finden wir das Wort „Watari“ auch gebraucht, wenn die Verbindung zwischen zwei Gruppen auf ähnliche Weise, jedoch nicht am äußersten Rand des Brettes, hergestellt wird.
+
+[pl13-11]
+
+Eine weit häufigere Lage zeigt dieses Diagramm. Sie verdient keine besondere Beachtung, außer weil ein besonderes Wort auf sie angewandt wird. Spielt Schwarz auf S 1, so heißt dies „Haneru“, was eigentlich den Schnörkel bedeutet, mit dem man ein Schriftzeichen vollendet.
+
+Wir wollen uns nun einigen der anderen Wörter zuwenden, welche die Japaner beim Spielen gebrauchen. Weitaus die häufigsten unter ihnen sind „Tsugu“, „Kiru“, „Nobiru“ und „Osaeru“.
+
+[pl13-12]
+
+„Tsugu“ bedeutet „verbinden“, und wenn zwei Steine benachbart sind, jedoch in der Diagonale, wie in diesem Diagramm, so muss man sie verbinden, falls ein Angriff droht. Dies kann geschehen, indem man auf einer der beiden Seiten spielt, das heißt auf Q 17 oder R 16. Sollte dagegen Schwarz auf diese beiden Punkte spielen, so wären die weißen Steine für immer getrennt, und dieses Abschneiden heißt „Kiru“, obgleich in der Regel, wenn eine solche Lage der Erörterung wert ist, der angreifende Spieler einen der Schnittpunkte schon besetzt hat.
+
+[pl13-13]
+
+Dieses Diagramm veranschaulicht das „Kiru“: Wird ein schwarzer Stein auf Q 12 gespielt, so sind die weißen Steine getrennt. „Kiru“ bedeutet „schneiden“ und ist als einer der Bestandteile jenes viel missbrauchten und falsch ausgesprochenen Wortes „Harakiri“ zu erkennen.
+
+[pl13-14]
+
+„Nobiru“ bedeutet „strecken“, und wenn eine Reihe von Steinen vorhanden ist, bezeichnet es das Hinzufügen eines weiteren am Ende, wobei man nicht wie beim „Ikken tobi“ einen Punkt überspringt, sondern sich mit unmittelbar verbundenen Steinen streckt. Spielt Schwarz in diesem Diagramm auf Q 9, so würde man dies „Nobiru“ nennen.
+
+[pl13-15]
+
+„Osaeru“ bedeutet „niederdrücken“, und dies tun wir, wenn wir unseren Gegner daran hindern wollen, seine Linie zu strecken, wie es im vorhergehenden Diagramm zu sehen ist. Es geschieht, indem man unmittelbar an das Ende der gegnerischen Linie spielt, wie in diesem Diagramm, wo angenommen wird, dass Schwarz auf Q 6 spielt. Hier muss Weiß an eine Seite des schwarzen Steins spielen, doch ist darauf hinzuweisen, dass der beim „Osaeru“ verwendete Stein, wenn er keine Stütze in der Nachbarschaft hat, Gefahr läuft, geschlagen zu werden. Auch in dem Diagramm zur Erklärung des „Shicho“ hatten wir ein Beispiel für „Nobiru“ und „Osaeru“.
+
+Wird ein Stein auf den Schnittpunkt gespielt, der einem anderen Stein diagonal benachbart ist, so heißt dies „Kosumu“, doch wird dieses Wort bei weitem nicht so viel gebraucht wie die vier anderen.
+
+[pl13-13b]
+
+Bisweilen auch, wenn es nötig ist, zwei Steingruppen zu verbinden, setzt man den Stein nicht so, dass er sie wirklich verbindet, wie beim „Tsugu“, sondern man spielt ihn so, dass er den Verbindungspunkt wirksam deckt und dadurch verhindert, dass ein Stein des Gegners die zwei Gruppen trennt. Dieser Zug heißt „Kake tsugu“ oder „eine hängende Verbindung“; würde *z. B.* im Diagramm zum „Kiru“, wie hier, ein weißer Stein auf Q 11 gespielt, so wäre dies ein Fall von „Kake tsugu“ und hätte den schwarzen Stein daran gehindert, die Verbindung von Weiß auf Q 12 zu durchschneiden, denn würde der schwarze Stein dorthin gespielt, nachdem ein weißer Stein auf Q 11 gesetzt worden ist, so könnte Weiß ihn im nächsten Zug schlagen.
+
+Von diesen Wörtern, welche die häufigsten Züge des Spiels beschreiben, gehen wir nun weiter und erwähnen den Ausdruck „Te okure“ – wörtlich „eine langsame Hand“ oder „ein langsamer Zug“ –, der einen unnötigen oder vergeudeten Zug bedeutet. Viele Züge eines Anfängers sind von dieser Art, besonders wenn er ein Gebiet schon recht gut eingezäunt hat und sich nicht darüber klar werden kann, ob es nötig ist, die Gruppe zu verstärken, ehe er sich auf ein anderes Schlachtfeld begibt. Auch in den Anmerkungen zu den besten Partien wird er gebraucht, um einen Zug zu bezeichnen, der nicht der bestmögliche ist, und wir hören ihn häufig, wenn Japaner das Spiel beurteilen.
+
+„Semeai“ ist ein weiteres Wort, mit dem wir vertraut sein müssen. Es bedeutet „einander angreifend“, von „Semeru“, „angreifen“, und „Au“, „zusammentreffen“; das heißt, wenn der Spieler mit Weiß eine Gruppe schwarzer Steine angreift, so antwortet der Spieler mit Schwarz, indem er die umzingelnden Steine zu umzingeln sucht, und so fort. In unserer Beispielpartie Nummer I ist das Spiel in der rechten oberen Ecke des Brettes ein Beispiel für „Semeai“. In Stellungen dieser Art kommt oft der „Seki“ genannte Stand der Dinge zustande.
+
+[pl13-16]
+
+Dieses Diagramm zeigt eine Stellung, die nur deshalb dargestellt wird, weil ein besonderer Name auf sie angewandt wird. Die Japaner nennen eine solche Beziehung der Steine „Cho tsugai“, wörtlich „das Scharnier einer Tür“.
+
+*Anmerkung dieser Ausgabe: Im Buch steht diese Figur am Rand des Brettes, wo der weiße Stein unten bereits geschlagen wäre.*
+
+Der letzte Ausdruck, den wir anführen wollen, ist „Naka oshi gatchi“, womit man einen Sieg mit großem Vorsprung im frühen Teil der Partie bezeichnet. Diese japanischen Wörter bedeuten „durch Vorstoßen in der Mitte siegen“. Anfänger sind im Allgemeinen begierig, auf diese Weise einen Sieg zu erringen, und sind nicht geneigt, ihrem Gegner irgendeinen Teil des Brettes zu gönnen. Es ist eines der ersten Dinge, die man sich merken muss, dass der Gegner eines Spielers, mag dieser auch noch so geschickt sein, stets imstande sein wird, einiges Gebiet zu erwerben, und einer der Grundsätze des Spiels lautet, nicht einen allzu großen Sieg erringen zu wollen.
+
+Bevor wir zu den technischen Kapiteln über die Beispielpartien, die Eröffnungen usw. übergehen, mag es angebracht sein, ein Wort über die Art zu sagen, in der wir eine Partie aufzeichnen. Die Japaner tun dies, indem sie einfach ein Bild der beendeten Partie zeigen, auf dem jeder Stein in der Reihenfolge, in der er gespielt wurde, nummeriert ist. Wird ein Stein geschlagen und ein anderer Stein an seine Stelle gesetzt, so wird über dem Diagramm des Brettes eine Anmerkung mit einem Hinweis auf jenen Schnittpunkt angebracht, die besagt, dass ein solcher Stein im „Ko“ geschlagen worden ist. Ein solches Verfahren mit den nötigen Randbemerkungen ist gut genug, doch ist ihm sehr schwer zu folgen, da man nicht sagen kann, wo ein Stein steht, ohne das ganze Brett nach ihm abzusuchen; und während die Japaner hierin sehr gewandt sind, finden es die abendländischen Lernenden nicht so leicht. Daher habe ich das von Korschelt vorgeschlagene Verfahren angenommen, das seinerseits auf dem in aller Welt üblichen Brauch der Schachnotation beruht. Die Linien am unteren Rand des Brettes sind mit den Buchstaben A bis T bezeichnet, wobei der Buchstabe I ausgelassen ist, und an den Seiten des Brettes sind sie von 1 bis 19 aufwärts nummeriert. So lässt sich jeder beliebige Stein stets leicht auffinden. In den letzten Jahren haben die Japaner begonnen, eine ähnliche Art der Aufzeichnung anzunehmen.

@@ -1,0 +1,43 @@
+# Übungen: Schneiden
+
+## Aufgabe 1
+
+[pl46-a]
+
+Weiß am Zug.
+
+[right]
+
+[pl46-a-1]
+
+## Aufgabe 2
+
+[pl46-b]
+
+Weiß am Zug.
+
+[right]
+
+[pl46-b-1]
+
+## Aufgabe 3
+
+[pr20-3]
+
+Weiß am Zug.
+
+[right]
+
+[pr20-3-1]
+
+## Aufgabe 4
+
+[pr20-4]
+
+Schwarz am Zug.
+
+[right]
+
+[pr20-4-1]
+
+*Anmerkung dieser Ausgabe: Das Buch gibt als Zug 5 F 4 an, doch dann verbindet Weiß auf J 5. J 4 schneidet die fünf weißen Steine von J 3 bis M 2 ab, die verloren sind.*

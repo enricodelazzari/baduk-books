@@ -1,0 +1,157 @@
+# Beispielpartie Nummer II
+
+Weiß: Murase Shuho, siebenter Grad.
+
+Schwarz: Uchigaki Sutekichi, fünfter Grad.
+
+Diese Partie ist Korschelt entnommen, und die Anmerkungen stammen von ihm. In einigen dieser Anmerkungen finden sich bloße Wiederholungen von Dingen, die ich in die vorhergehenden Kapitel eingefügt habe oder die später im Kapitel über die „Joseki“ zu finden sein werden. Die Anmerkungen sind jedoch sehr ausführlich und wertvoll, und ein wenig Wiederholung kann dem Gedächtnis des Lernenden nachhelfen und wird nicht schaden. Entgegen der Gewohnheit wurde diese Partie ohne Vorgabe gespielt.
+
+[pl15-1]
+
+**1.** Schwarz R 16. Zu Beginn der Partie werden zuerst die Ecken und Ränder besetzt, weil sich dort am leichtesten Stellungen einnehmen lassen, die nicht getötet werden können und die auch Gebiet enthalten. Von den Rändern und Ecken aus strebt der Spieler zur Mitte. Dieser Vorgang wiederholt sich in jeder Partie.
+
+**3.** Schwarz Q 3. Beim Besetzen einer noch freien Ecke hat man die Wahl unter sieben Punkten; *z. B.* sind dies in der mit D 4 bezeichneten Ecke die Punkte D 3, D 4, D 5, C 4, C 5, E 3 und E 4. Dagegen sind C 3 und E 5 schlecht, weil das Gebiet, das man durch C 3 erhält, zu klein ist, und auf E 5 würde der Gegner mit D 4 antworten, wodurch E 5 vom Rand abgeschnitten würde. Von den guten Zügen sind D 3–C 4 die sichersten und am häufigsten gebrauchten. E 4–D 5 waren früher die beliebtesten Züge, doch werden ihnen jetzt die vorgenannten vorgezogen. E 3–C 5 werden selten gebraucht. All dies gilt natürlich auch für die entsprechenden Punkte in den anderen drei Ecken.
+
+**4.** Weiß P 17. Der Angriff könnte auch auf P 16 begonnen werden.
+
+[pl15-2]
+
+**6.** Weiß Q 6. Entsprechend Nr. 4 hätte dieser Zug auf R 5 oder Q 5 gespielt werden sollen, aber Weiß spielt auf Q 6, denn hätte Weiß auf Q 5 gespielt, so hätte Schwarz auf R 10 oder R 9 geantwortet, und später wären Weiß P 5 und Schwarz O 4 gefolgt, mit dem Ergebnis, dass Weiß nichts hat, während Schwarz zwei Stellungen gewonnen hat, eine auf O–Q und die andere auf R.
+
+[pl15-6a]
+
+**7.** Schwarz O 4. Anfänger hätten auf Q 6 mit Q 5 oder R 5 geantwortet. Sie greifen ihren Gegner von Anfang an aus nächster Nähe an, weil sie das ganze Feld nicht mit einem Blick erfassen können. Ihr ganzes Bemühen geht darauf, den letzten Stein, den ihr Gegner gespielt hat, zu verschlingen. Wenn zwei Anfänger miteinander spielen, zieht sich der Kampf langsam von einer Ecke aus über das Brett, und die eine Seite des Bretts füllt sich ganz mit Steinen, während die andere völlig leer ist. Dies ist ein sicheres Zeichen schlechten Spiels. Gute Spieler verteilen zu Beginn ihre Steine so weit wie möglich über das Brett und vermeiden das Handgemenge.
+
+**8.** Weiß D 15. Die Stellung D 15–D 17 ist sehr stark, und die Spieler nehmen sie gern ein. Dies gilt natürlich auch für die entsprechenden Stellungen in anderen Teilen des Bretts, deren es sieben gibt; *nämlich* C 16–E 16, Q 3–Q 5 usw. Sobald ein Spieler eine Stellung dieser Art erlangt, nimmt sein Gegner oft mit dem nächsten Zug eine ähnliche ein, um den vom anderen gewonnenen Vorteil auszugleichen; dies ist etwas Ähnliches wie die Rochade im Schach.
+
+[pl15-3]
+
+**10.** Weiß C 10. Besetzte Weiß diesen Punkt nicht, so könnte folgende Fortsetzung entstehen:
+
+[pl15-10a]
+
+Und Schwarz ist im Vorteil, weil die Steine von Weiß auf C 7–E 7 am Rand des Bretts nur ein „Me“ erhalten können und später die Verbindung mit einer anderen Gruppe suchen müssen. Indem man solche gefährdeten Gruppen beständig bedrängt, gewinnt man oft Gebiet.
+
+**11.** Schwarz R 13. Anstatt diese sichere Stellung auf der Linie R einzunehmen, hätte Schwarz den weißen Stein auf P 17 mit L 17 angreifen sollen, und auf diese Weise hätte Schwarz Stellungen sowohl auf der Linie 17 als auch auf der Linie R gewonnen.
+
+**12.** Weiß C 5. Weiß sieht, dass Schwarz allzu vorsichtig spielt, und fordert Schwarz daher mit einem kühnen, aber verfrühten Angriff heraus, der der ganzen Partie ihren Charakter gibt.
+
+[pl15-4]
+
+**20.** Weiß H 3. Sobald Schwarz diesen Zug beantwortet, wird Weiß rechts oder links von H 3 Gebiet nehmen.
+
+**21.** Schwarz G 2. Ist sehr vorsichtig gespielt. K 3 wäre wahrscheinlich besser gewesen. In diesem Fall hätte Weiß H 5 gespielt, um H 3 zu retten, worauf Folgendes gekommen wäre:
+
+[pl15-21a]
+
+Oder Weiß hätte auf K 4 geantwortet.
+
+**22.** Weiß M 3. Zwei Steine, die einander am Rand des Bretts gegenseitig stützen und eine Stellung bilden, dürfen durch nicht mehr als zwei freie Punkte getrennt sein; zum Beispiel R 13–R 16. In diesem Fall kann der Gegner den einen nicht vom anderen abschneiden. (Korschelt fügt hier Fortsetzungen ein, ähnlich denen, die wir in einem früheren Kapitel gezeigt haben.) Die Züge 20 und 22 von Weiß sollen daher bloß Gebiet ausfüllen, das sonst an Schwarz fiele, und sollen nicht eine neue Gruppe bilden.
+
+[pl15-5]
+
+**23.** Schwarz H 2. Die einzig richtige Antwort wäre K 3 gewesen, das die Steine 20 und 22 von Weiß getrennt hätte.
+
+**24.** Weiß M 5. Weiß sucht eine Verbindung mit Nr. 6 herzustellen, was Schwarz mit Zug 25 vereitelt. Es ist von größter Wichtigkeit, die Vereinigung von Gruppen zu verhindern, die der Gegner am Rand gebildet hat, damit sie schwach bleiben und beständiger Verteidigung bedürfen.
+
+Der Spieler, der die meiste Zeit das „Sente“ hat, wird in der Regel der Sieger sein.
+
+**26.** Weiß Q 9. Ist sehr notwendig, um nicht die ganze rechte Seite an Schwarz preiszugeben.
+
+**27.** Schwarz K 17. Alle guten Spieler sind sich einig, dass 27 nicht auf K 17, sondern auf L 17 hätte gespielt werden sollen. Dies ist schwer zu verstehen, weil K 17 von beiden Seiten, von G 17 und N 17 aus, gestützt werden kann, doch L 17 ist besser, weil es Schwarz nicht bloß darum gehen sollte, eine Stellung einzunehmen, sondern vor allem darum, Stein 4 von Weiß zu töten. Im weiteren Verlauf wird K 17 tatsächlich von Weiß geschlagen.
+
+**28.** Weiß H 17. Dieser Zug hat die Wirkung, den Stein Nr. 4 auf P 17 aufzugeben. Nach Zug 29 von Schwarz auf N 17 könnte Nr. 4 noch immer mittels P 15 entkommen, doch ihn aufzugeben bringt anderswo mehr Gebiet, als dort verloren geht. Es ist ein beliebter Kunstgriff starker Spieler, eine Stellung dem Gegner scheinbar zu überlassen, nachdem sie diese zuvor so vorbereitet haben, dass sie schließlich leben kann oder dass sie später helfen kann, eine der Gruppen des Gegners zu umzingeln. Die aufgegebene Stellung erwacht oft wieder zum Leben, wenn der schwächere Gegner zulässt, dass seine umzingelnde Gruppe selbst umzingelt und geschlagen wird, ehe er das Fangen der aufgegebenen Stellung vollendet hat.
+
+[pl15-6]
+
+**32.** Weiß K 3. Es wäre vielleicht besser gewesen, auf G 8 zu spielen. Hätte Schwarz dann auf H 7 geantwortet, so könnte Weiß auf G 10 spielen, und das Gebiet von Weiß in der Gegend der Linie D wäre sehr groß. Gewiss wäre in diesem Fall H 3 aufgegeben worden, nicht aber M 3–M 5. Da 32 K 3 rein defensiv ist, erhält Schwarz den Angriff und verkleinert das Gebiet von Weiß in der Gegend der Linie D merklich.
+
+[pl15-32a]
+
+*Anmerkung dieser Ausgabe: Das Buch hat hier C 10 statt G 10, doch steht auf C 10 bereits ein weißer Stein (Zug 10); G 10 ist die wahrscheinlichste Lesart.*
+
+[pl15-7]
+
+**42.** Weiß G 6. Hätte dieser Zug nicht die schwarzen Gruppen getrennt, so wäre Schwarz zu mächtig geworden.
+
+**44.** Weiß E 9. Dies verbindet die beiden Teile der Stellung von Weiß, deren Verbindung durch Stein 33 von Schwarz bedroht war. Außerdem bleibt das „Sente“ bei Weiß, weil Schwarz nicht zulassen kann, dass über F 10 in seine Stellung eingebrochen wird.
+
+[pl15-8]
+
+**52.** Weiß R 11. Der Anfänger wird sich wundern, dass auf 51 R 15 nicht 52 Q 15 folgte. Dies liegt daran, dass sich 53 R 10–54 R 9 ergeben würde und Weiß im Nachteil wäre. Die Züge 46–52 sind Teil eines tief durchdachten Plans von Weiß. Schwarz konnte es sich leisten, Nr. 4 zu übergehen, solange er allein stand. Darauf vermehrt Weiß ihn um Nr. 48 und 50, und Schwarz muss das Opfer annehmen, weil sonst Nr. 27–29 bedroht sind. Durch dieses Opfer erhält Weiß das Gebiet um Nr. 27 und hat außerdem Gelegenheit, mit Zug 52 seine Stellung auf der Linie Q zu verstärken.
+
+[pl15-52a]
+
+**54.** Weiß M 16. Mit Zug 53 geht Schwarz daran, Nr. 4, 48 und 50 zu fangen, während Weiß mit Zug 54 den Stein Nr. 27 einengt.
+
+**55.** Schwarz H 16. Diesen Zug übergeht Weiß, weil Schwarz auf die Züge 56 und 58 von Weiß antworten muss, um Nr. 29 und 53 zu retten.
+
+[pl15-9]
+
+**67.** Schwarz P 16. Dies ist notwendig, um folgende Fortsetzung zu vermeiden:
+
+[pl15-67a]
+
+Und Weiß ist im Vorteil.
+
+[pl15-10]
+
+**73.** Schwarz E 15. Es ist für Schwarz von äußerster Wichtigkeit, diesen Punkt zu besetzen, denn sonst würde Weiß durch diese Öffnung weit in das Gebiet von Schwarz vordringen. Zuerst aber spielt Schwarz mit Zug 71 auf R 5, weil Weiß folgen muss, und erst dann Zug 73, weil Schwarz mit diesem das „Sente“ verliert. Schwarz hätte auch S 5 besetzen können, worauf Weiß mit S 6 geantwortet hätte, weil sonst folgende Fortsetzung eingetreten wäre:
+
+[pl15-73a]
+
+Und die Stellung von Weiß ist aufgebrochen. Weil Schwarz allzu hastig auf E 15 spielte, ohne zuvor S 5 zu besetzen, kann Weiß die Stellung von Schwarz durch die Zugfolge Nr. 74–82 aufbrechen.
+
+**74.** Weiß Q 5. Murase Shuho hielt 74 für einen schlechten Zug und meinte, S 5 wäre besser gewesen. Die Partie wäre dann folgendermaßen weitergegangen:
+
+[pl15-74a]
+
+Er hielt auch die Züge 76–82 von Weiß für schlecht, weil mit der Trennung von O 4 und O 6 nichts Besonderes erreicht wurde, da es unmöglich war, sie zu töten.
+
+[pl15-11]
+
+[pl15-12]
+
+**91.** Schwarz E 5. Schwarz hat auf diesen Punkt gespielt, weil sonst E 6–F 6 sterben würden; und zwar so: Weiß E 5, Schwarz F 5 schlägt, Weiß E 5 schlägt zurück.
+
+[pl15-91a]
+
+**93.** Schwarz G 4. Dies soll H 2, G 2 und G 3 sichern. Am einfachsten geschähe dies, indem man auf F 2 spielte, aber G 4 gewinnt sechs „Me“ mehr, weil F 3–F 4 als geschlagen gelten können.
+
+**94.** Weiß H 14. Von hier an wird das Gebiet in der Mitte ausgefüllt. Schwarz und Weiß scheinen es zu ungefähr gleichen Teilen zu erhalten.
+
+[pl15-13]
+
+[pl15-14]
+
+**121.** Schwarz A 7. Dieser Zug ist des Studiums wert.
+
+[pl15-15]
+
+[pl15-16]
+
+**152.** Weiß M 6. Nicht auf M 7, weil das zum Verlust von K 8–L 8 führen würde.
+
+[pl15-17]
+
+[pl15-18]
+
+So weit ist die Partie in der von Murase Shuho herausgegebenen Go-Zeitschrift aufgezeichnet. Ein guter Spieler kann nun mit ein wenig Mühe das Ergebnis voraussehen. Schwarz hat mit fünf Punkten gewonnen.
+
+Nach Korschelts Ansicht wäre das Spiel folgendermaßen weitergegangen:
+
+[pl15-19]
+
+**203.** Schwarz J 19. Schlägt.
+
+[pl15-20]
+
+[pl15-21]
+
+Die Steine, die noch zu spielen sind, sind „Dame“. Durch ihr Setzen kann kein „Me“ gewonnen oder verloren werden, und meistens macht es keinen Unterschied, ob die Punkte von Schwarz oder von Weiß besetzt werden. Es sind die folgenden:
+
+O 15, N 16, H 5, H 6, F 13, E 13, H 9, H 15, F 10, E 12.
+
+*Anmerkung dieser Ausgabe: Die Liste des Buches wiederholt einige Punkte (H 5, H 15, F 10 und E 13) und lässt H 9 aus.*
+
+Schwarz hat vierundsechzig „Me“ und Weiß siebenundfünfzig „Me“.

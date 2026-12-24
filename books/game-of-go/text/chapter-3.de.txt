@@ -1,0 +1,239 @@
+# Spielregeln
+
+Die Spieler ziehen abwechselnd. Der schwächere Spieler hat die schwarzen Steine und beginnt, es sei denn, es wurde eine Vorgabe gewährt; in diesem Fall hat der Spieler mit den weißen Steinen den ersten Zug. (In alten Zeiten war es genau umgekehrt.) Sie setzen die Steine auf die freien Schnittpunkte der Linien auf dem Brett, die „Me“, und dürfen sie setzen, wohin es ihnen beliebt, mit der einzigen Ausnahme des Falles, der „Ko“ heißt und weiter unten erklärt wird. Sind die Steine einmal gespielt, so werden sie nie wieder bewegt.
+
+Das Ziel des Go-Spiels ist es, Gebiet zu sichern. So wie es beim Schach nicht das Ziel ist, Figuren zu schlagen, sondern den gegnerischen König matt zu setzen, so ist auch beim Go das letzte Ziel nicht, die Steine des Gegners zu schlagen, sondern es so einzurichten, dass am Ende der Partie die eigenen Steine so viel freien Raum wie möglich umschließen. Am Ende der Partie jedoch werden, ehe man die Menge des freien Raumes berechnet, die geschlagenen Steine dazu verwendet, die freien Räume auszufüllen, die der Gegner beansprucht; das heißt, mit den geschlagenen schwarzen Steinen füllt man die Räume, die der Spieler mit den weißen Steinen umschlossen hat, und umgekehrt, und der Spieler, der nach dieser Verwendung der geschlagenen Steine das größere Gebiet besitzt, hat die Partie gewonnen. Wenn indessen die Spieler, weil sie einander fürchten, bloß Teile des Brettes einzäunen, ohne auf das Spiel des anderen zu achten, so ergibt sich eine höchst uninteressante Partie, und die Japaner bezeichnen dies mit dem verächtlichen Beinamen „Ji dori go“ oder „Landnahme-Go“. Ich habe bemerkt, dass Anfänger hierzulande bisweilen auf diese Weise zu spielen beginnen, und es ist eines der vielen Merkmale, an denen man das Spiel eines bloßen Neulings erkennt. Die besten Partien entstehen, wenn die Spieler in ihrem Bemühen, Gebiet zu sichern, die Steine oder Steingruppen des anderen angreifen, und darum müssen wir wissen, wie ein Stein geschlagen werden kann.
+
+[pl02-1]
+
+Ein Stein ist geschlagen, wenn er von vier einander gegenüberliegenden Seiten umzingelt ist, wie es dieses Diagramm zeigt. Ist er geschlagen, so wird er vom Brett genommen.
+
+*Anmerkung dieser Ausgabe: In den Diagrammen sind die Steine mit einer Zahl Züge, in der Reihenfolge, in der sie gespielt werden. Hier ist Weiß 1 der letzte der vier weißen Steine, derjenige, der schlägt; der schwarze Stein bleibt wie auf dem Papier im Bild. Mit den Knöpfen unter dem Diagramm können Sie zurückgehen und die Stellung vor dem Zug ansehen.*
+
+[pl02-4]
+
+Es ist nicht nötig, dass ein Stein auch in der Diagonale umzingelt sei, wozu acht Steine erforderlich wären, um einen zu schlagen; ebenso wenig bewirken vier Steine, die auf die angrenzenden diagonalen Schnittpunkte gesetzt sind, dass ein Stein geschlagen wird: Sie greifen den Stein in der Mitte gar nicht unmittelbar an. Dieses Diagramm zeigt diese Lage.
+
+[pl02-2]
+
+[pl02-3]
+
+Ein Stein, der an den Rand des Brettes gesetzt ist, kann von drei Steinen umzingelt und geschlagen werden, wie das erste dieser Diagramme zeigt, und wird ein Stein in die äußerste Ecke des Brettes gesetzt, so kann er von zwei Steinen umzingelt und geschlagen werden, wie das zweite zeigt.
+
+[pl02-5]
+
+[pl02-6]
+
+In der Praxis kommt es selten oder nie vor, dass ein Stein oder eine Steingruppe von der Mindestzahl umzingelt wird, die nach der Regel erforderlich ist, denn in diesem Falle könnte der Spieler, dessen Steine bedroht sind, meist die Linie des Gegners durchbrechen. Fast immer muss man den Steinen, die zum Schlagen unbedingt nötig sind, noch Hilfssteine hinzufügen. Das erste dieser Diagramme zeigt vier Steine, die von der Mindestzahl von Steinen umzingelt sind. Das zweite zeigt dieselbe Gruppe mit ein paar hinzugefügten Hilfssteinen, die sich im wirklichen Spiel wahrscheinlich als nötig erweisen würden.
+
+[pl02-7]
+
+[pl02-8]
+
+Aus dieser Regel folgt, dass Steine, die auf derselben Linie parallel zu den Rändern des Brettes stehen, verbunden sind und einander stützen, wie im ersten dieser Diagramme, während Steine, die auf derselben *diagonalen* Linie stehen, nicht verbunden sind und einander nicht stützen, wie im zweiten. Um Steine zu schlagen, die auf derselben Linie stehen und daher verbunden sind, muss man sie alle miteinander umzingeln, während Steine, die in einer diagonalen Linie angeordnet und daher unverbunden sind, einzeln geschlagen werden können.
+
+[pl02-3b]
+
+Stünde in diesem Diagramm ein Stein auf S 18, so wäre er mit dem Stein in der Ecke nicht verbunden und würde ihm in keiner Weise helfen. Andererseits ist es, wie gesagt, nicht nötig, einen weißen Stein auf diesen Punkt zu setzen, um den Stein in der Ecke zu schlagen.
+
+[pl02-9]
+
+Um eine Gruppe oder Kette von Steinen zu schlagen, die freien Raum enthält, muss man sie innen und außen vollständig umzingeln; so ist zum Beispiel die in diesem Diagramm gezeigte schwarze Gruppe, obwohl sie keine Hoffnung zu leben hat, wenn Weiß am Zug ist, dennoch nicht vollständig umzingelt. Um sie zu umzingeln, muss man auf die drei freien Schnittpunkte M 11, N 11 und O 11 spielen.
+
+[pl02-10]
+
+Dieselbe Steingruppe ist hier vollständig umzingelt dargestellt. (Nebenbei sei bemerkt, dass Weiß im Diagramm oben zuerst auf N 11 spielen muss, sonst können sich die schwarzen Steine verteidigen; wir werden dies gleich besser verstehen.)
+
+In der Praxis kommt es oft vor, dass ein Stein oder eine Steingruppe schon als tot gilt, bevor die Umzingelung vollständig ist, weil der verlierende Spieler, sobald er die Lage als hoffnungslos erkennt, sie aufgibt und seine Kräfte einem anderen Teil des Brettes zuwendet. Für den verlierenden Spieler ist es vorteilhaft, eine solche Gruppe so bald wie möglich aufzugeben, denn wenn er der Gruppe weitere Steine hinzufügt, verliert er nicht nur das Gebiet, sondern auch die hinzugefügten Steine. Liegen die Umstände so, dass sein Gegner auf seine Züge in dem hoffnungslosen Gebiet antworten muss, so ist der Verlust nicht so groß, da der Gegner unterdessen Räume ausfüllt, die sonst frei blieben, und gegen einen schwächeren Spieler besteht die Aussicht, dass dieser einen Fehler macht und den bedrohten Steinen erlaubt, sich zu retten. Ist aber die Lage so offenkundig hoffnungslos, dass der Gegner nicht Zug um Zug antwortet, dann bedeutet jeder Stein, der einer solchen Gruppe hinzugefügt wird, einen Verlust von zwei Punkten.
+
+Am Ende der Partie werden solche aufgegebenen Steingruppen vom Brett genommen, gerade so, als wären sie vollständig umzingelt und getötet worden, und der Spieler, der im Vorteil ist, braucht eine solche Gruppe nicht wirklich zu umzingeln und zu töten. Es genügt, wenn sie offensichtlich getötet werden kann. Die Überlegung, auf der diese Regel beruht, ist die: Wenn die Spieler abwechselnd ziehen, würde keine Seite durch das tatsächliche Umzingeln einer solchen Gruppe einen Vorteil gewinnen, und es zu Ende zu führen, wäre nur Zeitverschwendung. Nehmen wir aber an, eine schwarze Gruppe erweise sich am Ende der Partie als hoffnungslos und sei zudem bis auf einen Punkt vollständig umzingelt. Dann erhebt sich die Frage, ob der Spieler mit Schwarz verlangen kann, dass sein Gegner auf den freien Platz spiele, um diese Gruppe zu töten; denn könnte er dies, so würde er dadurch offenbar ein „Me“ gewinnen. Die Antwort lautet: Er kann es nicht verlangen, sein Gegner ist nicht verpflichtet, auf diesen Punkt zu spielen, und die hoffnungslosen oder aufgegebenen Steine werden ohne weiteres Spiel entfernt. Wir könnten solche Gruppen „tot“ nennen. Man kann sie von den Steinen unterscheiden, die „geschlagen“ sind, denn diese letzteren werden sogleich entfernt, während „tote“ Steine erst am Ende der Partie entfernt werden.
+
+Als Folgesatz zu der Regel über das Umzingeln und Schlagen von Steinen ergibt sich, dass eine Steingruppe, die zwei getrennte freie Schnittpunkte oder „Me“ enthält, nicht geschlagen werden kann. Dies ist keine gesonderte Regel. Es folgt notwendig aus der Art, wie Steine geschlagen werden. Gleichwohl ist es in der Praxis das *wichtigste Prinzip des Spiels*.
+
+[pl03-1]
+
+Um die Regel oder das Prinzip der zwei „Me“ zu verstehen, müssen wir zuerst die in diesem Diagramm gezeigte Lage betrachten. Wird dort ein schwarzer Stein auf F 15 gespielt, so bleibt er dennoch am Leben, obwohl er auf einen Schnittpunkt gesetzt wird, der rings von weißen Steinen umgeben ist, weil er in dem Augenblick, in dem er gespielt wird, die ganze weiße Gruppe tötet; das heißt, ein Stein darf auf einen Schnittpunkt gesetzt werden, an dem er vollständig umzingelt ist, wenn er, indem er gespielt wird, die schon auf dem Brett befindlichen Steine des Gegners vollständig umzingelt.
+
+[pl03-2]
+
+Haben wir dagegen eine Lage wie in diesem Diagramm, so kann zwar ein schwarzer Stein auf einen der freien Schnittpunkte gespielt werden, doch ist die weiße Gruppe, wenn er so gespielt wird, nicht vollständig umzingelt, weil noch immer ein Platz zu besetzen bleibt, und der schwarze Stein selbst ist tot, sobald er das Brett berührt; daher wäre es unmöglich, diese Gruppe weißer Steine zu umzingeln, es sei denn, man spielte zwei Steine auf einmal. Die weißen Steine können also niemals umzingelt werden und bilden eine uneinnehmbare Stellung.
+
+Dies ist das Prinzip der zwei „Me“, und wenn die Steingruppe eines Spielers hart bedrängt ist und sein Gegner sie zu umzingeln sucht, so sind die Steine, wenn er sie so setzen kann, dass zwei getrennte vollständige „Me“ übrig bleiben, für immer sicher. Es macht keinen Unterschied, ob die freien „Me“ an den Rändern oder in den Ecken des Brettes liegen, noch wie weit sie voneinander entfernt sind.
+
+[pl03-6]
+
+Dieses Diagramm zeigt eine Steingruppe, die zwei freie „Me“ am Rand des Brettes enthält. Diese Gruppe ist vor jedem Angriff vollkommen sicher.
+
+[pl03-5]
+
+Ein Anfänger könnte fragen, warum die in diesem Diagramm gezeigte weiße Gruppe nicht sicher ist. Die Schwierigkeit bei dieser Gruppe besteht darin, dass sie, wenn Schwarz auf S 9 gespielt hat, überhaupt keine „Me“ enthält in dem Sinne, in dem das Wort in diesem Zusammenhang gebraucht wird, nicht einmal ein „Kageme“, wie es das nächste Diagramm zeigt; denn ein „Me“ muss, um zur Verteidigung zu taugen, ein freier Schnittpunkt sein, der von vier Seiten umgeben ist, geradeso wie ein geschlagener Stein umzingelt sein muss. Am Rand des Brettes kann es daher von drei Steinen gebildet werden und in der Ecke des Brettes von zwei Steinen, doch ist es unbedingt nötig, außer der Mindestzahl umgebender Steine noch Hilfssteine zu haben, welche die umgebenden Steine gegen Angriffe schützen. Dies führt uns zu dem, was die Japaner „Kageme“ nennen.
+
+[pl03-3]
+
+Im wirklichen Spiel gibt es viele Steingruppen, die auf den ersten Blick zwei freie „Me“ zu enthalten scheinen, sich aber bei genauer Prüfung als angreifbar erweisen. Ein „Me“, das einigermaßen so aussieht, als wäre es vollständig, sich aber dennoch zerstören lässt, heißt „Kageme“. „Kage“ bedeutet „angeschlagen“ oder „unvollständig“. Dieses Diagramm veranschaulicht dies. Ein Anfänger könnte meinen, die weiße Gruppe sei sicher, doch Schwarz kann die oberen sechs weißen Steine töten, indem er auf E 3 spielt, und dann im nächsten Zug den Rest töten, indem er auf G 2 spielt. E 3 ist daher kein vollkommenes „Me“, sondern „Kageme“. G 2 ist ein vollkommenes „Me“, aber eines genügt nicht, um die Gruppe zu retten. Wäre in dieser Gruppe der Stein auf F 4 oder D 2 weiß, so gäbe es zwei vollkommene „Me“, und die Gruppe wäre sicher. In einer knappen Partie fällt es Anfängern oft schwer, zwischen einem vollkommenen „Me“ und „Kageme“ zu unterscheiden.
+
+Steingruppen, die freie Räume enthalten, können verloren gehen oder gerettet werden, je nachdem, ob sich in diesen Räumen zwei getrennte „Me“ bilden lassen oder nicht, und das interessanteste Spiel der Partie entfaltet sich längs der Seiten und besonders in den Ecken des Brettes bei dem Versuch, diese „Me“ zu bilden, oder dem Versuch, ihre Bildung zu verhindern. Der angreifende Spieler spielt oft in den freien Raum hinein und opfert mehrere Steine mit dem letzten Ziel, den Raum auf ein „Me“ zu verringern; und andererseits kann es der verteidigende Spieler durch die Wahl eines glücklichen Schnittpunkts unmöglich machen, dass die Steine getötet werden. Beim Angriff und bei der Verteidigung solcher Stellungen ist Gelegenheit zu wunderbarem Scharfsinn.
+
+[pl03-4]
+
+Ein einfaches Beispiel der Verteidigung zeigt dieses Diagramm, wo Weiß, wenn er am Zug ist und in die Ecke des Brettes auf T 19 spielt, seine Steine retten kann. Spielt er dagegen irgendwo anders, so lassen sich die zwei „Me“ niemals bilden. Der Anfänger täte gut daran, diese Lage selbst durchzuarbeiten.
+
+[pl03-5b]
+
+Die hier beginnende Reihe von Diagrammen zeigt, wie man nach der Theorie freie Räume durch das Opfern von Steinen verringert. Diese Reihe ist Korschelt entnommen, und die Stellung, wie sie sich im wirklichen Spiel ergab, wird gegen Ende dieses Kapitels gezeigt, in dem Diagramm, das die zweite beendete Partie darstellt. In diesem Diagramm ist die weiße Gruppe von außen umzingelt dargestellt, und der schwarze Stein ist soeben auf S 9 gespielt worden, wodurch die Gruppe hoffnungslos wird.
+
+[pl04-1]
+
+Dieselbe Gruppe ist hier auf der gegenüberliegenden Seite des Brettes dargestellt, doch hat Schwarz drei weitere Steine hinzugefügt und könnte die weiße Gruppe im nächsten Zug töten. Daher spielt Weiß auf A 12.
+
+[pl04-2]
+
+Es entsteht die in diesem Diagramm gezeigte Lage, wo dieselbe Gruppe am unteren Rand des Brettes dargestellt ist. Wäre nun Weiß am Zug, so könnte er seine Gruppe retten, indem er auf J 2 spielte.
+
+[pl04-3]
+
+Die Lage, die dann entstehen würde, ist hier am oberen Rand des Brettes gezeigt, wo Weiß drei vollkommene „Me“ hat, eines mehr als genug.
+
+[pl04-4]
+
+Weiß ist jedoch nicht am Zug, und Schwarz spielt auf den begehrten Schnittpunkt und fügt dann noch zwei Steine hinzu, bis die in diesem Diagramm gezeigte Lage entsteht. Dann muss Weiß wiederum spielen, und zwar auf S 8, um seine Steine davor zu bewahren, dass sie sogleich geschlagen werden.
+
+[pl05-1]
+
+So kommt es zu der in diesem Diagramm gezeigten Lage. Schwarz spielt wiederum, und zwar auf J 18, und fügt noch einen Stein hinzu.
+
+[pl05-2]
+
+Nun haben wir die in diesem Diagramm gezeigte Lage, in der Weiß offensichtlich auf C 11 spielen muss, um seine Gruppe davor zu bewahren, dass sie sogleich geschlagen wird, wodurch nur zwei freie Plätze übrig bleiben. Es ist unnötig, die Untersuchung weiter fortzuführen, doch auf die Gefahr hin, Augenscheinliches zu erklären, sei darauf hingewiesen, dass Schwarz auf einen dieser freien Plätze spielen würde, und wenn Weiß den Stein tötete (was sich für Weiß nicht lohnen würde), so würde Schwarz wiederum auf den so frei gewordenen Platz spielen und die ganze weiße Gruppe vollständig umzingeln und töten.
+
+Eine Gruppe mit fünf freien „Me“, wie sie die vorstehenden Diagramme zeigen, ist eine den Japanern wohlbekannte Lage, so sehr, dass sie dafür eine besondere Wendung oder Redensart haben, nämlich „Go moku naka de wa ju san te“, was bedeutet, dass es dreizehn Züge braucht, um eine Gruppe mit fünf solchen „Me“ in der Mitte zu bezwingen.
+
+Wie wir früher gesehen haben, würde diese weiße Gruppe im wirklichen Spiel als „tot“ im Unterschied zu „geschlagen“ gelten, und diese Zugfolge würde nicht ausgespielt. Weiß würde offensichtlich nicht in den Raum spielen, und er könnte nicht verlangen, dass Schwarz hineinspiele, um die tatsächliche Umzingelung der Steine zu vollenden, und der einzige Zweck dieser Reihe von Diagrammen ist es, zu zeigen, wie die weißen Steine der Theorie nach getötet werden können. Das Töten dieser Steine wäre jedoch nötig, wenn die umzingelnde schwarze Linie ihrerseits angegriffen würde („Semeai“); in diesem Falle könnte es zu einem Wettlauf darum kommen, ob die inneren weißen Steine vollständig umzingelt und getötet werden können, ehe die äußere weiße Gruppe die schwarze Linie vollständig berührt.
+
+Steine, die geopfert werden, um eine größere Gruppe zu töten, nennen die Japaner „Sute ishi“, von „Suteru“, was „werfen oder wegwerfen“ bedeutet, und „Ishi“, „Stein“.
+
+[pl05-3]
+
+Es sei bemerkt, dass eine Gruppe sicher ist, wenn sie vier zusammenhängende freie Schnittpunkte in einer Reihe enthält; denn versucht der Gegner, den Raum zu verringern, so lassen sich darin zwei getrennte „Me“ bilden, indem man einfach einen Stein neben den Stein des Gegners setzt, wie dieses Diagramm zeigt: Spielt Schwarz hier zum Beispiel auf K 11, so antwortet Weiß auf L 11 und sichert die zwei „Me“.
+
+[pl05-4]
+
+[pl05-5]
+
+Selbst wenn diese vier zusammenhängenden freien Schnittpunkte nicht in gerader Linie liegen, genügen sie dennoch für diesen Zweck, vorausgesetzt, das vierte „Me“ schließt am Ende der drei an, und die Japaner drücken dies durch ihre Redensart „Magari shimoku wa me“ aus, das heißt vier „Me“, die um eine Ecke gehen. Es macht auch keinen Unterschied, ob die vier zusammenhängenden „Me“ in der Mitte des Brettes oder längs des Randes liegen. Diese zwei Diagramme sind Beispiele für „Magari shimoku wa me“, und beide Gruppen sind sicher.
+
+[pl04-2b]
+
+Es ist indessen interessant, diese Lagen mit der in diesem Diagramm gezeigten zu vergleichen, der wir schon begegnet sind, wo der vierte Schnittpunkt nicht am Ende der Reihe anschließt und wo Schwarz, wie wir bereits gesehen haben, die Gruppe töten kann, wenn er am Zug ist.
+
+[pl02-9b]
+
+Enthält jedoch eine solche Gruppe nur drei zusammenhängende freie Schnittpunkte und ist der Gegner am Zug, so kann sie getötet werden, weil der Gegner, indem er auf den mittleren Schnittpunkt spielt, die Bildung zweier getrennter „Me“ verhindern kann. Wir haben schon früher eine Gruppe dieser Art gesehen, und sie ist hier nochmals gezeigt; sie kann getötet werden, indem man auf N 11 spielt. Offensichtlich kann in diesem Falle die Gruppe, wenn Schwarz am Zug ist, durch einen Zug auf N 11 gerettet werden; und spielt Weiß als bloßer Neuling anderswo als auf N 11, so rettet Schwarz offensichtlich ebenfalls die Steine, indem er selbst dorthin spielt und den weißen Stein tötet.
+
+[pl05-6]
+
+Dieses Diagramm zeigt eine andere Gruppe, die nur drei freie Schnittpunkte enthält. Sie kann getötet werden, wenn Schwarz am Zug ist, indem er auf A 1 spielt. Ist dagegen Weiß am Zug, so kann er sie retten, indem er auf denselben Punkt spielt.
+
+Enthält eine Steingruppe eine große Zahl freier Schnittpunkte, so ist sie natürlich vollkommen sicher, es sei denn, der freie Raum ist so groß, dass der Gegner Aussicht hat, darin eine ganz neue lebendige Steingruppe zu bilden.
+
+[pl06-1]
+
+Wir kommen nun zu der einen Ausnahme von der Regel, dass die Spieler ihre Steine nach Belieben auf jeden freien Schnittpunkt des Brettes setzen dürfen. Diese Regel heißt die Regel des „Ko“ und wird in diesem Diagramm gezeigt. Angenommen, Weiß ist am Zug, so kann er auf D 17 spielen und den schwarzen Stein auf C 17 schlagen, der schon von drei Seiten umzingelt ist.
+
+[pl06-2]
+
+Dann entstünde die in diesem Diagramm gezeigte Stellung. Nun ist Schwarz am Zug, und spielt er auf C 13, so ist der weiße Stein, der eben erst gesetzt worden ist, gleichfalls umzingelt und könnte sogleich vom Brett genommen werden. Schwarz ist es jedoch nicht gestattet, dies unverzüglich zu tun, sondern er muss zuerst anderswo spielen, und dies gibt Weiß die Wahl, diesen Platz (C 13) zu besetzen und seinen Stein zu verteidigen oder seinem Gegner in einen anderen Teil des Brettes zu folgen.
+
+*Anmerkung dieser Ausgabe: Im Buch steht „Nun ist Weiß am Zug“, ein Druckfehler, denn es ist Schwarz, der auf C 13 spielen würde.*
+
+Der Grund für diese Regel über das „Ko“ ist sehr klar. Wäre es den Spielern gestattet, die Steine zu schlagen und zurückzuschlagen, wie es das Diagramm zeigt, so wäre die Zugfolge endlos, und die Partie könnte niemals beendet werden. Es ist etwas Ähnliches wie das Dauerschach beim Schach, doch statt die Partie für unentschieden zu erklären, zwingen die Japaner den zweiten Spieler, anderswo zu ziehen, und lassen so die Partie weitergehen. Wenn in einer wirklichen Partie ein Spieler durch die Regel des „Ko“ gehindert ist, einen Stein zurückzuschlagen, sucht er stets in einem anderen Teil des Brettes so zu spielen, dass er eine größere Steingruppe bedroht, als in der Lage, in der das „Ko“ vorkommt, auf dem Spiele steht, und so kann er seinen Gegner oft zwingen, ihm in diesen anderen Teil des Feldes zu folgen, und dann zurückkehren, um im „Ko“ zurückzuschlagen. Sein Gegner wird dann, wenn möglich, in einem Teil des Feldes spielen, wo eine weitere Gruppe bedroht werden kann, und so fort. Bisweilen tobt in einer heiß umkämpften Partie die Schlacht rings um eine Stelle, an der ein „Ko“ vorkommt, und der Platz wird mehrere Male geschlagen und zurückgeschlagen.
+
+Korschelt gibt an, das Schriftzeichen für „Ko“ bedeute „Talent“ oder „Geschicklichkeit“, worin er sich sehr wahrscheinlich irrt, da es zutreffender durch unser Wort „Drohung“ wiedergegeben wird; wie dem aber auch sei, gewiss ist, dass die Regel über das „Ko“ Gelegenheit gibt, große Geschicklichkeit zu entfalten, und da sich die besseren Spieler diese Regel mit weit größerem Scharfsinn zunutze machen, tut der schwächere Spieler gut daran, Lagen, in denen sie zur Anwendung kommt, so weit wie möglich zu vermeiden.
+
+[pl06-3]
+
+[pl06-4]
+
+[pl06-5]
+
+Es gibt eine Lage, die bisweilen entsteht und mit „Ko“ verwechselt werden könnte. Es ist der Fall, dass ein Spieler mehr als einen Stein schlägt und der angreifende Stein von drei Seiten bedroht ist, oder dass nur ein Stein geschlagen wird, der Gegner aber in seiner Antwort nicht nur den zuletzt gespielten Stein, sondern auch andere schlagen kann. In diesen Fällen darf der Gegner sofort zurückschlagen, weil man auf der Stelle sieht, dass kein endloser Austausch von Zügen eintreten würde (um dessentwillen die Regel des „Ko“ nötig ist). Eine Lage dieser Art zeigen diese drei Diagramme, wo Weiß, indem er auf C 8 spielt (erstes Diagramm), die drei schwarzen Steine schlägt, wodurch die im zweiten Diagramm gezeigte Lage entsteht, und Schwarz darf den weißen Stein sofort zurückschlagen, was den im dritten gezeigten Stand der Dinge herbeiführt. Die Japaner nennen eine solche Lage „Ute kaeshi“, was „einen Schlag zurückgeben“ bedeutet. Sie bildet keine Ausnahme von den gewöhnlichen Regeln des Spiels und muss nur erwähnt werden, weil ein Anfänger meinen könnte, die Regel des „Ko“ sei auf sie anzuwenden.
+
+Wir wollen uns nun der Lage zuwenden, die „Seki“ heißt. „Seki“ bedeutet eine „Schranke“ oder „Sackgasse“ – es ist ein anderes Wort als das „Seki“ in der Wendung „Jo seki“. Auch das „Seki“ ist dem Dauerschach einigermaßen verwandt. Es entsteht, wenn ein freier Raum teils von weißen und teils von schwarzen Steinen so umgeben ist, dass, wenn einer der Spieler einen Stein hineinsetzt, sein Gegner daraufhin die ganze Gruppe schlagen kann. Unter diesen Umständen wünscht natürlich keiner der Spieler, einen Stein auf diesen Teil des Brettes zu setzen, und die Regeln des Spiels zwingen ihn nicht dazu. Dieser Teil des Brettes gilt als neutrales Gebiet, und am Ende der Partie werden die freien „Me“ keinem der Spieler angerechnet.
+
+[pl06-6]
+
+Dieses Diagramm veranschaulicht das „Seki“: Man sieht, dass, wenn Schwarz auf S 16 oder T 16 spielt, Weiß die schwarzen Steine in der Ecke töten kann, indem er auf den anderen Punkt spielt, und wenn Weiß auf einen der beiden Punkte spielt, Schwarz die weißen Steine töten kann, indem er die verbleibende Lücke füllt.
+
+[pl06-7]
+
+Hier ist dieselbe Gruppe in der unteren Ecke gezeigt, doch ist der schwarze Eckstein herausgenommen worden. Die Stellung ist nun nicht mehr „Seki“, sondern wird von den Japanern „Me ari me nashi“ genannt, wörtlich „‚Me‘ haben, nicht ‚Me‘ haben“. Hier sind die weißen Steine tot, denn wenn Schwarz zum Beispiel auf T 4 spielt, kann Weiß die schwarzen Steine nicht töten, indem er auf S 4 spielt, weil das freie „Me“ auf T 1 noch immer bleibt. Der Anfänger könnte „Seki“ mit „Me ari me nashi“ verwechseln, und während ein guter Spieler den Unterschied ohne Mühe erkennt, wenn die Lage eintritt, erfordert es bisweilen beträchtliche Voraussicht, so zu spielen, dass die eine oder die andere Lage herbeigeführt wird.
+
+[pl06-8]
+
+Dieses Diagramm zeigt eine andere Gruppe, die für „Seki“ gehalten werden könnte, doch wenn Weiß hier auf J 19 spielt, können die schwarzen Steine getötet werden, wobei das weitere Verfahren dem einigermaßen ähnlich ist, das wir bei der Erläuterung von „Go moku naka de wa ju san te“ gesehen haben.
+
+[pl07-1]
+
+Dieses Diagramm zeigt eine große Steingruppe, aus der sich unvermeidlich ein „Seki“ ergeben wird. Der Lernende täte gut daran, dies selbst durchzuarbeiten. „Seki“ kommt in Partien zwischen guten Spielern sehr selten oder nie vor, und überhaupt kommt es in jeder Art von Partie nur selten vor.
+
+Es ist eine Regel des Spiels, zu warnen, wenn ein Stein oder eine Steingruppe kurz davor steht, vollständig umzingelt zu werden. Zu diesem Zweck gebrauchen die Japaner das Wort „Atari“ (von „ataru“, leicht berühren), das ziemlich genau dem Ausruf „gardez“ beim Schach entspricht. Wurde diese Warnung unterlassen, so sollte der Spieler, dessen Steine geschlagen zu werden drohten, das Recht haben, seinen letzten Zug zurückzunehmen und die gefährdete Stellung zu retten, wenn er kann. Diese Regel wird nicht mehr so streng befolgt wie ehedem; sie gehört eher zur Etikette des alten Japan.
+
+Die Partie ist zu Ende, wenn die Grenzen der gegnerischen Gruppen sich berühren. Dies bedeutet nicht, dass das Brett vollständig bedeckt wäre, aus dem einleuchtenden Grunde, dass der Raum innerhalb der Gruppen oder Ketten von Steinen absichtlich frei gelassen wird, denn dies ist der einzige Teil des Brettes, der zählt; solange aber noch irgendein freier Raum *zwischen* den gegnerischen Gruppen liegt, muss er auf irgendeine Weise beseitigt werden, und ist dies geschehen, so wird man finden, dass die weißen und die schwarzen Gruppen sich vollständig berühren.
+
+Gerade am Ende der Partie finden sich auf den Grenzlinien vereinzelte freie Schnittpunkte oder „Me“, und es macht keinen Unterschied, welcher Spieler sie besetzt. Die Japaner nennen sie „Dame“, was „nutzlos“ bedeutet. (Das Wort „Dame“ stiftet leicht Verwirrung, wenn man es zum ersten Male hört, weil der Anfänger voreilig schließt, es sei eine neue Art von „Me“. Dies rührt nur von einem Zufall her. Alles, was nutzlos oder unergiebig ist, heißt auf Japanisch „Dame“, der Wortherkunft nach aber bedeutet das Wort eigentlich „Pferdeauge“, da die Japaner, die den leeren Blick jenes edlen Tieres nicht bewundern, dieses Wort als gleichbedeutend mit allem Nutzlosen gebraucht haben. Die Silbe „Me“ bedeutet also wirklich ein Auge und ist dasselbe Wort, mit dem man die Schnittpunkte bezeichnet, doch ihr Wiederkehren in diesem Zusammenhang ist bloß zufällig.)
+
+Dem Anfänger fällt es zunächst schwer zu verstehen, warum das Besetzen dieser „Dame“ keinem der Spieler einen Vorteil bringt, und Anfänger füllen solche Plätze oft schon vor dem Ende der Partie aus, in dem Gefühl, langsam, aber sicher an Boden zu gewinnen; und die Japaner haben eine Redensart, „Heta go ni dame nashi“, die besagt, dass es im Go der Anfänger keine „Dame“ gibt, da Anfänger ihre Nutzlosigkeit nicht erkennen. Andererseits sieht ein notwendiger Zug bisweilen wie ein „Dame“ aus. Die Züge, die leicht so verwechselt werden, sind die abschließenden Verbindungszüge oder „Tsugu“, bei denen früh in der Partie eine mögliche Verbindung geschaffen worden ist, die aber noch ausgefüllt werden müssen, um die Kette zu vollenden. In der Beispielpartie Nummer I sind alle „Dame“ angegeben, doch bedarf es ein wenig Übung, ehe man sie immer erkennen kann.
+
+Sind die „Dame“ besetzt und die toten Steine vom Brett entfernt, so gibt es keinen Grund, weshalb die Spieler nicht sogleich dazu schreiten sollten, auszuzählen, wer von ihnen den größeren freien Raum besitzt, abzüglich natürlich der Zahl der Steine, die er verloren hat, und so den Sieger zu ermitteln. In der Praxis jedoch tun die Japaner dies nicht unmittelbar, sondern es füllt, einzig um die Auszählung zu erleichtern, der Spieler mit den weißen Steinen das Gebiet seines Gegners mit den geschlagenen schwarzen Steinen aus, soweit diese reichen, und der Spieler mit den schwarzen Steinen füllt das Gebiet seines Gegners mit den weißen Steinen aus, die er geschlagen hat; und darauf wird das ganze Brett umgestaltet, so dass die freien Räume Reihen zu fünf und zehn bilden und dadurch leichter zu zählen sind. Dies hat eigentlich nichts mit dem Spiel zu tun und ist bloß ein Kunstgriff, um das Zählen der Plätze zu erleichtern, doch erscheint es dem Neuling als ein geheimnisvoller Vorgang und trägt nicht wenig zu dem allgemeinen Geheimnis bei, von dem das Ende der Partie umgeben zu sein scheint, wenn ein Abendländer es zum ersten Male spielen sieht. Dieses Ordnen heißt „Me wo tsukuru“. Es sei hinzugefügt, dass, wenn irgendein Teil des Brettes die „Seki“ genannte Lage enthält, dieser Teil unberührt bleibt und nicht wie das übrige Brett umgestaltet wird.
+
+[pl08-1]
+
+Dieses Diagramm zeigt eine beendete Partie, in der alle „Dame“ besetzt, die toten Steine aber noch nicht vom Brett entfernt sind. Sehen wir zuerst, welche Steine tot sind. Es ist leicht zu sehen, dass der weiße Stein auf N 11 verloren ist, da er nach jeder Richtung abgeschnitten ist. Dasselbe gilt von dem weißen Stein auf B 18. Nicht so leicht ist zu sehen, dass die schwarzen Steine auf L und M 18, N, O, P, Q und R 17, N 16 sowie M und N 15 tot sind, doch gegen einen guten Spieler hätten sie keine Hoffnung, die nötigen zwei „Me“ zu bilden, und darum gibt man zu, dass sie tot sind; ein guter Spieler könnte sie aber wahrscheinlich gegen einen Neuling verteidigen. Noch schwieriger ist es zu sehen, warum die unregelmäßige weiße Gruppe von achtzehn Steinen auf der linken Seite des Brettes aufgegeben worden ist, doch auch dort hat Weiß keine Aussicht, die nötigen zwei „Me“ zu bilden. Auf die Gefahr der Wiederholung hin will ich nochmals darauf hinweisen, dass diese Gruppen toter Steine ohne weiteres Spiel vom Brett genommen werden können.
+
+[pl09-1]
+
+Dieses Diagramm zeigt dieselbe Partie, nachdem die toten Steine entfernt und zum Ausfüllen der jeweiligen Gebiete verwendet worden sind und nachdem das Brett nach japanischer Art umgestaltet worden ist, und man wird sehen, dass in diesem Falle Schwarz mit einem Stein gewonnen hat. Zu diesem Ergebnis kann man ebenso gut gelangen, indem man die Plätze im vorhergehenden Diagramm zählt, doch lassen sie sich in diesem, nachdem das „Me wo tsukuru“ ausgeführt ist, leichter zählen.
+
+[pl10-1]
+
+Dieses Diagramm zeigt eine andere beendete Partie. Es stammt von Korschelt und ist interessant, weil es einen lehrreichen Fehler enthält. Die Partie soll beendet sein, und der schwarze Stein auf C 18 wird für tot erklärt. Das ist nicht richtig, denn Schwarz könnte, indem er auf C 17 spielt, nicht nur seinen Stein retten, sondern auch die vier weißen Steine auf der linken Seite töten. Bevor also diese Partie beendet ist, muss Weiß auf C 17 spielen, um sich zu verteidigen. Dies heißt „Tsugu“. Auf der linken Seite des Brettes ist eine weiße Gruppe zu sehen, die tot ist und deren Bezwingung wir bereits im Einzelnen studiert haben. Auf der rechten Seite des Brettes befinden sich einige verstreute schwarze Steine, die tot sind, weil sie keine Aussicht haben, eine Gruppe mit den nötigen zwei „Me“ zu bilden. Man kann fragen, ob Weiß auf C 1 oder E 1 spielen muss, um die Verbindung der Gruppe in der Ecke zu vollenden, doch ist er dazu nicht verpflichtet, es sei denn, Schwarz entschließt sich, auf B 1 oder F 1 zu spielen, was Schwarz natürlich nicht tun würde.
+
+[pl11-1]
+
+In diesem Diagramm ist auch diese Partie für die Auszählung umgestaltet dargestellt, und man wird sehen, dass Weiß mit zwei Steinen gewonnen hat. In Wirklichkeit liegt hier ein Irrtum um einen Stein vor, da Weiß auf C 17 hätte spielen sollen, wie wir zuvor dargelegt haben.
+
+*Anmerkung dieser Ausgabe: In diesem Diagramm hat das Buch auf G 11 einen schwarzen Stein, wo in der beendeten Partie ein weißer steht. An der Auszählung ändert dies nichts.*
+
+Bisweilen können am Ende der Partie Spieler von mäßiger Geschicklichkeit verschiedener Meinung darüber sein, ob noch etwas zu tun sei, und wenn der eine meint, dass keine Seite mehr einen Vorteil gewinnen könne, so sagt er: „Mo arimasen, aru naraba o yuki nasai“, das heißt: „Ich glaube, es ist nichts mehr zu tun; wenn Sie meinen, Sie könnten noch etwas gewinnen, so mögen Sie spielen“, und bisweilen wird er seinem Gegner gestatten, zwei- oder dreimal hintereinander zu spielen, wobei er sich das Recht vorbehält, einzugreifen, wenn er meint, es bestehe die Möglichkeit, dass sein Gegner eine anscheinend tote Gruppe wiederbelebt.
+
+Kein Teil der Regeln des Spiels ist mir schwerer zu verstehen gewesen als das am Ende angewandte Verfahren und besonders die Regel, nach der tote Steine entfernt werden, ohne tatsächlich umzingelt zu sein, doch hoffe ich, in den vorstehenden Beispielen diese Regel hinlänglich klar gemacht zu haben. Überdies ist es nicht immer leicht zu sagen, ob Steine tot oder lebendig sind. Es gibt auf Japanisch ein kleines Gedicht oder „Hokku“, das folgendermaßen lautet:
+
+„Iki shini wo / Shiranu nonki no / Go uchi kana“,
+
+was man übersetzen könnte mit: „Ach, was für ein Go-Spieler ist das, der nicht weiß, ob seine Steine lebendig oder tot sind!“ Doch wenn auch der japanische Verfasser dieses „Hokku“ es für eine einfache Sache gehalten haben mag, so dürfte der abendländische Lernende seine Ansicht schwerlich teilen. Ein Beispiel dafür geben die Möglichkeiten des angeblich toten schwarzen Steins auf C 18 in der zweiten der beendeten Partien, und ich meine, es wäre richtiger zu sagen, dass sich die Kunst eines guten Go-Spielers am deutlichsten in seiner Fähigkeit zeigt, sogleich zu erkennen, ob eine Gruppe tot ist oder gerettet werden kann; das Studium unseres Kapitels über die Aufgaben wird die Schwierigkeit und Feinheit solcher Entscheidungen noch weiter veranschaulichen.
+
+[pl12-1]
+
+Wir kommen nun zur Frage der Vorgaben. Eine Vorgabe wird gewährt, indem der stärkere Spieler dem schwächeren gestattet, vor Beginn der Partie eine bestimmte Zahl von Steinen auf das Brett zu setzen, und wir haben im Kapitel über die Beschreibung des Bretts gesehen, dass diese Steine auf die neun mit einem Punkt bezeichneten Schnittpunkte gesetzt werden. Wird ein Stein vorgegeben, so setzt man ihn gewöhnlich in die rechte obere Ecke. Wird ein zweiter Stein vorgegeben, so wird er in die linke untere Ecke gesetzt. Wird ein dritter Stein vorgegeben, so wird er in die rechte untere Ecke gesetzt. Der vierte wird in die linke obere Ecke gesetzt. Der fünfte wird in die Mitte oder auf das „Ten gen“ gesetzt. Werden sechs vorgegeben, so wird der mittlere entfernt, und der fünfte und sechste werden an den linken und rechten Rand des Brettes auf Linie 10 gesetzt. Werden sieben vorgegeben, so bleiben diese Steine, und der siebente Stein wird in die Mitte gesetzt. Werden acht vorgegeben, so wird der mittlere Stein wiederum entfernt, und der siebente und achte Stein werden auf die „Seimoku“ der Linie K gesetzt. Wird der neunte vorgegeben, so wird er wiederum in die Mitte des Brettes gesetzt.
+
+*Anmerkung dieser Ausgabe: Im Diagramm geben die Zahlen die Reihenfolge der Steine an; der fünfte und dann der siebente werden zuerst in die Mitte gesetzt, wo die 9 steht. Die Dreiecke nahe den Ecken sind die „Furin“, in der Reihenfolge R 17, C 3, R 3, C 17, und die um die Mitte sind die „Naka yotsu“. Das Buch hat das dritte „Furin“ auf Q 3, ein Druckfehler.*
+
+Zwischen Spielern von leidlicher Geschicklichkeit werden niemals mehr als neun Steine vorgegeben, ist aber der Abstand zwischen den Spielern zu groß, so werden bisweilen vier weitere Steine gegeben. Sie werden unmittelbar außerhalb der Eck-„Seimoku“ aufgestellt, wie im Diagramm gezeigt, und diese zusätzlichen Steine heißen „Furin“-Vorgaben. „Furin“ bedeutet „eine kleine Glocke“, da diese Steine die Japaner an die Glocken erinnern, die von den Dachtraufen an den Ecken eines japanischen Tempels hängen. Ist der Abstand zwischen den Spielern wahrhaft sehr groß, so werden bisweilen noch vier weitere Steine gegeben, und wenn sie gegeben werden, setzt man sie auf die Diagonale in die Mitte zwischen den Eck-„Seimoku“ und dem Mittelpunkt. Diese vier Steine heißen „Naka yotsu“ oder „die vier mittleren Steine“, doch könnte eine solche Vorgabe nur dem blutigsten Neuling gewährt werden.
+
+Wir haben nun einen vollständigen Überblick über alle eigentlichen Regeln des Spiels gegeben, und es mag gut sein, sie zusammenzufassen, damit man ihre wahre Einfachheit deutlich sehe; in Kürze lauten sie wie folgt:
+
+1. Das Ziel des Spiels ist es, freies Gebiet zu erwerben.
+
+2. Die Steine werden auf die Schnittpunkte gesetzt, und zwar auf jeden freien Schnittpunkt, den der Spieler wählt (außer im Falle des „Ko“). Nachdem sie gespielt sind, werden sie nicht wieder bewegt.
+
+3. (*a*) Ein Stein oder mehrere Steine, die von den Steinen der anderen Seite lückenlos umzingelt sind, gelten als geschlagen und werden sogleich vom Brett genommen.
+
+(*b*) Steine, die zwar nicht wirklich umzingelt sind, aber unvermeidlich umzingelt werden können, sind tot und können am Ende der Partie ohne weiteres Spiel vom Brett genommen werden.
+
+(*c*) Geschlagene oder tote Steine werden dazu verwendet, das Gebiet des Gegners auszufüllen.
+
+4. Die Partie ist zu Ende, wenn die gegnerischen Steingruppen sich unmittelbar berühren (mit der einzigen Ausnahme des Falles des „Seki“).
+
+Es ist nicht möglich, sich ein Spiel mit einfacheren Regeln zu denken oder eines, dessen Grundzüge leichter zu erlernen wären.
+
+Wir wollen unsere Aufmerksamkeit nun einigen Betrachtungen über die beste Spielweise zuwenden, ferner gewissen Zügen und Formationen, die in jeder Partie vorkommen, und auch den Namen, mit denen diese Dinge auf Japanisch bezeichnet werden.

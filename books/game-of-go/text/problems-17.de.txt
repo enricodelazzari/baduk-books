@@ -1,0 +1,173 @@
+# Übungen: Auf „Ko“ spielen
+
+## Aufgabe 1
+
+[pl42-a]
+
+Schwarz am Zug.
+
+[right]
+
+[pl42-a-1]
+
+## Aufgabe 2
+
+[pl42-b]
+
+Schwarz am Zug.
+
+[right]
+
+[pl42-b-1]
+
+[pl42-b-2]
+
+[pl42-b-3]
+
+## Aufgabe 3
+
+[pl42-c]
+
+Weiß am Zug.
+
+[right]
+
+[pl42-c-1]
+
+## Aufgabe 4
+
+[pl42-d]
+
+Schwarz am Zug.
+
+[right]
+
+[pl42-d-1]
+
+## Aufgabe 5
+
+[pr16-5]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-5-1]
+
+## Aufgabe 6
+
+[pr16-6]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-6-1]
+
+## Aufgabe 7
+
+[pr16-7]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-7-1]
+
+## Aufgabe 8
+
+[pr16-8]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-8-1]
+
+## Aufgabe 9
+
+[pr16-9]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-9-1]
+
+## Aufgabe 10
+
+[pr16-10]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-10-1]
+
+## Aufgabe 11
+
+[pr16-11]
+
+Schwarz am Zug.
+
+[right]
+
+[pr16-11-1]
+
+[pr16-11-2]
+
+*Anmerkung dieser Ausgabe: Das Buch gibt als Zug 5 T 19 an, doch würde Weiß dann die zwei Steine schlagen, indem er auf T 18 spielt. Mit T 18 ist die Stellung ein „Ko“, wie in den beiden anderen Zugfolgen.*
+
+[pr16-11-3]
+
+## Aufgabe 12
+
+[pr16-12]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-12-1]
+
+*Anmerkung dieser Ausgabe: Das Buch gibt als Zug 2 S 3 an, wo bereits ein schwarzer Stein steht. S 1 ist der Zug, der das „Ko“ herbeiführt.*
+
+## Aufgabe 13
+
+[pr16-13]
+
+Schwarz am Zug.
+
+[right]
+
+[pr16-13-1]
+
+## Aufgabe 14
+
+[pr16-14]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-14-1]
+
+## Aufgabe 15
+
+[pr16-15]
+
+Schwarz am Zug.
+
+[right]
+
+[pr16-15-1]
+
+## Aufgabe 16
+
+[pr16-16]
+
+Weiß am Zug.
+
+[right]
+
+[pr16-16-1]

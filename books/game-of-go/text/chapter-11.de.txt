@@ -1,0 +1,517 @@
+# „Joseki“ und Eröffnungen
+
+Seit den frühesten Zeiten haben die Japaner die Eröffnung des Spiels studiert. Besonders seit der Gründung der Go-Akademie hat es systematische Abhandlungen über diesen Gegenstand gegeben, und was die scharfsinnige und gründliche Untersuchung betrifft, haben diese Abhandlungen den Vergleich mit den entsprechenden Werken über die Schacheröffnungen nicht zu fürchten. Es besteht jedoch ein Unterschied zwischen der Eröffnung beim Schach und der Eröffnung beim Go, weil im letzteren Fall das Spiel nacheinander in jeder der vier Ecken beginnen kann, und man könnte daher sagen, dass es statt einer Eröffnung deren vier gibt.
+
+Die japanischen Meister überwinden diese Schwierigkeit gewöhnlich dadurch, dass sie eine Ecke für sich behandeln, als wäre sie von der Stellung in den benachbarten Ecken oder von der Möglichkeit, dort zu spielen, unbeeinflusst, und in ihren Abhandlungen haben sie angegeben, wohin in einer solchen vereinzelten Ecke die ersten Steine mit Vorteil gesetzt werden können. Diese Steine heißen „Joseki“. In Wirklichkeit weichen diese gesonderten Untersuchungen oder „Joseki“ ein wenig von der Eröffnung ab, wie sie tatsächlich gespielt wird, weil es üblich ist, bei der Eröffnung der Partie von einer Ecke zur anderen zu springen, und sobald in irgendeiner Ecke ein paar Steine gespielt sind, wird dadurch die Lage in den benachbarten Ecken beeinflusst. Diesem Umstand ist es auch zuzuschreiben, dass die japanischen Verfasser in ihren Abhandlungen über die „Joseki“ die Untersuchung nicht so weit fortführen, wie wir es aus unseren Werken über das Schach gewohnt sind. Während diese Art, die Eröffnungen zu studieren, bis auf die Gegenwart fortbesteht, hat einer der größten japanischen Meister, Murase Shuho, eine Reihe von Eröffnungen zusammengestellt, die unseren Schacheröffnungen näher entsprechen; das heißt, die Partie wird, wie im wirklichen Spiel, über das ganze Brett hin begonnen und ist nicht, wie bei den herkömmlichen „Joseki“, auf das Studium einer Ecke beschränkt. Korschelt fügt in sein Werk über das Spiel etwa fünfzig dieser Eröffnungen von Murase Shuho ein, mit Anmerkungen, die der japanische Meister eigens zum Gebrauch der Ausländer verfasst hat, und ich habe einige davon ausgewählt, zusätzlich zu der Sammlung von „Joseki“, die wir zuerst betrachten wollen.
+
+Das Werk, aus dem meine „Joseki“ ausgewählt sind, wurde von Inouye Hoshin zusammengestellt und im November 1905 veröffentlicht. Es war ursprünglich für die „Nippon Shimbun“ geschrieben, eine in Tokio erscheinende Zeitung. Natürlich sind die Anmerkungen, die diese „Joseki“ begleiten, nicht die ursprünglichen aus dem japanischen Text. Vieles von dem, worauf ich hinweise, würde einem guten Spieler abgedroschen und selbstverständlich erscheinen, und meine Anmerkungen sollen einzig den Anfängern helfen, einige der Gründe für die angegebenen Züge zu verstehen. Man muss auch wissen, dass die Reihe der „Joseki“, die ich eingefügt habe, bei weitem nicht vollständig ist. In einem japanischen Werk über das Spiel fänden sich mindestens fünfmal so viele.
+
+Obwohl die „Joseki“ seit den frühesten Zeiten von den japanischen Meistern studiert worden sind, heißt dies nicht, dass der gewöhnliche Spieler in Japan mit ihnen vertraut wäre; so wie wir hierzulande finden, dass eine Mehrzahl der Schachspieler nur eine sehr beschränkte Kenntnis der Schacheröffnungen besitzt, so erlangen in Japan viele Spieler ein ansehnliches Maß an Fertigkeit ohne gründliche Kenntnis der „Joseki“. Gewiss würde es dem Anfänger sehr helfen, Fertigkeit zu erlangen, wenn er diese Beispiele studierte und ihnen im wirklichen Spiel so genau wie möglich folgte.
+
+Uns schiene es natürlich, bei der Abfassung eines Werkes über „Joseki“ oder Eröffnungen mit den Eröffnungen zu beginnen, bei denen keine Vorgabe gegeben wird, und später diejenigen zu studieren, bei denen es Vorgaben gibt; es ist ein weiteres Beispiel dafür, wie abweichend die Japaner die Dinge angehen, dass sie gerade das Gegenteil tun und ihre Abhandlungen mit dem Studium der Eröffnungen beginnen, bei denen Vorgaben gegeben werden. Da dies ein Buch über einen japanischen Gegenstand ist, werde ich ihrem Beispiel folgen und das Studium der „Joseki“ mit den Partien beginnen, in denen Schwarz eine Vorgabe hat.
+
+Wie wir bereits gesehen haben, wird der Vorgabestein stets auf einen bestimmten festen Punkt gesetzt, nämlich auf den vierten Schnittpunkt vom Rand des Bretts in jeder Richtung, und Weiß hat fünf anerkannte Arten, seinen ersten Stein im Verhältnis zu einem solchen Vorgabestein zu spielen. Diese heißen „Kogeima kakari“, „Ogeima kakari“, „Daidaigeima kakari“, „Ikken taka kakari“, „Nikken taka kakari“. Wir werden Beispiele für sie der Reihe nach vornehmen.
+
+## I. Mit Vorgabe
+
+[pl19-a1]
+
+**1.** Weiß R 14. „Kogeima kakari“. Dies ist der üblichste Zug, um die Ecke anzugreifen. Der Zweck des ersten Zuges von Weiß ist, den Grund für einen künftigen Angriff zu legen; Weiß kann natürlich nicht sogleich in der Ecke spielen, und ebenso wenig mit Vorteil näher am schwarzen Stein.
+
+**2.** Schwarz N 17. Dieser Zug unterstützt den Vorgabestein und gewinnt zugleich so viel Boden wie möglich für Schwarz. Anfängern schiene O 17 meist sicherer und vorsichtiger.
+
+**3.** Weiß R 17. Dies ist ein unmittelbarer Angriff auf die Ecke. Weiß kann entweder mit dem ersten Stein verbinden oder in der Ecke eine lebendige Gruppe bilden.
+
+**4.** Schwarz R 16. Schwarz spielt, um die Verbindung der weißen Steine zu verhindern.
+
+**5.** Weiß S 16. Weiß droht zu verbinden.
+
+**6.** Schwarz S 15. Schwarz unterbricht mit diesem Zug die Verbindung.
+
+**7.** Weiß S 17. Weiß kann jetzt nicht auf R 15 spielen, weil Weiß den Stein auf S 16 verlieren würde.
+
+**8.** Schwarz R 15. Auch Schwarz muss verbinden. Anfänger neigen dazu, diese notwendigen Verbindungszüge zu versäumen.
+
+[pl19-a2]
+
+**9.** Weiß P 18. Da Weiß nicht verbinden kann, muss Weiß so spielen, dass in der Ecke zwei „Me“ gebildet werden.
+
+**10.** Schwarz P 17. Schwarz spielt, um die eigenen Steine zu verbinden, und beschränkt zugleich Weiß auf die Ecke.
+
+**11.** Weiß Q 17. Weiß macht die eigene Ecke so groß wie möglich. Dieser Zug ist auch „Sente“, weil er droht, die Linie von Schwarz zu durchbrechen.
+
+**12.** Schwarz O 17. Schwarz muss verbinden, um das Entkommen von Weiß zu verhindern.
+
+**13.** Weiß S 14. Weiß droht mit „Watari“, und wiederum muss Schwarz sogleich antworten. („Sente“.)
+
+**14.** Schwarz T 14. Verhindert das „Watari“.
+
+**15.** Weiß Q 14. Um die Gruppe von Schwarz zu beschränken und Gebiet auf der rechten Seite des Bretts vorzubereiten.
+
+**16.** Schwarz P 15. Ein wichtiger Verteidigungszug. Sonst könnte Weiß die schwarzen Steine beinahe umzingeln.
+
+Ausgeglichen. Weiß hat ein kleines Gebiet in der Ecke, aber Schwarz hat größere Möglichkeiten, sich auszudehnen.
+
+## II. Mit Vorgabe
+
+[h2-1]
+
+**5.** Weiß Q 17. Statt wie vorher eine Verbindung zu versuchen, droht Weiß, sich in der anderen Richtung auszudehnen.
+
+**6.** Schwarz P 16. Schwarz hindert Weiß daran, herauszukommen.
+
+**7.** Weiß S 16. Droht wieder zu verbinden.
+
+**8.** Schwarz S 15. Schwarz hält dies abermals auf.
+
+[h2-2]
+
+**11.** Weiß O 18. Weiß muss wiederum in der Ecke „Me“ bilden.
+
+**13.** Weiß N 18. Weiß dehnt sich so weit wie möglich aus.
+
+**14.** Schwarz M 18. Schwarz hält den Vormarsch auf.
+
+**15.** Weiß P 17. Weiß muss auf die Sicherheit der Steine auf N und O 18 achtgeben.
+
+**16.** Schwarz M 17. Schwarz muss verbinden.
+
+**17.** Weiß P 14. Um zu verhindern, dass Schwarz sich ausdehnt, und um eine Grundlage für Gebiet auf der rechten Seite zu schaffen.
+
+**18.** Schwarz O 14. Schwarz dehnt sich so weit aus, wie es geht.
+
+Wiederum hat Weiß die Ecke, und Schwarz hat bessere Gelegenheiten, sich auszudehnen.
+
+## III. Mit Vorgabe
+
+[pl19-b1]
+
+**3.** Weiß Q 3. Diese Variante heißt „Kiri Kaeshi“. Dieser Zug greift die Ecke nicht so angriffslustig an wie die vorhergehenden Beispiele.
+
+**5.** Weiß R 4. Dies ist der kennzeichnende Zug dieser Variante.
+
+**6.** Schwarz Q 5. Dies ist ein wichtiger Zug für Schwarz; spielt Schwarz anderswo, so gerät Schwarz in eine schlechte Stellung.
+
+[pl19-b2]
+
+**7.** Weiß R 2. Weiß bedroht den schwarzen Stein. Verteidigt sich Schwarz, so kann Weiß die Ecke teilen.
+
+**9.** Weiß P 2. „Kake tsugu“. Macht Weiß diesen Zug nicht, so erhält Schwarz das „Sente“ mit einer überlegenen Stellung.
+
+**10.** Schwarz S 2. Früher wurde S 4 als Zug von Schwarz angegeben, doch er ist nicht so gut, weil Weiß auf R 8 mit einem schönen Angriff antwortet.
+
+**11.** Weiß S 1. Weiß darf diesen Zug nicht versäumen. Ließe man Schwarz auf R 1 spielen, so bekäme Schwarz das bessere Spiel.
+
+In dieser Eröffnung wird die Ecke ungefähr gleich geteilt.
+
+## IV. Mit Vorgabe
+
+[h4-1]
+
+**3.** Weiß P 14. Bereitet „Kiri Kaeshi“ auf der anderen Seite des Vorgabesteins vor.
+
+**4.** Schwarz R 11. „Tenuki“ genannt. Es muss nicht gerade auf R 11 gespielt werden. Das Wort bedeutet, dass Schwarz „sich zurückzieht“ und in einem anderen Teil des Bretts spielt.
+
+**7.** Weiß Q 17. „Kiri Kaeshi“. Die Wirkung dieses Zuges ist im Allgemeinen, das Gebiet zu teilen.
+
+[h4-2]
+
+Weiß hat die Ecke, aber Schwarz hat bessere Aussichten, später Gebiet zu bilden.
+
+## V. Mit Vorgabe
+
+Es wird angenommen, dass Schwarz noch einen Vorgabestein auf D 4 hat.
+
+[pl19-c1]
+
+**1.** Weiß C 14. „Kogeima“.
+
+**2.** Schwarz F 16. „Ikken taka hiraki“. Dieses „Joseki“ war eine Erfindung von Murase Shuho.
+
+**3.** Weiß H 17. Weiß schränkt das Vorrücken von Schwarz ein.
+
+**4.** Schwarz C 11. Schwarz bereitet sich darauf vor, auf der linken Seite des Bretts Gebiet zu erhalten.
+
+**5.** Weiß B 16. Weiß spielt, um die Ecke zu nehmen.
+
+**8.** Schwarz D 13. Besser als D 15, da es Weiß wirksamer beschränkt.
+
+[pl19-c2]
+
+**16.** Schwarz C 13. Ein sehr guter Zug; er schließt Weiß in der Ecke ein und sichert Schwarz ein großes Gebiet auf der linken Seite des Bretts.
+
+*Anmerkung dieser Ausgabe: Im Bild des Buches sind die Farben der nummerierten Steine irrtümlich vertauscht.*
+
+Diese Eröffnung könnte folgendermaßen fortgesetzt werden:
+
+[pl19-c-v]
+
+**19.** Weiß C 19. Schlägt.
+
+oder
+
+[pl19-c-w]
+
+## VI. Mit Vorgabe
+
+Es wird angenommen, dass Schwarz auch auf O 4 und Q 4 Steine hat; diese heißen „Shiki ishi“.
+
+[h6-1]
+
+**1.** Weiß F 3. „Kogeima“.
+
+**2.** Schwarz H 3. Mit diesem Zug greift Schwarz sogleich den weißen Stein an und bereitet zugleich die Verbindung mit dem Stein auf O 4 vor.
+
+**3.** Weiß F 5. Weiß muss zur Mitte des Bretts hin hinaus.
+
+**4.** Schwarz L 3. „Tenuki“; das heißt, es hat mit der umstrittenen Ecke nichts zu tun; Schwarz meint, eine Gelegenheit zu haben, Gebiet zu nehmen. Es ist bemerkenswert, dass Schwarz, stünde das „Shiki ishi“ von O 4 auf N 3, Nr. 4 auf H 5 spielen würde.
+
+**5.** Weiß D 6. Weiß greift den Vorgabestein an.
+
+**6.** Schwarz D 2. Dies ist ein wichtiger Verteidigungszug.
+
+**8.** Schwarz B 5. Schwarz versucht zu entkommen.
+
+[h6-2]
+
+**11.** Weiß C 5. C 7 wäre auch gut.
+
+**19.** Weiß E 6. Weiß muss den Stein auf D 6 unterstützen.
+
+**20.** Schwarz A 5. Dies ist ein sehr wohlüberlegter Zug für Schwarz.
+
+[h6-3]
+
+**23.** Weiß A 6. Schlägt zwei Steine.
+
+**25.** Weiß A 3. Die Ecke ist nun ein Beispiel für „Semeai“; die Frage ist, welche Seite die andere zuerst töten kann.
+
+**30.** Schwarz A 8. Spielt Schwarz auf C 1, so wird die Ecke „Seki“; so wie es ist, ist die weiße Gruppe tot.
+
+Schwarz steht in dieser Variante deutlich besser.
+
+## VII. Mit Vorgabe
+
+Es wird angenommen, dass Schwarz auch auf Q 4 einen Vorgabestein hat.
+
+[pl19-d]
+
+**2.** Schwarz F 4. „Tsuke te“. Wiederum geht Schwarz von Anfang an zum Angriff über.
+
+**9.** Weiß J 5. Der beste Zug von Weiß.
+
+Schwarz hat die bessere Stellung.
+
+## VIII. Mit Vorgabe
+
+[pl20-a1]
+
+**1.** Weiß O 17. „Kogeima“.
+
+**2.** Schwarz O 16. „Tsuke te“.
+
+[pl20-a2]
+
+**14.** Schwarz R 10. Schwarz gibt den Stein auf R 17 auf, um Gebiet zu erhalten; ein Amateur könnte versucht sein, Nr. 14 auf R 18 zu spielen, aber in diesem Fall könnte Weiß die Aussicht von Schwarz, Raum auf der rechten Seite des Bretts zu erhalten, zunichtemachen.
+
+Weiß hat die Ecke, aber Schwarz hat sich praktisch ein großes Gebiet auf der rechten Seite gesichert.
+
+## IX. Mit Vorgabe
+
+[h9]
+
+**2.** Schwarz Q 14. „Tsuke te“.
+
+**5.** Weiß O 17. Weiß greift auch von der anderen Seite an.
+
+Schwarz hat die Ecke. Weiß hat eine Aussicht auf beiden Seiten.
+
+## X. Mit Vorgabe
+
+[h10-1]
+
+**1.** Weiß R 14. „Kogeima“.
+
+**2.** Schwarz Q 14. „Tsuke te“.
+
+**5.** Weiß O 17. Weiß greift wie vorher von der anderen Seite an.
+
+**6.** Schwarz O 16. Schwarz antwortet von außen, wie im Fall des Zuges Nr. 2.
+
+[h10-2]
+
+Schwarz hat die Ecke und auch einen Ausgang zur Mitte. Weiß hat eine Aussicht, auf beiden Seiten Gebiet zu bilden. Die Stellung von Schwarz ist vorzuziehen.
+
+## XI. Mit Vorgabe
+
+Es wird angenommen, dass Schwarz auch auf D 4 einen Stein hat.
+
+[pl20-b1]
+
+**2.** Schwarz K 3. Dieser Zug ist eine Erfindung von Murase Shuho; er würde nicht gespielt, wenn Schwarz nicht einen Stein auf D 4 hätte. Die Absicht von Schwarz ist, je nach der Art des Angriffs von Weiß, in der einen oder der anderen Ecke Gebiet zu entwickeln.
+
+**3.** Weiß O 3. Weiß greift die rechte Ecke von beiden Seiten an.
+
+**7.** Weiß R 3. Dies ist ein unmittelbarer Angriff auf die Ecke.
+
+**8.** Schwarz R 5. Schwarz muss hier spielen, ehe Schwarz auf Q 3 spielt. Es gibt Schwarz auch das „Sente“.
+
+[pl20-b2]
+
+**9.** Weiß R 7. Weiß muss verbinden.
+
+**12.** Schwarz S 2. Dies ist ein kluger Zug. Amateure wären versucht, auf P 2 zu spielen, was für Schwarz sehr schlecht wäre, da Weiß dann die ganze rechte Seite erhielte.
+
+**14.** Schwarz S 3. Sichert die Verbindung von Schwarz mit R 5.
+
+**15.** Weiß M 3. Weiß muss seine Grenzen ausdehnen, sonst sterben seine Steine.
+
+**16.** Schwarz K 5. Schwarz spielt, um Weiß so sehr wie möglich einzuschließen; Schwarz unterstützt damit auch den eigenen Stein auf D 4.
+
+Schwarz steht besser.
+
+## XII. Mit Vorgabe
+
+[pl20-c]
+
+**1.** Weiß C 13. „Ogeima Kakari“. Dies ist eine andere Art, den Angriff zu beginnen; er greift die Ecke nicht so unmittelbar an, gibt aber Weiß eine bessere Aussicht an den Seiten oder in der Mitte.
+
+**2.** Schwarz C 15. Dies soll Weiß daran hindern, auf B 16 zu spielen.
+
+**3.** Weiß G 17. Weiß greift von der anderen Seite in derselben Weise an.
+
+**4.** Schwarz E 17. Hindert Weiß daran, bei D 18 einzudringen; dies sichert Schwarz die Ecke.
+
+**5.** Weiß C 17. Dies ist ein „Sute ishi“ oder geopferter Stein. Weiß droht, ihn mit der einen oder der anderen Seite zu verbinden.
+
+Die Partie ist ungefähr ausgeglichen; spielt Weiß mit Zug 5 nicht auf C 17, so steht Schwarz deutlich besser.
+
+## XIII. Mit Vorgabe
+
+[h13]
+
+**1.** Weiß N 17. „Ogeima Kakari“.
+
+**2.** Schwarz P 17. Verhindert das Eindringen bei Q 18.
+
+**3.** Weiß R 14. Weiß greift die andere Seite mit „Kogeima“ an.
+
+**4.** Schwarz S 15. Sehr wichtiger Zug für Schwarz; macht Schwarz in diesem Augenblick anderswo einen Zug („Tenuki“), so steht Weiß deutlich besser.
+
+## XIV. Mit Vorgabe
+
+[pl20-d]
+
+**3.** Weiß G 4. „Nikken taka kakari“. Dies ist eine andere Art, von der anderen Seite anzugreifen.
+
+**4.** Schwarz E 2. Ein sehr wichtiger Zug; spielt Schwarz „Tenuki“, so kann Weiß sogleich in die Ecke eindringen.
+
+Angenommen, Schwarz spielt nicht Nr. 4, E 2, sondern anderswo, so könnte sich folgende Fortsetzung ergeben:
+
+[pl20-d-v1]
+
+**4.** Schwarz „Tenuki“.
+
+[pl20-d-v2]
+
+**16.** Schwarz D 6. Schwarz muss zur Mitte hin hinaus.
+
+**17.** Weiß B 6. Droht mit „Watari“.
+
+**21.** Weiß B 1. Mittels dieses Zuges leben die weißen Steine in der Ecke.
+
+Weiß steht besser.
+
+## XV. Mit Vorgabe
+
+[h15-1]
+
+**3.** Weiß Q 14. Dies ist eine andere Art des Angriffs, „Ikken taka kakari“ genannt; sie gibt Weiß keine Grundlage, die Ecke sogleich anzugreifen.
+
+**4.** Schwarz O 15. Schwarz spielt, um zur Mitte hin hinauszukommen, da Zug 3 von Weiß die Ecke nicht bedroht.
+
+**5.** Weiß N 15. Auch Weiß spielt zur Mitte hinaus, sonst würde Schwarz mit M 16 Weiß einschließen.
+
+**8.** Schwarz P 13. Amateure würden vielleicht auf O 14 spielen; der Zug im Text schützt die Verbindung und dehnt zugleich die Stellung aus.
+
+[h15-2]
+
+**11.** Weiß R 11. Anfänger würden vielleicht auf Q 12 spielen; dies ist stets schlechtes Spiel.
+
+**14.** Schwarz S 15. Schützt die Ecke gegen den weißen Stein auf Q 13.
+
+Ausgeglichen.
+
+## XVI. Mit Vorgabe
+
+[pl21-a1]
+
+**1.** Weiß M 17. „Daidaigeima“; nicht so viel gebraucht wie die anderen Angriffe.
+
+**2.** Schwarz O 17. Schwarz verteidigt die Ecke von dieser Seite.
+
+**3.** Weiß R 14. „Kogeima“. Weiß greift von der anderen Seite an.
+
+**4.** Schwarz S 16. Schwarz verhindert wiederum das Vordringen in die Ecke.
+
+**5.** Weiß P 16. Weiß bedroht die Verbindung zwischen dem Vorgabestein und Nr. 2, sonst würde Schwarz auf R 12 spielen und wäre im Vorteil.
+
+**6.** Schwarz P 15. P 17 sieht wie die naheliegende Verteidigung aus, aber dies würde Schwarz in der Ecke einschließen und Weiß das bessere Spiel geben.
+
+[pl21-a2]
+
+**13.** Weiß N 16. Viel besser, als den einzelnen schwarzen Stein sogleich zu schlagen.
+
+**14.** Schwarz Q 13. Dies greift den weißen Stein auf R 14 an; es verteidigt auch die Verbindung bei Q 15.
+
+**15.** Weiß R 12. Viel besser als R 13; in diesem Fall würde Weiß beide Steine verlieren.
+
+Schwarz steht besser.
+
+## XVII. Mit Vorgabe
+
+[h17-1]
+
+**4.** Schwarz C 5. Dies ist eine andere Art, die Ecke zu verteidigen.
+
+**6.** Schwarz F 5. Schwarz spielt, um nicht in der Ecke eingeschlossen zu werden; auch lässt sich beweisen, dass die Steine von Schwarz getötet werden, wenn Schwarz diesen Zug versäumt.
+
+[h17-2]
+
+**12.** Schwarz F 2. Dies ist ein guter Zug. F 4 wäre schwach. Der Zug im Text verteidigt und bedroht zugleich die Steine von Weiß auf der Linie 3. F 4 gäbe Weiß Gelegenheit, anderswo zu spielen („Tenuki“), was ein großer Vorteil ist.
+
+**14.** Schwarz E 5. Schwarz darf diesen Zug nicht versäumen, sonst kann Weiß mit einem siegreichen Angriff einbrechen.
+
+Wiederum steht Schwarz besser. Schwarz hat Gelegenheit, mit dem nächsten Zug auf J 1 zu spielen. Das Verhältnis dieses Steins zu dem Stein auf F 2 heißt am Rand des Bretts „Ozaru“ oder der „große Affe“ und bringt im Allgemeinen einen Gewinn von etwa acht Punkten. Dies wird auch unter den Beispielen für Endspielstellungen gezeigt.
+
+## XVIII. Mit Vorgabe
+
+[h18-1]
+
+**3.** Weiß E 2. Auch auf diese Art kann man versuchen, in die Ecke zu kommen.
+
+**6.** Schwarz E 3. Dies ist der entscheidende Zug dieser Variante; spielt Schwarz Nr. 6 auf C 3, so erhält Schwarz die Ecke, aber Weiß bekommt das bessere Spiel.
+
+[h18-2]
+
+Schwarz steht besser.
+
+## XIX. Mit Vorgabe
+
+[pl21-b1]
+
+**1.** Weiß O 4. „Ikken taka kakari“. Dies ist die vierte Art, den Angriff zu beginnen.
+
+**2.** Schwarz Q 6. Dies ist die beste Antwort von Schwarz.
+
+**4.** Schwarz P 7. Schwarz beabsichtigt, diesem Zug auf der einen oder der anderen Seite einen weiteren folgen zu lassen; die beiden Punkte dafür sind Q 9 und M 3. Dies heißt „Hibiku“ oder „widerhallen“.
+
+**5.** Weiß Q 10. Weiß verteidigt sich auf der einen Seite.
+
+**7.** Weiß N 5. Weiß muss hinaus.
+
+[pl21-b2]
+
+**22.** Schwarz S 2. Schwarz bereitet sich darauf vor, in der Ecke „Me“ zu bilden.
+
+Weiß muss nun auf O 6 spielen, um seine Steine auf der linken Seite zu retten.
+
+Dieses „Joseki“ ist sehr weit ausgebreitet; es ist schwer zu sagen, wer besser steht.
+
+## XX. Mit Vorgabe
+
+[h20-1]
+
+**2.** Schwarz C 14. Nicht so gut wie F 16.
+
+**3.** Weiß C 15. Dies ist nicht der beste Zug von Weiß; er wird gemacht, um Schwarz zu verwirren, und wird gewinnen, wenn Schwarz nicht zu antworten weiß.
+
+**8.** Schwarz B 13. D 13 wäre schlecht.
+
+[h20-2]
+
+**19.** Weiß A 17. A 16 ginge nicht an.
+
+**22.** Schwarz F 18. „Kake tsugu“. Schwarz muss die eigene Verbindung schützen; diese Lage entsteht häufig.
+
+[h20-3]
+
+**23.** Weiß B 18. Weiß spielt auf den einzigen Punkt, der die Ecke rettet.
+
+Schwarz steht besser.
+
+## XXI. Mit Vorgabe
+
+[pl21-c]
+
+**1.** Weiß D 13. „Nikken taka kakari“; dies ist die fünfte Art, den Angriff zu eröffnen.
+
+**2.** Schwarz F 16. Schwarz stehen mancherlei Züge zu Gebote; der Zug im Text ist wahrscheinlich der beste.
+
+**4.** Schwarz C 10. Eigentlich „Tenuki“. Schwarz kann ebenso gut auf C 7 spielen.
+
+Schwarz hat die Ecke, und Weiß hat begonnen, die Steine von Schwarz zu umzingeln. Es könnte sich folgende Fortsetzung ergeben:
+
+[pl21-c-v]
+
+Der letzte Zug von Schwarz in dieser Fortsetzung ist bemerkenswert, weil er „Kake tsugu“ bildet, auf welchem Weg auch immer Weiß durchzubrechen versucht. Sollte Schwarz auf D 17 spielen, so könnte Weiß bei E 16 durchkommen.
+
+## XXII. Mit Vorgabe
+
+[h22]
+
+**2.** Schwarz O 17. Dies ist eine andere Verteidigung.
+
+**6.** Schwarz N 18. Dies ist der beste Zug von Schwarz. Spielt Schwarz auf P 15, so antwortet Weiß auf O 18 mit einem guten Angriff.
+
+**10.** Schwarz N 14. Dieser Stein wird geopfert werden, doch während Weiß ihn tötet, erlangt Schwarz anderswo Vorteil.
+
+**11.** Weiß N 15. Weiß muss verbinden.
+
+Schwarz steht besser.
+
+## XXIII. Mit Vorgabe
+
+[h23-1]
+
+**2.** Schwarz D 7. Dies ist ein anderer Verteidigungszug.
+
+**4.** Schwarz E 3. Dies ist besser als C 3; in jenem Fall zieht Schwarz den Kürzeren.
+
+[h23-2]
+
+**10.** Schwarz C 4. C 2 ist nicht so gut.
+
+**13.** Weiß E 2. Weiß muss auf seine drei Steine achtgeben. B 1 wäre ein schlechter Zug.
+
+Die Ecke ist geteilt, aber Schwarz hat bessere Aussichten.
+
+## XXIV. Mit Vorgabe
+
+[h24-1]
+
+**4.** Schwarz D 3. Die drei Steine von Schwarz heißen nun „Ogeima shimari“; sie gelten als starke Formation zum Schutz der Ecke.
+
+**5.** Weiß C 5. Der Sinn dieser Variante ist, zu zeigen, dass Weiß mit diesem Zug hineinstoßen und dennoch leben kann.
+
+[h24-2]
+
+**15.** Weiß E 7. Weiß droht von außen.
+
+**18.** Schwarz E 8. Schwarz darf A 8 nicht wagen, da die vier Steine von Schwarz dann sterben würden.
+
+**19.** Weiß A 8. „Watari“.
+
+**20.** Schwarz F 7. Schlägt.
+
+Weiß ist in die Ecke eingedrungen, und dennoch werden die Steine von Weiß leben.
+
+## XXV. Mit Vorgabe
+
+[pl21-d]
+
+**5.** Weiß E 6. Statt in die Ecke einzudringen, greift Weiß von beiden Seiten an.
+
+**6.** Schwarz G 5. Schwarz versucht, zur Mitte hin hinauszukommen; dieser Zug hindert auch Weiß daran, auf E 3 zu spielen.
+
+Schwarz steht gut.
