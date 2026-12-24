@@ -1,0 +1,493 @@
+# Chapitre trois : Le jeu rapproché 1
+
+Imaginez que vous emménagiez dans une grande ville. Au début, vous allez partout en voiture ou à pied. Au bout d’un moment, vous découvrez comment utiliser les transports en commun, et votre vie devient un peu plus facile, quoique moins individualiste. Cela fait partie de l’expérience par laquelle on en vient à se sentir chez soi dans son environnement urbain.
+
+Ce chapitre et les deux qui le suivent sont au cœur de notre conception de la forme. Ensuite, dans les chapitres 6 à 12, nous étudions des sujets particuliers qui touchent à certains types de combat. Mais nous essayons d’abord de poser les principes de base du jeu rapproché. Pour se sentir « chez soi » en tant que joueur de go, il faut apprendre peu à peu le plan sous-jacent de la façon dont les pierres agissent les unes sur les autres. Comme le suggère notre métaphore, ce peut être un processus lent, qui demande de changer certaines habitudes et de se conformer davantage aux usages.
+
+L’idée de combat employée au chapitre 2 a besoin d’être élargie pour montrer comment la forme fonctionne réellement. Dans ce chapitre, nous nous concentrons sur les aspects monochromes (d’une même couleur) du développement des pierres. Ils sont de deux sortes :
+
+• le développement en une dimension, c’est-à-dire s’étirer plus loin tout en restant connecté ;
+
+• le développement en deux dimensions, qui comprend la future forme d’œil, mais aussi les formes qui protègent indirectement contre les coupes, les coudes et les bosses, et les formes qui font du territoire.
+
+Au chapitre 4, l’accent est mis sur les coups aux points clés de la forme adverse (les coups de *hane*, le centre de trois pierres, les coups d’angle qui gâchent la forme d’œil). Si vous occupez systématiquement ces points, ou plutôt si votre adversaire vous les laisse, vous prendrez un grand avantage dans les combats locaux sans avoir à capturer, ni même à couper. À moins que les deux joueurs n’aient une connaissance comparable de ces points vitaux, la partie peut vite ressembler à une rencontre inégale, où les formations de l’un sont repliées sur elles-mêmes et manquent de libertés et d’yeux ; bref, à une partie à handicap.
+
+Le chapitre 5 reprend l’étude des formes à la suite des principaux types de coups au contact. Il est normal que les combats au contact règlent vite les choses, mais il y a bien des manières de s’y prendre. Nous insistons sur la nécessité de bien s’engager dans de tels combats.
+
+## 3.1 Aspects tactiques des connexions
+
+Ce chapitre aborde les problèmes du développement de vos pierres en tenant compte des effets à courte portée. Quand il s’agit d’escaliers, d’escaliers lâches ou de filets, l’expression « jeu rapproché » est à prendre avec des pincettes.
+
+[p34-1]
+
+[p34-2]
+
+Dans ces cas simples, les tentatives de coupe échouent sur une tactique élémentaire.
+
+[p34-3]
+
+Si vous regardez bien, cette forme se compose de deux paires de pierres à un saut de cheval l’une de l’autre. Un saut de cheval isolé peut être coupé ou non, selon un escalier. Les exemples ci-dessus montrent que la troisième pierre de la formation est bien placée pour ces escaliers (qui deviennent un très court escalier, et un filet). Il y a bien sûr d’autres coupes à essayer.
+
+[p34-4]
+
+Il faut parfois lire beaucoup plus loin. Dans cet exemple, Noir 1 fonctionne-t-il ?
+
+[p34-5]
+
+Il faut tenir compte de deux variantes importantes. Noir doit répondre à Blanc 8 en 9, et non en A, sans quoi Blanc peut capturer par un escalier lâche avec 12 et B. Blanc 10 exige une réponse, car il menace Blanc A. À la fin, Noir survit, et Blanc est bel et bien coupé.
+
+[p35-1]
+
+Voici un exemple du genre d’idée que les professionnels emploient pour « faire travailler leurs pierres davantage », pour gagner en efficacité. C’est une autre variante possible du 3-3, qui construit dans une direction différente de celle des séquences montrées dans l’Introduction (dans la variante principale, Blanc 1 saute dans l’autre sens, le long du côté supérieur). Ici, Blanc a de l’influence au centre et une chance de contrôler le côté gauche.
+
+[p35-2]
+
+Mais 5 est-il un coup bien solide ?
+
+[p35-3]
+
+Il y a ici un escalier que Blanc pourrait utiliser si Noir essaie de couper. Le jeu de Blanc ne dépend toutefois pas strictement d’un escalier.
+
+[p35-4]
+
+Si Noir coupe, Blanc a en tête cette séquence de sacrifice possible, au cas où l’escalier serait mauvais. Une telle force centrale pour Blanc changerait complètement le milieu de partie. C’est une rue à sens unique ; il est naturel que Noir pousse vers l’extérieur avec 15, pour laisser des points de coupe à exploiter plus tard. Bien entendu, Noir 17 ne peut pas être omis, et Blanc fait alors une bonne forme avec 18.
+
+Savoir voir de telles séquences donne beaucoup plus de souplesse ; par exemple, Blanc n’a pas à tant s’inquiéter d’un brise-escalier. Elles peuvent faire intervenir des escaliers, des escaliers lâches, des filets et des coups de filet qui tournent au pressage. En ce sens, les tactiques de capture fondamentales s’imbriquent avec la question de forme fondamentale de la section 2.5 : « comment est-ce que je connecte ? »
+
+La section suivante étudie un exemple complexe de ce genre.
+
+## 3.2 Le saut d’un point : une étude approfondie
+
+La question de l’étendue des choix se pose, tout autant que celle de la profondeur de lecture. La complexité du go n’est pas tout d’une pièce. Si cela vous agace de vous entendre dire que « la bonne forme est affaire d’intuition », l’analyse détaillée qui suit pourra vous être utile.
+
+Voici une discussion assez complète d’une position issue de la faiblesse à l’intercalage du saut d’un point. Escaliers, filets, pressages et sacrifices, choix de la connexion, tactiques contre le pressage et questions de direction : tout est là.
+
+[p36-1]
+
+Voici notre texte. Blanc a en soutien la pierre marquée ici, et Noir tente de s’intercaler. Il y a tout un éventail de réponses à essayer pour Blanc 4. Même en nous limitant, comme nous allons le faire, aux cas où Blanc fait *atari* par le dessus, il y en a une demi-douzaine à examiner.
+
+[p36-2]
+
+**A**
+
+[p36-3]
+
+**B**
+
+[p36-4]
+
+**C**
+
+[p36-5]
+
+**D**
+
+[p36-6]
+
+**E**
+
+[p36-7]
+
+**F**
+
+Quand il s’agit de couvrir les deux points de coupe, Blanc peut envisager de jouer n’importe lequel des coups de A à F.
+
+[p37-1]
+
+Cette coupe échoue contre A.
+
+[p37-2]
+
+Ce peep est toutefois utile à Noir.
+
+[p37-3]
+
+Si Noir pousse vers la droite, A n’est pas bien placé.
+
+[p37-4]
+
+B est mieux placé pour résister à la poussée Noir 1.
+
+[p37-5]
+
+Il couvre aussi la coupe en 1 ici, par un filet.
+
+[p37-6]
+
+C donne une étude intéressante après 1 et 3.
+
+[p37-7]
+
+En évitant un escalier, Blanc peut faire une forme forte.
+
+[p37-8]
+
+Le but est de sacrifier.
+
+[p37-9]
+
+Blanc peut aussi prévoir de presser Noir, pour gagner de l’influence.
+
+[p37-10]
+
+[p37-11]
+
+Ici, Noir 9 aide Blanc à construire un mur extérieur.
+
+[p37-12]
+
+Il devrait être préférable pour Noir de capturer avec 9, compte tenu des défauts de Blanc.
+
+[p38-1]
+
+Dans la position du diagramme précédent, Blanc peut connecter en 12.
+
+[p38-2]
+
+Et si Noir coupe ici en 1, pour gâcher l’influence de Blanc ? Après 2 et 4, Blanc peut connecter en 6 et se battre avec acharnement. Il faut aussi envisager Blanc 6 en 7, Noir A, Blanc B. Dans cette variante, Blanc parvient à construire une solide épaisseur en sacrifiant des pierres, mais il perdra l’initiative.
+
+[p38-3]
+
+Cas D : la coupe de Noir en 1 se heurte à un filet déjà vu.
+
+[p38-4]
+
+Blanc en E mène à deux autres pressages. Nous examinons d’abord ici Noir 5.
+
+[p38-5]
+
+Avec 8, Blanc obtient un résultat au moins satisfaisant. En fait, la capture d’une pierre blanche n’a pas rapporté grand-chose à Noir.
+
+[p38-6]
+
+Ici, Noir 5 est nécessaire, ce qui mène à la position du diagramme suivant.
+
+[p38-7]
+
+Voici une autre position dans laquelle la coupe en A est couverte par un escalier ou un pressage avec B.
+
+[p38-8]
+
+Blanc en F, qui mène à un autre pressage, mais avec de sérieux points de coupe pour Blanc.
+
+Les 20 variantes données n’épuisent peut-être pas la position. Peut-on en faire un résumé ? L’encadré ci-dessous raconte l’affaire du seul point de vue de la forme, à comparer avec toute cette analyse tactique.
+
+### En bref
+
+[p39-1]
+
+[p39-2]
+
+Ce sont les formes B et C qui ont le plus pour elles. Elles peuvent devenir les formes en table montrées ici.
+
+## 3.3 Une étude sur la direction de jeu
+
+Cet exemple ressemble à certains égards à celui de la section 3.2, mais cette fois nous l’examinons dans un contexte plus large.
+
+[p39-3]
+
+Il est raisonnable de supposer que, lorsque Noir 4 est joué, Blanc 5 et Noir 6 (un point de *bosse* si Blanc y joue) suivront : comme dit le proverbe, **le point vital de mon adversaire est mon point vital**. La balle est maintenant dans le camp de Blanc. Il lui faut un coup efficace, comme l’un de ceux de A à D, avant de bloquer Noir d’un côté ou de l’autre.
+
+Voir les sections 3.5G et 4.4 pour en savoir plus sur la bosse.
+
+[p39-4]
+
+Blanc 7 crée la forme en table A, dont il a été question au chapitre 1. Ici, elle paraît un peu moins efficace que B (diagramme suivant), si Noir continue exactement de la même façon.
+
+[p39-5]
+
+Ici, 7 est apparemment moins solide, mais il fait gagner une ligne dans la clôture du côté gauche, obtenue en traitant avec légèreté la pierre marquée d’un triangle. Noir a aussi le choix de sauter vers l’extérieur sur le côté gauche pour empêcher 9 (diagramme suivant).
+
+[p40-1]
+
+Nous avons vu que B est le choix intéressant. L’échange de Noir 8 contre Blanc 9 permet de tester à quel point Blanc tient aux deux pierres avant de jouer 10 (voir la section 13.6 pour ce concept). Plus tard, Blanc pourrait au contraire les sacrifier. Noir 12 est une bonne forme sur le côté gauche, et le coin est grand. Où jouer 13 est une question délicate, compte tenu du coup de fin de partie Noir 14. C’est un exemple de « go vivant ».
+
+[p40-2]
+
+Voici une autre variante animée, où Noir 12 est un défi lancé à Blanc. Avec 13 et 15, Blanc pourra fermer le côté gauche. La pierre marquée au centre rend cette puissante tactique possible pour Blanc.
+
+[p40-3]
+
+[p40-4]
+
+Les autres choix, C et D, ont en commun de protéger contre la coupe au moyen d’escaliers, l’un à courte portée et l’autre à longue portée. Ils visent à bloquer d’un côté ou de l’autre. Des considérations locales ne suffisent pas à choisir entre eux.
+
+## 3.4 Les formes composées
+
+[p41-1]
+
+Imaginez une pierre isolée, posée quelque part au milieu du goban. Les pierres amies et ennemies qui comptent le plus pour elle sont celles qui sont aussi proches que les deux pierres marquées, ou placées sur les autres points « x ».
+
+Ce que nous appelons une *forme composée* est une forme de trois pierres de la même couleur, sans aucune connexion solide, que l’on peut obtenir en ajoutant à la pierre centrale deux coups tels que les pierres marquées. Les 15 types sont tous énumérés dans la section suivante, à consulter au besoin.
+
+### Les désastres de l’apprentissage par cœur
+
+Apprendre les formes composées comme étant connectées ou non comporte quelques risques tactiques élémentaires.
+
+[p41-2]
+
+[p41-3]
+
+Dans ces exemples, une forme blanche sous-jacente (les pierres marquées) est correctement connectée, à moins que Noir ne soit fort à proximité. Blanc a sans doute joué ces pierres quand c’était le cas, et a simplement omis de vérifier que la suite de la partie n’avait pas modifié la situation tactique.
+
+En fait, une fois posés, les coups Noir 1 coupent bel et bien Blanc. Ce genre d’erreur de la part de Blanc est très courant.
+
+## 3.5 Recueil de référence des formes composées
+
+### A : Deux sauts d’un point
+
+[p42-1]
+
+*C’est la forme la plus courante pour s’échapper vers le centre. Cette formation a des profondeurs cachées.*
+
+Il y a un assez grand nombre de tactiques de coupe à envisager dans cette forme. En général, Blanc ne peut espérer en réussir une que s’il est soutenu par d’autres pierres dans cette zone.
+
+[p42-2]
+
+Noir peut répondre au coup intercalé Blanc 1 avec 2 et 4, du côté qu’il choisit. Normalement, l’une des façons de jouer 2 réussit bien à Noir. Blanc doit donc examiner les deux combats en coupe croisée qu’engage un coup en 5.
+
+[p42-3]
+
+Noir a en outre la possibilité de sacrifier la pierre marquée et de continuer avec A, ou avec B pour un filet et un pressage.
+
+Si nous ajoutons des pierres pour Blanc, l’éventail des tactiques de force possibles s’élargit.
+
+[p42-4]
+
+Avec cette pierre marquée en plus, Blanc pourra couper quelque part avec davantage de soutien.
+
+[p42-5]
+
+Le double coup intercalé 1 et 3 peut être sévère, à condition que couper Noir vaille de lui céder un *ponnuki* en échange. Dans ce cas, les deux pierres marquées de Blanc lui permettent de préparer une réponse à Noir 4 (si Noir joue de l’autre côté avec C, Blanc D est une coupe spectaculaire).
+
+### B : Le grand coude
+
+[p43-1]
+
+*L’autre façon de combiner deux sauts d’un point. On la voit très souvent avec une pierre blanche au quatrième sommet du carré.*
+
+[p43-2]
+
+Le défaut évident de cette forme est le double peep Blanc 1.
+
+[p43-3]
+
+Quand cette position se présente sur le côté du goban, Noir dispose en 6 d’une ressource tactique. Blanc peut alors se trouver dans l’impossibilité de tirer quoi que ce soit de la coupe en 5.
+
+[p43-4]
+
+Si Blanc sort au centre avec 7 et 9, Noir peut se connecter par-dessous avec 12. Normalement, ce combat tournera bien pour Noir.
+
+[p43-5]
+
+La résistance frontale avec Blanc 7 dans ce diagramme est un échec pur et simple.
+
+[p43-6]
+
+Le coude lui-même, tel que Noir 1 dans ce diagramme, est une forme de base que chacun apprend tôt dans sa vie de joueur de go. Il peut changer beaucoup de choses, tant pour le territoire que pour l’équilibre de l’influence.
+
+### C : La protection par coup en diagonale contre l’intercalage
+
+[p44-1]
+
+*Ajouter un coup en diagonale couvre normalement la faiblesse à l’intercalage du saut d’un point, et permet aussi de changer de direction. Mais cette forme n’est pas toujours bonne.*
+
+[p44-2]
+
+Voici le schéma fondamental qui sous-tend l’ajout d’un coup en diagonale à un saut d’un point. Noir reste connecté jusqu’à 4.
+
+[p44-3]
+
+Cependant, dans ce cas, Noir 1 est inférieur à Noir en A (voir la forme J). Blanc peut jouer en 2, au point d’*angle*, qui est un point clé. Ensuite, Blanc A est bon, ou bien un peep un point plus à gauche.
+
+### D : Ajouter la couverture en saut de cheval
+
+[p44-4]
+
+*Ce n’est pas une forme que l’on recommande en général ; mais elle a un usage particulier comme alternative au grand coude (B).*
+
+[p44-5]
+
+Voici un point utile sur le combat au centre.
+
+[p44-6]
+
+Blanc peut faire un peep, puis couper Noir. Cependant, le saut de cheval de Noir a cet avantage que Noir 4 est connecté à la pierre voisine, qui est donc mieux placée là où elle est qu’en A. Après Noir 6, c’est un rude combat, mais Noir s’en sort bien. Blanc ne peut pas espérer percer tout de suite en A et couper.
+
+### E : L’extension légère en saut de cheval
+
+[p45-1]
+
+*Cette forme se coupe facilement. Sa réussite dépendra de la façon dont on aura prévu cette éventualité.*
+
+[p45-2]
+
+Il est généralement désastreux pour Noir d’être coupé comme dans ce diagramme. Blanc 2 suit le proverbe de la section 7.5 : frappez le saut de cheval à la taille.
+
+[p45-3]
+
+Noir peut se renforcer, mais l’échange de 1 contre 2 est ici une perte (voir la section 5.4). Comparez avec la forme I.
+
+### F : Deux coups en diagonale pour s’échapper
+
+[p45-4]
+
+*C’est un coup prudent pour fuir au centre.*
+
+[p45-5]
+
+Blanc 1 sort vers le centre. Noir s’est développé des deux côtés, mais Blanc pourra ensuite jouer en A ou en B.
+
+[p45-6]
+
+Cette formation des *trois corbeaux* dans le coin a un point faible au point 3-3. Après Noir 2, Blanc A est un gros coup de fin de partie en *sente* ; Noir peut difficilement y résister. C’est l’exemple d’un grand coin qui est peut-être un peu trop grand pour qu’on y soit à l’aise.
+
+### G : La bosse
+
+[p46-1]
+
+*Cette forme est puissante dans une direction, mais présente une faiblesse évidente dans l’autre, au point qui compléterait l’œil potentiel. Son orientation par rapport au bord peut avoir son importance. On l’appelle aussi « la tête de chat ».*
+
+Cette forme est à 75 % un *ponnuki*, mais cela ne signifie pas qu’il faille la développer pour en faire un.
+
+[p46-2]
+
+Ici, Blanc 1 est bon, même si Noir peut ensuite faire un peep en A.
+
+[p46-3]
+
+Blanc 1 et 3 font une forme résistante pour disputer un *ko* avec 5.
+
+[p46-4]
+
+Cette connexion pendante Blanc 1 est une excellente forme en prélude à une bataille de poussées au centre.
+
+[p46-5]
+
+Blanc 5 crée la forme en bosse. Blanc répondra à Noir 6 en A ou en B, en évitant Blanc C et un triangle vide.
+
+[p46-6]
+
+Ici, Noir 5 est puissant : il empêche Blanc de former une bosse (d’après une partie Sakata-Takemiya).
+
+### H : La forme maximale
+
+[p47-1]
+
+*C’est une forme mince mais efficace, qui peut servir à une attaque maximale fondée sur le contact en diagonale.*
+
+[p47-2]
+
+Noir attaque Blanc en tirant parti de la pierre de tenaille sur le côté gauche.
+
+[p47-3]
+
+Le renfort en 5 dans le diagramme précédent empêche la coupe Blanc 1 montrée ici.
+
+N. B. : « maximale » veut dire ici la meilleure pour prendre du territoire en attaquant, et non pour tuer.
+
+### I : La connexion en diagonale avec le saut de cheval de fuite
+
+[p47-4]
+
+*Cette forme est d’un usage courant dans les combats de fuite, comme version corrigée de la forme E.*
+
+[p47-5]
+
+Ce diagramme montre que la coupe est défendue par un escalier. Le coup en diagonale est ici avantageux, par rapport à la forme E.
+
+[p47-6]
+
+Noir joue 1 pour préparer un escalier qui couvre la coupe montrée au diagramme précédent. Cette forme fonctionne bien dans ce genre de contexte, pourvu que Noir puisse attaquer sur le côté gauche. Elle vaut mieux que la séquence Noir A, Blanc B, Noir C, Blanc D pour couvrir la coupe, mentionnée à propos de la forme E.
+
+### J : La grande bosse
+
+[p48-1]
+
+*Parmi les figures formées de deux sauts de cheval, celle-ci est la seule qui soit une bonne forme à tout faire.*
+
+[p48-2]
+
+La manière correcte de se connecter par-dessous ici. Blanc 2 peut menacer de la suite de Blanc A à Noir E, mais Noir 3 (que l’on vient de voir sous I) est bon. Comparez avec C.
+
+[p48-3]
+
+Une bonne façon de prendre du territoire en attaquant. Noir peut sacrifier une pierre avec B puis D après Blanc A.
+
+### K : La tête de chien
+
+[p48-4]
+
+*On l’appelle aussi le flacon à* saké *quand on la regarde à l’envers. Elle est bien connectée, mais moins bonne que le grand coude pour la forme d’œil. (Soit dit en passant, la série des têtes est : chat, chien, cheval, monstre du Loch Ness...)*
+
+[p48-5]
+
+Quand la pierre marquée de Blanc donne à Noir un coup de chapeau, la combinaison du peep en 1 et du coup au contact en 3 est une bonne manière de se battre. D’autres exemples de ce genre à la section 9.2.
+
+[p48-6]
+
+Comment jouer quand Noir n’a pas reçu de coup de chapeau ? Voilà une intéressante question de forme. Après 1, jouer 3 en tête de chien deviendra une bonne forme si Noir joue 5 sur la troisième ligne.
+
+[p48-7]
+
+Sauter vers l’extérieur deviendra une bonne forme si Noir 5 est sur la cinquième ligne. D’habitude, cependant, Noir devrait omettre le peep et sauter d’abord.
+
+### L : La drôle de diagonale
+
+[p49-1]
+
+*Une forme à usage spécial. Elle tend à concéder quelque chose en matière de points clés, et demande donc une justification locale.*
+
+[p49-2]
+
+Ce diagramme montre la raison de ce nom. Après Blanc 2, aucun des points A, B ou C ne donne à Noir une forme parfaite.
+
+[p49-3]
+
+Un exemple très courant. Noir débouche au centre avec la forme en *pointe de flèche* 3. Si Blanc 2 est plutôt en A, Noir B est bon.
+
+### M : Attaquer avec le saut de cheval
+
+[p49-4]
+
+*C’est le schéma d’attaque classique, dans les cas où l’adversaire n’a pas le temps de percer pour couper.*
+
+Il y a en fait deux façons de s’appuyer dans une telle attaque.
+
+[p49-5]
+
+Noir construit une structure à droite par une pression directe.
+
+[p49-6]
+
+Noir a peut-être l’air de reculer, mais en réalité il attaque en gardant de l’avance sur Blanc (cf. section 4.9).
+
+Des attaques rapides comme celles-ci laissent naturellement derrière elles quelques faiblesses pour Noir.
+
+### N : Le V volant
+
+[p50-1]
+
+*Normalement, ce n’est qu’une forme territoriale de la famille de la bosse, mais elle doit aux leçons de Bruce Wilcox une réputation de forme d’attaque.*
+
+[p50-2]
+
+Ici, c’est 1, et non A, qui est la forme correcte : il complète le territoire et stabilise un groupe.
+
+[p50-3]
+
+L’amorce du V volant, qui pourra plus tard être prolongé des deux côtés comme dans la figure M.
+
+### O : La forme anonyme
+
+[p50-4]
+
+*Celle-ci complète la liste ; on ne la voit guère dans les combats.*
+
+[p50-5]
+
+Voici un coup à un point clé, au foyer de deux structures.
+
+[p50-6]
+
+Un développement courant sur le côté au cours d’un combat de fuite. Le prochain coup de Blanc dans ce secteur serait en A, plutôt que n’importe où ailleurs. Cette forme peut être coupée par Noir B. Mais normalement, il suffit à Blanc de revenir en C en réponse.

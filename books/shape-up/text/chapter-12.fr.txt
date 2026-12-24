@@ -1,0 +1,149 @@
+# Chapitre douze : En infériorité numérique
+
+## 12.1 Risques calculés
+
+Il y a plusieurs bonnes raisons de vouloir laisser une situation en l’état sur le goban et de jouer ailleurs. Sur le plan tactique, vous pouvez souhaiter ignorer une menace de *ko*, ou un brise-escalier. C’est que vous attendez un plus grand avantage d’un coup ailleurs. Il peut aussi y avoir de bonnes raisons stratégiques. Des stratégies d’ouverture vieilles de plusieurs siècles montrent les deux joueurs ignorant les coups de l’autre. En fait, le vaste développement de la théorie des ouvertures de coin a probablement nui au jeu des amateurs, en particulier parce que les joueurs répugnent à ignorer les coups de l’adversaire. Il peut en résulter ce défaut qui consiste à *suivre l’adversaire autour du goban*.
+
+Il est naturellement beaucoup plus facile d’employer la stratégie qui consiste à laisser des situations inachevées si l’on sait calculer d’avance les risques encourus.
+
+[p169-1]
+
+Quand Noir ignore Blanc 1, Blanc joue normalement ensuite en 3.
+
+[p169-2]
+
+Noir peut alors se glisser hors du coin en 4, pour établir avec 6 un groupe sur le côté. La pierre noire du coin peut encore être utile. Blanc a une autre option d’attaque, à savoir jouer 3 en A. Cependant, Noir en B est une réponse normale (cf. section 3.5L) et Noir survivra, à moins que Blanc ne soit très fort localement.
+
+## 12.2 Ignorer une tenaille à un point
+
+Les exemples de cette section ont un thème commun : les conséquences qu’il y a à ignorer une tenaille à un point.
+
+[p170-1]
+
+Blanc peut vivre en s’intercalant en 2. Blanc 8 est correct ; jouer en A permet aussi de vivre, mais après Noir B, le point de coupe en C perd son importance.
+
+[p170-2]
+
+Blanc 4 menace à la fois A et B.
+
+[p170-3]
+
+Blanc devrait éviter d’ignorer la tenaille haute.
+
+[p170-4]
+
+Noir devient très épais. Un tel échange tôt dans la partie rendra les combats difficiles pour Blanc.
+
+Dans le cas d’une approche haute, c’est à la tenaille basse qu’il est le plus nécessaire de répondre.
+
+[p170-5]
+
+Noir s’en sort bien avec 1, car Blanc ne peut pas empêcher la connexion. Blanc joue le point de la bosse 2, puis attend le moment de jouer en A.
+
+[p170-6]
+
+Une autre façon de jouer pour Noir, qui laisse les pierres blanches plutôt lourdes.
+
+[p171-1]
+
+Quand la pierre de tenaille est sur la quatrième ligne, Blanc peut ignorer un autre coup, puis chercher la vie dans le coin avec 4 et 6. C’est un exemple de *sabaki* (Chapitre 15).
+
+[p171-2]
+
+Noir 1 est ici une mauvaise idée. La capture en *ponnuki* de Blanc avec 6 fait une forme résistante.
+
+La tenaille à un point après le point 4-4 est fréquente chez les professionnels d’aujourd’hui.
+
+[p171-3]
+
+La suite habituelle s’appuie sur la section 5.3.
+
+[p171-4]
+
+L’invasion en 3-3 est une autre façon simple de répondre à Noir 1. Noir devient épais, mais en *gote* ; Noir 9 pourrait aussi être en 10.
+
+[p171-5]
+
+Quand Blanc a joué la glissade dans le coin, puis ignoré la tenaille, la drôle de diagonale 2 est la façon de se faire une forme après Noir 1.
+
+[p171-6]
+
+Ces deux variantes sont raisonnables pour Blanc, dans cette position locale. Noir 7 en 8 serait passif, et Blanc ferait facilement une bonne forme en utilisant la menace de A.
+
+## 12.3 Autour des fermetures de coin
+
+Il est inévitable de ressentir un certain désavantage local quand on joue près d’une fermeture de coin bien fortifiée. Ces exemples portent sur la construction d’une forme viable.
+
+[p172-1]
+
+Le coup au contact Blanc 2 est une bonne ressource défensive.
+
+[p172-2]
+
+Noir 3 dans ce diagramme est un peu passif. Blanc 6 et 8 sont légers.
+
+[p172-3]
+
+Si Noir joue 3 en *hane* par-dessus, Blanc peut recourir à un *ko*.
+
+[p172-4]
+
+Une autre réponse passive de Noir. Blanc saute dehors, en visant A et B.
+
+[p172-5]
+
+Quand Noir répond ici en 5, Blanc 6 est bon. Noir 7 et Blanc 8 dans ce diagramme sont naturels ; Blanc garde quelque espoir de jouer plus tard en A. Blanc est content de prendre les devants en sautant vers le centre.
+
+[p172-6]
+
+Cette coupe immédiate de Noir est un gros échec.
+
+[p173-1]
+
+Ce diagramme et les suivants examinent des approches directes, de front, contre d’autres fermetures de coin. Dans ce cas, Blanc 3 est un point vital pour se faire une forme (à l’extérieur, cf. section 10.3 ; Blanc peut aussi jouer en A pour vivre dans le coin, selon la position d’ensemble).
+
+[p173-2]
+
+Blanc peut se satisfaire de la bonne forme construite dans ce diagramme.
+
+[p173-3]
+
+Face à la fermeture de coin à deux points, Blanc peut agir immédiatement avec 3 et 5.
+
+[p173-4]
+
+Blanc vivra, même si Noir devient épais.
+
+[p173-5]
+
+Dans le cas de la fermeture de coin à un point, Blanc 1 n’est pas une bonne idée. Blanc 3 au point 3-3 paraît intéressant, mais Blanc ne doit pas en attendre un bon résultat.
+
+[p173-6]
+
+Noir peut s’assurer le coin et prendre *sente* pour s’occuper du côté gauche. Par comparaison avec la variante de la fermeture de coin à deux points donnée à l’instant, Blanc s’en est mal tiré. En tout état de cause, Blanc doit avoir une conscience aiguë des points clés de la fermeture de coin en question quand il prépare une défense.
+
+## 12.4 Deux coups contre le hoshi
+
+Ces formes apparaissent normalement parce que des menaces de *ko* ou des brise-escaliers ont été ignorés.
+
+[p174-1]
+
+[p174-2]
+
+Après 1 et 3, Noir peut se faire une forme en jouant en 4 pour préserver la symétrie. Alors Blanc connecte simplement avec 5. Le fait est qu’aucun des deux coups d’*atari*, en A ou en B, n’est très bon. Noir en profite en glissant dehors en 6.
+
+[p174-3]
+
+Si Blanc joue malgré tout *atari*, on peut s’attendre à un résultat comme dans ce diagramme. Blanc n’a pas tiré le meilleur parti de cette position.
+
+[p174-4]
+
+Si Noir était descendu, Blanc se développerait d’une façon semblable, mais avec beaucoup plus d’influence.
+
+[p174-5]
+
+Cela veut dire aussi que Blanc 3 est ici discutable.
+
+[p174-6]
+
+Noir peut répondre avec 4. Blanc A, Noir B nous ramène à une variante précédente. Mais Blanc B, Noir A donne un combat acharné, alors que Blanc voudrait un net avantage.

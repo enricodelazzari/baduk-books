@@ -1,0 +1,181 @@
+# Chapitre quinze : Sabaki
+
+Le concept de *sabaki* est l’un des plus importants qu’ait développés la tradition japonaise du go professionnel.
+
+[p192-1]
+
+Cet exemple s’est présenté à la section 13.3. Blanc aurait dû prévoir comment jouer avant d’arriver dans cette position. Noir a joué une pierre de plus, celle qui est marquée, pour couvrir la coupe possible dans la formation de contact-extension. Après cela, les pierres blanches marquées sont, aux yeux de Blanc, des *pierres dont on peut se défaire, non essentielles*, qui peuvent être sacrifiées. En effet, elles ne sont plus liées à une coupe.
+
+[p192-2]
+
+Blanc imagine une suite pour affaiblir la pierre noire du côté inférieur. C’est une idée de *sabaki*.
+
+[p192-3]
+
+[p192-4]
+
+En revanche, si Blanc essaie de s’accrocher à la pierre isolée quand Noir fait *atari*, Noir 5 est fort. Le résultat de Blanc est pire qu’avant.
+
+## 15.1 Un schéma fondamental
+
+[p193-1]
+
+Quand Noir a fermé le coin de cette façon, ou avec une pierre sur l’un des points « x », Blanc vient souvent au point 4-3. Si Noir bloque à l’extérieur (cf. section 11.4), Blanc 3 (contre-*hane*) est joué comme une pierre dont on pourra éventuellement se défaire.
+
+[p193-2]
+
+Cette capture immédiate par Noir conduit à un résultat qui pourrait bien être mauvais dans l’ensemble. Après 19, Blanc sortira en A, ou capturera trois pierres.
+
+Dans ce schéma, le coup 3 de Blanc s’appuie souvent sur plusieurs autres idées de *sabaki*.
+
+[p193-3]
+
+Cette façon de jouer pour Noir vise à capturer davantage de pierres. Cependant, Blanc garde de la souplesse après 6.
+
+[p193-4]
+
+Mauvais jeu de Blanc.
+
+[p193-5]
+
+[p193-6]
+
+Selon les circonstances, Blanc doit exploiter le potentiel des pierres du coin de manières comme celles-ci. Blanc doit prévoir tout cela dès le départ.
+
+[p194-1]
+
+En faisant *atari* en 4, Noir peut réussir à alourdir Blanc ; en tout cas, Blanc ne pourra pas utiliser la tactique du sacrifice de la manière que l’on vient de voir. Noir essaie de priver Blanc de l’occasion de jouer *sabaki*.
+
+[p194-2]
+
+Les points clés de cette forme sont A, B et C. Blanc a besoin d’un plan fondé sur l’un d’eux.
+
+[p194-3]
+
+La pince 1 est le moyen de vivre rapidement pour Blanc. Ici, Blanc est vivant dans le coin.
+
+[p194-4]
+
+Si Noir résiste avec 2, Blanc perce de nouveau la fermeture de coin, en *sente*.
+
+[p194-5]
+
+[p194-6]
+
+La pierre blanche marquée étant déjà en place, Blanc 1 et 3 sont de bonne forme. Maintenant, aucun des deux coups d’*atari* de Noir en 4, comme indiqué, ne fonctionne bien.
+
+Le schéma formé par la pierre marquée et Blanc 1 et 3 (appelé contre-*hane*) mérite d’être retenu. On le reverra à la section 15.2.
+
+[p195-1]
+
+Les autres idées ici dépendent fortement du contexte. Le coup sur le nez bâtit de l’influence tout le long du côté supérieur.
+
+[p195-2]
+
+La coupe en 1 peut être une façon de bâtir de l’influence au centre.
+
+[p195-3]
+
+Dans la suite d’une séquence tirée d’une partie de professionnels, les trois pierres marquées servent de sacrifice pour construire au centre. Noir 12 est la forme correcte.
+
+[p195-4]
+
+Noir 12 joué ici est généralement une mauvaise forme, et Blanc gagnera des coups supplémentaires à l’extérieur, parce que Noir souffre maintenant d’un manque de libertés.
+
+[p195-5]
+
+Dans le cas de la fermeture de coin à un point (pierre marquée), Blanc commence normalement par couper. L’idée est de sacrifier deux pierres et aussi de laisser Blanc 5 à l’extérieur. C’est ce que suggère le triangle vide que cela laisse à Noir.
+
+[p195-6]
+
+Quand Blanc saute dehors en 13, ce groupe peut vivre avec un coup de plus dans le coin, et il y a un œil certain.
+
+## 15.2 Un exemple à grande échelle
+
+[p196-1]
+
+Voici une position tirée d’une partie d’amateurs. Ce qui la rend intéressante, ce sont les coups de chapeau de Noir (les pierres marquées). Grâce à eux, Noir a réussi une expansion très rapide de la structure sur le côté inférieur. Blanc doit trouver un moyen immédiat de faire face à sa taille. Blanc A, Noir B est trop bon pour Noir. Blanc doit trouver un plan d’invasion ou de réduction.
+
+L’idée de Noir serait peut-être trop lâche aux yeux d’un professionnel, mais elle oblige Blanc à trouver de bons coups tôt dans la partie.
+
+[p196-2]
+
+Étant donné le sujet de la section 15.1, il est naturel de prêter quelque attention à cette invasion en 4-3. Blanc devrait aussi penser à l’invasion en 3-3 (Blanc 1 en 3). Ce sont là deux façons normales de procéder. Après Blanc 5, le coin blanc de droite est devenu assez gros. La position n’est pas si facile à évaluer après Noir 6 ; mais cette variante se produira-t-elle vraiment ?
+
+[p197-1]
+
+Noir a ici la possibilité de faire ressembler l’invasion à une invasion en 3-3, en jouant 4 de cette façon. Alors les pierres blanches marquées deviennent faibles. Il devrait être facile à Noir de construire le centre en les attaquant.
+
+Nous constatons donc un problème avec les deux invasions courantes : elles offrent à Noir un choix d’options, dont l’une est facile à jouer.
+
+[p197-2]
+
+Les coups de réduction aux points marqués « x » sont à la profondeur que suggère la section 9.3. Ils ne semblent cependant pas avoir un grand effet sur Noir.
+
+[p197-3]
+
+En suivant l’idée, également exposée à la section 9.3, de décaler un coup de réduction vers le côté le plus faible, on pourrait arriver à la proposition que voici. Blanc 1 va un peu plus profond, avec en tête le coup 3 pour couper à travers le saut de cheval. Ce coup attaque effectivement de front la forme la plus mince de Noir. Il faut dire cependant que la forme de Blanc a elle aussi des défauts. Noir poussera immédiatement vers le haut, dans le centre.
+
+[p198-1]
+
+Voici la séquence réellement jouée dans la partie. Noir s’en tire bien. Blanc 3 en 4 serait un coup lourd, qui risquerait de s’attirer des ennuis, Noir jouant des coups qui menacent aussi le coin de gauche. Cependant, Blanc 3 tel qu’il est ici laisse encore des problèmes pour manier le groupe. Du point de vue de la direction, il est clair que le combat se déroule près de la force de Noir, plutôt que près de la position noire plus mince à droite. Blanc se bat au mauvais endroit.
+
+[p198-2]
+
+Blanc a choisi le coup au contact 1, mais le résultat n’a pas été bon. On aurait pu le prévoir d’après la section 15.1 : ce schéma a toutes les chances de très bien fonctionner pour Blanc, mais seulement en présence d’une pierre blanche en W. C’est un indice.
+
+Nous allons proposer une réponse « correcte » pour Blanc dans la position de départ. Jusqu’ici, les coups essayés pour Blanc semblent ou bien être inefficaces, ou bien offrir à Noir un choix excessif. Ce qu’il faut, c’est un coup sur un point clé, qui ait donc un effet sur Noir, mais qui rende le choix ultérieur de la direction de jeu par Noir moins important que dans les variantes montrées jusqu’à présent. Dans le cas des invasions envisagées jusqu’ici, Noir a pu obtenir un bon résultat en bloquant du bon côté.
+
+Le choix entre invasion et réduction penche ici en faveur de l’invasion. Cette décision devrait consister à élaguer les coups inefficaces, par exemple les réductions trop peu profondes du point de vue du comptage (section 13.7), et à privilégier l’examen des invasions conformes aux idées des sections 13.2 à 13.6. Il y a probablement une vraie difficulté, pour les joueurs qui n’ont pas le niveau d’un fort amateur, à jouer avec méthode dans une telle position.
+
+[p199-1]
+
+Examinons ce choix de Blanc 1. Nous considérons que cette idée est le meilleur coup sur le plan conceptuel. L’un des objectifs est la séquence indiquée, liée à la section 15.1 (Blanc peut aussi glisser au point 10-2). D’autre part, Blanc 1 prépare aussi un coup en 2. Noir ne pourra pas empêcher Blanc de faire *sabaki*.
+
+[p199-2]
+
+Noir 6 n’est ici pas bon pour Noir quand la pierre blanche marquée est déjà en position. Nous pouvons y voir Blanc utilisant l’idée de *miai* de la section 13.3. Blanc 1 est le point clé : il s’accorde bien avec cette tactique de contre-*hane* sur le côté, et aussi avec une tactique de coupe croisée dans le coin. Il n’est pas si mauvais d’offrir à Noir des options qui sont de vrais *miai*, plutôt qu’un choix net.
+
+[p199-3]
+
+Si Noir prend naïvement une pierre blanche avec 6 et 8, Blanc pourra pousser ainsi vers le centre. L’échange des pierres marquées est un point négatif pour Blanc, mais la grosse perte de Noir à gauche est évidente.
+
+[p200-1]
+
+[p200-2]
+
+Dans ce cas, le coup au contact en diagonale 2 n’est pas une bonne forme pour Noir. Blanc 3 et 5 ne laissent à Noir aucune très bonne façon de se défendre à la fois contre A et B.
+
+[p200-3]
+
+Il est donc naturel pour Noir d’approcher de l’autre côté, comme dans ce diagramme. Blanc a maintenant une chance d’exploiter la position plutôt mince de Noir au centre. Cependant, couper directement en passant au milieu n’est pas la bonne méthode.
+
+[p200-4]
+
+Blanc fait une coupe croisée avec 3 et 5. Cela laisse les pierres blanches bien placées, et les pierres noires du centre paraissent trop éloignées de l’action. Il y a un bon nombre de variantes. Mais le lecteur aura peut-être le sentiment que les choses commencent à bien tourner pour Blanc.
+
+Il ne serait pas raisonnable pour Blanc d’espérer réduire à néant toute la structure, mais prendre un grand coin améliorerait beaucoup la position de Blanc.
+
+[p201-1]
+
+C’est maintenant la meilleure façon de jouer pour Noir. Blanc doit jouer 9 pour se connecter à l’extérieur, puis Noir 10 prend proprement du territoire. Cependant, le coin de Blanc est devenu substantiel : près de 20 points.
+
+[p201-2]
+
+Noir 10 est ici une erreur notable (il va contre la théorie de la section 13.2, et la forme de la section 7.4). Blanc dispose d’une astuce de fin de partie : Blanc A, Noir B, Blanc C.
+
+### Le sens du sabaki
+
+Il est peut-être plus facile de reconnaître le *sabaki* que de le définir. C’est un but, non un genre de forme. Sa principale caractéristique est qu’avec une séquence de *sabaki*, vous pouvez jouer là où l’adversaire est déjà fort, et obtenir un résultat utile. La technique la plus courante est la création délibérée de pierres dont on peut se défaire ; et le but est un résultat final (le « dénouement ») sous l’aspect d’une forme légère, d’un groupe vivant ou de l’affaiblissement de certaines pierres adverses. Naturellement, cela demande aussi de l’habileté, en plus des bonnes intentions.
+
+Quand vous apprenez à capturer, vous êtes un soldat sur le goban. Quand vous apprenez à compter, vous devenez un homme d’affaires. La connaissance de la forme et du *tesuji* fait de vous un ingénieur, attentif aux questions de structure dans la construction des groupes. Mais la maîtrise du *sabaki* vous élève au rang d’alchimiste, capable de transformer la nature fondamentale des positions.
+
+### Vue d’ensemble
+
+Les joueurs de go, ou du moins les plus réfléchis d’entre eux, expriment souvent le désir d’une compréhension meilleure et plus complète du jeu. Dans certains cas, c’est une véritable faim intellectuelle d’explications. Les auteurs de livres de go peuvent répondre qu’il est bien beau de demander la lune, mais un rien irréaliste : le go est une affaire complexe, sa maîtrise tend à exclure, du moins pour un temps, toute autre considération dans la vie, et il n’y a pas de voie royale.
+
+Les joueurs amateurs, comme les deux auteurs de ce livre, peuvent cultiver leur force au go avec plus de plaisir que ce n’est possible aux joueurs professionnels, qui, eux, en dépendent pour vivre. Par exemple, dans une partie de professionnels, la bonne forme et la technique sont supposées acquises des deux côtés. Faire simplement la forme correcte ne suffit généralement pas pour gagner, les coups justes à eux seuls ne portent pas assez. Un joueur comme Otake Hideo, qui attache un grand prix à la forme, doit l’appuyer sur de profondes ressources de puissance au combat. En fait, sa longue carrière au sommet témoigne de la validité de son approche, remarque qu’il faut nuancer en rappelant les succès d’autres joueurs qui, par exemple, se fient davantage au jugement positionnel ou à la lecture. Mais pour des amateurs, se concentrer sur la bonne forme et les points vitaux, en laissant l’adversaire faire des erreurs de forme ou pousser stérilement la partie vers des schémas sans avantage correspondant, peut être un grand pas en avant vers le domaine du bon jeu.
+
+La forme, en tant que sujet, appartient donc au domaine des grands aspects du go, nécessaires pour progresser vers des niveaux plus élevés, mais qui ne suffisent pas en eux-mêmes à rendre fort. D’autres piliers de ce genre sont la direction de jeu, le jugement, la lecture, l’évaluation des échanges, la théorie des ouvertures. La force se déploie en un éventail de nombreuses compétences. Beaucoup de joueurs peuvent avoir l’impression que la puissance dans le combat à outrance les domine toutes. Quand les parties entrent en ébullition jusqu’aux conflits décisifs, c’est peut-être vrai, s’il n’y a rien d’autre pour départager les positions des joueurs.
+
+En pratique, un combat peut se jouer à une différence d’une liberté, ou à une fraction de forme d’œil, ou à une dernière chance désespérée de couper. Mais il n’y a rien là d’aléatoire. Il n’est pas nécessaire de maîtriser la forme, il suffit d’en saisir les principes de base, pour voir que ces questions relèvent d’une bonne gestion et ne doivent pas être laissées à la chance.

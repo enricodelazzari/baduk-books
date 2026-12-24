@@ -1,0 +1,523 @@
+# Série de problèmes 1 : créer une bonne forme
+
+## Problème 1
+
+[p81-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p82-1]
+
+La réponse B est correcte. Noir doit simplement allonger la chaîne de trois pierres.
+
+[p82-2]
+
+Le coup le plus fort dont dispose alors Blanc est le *hane* en 2, un coup de fin de partie qui vaut environ 13 points.
+
+[wrong]
+
+[p82-3]
+
+Si Noir saute dans le coin (réponse A), Blanc 2 se trouve, par rapport aux pierres marquées, en position de *hane* à la tête de trois pierres.
+
+[p82-4]
+
+Blanc peut capturer le coin avec 4, qui menace 5.
+
+## Problème 2
+
+[p81-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p82-5]
+
+Noir doit jouer la connexion pendante (réponse B).
+
+[p82-6]
+
+Noir a alors la possibilité de jouer la coupe à l’extérieur en 5, avant de se soucier de la sécurité du groupe.
+
+[wrong]
+
+[p82-7]
+
+Descendre (réponse A) est une mauvaise forme. Si Blanc attaque immédiatement, Noir ne survit que de justesse et Blanc gagne de l’influence.
+
+[p82-8]
+
+Le plan de Noir qui consiste à abandonner deux pierres, comme ici, est mauvais, puisque les points de coupe « x » disparaissent.
+
+## Problème 3
+
+[p83-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p84-1]
+
+Noir doit sauter en 1 (réponse A). C’est un exemple de forme légère.
+
+[p84-2]
+
+Si Blanc coupe en 2, Noir peut, indépendamment de tout escalier, abandonner une pierre et presser avec 3 et ainsi de suite.
+
+*Note de cette édition : dans le livre, le numéro 10 manque. Ici, Blanc 10 connecte là où 8 a pris une pierre, ce qui est le seul coup qui ait un sens.*
+
+[wrong]
+
+[p84-3]
+
+La réponse B, la connexion pendante, est une forme lourde.
+
+[p84-4]
+
+Blanc peut jouer 2, puis attendre une occasion de couper avec C, Noir D, Blanc E.
+
+## Problème 4
+
+[p83-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p84-5]
+
+Ici encore, la bonne réponse est B, le saut d’un point. Noir doit jouer léger, en visant le point C, sans se soucier de 2 et 4 dans le diagramme suivant.
+
+[p84-6]
+
+Le point faible laissé en D n’est pas si grave.
+
+[wrong]
+
+[p84-7]
+
+Allonger (réponse A) est une forme lourde.
+
+[p84-8]
+
+Il est facile pour Blanc de prendre de l’avance sur Noir dans le combat de fuite.
+
+## Problème 5
+
+[p85-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p86-1]
+
+Noir doit faire la forme en table (réponse B). C’est une bonne forme. Dans cette position, Noir doit penser avant tout à sortir vers le centre.
+
+[p86-2]
+
+Ce résultat serait bon pour Noir (8 connecte).
+
+[wrong]
+
+[p86-3]
+
+Noir A laisse une forme incomplète. Blanc 2 est évident et c’est le meilleur coup.
+
+[p86-4]
+
+Ensuite, 3 est le coup correct pour Noir, mais ce n’est naturellement pas une très bonne forme.
+
+## Problème 6
+
+[p85-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p86-5]
+
+Le bon coup dans ce cas est la pression en saut de cheval (réponse A).
+
+[p86-6]
+
+Noir sort rapidement, et pourra bientôt attaquer les pierres blanches marquées.
+
+[wrong]
+
+[p86-7]
+
+Dans ce cas, la forme en table A est lente.
+
+*Note de cette édition : la forme en table est la réponse B ; le livre porte ici A par erreur.*
+
+[p86-8]
+
+Blanc devance Noir et prend du territoire.
+
+## Problème 7
+
+[p87-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p88-1]
+
+Noir doit jouer le coup en diagonale (réponse B). Il défend du territoire.
+
+[p88-2]
+
+Si Blanc prend le temps de capturer deux pierres noires avec 2 et 4, Noir prend du profit ailleurs.
+
+[wrong]
+
+[p88-3]
+
+La forme en table (réponse A) est ici un mauvais coup. La forme de Noir est inefficace.
+
+[p88-4]
+
+Blanc peut échanger 2 contre 3 et s’en satisfaire.
+
+## Problème 8
+
+[p87-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p88-5]
+
+Dans ce problème, la forme en table (réponse A) est la meilleure.
+
+[p88-6]
+
+Elle prépare le sauvetage de la pierre noire isolée montrée ici.
+
+[wrong]
+
+[p88-7]
+
+Sauter en B donne dans ce cas une forme lâche.
+
+[p88-8]
+
+Blanc pousse vers le haut en 2 puis joue 4 : Noir est en difficulté. Noir 3 est donc mauvais, bien qu’il soit sur un point de la bosse. Comme la pierre de coupe marquée semble elle aussi maintenant sur le point d’être engloutie, il apparaît que Noir a privilégié la mauvaise direction.
+
+## Problème 9
+
+[p89-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p90-1]
+
+Le coup au contact (réponse B) est ici la manière pour Noir de faire bonne forme.
+
+[p90-2]
+
+Dans la suite montrée, Noir est sorti vers le centre, et Blanc a un point de coupe à gérer.
+
+[wrong]
+
+[p90-3]
+
+Simplement sauter vers l’extérieur (réponse A) est lent.
+
+[p90-4]
+
+Noir s’enfuit vers le centre, mais reste exposé à la poursuite de l’attaque.
+
+## Problème 10
+
+[p89-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p90-5]
+
+Le coup au contact (réponse B) est là encore le bon coup (le coup au contact de l’autre côté de la même pierre est bon lui aussi).
+
+[p90-6]
+
+Ce Blanc 2 n’est pas un problème, puisque Noir sort vers le centre avec une bonne forme.
+
+[wrong]
+
+[p90-7]
+
+Si Noir répond en A, il est facile pour Blanc de trouver d’autres coups d’attaque, comme dans le diagramme suivant.
+
+[p90-8]
+
+## Problème 11
+
+[p91-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p92-1]
+
+Noir a intérêt ici à choisir la coupe croisée (réponse A).
+
+[p92-2]
+
+En abandonnant une pierre, Noir peut s’assurer un peu de forme à gauche puis jouer 7.
+
+[wrong]
+
+[p92-3]
+
+Le problème de la réponse B, ici la bosse, est que Noir se retrouve avec une forme rigide.
+
+[p92-4]
+
+Noir n’a plus la possibilité de répondre à 2 en C ou en D. Blanc a aussi la possibilité de connecter en 5 avec 4, pour obtenir de la force au centre.
+
+## Problème 12
+
+[p91-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p92-5]
+
+La réponse correcte est B, le coup au contact sous la fermeture de coin de Blanc.
+
+[p92-6]
+
+Dans le résultat montré, les deux pierres marquées de Blanc sont devenues une cible à attaquer.
+
+[wrong]
+
+[p92-7]
+
+Simplement connecter (réponse A) est lourd et sans forme.
+
+[p92-8]
+
+Quand Blanc joue 2, un combat difficile attend Noir.
+
+## Problème 13
+
+[p93-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p94-1]
+
+La réponse correcte est B, qui barre à Blanc le chemin direct vers le centre.
+
+[p94-2]
+
+Noir n’a rien à craindre dans ce diagramme, pas plus que si Blanc 2 est joué un point à gauche.
+
+[wrong]
+
+[p94-3]
+
+Simplement allonger vers l’arrière est une forme molle.
+
+[p94-4]
+
+Plus tard, Blanc pourra peut-être couper Noir en bonne forme, avec le saut de cheval 2.
+
+## Problème 14
+
+[p93-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p94-5]
+
+Dans ce cas, Noir doit allonger (réponse A). Cela met pour le moment en sûreté le groupe du côté gauche.
+
+[p94-6]
+
+S’il se produit quelque chose comme ce diagramme, Noir s’est stabilisé des deux côtés.
+
+[wrong]
+
+[p94-7]
+
+Faire *hane* ici, c’est courir au désastre immédiat.
+
+[p94-8]
+
+Avec 2, Blanc menace d’un snap-back pour capturer les pierres de coupe. Le résultat jusqu’à 6 est très mauvais pour Noir.
+
+## Problème 15
+
+[p95-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p96-1]
+
+La réponse B, avec une intention de sacrifice, est ici correcte du point de vue de la forme.
+
+[p96-2]
+
+Dans ce diagramme, Blanc est déjà en mauvaise forme.
+
+[wrong]
+
+[p96-3]
+
+Simplement allonger est moins efficace.
+
+[p96-4]
+
+Faire *atari* est une erreur de débutant : Blanc n’a aucune raison de sauver les deux pierres marquées.
+
+## Problème 16
+
+[p95-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p96-5]
+
+Dans ce cas, le saut en A tombe sur le point clé de la fermeture de coin de Blanc.
+
+[p96-6]
+
+Si Blanc essaie immédiatement de couper Noir, comme ici, Noir se contentera volontiers d’un échange.
+
+[wrong]
+
+[p96-7]
+
+Le coup d’épaule Noir 1 de ce diagramme n’est pas si bon. Blanc prend le point clé 2.
+
+[p96-8]
+
+Une fois que Noir a fait forme comme indiqué, Noir 1 rapièce.
+
+## Problème 17
+
+[p97-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p98-1]
+
+Ici, le coup d’épaule en A est le meilleur pour Noir.
+
+[p98-2]
+
+Il est naturel que Blanc pousse avec 2 ; mais alors Noir développe une bonne forme avec 3. Noir est maintenant à l’aise pour répondre à Blanc C par Noir D.
+
+[wrong]
+
+[p98-3]
+
+Le saut d’un point donne ici une forme lâche.
+
+[p98-4]
+
+Avec 2, Blanc peut laisser à Noir un groupe flottant, lourd et sans yeux. Le coup tranchant 4 est même possible.
+
+## Problème 18
+
+[p97-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p98-5]
+
+La réponse B est le point clé de cette forme.
+
+[p98-6]
+
+Comme le montre ce diagramme, ce serait aussi la meilleure place que Blanc pourrait occuper pour l’attaquer.
+
+[wrong]
+
+[p98-7]
+
+Ici, le coup d’épaule Noir 1 n’est pas une bonne idée.
+
+[p98-8]
+
+Rien qu’en poussant vers le haut, Blanc peut faire paraître redondante la forme de Noir : les trois pierres marquées sont trop près les unes des autres.
+
+## Problème 19
+
+[p99-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p100-1]
+
+Le coup B, la bosse, est ici une bonne forme.
+
+[p100-2]
+
+En sacrifiant une pierre, Noir peut sortir de son enfermement, et en même temps faire des pierres blanches marquées un groupe faible.
+
+[wrong]
+
+[p100-3]
+
+Si Noir descend en A pour empêcher Blanc de se connecter le long du bord, le coup intercalé Blanc 2 cause des ennuis immédiats.
+
+[p100-4]
+
+Noir ne peut pas défendre à la fois C et D.
+
+## Problème 20
+
+[p99-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p100-5]
+
+Noir doit jouer A immédiatement.
+
+[p100-6]
+
+Si Blanc joue 2, Noir peut répondre en 3 et 5. Comme les pierres noires marquées ne sont pas très importantes, Noir a une bonne forme : Blanc n’a pas de bonne façon de combiner les coupes C et D.
+
+[wrong]
+
+[p100-7]
+
+Descendre en B, c’est jouer à courte vue.
+
+[p100-8]
+
+Blanc 2 peut causer des ennuis maintenant ou à l’avenir, en E ou en F.

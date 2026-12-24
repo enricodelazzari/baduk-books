@@ -1,0 +1,175 @@
+# Chapitre un : les formes en table
+
+## 1.1 Trois formes fortes
+
+Ce chapitre présente un certain nombre de formes fortes. La forme forte n’est pas la seule sorte de bonne forme, mais c’est un point de départ.
+
+[p11-1]
+
+La forme en *table* élémentaire.
+
+[p11-2]
+
+La *double table*, une forme d’œil parfaite, constituée de deux formes en table superposées, la seconde étant marquée.
+
+[p11-3]
+
+Le *nœud de bambou*, qui ne diffère de la forme en table que par la pierre marquée.
+
+[p11-4]
+
+Quand Blanc joue 2 ici, le groupe blanc se développe avec une forme parfaite.
+
+[p11-5]
+
+Si la stratégie de Blanc exige ensuite de pousser au centre, les coups sont faciles à trouver, et la pierre marquée est exactement à sa place.
+
+## 1.2 Construire des tables
+
+[p12-1]
+
+Noir construit une forme en table. Le saut d’un point de Noir en sort renforcé.
+
+[p12-2]
+
+Maintenant, Blanc va probablement occuper le point clé pour les yeux.
+
+[p12-3]
+
+Noir joue avec 5 la solide forme du nœud de bambou, pour empêcher Blanc de se connecter le long du bord.
+
+[p12-4]
+
+Sans la pierre blanche sur le côté, Noir pourrait plutôt jouer de cette façon. Le point de coupe en A subsiste, Noir 5 sert à retirer une liberté à la chaîne blanche de deux pierres, et Noir a la possibilité de faire un œil en jouant en B.
+
+[p12-5]
+
+Comme Blanc a mauvaise forme, il est difficile de répondre à Noir 1 ici. Blanc ne peut pas s’en sortir à son avantage dans ce combat. Le point de coupe réclame donc une défense immédiate.
+
+[p12-6]
+
+Dans certains cas, Noir peut même mettre en place un *ko* tenace.
+
+[p13-1]
+
+Voyez au contraire ce qui peut se passer si Noir joue 3 comme ici.
+
+[p13-2]
+
+Si Blanc continue en sacrifiant une pierre, le résultat de Noir est un échec du point de vue de la forme : la pierre noire marquée ne travaille guère, elle est beaucoup trop près d’un groupe noir désormais fort. L’efficacité est un facteur essentiel au go.
+
+[p13-3]
+
+Dans d’autres circonstances, Noir peut choisir un plan différent.
+
+[p13-4]
+
+L’intention est de sacrifier une pierre. Dans ce diagramme, Blanc 8 connecte en dessous de 4. Après Noir 9, le groupe noir a développé une bonne forme au centre ; et l’échange antérieur des deux pierres marquées favorise clairement Noir. La capture d’une seule pierre avec 4 et 6 est une forme célèbre (voir l’encadré ci-dessous).
+
+### Le ponnuki
+
+[p13-5]
+
+Cette forme forte, qui résulte de la capture d’une seule pierre au centre du goban, s’appelle *ponnuki*. Un proverbe dit qu’**un ponnuki vaut trente points**.
+
+En gros, cela signifie que les trois coups blancs (en net, puisque Noir s’est fait capturer une pierre) qui composent la forme valent dix points chacun. C’est normal pour des coups de milieu de partie. Mais si le *ponnuki* est confiné, comme dans l’exemple montré juste au-dessus, son influence est moindre, et sa valeur aussi.
+
+Quand il apparaît au centre du goban, un *ponnuki* peut avoir une influence considérable.
+
+[p14-1]
+
+Voici une position courante dans laquelle Blanc peut faire un bon échange en réalisant un *ponnuki*, au prix de nombreux points dans le coin. La pleine valeur de Blanc 2 et 4 apparaîtra dans les combats du milieu de partie.
+
+[p14-2]
+
+Ici, après une invasion en 3-3, il devrait être préférable pour Blanc de capturer la pierre isolée, comme ici, même si Noir reprend ensuite le coin. Le groupe blanc formé par le *ponnuki* est tout à fait robuste : il a déjà une bonne forme d’œil, et Blanc n’a probablement pas besoin d’y ajouter une pierre immédiatement.
+
+[p14-3]
+
+Dans ce diagramme, Blanc prend le coin, mais Noir a une bonne influence extérieure. Quand Noir capture avec 6, il s’agit de retirer du goban une pierre prise en escalier, avant qu’un brise-escalier ne soit joué. Ce coup forme aussi un *ponnuki*. Noir a un point de coupe, mais par ailleurs une forme épaisse, utile au combat.
+
+La valeur de 30 points que le proverbe attribue à un *ponnuki* doit être nuancée, comme nous l’avons vu, quand il est empêché d’exercer toute son influence ; mais aussi quand il est trop près d’une autre influence.
+
+## 1.3 La faiblesse à l’intercalage
+
+[p15-1]
+
+La forme en table est parfois moins bonne que ne le serait le nœud de bambou, parce qu’elle présente une *faiblesse à l’intercalage*. Dans ce cas, Noir est impuissant quand Blanc s’intercale au point clé 1.
+
+[p15-2]
+
+Il n’y a aucun moyen de couvrir les trois coupes A, B et C.
+
+[p15-3]
+
+Une forme apparentée se voit souvent dans la tactique de l’escalier lâche. Blanc peut capturer Noir.
+
+[p15-4]
+
+Le placement 1 se trouve au point qui correspond à la faiblesse à l’intercalage.
+
+[p15-5]
+
+Supposons que Blanc manque l’occasion de l’escalier lâche et sorte plutôt en rampant en 1. Noir doit alors faire un nœud de bambou.
+
+[p15-6]
+
+La faiblesse de la forme en table face à Blanc 5 est évidente. Le point faible en 5 est resté : seule change la méthode pour l’exploiter (Blanc 3 en 5 est une bonne forme, mais ne capture pas les pierres de coupe de Noir).
+
+## 1.4 La table haute
+
+[p16-1]
+
+Nous appelons cette forme plus étendue la *table haute*.
+
+[p16-2]
+
+Blanc 4 fait bonne forme pour les pierres qui filent vers le centre.
+
+[p16-3]
+
+La table haute peut demander une modification, pour être plus solide sur le flanc. Quand Blanc veut mettre l’accent sur le côté supérieur, voici une bonne manière de faire.
+
+[p16-4]
+
+Jouer 1 de cette façon permet à Noir 2 de mettre à nu quelques points faibles.
+
+[p16-5]
+
+Ici, Noir a des ennuis dès que Blanc joue au point clé 6.
+
+[p16-6]
+
+Quand on développe un mur de deux pierres au centre, le saut de deux points demande plus de prévoyance que le saut d’un point. Après Blanc 2, Noir peut juger nécessaire de se renforcer, par un coup comme A ou B.
+
+[p16-7]
+
+Si Noir ne saute ici que jusqu’en 1, le coup 2 comme le coup 3 fait ensuite bonne forme.
+
+## 1.5 Au-delà des formes en table
+
+[p17-1]
+
+Ici, Noir peut sauter vers l’extérieur plutôt que de compléter la forme en table en A, en considérant l’échange des deux pierres marquées comme un pur gain.
+
+[p17-2]
+
+Cette séquence (Blanc 9 connecte), qui mise sur la capture de pierres, est épouvantable pour Blanc.
+
+[p17-3]
+
+Avec 1, qui induit 2, puis 3 plutôt que A, Blanc fait une forme plus légère.
+
+[p17-4]
+
+Noir continue d’attaquer au point clé, mais Blanc est prêt à sacrifier toutes les pierres marquées pour obtenir de la force vers l’extérieur.
+
+[p17-5]
+
+Dans ce cas, Blanc 1 sort plus rapidement vers le centre que A.
+
+[p17-6]
+
+Noir ne peut rien gagner à une coupe immédiate. Il y a un petit gain en prisonniers, mais une grosse perte à venir en haut.
+
+Le thème commun ici est le jeu léger, avec sacrifice quand il est approprié, plutôt que les vertus de solidité de la forme en table.

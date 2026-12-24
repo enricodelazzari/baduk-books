@@ -1,0 +1,169 @@
+# Chapitre huit : Les mystères du contact-extension
+
+## 8.1 Les points de coupe courants
+
+[p114-1]
+
+Noir joue ce schéma de contact-extension pour devenir solide et franchir la ligne de gain. Mais en réalité, il laisse un certain nombre de points de coupe (A pour Blanc, D après Blanc B, Noir C, et E pour Noir).
+
+[p114-2]
+
+Coups pièges (le point de coupe de Blanc compte énormément). Un combat de *ko*, et Noir a une menace en A.
+
+[p114-3]
+
+Après Noir 14, Blanc est ici en difficulté.
+
+[p115-1]
+
+Pousser tout droit sans finesse est d’ordinaire mauvais pour Noir (à moins que Blanc ne souffre d’une mauvaise forme liée au *hane*, à cause d’une pierre noire sur un point « x »).
+
+[p115-2]
+
+Le coup en diagonale 1, ici, plus subtil et normalement meilleur, menace de couper en 3.
+
+[p115-3]
+
+Une astuce tactique pour Blanc dans cette forme.
+
+[p115-4]
+
+Quand Blanc a déjà en place l’extension avec la pierre marquée et qu’il est coupé en 1, il doit jouer 2 plutôt que 3, pour éviter la surconcentration et donner à Noir une mauvaise forme. Blanc a maintenant des coups forçants en A ou en B.
+
+[p115-5]
+
+Si Blanc pousse vers le centre, Noir doit jouer 2, question d’amour-propre. Blanc coupe alors avec 3, et Noir se défend en bonne forme avec 4. Blanc 9 est une idée possible, qui vise A et B.
+
+[p115-6]
+
+Blanc 5 met en place une tactique de verrou de *ko* (section 5.6), mais Noir l’évite. Noir doit maintenant attaquer avec vigueur sur le côté supérieur, puisque Blanc a fait une belle forme à gauche.
+
+## 8.2 La double approche
+
+[p116-1]
+
+Noir 2 en réponse à la seconde approche de Blanc en 1 est une ouverture vénérable. Noir 6 est tout à fait sûr, puisque Blanc 1 est sur la troisième ligne.
+
+[p116-2]
+
+Dans la plupart des cas, cette séquence de coupe est une perte pour Blanc.
+
+[p116-3]
+
+La séquence classique, avec plusieurs coups qui pourraient facilement vous échapper ; par exemple, Noir 10 en réponse à Noir 9 évite une coupe possible.
+
+*Note de cette édition : dans le diagramme, 9 est joué par Blanc.*
+
+[p116-4]
+
+Le sens de 16 est d’empêcher cette attaque par la pince.
+
+[p116-5]
+
+Blanc ne doit pas faire *atari* (pierre marquée), sans quoi la pince échoue : Noir 4 empêche Blanc A.
+
+[p116-6]
+
+Noir peut jouer 1 à la place pour couvrir le point faible dans le coin. Blanc en 2 permet donc à Noir de prendre *sente*. Il est peut-être difficile de qualifier Blanc 2 d’erreur, indépendamment du reste du goban.
+
+## 8.3 L’attaque par la tenaille haute
+
+[p117-1]
+
+Noir 1 est ici une forme d’attaque fondamentale, lorsque pour une raison ou une autre Blanc néglige de s’étendre le long du côté supérieur. Blanc doit décider ce qui importe le plus : vivre sur le côté ou s’enfuir.
+
+[p117-2]
+
+N’importe lequel des coups de A à E peut à l’occasion convenir en réponse.
+
+[p117-3]
+
+Le plus habituel est de s’enfuir avec 2 et 4 dans ce diagramme. Cela demande toutefois quelques explications.
+
+[p117-4]
+
+L’explication se trouve dans le peep, joué conformément à la section 7.7. La ressource dont Blanc dispose avec 2 et 4, pour prendre *sente*, est la raison pour laquelle Blanc se résigne à faire un triangle vide. Voici un autre cas où l’on pousse dans un saut de cheval (section 7.6). En fait, Noir devrait jouer 3 en 4, pour résister.
+
+[p117-5]
+
+La réponse B implique que Blanc devra ici réagir passivement à 5,
+
+[p117-6]
+
+puisque la même idée se heurte à une mauvaise forme avec 10 et à un combat de *ko* désespéré.
+
+[p118-1]
+
+Parmi les façons de chercher à vivre, Blanc C est facile à comprendre. Blanc se fait de la place pour des yeux, tout en laissant à Noir quelques points de coupe.
+
+[p118-2]
+
+Une autre option est le double *hane* avec 6 ici, pour déboucher au centre.
+
+[p118-3]
+
+Blanc D cherche à faire une coupe croisée puis à vivre sur le bord.
+
+[p118-4]
+
+Puisque Noir 7 en A est un échec tactique, et que 7 en B mène Noir à une forme médiocre et plutôt lourde après Blanc A, c’est une tactique raisonnable ; Noir 7 doit calmement s’allonger comme indiqué, et laisser les décisions à Blanc.
+
+[p118-5]
+
+Glisser jusqu’en E est peut-être la façon de jouer la plus simple pour Blanc.
+
+[p118-6]
+
+Ce coup anticipe Noir 3 et 5, qui coupent une pierre. Blanc a concédé à Noir l’influence au centre, mais les points A et B lui offrent désormais des moyens utiles d’attaquer la forme de Noir. Cette dernière façon de jouer est celle qui se rapproche le plus de l’idée de risque calculé, qui sera présentée au début du chapitre 12. Blanc devrait en tout cas réfléchir à deux fois avant de permettre à Noir d’attaquer de cette manière.
+
+## 8.4 La tenaille haute comme bonne forme
+
+[p119-1]
+
+La tenaille haute est polyvalente et se retrouve dans d’autres ouvertures. Ici, Noir 2 permet Noir 4 et 6, qui la laissent parfaitement placée.
+
+[p119-2]
+
+Cette variante vient de recherches récentes ; Noir continuera en A ou en B.
+
+[p119-3]
+
+Quand Blanc 7 envahit plutôt le coin, après Noir 10 la tenaille se trouve sur un point « centre de trois pierres » (section 4.6),
+
+[p119-4]
+
+comme le révèle ce diagramme.
+
+## 8.5 L’attaque par la tenaille basse
+
+[p119-5]
+
+Noir pourrait aussi jouer 1 sur la troisième ligne, peut-être quand il est un peu plus fort localement.
+
+[p119-6]
+
+La manière classique. Noir pourrait maintenant faire un peep en A ou en B, mais il semble avoir un besoin assez urgent d’un coup en C.
+
+[p120-1]
+
+Blanc ne doit pas tomber dans le piège de jouer 2 de cette façon. Ici, le coup intercalé de Noir en 3 est fort.
+
+[p120-2]
+
+Blanc 4 joué de cette façon signifie que Noir coupe en A ou en B.
+
+[p120-3]
+
+Par conséquent, Blanc 4 doit être de l’autre côté, ce qui mène à des complications. Après 15, Noir a un escalier (A) ou un filet et un pressage (B).
+
+[p120-4]
+
+Dans cette autre variante, Blanc ne peut pas raisonnablement percer vers l’extérieur.
+
+[p120-5]
+
+Ne marche pas : Blanc ne fait que créer de plus en plus d’influence pour Noir.
+
+La tenaille basse est plus sévère pour Blanc, mais c’est une moins bonne forme et potentiellement un coup excessif, puisque la pierre de tenaille peut être exposée à une contre-attaque.
+
+Ces variantes tactiques sont donc peut-être trompeuses. Dans les parties de professionnels, l’une ou l’autre tenaille peut être employée, selon les exigences de la position sur l’ensemble du goban.

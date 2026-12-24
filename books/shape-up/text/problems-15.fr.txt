@@ -1,0 +1,183 @@
+# Série de problèmes 3 : Problèmes de forme avancés
+
+## Problème 1
+
+[p205-1]
+
+À Noir de jouer.
+
+[right]
+
+[p206-1]
+
+[p206-2]
+
+Le coup d’épaule Noir 1 fixe d’abord la forme sur le côté supérieur. Les deux diagrammes montrent Noir en position de barrer le côté droit.
+
+## Problème 2
+
+[p205-2]
+
+À Noir de jouer.
+
+[right]
+
+[p206-3]
+
+L’allongement tout simple est un bon coup. Ensuite, Noir peut attaquer sur le côté droit.
+
+[wrong]
+
+[p206-4]
+
+Noir 1 est ici lourd, et laisse encore subsister la coupe en A.
+
+## Problème 3
+
+[p205-3]
+
+À Noir de jouer.
+
+[right]
+
+[p206-5]
+
+Dans ce cas, Noir doit jouer serré au point de la bosse. Après 5, Blanc ne peut pas tenir le coin et défendre le côté.
+
+[wrong]
+
+[p206-6]
+
+Jouer dans le coin est lâche ; Noir a encore besoin de 3.
+
+## Problème 4
+
+[p205-4]
+
+À Noir de jouer.
+
+[right]
+
+[p206-7]
+
+[p206-8]
+
+Voici un exemple de forme faible pour Blanc. Noir fait une coupe croisée avec 1 et 3, et parvient à faire irruption.
+
+## Problème 5
+
+[p207-1]
+
+À Noir de jouer.
+
+[right]
+
+[p208-1]
+
+Le saut au centre de trois pierres est correct et mène à un *ko*. Noir 11 est une menace locale.
+
+[wrong]
+
+[p208-2]
+
+Noir se met en mauvaise forme et s’attire des ennuis.
+
+## Problème 6
+
+[p207-2]
+
+À Noir de jouer.
+
+[right]
+
+[p208-3]
+
+[p208-4]
+
+Noir doit couper en 1, ce qui élargit le champ d’action. Dans l’une et l’autre variante, Noir 5 devient un bon coup. Noir 1 fait office de sonde utile.
+
+## Problème 7
+
+[p207-3]
+
+À Noir de jouer.
+
+[right]
+
+[p208-5]
+
+[p208-6]
+
+La pince Noir 1 fait une bonne forme. Les tentatives ultérieures de Blanc pour couper Noir sont infructueuses : dans les deux cas, jusqu’à Noir 9, Blanc n’arrive à rien.
+
+## Problème 8
+
+[p207-4]
+
+À Noir de jouer.
+
+[right]
+
+[p208-7]
+
+[p208-8]
+
+Le saut de deux points en 1 est bon dans ce cas. Les diagrammes montrent deux façons de tenir en échec les attaques de Blanc.
+
+## Problème 9
+
+[p209-1]
+
+À Noir de jouer.
+
+[right]
+
+[p210-1]
+
+[p210-2]
+
+Le saut en diagonale 1 met en place des *miai* en A et en 3 du premier diagramme.
+
+## Problème 10
+
+[p209-2]
+
+À Noir de jouer.
+
+[right]
+
+[p210-3]
+
+[p210-4]
+
+Le saut de cheval 1 met en place des *miai* sur le côté gauche et le côté supérieur.
+
+## Problème 11
+
+[p209-3]
+
+À Noir de jouer.
+
+[right]
+
+[p210-5]
+
+Noir doit faire la connexion solide en gradins 1. Ensuite, Noir peut couper et combattre Blanc en bonne forme.
+
+[p210-6]
+
+Blanc dispose de cette autre façon de jouer. Ces deux résultats sont raisonnables ; ce que Noir ne doit pas laisser à Blanc, c’est l’occasion de couper ou de jouer des coups forçants.
+
+## Problème 12
+
+[p209-4]
+
+À Noir de jouer.
+
+[right]
+
+[p210-7]
+
+[p210-8]
+
+Le coup au contact Noir 1 fonctionne bien pour le *sabaki*. Dans ces deux variantes, Noir devient fort.

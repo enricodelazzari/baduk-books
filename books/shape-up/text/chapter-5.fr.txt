@@ -1,0 +1,197 @@
+# Chapitre cinq : le jeu rapproché 2
+
+## 5.1 Coups d’approche et lignes de gain
+
+Les coups d’approche (*kakari* en japonais) sont les premiers éléments de l’ouverture que l’on apprend. Ils peuvent se produire n’importe où sur le goban.
+
+[p64-1]
+
+[p64-2]
+
+Là où ils se produisent, il y a une confrontation de part et d’autre d’une *ligne de gain*, marquée dans ces diagrammes. Une façon d’obtenir un avantage local est de repousser votre adversaire par rapport à ces lignes.
+
+[p64-3]
+
+[p64-4]
+
+Ces coups, qui sont les *coups au contact avec appui* classiques, présentent alors un intérêt de premier plan. Dans chaque cas, Noir 1 cherche à obtenir l’avantage maximal, mesuré par le franchissement de la ligne de gain, tout en restant assez près de la pierre noire initiale pour tirer un certain bénéfice de sa proximité. En raison de leur importance, et de la variété des résultats possibles, nous consacrons deux pages à chacun d’eux.
+
+## 5.2 Répondre au contact par l’extérieur
+
+[p65-1]
+
+Quand Noir joue 1, Blanc a le choix entre les réponses A à D.
+
+[p65-2]
+
+Ce diagramme, après que Blanc a joué A, mène à un combat de coupe croisée (section 7.1).
+
+[p65-3]
+
+La réponse B est un coup de butoir (section 4.5) et donc en général une mauvaise forme.
+
+[p65-4]
+
+Après C, Noir peut continuer avec P, Q, R, S ou T.
+
+[p65-5]
+
+La réponse P permet à Blanc de donner à Noir un triangle vide, mais elle consolide bel et bien au-delà de la ligne de gain. Ce schéma se voit parfois, quand les deux pierres initiales sont sur la troisième ligne.
+
+[p65-6]
+
+Après Q, qui est une idée plus normale, Blanc peut connecter solidement ; mais il pourrait aussi jouer plutôt l’un des points « x », pour couvrir indirectement la coupe, ou pointer en « y ».
+
+[p66-1]
+
+Une idée normale est que Noir allonge en 1, ce qui est une façon d’entrer dans le schéma de contact-extension élémentaire. Noir 3 en A crée une mauvaise forme pour les deux.
+
+[p66-2]
+
+La réponse S est une technique à usage particulier, employée ici pour vivre rapidement.
+
+[p66-3]
+
+Blanc doit faire *atari* en 2, et laisser Noir vivre petit et en *gote*. Noir A sera gros plus tard.
+
+[p66-4]
+
+Voici un cas typique de la réponse T. Blanc 4 semble accorder la vie à Noir trop facilement, étant donné que Noir a joué ailleurs ici. Ces deux exemples se rattachent à la matière de la section 12.1.
+
+[p66-5]
+
+Il reste à examiner Blanc 2 ici, la réponse D de la liste d’origine. Quand Blanc attaque et que Noir défend, Blanc peut choisir cette manière de faire pour donner à Noir le moins d’aide possible. Si Blanc a de toute façon besoin du point 2, c’est théoriquement juste (cf. section 13.2).
+
+[p66-6]
+
+Blanc peut maintenant continuer avec 4 en l’un des points A à D de ce diagramme ; mais Blanc a aidé Noir à faire bonne forme avec 3, et le point de coupe de Blanc subsiste.
+
+## 5.3 Répondre au contact par-dessus
+
+[p67-1]
+
+Les réponses normales de Blanc sont ici A à D. (Cf. aussi la section 4.4, pour une forme à éviter.)
+
+[p67-2]
+
+On peut dire que Blanc en A dépend de l’escalier de ce diagramme.
+
+[p67-3]
+
+Si cet escalier est favorable à Blanc, et que Noir doit faire *atari* par-dessus, Blanc s’en tire bien en raison des points de coupe marqués « x ».
+
+[p67-4]
+
+Blanc en B simplifie le développement en un échange d’influence.
+
+Quand Blanc répond en C, deux schémas types peuvent se présenter.
+
+[p67-5]
+
+La forme contact-blocage que fait Noir 3 est une ouverture de coin, dans laquelle Noir 7 est important pour protéger la faiblesse sur le « nez » dans le coin (voir la section 4.3).
+
+[p67-6]
+
+De nouveau le schéma de contact-extension, que nous avons rencontré à la section 5.2 sous une autre forme.
+
+[p68-1]
+
+[p68-2]
+
+Pour comprendre le schéma de contact-extension en termes de ligne de gain, comparez-le avec le coup de chapeau (pierre marquée). On peut dire que Noir a franchi la ligne de gain, mais qu’il a aussi fait une forme plus forte, et donné à Blanc un point de coupe.
+
+[p68-3]
+
+Avant d’allonger dans le schéma de contact-extension, on peut jouer le point de la bosse (3 dans ce diagramme). Dans ce cas, Noir laisse derrière lui l’utile séquence de coupe Noir A, Blanc B, Noir C.
+
+[p68-4]
+
+Voici une course aux libertés possible en perspective. Blanc 6 sauve le coin, mais Noir peut jouer à l’extérieur des coups utiles qui affectent la pierre blanche marquée.
+
+Avec la réponse D de Blanc, il est facile pour Noir de prendre le point de la bosse.
+
+[p68-5]
+
+Ici, Noir 1 est un coup reconnu quand Noir essaie de rendre Blanc surconcentré sur le bord inférieur (nous y reviendrons à la section 7.2).
+
+[p68-6]
+
+Noir 1 est une idée légère, qui convient à certains combats défensifs.
+
+## 5.4 Les formes retenues
+
+[p69-1]
+
+Ce coup de butoir ne sert qu’à des fins particulières. Il ne vise pas à franchir la ligne de gain. Il perd en influence, parce que Noir 1 se retrouve si près de Blanc.
+
+[p69-2]
+
+Le contact en diagonale représente encore une certaine perte, et doit servir à attaquer. Dans chaque cas, Noir 1 est une concession locale.
+
+[p69-3]
+
+Le *poteau d’acier* fonctionne parfois bien, quand Noir peut défendre du territoire à gauche et aussi attaquer à droite.
+
+[p69-4]
+
+Le *balayage* est un coup qui travaille davantage, mais il a une faiblesse en A (voir la section 7.5).
+
+[p69-5]
+
+[p69-6]
+
+Ce sont des coups constructifs, pour l’influence ou le territoire central. Ils ne visent qu’un résultat raisonnable, en repoussant l’adversaire. En fait, il y a de réelles vertus aux coups qui laissent l’adversaire se demander comment bâtir sa puissance.
+
+## 5.5 Coups au contact sans appui et coups d’angle
+
+[p70-1]
+
+[p70-2]
+
+Ces deux sortes d’approches immédiates ont en commun qu’une réponse est très urgente, et que les lignes de gain marquées doivent dans la plupart des cas être disputées.
+
+En général, il ne faut ni craindre des coups aussi rapprochés, ni les ignorer quand ils sont joués.
+
+[p70-3]
+
+Le *hane* de Noir 2 est la manière combative de répondre. Noir 4 est ensuite la façon de consolider le gain territorial.
+
+[p70-4]
+
+Blanc peut fort bien faire une coupe croisée. Le combat après une coupe croisée est traité aux sections 7.1 et 7.2.
+
+[p70-5]
+
+Dans le cas du coup d’angle, Noir peut une fois de plus pousser à travers la ligne de gain.
+
+[p70-6]
+
+De nouveau une coupe croisée ; normalement, Blanc 3 paraît déraisonnable.
+
+## 5.6 Le verrou de ko
+
+C’est un nom nouveau, venu de Chine en passant par l’Afrique du Sud, pour une idée ancienne.
+
+[p71-1]
+
+Le schéma de base. Le double *atari* de Blanc 2 ne laissera en général guère à Noir d’autre choix que de capturer la pierre blanche ; Blanc peut alors barrer la progression de Noir vers le haut.
+
+[p71-2]
+
+Blanc 7 complète le schéma et enferme Noir.
+
+[p71-3]
+
+Une forme qui revient en fait au même peut apparaître avec un ordre de coups différent. Blanc 1 est un *tesuji* pour certains combats de coupe croisée.
+
+[p71-4]
+
+Blanc 7 prend le *ko*. Noir 8 laisse Blanc se demander s’il faut : jouer pour l’influence avec A, Noir B ; combattre avec C ; ou répéter l’idée avec Blanc D.
+
+[p71-5]
+
+Ici, Blanc 1 est presque un coup piège. Avec 6, Noir tombe dans le verrou de *ko*.
+
+[p71-6]
+
+Noir devrait au contraire couper résolument et combattre. (Voir aussi la section 7.1.)

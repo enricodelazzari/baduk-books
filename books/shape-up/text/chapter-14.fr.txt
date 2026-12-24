@@ -1,0 +1,175 @@
+# Chapitre quatorze : Haengma
+
+Les deux derniers chapitres de ce livre ont quelque chose en commun. Tous deux touchent à des sujets plus avancés, dont on peut dire qu’ils demandent de raisonner en termes de milieu de partie. Autrement dit, ils vont au-delà du cercle d’idées de l’Introduction et des premiers chapitres, vers des aspects plus profonds du combat. Ils traitent aussi de façons de jouer qui peuvent sembler dangereuses à qui ne les a pas étudiées.
+
+Ce chapitre examine des exemples de ce que les joueurs coréens appellent *haengma* (littéralement, le cheval en mouvement), une sorte de quintessence de cette sensation de mouvement sur le goban qui accompagne le développement des groupes.
+
+## 14.1 Les formes suivantes
+
+Nous allons regarder les formes « suivantes », après celles du chapitre 3.
+
+[p184-1]
+
+De gauche à droite, ce sont : le *grand saut de cheval*, le *saut en diagonale*, le *saut de deux points*. Ces formes sont difficiles à manier. En général, on peut les couper, de plusieurs façons. Elles ont pourtant des avantages : elles se développent rapidement (c’est important dans un combat de fuite : sauter une ligne plus loin peut apporter un gain instantané) ; elles gardent de la souplesse à votre position et sont par nature des coups légers ; et elles offrent des chances de construire une bonne forme avec un ou deux coups de plus.
+
+## 14.2 Le grand saut de cheval
+
+Cet exemple montre un raisonnement de forme typique.
+
+[p185-1]
+
+Cette séquence donne à Blanc une forme légère (la grande bosse, forme J de la section 3.5). Blanc pourra traiter la pierre 1 avec légèreté si Noir essaie de couper ici.
+
+[p185-2]
+
+Et pourquoi ne pas sauter directement en 1, en retenant le peep en A (principe 123) ? Après tout, les coups forçants font généralement perdre quelque chose ; et l’on ne peut pas être entièrement certain que l’adversaire répondra comme prévu.
+
+[p185-3]
+
+Ce diagramme et le suivant sont typiques de ce qu’il faut envisager. Ici, Noir coupe, ce qui donne une forme forte aux pierres de droite. Blanc 7 devrait être un bon coup pour Blanc ; sinon, le plan de Blanc est mauvais.
+
+[p185-4]
+
+Ce diagramme est une séquence de coupe grossière pour Noir, et le résultat de Blanc sera normalement satisfaisant.
+
+### Le haengma comme forme dynamique
+
+Les formes plus lâches peuvent se figer de plusieurs façons. La réussite d’un *haengma* peut dépendre de ce que la meilleure façon, pour votre adversaire, de le figer soit bonne pour vous aussi, du point de vue du combat dans son ensemble.
+
+[p186-1]
+
+Ici, dans une partie de professionnels, la forme est figée immédiatement. Noir 2 est sur un point clé de la forme : une pierre blanche ferait ici une bonne forme elle aussi. Blanc 3 assure la connexion, et maintenant Blanc 1 est bien placé (Blanc souhaite aller vers le groupe noir sur le côté inférieur, et s’éloigner de la pierre marquée à droite pour éviter une double attaque). Dans ce cas, sortir vers le centre par des sauts d’un point n’est pas très intéressant pour Blanc.
+
+[p186-2]
+
+Ici, dans une autre partie de haut niveau, Blanc combine l’attaque et la défense, en traitant les pierres marquées avec légèreté. Blanc espère couvrir les points faibles « x » en attaquant le groupe noir.
+
+### Le style de Go Seigen
+
+Ces exemples sont tirés des parties de Go Seigen (né en 1915), le joueur chinois Wu Qingyuan, naturalisé au Japon, où il s’était installé au début de son adolescence, et généralement considéré comme le joueur le plus remarquable du vingtième siècle. À côté de ses nombreuses innovations dans l’ouverture, Go Seigen a cultivé un style de milieu de partie léger. Le libre usage du grand saut de cheval est typique de son génie.
+
+Le joueur coréen Cho Hun-hyeon, élève de Segoe Kensaku comme Go Seigen, est actuellement le principal représentant du *haengma*.
+
+## 14.3 Le saut en diagonale
+
+[p187-1]
+
+L’usage du saut en diagonale soulève une question tactique immédiate et naturelle : et si l’adversaire passait par le milieu ?
+
+[p187-2]
+
+Ici, Blanc 3 permet de passer le cap ; Noir n’a pas de suite décisive.
+
+[p187-3]
+
+Par exemple, une façon de couper pour Noir conduit à la capture de la pierre initiale ;
+
+[p187-4]
+
+et une autre abandonne le coin.
+
+[p187-5]
+
+Cet exemple montre un usage classique du saut en diagonale (il est tiré des parties du Meijin Shusai, le protagoniste du roman de Kawabata *Le Maître ou le Tournoi de go*). Blanc a joué une fois ailleurs depuis cette position. Noir attaque par le coup au contact en diagonale 1. Blanc 4 est une façon de traiter le groupe.
+
+[p187-6]
+
+Jusqu’à 11, Blanc a obtenu une forme tant bien que mal.
+
+[p188-1]
+
+[p188-2]
+
+Ensuite, Blanc coupe à travers Noir (cf. section 3.5H). Les deux camps vivent sur le bord gauche. Avec le coup de chapeau 33, le combat revient vers le centre.
+
+[p188-3]
+
+Cet exemple vient d’une partie plus récente (Cho Chikun-Yamabe). Cette fois, la pierre de tenaille est sur la quatrième ligne.
+
+[p188-4]
+
+Noir essaie de démolir la forme de Blanc. Cependant, le résultat jusqu’à 16 est équilibré ; Blanc peut viser à couper en A.
+
+Voici deux variantes pour expliquer ces manœuvres.
+
+[p188-5]
+
+Blanc ne veut pas jouer le coup au contact 1. Après que Noir a répondu en 2, Blanc n’aurait guère de chances d’utiliser le coup en A pour couper à travers Noir. Dans la séquence de la partie, Blanc menace encore de le faire en 14 ; c’est pourquoi Noir, avec 15, choisit de se faire une forme solide.
+
+[p188-6]
+
+Blanc renonce à faire de cette façon la forme en table, et préfère le triangle vide en A. Outre la raison qui vient d’être expliquée, Blanc veut que la coupe se fasse avec un *atari* par l’extérieur.
+
+## 14.4 Le saut de deux points
+
+Le saut de deux points peut se couper d’un bon nombre de façons.
+
+[p189-1]
+
+Cela finit comme un combat de coupe croisée.
+
+[p189-2]
+
+Blanc occupe un point de l’*oreille* (les autres sont marqués « x ») ; c’est un bon préliminaire à la coupe (cf. les derniers diagrammes de la section 1.4).
+
+[p189-3]
+
+C’est généralement ainsi que Blanc coupe en bonne forme, en prenant ensuite A ou B.
+
+[p189-4]
+
+Dans le mauvais ordre, Noir peut être en mesure de résister en 2 (plus tard, il y a la possibilité de Noir C, Blanc D).
+
+[p189-5]
+
+Cet usage du saut de deux points peut sembler lâche. Cependant, tant que Noir A, Blanc B, Noir C reste possible dans le coin, ce n’est pas très dangereux pour Noir.
+
+[p189-6]
+
+Cette suite donne une bonne forme aux deux camps. Maintenant, Blanc doit bien réfléchir avant de couper à travers le saut, en tenant compte de la pierre de tenaille.
+
+[p190-1]
+
+Si Blanc veut couper tout de suite, 4 et 6 dans ce diagramme sont corrects.
+
+[p190-2]
+
+Cette façon de jouer 6 nuit à la pierre de tenaille marquée.
+
+## 14.5 Les quadrilatères comme formes idéales
+
+[p190-3]
+
+[p190-4]
+
+Les *haengma* plus lâches peuvent servir à construire des formes très bonnes, voire excellentes, si l’adversaire n’empêche pas leur formation. Ce *trapèze* est une façon idéale de renforcer un saut de deux points ou une extension de deux.
+
+[p190-5]
+
+Une séquence d’ouverture normale, après laquelle Blanc pourra barrer le côté gauche, ou attaquer sur le côté supérieur.
+
+[p190-6]
+
+Ces peeps feront pour Noir une différence importante dans le combat de fuite, en donnant de la forme aux pierres marquées. Blanc devrait donc résister, en jouant 2 en A.
+
+[p191-1]
+
+Ce coup 1 vise la forme en trapèze en A ; si Blanc B, Noir C.
+
+[p191-2]
+
+Blanc 1 est sur le point clé de cette forme, et Noir peut maintenant avoir des difficultés avec ces pierres.
+
+[p191-3]
+
+Blanc 1 fait de 2 et 3 des *miai* pour un parallélogramme appuyé sur les pierres marquées, une façon généralement efficace de couvrir la faiblesse en A.
+
+[p191-4]
+
+Ce grand carré s’est vu dans des parties de professionnels ; c’est une forme légère.
+
+[p191-5]
+
+[p191-6]
+
+Voici encore des exemples de formes robustes et influentes, qui se rencontrent bel et bien de temps à autre dans des parties réelles. Normalement, l’adversaire interviendra pour les empêcher de s’achever. La première combine deux formes de « grande bosse » à partir d’un grand saut de cheval initial. Remarque générale sur les formes fortes : leur efficacité dépend de l’état du combat.

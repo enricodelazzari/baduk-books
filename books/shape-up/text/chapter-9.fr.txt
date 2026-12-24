@@ -1,0 +1,109 @@
+# Chapitre neuf : L’art de l’évasion
+
+**Trouver la sortie**
+
+Au chapitre 6, il s’agissait simplement de décrire les bonnes formes pour barrer le passage, et pour éviter que cela ne vous arrive. En milieu de partie, la nécessité de s’échapper ajoute une autre dimension.
+
+S’échapper ne se réduit pas à éviter d’être enfermé. S’échapper, c’est trouver une issue vers le centre pour un groupe faible. Si votre groupe faible ne peut pas s’échapper, il peut bel et bien mourir. Mais ce n’est pas tout. Être enfermé cause normalement, à tout le moins, une perte en termes de fin de partie : l’adversaire pourra jouer quelques coups en *sente*, car ignorer les coups qui menacent l’espace vital d’un groupe désormais enfermé n’est normalement pas envisageable. S’échapper avec élégance, et non n’importe comment, est une compétence défensive de premier ordre.
+
+## 9.1 Tactiques d’évasion
+
+[p121-1]
+
+Dans ce coin serré issu de la section 7.1, Noir dispose en 1 d’une ressource inattendue, qui prépare des coups en A ou en B pour faire suite à 5. Il n’y a pas grand-chose de neuf en tactique sous le soleil du go : cette idée se trouve dans le *Guanzi Pu* (en lecture japonaise, *Kanzufu*), publié il y a quatre siècles en Chine.
+
+[p122-1]
+
+Blanc peut toutefois choisir de laisser Noir s’échapper dans une position très basse. Sans C, Noir n’a aucune forme d’œil. Noir n’a donc pas là de quoi être bien fier.
+
+**Les grandes évasions**
+
+[p122-2]
+
+Il existe quelques idées élégantes pour éviter un filet. Noir 1 est bon quand Noir a de toute façon intérêt à sortir vers 5, ce qui affaiblit les pierres de gauche.
+
+[p122-3]
+
+L’évasion par le coup en diagonale donne une forme tout aussi mauvaise qu’à la section 7.6, où exactement le même schéma naissait d’une poussée dans un saut de cheval.
+
+[p122-4]
+
+Pour deux pierres sur le point d’être prises au filet, il y a ici Noir 1. Si Blanc 2 est le coude, Noir 3 est une bonne forme.
+
+[p122-5]
+
+Comme précédemment, supposez que Noir a tenu compte de Blanc 2 et est satisfait de l’effet de ce combat. Voir la section 13.3 pour un peu de théorie sur cette position.
+
+## 9.2 Coups de chapeau et formes de rayon cinq
+
+[p123-1]
+
+Une *forme de rayon cinq* est la combinaison de la pierre noire marquée et d’un coup en A, B, C ou D (à une distance de quatre à cinq unités). L’une des manières classiques d’attaquer consiste à chasser votre adversaire à travers une brèche de ce calibre.
+
+[p123-2]
+
+Les brèches plus étroites, comme celle-ci, invitent à sortir par de simples poussées, puisque les pierres noires d’un des côtés finiront trop près.
+
+[p123-3]
+
+Type A. Blanc sort avec une bonne forme.
+
+[p123-4]
+
+Blanc n’a pas de réel problème avec ce coup de chapeau : A, B ou C peuvent valoir autant que 5. Dans ces cas, la tâche de Blanc paraît facile.
+
+[p123-5]
+
+Type B. Blanc s’est peut-être enfoncé trop profondément.
+
+[p123-6]
+
+Blanc est en difficulté, si c’est là le mieux que l’on puisse espérer.
+
+[p124-1]
+
+[p124-2]
+
+Les combats de type C. Noir semble avoir l’avantage de la forme.
+
+[p124-3]
+
+Les combats de type D, dans lesquels Blanc s’en tire bien, en couvrant la faiblesse de coupe en A dans ce diagramme.
+
+[p124-4]
+
+Noir peut-il résister à Blanc 5 ?
+
+[p124-5]
+
+Noir peut certes essayer le *hane* à l’intérieur en 6, mais cela n’empêche généralement pas Blanc de développer une bonne forme.
+
+[p124-6]
+
+Dans cette formation apparentée, Blanc peut d’ordinaire jouer les deux coups au contact 1 et 3, pour sortir en bonne forme (voir aussi les problèmes de la p. 89 du livre). Noir 4 mène à une position où la forme de Blanc est meilleure que celle de Noir, qui a le genre de faiblesses qu’entraîne une attaque trop violente. Ces deux derniers diagrammes sont des exemples du concept d’*amarigatachi* mentionné à la section 2.6. Noir doit s’abstenir de gestes agressifs quand ils ne tournent pas bien.
+
+## 9.3 Des lignes de secteur et du point milieu
+
+[p125-1]
+
+La réduction est un aspect du milieu de partie dans lequel l’évasion est très importante. Voici un exemple schématique. Noir a deux murs parfaits. Où Blanc doit-il jouer pour réduire la structure de Noir ? La ligne qui porte les lettres est à égale distance des deux murs ; cela se comprend à la lumière du proverbe **tenez-vous à distance de l’épaisseur**. L’expérience montre que le point C est assez profond.
+
+[p125-2]
+
+Le problème immédiat avec D est le coup de chapeau. Ici, il semble que Blanc puisse s’échapper avec 3 et 5.
+
+[p125-3]
+
+Noir fait jouer la force du mur de droite. La combinaison de 8 et 10 est puissante, et il paraît probable que Blanc mourra.
+
+[p126-1]
+
+Le coup de Blanc en C est bien plus confortable quand Noir donne le coup de chapeau. Blanc 1 joué à cette profondeur ne peut pas être enfermé de force.
+
+Cela ne signifie pas que C soit correct ; un coup en B pourrait être raisonnable, les murs de Noir étant si parfaits. La fin du chapitre 13 discute un peu de ces décisions, et du comptage.
+
+[p126-2]
+
+Nous avons maintenant tracé la ligne de secteur (au sens de Bruce Wilcox), qui joint les sommets des murs de Noir. Elle passe entre les points C et D. Très souvent, le coup au point milieu de la ligne de secteur, ou juste à l’extérieur, est le bon pour la réduction. Il y a un peu trop de configurations à étudier, si bien que ce genre de règle empirique peut rendre service. Elle complète les variantes énumérées à la section 9.2.
+
+Une ligne de secteur, étant tracée entre des pierres de la même couleur, diffère des lignes de gain du chapitre 5. Les évasions audacieuses doivent couper à travers les lignes de secteur. La règle comporte deux parties à expliquer. L’un des aspects de la règle du point milieu est le respect des lignes existantes : quand vous recevez un coup de chapeau, vous n’avez à franchir que des lignes fraîchement créées. Regarder le point central suppose, jusqu’à preuve du contraire, que les murs de Noir sont aussi forts l’un que l’autre. S’il y a une faiblesse notable dans l’un des murs, le bon sens (réciproque de « tenez-vous à distance de l’épaisseur ») dit que vous devez faire pencher votre jeu davantage de ce côté. (Exemple à la section 15.2.)

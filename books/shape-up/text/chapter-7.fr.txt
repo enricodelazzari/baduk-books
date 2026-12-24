@@ -1,0 +1,251 @@
+# Chapitre sept : Huit visages de la coupe
+
+## 7.1 Des moulins à vent aux crêpes
+
+[p103-1]
+
+[p103-2]
+
+Il existe un certain nombre de schémas fondamentaux dans les combats de coupe croisée. Le premier est le simple allongement Noir 1, ici. Comme le dit le proverbe, il vaut mieux pour Noir que n’importe laquelle des quatre façons de faire *atari* : **Coupe croisée ? Allongez !**
+
+[p103-3]
+
+Le fait est que, dans ce diagramme, Noir 1 tourne mal si Noir a aussi besoin de 3 et que Blanc puisse capturer en escalier.
+
+[p103-4]
+
+Le *moulin à vent*.
+
+[p104-1]
+
+Noir 2 est un coup excessif, à moins que Noir ne soit déjà fort localement. Noir 6 achève la forme en moulin à vent, qui donne à chacun des groupes aux prises quatre libertés.
+
+[p104-2]
+
+Blanc prend l’avantage simplement en se développant de chaque côté. Noir 14 laisse le coin noir petit et vulnérable (Blanc en A donne un *ko*), et Noir a en outre un groupe faible au centre dont il faut se soucier.
+
+[p104-3]
+
+Ici, Noir 2 est aussi, normalement, un coup excessif.
+
+[p104-4]
+
+Cependant, avec la pierre de tenaille marquée en place, Blanc 1 est discutable. Le *ponnuki* plus une pierre n’est pas efficace. Si Blanc jouait 5 en 6, et Noir 6 en 5, le développement en moulin à vent serait jugé à l’avantage de Noir (le groupe blanc du bas doit se démener pour vivre, le groupe noir central est relativement fort).
+
+[p104-5]
+
+[p104-6]
+
+Cette forme en T (premier diagramme) et cette forme asymétrique (second diagramme) apparaissent aussi dans le jeu rapproché. Naturellement, Noir 3 crée un manque de libertés, pour les deux camps.
+
+[p105-1]
+
+Ici, Blanc 1 est nettement meilleur que de laisser Noir jouer en 3. Ensuite, Noir doit-il jouer A, B ou C ?
+
+[p105-2]
+
+L’idée de Noir en A : sacrifier une pierre et attaquer au centre. Blanc 2 est mauvais quand Blanc est déjà vivant.
+
+[p105-3]
+
+L’ennui avec la connexion pendante en B est que Noir risque d’avoir besoin de jouer aussi en A, de toute façon.
+
+[p105-4]
+
+Si Noir omet 3 dans le diagramme précédent, Blanc 2 et 4 sont puissants. (Voir la section 9.1 pour en savoir plus sur ce schéma.)
+
+[p105-5]
+
+Par conséquent, dans certains cas (mais pas dans celui-ci, où Blanc est déjà fort sur le bord), la connexion solide C peut être la meilleure. Elle maintient Blanc faible des deux côtés, même si ce n’est pas en soi une bonne forme.
+
+[p105-6]
+
+Nous appelons *crêpe* cet exemple extrême de manque de libertés. Les diagrammes suivants montrent quelques cas qui y conduisent. Comme on peut s’y attendre, le combat peut devenir des plus difficiles.
+
+[p106-1]
+
+[p106-2]
+
+Cela pourrait se produire dans l’exemple de la section 5.6. Cependant, Blanc exploite facilement le manque de libertés de Noir ; Noir 1 n’est donc pas la bonne manière de se battre.
+
+[p106-3]
+
+[p106-4]
+
+Un combat de ce genre peut éclater dans plusieurs ouvertures différentes, et mener à des suites du genre crêpe. Pour jouer la coupe en 2, Noir a vraiment besoin d’une pierre en soutien comme indiqué, ou placée sur l’un des points « x », et aussi d’un escalier favorable. Le plan de Blanc avec 5 et 7, jusqu’à 17 (et qui compte sur A), doit échouer. Si Noir doit jouer 8 en 9 pour sortir, il n’en résultera rien de bon.
+
+[p106-5]
+
+[p106-6]
+
+Quand Blanc joue 5 de cette façon, son intention est de forcer Noir à prendre une position basse. La pierre noire marquée se retrouve sur un bon point après 18 ; si elle avait été sur la quatrième ligne, cette variante serait discutable pour Noir. C’est un exemple de combat qui dépend fortement du contexte, où un escalier qui file vers le nord-est et les pierres à l’ouest comptent énormément.
+
+## 7.2 Coupes croisées : les exceptions
+
+[p107-1]
+
+[p107-2]
+
+Faire *atari* après une coupe croisée est courant, en présence d’autres pierres à proximité. Quand cela prend la forme d’une séquence de « poursuite », une sorte de court escalier brisé, ou d’escalier lâche, qui parvient à affaiblir les autres pierres de l’adversaire, ce peut être très bon. Dans ce cas-ci, Noir 1 tombe dans un piège : Blanc 2 est fort. Blanc peut alors attaquer les deux pierres noires marquées.
+
+[p107-3]
+
+[p107-4]
+
+Coup en diagonale après coupe croisée. Ce coup d’ouverture de Noir, à usage spécial, a été signalé à la section 5.3. Blanc profite au maximum de la forme étirée de Noir.
+
+[p107-5]
+
+[p107-6]
+
+Saut d’un point après coupe croisée : un *tesuji* très utile. L’idée de Blanc est de mettre en place un verrou de *ko* (section 5.6). Noir 6 résiste, mais Blanc 5 se retrouve de toute façon sur un bon point (cf. section 7.1).
+
+## 7.3 Jouez léger pour contrer l’influence
+
+[p108-1]
+
+Le sens apparent du jeu léger est souvent que vous laissez des points de coupe. Blanc 6 est une idée qui convient au go à grand handicap. Connecter solidement serait lourd.
+
+[p108-2]
+
+Blanc abandonnera volontiers une pierre pour obtenir une bonne forme.
+
+[p108-3]
+
+Si Noir se contente de défendre son territoire, Blanc peut sacrifier deux pierres et ouvrir ainsi le côté gauche.
+
+[p108-4]
+
+Ce n’est pas la bonne occasion pour Noir 3.
+
+[p108-5]
+
+Si Noir coupe de l’autre côté, Blanc peut riposter avec 8 (en visant A plus tard), puis 10 pour sortir.
+
+[p108-6]
+
+Blanc 1 est lourd. Noir 4 et 6 sont une bonne façon d’attaquer la forme de Blanc. Après 8, Blanc est en difficulté.
+
+## 7.4 Les connexions en gradins
+
+[p109-1]
+
+Connecter solidement pour ne laisser aucune faiblesse est d’ordinaire le privilège de l’attaquant. Nous appelons la forme de ce diagramme une *connexion en gradins*.
+
+[p109-2]
+
+Le résultat est ici de ceux que l’on a vus à la section 7.1. L’idée est donc apparentée à l’allongement après une coupe croisée (voir aussi la section 13.2) : selon l’escalier, Noir 1 pourra ici se révéler superflu, ou gagner à être remplacé par *atari* en 2.
+
+[p109-3]
+
+Comparons ici Noir 10, qui peut paraître lent, avec le double *hane* en 11 (diagramme suivant). De fait, Blanc est en piteux état après Noir 16, et Noir est solide.
+
+[p109-4]
+
+Suivre aveuglément la section 4.1 n’est pas aussi bon dans ce cas. Après 10, Blanc est vivant, et peut viser la coupe en A. Si Noir veut jouer un double *hane*, il faut d’abord jouer un second *hane* en 7, à l’autre bout de la chaîne blanche de deux pierres.
+
+## 7.5 Frappez le saut de cheval à la taille
+
+[p110-1]
+
+Voici un seul proverbe, avec une double recommandation. Ayant le choix de la façon de couper le saut de cheval de Blanc, Noir est invité à jouer la coupe montrée, à la « taille ».
+
+[p110-2]
+
+Cela dépend bien de l’escalier : il faut que Noir ait un bon escalier, ou qu’il sacrifie volontiers la pierre jouée (par exemple à la section 7.1).
+
+[p110-3]
+
+Voici l’autre coupe à une « taille » (un terme japonais mal traduit qui est resté) ; là encore, un escalier peut compter.
+
+[p110-4]
+
+Dans ce cas, toutefois, l’autre coupe est aussi une bonne forme.
+
+[p110-5]
+
+Le balayage, vu aux sections 5.4 et 6.4, est souvent l’occasion de ce schéma. Dans ce cas, avec Noir 2 en 3, Blanc en A est dangereux pour Noir.
+
+[p110-6]
+
+Un schéma établi de l’ouverture chinoise. A est maintenant le point clé pour les deux joueurs.
+
+## 7.6 Pousser dans un saut de cheval
+
+[p111-1]
+
+Une remarque nécessaire à propos de la section 7.5 : la façon dont Blanc coupe dans ce diagramme, avec 1 et 3, est une mauvaise forme. Blanc 8 crée un triangle vide.
+
+*Note de cette édition : dans le diagramme, 1 et 3 sont joués par Noir.*
+
+[p111-2]
+
+Cependant, ici, Noir 7 perd la pierre marquée après 8.
+
+[p111-3]
+
+En général, pousser dans le saut de cheval, sans couper, fait une vilaine forme. Noir 1 devrait être omis ; Blanc A est devenu un bon coup possible.
+
+[p111-4]
+
+Jouer simplement de cette façon est normalement meilleur pour Noir. Il reste une chance de couper en A, plus tard.
+
+[p111-5]
+
+Dans ces cas, pousser dans le saut de cheval est acceptable. Blanc 1 est une mauvaise forme, et Noir 2 est approprié. Blanc n’a pas de bonne réponse.
+
+[p111-6]
+
+Dans cette ouverture, Noir joue normalement 1 avant 3, ce qui fixe la forme à cet endroit.
+
+## 7.7 Peeps directs et peeps en diagonale
+
+[p112-1]
+
+Dans le cours normal d’un combat, les peeps doivent être joués directement contre le point de coupe. Blanc 1 est correct, et ensuite 3 plutôt que A, plus lourd.
+
+[p112-2]
+
+C’est une perte que de laisser ici à Noir le point 2.
+
+[p112-3]
+
+Un point de coupe sur la troisième ligne fait exception. Ici, Blanc 1 est bon ; si Noir 2 est en A, Blanc joue B, et *vice versa*.
+
+[p112-4]
+
+Si Blanc fait un peep de cette façon, Noir joue l’un des deux coups 3 et 4. C’est nettement moins bon pour Blanc.
+
+[p112-5]
+
+Blanc 1 est la bonne manière de menacer de couper Noir, et Noir 2 la forme correcte en réponse.
+
+[p112-6]
+
+Dans ce combat, Noir 1 est une bonne forme en bosse. Il prépare le coup en A, qui donne à Noir un *ko* pour couper Blanc, ainsi qu’une suite sur le bord droit.
+
+## 7.8 N’importe quel idiot sait connecter contre un peep
+
+[p113-1]
+
+Noir peut ici connecter en 4 presque sans réfléchir, et Blanc continuera par A ou B selon la situation à l’extérieur.
+
+[p113-2]
+
+Si Noir joue plutôt en 1 ici, Blanc prend le coin et s’en trouve fort content. Blanc A serait maintenant trop gourmand (Noir joue C), et Blanc choisit donc 8 entre B et C.
+
+[p113-3]
+
+La connexion ne doit pas être automatique. On peut envisager Noir en A, B ou C.
+
+[p113-4]
+
+Blanc 2 est lourd ; Noir a pris de l’élan dans le combat.
+
+[p113-5]
+
+Cette idée est moins un schéma classique qu’un ajout à votre répertoire, quelque chose à garder dans un coin de la tête pour une bonne occasion.
+
+[p113-6]
+
+Noir 1, avec les menaces A ou B, est une bonne réponse à la pierre marquée.

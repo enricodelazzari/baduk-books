@@ -1,0 +1,257 @@
+# Chapitre quatre : À partir du hane
+
+## 4.1 Jouez hane à la tête de deux pierres
+
+[p53-1]
+
+La pierre noire marquée d’un triangle est un exemple de coup de *hane* (« ha-né »), qui contourne l’extrémité des pierres adverses en laissant un point de coupe.
+
+[p53-2]
+
+Noir 1 est un *hane* à la tête de deux pierres blanches, et Noir 3 un second *hane*. Quand il fonctionne, ce double *hane* est une puissante manière de jouer.
+
+[p53-3]
+
+Blanc doit se défendre en 6, et Noir réussit ainsi à replier Blanc de 90 degrés.
+
+[p53-4]
+
+Après une invasion en 3-3, Noir peut jouer un double *hane* avec 4 et 6, puisque Noir B reprend le coin si Blanc joue alors en A.
+
+## 4.2 Jouez hane à la tête de trois pierres
+
+[p54-1]
+
+Le coup de *hane* Noir 1 sert aussi à mettre les pierres blanches en mauvaise forme,
+
+[p54-2]
+
+surtout si, comme dans ce diagramme, Noir peut jouer aux deux bouts.
+
+[p54-3]
+
+Voyons l’effet du double *hane* dans ce diagramme. Bien que moins énergique que dans l’exemple de la section 4.1, il met tout de même Blanc quelque peu mal à l’aise.
+
+[p54-4]
+
+Blanc peut capturer avec 4 et 6, mais 7 s’infiltre dans le coin. Après 12, Noir laisse cette zone pour plus tard. Blanc A peut se voir opposer Noir B pour un combat de *ko*, mais normalement Noir ferait *atari* de l’autre côté, en sacrifiant sans grand regret.
+
+[p54-5]
+
+Voici un emploi typique du *hane* pour sceller le bord inférieur.
+
+[p54-6]
+
+Jusqu’à 5, Noir pose un problème à Blanc.
+
+[p55-1]
+
+Il sera en général hors de question pour Blanc de s’engager dans cette voie, où il perd trois pierres et se fait couper.
+
+[p55-2]
+
+Blanc peut choisir cette façon de sacrifier 6, selon l’utilité qu’aurait un brise-escalier.
+
+[p55-3]
+
+Si l’escalier est mauvais ou gênant pour Noir, il y a un autre coup à essayer. Ici, Noir 5 est incisif : Blanc 6, pour résister (Blanc 10 connecte), aura normalement piètre allure après Noir 11.
+
+[p55-4]
+
+Noir peut donc réussir à sceller le bord avec 7, au prix d’une meilleure forme d’œil pour Blanc.
+
+[p55-5]
+
+Dans le diagramme précédent, on préfère en général Noir 9 à une connexion pendante, afin de réduire au minimum les peeps de Blanc, comme 1 et A ici.
+
+[p55-6]
+
+Blanc peut parfois jouer 2 de cette façon, un triangle vide mais pas si mauvais, pour prendre *sente* et se garder de la séquence de coupe Noir A, Blanc B, Noir C de l’autre côté.
+
+## 4.3 Coups sur le nez et ajout de libertés
+
+[p56-1]
+
+Ici, 1 est un coup clé *sur le nez* dans un combat échevelé. Si Noir résiste en jouant 2, Blanc capturera en A ou en B.
+
+[p56-2]
+
+Blanc sort en se connectant.
+
+Ce n’est pas sans raison que les débutants essaient souvent les coups sur le nez ; mais il faut être assez fort pour les employer correctement. Il y a là une idée générale qui mérite l’attention.
+
+[p56-3]
+
+Les deux libertés de la chaîne noire marquées N (pour nez) ont un rôle particulier. Un coup noir sur l’une ou l’autre porte le nombre de libertés à sept, contre cinq actuellement. Si Noir ajoute une pierre sur les autres libertés, la chaîne se retrouvera avec six libertés, voire seulement cinq. Les points N sont les directions dans lesquelles les libertés croissent le plus vite.
+
+[p56-4]
+
+Un autre exemple, dans lequel le point N est l’unique « nez » : ce n’est qu’en jouant là que Noir peut donner sept libertés à cette chaîne.
+
+Il est assez clair que trouver les points du nez n’est qu’une simple affaire de comptage. En revanche, les attaquer avec succès demande une habileté considérable. Les proverbes sur le *hane* y aident.
+
+Un ordinateur saurait repérer les coups sur le nez beaucoup plus vite qu’un humain. Les joueurs de go humains ont l’avantage de regarder plus loin, vers le contexte général du combat, et d’être très sélectifs dans les types de figures et d’heuristiques qu’ils appliquent. Il semble bien que cela compte davantage.
+
+[p57-1]
+
+Ici, dans un combat de coupe croisée, la chaîne blanche a un point du nez en N. En général, c’est une erreur de débutant pour Noir que d’attaquer là tout de suite.
+
+[p57-2]
+
+Après Noir 1, Blanc 2 est un très bon coup. Voilà Noir soudain avec un groupe de plus (le troisième) à gérer. En 4, Blanc peut jouer comme indiqué, si Noir n’a pas d’escalier pour capturer la pierre blanche isolée. Dans tous les cas, Blanc obtiendra un bon résultat.
+
+« Soyez sage, généralisez », dit-on, mais il n’existe pas de proverbe « jouez *hane* à la tête de quatre pierres ». On voit que cela se rattache à l’idée que « cinq libertés sur une chaîne suffisent à la rendre tactiquement viable », jointe à la notion de coup sur le nez.
+
+Nous pouvons évaluer la puissance d’un *hane* à la tête de quatre pierres par un simple comptage.
+
+[p57-3]
+
+Notez que Blanc 1 fait huit libertés. La chaîne blanche sera alors sans aucun doute à l’abri du manque de libertés.
+
+[p57-4]
+
+Ici, le *hane* noir fait passer Blanc de six libertés à cinq.
+
+Blanc répondra probablement à Noir 1, mais pour le territoire et l’influence. Contre des chaînes à cinq libertés, on ne s’attend pas à des tactiques tranchantes ; il est déjà assez difficile d’en trouver contre des chaînes à quatre libertés, comme l’illustre l’exemple de coupe croisée ci-dessus. Réduire une chaîne de six libertés à cinq ne va pas toujours assez vite.
+
+## 4.4 Ne permettez pas la bosse
+
+[p58-1]
+
+[p58-2]
+
+Cette formation, qui peut apparaître n’importe où sur le goban, est explosive du point de vue de la forme. Les coups 1 font une différence nette de quatre points de coupe.
+
+[p58-3]
+
+La bosse de la section 3.5G, c’est-à-dire la pierre blanche marquée, est un point clé dans de nombreuses formes.
+
+[p58-4]
+
+Si Noir 1 est joué là, Noir A, Blanc B, affligera Blanc de deux points de coupe dangereux. Comparez avec les diagrammes précédents.
+
+[p58-5]
+
+Noir 4 devrait vraiment être en 5 dans ce cas, mais Noir 6 est une grave erreur de forme. Blanc 7 prépare un coup blanc en A, auquel Noir n’a pas de très bonne réponse. C’est le genre de bosse qu’il ne faut pas permettre à l’adversaire.
+
+[p58-6]
+
+Noir 6, joué au point de la bosse, protège la forme de Noir et attaque celle de Blanc. Si Blanc joue 7 et 9, Noir pose à Blanc un problème jusqu’à 16. La tenaille de Noir serait maintenant mieux placée en A, et c’est pourquoi Noir 4 est mauvais.
+
+[p59-1]
+
+Dans cette position, toutefois, le point de la bosse A n’est important pour aucun des deux joueurs. Noir doit jouer en 1 comme indiqué ; Noir A, Blanc B, Noir C fait apparaître un triangle vide.
+
+[p59-2]
+
+Blanc 1 fait en réalité double emploi avec la pierre marquée d’un triangle, et viole un autre proverbe : **ne faites pas de peep des deux côtés d’un nœud de bambou**. Il serait mieux placé en D, puisque Noir n’a aucun intérêt à jouer en 1.
+
+## 4.5 Ne butez pas vers le centre
+
+[p59-3]
+
+Blanc 3 est un coup de *butoir*, qui heurte de front une pierre noire.
+
+[p59-4]
+
+Jusqu’à 12, la forme de Blanc est très mauvaise. Blanc a commis deux fois le même type d’erreur.
+
+[p59-5]
+
+En général, Blanc 2, qui bute vers le centre, est un schéma de mauvaise forme.
+
+[p59-6]
+
+La forme de Blanc est ici médiocre. Après le double *hane* de Noir avec 6, Blanc doit se défendre, au lieu de jouer 9 en A.
+
+## 4.6 Jouez au centre de trois pierres
+
+[p60-1]
+
+Les sections qui suivent sont charnières, et rassemblent des idées des quatre premiers chapitres. Blanc 1 est une bonne forme pour sortir. Il anticipe le double *hane* et prépare une forme en table. Cette pierre, placée symétriquement au centre de trois pierres, défend un point vital.
+
+[p60-2]
+
+La pierre blanche marquée, à elle seule, est aussi plus efficace que les deux pierres noires marquées.
+
+[p60-3]
+
+[p60-4]
+
+Les triangles formés par ces pierres marquées sont des exemples idéaux de forme d’attaque (premier diagramme) et de défense au point clé (second diagramme).
+
+[p60-5]
+
+Noir prend le point clé, et c’en est fait de la forme d’œil de Blanc (Blanc A, Noir B laisse un faux œil, Noir 3 pourrait être omis).
+
+[p60-6]
+
+Comparez avec ce schéma voleur d’œil élémentaire et avec la double table (section 1.1).
+
+## 4.7 Les schémas voleurs d’œil
+
+[p61-1]
+
+[p61-2]
+
+Après la section 4.6, nous revenons à des idées soulevées à la section 2.6. Voici deux façons de résister à un coup voleur d’œil. Dans le second diagramme, à Noir A répond Blanc B, à Noir C répond Blanc D.
+
+[p61-3]
+
+Dans ce combat, Blanc aurait dû jouer en 13 avec 12. Dès que Noir joue 13 pour obtenir une forme en table haute, Noir est fort et Blanc est en difficulté.
+
+[p61-4]
+
+Le coup tout simple Blanc 2, apparenté aux coups sur le nez de la section 4.3, est peut-être facile à manquer en partie. Il corrige la mauvaise forme de Blanc, due à la position de la pierre noire marquée.
+
+[p61-5]
+
+Ici, Blanc 2 s’attire des ennuis, car Noir peut couper sans risque en 3, sans perdre la pierre jouée en 1. La pierre noire marquée provoque chez Blanc un manque de libertés.
+
+## 4.8 Choisir la pince
+
+[p62-1]
+
+La connexion de Noir en A, un triangle vide, est moins bonne que 2, au centre de trois pierres.
+
+[p62-2]
+
+Après 3, la pince en 4 est une bonne forme, tout comme le serait un coup en B.
+
+[p62-3]
+
+Ici, Blanc 7, une pince en table comme on pourrait l’appeler, est une très bonne forme. Blanc joue 11 en prévision d’un combat de fuite dans lequel Blanc A sera utile.
+
+[p62-4]
+
+Blanc 3 est une bonne pince, qui vise à la fois A et B. Noir 4 est une réponse de bon style. Blanc 5 se développe avec légèreté.
+
+[p62-5]
+
+La pince, plus violente, soutient mal la comparaison avec le saut en diagonale quand Blanc perce et coupe. Les pierres de Noir sont affaiblies par 2. Noir doit avoir une bonne raison pour jouer ainsi.
+
+[p62-6]
+
+Les pierres noires sont sur les points d’angle clés de la forme d’œil de Blanc, et ne perdent pas de libertés après 2.
+
+## 4.9 Le saut en diagonale : perspectives d’attaque
+
+[p63-1]
+
+Quand Blanc perce le saut en diagonale, ce diagramme montre un bon jeu de la part de Noir. Noir 4 est un coup léger, qui sert à poursuivre l’attaque.
+
+[p63-2]
+
+Ici, Noir 2 est une mauvaise idée, puisque Blanc jouera 3 de toute façon. Évitez de forcer votre adversaire à jouer de bons coups !
+
+[p63-3]
+
+[p63-4]
+
+Insistons encore : les pierres marquées sont sur des points d’angle vitaux pour la forme d’œil de Blanc. Si Noir attaque Blanc, cela fait une énorme différence.
+
+[p63-5]
+
+[p63-6]
+
+Dans ces deux cas pratiques, Noir laisse Blanc connecter (en 5, A), mais seulement avec une piètre forme d’œil. On dit que les coups d’angle *compromettent* la connexion en diagonale du saut en diagonale. Vous en saurez plus sur le saut en diagonale aux sections 11.2 et 14.3.

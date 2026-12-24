@@ -1,0 +1,509 @@
+# Série de problèmes 2 : Les points de coupe
+
+## Problème 1
+
+[p129-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p130-1]
+
+La bonne réponse est A. C’est une position courante : en connectant solidement, Noir vit immédiatement.
+
+[p130-2]
+
+L’attaque de Blanc dans ce diagramme ne vaut d’être jouée qu’en fin de partie.
+
+[wrong]
+
+[p130-3]
+
+[p130-4]
+
+Le choix de la connexion pendante avec 1 est mauvais. Quand Blanc fait un peep avec 2, le coin noir n’aura pas deux yeux.
+
+## Problème 2
+
+[p129-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p130-5]
+
+Dans ce cas, Noir doit faire la connexion pendante (réponse B), afin d’avoir plus d’influence vers l’extérieur.
+
+[p130-6]
+
+Noir 3 est maintenant possible.
+
+[wrong]
+
+[p130-7]
+
+Ici, la connexion solide Noir 1 est un échec relatif.
+
+[p130-8]
+
+Noir ne peut sauter que jusqu’en 3.
+
+## Problème 3
+
+[p131-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p132-1]
+
+[p132-2]
+
+En jouant B, Noir peut capturer les deux pierres de coupe.
+
+[wrong]
+
+[p132-3]
+
+[p132-4]
+
+Faire ici *atari* (réponse A) est un échec manifeste.
+
+## Problème 4
+
+[p131-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p132-5]
+
+[p132-6]
+
+Le choix B est correct : il se sert de la pierre marquée pour capturer la pierre de coupe. (Ce genre de coup bien caché, qui crée un point de coupe à partir d’un coup en diagonale, s’appelle en japonais *atekomi*, « viser à l’intérieur ».)
+
+[wrong]
+
+[p132-7]
+
+[p132-8]
+
+Le placement Noir A, au point clé de la forme d’œil, a l’inconvénient de ne pas permettre, en fait, de capturer quoi que ce soit.
+
+## Problème 5
+
+[p133-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p134-1]
+
+La connexion pendante (réponse A) est ici le moyen pour Noir de vivre, et de sauver deux pierres.
+
+[p134-2]
+
+Quand Blanc joue 2, Noir joue 3 pour éviter le snap-back.
+
+[wrong]
+
+[p134-3]
+
+[p134-4]
+
+Le saut d’un point vers le bord échoue. Noir n’a pas la place pour deux yeux après que Blanc a joué 2. Des quatre façons de défendre les deux pierres, la réponse A est celle qui fait le plus d’espace vital.
+
+## Problème 6
+
+[p133-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p134-5]
+
+Ce problème porte sur le coup de fin de partie correct, et non sur la vie et la mort. Dans ce cas, la réponse B, le saut d’un point, prend le plus de points.
+
+[p134-6]
+
+Noir compte jouer ici en *sente*.
+
+[wrong]
+
+[p134-7]
+
+Bloquer en 1 permet Blanc 2.
+
+[p134-8]
+
+Blanc aura deux points de territoire de plus qu’avec la réponse correcte de Noir.
+
+## Problème 7
+
+[p135-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p136-1]
+
+Avec la réponse B, Noir suit le schéma de la section 7.4. C’est le meilleur dans ce cas.
+
+[p136-2]
+
+Blanc 2 occupe le point de la bosse, mais Noir 3 fait une bonne forme au centre et prépare le blocage du côté inférieur.
+
+[wrong]
+
+[p136-3]
+
+Connecter de cette façon est médiocre. La forme noire est inefficace.
+
+[p136-4]
+
+Pire encore, Blanc peut couper tout de suite et engager un rude combat ; le coin blanc est résistant.
+
+## Problème 8
+
+[p135-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p136-5]
+
+Ici, Noir doit se laisser déconnecter (réponse B).
+
+[p136-6]
+
+Blanc prend le coin avec 2 et 4, puis Noir s’étend avec 5. (Cette variante est admise en Corée ; l’avis des professionnels japonais peut être différent...)
+
+[wrong]
+
+[p136-7]
+
+Jouer 1 de cette façon, en s’accrochant à la pierre du coin, c’est s’exposer à être maintenu en position basse.
+
+[p136-8]
+
+La position du problème se présente dans cette ouverture de coin.
+
+## Problème 9
+
+[p137-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p138-1]
+
+La manière correcte de jouer ici est la pince (réponse B).
+
+[p138-2]
+
+Si Blanc 2, la coupe en 3 est plus douloureuse pour Blanc, et Noir peut accentuer la pression.
+
+[wrong]
+
+[p138-3]
+
+Faire ici un peep avec 1 est une erreur de principe.
+
+[p138-4]
+
+Les pierres de Noir jusqu’à 5 ne sont pas en bonne forme, et Blanc C, Noir D, Blanc E est une façon séduisante de faire un œil. Noir joue trop près. (Blanc 6 est un coup patient.)
+
+## Problème 10
+
+[p137-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p138-5]
+
+La manière correcte pour Noir de sortir est la connexion solide (réponse B).
+
+[p138-6]
+
+La forme de Noir est alors à l’épreuve de Blanc 2 et 4.
+
+[wrong]
+
+[p138-7]
+
+Si Noir emploie plutôt le saut d’un point, les deux points « x » réunis créent une faiblesse.
+
+[p138-8]
+
+Blanc peut couper comme dans ce diagramme.
+
+## Problème 11
+
+[p139-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p140-1]
+
+Noir doit d’abord faire un peep (réponse B), puis défendre le coin avec 3.
+
+[p140-2]
+
+Les pierres marquées sont alors bien placées, tandis que Blanc a une forme inefficace et doit se soucier de Noir C par la suite.
+
+[wrong]
+
+[p140-3]
+
+Faire *atari* avec 1 est mou.
+
+[p140-4]
+
+Après que Noir a connecté avec 3, Noir 1 n’a pas l’air d’un coup urgent : Noir préférerait déplacer cette pierre en vue du combat à venir. Blanc ne jouerait certainement pas en 1.
+
+## Problème 12
+
+[p139-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p140-5]
+
+La bonne réponse est B, pour réussir la coupe.
+
+[p140-6]
+
+Blanc est pris dans un manque de libertés typique.
+
+[wrong]
+
+[p140-7]
+
+[p140-8]
+
+Si Noir pousse tout de suite vers le bas avec 1, Blanc a un moyen de résister avec 4.
+
+## Problème 13
+
+[p141-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p142-1]
+
+Puisque la réponse B prépare un snap-back pour capturer les trois pierres blanches, c’est nettement la meilleure façon de jouer en termes de fin de partie.
+
+[p142-2]
+
+L’échange des pierres marquées est un plus pour Noir.
+
+[wrong]
+
+[p142-3]
+
+Retirer les pierres blanches du goban est faible : on perd l’initiative, et aussi des points.
+
+[p142-4]
+
+Ce résultat final prévisible montre que Noir a joué une pierre superflue, qui lui coûte un point.
+
+## Problème 14
+
+[p141-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p142-5]
+
+Le bon choix pour Noir est de faire d’abord un peep (réponse B).
+
+[p142-6]
+
+Ensuite, Noir 3 prépare un coup en C, qui enferme Blanc.
+
+[wrong]
+
+[p142-7]
+
+C’est une erreur dans l’ordre des coups que de jouer d’abord sur la deuxième ligne. Blanc peut répondre en 2, en comptant sur le snap-back Noir C, Blanc D.
+
+[p142-8]
+
+Blanc peut s’échapper et empêcher Noir de dominer le centre.
+
+## Problème 15
+
+[p143-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p144-1]
+
+Le bon choix pour Noir est de connecter avec B.
+
+[p144-2]
+
+Blanc n’a aucune chance de couper la liaison en saut du singe.
+
+[wrong]
+
+[p144-3]
+
+L’ennui avec la réponse A est que Blanc peut couper en combinant des coups aux points « x ».
+
+[p144-4]
+
+C’est le mauvais ordre, bien que cela fonctionne ; Blanc devrait jouer en 4 pour céder moins de points.
+
+## Problème 16
+
+[p143-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p144-5]
+
+Le paisible coup en diagonale A vaut ici davantage, parce que Blanc garde un point de coupe sur la deuxième ligne.
+
+[p144-6]
+
+Blanc 4 est prudent, pour éviter un *ko*.
+
+[wrong]
+
+[p144-7]
+
+L’autre façon de jouer ne sera meilleure que si Blanc n’y répond pas.
+
+[p144-8]
+
+En y répondant, Blanc s’assure que le résultat de Noir soit inférieur d’un ou deux points à celui de la réponse A.
+
+## Problème 17
+
+[p145-1]
+
+*Note de cette édition : dans le livre, il manque à ce diagramme la pierre blanche sur le hoshi du côté inférieur, que toutes les réponses comportent.*
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p146-1]
+
+La pince en A permet à Noir de faire irruption dans le territoire blanc.
+
+[p146-2]
+
+Blanc ne peut pas couper Noir en poussant vers le bas en 2 (si Blanc 4 est en 5, Noir coupe en 4).
+
+[wrong]
+
+[p146-3]
+
+L’autre choix ne sera meilleur que s’il est important de garder *sente*.
+
+[p146-4]
+
+Blanc défend bien plus de territoire.
+
+## Problème 18
+
+[p145-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p146-5]
+
+La meilleure forme est ici la réponse A, l’allongement solide.
+
+[p146-6]
+
+Blanc y répondra probablement en jouant 2 un peu plus tard.
+
+[wrong]
+
+[p146-7]
+
+Le coup en diagonale 1 est une forme défectueuse.
+
+[p146-8]
+
+Blanc peut réduire le territoire de Noir en *sente* par une astuce de sacrifice.
+
+## Problème 19
+
+[p147-1]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p148-1]
+
+Le coup en diagonale en B est le moyen de réparer la forme de Noir.
+
+[p148-2]
+
+Blanc peut jouer 2 et 4 en *sente*, mais il reste à Noir la capture en C (qui vaut 10 points).
+
+[p148-3]
+
+Blanc 2 est une tactique intéressante dans les positions de ce type ; mais Noir doit alors jouer en 4, et non en 3 comme montré ici, ce qui est un peu moins bon pour Blanc.
+
+[wrong]
+
+[p148-4]
+
+Noir 1 ici, la réponse A, est clairement mauvais.
+
+## Problème 20
+
+[p147-2]
+
+À Noir de jouer, en A ou en B.
+
+[right]
+
+[p148-5]
+
+Noir peut jouer en A pour sortir en se connectant.
+
+[p148-6]
+
+Blanc a un problème de manque de libertés, et ne peut donc pas déconnecter Noir le long du bord.
+
+[wrong]
+
+[p148-7]
+
+Cette façon de jouer est un échec.
+
+[p148-8]
+
+La forme de Noir est trop mince pour encercler Blanc.

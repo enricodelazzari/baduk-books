@@ -1,0 +1,125 @@
+# Chapitre six : barrer la route
+
+## 6.1 Jupes ouvertes et coups rampants
+
+Les coups sur la quatrième ligne sont très employés dans le go moderne, malgré la *jupe ouverte* qu’ils laissent sur la deuxième ligne. Ils privilégient l’influence par rapport au territoire. Une forme correcte pour barrer la route est essentielle, puisqu’un jeu d’attaque à lui seul ne suffit pas.
+
+[p72-1]
+
+Blanc a glissé sous un coup de la quatrième ligne. Comment la partie doit-elle se poursuivre ?
+
+[p72-2]
+
+Normalement, Noir répond par un coup en diagonale en 1. C’est alors à Blanc de faire bonne forme. La « drôle de diagonale » en 4 est appropriée, une fois que Noir a répondu à 2 par 3. Elle cherche à faire une bonne forme d’œil en 5. Si Noir refuse cette chance à Blanc comme indiqué, Blanc 6 et 8 assurent à Blanc une forme raisonnable.
+
+[p73-1]
+
+C’est une erreur de débutant que de sauter à l’intérieur en 2 dans ce genre de position. Le territoire au bord est moins important que la forme d’œil, jusqu’à la fin de partie. Noir 5 est fort, et Blanc reste avec une faiblesse en A.
+
+[p73-2]
+
+Une autre erreur est de recourir à la violence avec Noir 1 pour fermer le bord. Blanc sera normalement très content de faire un sacrifice à droite, pour obtenir un *ponnuki* et la sécurité d’un groupe à gauche, à l’intérieur de l’ancienne structure de Noir.
+
+[p73-3]
+
+Si la situation l’exige, Noir peut bloquer la progression de Blanc sur la deuxième ligne. Comme on le montre ici, Noir a peu de chances d’attaquer le groupe de Blanc, qui s’est renforcé par des coups à droite. Il est donc logique de traiter la pierre marquée avec légèreté, par 1 et 3. Noir se contente de s’assurer le coin de gauche, en *sente*.
+
+## 6.2 Taupes et sous-marins
+
+[p74-1]
+
+Les coups sans appui sur la deuxième ligne, comme Blanc 1, A, B ou C ici, ont été appelés en anglais « coups du sous-marin ». Ils vont des coups pièges aux véritables techniques d’invasion.
+
+[p74-2]
+
+Les Japonais parlent de coups de la « taupe » ou de l’« ourlet », ce dernier nom désignant des coups comme Noir 1, au bord de la jupe.
+
+[p74-3]
+
+Jouer par-dessus construit une forme forte et maintient Noir en position basse.
+
+[p74-4]
+
+Revenir en arrière par un saut de cheval construit de l’influence, mais coûte du territoire.
+
+[p74-5]
+
+Le coup en diagonale peut mener à une tactique aiguë. Noir pourrait s’échapper avec 10 en 15, la capture de Blanc 1 ne lui donnant qu’un faux œil ; Noir 10 tel qu’il est joué ici est une idée nouvelle. Notez le coup 7, qui porte plus loin que ne le ferait une connexion solide.
+
+[p74-6]
+
+Chercher l’affrontement avec Blanc 1 suppose que 2 soit un échec. Quand Blanc 3 est une bonne idée, Noir joue vraisemblablement 2 en 4 d’emblée. (Cf. section 4.9.)
+
+[p75-1]
+
+Avec cet autre coup qui vise la jupe ouverte d’un point 4-4, Noir a la place de vivre confortablement dans le coin.
+
+[p75-2]
+
+Blanc le défendra en général, comme ici.
+
+[p75-3]
+
+Blanc peut aussi jouer au contact. Ici, Noir est près de vivre, en jouant ensuite A ou B. Blanc a la possibilité de jouer 3 en 4 dans cette variante (cf. section 15.1).
+
+[p75-4]
+
+Ici, Blanc essaie d’alourdir Noir par le contact en diagonale en 1. Le bon coup pour Noir est ici de jouer 2 en 3 ; prendre l’extérieur risque de donner un groupe lourd. Après 5, Noir choisit entre A, B et C. L’*atari* en D est à éviter, pour préserver les possibilités dans le coin.
+
+[p75-5]
+
+Il est rare que l’approche 1 de ce diagramme soit bonne ; mais dans ce contexte, elle semble juste. Après Noir 1, Noir en A dans le coin serait efficace, aussi Blanc 2 barre-t-il la route. Mais alors Noir 3 combine parfaitement l’attaque et la défense, et met en question la sécurité de la pierre blanche marquée.
+
+## 6.3 Les coups semi-bloquants
+
+Les menaces de barrer la route sont une catégorie importante de coups pratiques. Elles comptent souvent comme *presque sente*, car elles ont une suite importante.
+
+[p76-1]
+
+Dans la position montrée ici, Blanc 1 vise d’abord A, puis, quand Noir répond en 2, laisse quelques possibilités résiduelles en B.
+
+[p76-2]
+
+Ce Noir 1 est une erreur.
+
+[p76-3]
+
+La diagonale Blanc 1 obtient parfois plus d’influence que le simple coude, un point à gauche. Mais dans ce cas, Blanc abandonne la plupart des chances de jouer A plus tard.
+
+[p76-4]
+
+La suite en 1 devrait ici se combiner avec d’autres pierres près des points « x » pour justifier ce choix.
+
+[p76-5]
+
+Le saut de cheval Blanc 1 peut ici être considéré comme une stratégie centrale. Noir glisse probablement en 2.
+
+[p76-6]
+
+Couper ici devrait se révéler excessif, puisque après 4, 6 et 8, Noir doit prendre grand soin du coin.
+
+## 6.4 Utiliser la quatrième ligne
+
+[p77-1]
+
+Cette séquence s’est souvent produite dans le jeu professionnel. Quel est le sens de Blanc 3 ? L’idée normale est ici de jouer en A, pour assurer au groupe blanc une base certaine ; et c’est également courant.
+
+[p77-2]
+
+L’idée est de sauter en 2 en réponse à Noir 1. Ensuite, Blanc en A est un coup semi-bloquant, auquel Noir répondra presque certainement en B. Cet échange contribuerait beaucoup à neutraliser l’influence de la pierre noire marquée. Noir défend normalement le côté gauche, et Blanc prend l’initiative. Dans tous les cas, Blanc ne se soucie pas tant ici des points du bord inférieur.
+
+[p77-3]
+
+La logique du jeu sur la quatrième ligne comprend l’emploi du balayage de la section 5.4, comme Noir 1 ici, pour sceller le bord, avant de jouer pour une structure avec 3. Dès que Blanc envahit en A, la différence sera sensible.
+
+[p78-1]
+
+Blanc joue 1 pour vivre à l’intérieur de la structure de Noir. Après Blanc 3, Noir s’étend jusqu’en 4 pour faire bonne forme, mais cela fait perdre une occasion. Blanc 5 dévalue tranquillement la position de Noir, bien qu’il reste à Noir une chance de jouer en A.
+
+[p78-2]
+
+Noir aurait pu jouer ici le balayage 1. Si Blanc résiste avec 2, Noir 3 met Blanc en difficulté. Il y a pour Blanc des chances tactiques en A et en B ; mais Blanc ne peut espérer un bon résultat avec des pierres aussi faibles apparaissant à un stade précoce de la partie.
+
+[p78-3]
+
+Une histoire à propos de la position précédente, tirée du match Macfadyen-Matthews de 1997. Matthews avait vu Blanc 1 dans une partie Macfadyen-Janssen, coup salué par Miyamoto Naoki, 9e *dan*. Celui-ci donne cette variante comme bonne pour Blanc (l’invasion immédiate de Noir 4 n’est donc pas judicieuse). Noter les idées de forme nouvelles est une façon de se préparer contre de forts joueurs.

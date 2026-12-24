@@ -1,0 +1,147 @@
+# Chapitre treize : La théorie du jeu efficace
+
+## 13.1 Faire le nécessaire, ou perdre le fil ?
+
+Le personnage central de *La Dame de pique* de Pouchkine est conduit à sa perte pour avoir enfreint le principe qui lui était cher : « ne pas risquer le nécessaire pour gagner le superflu ». Au go, il est souvent difficile de savoir distinguer les deux. Progresser, c’est en partie se débarrasser de tous les coups inutiles. En un sens, c’est plus important que de faire une bonne forme. Le gain que procure la forme correcte peut n’être que de deux ou trois points par rapport au deuxième meilleur coup. Certains coups mal dirigés sont presque entièrement perdus.
+
+Il est courant de dire que les coups inférieurs valent 80 % ou 50 % d’un coup plein, et ainsi de suite. Un amateur 1 *dan* joue probablement des coups à 90 %, en moyenne sur la partie ; les meilleurs joueurs atteignent environ 98 % ou 99 % d’efficacité. Ces chiffres supposent bien que le jeu parfait au go ressemble à ce qu’on voit chez les professionnels. Ce n’est qu’une hypothèse, extrapolée de l’état actuel des connaissances, et l’on voit mal comment la vérifier.
+
+Quelles sont les causes les plus courantes de coups perdus ? En tête de liste figurent :
+
+• jouer pour sauver un groupe déjà vivant ;
+
+• menacer un groupe par un coup qui n’est en fait pas *sente* ;
+
+• capturer des pierres qui n’ont aucune signification stratégique ;
+
+• défendre un territoire mal situé (par exemple à jupe ouverte) ;
+
+• poursuivre une séquence établie par simple élan.
+
+Les grandes catégories d’erreurs sont les *coups de sécurité* (jouer mal n’a rien de sûr), les *erreurs de calcul sur la charge de la preuve* (si un coup forçant n’est pas clairement forçant et clairement nécessaire tout de suite, il y a de fortes chances qu’il soit mauvais), et les *idées fausses* sur ce que sont les zones ou les pierres clés.
+
+## 13.2 123 et l’usage des menaces
+
+[p178-1]
+
+[p178-2]
+
+Ces deux séquences permettent à Blanc de s’échapper. Mais dans le premier diagramme, Noir gagne plus d’influence vers l’extérieur. Comme l’échange de Blanc 1 contre Noir 2 dans ce diagramme n’est pas nécessaire, il faut l’omettre.
+
+### Le principe 123
+
+Ne jouez pas 1-2-3, jouez simplement en 3.
+
+[p178-3]
+
+Il n’y a aucune bonne raison de jouer 1 ici. Cela fait perdre à Noir une liberté, et une menace de *ko* ; et aussi une certaine possibilité de jeu ultérieur avec Noir en 2 ou un point au-dessus.
+
+[p178-4]
+
+Une coupe croisée : voyez à la section 7.1 le coup Noir 3 qui connecte solidement après l’*atari* de Noir 1. Voici un cas très courant du principe : « ne faites pas *atari* pour connecter ensuite ». Cela peut ressembler à un jeu sans plan. Noir 3 dans ce diagramme fait partie d’un plan : sacrifier une pierre, avec Blanc A, Noir B, Blanc C, Noir D. Noir se construit ainsi une forme forte dans une direction. D’une façon très générale, si votre coup 1 a une réponse évidente, vous devriez avoir le coup 3 déjà prêt.
+
+L’un des proverbes essentiels est **Ne revenez pas rapiécer**. Un jeu efficace vise normalement à créer un élan vers l’avant qui puisse se soutenir.
+
+## 13.3 Miai et ABC
+
+[p179-1]
+
+[p179-2]
+
+Un phénomène courant dans les combats. Blanc 1 prépare l’une des deux suites de bonne forme avec 3 (voir la section 15.1 pour en savoir plus sur le second cas).
+
+[p179-3]
+
+[p179-4]
+
+Le mécanisme qui sous-tend de tels coups est l’un des aspects du terme japonais *miai*. Après avoir joué 1 dans cette position, vue pour la première fois à la section 9.1, Noir sera satisfait de l’un comme de l’autre des coups 3.
+
+[p179-5]
+
+En résumé, le coup de Noir en C fait de A et B des *miai*, une paire de points dont Noir est sûr d’obtenir l’un. Nous pouvons énoncer un autre principe utile :
+
+Ne jouez ni A-B-C ni B-A-C, jouez simplement C.
+
+## 13.4 Les coups à double usage
+
+**Faire d’une pierre deux coups** est un proverbe présent dans bien des langues. Si vous voulez que vos pierres travaillent davantage pour vous, placez-les là où leur raison de vivre (ou de mourir) ne se limite pas à une seule direction de jeu future.
+
+[p180-1]
+
+Dans ce diagramme, Noir attaque Blanc avec une idée fixe.
+
+[p180-2]
+
+Ici, Noir 2 prépare des coups ultérieurs en A pour attaquer, ou en B pour construire une structure. C’est plus raisonnable. Les points A et B sont comme des *miai* (section 13.3).
+
+[p180-3]
+
+Si Blanc défie Noir sur le côté supérieur avec 3, Noir 4 a un double but (attaquer Blanc, construire en haut à droite), et Noir 6 a trois buts (attaquer les groupes blancs à gauche et à droite, et éviter de se faire enfermer).
+
+[p180-4]
+
+[p180-5]
+
+Un piège bien masqué en fin de partie (Blanc 4 devrait être en 7). Noir 9 met en place deux *kos*, tous deux dangereux pour Blanc (qui doit trouver la première menace de *ko*).
+
+## 13.5 Les coups forçants : jouer pour un effet certain
+
+[p181-1]
+
+Un coup forçant est un coup auquel l’adversaire répondra, en pratique. Ici, Blanc 1 est un coup forçant de niveau professionnel. Quand Noir répond en 2, Blanc a en A et B des points *miai* pour vivre.
+
+[p181-2]
+
+Sans cet échange, Noir pourra peut-être plus tard tuer Blanc, comme dans ce diagramme. Mais une fois qu’il est joué, le groupe blanc est bel et bien vivant. (D’après l’analyse du championnat britannique de 1999.)
+
+Il est donc bien tentant pour Noir d’ignorer Blanc 1 quand il est joué. Cependant, la forme de Noir est alors pleine de points de coupe. Si Blanc enchaîne en poussant en 2 dans le premier diagramme, Noir aura une position de combat très défavorable.
+
+Les coups forçants sont très efficaces s’ils obtiennent quelque chose de certain, conservent l’initiative et peuvent être abandonnés une fois joués.
+
+Vous devriez douter de la valeur d’un coup forçant si l’une des affirmations suivantes risque d’être vraie :
+
+• l’ignorer est une vraie option pour l’adversaire ;
+
+• il provoquera un échange de coups qui ne fait rien de net pour vous, voire profite à l’adversaire ;
+
+• il vaudrait peut-être mieux, plus tard, jouer autrement dans cette partie du goban ;
+
+• il gaspille une menace de *ko* ;
+
+• on pourrait y répondre d’une manière qui résiste à votre intention, ou qui mène la partie sur une voie inattendue ;
+
+• vous vous sentez quelque obligation de sauver la pierre jouée, ou vous risquez d’être entraîné dans un combat local qui fait perdre l’initiative.
+
+Tous les joueurs forts semblent généralement d’accord sur les questions de forme, mais on ne peut pas en dire autant des coups forçants. Jouez les coups forçants tôt, et la partie abondera en *formes figées*, qui n’ont plus aucune souplesse. Les formes figées étaient un trait des parties du grand champion Sakata Eio.
+
+## 13.6 Les sondes : des effets guidés par l’information
+
+Une sonde est un coup qui oblige l’adversaire à révéler une information. C’est en un sens un coup forçant, mais d’une autre sorte. Après une sonde réussie, vous devez avoir le sentiment que l’adversaire a pris un engagement ou fait une concession quelconque, ce dont vous n’étiez pas certain auparavant.
+
+[p182-1]
+
+Blanc 1 obtient la réponse Noir 2, ce qui signifie que Blanc pourra peut-être plus tard vivre dans le coin avec B. Noir aurait aussi pu répondre en A, B ou C. Ayant découvert que Noir a l’intention de privilégier l’extérieur, Blanc peut être en mesure de se tourner vers une autre partie du goban. Que Blanc revienne jouer en B avant que Noir n’élimine sa pierre avec C, ou non, dépend du reste du goban.
+
+[p182-2]
+
+Ce diagramme montre une nouvelle sonde, Blanc 3. Si Noir répond avec 4, Blanc peut vivre en jouant en D (puis Noir F, Blanc G). Si Noir devenait fort au centre, il est concevable qu’il réponde plus tard à Blanc 3 par Noir D. Alors, après Blanc en 4, Noir en E fait fuir Blanc vers le centre. Si c’est une réelle possibilité, Blanc peut jouer 3 pour tester la réaction de Noir, sans nécessairement vivre dans le coin en *gote*.
+
+## 13.7 Compter et se critiquer soi-même
+
+Une façon inefficace de jouer consiste à entamer ou poursuivre une stratégie qui n’a aucune chance de gagner la partie, même si elle réussit dans ses propres termes.
+
+Cela peut paraître si évident qu’il serait inutile de le dire. Pourtant, à moins de compter la partie, vous pouvez tomber dans ce piège sans vous en rendre compte. Si vous comptez assez soigneusement pour découvrir que vous êtes un peu en retard dans une partie, reste la question de ce que vous allez faire. Continuer à jouer dans l’espoir que l’adversaire commettra une erreur est une stratégie pratique, mais ce n’est pas elle qui vous fera beaucoup progresser (sauf en fin de partie). Somme toute, quand s’offre à vous l’occasion de suivre un plan qui mène à un *cul-de-sac*, vous devez l’écarter. Chacun de vos coups doit viser à vous faire passer devant l’adversaire, de sorte que se contenter de jouer un gros point passif, ou de simplifier les choses en entamant la fin de partie, ne soit pas une option pour l’autre camp.
+
+### Évaluer les effets des plans de milieu de partie
+
+Considérez trois sortes de jeu énergique en milieu de partie que nous avons vues plus tôt dans ce livre : les *combats de coupe croisée*, les *invasions* et les *coups de réduction*. Ce sont des actions typiques que l’on peut entreprendre quand on est apparemment en retard dans la partie. Elles demandent tout de même à compter un peu pour en évaluer les résultats.
+
+C’est le plus manifestement nécessaire dans le cas des coups de réduction (voir la section 9.3). Si la réduction la plus profonde que l’on puisse jouer sans danger laisse encore à l’adversaire assez de territoire sûr pour gagner, ce plan doit être rejeté. Les autres possibilités à envisager sont : réduire par un coup plus profond en espérant que tout ira bien (c’est du jeu d’amateur), envahir profondément et mettre l’adversaire au défi de vous tuer purement et simplement, ou essayer d’abord de bâtir une force à partir d’une attaque dans une autre partie du goban.
+
+Dans le cas des invasions d’extensions sur le côté, qui étaient le sujet du chapitre 10, le point de vue du comptage fait surgir un paradoxe instructif. Le territoire délimité par le groupe envahi peut n’être que de six ou huit points. La création d’un petit groupe vivant à l’intérieur peut valoir encore autant : au total environ 12 à 15 points. C’est la valeur d’un gros coup de fin de partie, pas plus. La valeur des plus grands points d’ouverture est deux fois supérieure, et les coups de milieu de partie descendent rarement bien au-dessous de 20 points (et valent souvent considérablement plus).
+
+Il faut toutefois aussi compter des valeurs négatives pour tous les groupes faibles créés, de l’ordre de 10 à 20 points. Ce chiffre s’explique : supposez que l’adversaire jouera contre eux, en *sente*, l’équivalent d’un coup de fin de partie substantiel, avant qu’ils ne soient stabilisés. Une invasion qui crée un groupe faible est très différente d’une invasion qui n’affecte que du territoire.
+
+Dans cette optique, on voit que la véritable évaluation des combats de coupe croisée, comme ceux que nous avons vus à la section 7.1, tient surtout à la valeur à donner aux groupes faibles, jusqu’à quatre, qu’ils créent. L’un des exemples de la section 7.1 aboutissait à deux groupes stabilisés pour Blanc, et pour Noir à un petit coin mal assuré et à un groupe central faible. Il était donc favorable à Blanc.
+
+Il semble qu’un sens aigu du jugement positionnel aille naturellement de pair avec l’objectivité quant à la position sur le goban, et avec la découverte d’un plan de jeu efficace, un plan qui ait quelque chance de gagner la partie s’il réussit.

@@ -1,0 +1,273 @@
+# Introduction : le domaine de la forme
+
+## Qu’est-ce que la forme ?
+
+Les forts joueurs de go ont dans leur arsenal de nombreux schémas de jeu tout faits. La forme (en japonais *katachi*) pourrait désigner n’importe quel motif qui revient régulièrement sur le goban, mais il est utile de restreindre un peu la notion. Les idées de forme les plus immédiatement précieuses sont celles qui révèlent où se trouvent les *points vitaux*. Un point vital est un emplacement clé. Si vous l’occupez, cela suffit à vous donner un bon résultat, non par quelque magie, mais en raison de la nature même de la position.
+
+C’est très important dans la pratique : du point de vue de la lecture, jouer au point vital, c’est ne regarder qu’à un coup de profondeur ! Les forts joueurs savent bien jouer sans beaucoup réfléchir en apparence, simplement en se concentrant sur la forme correcte (ce qui ne veut pas dire que la lecture profonde n’ait aucune place au go).
+
+Pour commencer, il existe une petite collection de proverbes du go qui aident à reconnaître ces points vitaux de la forme. (Voir l’index des proverbes à la p. 216 du livre.) Ce sont des repères et non des règles rigoureuses, aussi vaut-il mieux les étudier avec leurs exceptions : le méta-proverbe dit « méfiez-vous des proverbes appliqués à l’aveugle ».
+
+## Quel rapport entre la forme, les joseki et les tesuji ?
+
+Quand on apprend les bases de la tactique au go, on comprend très tôt que les points de coupe sont cruciaux. Un peu plus tard, l’étude des problèmes de *tesuji* montre que certains coups types peuvent rapporter d’importants gains tactiques, en particulier ceux qui exploitent le manque de libertés. Les coups de bonne forme sont parfois moins extrêmes ou moins spectaculaires que ceux que l’on range sous la rubrique *tesuji*, et offrent pourtant des avantages importants. L’occasion de jouer un *tesuji* ne se présente que quelques fois dans une partie entre joueurs de même force, mais la bonne forme est exigée en permanence.
+
+Avant d’étudier la forme, la plupart des joueurs rencontrent quelques ouvertures établies, appelées en japonais *joseki*. Les *joseki* sont des séquences types, dont les ouvertures de coin classiques. Ce sont des schémas qui ont été évalués par le consensus des professionnels.
+
+Une séquence *joseki* donnée trace un chemin à travers de nombreuses variantes possibles, dont certaines sont écartées comme des échecs tactiques évidents. En général, bien d’autres variantes sont rejetées pour mauvaise forme : certaines pierres des joueurs sont inefficaces ou superflues, l’un des groupes créés a une forme d’œil insuffisante ou est difficile à développer davantage, et ainsi de suite.
+
+## Les objectifs de ce livre
+
+• Expliquer quels points sont vitaux dans des formes données.
+
+• Montrer comment on obtient une bonne forme, et comment on exploite une mauvaise forme, dans des situations de combat.
+
+• Intégrer les proverbes sur la forme à votre connaissance du go.
+
+• Chercher derrière les proverbes un autre niveau, fait de mécanismes plus explicites, fournir des éléments à l’appui et expliquer les exceptions.
+
+• Abattre la barrière entre le point de vue des *tesuji* et celui des *joseki*, en reliant les pures intuitions aux connaissances apprises.
+
+• Démystifier de nombreux *tesuji* courants.
+
+• Aider le lecteur à se représenter comment et où un *tesuji* pourrait survenir par la suite, ce qui est exigé d’un joueur *dan*.
+
+• Discuter du choix de la variante à un moment d’un *joseki*, quand les seules raisons tactiques ne suffisent pas à guider.
+
+• Traiter chemin faisant les questions de *suji*, ou de style correct, en couvrant une partie du contenu des nombreux ouvrages consacrés aux « *kata* et *suji* » dans la littérature japonaise.
+
+• Contribuer à la théorie critique locale du go, en tentant de dresser la liste systématique des possibilités dans un schéma donné, avec des critères pour choisir entre elles.
+
+• Inculquer au lecteur un respect profond des principes de la bonne forme (par exemple : connectez mais restez léger et souple, ne bouchez pas vos propres libertés sans une très bonne raison, développez-vous rapidement mais sans oublier la forme d’œil).
+
+• Offrir un ouvrage de référence sur la forme (vous trouverez à la fin un index des formes et un index des proverbes, pour vous aider à retrouver des schémas particuliers).
+
+• Montrer à l’œuvre la méthode comparative dans l’étude du go.
+
+## Qu’étudier à mon niveau ?
+
+Du 10e au 5e *kyu*, vous devriez sans doute vous attacher à reconnaître les formes types quand elles apparaissent dans vos propres parties, ou rejouer des parties de professionnels en les y cherchant. Il peut être difficile de comprendre pourquoi les fautes de forme sont de mauvais coups tant que l’on n’a pas aussi étudié les notions de base sur la forme. L’étude des *joseki*, en particulier, peut sembler à ce stade peu gratifiante : de la mémorisation pure et simple.
+
+La résolution de problèmes, d’abord sur les bases de la vie et de la mort, puis sur la tactique plus générale rangée sous la rubrique *tesuji*, attirera sans doute davantage le joueur désireux de dépasser le 10e *kyu*. Après avoir résolu suffisamment de problèmes tirés de la littérature du go, vous devriez commencer à trouver les points vitaux dans les formations. Ce livre peut servir de référence pour ces formes types.
+
+L’exemple développé de *joseki* étudié dans cette introduction convient à des joueurs d’environ 5e *kyu* et plus forts. Vous pouvez vous en servir comme test pour évaluer ce que vous savez déjà. Si vous n’en tirez pas grand-chose au premier abord, mieux vaut sans doute lire d’abord certaines des sections plus simples (voir ci-dessous).
+
+## La démarche de ce livre
+
+Les livres de *joseki* sont classés par variantes ; les livres de *tesuji* sont organisés de l’une de ces deux façons : selon la forme sous-jacente, ou selon la fonction (comme dans le *Fujisawa Shuko Tesuji Dictionary*, l’ouvrage de référence actuel). Aucune de ces structures ne rend la lecture agréable, mais elles conviennent à des ouvrages de référence. Nous adoptons en général une combinaison des deux approches, par la forme et par la fonction.
+
+## Comment étudier ce livre
+
+Certains liront cet ouvrage d’un bout à l’autre comme un livre (si vous avez le niveau *dan*, vous pourriez y prendre plaisir), peut-être en alternance avec un livre sur les *tesuji*. Il compte cinq grandes parties, qui abordent chacune un domaine nouveau et à l’intérieur desquelles les chapitres sont en général de difficulté croissante. Les parties elles aussi deviennent plus difficiles à mesure que le livre avance. Chaque chapitre est divisé en courtes sections consacrées chacune à un sujet précis. Il y a également trois séries de problèmes, la troisième étant bien plus difficile que les autres.
+
+Sinon, il pourra vous être utile de suivre l’un de ces « parcours » consacrés à la forme. Vous pouvez prendre ces listes de sections comme une indication de leur difficulté.
+
+**Première lecture (parcours 10e kyu) :**
+
+• 1.1, 1.2, 1.3.
+
+• 2.1 à 2.5.
+
+• 3.1, 3.4, 3.5B, G et M.
+
+• 4.1, 4.2, 4.4, 4.5, 4.6.
+
+• 5.1, 5.3, 5.4.
+
+• Série de problèmes 1, première moitié.
+
+• 7.1, 7.4, 7.5, 7.6.
+
+• Série de problèmes 2, les six premiers problèmes.
+
+• 11.1.
+
+• 13.1, 13.2, 13.4.
+
+**Deuxième lecture (parcours 5e kyu) :**
+
+• Introduction.
+
+• 1.4, 1.5.
+
+• 2.6.
+
+• 3.2, 3.3.
+
+• 4.3, 4.7, 4.8, 4.9.
+
+• 5.2, 5.5, 5.6.
+
+• 6.1, 6.3.
+
+• Reste de la série de problèmes 1.
+
+• 7.2, 7.3, 7.7, 7.8.
+
+• 8.1, 8.2, 8.3.
+
+• 9.1.
+
+• Reste de la série de problèmes 2.
+
+• Chapitre 10.
+
+• 11.2, 11.4.
+
+• 12.4.
+
+• 13.3, 13.7.
+
+• 14.1, 14.2.
+
+**Troisième lecture :**
+
+• 3.5.
+
+• 6.2, 6.4.
+
+• 8.4, 8.5.
+
+• 9.2, 9.3.
+
+• 11.3, 11.5.
+
+• Chapitre 12.
+
+• 13.5, 13.6.
+
+• Chapitres 14 et 15.
+
+• Série de problèmes 3.
+
+**Références**
+
+Il peut être utile de lire ce livre en parallèle avec *Tesuji* de James Davies (Kiseido), *Get Strong at Tesuji* de Richard Bozulich (Kiseido ; ce livre offre de nombreux exemples de *suji* correct), *Tesuji and Anti-Suji of Go* d’Eio Sakata (Yutopian) et *Proverbs*, traduit par Max Golem (Yutopian). Pour une introduction générale au go, lisez *Teach Yourself Go* de Charles Matthews (Hodder & Stoughton/NTC), qui donne un bagage suffisant pour aborder ce livre. Nous faisons référence dans le texte à des idées de Bruce Wilcox ; *EZGO – Oriental Strategy in a Nutshell* (Ki Press, ISBN 0-9652235-4-X), écrit avec Sue Wilcox, en est un livre représentatif.
+
+## Un exemple traité à la manière d’un joseki
+
+Le reste de cette introduction travaille sur un unique schéma d’ouverture. Cette démarche est typique des livres de *joseki* : on prend une seule ouverture de coin et l’on discute un certain nombre de variantes. Vous pouvez poursuivre la lecture pour vous faire une idée de l’étendue d’ensemble des notions de forme, et voir des exemples de quelques proverbes de base dans le contexte de la prise de décision. Cela présente donc l’inconvénient de ne mener à aucune conclusion unique ni à aucune idée maîtresse. C’est en partie pourquoi ce n’est pas la méthode adoptée dans la plus grande partie du reste du livre. En général, nous prenons un schéma et l’examinons dans divers contextes. On dispose alors d’une base pour raisonner par comparaison, et l’on peut se montrer un peu plus dogmatique.
+
+Des renvois au texte principal sont indiqués, au cas où vous souhaiteriez à un moment les suivre, et un certain nombre de proverbes sont mis en évidence comme **ceci**.
+
+[p4-1]
+
+Voici une séquence courante dans un coin occupé d’abord par Noir, au point 3-3. Elle est relativement simple : le contrôle du coin par Noir n’est pas contesté, tandis que Blanc joue de façon à éviter de créer un groupe faible. Le groupe blanc exerce ensuite son influence au centre.
+
+Il est décidé très tôt que le coin revient à Noir, après quoi on peut dire des deux joueurs qu’ils « font forme ».
+
+Derrière un développement aussi ordinaire peuvent se cacher des dizaines de variantes. Nous en examinerons un bon nombre dans le reste de cette introduction, afin de passer en revue les facettes de la notion de forme.
+
+D’autres schémas apparentés à partir du point 3-3 se trouvent dans les sections 1.4, 1.5, 3.1 et 3.3.
+
+**Perte immédiate de la bonne forme**
+
+[p4-2]
+
+Pour commencer par un exemple fondamental, le choix que fait Blanc en jouant 3 ici est une mauvaise forme. Avec 4, Noir applique le proverbe **jouez hane à la tête de deux pierres**. Après cela, Blanc ne peut plus obtenir un bon résultat dans cette partie du goban.
+
+Si vous laissez souvent cela arriver à vos pierres, vous pouvez sans doute progresser sur-le-champ en évitant ce genre de résultat.
+
+Ce proverbe et ceux qui s’y rattachent sont étudiés au chapitre 4.
+
+**Jouer pour une forme légère**
+
+[p5-1]
+
+Il existe une autre possibilité reconnue pour Blanc 3. Blanc peut faire le saut d’un point joué dans ce diagramme. Blanc doit comprendre à quoi sert ce coup. Quand Noir jouera 4 comme indiqué, Blanc ne pourra pas connecter solidement les deux pierres. Blanc 3 constitue donc une forme dite *légère*.
+
+La principale raison de préférer une forme légère (section 2.6) est qu’elle facilite les tâches défensives. Une erreur caractéristique des joueurs amateurs est de faire une forme *lourde* : développer des groupes sans se soucier suffisamment de ce qu’il faudra plus tard pour les défendre.
+
+Ce problème se manifeste de diverses façons : réticence à sacrifier des pierres, même sans grande importance stratégique ; attitude gourmande dans les invasions, qui n’admet pas que l’adversaire ait droit à au moins un peu de territoire ; réductions trop profondes, qui doivent ensuite lutter pour vivre ; trop de connexions solides et des groupes sous-développés par crainte déraisonnable de coupes ou d’invasions ultérieures.
+
+Les forts joueurs sacrifient volontiers des pierres. S’ils le font avec succès, c’est pour plusieurs raisons : ils comprennent quelles pierres peuvent être sacrifiées et lesquelles sont essentielles ; ils ont une bonne technique pour tirer le maximum d’un sacrifice ; ils jugent avec précision la position qui en résulte ; et ils ont l’œil pour se servir plus tard des pierres abandonnées.
+
+[p5-2]
+
+Normalement, Blanc joue 5 et 7 à l’extérieur, comme dans ce diagramme, et considère la pierre blanche marquée comme un sacrifice possible.
+
+[p5-3]
+
+Si Blanc s’acharnait à la sauver, comme dans ce diagramme, Blanc se trouverait aussitôt engagé dans un combat difficile quand Noir couperait avec 8.
+
+**Tactique du jeu rapproché**
+
+[p6-1]
+
+Une autre possibilité pour Noir, la pince 2, ne donne pas toujours une forme forte et fiable.
+
+[p6-2]
+
+Blanc peut essayer 3 et 5. Que fait Noir maintenant ?
+
+[p6-3]
+
+Noir 10, dans ce diagramme, s’attire des ennuis immédiats. C’est vraiment trop près. Blanc 23 prend Noir au filet.
+
+[p6-4]
+
+Il vaudrait mieux sauter en arrière. Le combat est ici plus complexe, mais il semble que le plan de Blanc soit déraisonnable.
+
+Vous en saurez plus sur la pince aux pp. 29, 31 et 62 du livre.
+
+**Quelles sont mes options ?**
+
+[p6-5]
+
+Revenons maintenant en arrière : quel choix avait Noir pour répondre au « coup d’épaule » de Blanc en 1 ? Que dire de A, B ou C à la place ?
+
+Ce sont là des exemples de coups rarement examinés dans les livres. Deux d’entre eux sont assez mauvais, l’un d’eux est apparu dans une partie au plus haut niveau, jouée par un maître du point 3-3.
+
+Ce serait une tâche énorme que de dresser la liste des variantes imaginables d’un *joseki*, ou même des questions qu’il serait raisonnable de poser. On peut seulement être sûr que les coups en usage dans les parties professionnelles à une époque donnée ont été soigneusement étudiés.
+
+**L’extension orthodoxe**
+
+[p7-1]
+
+Noir 2 vient du jeu professionnel, sans être très courant. On peut s’attendre à ce développement. Blanc 5 **s’étend de trois à partir d’un mur de deux pierres**, conformément au proverbe ; ce coup peut aussi parfois se jouer en A. C’est ce qu’a joué Sakata, 9e *dan*, dans le match pour le titre Judan de 1969 contre Otake. Dans ce contexte, Blanc 5 n’était pas possible.
+
+**Capturer une pierre de coupe**
+
+[p7-2]
+
+Le choix B est une mauvaise forme. Blanc peut créer deux points de coupe avec 3. Noir n’a pas d’autre choix que de jouer 4, pour éviter d’être coupé net en deux.
+
+Blanc peut maintenant couper d’un côté ou de l’autre, selon la position d’ensemble. Ici, Blanc peut prendre le coin.
+
+[p7-3]
+
+Si l’escalier est favorable, Blanc peut aussi jouer pour l’extérieur. Les deux résultats sont bons, étant donné que Noir a commencé ici.
+
+[p7-4]
+
+Noir fait bien d’obéir au proverbe **capturez la pierre de coupe**. Si Noir 6 connecte comme indiqué ici, la forme qui en résulte est moins bonne que si Noir capturait la pierre en abandonnant l’extérieur.
+
+La capture d’une seule pierre, souvent appelée *ponnuki*, peut avoir une grande valeur. Elle peut construire une forme d’œil, ou de l’influence ; et elle est normalement facile à développer dans plus d’une direction.
+
+Nous avons dit que le jeu de Noir était erroné. Il l’est. Abandonner le coin est une perte sérieuse, et la bonne forme de Blanc coûte trop cher.
+
+L’encadré de la section 1.2 discute de la valeur proverbiale (30 points) du *ponnuki*.
+
+**Un usage astucieux de la symétrie**
+
+[p8-1]
+
+La réponse C est en fait un véritable coup piège. Elle vise cette situation, dans laquelle Noir 6 obtient la vie dans le coin (un cas du proverbe **préservez la symétrie**).
+
+Blanc ne peut plus empêcher Noir de vivre ou de se connecter vers l’extérieur. L’espoir de Noir est que Blanc ait des ennuis à l’extérieur.
+
+[p8-2]
+
+La forme *contact-blocage* est bonne, dans ce cas, si Blanc souhaite jouer pour le territoire. Blanc peut finalement prendre le coin, mais doit prendre grand soin de ne pas se faire enfermer.
+
+[p8-3]
+
+Une autre manière pour Blanc de répondre à ce coup piège est d’appliquer la forme *contact-extension* avec 5 et 7, puis de prendre en tenaille avec 15. Toutefois, Blanc 13 *pousse par derrière*, ce qui est en général de mauvais style ; et la pierre noire sur le côté gauche pourrait riposter vigoureusement, à un moment ultérieur.
+
+**Une discussion sur l’avenir**
+
+[p8-4]
+
+[p8-5]
+
+On ne peut pas forcer l’adversaire à répondre. La forme que Noir fait dans le premier diagramme avec 1 et 3, quand Blanc ignore 1, est meilleure que la forme du second. Dans celle-ci, on voit un véritable point faible « x », lié à la possibilité que Blanc joue en A, coup auquel Noir aimerait répondre solidement en B.

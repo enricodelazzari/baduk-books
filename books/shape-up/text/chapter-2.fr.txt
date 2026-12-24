@@ -1,0 +1,361 @@
+# Chapitre deux : les bases de la forme
+
+## 2.1 Introduction : fonctions et comparaisons
+
+Le chapitre 1 a montré quelques formes fortes et utiles, mais il vous faut aussi des principes. Les premiers pas dans la compréhension de la forme ne consistent pas à examiner des schémas précis, mais à saisir l’idée que certains coups fonctionnent bien, là où d’autres déçoivent.
+
+[p18-1]
+
+Le saut d’un point Blanc 1 de ce diagramme ne permet pas à Blanc de maintenir les deux pierres noires séparées : après Noir 6, Noir pourra jouer en A ou en B.
+
+[p18-2]
+
+Mais le coup en diagonale 1 fonctionne parfaitement.
+
+[p18-3]
+
+Le saut d’un point est la façon de défendre les deux pierres marquées,
+
+[p18-4]
+
+puisque le coup en diagonale laisse à Noir la menace de snap-back en 2.
+
+[p19-1]
+
+Noir doit utiliser le coup en diagonale 1 pour capturer les deux pierres blanches.
+
+[p19-2]
+
+Descendre vers le bord est maladroit : Noir 3 est nécessaire à cause de la menace de Blanc A. Noir ne peut plus capturer une pierre blanche sur le bord, un gros coup de fin de partie qui crée aussi un point de coupe.
+
+## 2.2 Les triangles vides : chacun son heure de gloire
+
+[p19-3]
+
+Ceux qui ont appris comme un axiome que le *triangle vide* (la forme noire marquée ici, dans laquelle le point A n’est pas occupé par une pierre blanche) est une mauvaise forme seront peut-être surpris de découvrir plus tard qu’il présente certains avantages possibles. Du point de vue de la section 2.1, il s’agit de voir en quoi il répond aux besoins de la position.
+
+Pour commencer, deux raisons pour lesquelles le triangle vide est considéré comme une mauvaise forme.
+
+[p19-4]
+
+Premièrement, il est inefficace. Si Noir fait la forme en diagonale de ce diagramme, les deux pierres sont déjà connectées.
+
+[p19-5]
+
+Si Blanc joue 1 ici, Noir peut connecter avec 2 ; et *vice versa*.
+
+[p20-1]
+
+Deuxièmement, la forme obtenue manque de libertés. Trois pierres en ligne ont au départ huit libertés.
+
+[p20-2]
+
+Dans le triangle vide, elles n’en ont que sept. La différence peut sembler bien petite, mais elle se fait vite sentir dans tout combat rapproché.
+
+[p20-3]
+
+Cette forme contient deux triangles vides, et la quatrième pierre ne lui a apporté aucune liberté supplémentaire.
+
+[p20-4]
+
+Le carré de 2x2 manque tout autant de libertés, mais c’est aussi, très clairement, une forme inefficace qui emploie mal les pierres.
+
+[p20-5]
+
+Quelques cas pratiques. Inefficacité flagrante : Noir devrait simplement jouer 1 en 7.
+
+[p20-6]
+
+Noir 1 est une erreur et Blanc 2 tue le coin ; Noir pourrait vivre en jouant au point clé 2 (cf. section 4.6).
+
+[p21-1]
+
+À l’inverse, deux exemples où le triangle vide est une excellente forme. Noir 2 évite de se faire enfermer.
+
+[p21-2]
+
+Si Noir ne peut pas mener la bataille de *ko*, ce coup 1 commence à paraître bon après Blanc A, Noir B.
+
+Si le triangle vide est le plus souvent une mauvaise forme, il semble impossible de dresser la liste complète des cas où il peut être considéré comme une bonne forme. On en trouve des exemples aux pp. 12, 26, 49, 55, 105, 117, 171, 188, 192 et 195 du livre.
+
+## 2.3 Autour de la forme en table
+
+La forme en table de la section 1.1 a été donnée sans beaucoup d’explications. C’est typique des commentaires sans fioritures du genre « c’est la bonne forme ». Cette section examine deux manières d’aller plus loin.
+
+**Ajuster une seule pierre**
+
+[p21-3]
+
+La pierre noire marquée est le plus souvent mieux placée là où elle est qu’en l’un des points A, B, C ou D. Pourquoi ? Par exemple, A fait une forme de triangle vide, ce qui n’est pas en soi une bonne idée.
+
+La forme obtenue avec D est comparable au nœud de bambou. On pourrait dire que A et D sont trop près des autres pierres noires, et qu’ils risquent donc d’être moins efficaces que les trois autres coups. En revanche, B et C pourraient s’avérer trop éloignés. Si tel est le cas, alors la pierre marquée réalise une sorte d’équilibre.
+
+Mais ce n’est pas toute l’histoire. La forme obtenue avec C s’est révélée être une bonne forme dans les sections 1.4 et 1.5. On la retrouve aussi plus loin, dans les problèmes. La forme obtenue avec A figure dans la section 3.5L, dans un schéma très particulier. La forme obtenue avec D est très importante (par exemple au chapitre 8). Seule la forme qui suit B est peut-être vraiment inhabituelle, et relativement rare comme bonne forme ; quand elle se présente un peu plus loin, elle est trop lâche.
+
+**Développement et prévoyance**
+
+Les pierres se placent une à une sur le goban. Toute forme plus complexe que la diagonale ou les sauts doit être assemblée en sachant parfaitement que l’adversaire peut intervenir. Les premières idées sur la forme peuvent venir de schémas statiques ; mais il faut aussi se préoccuper du processus sous-jacent.
+
+[p22-1]
+
+Nous étudions ce fragment de la forme en table. Il contient trois pierres, mais paraît incomplet tel quel. On s’attend à le rencontrer en compagnie de quelques pierres blanches, qui pourraient être réparties autour de lui de diverses façons. La question de savoir si les pierres noires sont bien placées et bien connectées devient alors intéressante, et pas trop simpliste.
+
+[p22-2]
+
+Ajoutons maintenant quelques pierres blanches, pour réduire le degré d’abstraction et faire intervenir des variantes tactiques possibles. Le développement de ce diagramme est tout à fait normal (nous y reviendrons au chapitre 5).
+
+[p22-3]
+
+Noir 5 fait une forme très solide, ce qui ne fait que se confirmer quand Blanc joue 6 et que Noir répond en 7 pour former un nœud de bambou.
+
+[p23-1]
+
+Le choix plus lâche de Noir 5 ici peut entraîner une certaine redondance ou laisser des ennuis pour plus tard. Ici, 5 et 7 sont trop près l’un de l’autre, et la forme de Noir est quelque peu inefficace.
+
+[p23-2]
+
+Le placement 8 saute aux yeux. C’est pour Blanc une manière habile de couper Noir plus tard.
+
+Demandons-nous pourtant pourquoi ce coup Blanc 8 est si visiblement sur un point vital. Ce pourrait être pour l’une de deux raisons :
+
+• C’est le point qui complète la forme en double table de la section 1.1.
+
+• C’est la façon d’établir une relation de voleur d’œil avec la pierre blanche jouée en 6.
+
+Si vous y réfléchissez, la première raison a elle aussi un rapport avec la forme d’œil. Voilà donc une des raisons pour lesquelles l’étude de la forme n’est pas si simple : la forme d’œil peut entrer en jeu dans ce qui semble à première vue être surtout une question de rester connecté.
+
+[p23-3]
+
+Si Blanc avait réagi plus passivement avec 2 ici, Noir pourrait sauter en 3. Un résultat efficace pour Noir. À quel point 3 est-il dangereux ?
+
+[p23-4]
+
+Blanc pourrait peut-être résister avec 4. Le sens des coups jusqu’à 14 n’est pas difficile à comprendre. Qui a l’avantage dans ce combat ? Après Noir 15, il semble que les deux groupes noirs seront mieux développés ; que Noir ait sacrifié une pierre n’a pas tellement d’importance.
+
+Quand il y a plusieurs groupes faibles au centre du goban, l’équilibre des facteurs dynamiques du combat est ce qui compte le plus. L’un de ces facteurs est la bonne forme des groupes, pour s’enfuir ou pour faire des yeux.
+
+[p24-1]
+
+Ici, 3 est étrange : Blanc prendra le point clé 4.
+
+[p24-2]
+
+Un résultat affreux. Noir reste certes connecté, mais cette forme comporte un triangle vide, signe d’inefficacité, ainsi qu’une pierre blanche installée sur un point clé pour la forme d’œil, généralement appelé point d’*angle* par rapport à Noir 5 (sections 4.8, 4.9).
+
+## 2.4 Le combat : le problème des libertés
+
+[p24-3]
+
+Voici une triste histoire en quatre parties. Noir s’efforce de sortir, mais a tout simplement trop peu de libertés. Dès que Blanc joue 5, la forme de Noir manque de libertés.
+
+[p24-4]
+
+[p24-5]
+
+[p24-6]
+
+La fin arrive après que Noir 20 a connecté, ne laissant que trois libertés. Capturer une seule pierre avec 16 n’est pas une façon sûre de gagner des libertés, si cela ne fait qu’un faux œil. Au combat, même une seule liberté compte.
+
+*Note de cette édition : Noir 16 ne fait que mettre en atari : la pierre est capturée avec 18.*
+
+[p25-1]
+
+À ne considérer que les libertés, Noir 1 est le point clé ; il donne à Noir cinq libertés, tandis que Noir A et Noir B font tous deux des triangles vides, avec seulement quatre libertés.
+
+[p25-2]
+
+Pour cette raison, Blanc 1 est une bonne manière d’attaquer.
+
+[p25-3]
+
+Il est parfois plus important de donner une deuxième dimension à un groupe. Ici, Noir 1 vise à jouer 3.
+
+[p25-4]
+
+Mais si Blanc répond en 2, la forme de Noir est relâchée, avec un point faible en A. Noir 1 est donc une mauvaise forme.
+
+[p25-5]
+
+Il vaudrait mieux sauter en 1. Si Blanc joue l’un des points clés, 2 dans ce diagramme, la forme en table de Noir avec 3 devient très bonne, et laisse ensuite le choix entre A et B.
+
+[p25-6]
+
+Noir 3 reste en général bon, mais Noir devra surveiller l’éventuelle faiblesse en C dans la suite de la partie, car Blanc 2 a provoqué un manque de libertés. Dans ce cas, Noir peut parfois préférer jouer 3 en C, un nœud de bambou. (Cf. section 1.3.)
+
+[p26-1]
+
+Les coups montrés dans ce diagramme et le suivant sont les seuls qui permettent à Noir de gagner les courses aux libertés. Ici, Noir gagne deux libertés en allongeant une chaîne. (C’est un coup sur le nez au sens de la section 4.3.)
+
+[p26-2]
+
+Noir relie deux chaînes : les autres coups de connexion, le nœud de bambou par exemple, donnent moins de libertés. Pour le compte des libertés, avec les triangles vides, *ce qu’on voit, c’est ce qu’on a*.
+
+[p26-3]
+
+Dans ce cas, Noir est en retard au compte des libertés. Que donne Noir 1 ?
+
+[p26-4]
+
+Noir peut-il gagner assez de libertés le long du bord après 5 ?
+
+[p26-5]
+
+Après le sacrifice intérieur 6, il apparaît clairement que Noir est en retard dans la course (9 connecte en 6).
+
+[p26-6]
+
+En réalité, Noir doit s’attacher à réduire les libertés de Blanc. Ici, Noir gagne parce que Blanc est obligé de connecter. Noir 1 ou 3 est le point clé de cette course aux libertés.
+
+### Résumé sur la forme au combat
+
+L’étude de la forme n’enseigne pas comment éviter les combats, mais comment n’y entrer qu’à vos propres conditions, quand vous êtes bien placé.
+
+Les facteurs clés du combat rapproché sont les libertés, la forme d’œil et les connexions. La façon la plus rapide de perdre un combat local est de réduire vos propres libertés par un jeu maladroit. Les schémas courants de manque de libertés sont assez faciles à assimiler. En revanche, une discussion détaillée des connexions prend beaucoup de place dans une introduction à la forme.
+
+Quelques principes sur les libertés en combat rapproché :
+
+• ajouter une pierre à une chaîne ajoute normalement une ou deux libertés, dont votre adversaire peut en boucher une au coup suivant ;
+
+• il peut être difficile de se remettre de la perte d’une liberté ; évitez donc de pousser sans raison contre l’adversaire ;
+
+• les faux yeux et les connexions pendantes peuvent faire perdre des libertés apparentes, comme dans le dernier exemple ; il en va de même des nœuds de bambou.
+
+À divers moments de vos parties, vous devrez vous demander :
+
+• si vous pouvez connecter (de nombreux aspects difficiles) ;
+
+• si vous devez connecter, et alors comment le faire ;
+
+• si vous pouvez couper, et quelle est la meilleure façon de couper ;
+
+• quelles coupes mènent à des groupes faibles et à des combats de fuite ;
+
+• ce que valent les peeps, c’est-à-dire les menaces de couper, et comment y répondre.
+
+Tout cela peut demander de raisonner sur la forme. L’ambition pousse toujours à s’étendre, pour gagner en efficacité ; la raison habituelle de se retenir est que l’on risque d’être coupé. (Il y a aussi la crainte de l’invasion.)
+
+Une forme capable de faire des yeux attire l’attention de tous les joueurs expérimentés. Des groupes qui ont des yeux en réserve élargissent l’éventail des possibilités de combat dans une partie donnée du goban ; alors que devoir prendre soin d’un groupe tout juste vivant peut être très contraignant pour vos autres projets.
+
+La forme d’œil est un sujet compliqué. Ce n’est pas sans raison que des livres entiers sont consacrés à la vie et la mort, surtout sur les côtés et dans les coins ; et au centre, le contexte devient crucial.
+
+Dans les combats, prêtez toujours une grande attention au contexte (pierres voisines, influence, côté du goban) ; la bonne forme théorique est d’un grand secours, mais elle ne suffit pas à elle seule.
+
+## 2.5 Comment connecter
+
+[p28-1]
+
+Y a-t-il quelque chose à reprocher à Blanc 1 ici, et si oui, quoi ?
+
+[p28-2]
+
+Une question fondamentale : comment connecter, quand on a le choix entre plusieurs coups tels que A à D ? Blanc ne doit certainement pas se faire couper par ici, mais quel est le bon coup ? La connexion solide en A ne témoigne d’aucune ambition d’efficacité, mais ne laisse à Noir absolument aucun coup forçant pour la suite.
+
+[p28-3]
+
+[p28-4]
+
+Les connexions pendantes C (premier diagramme) et B (second diagramme) permettent toutes deux à Noir de faire un peep en 2. Si Blanc est fort à droite, B est peut-être meilleur ; le peep est perdu s’il se fait engloutir. Après C, Blanc n’a aucune raison de connecter avec 3.
+
+[p28-5]
+
+Le choix D est la bonne forme habituelle. Cette connexion indirecte s’appuie sur deux escaliers (et, ici, sur un filet aussi).
+
+[p28-6]
+
+Le coup forçant de Noir ne vaut pas grand-chose : il n’y a pas de bonne façon de lui donner suite.
+
+## 2.6 Le combat : la forme d’œil
+
+Il existe des exemples comme ceux-ci à propos des yeux pris un par un.
+
+**Les yeux isolés au bord**
+
+[p29-1]
+
+Reconnaître les demi-yeux n’est pas aussi facile qu’on pourrait le croire. Noir 3 complète un œil.
+
+[p29-2]
+
+Blanc échoue.
+
+[p29-3]
+
+Noir 1 fait l’œil : à présent, à Blanc A répond Noir B, et après Blanc C ensuite, Noir D suffit.
+
+[p29-4]
+
+Noir 1 échoue ici ; Noir a besoin à la fois de E et de F pour faire l’œil.
+
+La vie et la mort illustre le vieux principe *les cas difficiles font de la mauvaise jurisprudence*.
+
+**Attaquer la forme d’œil**
+
+[p29-5]
+
+[p29-6]
+
+C’est seulement au centre du goban que la forme d’œil obéit à des règles relativement simples. Les formes fondamentales pour l’attaquant sont le *coup voleur d’œil* (premier diagramme) et la *pince* (second diagramme), en relation avec les pierres blanches marquées.
+
+L’enthousiasme à détruire des yeux ou à en faire peut aller trop loin, comme nous le verrons. Ces coups sont une sorte de *suji* (manière de jouer, tactique ou technique de base). Le coup du premier diagramme est souvent qualifié de *tesuji* voleur d’œil, quand il est joué dans des positions plus clairsemées où l’œil potentiel n’a pas encore pris forme.
+
+**Défendre la forme d’œil, ou s’enfuir**
+
+On a tort de supposer que la première tâche, pour défendre un groupe faible, est de construire une forme d’œil. Si des pierres valent la peine d’être sauvées, le premier devoir peut être de s’enfuir avec elles, ce qui facilite la connexion avec un autre groupe et ajoute aussi des libertés pour le cas d’une course aux libertés finale.
+
+[p30-1]
+
+Le défenseur doit décider quel poids relatif accorder à la construction d’yeux, et quel poids à la fuite. Blanc fait un œil certain. Ce coup pourrait paraître lourd en certaines occasions (voir l’encadré ci-dessous).
+
+[p30-2]
+
+Blanc peut se développer plus rapidement en laissant détruire l’œil. Si Noir joue 2, Blanc sacrifie une pierre (Noir 6 connecte). C’est en général mieux joué.
+
+### Léger et lourd
+
+Deux des qualificatifs les plus importants que l’on puisse appliquer à une forme sont *légère* et *lourde*.
+
+Faire une forme légère, c’est faire passer la commodité et la souplesse futures avant la solidité à court terme et la sécurité de chaque pierre.
+
+[p30-3]
+
+La forme légère se reconnaît d’ordinaire à sa mobilité et à son refus des connexions solides. La souplesse s’obtient en acceptant de sacrifier des pierres. Ici, Blanc 1 « résout » le problème de connexion, en étant prêt à sacrifier une pierre si Noir coupe en B, tout en forçant avec A ou C.
+
+La forme lourde, au contraire, privilégie le profit et la connexion immédiats, plutôt que les soucis à plus long terme de la défense et de l’obligation éventuelle de sacrifier plus tard certaines de ses pierres. Les connexions de Blanc en A, B ou C sont des coups relativement lourds.
+
+Le jeu lourd est peut-être l’erreur que partagent tous les joueurs *kyu*.
+
+Les attaques trop ambitieuses, ou qui obligent un joueur à tuer de grands groupes, entraînent souvent la nécessité de sauver jusqu’à la dernière pierre attaquante, afin de refuser au défenseur la forme d’œil. Cela peut à son tour conduire à un manque de libertés et à trop de points de coupe dans la forme de l’attaquant. Deux termes techniques japonais, très importants d’un point de vue professionnel mais moins connus qu’ils ne devraient l’être, sont *amarigatachi* et *amashi*. L’*amarigatachi* est le genre de forme affaiblie ou trop étirée qui reste à l’attaquant après une attaque poussée trop loin. L’*amashi* est une stratégie défensive de haut niveau, qui consiste à laisser un groupe assez faible pour donner à l’adversaire la tentation d’attaquer ; s’il en résulte alors un *amarigatachi*, le plan réussit.
+
+**L’obsession de la forme d’œil**
+
+[p31-1]
+
+La pince en action. Si Blanc attaque par un coup plus éloigné tel que A, Noir risque d’obtenir facilement un œil au centre. Cela ne veut pas dire que Blanc 1 soit forcément bon. Blanc devrait vraiment jouer d’abord l’un des points « x », selon un plan moins direct d’attaque détournée.
+
+[p31-2]
+
+Les pierres marquées volent un œil, si bien que le groupe noir semble sous pression. Cependant, quand Blanc joue 5, exigé par la cohérence, c’est un coup lourd : il engage Blanc à sauver ces deux pierres. C’est typique de ce à quoi peut mener l’envie naturelle d’attaquer de façon décisive.
+
+[p32-1]
+
+Remplacez maintenant Blanc 5 du diagramme précédent par 1 ici. Ensuite, Blanc 3 perd des points. À moins que Blanc ne tue Noir, ce sera un coup manifestement mauvais. La conception que Blanc se fait du combat est trop directe. Une réflexion plus avancée et plus appropriée consiste à attaquer d’abord la pierre noire marquée, par quelque voie détournée.
+
+[p32-2]
+
+Un coup noir au point marqué est *sente*, contre le coin, parce que Noir 1 (un autre coup voleur d’œil) est fort.
+
+[p32-3]
+
+Ici, par exemple, Blanc meurt. Mais Blanc ne doit tout de même pas se précipiter pour détruire ce demi-œil.
+
+### Pour rester souples, l’attaquant et le défenseur doivent rester légers
+
+Les derniers diagrammes montrent des coups lourds, ou du gaspillage, pour entretenir une attaque.
+
+La forme légère est très importante, tant pour le défenseur que pour l’attaquant :
+
+• le défenseur gagne à pouvoir abandonner quelques pierres tout en sauvant la plus grande partie d’un groupe ;
+
+• l’attaquant doit attaquer sans présupposer que le groupe faible visé mourra, tout en conservant une bonne forme du point de vue de la construction de territoire ou d’influence.
+
+Peut-être ces conclusions vont-elles à l’encontre des intuitions des débutants.

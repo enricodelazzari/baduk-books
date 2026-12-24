@@ -1,0 +1,171 @@
+# Chapitre dix : Extensions et points d’invasion
+
+## 10.1 L’extension de deux est stable
+
+[p151-1]
+
+Cette extension laissant deux points d’écart est la brique de base du jeu sur les côtés. Une bonne part des raisonnements habituels sur la recherche d’une base pour les groupes, dans l’ouverture, tourne autour de cette façon de s’étendre.
+
+De toutes les manières de construire un groupe de deux pierres sur le côté, celle-ci est la plus stable. Nous verrons dans la suite de ce chapitre que chacun des autres membres de la famille des extensions courantes a quelque défaut.
+
+Cela ne veut pas du tout dire que l’extension de deux est la seule forme qu’il vous faut connaître. Dans certains cas, vous pouvez jouer des coups bas, en visant la vie immédiate. En d’autres occasions, la stratégie d’ensemble impose des coups sur la quatrième ligne, pour monter rapidement vers des points pivots ou focaux.
+
+La caractéristique que nous mettons en évidence dans ce chapitre est l’existence de *points d’invasion*, des points vitaux de la forme où une invasion est possible (ou pourra le devenir plus tard). La section 13.7 discute un peu la question de savoir si de telles invasions dans de petits espaces en valent la peine.
+
+L’extension de deux n’est pas elle-même à l’abri des attaques. Nous traitons ce sujet au chapitre 11.
+
+## 10.2 L’extension de trois
+
+[p152-1]
+
+L’extension de trois sur la troisième ligne est utile dans ce genre de situation. Noir construit un groupe solide.
+
+[p152-2]
+
+Considérée pour elle-même, l’extension de trois est une forme légère, c’est-à-dire une forme qu’on peut défendre par des sacrifices. Il y a un point d’invasion en A.
+
+[p152-3]
+
+Selon le contexte, Noir peut généralement s’en tirer de cette façon, en abandonnant une pierre.
+
+[p152-4]
+
+Chez les professionnels, on jugerait que la séquence du début de cette section manque de sévérité de la part de Blanc. On s’attend plutôt à voir Blanc envahir sur-le-champ, puis abandonner pour le moment la pierre d’invasion, comme ici. Elle a de très bonnes chances de reprendre vie plus tard, à moins que Noir ne joue encore un coup pour l’éliminer.
+
+## 10.3 Sur les troisième et quatrième lignes
+
+[p153-1]
+
+En termes stratégiques, Noir 3 a pour sens de rendre moins importants les coups aux points « x ». Autrement dit, il contrarie une stratégie tournée vers le centre.
+
+[p153-2]
+
+Considérée isolément, la forme a un point d’invasion en A.
+
+[p153-3]
+
+Quand la pierre blanche marquée est présente, il est normalement possible d’envahir. La tactique peut être difficile.
+
+[p153-4]
+
+Cette façon de faire est simple, mais Noir perd du territoire pour peu de chose en retour.
+
+[p153-5]
+
+Si Noir résiste en 4, le combat se complique : Blanc doit tenir compte de l’espace vital (coup en B) et des coupes en C et D.
+
+[p153-6]
+
+Noir peut aussi essayer 2 et 4. Blanc peut s’échapper avec 5 et 7, mais doit bien choisir le moment.
+
+[p154-1]
+
+En revanche, Noir 3 ici laisse à Noir un bon coup en A, et à Blanc un autre en B. Dans une partie de grandes structures, les deux joueurs tiendraient à jouer dans cette zone focale.
+
+[p154-2]
+
+Blanc peut envahir en C, ou jouer au contact en D.
+
+[p154-3]
+
+[p154-4]
+
+Blanc peut obtenir un bon résultat en envahissant sur la troisième ligne, si les deux escaliers montrés ici lui sont favorables. Comme à la section 5.3, si Noir 4 est en 5, Blanc obtient une bonne forme. Quand Blanc commence en 3, avec Noir 4, Blanc 1, on peut arriver aux mêmes résultats.
+
+[p154-5]
+
+Un exemple de réflexion fondée sur la forme dans une position de grande envergure. Noir a ignoré un coup focal de Blanc. Blanc 1 empêche ici la connexion de Noir en A (cf. section 2.1). Noir peut faire une invasion en 3-3 dans le coin en haut à gauche, pour régler cette situation locale. Cependant, Blanc développera une position très solide, et l’influence de Noir sur le côté supérieur sera bien diminuée. Blanc peut envisager avec confiance les combats à venir.
+
+## 10.4 Sur les deuxième et troisième lignes
+
+[p155-1]
+
+On peut dire qu’un coup sur la deuxième ligne tôt dans la partie a toujours un but stratégique, qui compense sa position basse. Ici, Noir 1 est un « coup de la taupe » (section 6.2), qui cherche à vivre dans une structure blanche.
+
+[p155-2]
+
+La lettre A marque le point d’invasion normal dans cette forme.
+
+[p155-3]
+
+Voici un schéma d’ouverture qui donne une forme efficace aux deux camps.
+
+[p155-4]
+
+Blanc peut tirer profit d’une invasion ici plus tard ; mais Noir finit renforcé.
+
+[p155-5]
+
+Voici une idée pour envahir la structure de Blanc, mise en place à la manière de l’ouverture chinoise haute, ou révisée. Noir a la place de s’étendre en 3. La position qui en résulte est complexe ; Blanc a les coups en A, B ou C à considérer. Pourquoi Noir jouerait-il ainsi ? Avec un coup de plus en B, Noir est stabilisé. Mais Blanc peut intervenir, ce que nous avons déjà fait remarquer à la section 2.3.
+
+[p156-1]
+
+[p156-2]
+
+Voici les combats de *ko* possibles (tous deux des exemples de l’idée du verrou de *ko* vue au chapitre 5). Ce sont de gros combats, difficiles à juger.
+
+[p156-3]
+
+Il y a aussi cette attaque pour Blanc. Jusqu’à 10, Noir a vécu, et a en outre évité d’être enfermé.
+
+[p156-4]
+
+Noir ne mourrait probablement pas sans Noir 10 du diagramme précédent. Mais il est tout de même important de le jouer, pour garder l’accès au centre et préserver un gros coup de fin de partie dans le coin en A. Il serait déraisonnable pour Blanc de couper Noir maintenant que la pierre marquée est jouée.
+
+[p156-5]
+
+La pince immédiate Blanc 1 est trop naïve pour tuer Noir (cf. section 2.6), et c’est une perte. Noir pourrait jouer comme indiqué, en coupant en 4 pour créer un manque de libertés, ou garder 2 et 4 pour plus tard, car Noir 2 est ici normalement moins bon, en termes de fin de partie, qu’un saut en 3. Mais Noir ne peut pas compter sur une attaque aussi grossière de Blanc : Blanc attendra un moment gênant.
+
+## 10.5 Sur la quatrième ligne
+
+[p157-1]
+
+Quand une partie se joue à très grande échelle, on voit des coups sur la quatrième ligne comme 1, à faire suivre de 3 en un point clé. Dans ce cas, Noir pense davantage au développement vers le centre qu’aux points sur le côté supérieur.
+
+[p157-2]
+
+Jouer 3 et la suite avant de sauter en 7 est gros, mais on risque un peu que Blanc joue en A plutôt qu’en 6, un plan essayé par de grands professionnels.
+
+[p157-3]
+
+Si Noir saute immédiatement en 3, Blanc peut jouer 4 et 6, à quoi Noir n’a pas de très bonne réponse (connecter en 8 est surconcentré). Si Noir joue ailleurs avec 7, Blanc peut couper en 8. Noir 9 vise à sacrifier Noir 5 pour bâtir une force vers l’extérieur.
+
+[p157-4]
+
+Un exemple rare (dans ce livre, plus que dans les parties) de coups qui mènent à une très mauvaise forme. Noir 9 est affreux. Noir n’obtient qu’un groupe faible.
+
+[p158-1]
+
+L’extension de trois peut être envahie en A ou en B. C’est une extension lâche, de sorte que, à moins que Noir ne soit fort localement, ces invasions vivent probablement.
+
+[p158-2]
+
+Il n’y a pas de point d’invasion bien défini dans l’extension de deux sur la quatrième ligne. Elle ne tient cependant fermement aucun territoire.
+
+[p158-3]
+
+Sur le côté supérieur, Noir 1 et 3 peuvent venir à l’esprit. Blanc 4 est, tôt ou tard, un point focal. La façon normale de penser, pour Noir, est de se retenir, en jouant 3 et non A. Si Noir 3 était en A, Blanc 4 aurait plus d’effet sur Noir ; les invasions proposées ci-dessus seraient plus sévères.
+
+[p158-4]
+
+[p158-5]
+
+Il faut bien comprendre qu’en plaçant deux pierres sur la quatrième ligne, Noir vise d’abord l’influence. Le nombre de séquences tactiques possibles par la suite, comme celles-ci, est assez grand. Pour compléter la discussion de la section 10.1 : on peut dire que, dans ce cas, la formation noire sur la quatrième ligne n’est pas stable par nature.
+
+## 10.6 La menace de sortir en se connectant
+
+[p159-1]
+
+Les idées tactiques de ce chapitre s’appliquent à bien d’autres situations, dont certaines demandent à être étudiées en profondeur. Blanc 1 est ici sur un point clé pour l’invasion, et Blanc A ou B suivra.
+
+[p159-2]
+
+Dans ce cas, la pierre blanche marquée rend possible l’invasion en 1. Après 2, il existe des séquences établies pour Blanc. Mais la priorité est de reconnaître en Blanc 1 un point vital, qui menace de sortir en se connectant vers la gauche.
+
+[p159-3]
+
+Deux autres exemples courants de points vitaux. Blanc 1 repose sur la double menace de A ou B pour sortir en se connectant.
+
+[p159-4]
+
+Il n’y a pas vraiment contradiction avec le proverbe de la section 7.7 sur la façon de faire un peep, car ici, Blanc 3, qui se connecte par-dessous après Noir 2, est gros. Noir a d’autres options (par exemple, Noir 2 connecte solidement, ou joue en 3 pour presser une fois coupé).
