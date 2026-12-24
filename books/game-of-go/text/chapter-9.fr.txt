@@ -1,0 +1,185 @@
+# Partie d’exemple numéro V
+
+Voici une partie entre un joueur japonais et un débutant. Elle n’est insérée que pour montrer la nature des fautes que les débutants sont susceptibles de commettre. De telles erreurs ne se produisent jamais dans les parties entre bons joueurs, et c’est pourquoi cette partie pourra être plus utile à un novice que les parties disputées entre des joueurs d’une plus grande habileté.
+
+Partie jouée le 7 mai 1907.
+
+Noir a un handicap de cinq pierres.
+
+[pl17-1]
+
+**2.** Noir E 3. Mauvais ; trop près de la pierre de handicap. En outre, il vaut mieux répondre à l’attaque de Blanc dans la même partie du goban.
+
+**4.** Noir C 15. Ce serait trop prudent si les joueurs étaient tant soit peu d’égale force.
+
+**6.** Noir D 6. Il est bien préférable de jouer dans l’un des coins de droite. C 6 serait meilleur aussi.
+
+**8.** Noir P 3. O 4 est bien meilleur.
+
+[pl17-2]
+
+**11.** Blanc S 16. On ne jouerait pas ainsi contre un bon joueur.
+
+**12.** Noir O 4. Noir devrait répondre au dernier coup de Blanc.
+
+**14.** Noir D 8. Inutile ; il est bien préférable de jouer dans l’un des coins menacés.
+
+**16.** Noir C 4. B 4 serait meilleur.
+
+[pl17-3]
+
+**26.** Noir D 5. Excès de prudence.
+
+**28.** Noir D 7. Inutile ; Noir pourrait prendre un avantage décisif en B 6.
+
+**30.** Noir C 8. Trop près de la ligne blanche, faute commune chez les débutants.
+
+[pl17-4]
+
+**34.** Noir C 9. Trop près ; Noir peut sauter un ou deux espaces avec beaucoup plus d’effet.
+
+**40.** Noir D 12. À ce stade, la position de Noir est assez bonne, car sa ligne sur D est très forte.
+
+[pl17-5]
+
+**44.** Noir C 12. Noir gagne fort peu à cela.
+
+**48.** Noir B 16. Très mauvais ; Noir a tout le reste du goban pour gagner du terrain.
+
+**50.** Noir D 15. Si Noir se sent obligé de jouer ici, D 13 est meilleur.
+
+[pl17-6]
+
+**60.** Noir F 11. Si Noir espère sauver son groupe du coin supérieur gauche, c’est maintenant qu’il doit s’échapper vers le centre.
+
+**61.** Blanc F 14. Le groupe de Noir est désormais sans espoir.
+
+**62.** Noir A 14. Noir ne peut en aucune façon former des « Me » ; ce coup est purement perdu.
+
+[pl17-7]
+
+**64.** Noir E 9. Trop prudent.
+
+**68.** Noir F 10. Noir forme des « Me » dans ce groupe longtemps avant qu’il soit menacé, alors qu’il pourrait gagner du terrain ailleurs.
+
+**70.** Noir A 16. Encore un coup perdu.
+
+[pl17-8]
+
+**82.** Noir G 5. Aurait dû être joué en F 5.
+
+**84.** Noir J 10. Noir devrait jouer plus près du bord du goban. J 10 est radicalement mauvais.
+
+[pl17-9]
+
+**86.** Noir H 13. Noir essaie de former sans soutien un groupe vivant au centre ; on y réussit rarement.
+
+**92.** Noir H 7. Ces pierres sont sans espoir dès le départ. Noir devrait jouer dans les coins de droite.
+
+[pl17-10]
+
+**99.** Blanc G 4. Capture.
+
+[pl17-11]
+
+**102.** Noir N 5. M 5 serait bien meilleur.
+
+**104.** Noir K 4. Noir ajoute encore des pierres à son groupe déjà sans espoir. C’est l’une des fautes les plus communes.
+
+**106.** Noir J 12. Noir devrait sauter vers la droite, par exemple en M 11.
+
+**108.** Noir G 14. F 15 aurait pu aider Noir.
+
+[pl17-12]
+
+**113.** Blanc H 3. Capture.
+
+**114.** Noir E 6. Inutile. Noir devrait jouer quelque part dans la portion inoccupée du goban.
+
+**116.** Noir A 13. Coup entièrement perdu, à moins que Noir ne soit un expert.
+
+[pl17-13]
+
+**123.** Blanc C 19. Capture.
+
+**126.** Noir K 12. Comme tous les débutants, Noir tient ses pierres trop serrées. M 10 serait meilleur.
+
+[pl17-14]
+
+**134.** Noir L 10. Noir ajoute de nouveau des pierres à un groupe mort.
+
+[pl17-15]
+
+**142.** Noir O 2. S 4 aurait été bien meilleur.
+
+**144.** Noir N 1. Noir ne voit pas qu’il doit connecter en P 2. C’est une erreur courante chez les novices.
+
+[pl17-16]
+
+**150.** Noir K 15. Noir essaie de former un autre groupe vivant. Sa seule chance était près de Q 14–Q 16.
+
+**158.** Noir G 16. Noir ajoute encore une pierre à une position sans espoir.
+
+[pl17-17]
+
+**162.** Noir H 15. Noir croit avoir les « Me » nécessaires. Deux d’entre eux, cependant, sont des « Kageme ».
+
+**167.** Blanc H 16. Capture, « Ko ».
+
+[pl17-18]
+
+**168.** Noir A 2. Noir joue ceci correctement.
+
+**170.** Noir H 17. Capture, « Ko ».
+
+**173.** Blanc H 16. Capture, « Ko ».
+
+**175.** Blanc H 17. « Ko tsugu ».
+
+**176.** Noir M 17. Noir a une chance de former du territoire dans cette partie du goban.
+
+[pl17-19]
+
+**194.** Noir O 13. Noir devrait vivre, bien qu’il ait gagné peu d’espace.
+
+[pl17-20]
+
+**196.** Noir P 12. Noir aurait dû occuper O 14.
+
+**197.** Blanc O 14. Les groupes de Noir sont maintenant séparés.
+
+**201.** Blanc R 18. Capture.
+
+**204.** Noir E 15. C’est un pur gaspillage.
+
+**205.** Blanc M 19. Si Noir avait joué ici, son groupe aurait vécu.
+
+[pl17-21]
+
+**207.** Blanc E 18. Capture.
+
+**210.** Noir O 16. Trop tard ; ce groupe est désormais sans espoir.
+
+**217.** Blanc O 1. Capture.
+
+**218.** Noir M 1. Ceci n’a aucun sens ; Noir pourrait encore sauver le coin en jouant correctement.
+
+[pl17-22]
+
+**222.** Noir M 2. Si Noir jouait en S 5, il aurait encore une chance.
+
+**232.** Noir C 1. Noir gaspille l’un des rares espaces libres qui lui restent.
+
+[pl17-23]
+
+**234.** Noir N 19. Blanc permet à Noir de rejouer.
+
+**235.** Noir L 17. Blanc permet à Noir de rejouer.
+
+**238.** Noir M 18. Blanc permet à Noir de rejouer.
+
+**239.** Noir P 19. Blanc permet à Noir de rejouer.
+
+**240.** Noir N 17. Blanc permet à Noir de rejouer.
+
+« Dame » : E 5 et C 5. Blanc gagne de cent quatre-vingt-dix-sept espaces et quatre-vingt-huit pierres.

@@ -1,0 +1,221 @@
+# Ouvertures
+
+Nous insérons ici dix exemples d’*ouvertures*, à distinguer des « Joseki ». Comme il a déjà été dit, ils sont de Murase Shuho. Dans ces exemples, Noir est supposé jouer les meilleurs coups possibles, et Blanc se trouve donc toujours désavantagé.
+
+## Ouverture I
+
+Noir a un handicap de quatre pierres.
+
+[pl25-1]
+
+**8.** Noir R 10. Autrefois, en pareil cas, Noir jouait en R 7. Ce coup répondait au coup de Blanc en O 3 et attaquait en même temps de loin les pierres blanches en R 14 et R 15. Il vaut mieux enfermer ces deux dernières pierres par le coup du texte.
+
+[pl25-2]
+
+**16.** Noir P 10. Ce coup est meilleur que R 7.
+
+[pl25-3]
+
+**18.** Noir R 4. Ce coup est meilleur que Q 3, qui, bien qu’il coupe O 3 et R 3, laisserait faible la pierre noire en R 10.
+
+**28.** Noir Q 18. Noir se contente fort bien d’avoir seulement les deux « Me » nécessaires dans ce coin, parce qu’il a un territoire beaucoup plus grand à gauche.
+
+[pl25-4]
+
+**33.** Blanc M 4. Ce coup est meilleur que O 7, parce que dans ce cas Noir pourrait enchaîner en N 3. Q 6 est un « Sute ishi », ou pierre sacrifiée. Il a pour effet de forcer Noir à jouer 34 en O 8, et il aidera plus tard à rétrécir encore le territoire de Noir. En même temps, la présence de cette pierre rendrait plus efficace toute attaque menée de l’extérieur contre la position noire. Peut-être pourrait-on aussi s’en servir plus tard dans un « Ko ». Noir joue les coups 36, 38 et 40 pour assurer sa position, qui est affaiblie par la présence de la pierre blanche en Q 6.
+
+[pl25-5]
+
+**49.** Blanc R 18. Des débutants joueraient en S 16 ou en Q 17.
+
+## Ouverture II
+
+Noir a un handicap de quatre pierres.
+
+[pl26-1]
+
+[pl26-2]
+
+**28.** Noir Q 6. Ce coup a le même effet que R 6.
+
+[pl26-3]
+
+**40.** Noir C 11. Ce coup est très important parce qu’il empêche la pierre en C 12 de se connecter à celle en C 8.
+
+[pl26-4]
+
+## Ouverture III
+
+Noir a un handicap de trois pierres.
+
+[pl27-1]
+
+**8.** Noir M 5. Ce qui suit est bon aussi.
+
+[pl27-v]
+
+Blanc joue en Q 8 pour empêcher Noir de jouer en R 5.
+
+[pl27-2]
+
+**16.** Noir R 11. Noir ne peut jouer en R 5 sans voir P 3 et 4 coupées.
+
+[pl27-3]
+
+*Note de cette édition : sur l’image du livre, la pierre du coup 29 est noire par erreur.*
+
+[pl27-4]
+
+**39.** Blanc B 14. La réponse ordinaire à ce coup est A 14, mais cette fois Noir ne peut pas jouer ainsi, car Blanc enchaînerait en B 12 et menacerait par là les pierres noires en C 8 et D 11.
+
+**45.** Blanc A 15. Noir ne pouvait occuper A 14 aux coups 42 et 44.
+
+**50.** Noir G 2. Ce coup est nécessaire à la sûreté de la position noire, et en même temps Noir ne perd pas le « Sente » en le jouant.
+
+## Ouverture IV
+
+Noir a un handicap de trois pierres.
+
+[pl28-1]
+
+**7.** Blanc R 7. Autrefois, dans ce cas, Blanc jouait en L 3 et Noir répondait en Q 6.
+
+[pl28-2]
+
+[pl28-3]
+
+**27.** Blanc C 14. Par ce coup, Blanc abandonne P 3 et 4. S’il répondait à Noir L 3, voici ce qui suivrait :
+
+[pl28-v]
+
+Noir a un avantage décisif.
+
+[pl28-4]
+
+**44.** Noir K 2. L’importance de ce coup, lorsqu’un territoire n’a pour protection que L 3–L 5, a déjà été commentée.
+
+## Ouverture V
+
+Noir a un handicap de deux pierres.
+
+[pl29-1]
+
+**9.** Blanc C 8. F 17 est tout aussi bon. Voici ce qui suivrait alors :
+
+[pl29-v]
+
+*Note de cette édition : à partir d’ici, l’ouverture continue après le coup 12, avec Blanc C 8 pour coup 9.*
+
+[pl29-2]
+
+**22.** Noir Q 4. Ce coup et 24 en R 2 sont nécessaires à cause des pierres blanches sur la ligne L.
+
+[pl29-3]
+
+**28.** Noir F 12. Ce coup est très bon, sans quoi Blanc jouerait en E 16 et ferait irruption dans la position noire.
+
+**33.** Blanc S 2. Si Noir joue en R 9, ce coup est nécessaire à la sûreté du groupe blanc.
+
+[pl29-4]
+
+**51.** Blanc G 2. C’est un beau coup. Par ce moyen, Noir est forcé de jouer en K 2, et Blanc peut occuper F 5 au coup 53 et s’échapper ainsi, tandis que sans G 2 Blanc n’aurait pu jouer qu’en F 4, sur quoi Noir aurait pu couper la retraite en F 6.
+
+## Ouverture VI
+
+Noir a un handicap de deux pierres.
+
+[pl30-1]
+
+**14.** Noir L 17. Noir pourrait empêcher le prochain coup de Blanc en E 15 en jouant 14 en G 15.
+
+[pl30-2]
+
+**19.** Blanc F 15. Le « Shicho » est impossible parce que Blanc occupe déjà Q 3.
+
+**20.** Noir H 16. Ce coup assure la position noire.
+
+[pl30-3]
+
+[pl30-4]
+
+**50.** Noir J 3. Blanc ne pouvait occuper ce point sans mettre en péril la position du haut.
+
+**56.** Noir L 5. Noir n’a pas besoin de défendre davantage sa position E 17–P 10, car elle a sûrement deux « Me ».
+
+## Ouverture VII
+
+Sans handicap.
+
+[pl31-1]
+
+**12.** Blanc O 3. À partir d’ici, la partie pourrait continuer comme suit :
+
+[pl31-v]
+
+Mais cela est mauvais pour Noir.
+
+[pl31-2]
+
+**15.** Noir N 4. M 3 serait tout aussi bon.
+
+**20.** Blanc C 11. Blanc abandonne les pierres en E 3 et G 3. S’il jouait en G 4, Noir répondrait en C 11 avec un trop grand avantage.
+
+**27.** Noir J 5. Les deux pierres blanches sont maintenant coupées.
+
+[pl31-3]
+
+**29.** Noir L 15. Noir ne peut s’aventurer plus avant.
+
+## Ouverture VIII
+
+Sans handicap.
+
+[pl32-1]
+
+[pl32-2]
+
+[pl32-3]
+
+**45.** Noir R 11. Capture.
+
+**46.** Blanc M 5. Ce coup est nécessaire parce que la position noire au-dessus est devenue forte.
+
+**47.** Noir O 13. La suite serait maintenant ou 48 en P 13, 49 en O 15, ou 48 en O 15, 49 en P 13.
+
+## Ouverture IX
+
+Sans handicap.
+
+[pl33-1]
+
+**10.** Blanc C 11. Blanc ne peut jouer 10 en G 3, car Noir occuperait alors C 11.
+
+**18.** Blanc C 8. Abandonne la pierre en C 15.
+
+[pl33-2]
+
+**25.** Noir R 9. Si 25 était joué en Q 8, il en résulterait 26 en R 8.
+
+**33.** Noir S 7. Ce coup assure une connexion entre les pierres en R 5 et R 9.
+
+[pl33-3]
+
+**34.** Blanc E 4. Ce coup sauve le n° 4.
+
+**44.** Blanc N 13. Ce coup empêche Noir de couper en N 15 et Q 13.
+
+## Ouverture X
+
+Sans handicap.
+
+[pl34-1]
+
+[pl34-2]
+
+**19.** Noir H 18. Ce coup est bien meilleur que G 17.
+
+[pl34-3]
+
+**33.** Noir G 12. H 14 serait mauvais.
+
+**46.** Blanc R 17. Un sacrifice.

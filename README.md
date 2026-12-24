@@ -6,7 +6,7 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 | Book | Authors | Languages | Licence |
 |---|---|---|---|
 | [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian, German | Public domain |
+| [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian, German, French | Public domain |
 | [Relentless: Lee Sedol vs Gu Li](https://gogameguru.com/relentless/) | Younggil An, David Ormerod, Josh Hoak | English, Italian | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
 ## Shape Up!
@@ -40,7 +40,7 @@ Changes to the original:
 - some misprints in the moves were corrected. Notes, which start with "Note of this edition", tell which ones, and
   explain what is different today in the rules and in the words;
 - the Japanese words are written as the author does, also in the translation;
-- the Italian and German texts are automatic translations,
+- the Italian, German and French texts are automatic translations,
   checked against the English but not by a professional translator.
 
 ## Relentless
@@ -71,7 +71,8 @@ each book has a glossary with the terms of the translation ([Shape Up!](books/sh
 [in Chinese](books/shape-up/glossary-zh.md),
 [in Korean](books/shape-up/glossary-ko.md),
 [The Game of Go](books/game-of-go/glossary.md),
-[in German](books/game-of-go/glossary-de.md), [Relentless](books/relentless/glossary.md)), and `python3 check.py` checks
+[in German](books/game-of-go/glossary-de.md),
+[in French](books/game-of-go/glossary-fr.md), [Relentless](books/relentless/glossary.md)), and `python3 check.py` checks
 that the languages and the diagrams agree.
 
 The app downloads the books from here, and offers an update when their version in `books/index.json` changes:

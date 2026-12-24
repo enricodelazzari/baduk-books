@@ -1,0 +1,517 @@
+# « Joseki » et ouvertures
+
+Depuis les temps les plus anciens, les Japonais ont étudié l’ouverture de la partie. Depuis la fondation de l’Académie de go, surtout, il a paru sur ce sujet des traités systématiques, et, pour la finesse et la rigueur de l’analyse, ces traités n’ont rien à redouter d’une comparaison avec les ouvrages analogues sur les ouvertures aux échecs. Il y a toutefois une différence entre l’ouverture de la partie aux échecs et l’ouverture au go, car dans ce dernier cas le jeu peut commencer successivement dans chacun des quatre coins, et par conséquent, au lieu d’une ouverture, on pourrait dire qu’il y en a quatre.
+
+Les maîtres japonais surmontent d’ordinaire cette difficulté en traitant un coin à part, comme s’il n’était pas influencé par la position des coins voisins ni par la possibilité d’y jouer, et, dans leurs traités, ils ont indiqué où l’on peut avantageusement poser les premières pierres dans un tel coin isolé. On appelle ces pierres « Joseki ». En réalité, ces analyses séparées, ou « Joseki », diffèrent quelque peu de l’ouverture de la partie telle qu’elle se joue effectivement, parce que l’usage, en ouvrant la partie, est de sauter d’un coin à l’autre, et que, dès que quelques pierres sont posées dans un coin, la situation dans les coins voisins s’en trouve influencée. C’est aussi pour cette raison que, dans leurs traités sur les « Joseki », les auteurs japonais ne poussent pas l’analyse aussi loin que nous en avons l’habitude dans nos ouvrages sur les échecs. Si cette méthode d’étude des ouvertures se maintient jusqu’à nos jours, l’un des plus grands maîtres japonais, Murase Shuho, n’en a pas moins composé une série d’ouvertures qui répondent de plus près à nos ouvertures d’échecs ; c’est-à-dire que la partie y est commencée, comme dans le jeu réel, sur tout le goban, et n’est pas bornée à l’étude d’un coin comme dans le cas des « Joseki » classiques. Korschelt, dans son ouvrage sur le jeu, insère une cinquantaine de ces ouvertures de Murase Shuho, avec des notes que le maître japonais avait préparées spécialement à l’usage des étrangers, et j’en ai choisi quelques-unes en sus du recueil de « Joseki » que nous examinerons d’abord.
+
+L’ouvrage d’où mes « Joseki » ont été tirés a été compilé par Inouye Hoshin et publié en novembre 1905. Il avait été écrit à l’origine pour le « Nippon Shimbun », un journal publié à Tokio. Bien entendu, les annotations qui accompagnent ces « Joseki » ne sont pas celles du texte japonais original. Bien des choses que je fais remarquer paraîtraient rebattues et évidentes à un bon joueur, et mes annotations sont uniquement destinées à aider les débutants à comprendre quelques-unes des raisons des coups donnés. Il faut également comprendre que la série de « Joseki » que j’ai insérée est loin d’être complète. Dans un ouvrage japonais sur le jeu, il y en aurait au moins cinq fois plus.
+
+Bien que les maîtres japonais aient étudié les « Joseki » depuis les temps les plus anciens, cela ne veut pas dire que le joueur ordinaire au Japon les connaisse bien ; de même que dans notre pays nous voyons la majorité des joueurs d’échecs n’avoir qu’une connaissance très limitée des ouvertures, de même au Japon bien des joueurs atteignent un assez bon degré d’habileté sans connaître à fond les « Joseki ». Il serait certainement d’un très grand secours au débutant, pour devenir habile, d’étudier ces exemples et de les suivre d’aussi près que possible dans le jeu réel.
+
+Il nous semblerait naturel, en composant un ouvrage sur les « Joseki », ou ouvertures, de commencer par les ouvertures sans handicap, pour étudier ensuite celles où il y a des handicaps ; les Japonais, et c’est un autre exemple de leur manière divergente de faire les choses, font tout le contraire, et commencent leurs traités par l’étude des ouvertures où un handicap est accordé. Puisque ce livre traite d’un sujet japonais, je suivrai leur exemple et commencerai l’étude des « Joseki » par les parties où Noir a un handicap.
+
+Comme nous l’avons déjà vu, la pierre de handicap est toujours placée sur un point déterminé, qui est la quatrième intersection à partir du bord du goban dans chaque direction, et Blanc a cinq méthodes reconnues pour jouer sa première pierre par rapport à une telle pierre de handicap. Elles sont appelées « Kogeima kakari », « Ogeima kakari », « Daidaigeima kakari », « Ikken taka kakari », « Nikken taka kakari ». Nous en examinerons des exemples dans cet ordre.
+
+## I. Avec handicap
+
+[pl19-a1]
+
+**1.** Blanc R 14. « Kogeima kakari ». C’est le coup le plus usuel pour attaquer le coin. Le but du premier coup de Blanc est de poser les bases d’une offensive future ; il ne peut, bien entendu, jouer immédiatement dans le coin, et il ne peut pas non plus jouer avec avantage plus près de la pierre noire.
+
+**2.** Noir N 17. Ce coup soutient la pierre de handicap et gagne aussi pour Noir le plus de terrain possible. Les débutants trouveraient généralement O 17 plus sûr et plus prudent.
+
+**3.** Blanc R 17. C’est une attaque directe contre le coin. Blanc peut soit se connecter à sa première pierre, soit former un groupe vivant dans le coin.
+
+**4.** Noir R 16. Noir joue pour empêcher la connexion des pierres blanches.
+
+**5.** Blanc S 16. Blanc menace de connecter.
+
+**6.** Noir S 15. Noir rompt la connexion par ce coup.
+
+**7.** Blanc S 17. Blanc ne peut pas jouer en R 15 à ce moment, car il perdrait la pierre en S 16.
+
+**8.** Noir R 15. Noir aussi doit connecter. Les débutants sont enclins à négliger ces coups de connexion nécessaires.
+
+[pl19-a2]
+
+**9.** Blanc P 18. Puisque Blanc ne peut pas connecter, il doit jouer pour former deux « Me » dans le coin.
+
+**10.** Noir P 17. Noir joue pour connecter ses pierres, et en même temps confine Blanc dans le coin.
+
+**11.** Blanc Q 17. Blanc fait son coin aussi grand que possible. Ce coup est également « Sente », parce qu’il menace de percer la ligne de Noir.
+
+**12.** Noir O 17. Noir doit connecter pour empêcher Blanc de s’échapper.
+
+**13.** Blanc S 14. Blanc menace d’un « Watari », et de nouveau Noir doit répondre sur-le-champ. (« Sente ».)
+
+**14.** Noir T 14. Empêche le « Watari ».
+
+**15.** Blanc Q 14. Pour confiner le groupe de Noir et préparer un territoire sur le côté droit du goban.
+
+**16.** Noir P 15. Un coup défensif important. Autrement Blanc pourrait presque envelopper les pierres noires.
+
+Partie égale. Blanc a un petit territoire dans le coin, mais Noir a une plus grande possibilité d’expansion.
+
+## II. Avec handicap
+
+[h2-1]
+
+**5.** Blanc Q 17. Au lieu de chercher à connecter comme auparavant, Blanc menace de s’étendre dans l’autre direction.
+
+**6.** Noir P 16. Noir empêche Blanc de sortir.
+
+**7.** Blanc S 16. Menace de nouveau de connecter.
+
+**8.** Noir S 15. Noir l’arrête de nouveau.
+
+[h2-2]
+
+**11.** Blanc O 18. Blanc doit de nouveau former des « Me » dans le coin.
+
+**13.** Blanc N 18. Blanc s’étend aussi loin que possible.
+
+**14.** Noir M 18. Noir arrête cette progression.
+
+**15.** Blanc P 17. Blanc doit veiller à la sûreté des pierres en N et O 18.
+
+**16.** Noir M 17. Noir doit connecter.
+
+**17.** Blanc P 14. Pour empêcher l’extension de Noir et poser les bases d’un territoire sur le côté droit.
+
+**18.** Noir O 14. Noir s’étend aussi loin qu’il le peut.
+
+Ici encore, Blanc a le coin et Noir a de meilleures occasions d’expansion.
+
+## III. Avec handicap
+
+[pl19-b1]
+
+**3.** Blanc Q 3. Cette variante est appelée « Kiri Kaeshi ». Ce coup n’attaque pas le coin aussi vigoureusement que les exemples précédents.
+
+**5.** Blanc R 4. C’est le coup caractéristique de cette variante.
+
+**6.** Noir Q 5. C’est un coup important pour Noir ; s’il joue ailleurs, il aura une mauvaise position.
+
+[pl19-b2]
+
+**7.** Blanc R 2. Blanc menace la pierre noire. Si Noir se défend, Blanc peut partager le coin.
+
+**9.** Blanc P 2. « Kake tsugu ». Si Blanc ne joue pas ce coup, Noir prendra le « Sente » avec une position supérieure.
+
+**10.** Noir S 2. Autrefois on donnait S 4 comme coup de Noir, mais il n’est pas aussi bon, parce que Blanc répond en R 8 avec une belle attaque.
+
+**11.** Blanc S 1. Blanc ne peut pas négliger ce coup. Si on laissait Noir jouer en R 1, il aurait la meilleure partie.
+
+Dans cette ouverture, le coin est à peu près également partagé.
+
+## IV. Avec handicap
+
+[h4-1]
+
+**3.** Blanc P 14. Prépare un « Kiri Kaeshi » de l’autre côté de la pierre de handicap.
+
+**4.** Noir R 11. Appelé « Tenuki ». Pas nécessairement joué en R 11. Le mot signifie que Noir « se retire » et joue dans une autre partie du goban.
+
+**7.** Blanc Q 17. « Kiri Kaeshi ». L’effet de ce coup est généralement de partager le territoire.
+
+[h4-2]
+
+Blanc a le coin, mais Noir a de meilleures chances de former plus tard du territoire.
+
+## V. Avec handicap
+
+Noir est supposé avoir une autre pierre de handicap en D 4.
+
+[pl19-c1]
+
+**1.** Blanc C 14. « Kogeima ».
+
+**2.** Noir F 16. « Ikken taka hiraki ». Ce « Joseki » a été inventé par Murase Shuho.
+
+**3.** Blanc H 17. Blanc contient la progression de Noir.
+
+**4.** Noir C 11. Noir se prépare à obtenir du territoire sur le côté gauche du goban.
+
+**5.** Blanc B 16. Blanc joue pour prendre le coin.
+
+**8.** Noir D 13. Meilleur que D 15, car il confine Blanc plus efficacement.
+
+[pl19-c2]
+
+**16.** Noir C 13. Un très bon coup ; il enferme Blanc dans le coin et assure à Noir un grand territoire sur le côté gauche du goban.
+
+*Note de cette édition : dans l’image du livre, les couleurs des pierres numérotées sont interverties par erreur.*
+
+Cette ouverture pourrait se continuer comme suit :
+
+[pl19-c-v]
+
+**19.** Blanc C 19. Capture.
+
+ou
+
+[pl19-c-w]
+
+## VI. Avec handicap
+
+Noir est supposé avoir des pierres en O 4 et Q 4 également ; on les appelle « Shiki ishi ».
+
+[h6-1]
+
+**1.** Blanc F 3. « Kogeima ».
+
+**2.** Noir H 3. Par ce coup, Noir attaque aussitôt la pierre blanche et se prépare aussi à se connecter à la pierre en O 4.
+
+**3.** Blanc F 5. Blanc doit sortir vers le milieu du goban.
+
+**4.** Noir L 3. « Tenuki » ; c’est-à-dire que ce coup n’a rien à voir avec le coin disputé ; Noir estime avoir une occasion de prendre du territoire. Il est intéressant de noter que, si le « Shiki ishi » en O 4 était en N 3, Noir jouerait alors le n° 4 en H 5.
+
+**5.** Blanc D 6. Blanc attaque la pierre de handicap.
+
+**6.** Noir D 2. C’est un coup défensif important.
+
+**8.** Noir B 5. Noir essaie de s’échapper.
+
+[h6-2]
+
+**11.** Blanc C 5. C 7 serait bon également.
+
+**19.** Blanc E 6. Blanc doit soutenir la pierre en D 6.
+
+**20.** Noir A 5. C’est pour Noir un coup très bien réfléchi.
+
+[h6-3]
+
+**23.** Blanc A 6. Capture deux pierres.
+
+**25.** Blanc A 3. Le coin est maintenant un exemple de « Semeai » ; la question est de savoir quel camp peut tuer l’autre le premier.
+
+**30.** Noir A 8. Si Noir jouait en C 1, le coin deviendrait « Seki » ; en l’état, le groupe blanc est mort.
+
+Noir a nettement l’avantage dans cette variante.
+
+## VII. Avec handicap
+
+Noir est supposé avoir une pierre de handicap en Q 4 également.
+
+[pl19-d]
+
+**2.** Noir F 4. « Tsuke te ». De nouveau, Noir prend l’offensive dès le départ.
+
+**9.** Blanc J 5. Le meilleur coup de Blanc.
+
+Noir a la meilleure position.
+
+## VIII. Avec handicap
+
+[pl20-a1]
+
+**1.** Blanc O 17. « Kogeima ».
+
+**2.** Noir O 16. « Tsuke te ».
+
+[pl20-a2]
+
+**14.** Noir R 10. Noir abandonne la pierre en R 17 afin d’obtenir du territoire ; un amateur pourrait être tenté de jouer le n° 14 en R 18, mais en ce cas Blanc pourrait ruiner la chance qu’a Noir d’obtenir de l’espace sur le côté droit du goban.
+
+Blanc a le coin, mais Noir s’est pratiquement assuré un grand territoire à droite.
+
+## IX. Avec handicap
+
+[h9]
+
+**2.** Noir Q 14. « Tsuke te ».
+
+**5.** Blanc O 17. Blanc attaque aussi de l’autre côté.
+
+Noir a le coin. Blanc a une chance des deux côtés.
+
+## X. Avec handicap
+
+[h10-1]
+
+**1.** Blanc R 14. « Kogeima ».
+
+**2.** Noir Q 14. « Tsuke te ».
+
+**5.** Blanc O 17. Blanc attaque de l’autre côté comme précédemment.
+
+**6.** Noir O 16. Noir répond de l’extérieur comme dans le cas du coup n° 2.
+
+[h10-2]
+
+Noir a le coin et aussi une issue vers le centre. Blanc a une chance de former du territoire des deux côtés. La position de Noir est préférable.
+
+## XI. Avec handicap
+
+Noir est supposé avoir une pierre en D 4 également.
+
+[pl20-b1]
+
+**2.** Noir K 3. Ce coup est une invention de Murase Shuho ; on ne le jouerait pas si Noir n’avait pas une pierre en D 4. L’intention de Noir est de développer un territoire dans l’un ou l’autre coin selon la nature de l’attaque de Blanc.
+
+**3.** Blanc O 3. Blanc attaque le coin de droite des deux côtés.
+
+**7.** Blanc R 3. C’est une attaque directe contre le coin.
+
+**8.** Noir R 5. Noir doit jouer ici avant de jouer en Q 3. Cela donne aussi à Noir le « Sente ».
+
+[pl20-b2]
+
+**9.** Blanc R 7. Blanc doit connecter.
+
+**12.** Noir S 2. C’est un coup habile. Des amateurs seraient tentés de jouer en P 2, ce qui serait très mauvais pour Noir, car Blanc obtiendrait alors tout le côté droit.
+
+**14.** Noir S 3. Assure la connexion de Noir avec R 5.
+
+**15.** Blanc M 3. Blanc doit étendre ses frontières, sans quoi ses pierres mourront.
+
+**16.** Noir K 5. Noir joue pour enfermer Blanc autant que possible ; il soutient aussi sa pierre en D 4.
+
+Noir a la meilleure partie.
+
+## XII. Avec handicap
+
+[pl20-c]
+
+**1.** Blanc C 13. « Ogeima Kakari ». C’est une autre méthode pour commencer l’attaque ; elle n’attaque pas le coin aussi directement, mais elle donne à Blanc une meilleure chance sur les côtés ou au centre.
+
+**2.** Noir C 15. Ce coup est destiné à empêcher Blanc de jouer en B 16.
+
+**3.** Blanc G 17. Blanc attaque de l’autre côté de la même manière.
+
+**4.** Noir E 17. Empêche Blanc d’entrer en D 18 ; ceci assure le coin à Noir.
+
+**5.** Blanc C 17. C’est un « Sute ishi », ou pierre sacrifiée. Blanc menace de le connecter d’un côté ou de l’autre.
+
+La partie est à peu près égale ; si Blanc ne joue pas en C 17 au cinquième coup, Noir a nettement l’avantage.
+
+## XIII. Avec handicap
+
+[h13]
+
+**1.** Blanc N 17. « Ogeima Kakari ».
+
+**2.** Noir P 17. Empêche l’entrée en Q 18.
+
+**3.** Blanc R 14. Blanc attaque l’autre côté par un « Kogeima ».
+
+**4.** Noir S 15. Coup très important pour Noir ; si Noir joue ailleurs à ce moment (« Tenuki »), Blanc a nettement l’avantage.
+
+## XIV. Avec handicap
+
+[pl20-d]
+
+**3.** Blanc G 4. « Nikken taka kakari ». C’est une autre méthode pour attaquer de l’autre côté.
+
+**4.** Noir E 2. Un coup très important ; si Noir joue « Tenuki », Blanc peut aussitôt entrer dans le coin.
+
+Supposons que Noir ne joue pas le n° 4, E 2, mais joue ailleurs ; la suite que voici pourrait alors se produire :
+
+[pl20-d-v1]
+
+**4.** Noir « Tenuki ».
+
+[pl20-d-v2]
+
+**16.** Noir D 6. Noir doit sortir vers le centre.
+
+**17.** Blanc B 6. Menace d’un « Watari ».
+
+**21.** Blanc B 1. Grâce à ce coup, les pierres blanches du coin vivent.
+
+Blanc a l’avantage.
+
+## XV. Avec handicap
+
+[h15-1]
+
+**3.** Blanc Q 14. C’est une autre méthode d’attaque, appelée « Ikken taka kakari » ; elle ne donne pas à Blanc une base pour attaquer immédiatement le coin.
+
+**4.** Noir O 15. Noir joue pour sortir vers le centre, car le troisième coup, de Blanc, ne menace pas le coin.
+
+**5.** Blanc N 15. Blanc joue lui aussi vers le centre, sans quoi Noir l’enfermerait en M 16.
+
+**8.** Noir P 13. Des amateurs pourraient jouer en O 14 ; le coup du texte protège la connexion et constitue en même temps une extension.
+
+[h15-2]
+
+**11.** Blanc R 11. Des débutants pourraient jouer en Q 12 ; c’est toujours mal jouer.
+
+**14.** Noir S 15. Protège le coin contre la pierre blanche en Q 13.
+
+Partie égale.
+
+## XVI. Avec handicap
+
+[pl21-a1]
+
+**1.** Blanc M 17. « Daidaigeima » ; moins employé que les autres attaques.
+
+**2.** Noir O 17. Noir défend le coin de ce côté.
+
+**3.** Blanc R 14. « Kogeima ». Blanc attaque de l’autre côté.
+
+**4.** Noir S 16. Noir empêche de nouveau la progression dans le coin.
+
+**5.** Blanc P 16. Blanc menace la connexion entre la pierre de handicap et le n° 2 ; autrement Noir jouerait en R 12, avec avantage.
+
+**6.** Noir P 15. P 17 semble la défense évidente, mais cela enfermerait Noir dans le coin et donnerait à Blanc la meilleure partie.
+
+[pl21-a2]
+
+**13.** Blanc N 16. Bien meilleur que de capturer immédiatement la pierre noire isolée.
+
+**14.** Noir Q 13. Ce coup attaque la pierre blanche en R 14 ; il défend aussi la connexion en Q 15.
+
+**15.** Blanc R 12. Bien meilleur que R 13 ; en ce cas Blanc perdrait les deux pierres.
+
+Noir a l’avantage.
+
+## XVII. Avec handicap
+
+[h17-1]
+
+**4.** Noir C 5. C’est une autre méthode pour défendre le coin.
+
+**6.** Noir F 5. Noir joue pour éviter d’être enfermé dans le coin ; on peut aussi démontrer que, s’il néglige ce coup, ses pierres seront tuées.
+
+[h17-2]
+
+**12.** Noir F 2. C’est un bon coup. F 4 serait faible. Le coup du texte défend et menace en même temps les pierres de Blanc sur la ligne 3. F 4 donnerait à Blanc une chance de jouer ailleurs (« Tenuki »), ce qui est un grand avantage.
+
+**14.** Noir E 5. Noir ne peut pas négliger ce coup, sans quoi Blanc peut faire irruption avec une attaque victorieuse.
+
+Ici encore Noir a l’avantage. Il a une chance de jouer en J 1 au coup suivant. Le rapport de cette pierre à la pierre en F 2, quand on se trouve au bord du goban, est appelé « Ozaru », ou le « grand singe », et il fait généralement gagner environ huit espaces. On le montre aussi parmi les exemples de positions de fin de partie.
+
+## XVIII. Avec handicap
+
+[h18-1]
+
+**3.** Blanc E 2. C’est une autre méthode pour essayer d’entrer dans le coin.
+
+**6.** Noir E 3. C’est le coup crucial de cette variante ; si Noir joue le n° 6 en C 3, il obtient le coin, mais Blanc obtient la meilleure partie.
+
+[h18-2]
+
+Noir a l’avantage.
+
+## XIX. Avec handicap
+
+[pl21-b1]
+
+**1.** Blanc O 4. « Ikken taka kakari ». C’est la quatrième méthode pour commencer l’attaque.
+
+**2.** Noir Q 6. C’est la meilleure réponse de Noir.
+
+**4.** Noir P 7. Noir compte donner suite à ce coup d’un côté ou de l’autre, les deux points étant Q 9 et M 3. Cela s’appelle « Hibiku », ou « faire écho ».
+
+**5.** Blanc Q 10. Blanc se défend d’un côté.
+
+**7.** Blanc N 5. Blanc doit sortir.
+
+[pl21-b2]
+
+**22.** Noir S 2. Noir se prépare à former des « Me » dans le coin.
+
+Blanc doit maintenant jouer en O 6 pour sauver ses pierres du côté gauche.
+
+Ce « Joseki » est très étalé ; il est difficile de dire qui a l’avantage.
+
+## XX. Avec handicap
+
+[h20-1]
+
+**2.** Noir C 14. Pas aussi bon que F 16.
+
+**3.** Blanc C 15. Ce n’est pas le meilleur coup de Blanc ; on le joue pour embarrasser Noir, et il l’emportera si Noir ne sait pas répondre.
+
+**8.** Noir B 13. D 13 serait mauvais.
+
+[h20-2]
+
+**19.** Blanc A 17. A 16 ne conviendrait pas.
+
+**22.** Noir F 18. « Kake tsugu ». Noir doit protéger sa connexion ; cette situation se présente fréquemment.
+
+[h20-3]
+
+**23.** Blanc B 18. Blanc joue sur le seul point qui sauve le coin.
+
+Noir a la meilleure partie.
+
+## XXI. Avec handicap
+
+[pl21-c]
+
+**1.** Blanc D 13. « Nikken taka kakari » ; c’est la cinquième méthode pour ouvrir l’attaque.
+
+**2.** Noir F 16. Noir a à sa disposition une variété de coups ; le coup du texte est probablement le meilleur.
+
+**4.** Noir C 10. En réalité un « Tenuki ». Noir peut tout aussi bien jouer en C 7.
+
+Noir a le coin et Blanc a commencé à envelopper ses pierres. La suite que voici pourrait se produire :
+
+[pl21-c-v]
+
+Le dernier coup de Noir dans cette suite est intéressant, parce qu’il fera « Kake tsugu » de quelque manière que Blanc essaie de percer. S’il jouait en D 17, Blanc pourrait passer en E 16.
+
+## XXII. Avec handicap
+
+[h22]
+
+**2.** Noir O 17. C’est une autre défense possible.
+
+**6.** Noir N 18. C’est le meilleur coup de Noir. S’il joue en P 15, Blanc répond en O 18 avec une bonne attaque.
+
+**10.** Noir N 14. Cette pierre sera sacrifiée, mais pendant que Blanc la tue, Noir obtient l’avantage ailleurs.
+
+**11.** Blanc N 15. Blanc doit connecter.
+
+Noir a l’avantage.
+
+## XXIII. Avec handicap
+
+[h23-1]
+
+**2.** Noir D 7. C’est un autre coup défensif.
+
+**4.** Noir E 3. Ce coup vaut mieux que C 3, avec lequel Noir a le dessous.
+
+[h23-2]
+
+**10.** Noir C 4. C 2 n’est pas aussi bon.
+
+**13.** Blanc E 2. Blanc doit veiller à ses trois pierres. B 1 serait un mauvais coup.
+
+Le coin est partagé, mais Noir a de meilleures perspectives.
+
+## XXIV. Avec handicap
+
+[h24-1]
+
+**4.** Noir D 3. Les trois pierres de Noir sont maintenant appelées « Ogeima shimari » ; elles passent pour être une formation solide qui protège le coin.
+
+**5.** Blanc C 5. Le but de cette variante est de montrer que Blanc peut faire irruption par ce coup et pourtant vivre.
+
+[h24-2]
+
+**15.** Blanc E 7. Blanc menace de l’extérieur.
+
+**18.** Noir E 8. Noir ne peut pas se risquer en A 8, car ses quatre pierres mourraient alors.
+
+**19.** Blanc A 8. « Watari ».
+
+**20.** Noir F 7. Capture.
+
+Blanc est entré dans le coin et ses pierres vivront pourtant.
+
+## XXV. Avec handicap
+
+[pl21-d]
+
+**5.** Blanc E 6. Au lieu d’entrer dans le coin, Blanc attaque des deux côtés.
+
+**6.** Noir G 5. Noir essaie de sortir vers le centre ; ce coup empêche aussi Blanc de jouer en E 3.
+
+Noir a une bonne partie.

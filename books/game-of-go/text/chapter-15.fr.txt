@@ -1,0 +1,31 @@
+# Problèmes : sauver des groupes menacés
+
+Lorsque l’étudiant se sera familiarisé avec les règles et les méthodes de jeu, et qu’il aura peut-être joué quelques parties, soit avec un autre débutant, soit avec un maître japonais, l’impression qui lui restera sera probablement que le jeu est trop vague, et qu’il y a une trop grande latitude dans le choix des positions où les pierres peuvent être placées. Cette impression pourrait être corrigée par l’étude de parties d’exemple, ou de « Joseki » et de positions de fin de partie, mais une telle voie est assez aride et sans attrait et, de l’avis de l’auteur, le meilleur moyen, et de loin, d’acquérir une idée juste du jeu est de résoudre des problèmes.
+
+Beaucoup d’entre nous connaissent les problèmes d’échecs, et je pense que les joueurs d’échecs conviendront que ceux-ci sont de fort peu de profit à qui étudie les échecs, parce que les positions supposées ne sont pas de celles qui se présentent fréquemment dans le jeu réel. C’est le contraire pour les problèmes de go. Ils sont pour la plupart tirés de parties réelles, et le problème type est une situation qui a toutes les chances de se présenter dans le jeu ; certains sont même des positions qui reviennent sans cesse.
+
+Si l’étudiant dispose ces positions d’après le texte et essaie de les résoudre, de préférence avec l’aide et l’encouragement de quelque ami, il trouvera la tâche intéressante, et il sera frappé de la grande exactitude qui est nécessaire pour attaquer et défendre les positions difficiles.
+
+Avec les connaissances ainsi acquises, il sera capable de juger avec bien plus d’habileté de ce qu’il faut faire lorsqu’une position est menacée dans une partie réelle. Il saura distinguer si le danger est réel, et s’il est donc nécessaire de répondre à l’attaque de son adversaire, ou s’il peut se permettre de n’en pas tenir compte et de prendre le « Sente » dans quelque autre partie du goban. Il saura aussi reconnaître quand un groupe adverse est vulnérable, de sorte qu’il y aura profit à l’attaquer.
+
+Les problèmes que je donne dans ce livre sont repris, dans un ordre nouveau, de l’ouvrage de Korschelt, lequel les avait lui-même tirés d’un traité japonais intitulé « Go Kiyo Shiyu Miyo ». Le recueil présenté ici est nécessairement très restreint, mais si quelque lecteur de ce livre s’intéresse assez au jeu pour désirer étudier d’autres exemples, il trouvera sans doute parmi ses connaissances quelque Japonais qui pourra lui fournir d’autres matériaux, car la littérature japonaise du jeu contient de vastes recueils.
+
+Les problèmes les plus importants sont ceux où il s’agit de savoir comment tuer un groupe adverse, ou comment sauver son propre groupe quand il est menacé. Il est aussi souvent très important de savoir comment on peut forcer la connexion entre deux groupes.
+
+Pour plus de clarté, ces problèmes sont rangés sous sept rubriques, à savoir :
+
+1. Sauver des groupes menacés.
+
+2. Tuer des groupes.
+
+3. Jouer pour le « Ko ».
+
+4. Attaques réciproques, ou « Semeai ».
+
+5. Connecter des groupes.
+
+6. « Oi otoshi ».
+
+7. Couper.
+
+Dans les exemples qui suivent, le camp qui a le premier coup est indiqué sous le diagramme.

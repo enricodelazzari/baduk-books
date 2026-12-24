@@ -1,0 +1,123 @@
+# Exercices : attaques réciproques (« Semeai »)
+
+## Problème 1
+
+[pl43-a]
+
+À Blanc de jouer.
+
+[right]
+
+[pl43-a-1]
+
+## Problème 2
+
+[pl43-b]
+
+À Noir de jouer.
+
+[right]
+
+[pl43-b-1]
+
+## Problème 3
+
+[pl43-c]
+
+À Noir de jouer.
+
+[right]
+
+[pl43-c-1]
+
+## Problème 4
+
+[pl43-d]
+
+À Blanc de jouer.
+
+[right]
+
+[pl43-d-1]
+
+## Problème 5
+
+[pr17-5]
+
+À Blanc de jouer.
+
+[right]
+
+[pr17-5-1]
+
+## Problème 6
+
+[pr17-6]
+
+À Noir de jouer.
+
+[right]
+
+[pr17-6-1]
+
+## Problème 7
+
+[pr17-7]
+
+À Blanc de jouer.
+
+[right]
+
+[pr17-7-1]
+
+## Problème 8
+
+[pr17-8]
+
+À Noir de jouer.
+
+[right]
+
+[pr17-8-1]
+
+## Problème 9
+
+[pr17-9]
+
+À Blanc de jouer.
+
+[right]
+
+[pr17-9-1]
+
+*Note de cette édition : le livre donne B 5 pour le coup 9, où se trouve déjà une pierre blanche. A 5 protège la pierre en A 4, et le groupe noir est perdu.*
+
+## Problème 10
+
+[pr17-10]
+
+À Noir de jouer.
+
+[right]
+
+[pr17-10-1]
+
+## Problème 11
+
+[pr17-11]
+
+À Noir de jouer.
+
+[right]
+
+[pr17-11-1]
+
+## Problème 12
+
+[pr17-12]
+
+À Blanc de jouer.
+
+[right]
+
+[pr17-12-1]

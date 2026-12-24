@@ -1,0 +1,99 @@
+# Méthodes générales de jeu et terminologie
+
+Comme on le montrera plus en détail dans le chapitre sur les ouvertures, ou « Joseki », la partie commence par des coups dans les coins du goban, et généralement sur l’un des carrés voisins du point de handicap. La raison en est que les coins du goban sont des forteresses naturelles et peuvent être plus aisément défendus contre l’attaque. Il est aussi plus facile de former du territoire dans les coins du goban. Après les coins, ce sont les côtés du goban qui sont les plus faciles à défendre, et le territoire se forme plus aisément le long des côtés qu’au centre ; dans une partie ordinaire, le jeu progresse généralement des coins et des bords vers le centre. L’importance que les Japonais attachent aux coins se voit dans leur dicton « Yo sumi torarete go wo utsu na », c’est-à-dire : « si les quatre coins sont pris, cessez de jouer ». Contre un bon joueur, il est à peu près impossible de former du territoire au centre du goban, à moins qu’il ne s’appuie sur l’un des côtés ou des coins.
+
+Il existe cependant une ancienne règle de bienséance qui ne s’accorde pas avec cette théorie de l’ouverture : on tenait autrefois pour extrêmement impoli et injurieux de jouer la première pierre sur le point de handicap au centre du goban, appelé « Ten gen ». On m’a expliqué que la raison de cette règle est qu’un tel coup était censé assurer la victoire au premier joueur, et l’on raconte qu’un jour où Murase Shuho avait battu un rival plusieurs fois de suite, celui-ci, en désespoir de cause, s’excusa de son impolitesse et plaça sa pierre en cet endroit ; Murase réussit néanmoins à gagner la partie, ce qu’on regarda comme la preuve de sa grande habileté. Honinbo Dosaku a toutefois montré que ce coup ne donne au premier joueur aucun avantage décisif, et certains Japonais m’ont dit aussi que, si ce coup est regardé comme impoli, c’est parce qu’il s’agit d’un coup perdu, qui implique un manque de respect pour l’habileté de l’adversaire ; d’après l’expérience que j’ai acquise de ce jeu, je crois cette dernière explication plus plausible. Quoi qu’il en soit, un tel coup est des plus inusités, et seul un joueur de la plus haute habileté peut en tirer parti.
+
+Lorsque de bons joueurs commencent la partie, ils ont dès l’abord tout le goban à l’esprit, et ils jouent généralement une pierre dans chacun des quatre coins et une ou deux le long des bords du goban, esquissant pour ainsi dire le territoire qu’ils espèrent obtenir en fin de compte. Ils n’attaquent pas tout de suite les pierres l’un de l’autre, et ce n’est que lorsque la partie est fort avancée que se produit quelque chose qui ressemble à un combat corps à corps. Les débutants sont enclins à engager aussitôt une lutte rapprochée. Ils semblent n’avoir en tête qu’un violent désir d’encercler et de capturer les premières pierres que l’adversaire pose sur le goban, et souvent leurs groupes de pierres opposés, partant d’un coin, s’étendent de ce point sur tout le goban en une masse qui se débat. Il n’y a pas d’indice plus sûr du jeu d’un novice. C’est tout comme si une bataille s’engageait sans la direction d’un officier, par une mêlée confuse de coups de poing entre simples soldats. De l’autre extrême, ou « Ji dori Go », nous avons déjà parlé. Une autre marque à laquelle on peut reconnaître le jeu des joueurs experts est que toutes les pierres d’un bon joueur sont d’ordinaire connectées en un seul groupe, ou deux tout au plus, tandis que les joueurs plus médiocres voient leurs pierres divisées en petits groupes dont chacun doit lutter pour former les deux « Me » nécessaires à sa survie.
+
+En supposant que nous ayons fait assez de progrès pour éviter les rencontres prématurées ou le « Ji dori Go », et que nous placions nos pierres dans des positions avantageuses, avec décence et avec ordre, la question se pose : combien d’espaces peut-on sauter sans danger d’une pierre à l’autre en avançant ses frontières ; autrement dit, à quelle distance des pierres peuvent-elles être séparées tout en restant virtuellement connectées, et donc à l’abri de l’attaque ? La réponse est qu’on peut sans danger laisser deux espaces s’il n’y a pas de pierres adverses dans le voisinage immédiat. Pour le démontrer, supposons que Noir ait des pierres en R 13 et en R 16, et que Blanc essaie de les couper l’une de l’autre. La meilleure ligne d’attaque de Blanc serait la suivante :
+
+[ch4-1]
+
+Noir a établi sa connexion. Ou bien Noir, à son quatrième coup, pourrait jouer en Q 14 :
+
+[ch4-2]
+
+Ici Blanc 11 prend la pierre en Q 14. Il y a d’autres suites, mais elles sont encore plus mauvaises pour Blanc. Si, toutefois, les pierres de l’adversaire sont déjà postées sur la ligne de progression, il n’est quelquefois sûr de sauter qu’un seul point, et naturellement, dans les positions serrées, les pierres doivent être jouées de façon à être réellement connectées.
+
+[pl13-1]
+
+[pl13-2]
+
+[pl13-3]
+
+Les Japonais désignent ce saut de « Me » par les termes d’« Ikken tobi », « Nikken tobi », « Sangen tobi », etc., qui signifient littéralement « voler d’un, de deux ou de trois espaces ». Bien que cela soit assez clair, ces rapports sont néanmoins montrés dans ces trois diagrammes.
+
+[pl13-4]
+
+Lorsque des pierres de couleurs opposées sur la même ligne sont séparées d’une manière semblable par un espace vide, comme dans ce diagramme, on emploie les termes d’« Ikken kakari », « Nikken kakari », etc. « Kakari » signifie en réalité « être suspendu » ou « être en rapport », mais, pris en ce sens, on pourrait le traduire par « attaquer ».
+
+[pl13-5]
+
+[pl13-6]
+
+[pl13-7]
+
+Quelquefois les pierres sont placées l’une par rapport à l’autre comme dans le mouvement du cavalier aux échecs. Le cavalier se dit en japonais « Keima », ou « l’honorable cheval », et si les pierres sont de la même couleur, ce rapport s’appelle « Keima » ou « Kogeima », « Ko » étant le diminutif. Si les pierres sont de couleurs opposées, on emploie alors l’expression « Keima » ou « Kogeima kakari », comme dans le cas précédent. Les Japonais désignent aussi par des mots particuliers un rapport semblable au mouvement du cavalier, mais plus éloigné ; ainsi, si les pierres sont plus distantes d’un espace, on l’appelle « Ogeima », ou « le grand saut de cheval », et si la pierre est avancée d’un pas plus loin encore, on l’appelle « Daidaigeima », ou « le très grand saut de cheval ». Ces trois diagrammes montrent le « Kogeima », l’« Ogeima » et le « Daidaigeima ».
+
+La question suivante qui embarrassera le débutant est de savoir où placer ses pierres lorsque son adversaire s’avance dans son territoire, et les débutants sont enclins à jouer leurs pierres directement au contact des forces qui avancent. Le seul résultat est qu’elles sont englouties par la ligne attaquante, et que pierres et territoire sont perdus à la fois. Si vous voulez arrêter la progression de votre adversaire, jouez vos pierres à un ou deux espaces des siennes, de manière à avoir une chance de renforcer votre ligne avant de subir son attaque.
+
+La chose dont nous parlerons ensuite est ce que les Japonais appellent le « Sente ». Ce mot signifie littéralement « la main qui mène », mais la meilleure traduction en est notre expression « avoir l’initiative ». Il correspond d’assez près au mot « attaque » tel qu’on l’emploie aux échecs, mais, pour décrire une partie de go, il vaut mieux réserver le mot « attaque » à une démonstration plus vigoureuse que celle qu’indique le mot « Sente ». Le « Sente » veut simplement dire que le joueur qui l’a peut obliger son adversaire à répondre à ses coups, sous peine de subir un dommage pire ; quelquefois un joueur aura le « Sente » dans une partie du goban, et son adversaire pourra ne pas tenir compte de l’attaque et, en jouant dans quelque autre région, y prendre le « Sente ». Quelquefois le joueur qui se défend peut, par des coups ingénieux, retourner la situation contre son adversaire et lui arracher le « Sente ». Quoi qu’il en soit, détenir le « Sente » est un avantage ; les annotations des parties d’exemple abondent en allusions à ce sujet, et les auteurs prudents qui ont écrit sur ce jeu conseillent d’abandonner une pierre ou deux afin de prendre le « Sente ».
+
+[pl13-8]
+
+Quelquefois un joueur a trois pierres entourant un espace vide, comme le montre ce diagramme, et la question se pose de savoir comment attaquer ce groupe. On le fait en jouant sur la quatrième intersection. Les Japonais appellent cela « Nozoku », ou « jeter un coup d’œil à l’intérieur », et lorsqu’une pierre est jouée de cette façon, elle oblige généralement l’adversaire à remplir ce « Me ». On peut mentionner ici également que, lorsque votre adversaire cherche à former des « Me » dans un territoire disputé, le moyen de le déjouer est de jouer vos pierres sur l’un des quatre points dont il aura évidemment besoin pour achever son « Me », et quelquefois on le fait avant qu’il n’ait sur le goban trois des pierres nécessaires. Le terme de « Nozoku » s’applique aussi à toute pierre jouée comme coup préliminaire pour couper la connexion entre deux pierres ou deux groupes de pierres de l’adversaire.
+
+[pl13-9]
+
+Il se présente quelquefois une situation comme celle que montre ce diagramme. On suppose ici que c’est à Blanc de jouer ; il doit, bien entendu, jouer en K 8, sur quoi Noir jouerait en K 7 (« Osaeru »), Blanc devrait jouer en L 8 (« Nobiru »), et ainsi de suite, jusqu’à ce que, si l’on persistait dans ces coups, la formation s’étire en une ligne en zigzag jusqu’au bord du goban.
+
+[pl13-9b]
+
+Cette situation s’appelle « Shicho », ce qui signifie en réalité « une attaque en courant ». Elle aboutit à la capture des pierres blanches quand le bord du goban est atteint, à moins qu’elles ne trouvent par bonheur un camarade posté sur la ligne de retraite, par exemple en P 4, auquel cas elles peuvent être sauvées. Bien entendu, entre bons joueurs le « Shicho » n’est jamais joué jusqu’au bout, car ils voient sur-le-champ si les pierres vivront ou non, et souvent une pierre placée en apparence au hasard dans une partie éloignée du goban est jouée en partie dans le dessein de soutenir une ligne en retraite au cas où un « Shicho » se produirait.
+
+[pl13-10]
+
+Ce diagramme montre une situation qui se présente souvent, dans laquelle Blanc, en posant sa pierre en M 1, au bord du goban, peut réunir ses deux groupes de pierres. Il en est ainsi parce que si Noir joue en L 1 ou en N 1, Blanc peut immédiatement tuer la pierre. Cette jonction au bord du goban porte le nom particulier de « Watari », qui signifie « traverser ». On trouve quelquefois le mot « Watari » employé quand la connexion entre deux groupes se fait d’une manière semblable, bien que ce ne soit pas à l’extrême bord du goban.
+
+[pl13-11]
+
+Ce diagramme montre une situation beaucoup plus fréquente. Elle ne mérite pas d’attention particulière, sinon parce qu’un mot spécial s’y applique. Si Noir joue en S 1, cela s’appelle « Haneru », ce qui signifie en réalité le paraphe par lequel on achève un idéogramme.
+
+Nous allons maintenant examiner quelques-uns des autres mots que les Japonais emploient en jouant. Les plus fréquents, et de loin, sont « Tsugu », « Kiru », « Nobiru » et « Osaeru ».
+
+[pl13-12]
+
+« Tsugu » signifie « connecter », et lorsque deux pierres sont voisines, mais en diagonale, comme le montre ce diagramme, il est nécessaire de les connecter si une attaque menace. On peut le faire en jouant d’un côté ou de l’autre, c’est-à-dire en Q 17 ou en R 16. Si, au contraire, Noir jouait sur ces deux points, les pierres blanches seraient séparées à jamais, et cette coupure s’appelle « Kiru », quoique, en règle générale, lorsqu’une telle situation mérite un commentaire, l’une des intersections ait déjà été remplie par le joueur qui attaque.
+
+[pl13-13]
+
+Ce diagramme illustre le « Kiru » : si une pierre noire est jouée en Q 12, les pierres blanches sont séparées. « Kiru » signifie « couper », et l’on peut y reconnaître l’un des éléments qui composent ce mot si malmené et si mal prononcé, « Harakiri ».
+
+[pl13-14]
+
+« Nobiru » signifie « allonger », et, quand il y a une ligne de pierres, désigne l’addition d’une pierre à son extrémité, non pas en sautant un espace comme dans le cas de l’« Ikken tobi », mais en allongeant avec des pierres absolument connectées. Dans ce diagramme, si Noir joue en Q 9, cela s’appellera « Nobiru ».
+
+[pl13-15]
+
+« Osaeru » signifie « presser vers le bas », et c’est ce que nous faisons quand nous voulons empêcher notre adversaire d’allonger sa ligne, comme on l’a vu dans le diagramme précédent. On le fait en jouant directement au bout de la ligne adverse, comme le montre ce diagramme, où Noir est supposé jouer en Q 6. Ici Blanc doit jouer d’un côté de la pierre noire, mais il faut faire remarquer qu’à moins qu’il n’y ait dans le voisinage un soutien pour la pierre employée à l’« Osaeru », la pierre ainsi jouée court le risque d’être capturée. Dans le diagramme qui expliquait le « Shicho », nous avions aussi un exemple de « Nobiru » et d’« Osaeru ».
+
+Si une pierre est jouée sur l’intersection diagonalement voisine d’une autre pierre, cela s’appelle « Kosumu », mais ce mot est loin d’être aussi employé que les quatre autres.
+
+[pl13-13b]
+
+Quelquefois aussi, lorsqu’il est nécessaire de connecter deux groupes de pierres, au lieu de placer la pierre de manière à les connecter réellement, comme dans le cas du « Tsugu », on la joue de façon à garder efficacement le point de connexion et à empêcher ainsi la pierre de l’adversaire de séparer les deux groupes. Ce coup s’appelle « Kake tsugu », ou « connexion pendante » ; *par exemple*, dans le diagramme du « Kiru », si, comme ici, une pierre blanche était jouée en Q 11, ce serait un cas de « Kake tsugu », et elle aurait empêché la pierre noire de couper la connexion de Blanc en Q 12, car, si la pierre noire était jouée là après qu’une pierre blanche eut été placée en Q 11, Blanc pourrait la capturer au coup suivant.
+
+Laissant ces mots qui décrivent les coups les plus ordinaires du jeu, nous mentionnerons l’expression « Te okure », littéralement « une main lente » ou « un coup lent », qui désigne un coup inutile ou perdu. Bien des coups d’un débutant sont de cette nature, surtout lorsqu’il a un territoire assez bien enclos et ne peut décider s’il est nécessaire ou non de renforcer le groupe avant de passer à un autre champ de bataille. Dans l’annotation des meilleures parties, on l’emploie aussi pour désigner un coup qui n’est pas le meilleur possible, et nous l’entendons fréquemment dans la bouche des Japonais qui critiquent le jeu.
+
+« Semeai » est un autre mot qu’il nous faut connaître. Il signifie « s’attaquant mutuellement », de « Semeru », « attaquer », et de « Au », « se rencontrer » ; autrement dit, si Blanc attaque un groupe de pierres noires, Noir répond en s’efforçant d’encercler les pierres qui l’encerclent, et ainsi de suite. Dans notre Partie d’exemple numéro I, le jeu dans le coin supérieur droit du goban est un exemple de « Semeai ». C’est dans des positions de ce genre que se produit souvent l’état de choses appelé « Seki ».
+
+[pl13-16]
+
+Ce diagramme montre une position qui n’est illustrée que parce qu’un nom particulier s’y applique. Les Japonais appellent une telle disposition de pierres « Cho tsugai », littéralement « la charnière d’une porte ».
+
+*Note de cette édition : le livre place cette figure au bord du goban, où la pierre blanche du bas serait déjà prise.*
+
+La dernière expression que nous donnerons est « Naka oshi gatchi », terme qui s’applique à une victoire remportée par une large marge au début de la partie. Ces mots japonais signifient « vaincre en poussant le centre ». Les débutants sont généralement désireux de remporter une victoire de cette sorte, et ne se résignent pas à laisser à leur adversaire la moindre portion du goban. L’une des premières choses à retenir est que, si habile que soit un joueur, son adversaire pourra toujours acquérir quelque territoire, et l’une des maximes du jeu est de ne pas chercher à remporter une victoire trop grande.
+
+Avant de passer aux chapitres techniques sur les parties d’exemple, les ouvertures, etc., il est peut-être bon de dire un mot de la méthode adoptée pour noter la partie. Les Japonais le font simplement en montrant une image de la partie terminée, sur laquelle chaque pierre est numérotée dans l’ordre où elle a été jouée. Si une pierre est prise et qu’une autre soit mise à sa place, une annotation portée au-dessus du diagramme du goban renvoie à cette intersection et indique que telle pierre a été prise en « Ko ». Une telle méthode, avec les annotations marginales nécessaires, est assez bonne, mais elle est très difficile à suivre, car il n’y a aucun moyen de savoir où se trouve une pierre sans la chercher sur tout le goban ; et si les Japonais y sont très adroits, les Occidentaux qui étudient le jeu ne trouvent pas la chose aussi facile. J’ai donc adopté la méthode proposée par Korschelt, qui est elle-même fondée sur la notation des échecs en usage dans le monde entier. Les lignes du bas du goban sont désignées par des lettres de A à T, la lettre I étant omise, et sur les côtés du goban elles sont numérotées de 1 à 19 en montant. Il est ainsi toujours facile de situer n’importe quelle pierre. Ces dernières années, les Japonais ont commencé à adopter une méthode de notation analogue.

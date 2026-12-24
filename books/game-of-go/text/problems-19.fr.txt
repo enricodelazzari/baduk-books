@@ -1,0 +1,125 @@
+# Exercices : connecter des groupes
+
+## Problème 1
+
+[pl44-a]
+
+À Noir de jouer.
+
+[right]
+
+[pl44-a-1]
+
+[pl44-a-2]
+
+## Problème 2
+
+[pl44-b]
+
+À Blanc de jouer.
+
+[right]
+
+[pl44-b-1]
+
+## Problème 3
+
+[pl44-c]
+
+À Noir de jouer.
+
+[right]
+
+[pl44-c-1]
+
+## Problème 4
+
+[pl44-d]
+
+À Blanc de jouer.
+
+[right]
+
+[pl44-d-1]
+
+## Problème 5
+
+[pr18-5]
+
+À Noir de jouer.
+
+[right]
+
+[pr18-5-1]
+
+## Problème 6
+
+[pr18-6]
+
+À Blanc de jouer.
+
+[right]
+
+[pr18-6-1]
+
+## Problème 7
+
+[pr18-7]
+
+À Blanc de jouer.
+
+[right]
+
+[pr18-7-1]
+
+## Problème 8
+
+[pr18-8]
+
+À Noir de jouer.
+
+[right]
+
+[pr18-8-1]
+
+## Problème 9
+
+[pr18-9]
+
+À Noir de jouer.
+
+[right]
+
+[pr18-9-1]
+
+## Problème 10
+
+[pr18-10]
+
+À Noir de jouer.
+
+[right]
+
+[pr18-10-1]
+
+## Problème 11
+
+[pr18-11]
+
+À Blanc de jouer.
+
+[right]
+
+[pr18-11-1]
+
+## Problème 12
+
+[pr18-12]
+
+À Blanc de jouer.
+
+[right]
+
+[pr18-12-1]
+
+[pr18-12-2]

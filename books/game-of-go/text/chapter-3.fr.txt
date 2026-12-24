@@ -1,0 +1,239 @@
+# Règles du jeu
+
+Les joueurs jouent à tour de rôle ; le joueur le plus faible a les pierres noires et joue le premier, à moins qu’un handicap n’ait été accordé, auquel cas c’est le joueur aux pierres blanches qui a le premier coup. (Autrefois, c’était exactement l’inverse.) Ils posent les pierres sur les intersections vides du goban, ou « Me », et peuvent les poser où bon leur semble, à la seule exception du cas appelé « Ko », qui sera expliqué plus loin. Une fois jouées, les pierres ne sont plus jamais déplacées.
+
+Le but du jeu de go est de s’assurer du territoire. De même que le but aux échecs n’est pas de prendre des pièces, mais de faire échec et mat au roi adverse, de même au go le but ultime n’est pas de capturer les pierres de l’adversaire, mais de disposer les choses de telle sorte qu’à la fin de la partie les pierres d’un joueur entourent le plus d’espace vide possible. À la fin de la partie, cependant, avant que l’on calcule la quantité d’espace vide, les pierres qui ont été prises servent à remplir les espaces vides que revendique l’adversaire ; c’est-à-dire que les pierres noires capturées servent à remplir les espaces entourés par le joueur qui a les pierres blanches, et vice versa, et que le joueur qui possède le plus grand territoire, une fois les pierres capturées ainsi employées, gagne la partie. Toutefois, si les joueurs, se craignant l’un l’autre, se contentent d’enclore des parties du goban sans égard au jeu de l’autre, il en résulte une partie des plus dépourvues d’intérêt, que les Japonais désignent par l’épithète méprisante de « Ji dori go », ou « go de prise de terrain ». J’ai remarqué que les débutants de ce pays se mettent parfois à jouer de cette façon, et c’est l’un des nombreux traits auxquels on peut reconnaître le jeu d’un simple novice. Les meilleures parties naissent lorsque les joueurs, dans leurs efforts pour s’assurer du territoire, attaquent les pierres ou les groupes de pierres l’un de l’autre, et il nous faut donc savoir comment une pierre peut être prise.
+
+[pl02-1]
+
+Une pierre est prise lorsqu’elle est encerclée sur quatre côtés opposés, comme le montre ce diagramme. Une fois prise, elle est retirée du goban.
+
+*Note de cette édition : dans les diagrammes, les pierres qui portent un numéro sont des coups, dans l’ordre où ils sont joués. Ici Blanc 1 est la dernière des quatre pierres blanches, celle qui capture ; la pierre noire reste sur la figure, comme sur le papier. Les boutons placés sous le diagramme permettent de revenir en arrière et de voir la position avant le coup.*
+
+[pl02-4]
+
+Il n’est pas nécessaire qu’une pierre soit encerclée aussi en diagonale, ce qui exigerait huit pierres pour en prendre une ; et quatre pierres posées sur les intersections diagonales voisines ne font pas non plus qu’une pierre soit prise : elles n’attaquent nullement de façon directe la pierre du centre. Ce diagramme montre cette situation.
+
+[pl02-2]
+
+[pl02-3]
+
+Une pierre posée au bord du goban peut être encerclée et capturée par trois pierres, comme on le voit dans le premier de ces diagrammes, et si une pierre est posée dans le coin même du goban, elle peut être encerclée et prise par deux pierres, comme on le voit dans le second.
+
+[pl02-5]
+
+[pl02-6]
+
+Dans la pratique, il arrive rarement, sinon jamais, qu’une pierre ou un groupe de pierres soit encerclé par le nombre minimal de pierres que demande la règle, car en ce cas le joueur dont les pierres seraient menacées parviendrait généralement à percer la ligne de son adversaire. Il est presque toujours nécessaire d’ajouter des pierres de soutien à celles qui sont strictement nécessaires pour achever la capture. Le premier de ces diagrammes montre quatre pierres encerclées par le nombre minimal de pierres. Le second montre le même groupe avec deux pierres de soutien ajoutées, qui se révéleraient probablement nécessaires dans une partie réelle.
+
+[pl02-7]
+
+[pl02-8]
+
+Il découle de cette règle que les pierres qui se trouvent sur une même ligne parallèle aux bords du goban sont connectées et se soutiennent mutuellement, comme dans le premier de ces diagrammes, tandis que les pierres qui se trouvent sur une même ligne *diagonale* ne sont pas connectées et ne se soutiennent pas, comme dans le second. Pour encercler des pierres qui sont sur la même ligne, et donc connectées, il est nécessaire de les encercler toutes afin de les prendre, alors que des pierres disposées sur une ligne diagonale, et donc non connectées, peuvent être prises une à une.
+
+[pl02-3b]
+
+Dans ce diagramme, s’il y avait une pierre posée en S 18, elle ne serait pas connectée à la pierre du coin et ne l’aiderait en aucune manière. D’autre part, comme on l’a dit, il n’est pas nécessaire de poser une pierre blanche en ce point pour achever la capture de la pierre du coin.
+
+[pl02-9]
+
+Pour capturer un groupe ou une chaîne de pierres contenant de l’espace vide, il faut l’encercler complètement, au-dedans comme au-dehors ; par exemple, le groupe noir montré dans ce diagramme, bien qu’il n’ait aucun espoir de vivre si c’est à Blanc de jouer, n’est pourtant pas complètement encerclé. Pour l’encercler, il faut jouer sur les trois intersections vides en M 11, N 11 et O 11.
+
+[pl02-10]
+
+Le même groupe de pierres est montré ici complètement encerclé. (On peut dire en passant que Blanc doit jouer d’abord en N 11, dans le diagramme ci-dessus, sans quoi les pierres noires peuvent se défendre ; nous le comprendrons mieux dans un instant.)
+
+Dans la pratique, il arrive souvent qu’une pierre ou un groupe de pierres soit considéré comme mort avant d’être complètement encerclé, parce que, dès qu’on s’aperçoit que la situation est sans espoir, le joueur qui a le dessous l’abandonne et porte ses efforts sur quelque autre partie du goban. Il est avantageux pour ce joueur d’abandonner un tel groupe le plus tôt possible, car, s’il continue à y ajouter des pierres, il perd non seulement le territoire, mais encore les pierres ajoutées. Si les circonstances sont telles que son adversaire soit obligé de répondre à ses coups dans le territoire sans espoir, la perte n’est pas si grande, puisque l’adversaire remplit pendant ce temps des espaces qui, sans cela, seraient restés vides, et contre un joueur inférieur il y a une chance que l’adversaire fasse un faux pas et permette aux pierres menacées de se sauver. Mais si la situation est si manifestement désespérée que l’adversaire ne réponde pas coup pour coup, chaque pierre ajoutée à un tel groupe représente une perte de deux points.
+
+À la fin de la partie, ces groupes de pierres abandonnés sont retirés du goban exactement comme s’ils avaient été complètement encerclés et tués, et il n’est pas nécessaire que le joueur qui a l’avantage encercle et tue effectivement un tel groupe. Il suffit que les pierres puissent manifestement être tuées. La théorie sur laquelle repose cette règle est que, si les joueurs jouent à tour de rôle, aucun des deux camps ne gagnerait quoi que ce soit à encercler réellement un tel groupe, et que mener l’opération à son terme ne serait qu’une perte de temps. Mais supposons qu’à la fin de la partie un groupe noir se trouve sans espoir et, de plus, complètement encerclé à l’exception d’un point. La question se pose : Noir peut-il exiger que son adversaire joue sur l’espace vide afin de tuer ce groupe ? car, s’il le pouvait, il est évident qu’il gagnerait par là un « Me ». La réponse est qu’il ne peut l’exiger, que son adversaire n’est pas tenu de jouer sur ce point, et que les pierres sans espoir, ou abandonnées, sont retirées sans qu’on joue davantage. Nous pourrions appeler « morts » de tels groupes. On peut les distinguer des pierres « prises », car celles-ci sont retirées aussitôt, tandis que les pierres « mortes » ne le sont qu’à la fin de la partie.
+
+Il découle, comme corollaire de la règle sur l’encerclement et la prise des pierres, qu’un groupe de pierres contenant deux intersections vides séparées, ou « Me », ne peut être pris. Ce n’est pas une règle à part. Cela résulte nécessairement de la manière dont les pierres sont prises. Néanmoins, dans la pratique, c’est le *principe le plus important du jeu*.
+
+[pl03-1]
+
+Pour comprendre la règle, ou le principe, des deux « Me », il nous faut d’abord regarder la situation que montre ce diagramme. Là, si une pierre noire est jouée en F 15, bien qu’elle soit jouée sur une intersection entièrement entourée de pierres blanches, elle vit néanmoins, parce qu’à l’instant même où elle est jouée elle a pour effet de tuer tout le groupe blanc ; c’est-à-dire qu’une pierre peut être jouée sur une intersection où elle est complètement encerclée si, au moment où elle est jouée, elle a pour effet d’encercler complètement les pierres adverses déjà présentes sur le goban.
+
+[pl03-2]
+
+Si, au contraire, nous avons une situation telle que celle de ce diagramme, une pierre noire peut bien être jouée sur l’une des intersections vides, mais, lorsqu’elle est ainsi jouée, le groupe blanc n’est pas complètement encerclé, parce qu’il reste encore un espace à remplir, et la pierre noire elle-même est morte dès qu’elle touche le goban ; il serait donc impossible d’encercler ce groupe de pierres blanches à moins de jouer deux pierres à la fois. Les pierres blanches, par conséquent, ne peuvent jamais être encerclées et forment une position imprenable.
+
+Tel est le principe des deux « Me », et lorsque le groupe de pierres d’un joueur est serré de près et que son adversaire cherche à l’encercler, s’il peut disposer les pierres de façon qu’il reste deux « Me » complets et séparés, elles sont sauvées à jamais. Peu importe que les « Me » vides soient au bord ou dans les coins du goban, et peu importe la distance qui les sépare.
+
+[pl03-6]
+
+Ce diagramme montre un groupe de pierres contenant deux « Me » vides au bord du goban. Ce groupe est parfaitement à l’abri de toute attaque.
+
+[pl03-5]
+
+Un débutant pourrait demander pourquoi le groupe blanc montré dans ce diagramme n’est pas en sûreté. Le malheur de ce groupe est que, lorsque Noir a joué en S 9, il ne contient plus aucun « Me » au sens où le mot s’emploie ici, pas même un « Kageme » comme celui que montre le diagramme suivant ; car un « Me », pour pouvoir servir à la défense, doit être une intersection vide entourée sur quatre côtés, tout comme une pierre capturée doit être encerclée ; au bord du goban il peut donc être formé par trois pierres, et dans un coin par deux pierres, mais il est absolument nécessaire d’avoir, outre le nombre minimal de pierres qui l’entourent, des pierres de soutien pour protéger celles-ci contre une attaque. Cela nous amène à ce que les Japonais appellent « Kageme ».
+
+[pl03-3]
+
+Dans les parties réelles, il y a bien des groupes de pierres qui, à première vue, semblent contenir deux « Me » vides, mais qu’à l’analyse on trouvera vulnérables. Un « Me » qui a quelque peu l’air complet, mais qui peut néanmoins être détruit, est appelé « Kageme ». « Kage » signifie « ébréché » ou « incomplet ». Ce diagramme en offre un exemple. Un débutant pourrait croire le groupe blanc en sûreté, mais Noir peut tuer les six pierres blanches du haut en jouant en E 3, puis, au coup suivant, tuer le reste en jouant en G 2. E 3 n’est donc pas un « Me » parfait, mais un « Kageme ». G 2 est un « Me » parfait, mais un seul ne suffit pas à sauver le groupe. Dans ce groupe, si la pierre en F 4 ou en D 2 était blanche, il y aurait deux « Me » parfaits, et le groupe serait en sûreté. Dans une partie serrée, les débutants ont souvent du mal à distinguer un « Me » parfait d’un « Kageme ».
+
+Les groupes de pierres qui contiennent des espaces vides peuvent être perdus ou sauvés selon que deux « Me » séparés peuvent ou non être formés dans ces espaces, et le jeu le plus intéressant de la partie se déroule le long des côtés, et surtout dans les coins du goban, lorsqu’on tente de former ces « Me » ou d’en empêcher la formation. L’attaquant joue souvent dans l’espace vide et sacrifie plusieurs pierres dans le dessein de réduire finalement cet espace à un seul « Me » ; et, de son côté, le défenseur, en choisissant une intersection heureuse, peut rendre impossible la mort de ses pierres. L’attaque et la défense de ces positions laissent place à une merveilleuse ingéniosité.
+
+[pl03-4]
+
+Ce diagramme montre un exemple simple de défense : si c’est à Blanc de jouer et qu’il joue dans le coin du goban en T 19, il peut sauver ses pierres. Si, au contraire, il joue n’importe où ailleurs, les deux « Me » ne pourront jamais être formés. Le débutant ferait bien d’étudier cette situation par lui-même.
+
+[pl03-5b]
+
+La série de diagrammes qui commence ici montre la méthode théorique pour réduire les espaces vides par le sacrifice de pierres. Cette série est tirée de Korschelt, et la position telle qu’elle s’est présentée dans une partie réelle est montrée vers la fin de ce chapitre, dans le diagramme qui représente la seconde partie terminée. Dans ce diagramme-ci, le groupe blanc est montré encerclé à l’extérieur, et la pierre noire vient d’être jouée en S 9, ce qui rend le groupe sans espoir.
+
+[pl04-1]
+
+Le même groupe est montré ici du côté opposé du goban, mais Noir a ajouté trois pierres et pourrait tuer le groupe blanc au coup suivant. C’est pourquoi Blanc joue en A 12.
+
+[pl04-2]
+
+La situation montrée dans ce diagramme se présente alors ; le même groupe y est montré au bord inférieur du goban. À présent, si c’était à Blanc de jouer, il pourrait sauver son groupe en jouant en J 2.
+
+[pl04-3]
+
+La situation qui en résulterait est montrée ici, au bord supérieur du goban, où Blanc a trois « Me » parfaits, un de plus qu’il n’en faut.
+
+[pl04-4]
+
+Toutefois, ce n’est pas à Blanc de jouer, et Noir joue sur l’intersection convoitée, puis ajoute deux autres pierres jusqu’à ce que se présente la situation montrée dans ce diagramme. Blanc doit alors jouer de nouveau en S 8 pour sauver ses pierres d’une capture immédiate.
+
+[pl05-1]
+
+La situation montrée dans ce diagramme se produit. Noir joue de nouveau en J 18 et ajoute une pierre de plus.
+
+[pl05-2]
+
+Nous avons la situation montrée dans ce diagramme, où il est évident que Blanc doit jouer en C 11 pour sauver son groupe d’une capture immédiate, ne laissant ainsi que deux espaces vides. Il est inutile de poursuivre l’analyse, mais, au risque d’expliquer ce qui saute aux yeux, on peut faire remarquer que Noir jouerait sur l’un de ces espaces vides, et que, si Blanc tuait la pierre (ce que Blanc n’aurait pas intérêt à faire), Noir jouerait de nouveau sur l’espace ainsi libéré, encerclerait complètement le groupe blanc et le tuerait tout entier.
+
+Un groupe qui a cinq « Me » vides, comme dans les diagrammes précédents, est une situation bien connue des Japonais, au point qu’ils ont une phrase ou un dicton particulier qui s’y applique, à savoir « Go moku naka de wa ju san te », ce qui signifie qu’il faut treize coups pour réduire un groupe qui a cinq de ces « Me » au centre.
+
+Comme nous l’avons vu précédemment, dans une partie réelle ce groupe blanc serait considéré comme « mort », par opposition à « pris », et cette suite de coups ne serait pas jouée. Blanc, évidemment, ne jouerait pas dans cet espace, et il ne pourrait exiger que Noir y joue pour achever l’encerclement effectif des pierres ; la seule raison de donner cette série de diagrammes est de montrer en théorie comment les pierres blanches peuvent être tuées. Il serait cependant nécessaire de tuer ces pierres si la ligne noire qui les encercle était attaquée à son tour (« Semeai ») ; il pourrait alors y avoir une course pour savoir si les pierres blanches de l’intérieur seraient complètement encerclées et tuées avant que le groupe blanc de l’extérieur n’ait pu entrer complètement en contact avec la ligne noire.
+
+Les pierres qu’on sacrifie pour tuer un groupe plus grand sont appelées « Sute ishi » par les Japonais, de « Suteru », qui signifie « rejeter, jeter au loin », et de « Ishi », une « pierre ».
+
+[pl05-3]
+
+On peut noter que si un groupe contient quatre intersections vides liées et en ligne, il est en sûreté, car si l’adversaire tente de le réduire, on peut former deux « Me » séparés dans cet espace en jouant simplement une pierre à côté de la pierre adverse, comme le montre ce diagramme, où, si Noir joue par exemple en K 11, Blanc répond en L 11 et s’assure les deux « Me ».
+
+[pl05-4]
+
+[pl05-5]
+
+Même si ces quatre intersections vides liées ne sont pas en ligne droite, elles suffisent néanmoins à cette fin, pourvu que le quatrième « Me » soit lié à l’extrémité des trois autres, et les Japonais l’expriment par leur dicton « Magari shimoku wa me », c’est-à-dire quatre « Me » qui tournent un coin. Il n’importe pas davantage que les quatre « Me » liés soient au centre du goban ou le long du bord. Ces deux diagrammes sont des exemples de « Magari shimoku wa me », et les deux groupes sont en sûreté.
+
+[pl04-2b]
+
+Il est intéressant, cependant, de comparer ces situations avec celle que montre ce diagramme, que nous avons déjà rencontrée, où la quatrième intersection n’est pas liée à l’extrémité de la ligne ; ce groupe, Noir peut le tuer si c’est à lui de jouer, comme nous l’avons déjà vu.
+
+[pl02-9b]
+
+Si, toutefois, un tel groupe ne contient que trois intersections vides liées, et que ce soit à l’adversaire de jouer, il peut être tué, parce que l’adversaire, en jouant sur l’intersection du milieu, peut empêcher la formation de deux « Me » séparés. Nous avons déjà vu un groupe de cette sorte, et on le montre de nouveau ici ; il peut être tué par un coup en N 11. Évidemment, si dans ce cas c’est à Noir de jouer, le groupe peut être sauvé par un coup en N 11 ; évidemment aussi, si Blanc, en simple novice, joue ailleurs qu’en N 11, Noir sauve les pierres en y jouant et en tuant la pierre blanche.
+
+[pl05-6]
+
+Ce diagramme montre un autre groupe qui ne contient que trois intersections vides. Ces pierres peuvent être tuées, si c’est à Noir de jouer, par un coup en A 1. Si, au contraire, c’est à Blanc de jouer, il peut les sauver en jouant sur le même point.
+
+Bien entendu, si un groupe de pierres contient un grand nombre d’intersections vides, il est parfaitement en sûreté, à moins que l’espace vide ne soit si grand que l’adversaire puisse avoir une chance d’y former tout un nouveau groupe vivant.
+
+[pl06-1]
+
+Nous en venons maintenant à l’unique exception à la règle selon laquelle les joueurs peuvent poser leurs pierres à leur gré sur n’importe quelle intersection vide du goban. Cette règle s’appelle la règle du « Ko », et ce diagramme la montre. En supposant que ce soit à Blanc de jouer, il peut jouer en D 17 et prendre la pierre noire en C 17, qui est déjà encerclée sur trois côtés.
+
+[pl06-2]
+
+La position montrée dans ce diagramme se présenterait alors. C’est maintenant à Noir de jouer, et s’il joue en C 13, la pierre blanche qui vient d’être posée sera pareillement encerclée et pourrait être aussitôt retirée du goban. Noir, toutefois, n’est pas autorisé à le faire immédiatement, mais doit d’abord jouer ailleurs, ce qui donne à Blanc le choix entre remplir cet espace (C 13) pour défendre sa pierre et suivre son adversaire sur une autre partie du goban.
+
+*Note de cette édition : le livre porte « C’est maintenant à Blanc de jouer », une coquille, puisque c’est Noir qui jouerait en C 13.*
+
+La raison de cette règle du « Ko » est très claire. S’il était permis aux joueurs de prendre et de reprendre les pierres comme le montre le diagramme, la suite des coups serait sans fin, et la partie ne pourrait jamais s’achever. C’est un peu comme l’échec perpétuel aux échecs, mais les Japonais, au lieu de déclarer la partie nulle, obligent le second joueur à jouer ailleurs et permettent ainsi à la partie de continuer. Dans une partie réelle, lorsqu’un joueur est empêché par la règle du « Ko » de reprendre une pierre, il cherche toujours à jouer sur quelque autre partie du goban où il menace un groupe de pierres plus grand que celui qui est en jeu là où se produit le « Ko » ; il peut ainsi souvent obliger son adversaire à le suivre sur cette autre partie du champ de bataille, puis revenir reprendre le « Ko ». Son adversaire jouera alors quelque part, si possible là où un autre groupe peut être menacé, et ainsi de suite. Parfois, dans une partie chaudement disputée, la bataille fait rage autour d’un endroit où se produit un « Ko », et la place est prise et reprise plusieurs fois.
+
+Korschelt affirme que l’idéogramme du « Ko » signifie « talent » ou « habileté », en quoi il se trompe très probablement, car notre mot « menace » le traduit plus exactement ; mais quoi qu’il en soit, il est assurément vrai que la règle du « Ko » donne l’occasion de déployer une grande habileté, et comme les meilleurs joueurs tirent parti de cette règle avec bien plus d’ingéniosité, il est bon que le joueur le plus faible évite autant que possible les situations où elle trouve à s’appliquer.
+
+[pl06-3]
+
+[pl06-4]
+
+[pl06-5]
+
+Il y a une situation qui se présente quelquefois et que l’on pourrait prendre pour un « Ko ». C’est celle où un joueur prend plus d’une pierre et où la pierre attaquante est menacée sur trois côtés, ou bien celle où une seule pierre est prise, mais où l’adversaire, en répondant, peut prendre non seulement la dernière pierre jouée, mais d’autres encore. Dans ces cas, l’adversaire peut reprendre immédiatement, car on voit tout de suite que l’échange de coups sans fin (qui rend nécessaire la règle du « Ko ») ne se produirait pas. Une situation de ce genre est montrée dans ces trois diagrammes, où Blanc, en jouant en C 8 (premier diagramme), prend les trois pierres noires, ce qui produit la situation du deuxième diagramme, et Noir est autorisé à reprendre immédiatement la pierre blanche, ce qui produit l’état de choses du troisième. Les Japonais appellent une telle situation « Ute kaeshi », ce qui signifie « rendre un coup ». Elle ne constitue aucune exception aux règles ordinaires du jeu, et il n’est besoin de la signaler que parce qu’un débutant pourrait croire que la règle du « Ko » s’y applique.
+
+Nous allons maintenant examiner la situation appelée « Seki ». « Seki » signifie « barrière » ou « impasse » ; c’est un autre mot que le « Seki » de l’expression « Jo seki ». Le « Seki » a aussi quelque analogie avec l’échec perpétuel. Il se produit lorsqu’un espace vide est entouré en partie par des pierres blanches et en partie par des pierres noires, de telle manière que, si l’un des joueurs y pose une pierre, son adversaire peut aussitôt capturer tout le groupe. Dans ces conditions, bien entendu, aucun des deux joueurs ne désire poser de pierre sur cette partie du goban, et les règles du jeu ne l’y obligent pas. Cette partie du goban est considérée comme un territoire neutre, et à la fin de la partie les « Me » vides ne sont comptés au profit d’aucun des joueurs.
+
+[pl06-6]
+
+Ce diagramme donne un exemple de « Seki » : on verra que si Noir joue en S 16 ou en T 16, Blanc peut tuer les pierres noires du coin en jouant sur l’autre point, et que si Blanc joue sur l’un de ces deux points, Noir peut tuer les pierres blanches en remplissant le vide qui reste.
+
+[pl06-7]
+
+On voit ici le même groupe, dans le coin inférieur, mais la pierre noire du coin a été retirée. La position n’est plus un « Seki » ; les Japonais l’appellent « Me ari me nashi », c’est-à-dire littéralement « avoir “Me”, ne pas avoir “Me” ». Ici les pierres blanches sont mortes, parce que si Noir joue, par exemple, en T 4, Blanc ne peut tuer les pierres noires en jouant en S 4, pour la raison que le « Me » vide en T 1 subsiste encore. Le débutant pourrait confondre le « Seki » avec le « Me ari me nashi », et si un bon joueur n’a aucune peine à reconnaître la différence quand la situation se présente, il faut parfois beaucoup de prévoyance pour jouer de manière à produire l’une ou l’autre.
+
+[pl06-8]
+
+Ce diagramme montre un autre groupe que l’on pourrait prendre pour un « Seki », mais ici, si Blanc joue en J 19, les pierres noires peuvent être tuées, la suite des opérations ressemblant un peu à celle que nous avons vue dans l’illustration du « Go moku naka de wa ju san te ».
+
+[pl07-1]
+
+Ce diagramme montre un grand groupe de pierres d’où résultera inévitablement un « Seki ». L’étudiant ferait bien d’étudier cela par lui-même. Le « Seki » ne se produit que très rarement, ou jamais, dans les parties entre bons joueurs, et il est rare dans n’importe quelle partie.
+
+C’est une règle du jeu d’avertir lorsqu’une pierre ou un groupe de pierres est sur le point d’être complètement encerclé. Les Japonais emploient à cet effet le mot « Atari » (de « ataru », toucher légèrement), qui correspond d’assez près à l’expression « gardez » aux échecs. Si cet avertissement était omis, le joueur dont les pierres allaient être prises aurait le droit de reprendre son dernier coup et de sauver, s’il le pouvait, la position en péril. Cette règle n’est plus observée aussi strictement qu’autrefois ; elle appartient plutôt à l’étiquette du vieux Japon.
+
+La partie prend fin lorsque les frontières des groupes opposés sont en contact. Cela ne veut pas dire que le goban soit entièrement couvert, pour la raison évidente que l’espace à l’intérieur des groupes ou des chaînes de pierres est laissé vide à dessein, puisque c’est la seule partie du goban qui compte ; mais tant qu’il y a un espace vide quelconque *entre* les groupes opposés, il faut en disposer d’une manière ou d’une autre, et quand on en aura ainsi disposé, on trouvera que les groupes blancs et noirs sont complètement en contact.
+
+Tout à la fin de la partie, on trouvera sur les lignes de frontière des intersections vides isolées, ou « Me », et il n’importe pas lequel des joueurs les remplit. Les Japonais les appellent « Dame », ce qui veut dire « inutile ». (Le mot « Dame » risque de prêter à confusion quand on l’entend pour la première fois, parce que le débutant en conclut aussitôt qu’il s’agit d’une nouvelle espèce de « Me ». Cela ne vient que d’une coïncidence. Tout ce qui est inutile ou sans profit s’appelle « Dame » en japonais, mais étymologiquement le mot signifie en réalité « œil de cheval », les Japonais, qui n’admirent guère le regard vide de ce noble animal, ayant fait de ce mot un synonyme de tout ce qui ne sert à rien. La syllabe « Me » signifie donc bien un œil, et c’est le même mot qui sert à désigner les intersections, mais son retour en cette occasion n’est qu’un accident.)
+
+Le débutant a d’abord du mal à comprendre pourquoi le remplissage de ces « Dame » ne procure d’avantage ni à l’un ni à l’autre joueur, et les débutants remplissent souvent ces espaces avant même la fin de la partie, avec le sentiment qu’ils gagnent du terrain lentement mais sûrement ; les Japonais ont un dicton, « Heta go ni dame nashi », qui signifie qu’il n’y a pas de « Dame » dans le go des débutants, parce que les débutants n’en reconnaissent pas l’inutilité. D’un autre côté, un coup nécessaire aura quelquefois l’air d’un « Dame ». Les coups que l’on risque de confondre ainsi sont les derniers coups de connexion, ou « Tsugu » : une connexion virtuelle a été établie tôt dans la partie, mais il reste à la combler pour compléter la chaîne. Dans la Partie d’exemple numéro I, les « Dame » sont tous donnés, mais il faut un peu de pratique avant de pouvoir toujours les reconnaître.
+
+Quand les « Dame » ont été remplis et les pierres mortes retirées du goban, rien n’empêche les joueurs de procéder aussitôt au compte pour savoir lequel d’entre eux possède le plus grand espace vide, déduction faite, bien entendu, du nombre de pierres qu’il a perdues, et de déterminer ainsi le vainqueur. Dans la pratique, cependant, les Japonais ne le font pas tout de suite : à seule fin de faciliter le compte, le joueur qui a les pierres blanches remplit d’abord le territoire de son adversaire avec les pierres noires qu’il a capturées, autant qu’elles y suffisent, et le joueur qui a les pierres noires remplit le territoire de son adversaire avec les pierres blanches qu’il a capturées ; après quoi tout le goban est réarrangé de façon que les espaces vides forment des rangées de cinq et de dix, plus faciles à compter. Cela n’a réellement rien à voir avec le jeu, et ce n’est qu’un procédé pour rendre plus aisé le compte des espaces, mais il paraît au novice une opération mystérieuse, et n’ajoute pas peu au mystère général dont la fin de partie semble enveloppée lorsqu’un Occidental la voit jouer pour la première fois. Cet arrangement s’appelle « Me wo tsukuru ». On peut ajouter que si une partie quelconque du goban contient la situation appelée « Seki », on la laisse telle quelle, sans la réarranger comme le reste du goban.
+
+[pl08-1]
+
+Ce diagramme montre une partie terminée dans laquelle les « Dame » ont tous été remplis, mais où les pierres mortes n’ont pas encore été retirées du goban. Voyons d’abord quelles pierres sont mortes. Il est facile de voir que la pierre blanche en N 11 est sans espoir, puisqu’elle est coupée dans toutes les directions. Il en va de même de la pierre blanche en B 18. Il n’est pas aussi facile de voir que les pierres noires en L et M 18, N, O, P, Q et R 17, N 16, et M et N 15 sont mortes ; mais contre un bon joueur elles n’auraient aucun espoir de former les deux « Me » nécessaires, et l’on convient donc qu’elles sont mortes ; un bon joueur parviendrait toutefois probablement à les défendre contre un novice. Il est encore plus difficile de voir pourquoi le groupe blanc irrégulier de dix-huit pierres, sur le côté gauche du goban, a été abandonné ; mais là aussi Blanc n’a aucune chance de faire les deux « Me » nécessaires. Au risque de me répéter, je ferai encore observer que ces groupes de pierres mortes peuvent être retirés du goban sans qu’on joue davantage.
+
+[pl09-1]
+
+Ce diagramme montre la même partie après que les pierres mortes ont été retirées et employées à remplir les territoires respectifs, et après que le goban a été réarrangé selon la méthode japonaise ; on verra que dans ce cas Noir a gagné d’une pierre. On peut tout aussi bien parvenir à ce résultat en comptant les espaces sur le diagramme précédent, mais ils sont plus faciles à compter sur celui-ci, une fois fait le « Me wo tsukuru ».
+
+[pl10-1]
+
+Ce diagramme montre une autre partie terminée. Elle est tirée de Korschelt, et elle est intéressante parce qu’elle contient une erreur instructive. La partie est censée être achevée, et la pierre noire en C 18 est dite morte. Cela n’est pas vrai, car Noir, en jouant en C 17, pourrait non seulement sauver sa pierre, mais tuer les quatre pierres blanches du côté gauche. Par conséquent, avant que cette partie soit terminée, Blanc doit jouer en C 17 pour se défendre. Cela s’appelle « Tsugu ». Sur le côté gauche du goban on voit un groupe blanc qui est mort, et dont nous avons déjà étudié en détail la méthode de réduction. Sur le côté droit du goban se trouvent quelques pierres noires éparses qui sont mortes, parce qu’elles n’ont aucune chance de former un groupe avec les deux « Me » nécessaires. On peut se demander s’il est nécessaire que Blanc joue en C 1 ou en E 1 pour achever la connexion du groupe du coin, mais il n’y est pas obligé à moins que Noir ne choisisse de jouer en B 1 ou en F 1, ce que Noir, naturellement, ne ferait pas.
+
+[pl11-1]
+
+Dans ce diagramme, cette partie aussi est montrée réarrangée pour le compte, et l’on verra que Blanc a gagné de deux pierres. En réalité il y a là une erreur d’une pierre, car Blanc aurait dû jouer en C 17, comme nous l’avons fait observer plus haut.
+
+*Note de cette édition : dans ce diagramme, le livre montre une pierre noire en G 11, là où la partie terminée en a une blanche. Le compte n’en est pas changé.*
+
+Il arrive qu’à la fin de la partie des joueurs de force moyenne ne soient pas d’accord sur le point de savoir s’il reste quelque chose à faire, et lorsque l’un d’eux pense qu’il n’y a plus aucun avantage à gagner d’un côté ni de l’autre, il dit : « Mo arimasen, aru naraba o yuki nasai », c’est-à-dire : « Je crois qu’il n’y a plus rien à faire ; si vous pensez pouvoir gagner quelque chose, vous pouvez jouer », et parfois il permet à son adversaire de jouer deux ou trois fois de suite, en se réservant le droit d’intervenir s’il pense que l’adversaire a une chance de ranimer un groupe apparemment mort.
+
+Aucune partie des règles du jeu ne m’a été plus difficile à comprendre que les procédés employés à la fin, et surtout la règle concernant le retrait des pierres mortes sans qu’on les encercle effectivement ; j’espère cependant avoir, par les exemples qui précèdent, rendu cette règle suffisamment claire. Au surplus, il n’est pas toujours facile de dire si des pierres sont mortes ou vivantes. Il existe en japonais un petit poème, ou « Hokku », que voici :
+
+« Iki shini wo / Shiranu nonki no / Go uchi kana »,
+
+ce que l’on pourrait traduire par : « Oh ! quelle espèce de joueur de go est-ce là, qui ne sait pas si ses pierres sont vivantes ou mortes ! » Mais si l’auteur japonais de ce « Hokku » a pu tenir la chose pour simple, l’étudiant occidental du jeu ne partagerait sans doute pas son avis. On en voit un exemple dans les ressources qu’offre la pierre noire prétendument morte en C 18, dans la seconde des parties terminées, et je crois qu’il serait plus juste de dire que l’habileté d’un bon joueur de go se montre le plus clairement dans la faculté qu’il a de reconnaître immédiatement si un groupe est mort ou peut être sauvé ; l’étude de notre chapitre sur les problèmes donnera d’autres exemples de la difficulté et de la délicatesse de pareilles décisions.
+
+[pl12-1]
+
+Nous en venons maintenant à la question des handicaps. Le joueur le plus fort accorde un handicap en permettant au plus faible de placer un certain nombre de pierres sur le goban avant que la partie ne commence, et nous avons vu dans le chapitre sur la description du plateau que ces pierres sont placées sur les neuf intersections marquées d’un point. Si l’on donne une pierre, l’usage est de la placer dans le coin supérieur droit. Si l’on donne une deuxième pierre, elle est placée dans le coin inférieur gauche. Si l’on donne une troisième pierre, elle est placée dans le coin inférieur droit. La quatrième est placée dans le coin supérieur gauche. La cinquième est placée au centre, ou « Ten gen ». Quand on en donne six, celle du centre est retirée, et la cinquième et la sixième sont placées aux bords gauche et droit du goban, sur la ligne 10. Si l’on en donne sept, ces pierres restent, et la septième est placée au centre. Si l’on en donne huit, la pierre du centre est de nouveau retirée, et la septième et la huitième sont placées sur les « Seimoku » de la ligne K. Si l’on donne la neuvième, elle est de nouveau placée au centre du goban.
+
+*Note de cette édition : dans le diagramme, les numéros indiquent l’ordre des pierres ; la cinquième, puis la septième, sont d’abord placées au centre, là où est le 9. Les triangles près des coins sont les « Furin », dans l’ordre R 17, C 3, R 3, C 17, et ceux qui entourent le centre sont les « Naka yotsu ». Le livre place le troisième « Furin » en Q 3, une coquille.*
+
+Entre joueurs d’une habileté raisonnable, on ne donne jamais plus de neuf pierres, mais lorsque la disproportion entre les joueurs est trop grande, on donne quelquefois quatre pierres de plus. Elles sont placées juste à l’extérieur des « Seimoku » des coins, comme le montre le diagramme, et ces pierres supplémentaires sont appelées handicaps « Furin ». « Furin » signifie « petite cloche », ces pierres évoquant pour les Japonais les clochettes suspendues aux avant-toits, aux angles d’un temple japonais. Lorsque la disproportion entre les joueurs est vraiment très grande, on donne parfois quatre pierres encore, et quand on les donne, elles sont placées sur la diagonale, à mi-chemin entre les « Seimoku » des coins et le centre. Ces quatre pierres sont appelées « Naka yotsu », ou « les quatre pierres du milieu », mais un tel handicap ne pourrait être donné qu’au plus parfait novice.
+
+Nous avons maintenant achevé de passer en revue toutes les règles effectives du jeu, et il peut être bon de les résumer afin qu’on voie clairement leur réelle simplicité ; les voici en bref :
+
+1. Le but du jeu est d’obtenir du territoire vide.
+
+2. Les pierres sont placées sur les intersections, et sur toute intersection vide que le joueur choisit (sauf dans le cas du « Ko »). Une fois jouées, elles ne sont plus déplacées.
+
+3. (*a*) Une ou plusieurs pierres étroitement encerclées par les pierres du camp adverse sont dites prises et sont aussitôt retirées du goban.
+
+(*b*) Les pierres qui, sans être effectivement encerclées, peuvent l’être inévitablement sont mortes et peuvent être retirées du goban à la fin de la partie sans qu’on joue davantage.
+
+(*c*) Les pierres prises ou mortes servent à remplir le territoire de l’adversaire.
+
+4. La partie est terminée lorsque les groupes de pierres opposés sont en contact absolu (le cas du « Seki » étant la seule exception).
+
+Il n’est pas possible d’imaginer un jeu dont les règles soient plus simples, ou dont les éléments soient plus faciles à acquérir.
+
+Nous allons maintenant porter notre attention sur quelques considérations touchant les meilleures méthodes de jeu, et sur certains coups et formations qui se rencontrent dans toute partie, ainsi que sur les noms qui servent en japonais à désigner ces choses.

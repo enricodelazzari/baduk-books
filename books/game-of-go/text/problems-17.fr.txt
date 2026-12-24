@@ -1,0 +1,173 @@
+# Exercices : jouer pour le « Ko »
+
+## Problème 1
+
+[pl42-a]
+
+À Noir de jouer.
+
+[right]
+
+[pl42-a-1]
+
+## Problème 2
+
+[pl42-b]
+
+À Noir de jouer.
+
+[right]
+
+[pl42-b-1]
+
+[pl42-b-2]
+
+[pl42-b-3]
+
+## Problème 3
+
+[pl42-c]
+
+À Blanc de jouer.
+
+[right]
+
+[pl42-c-1]
+
+## Problème 4
+
+[pl42-d]
+
+À Noir de jouer.
+
+[right]
+
+[pl42-d-1]
+
+## Problème 5
+
+[pr16-5]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-5-1]
+
+## Problème 6
+
+[pr16-6]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-6-1]
+
+## Problème 7
+
+[pr16-7]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-7-1]
+
+## Problème 8
+
+[pr16-8]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-8-1]
+
+## Problème 9
+
+[pr16-9]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-9-1]
+
+## Problème 10
+
+[pr16-10]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-10-1]
+
+## Problème 11
+
+[pr16-11]
+
+À Noir de jouer.
+
+[right]
+
+[pr16-11-1]
+
+[pr16-11-2]
+
+*Note de cette édition : le livre donne T 19 pour le coup 5, mais Blanc prendrait les deux pierres en jouant en T 18. Avec T 18, la position est un « Ko », comme dans les deux autres suites.*
+
+[pr16-11-3]
+
+## Problème 12
+
+[pr16-12]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-12-1]
+
+*Note de cette édition : le livre donne S 3 pour le coup 2, où se trouve déjà une pierre noire. S 1 est le coup qui fait le « Ko ».*
+
+## Problème 13
+
+[pr16-13]
+
+À Noir de jouer.
+
+[right]
+
+[pr16-13-1]
+
+## Problème 14
+
+[pr16-14]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-14-1]
+
+## Problème 15
+
+[pr16-15]
+
+À Noir de jouer.
+
+[right]
+
+[pr16-15-1]
+
+## Problème 16
+
+[pr16-16]
+
+À Blanc de jouer.
+
+[right]
+
+[pr16-16-1]

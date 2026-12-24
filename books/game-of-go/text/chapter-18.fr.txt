@@ -1,0 +1,3 @@
+# Problèmes : attaques réciproques (« Semeai »)
+
+C’est une combinaison des deux premiers genres de problèmes, et elle n’en diffère qu’en ceci que les deux joueurs ont des groupes relativement forts, si entremêlés qu’ils ne peuvent vivre tous deux, et la question est de savoir lequel peut tuer l’autre le premier.

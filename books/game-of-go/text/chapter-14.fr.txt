@@ -1,0 +1,193 @@
+# La fin de partie
+
+Un ouvrage sur le jeu de go ne serait pas complet sans un chapitre spécialement consacré au sujet de la fin de partie.
+
+Une partie de go compte en moyenne environ deux cent cinquante coups, et nous pourrions dire qu’une vingtaine de ces coups appartiennent à l’ouverture, environ cent cinquante au corps de la partie, et les quatre-vingts qui restent à la fin de partie. Les coups que l’on peut regarder comme appartenant à la fin de partie sont ceux qui relient les divers groupes de pierres au bord, et qui comblent l’espace entre les groupes de pierres opposés. Il n’y a naturellement pas de distinction tranchée entre le corps de la partie et la fin de partie. Bien avant que le corps de la partie soit terminé, il se présente des coups qui portent les caractères des coups de fin de partie, et, à mesure que la partie avance, les coups de cette sorte deviennent de plus en plus fréquents, jusqu’à ce qu’enfin tous les coups appartiennent strictement à la fin de partie.
+
+Vers la fin de la partie, il devient possible de calculer la valeur d’un coup avec plus d’exactitude qu’au milieu, et dans bien des cas le nombre de points que peut rapporter un coup donné peut être établi avec une précision absolue. Aussi, quand le corps de la partie approche de son terme, les joueurs examinent-ils le goban afin de repérer les coups de fin de partie les plus avantageux, c’est-à-dire les positions où ils peuvent gagner le plus grand nombre de « Me ». En calculant la valeur d’une position de fin de partie, un joueur doit considérer avec soin si, une fois celle-ci achevée, il gardera ou perdra le « Sente ». Il est avantageux de garder le « Sente », et il est en général judicieux de choisir une position de fin de partie où l’on garde le « Sente » de préférence à une autre où on le perd, quand même cette dernière rapporterait quelques « Me » de plus.
+
+Le joueur qui détient le « Sente » achèverait donc l’une après l’autre les positions de fin de partie qui lui permettent de le garder, en commençant naturellement par celles qui mettent en jeu le plus grand nombre de « Me ». Il en viendrait pourtant à un point où il serait plus avantageux de jouer quelque position de fin de partie qui lui rapporte un assez grand nombre de points, bien qu’une fois celle-ci achevée le « Sente » doive être perdu. Son adversaire, prenant alors le « Sente », jouerait à son tour sa série de positions de fin de partie, jusqu’à ce qu’il devînt avantageux pour lui de le céder. Par ce procédé, la valeur des positions de fin de partie disputées deviendrait de plus en plus petite, jusqu’à ce qu’enfin il ne restât plus qu’à remplir des intersections vides et isolées entre les lignes opposées, dont l’occupation ne procure aucun avantage à l’un ni à l’autre. Ces coups s’appellent « Dame », comme nous l’avons déjà vu.
+
+Tel est le plan général d’une fin de partie, mais il va de soi que dans le jeu réel on s’en écarterait bien souvent. On peut parfois obtenir un avantage en jouant un coup mal fondé quoique dangereux, dans l’espoir que l’adversaire commette quelque erreur en y répondant. De même, quand on joue contre un adversaire qui manque d’initiative, il n’est pas aussi nécessaire de se préoccuper de garder sûrement le « Sente » que face à un adversaire plus entreprenant. Souvent aussi les joueurs diffèrent dans leur estimation de la valeur des diverses positions de fin de partie, et ne répondent donc pas aux attaques l’un de l’autre. De cette manière, le « Sente » change généralement de mains plus souvent pendant la fin de partie qu’il n’est logiquement nécessaire.
+
+L’opération qui consiste à relier les divers groupes au bord du goban donne naissance à des positions de fin de partie qui se ressemblent plus ou moins dans toutes les parties, et la plupart des exemples que nous donnons à présent sont de cette catégorie. Les positions de fin de partie qui se présentent au milieu du goban peuvent tellement varier d’une partie à l’autre qu’il est pratiquement impossible d’en donner des exemples typiques.
+
+Il va de soi que, dans un ouvrage d’introduction comme celui-ci, on ne saurait donner un grand nombre d’exemples de positions de fin de partie, et je n’en ai préparé que douze, choisis dans l’ouvrage d’Inouye Hoshin, et annotés de façon que les débutants puissent comprendre les raisons des coups. Le nombre de « Me » gagnés est indiqué dans chaque cas, et aussi si le « Sente » est perdu ou gardé. À ces douze exemples j’ai ajouté huit positions tirées de l’ouvrage de Korschelt.
+
+## I
+
+[pl35-a]
+
+Si Blanc a le « Sente », il gagne huit « Me », en comptant ensemble ce qu’il gagne et ce que Noir perd.
+
+**1.** Blanc S 17. C’est le seul bon coup de Blanc ; S 16 ne tire pas parti de l’occasion, et il ne peut se risquer en S 18.
+
+**2.** Noir S 16. Si Noir avait eu l’initiative, ou « Sente », il aurait pu éviter l’invasion de Blanc en jouant ici.
+
+**3.** Blanc T 16. Un exemple de « Watari ».
+
+**5.** Blanc S 18. Blanc ne peut s’aventurer à jouer en R 18.
+
+**6.** Noir R 18. Si Noir négligeait ce coup, Blanc sauterait en Q 18.
+
+Blanc garde le « Sente ».
+
+## II
+
+[pl35-b]
+
+Si Blanc a le premier coup, cela fait une différence de six « Me ».
+
+**6.** Noir S 2. Noir ne peut négliger ce coup.
+
+Blanc garde le « Sente ».
+
+[pl35-b2]
+
+Si Noir avait eu le premier coup, le jeu se serait déroulé comme dans ce diagramme.
+
+Et Noir a le « Sente ».
+
+## III
+
+[pl35-c]
+
+Si c’est à Blanc de jouer, cela fait une différence de sept « Me ».
+
+**1.** Blanc B 17. Blanc n’ose pas aller en B 18, parce qu’il finirait par être coupé en B 15.
+
+Blanc garde le « Sente ».
+
+## IV
+
+[pl35-d]
+
+Si c’est à Blanc de jouer, cela fait une différence de quatre « Me ».
+
+**1.** Blanc B 4. Cette pierre est sacrifiée, mais il n’y a pas de perte, parce qu’elle est si menaçante que Noir doit jouer deux fois pour assurer sa position ; pendant ce temps, Blanc avance sur la ligne A.
+
+**2.** Noir B 3. Le meilleur coup de Noir, parce qu’il défend la connexion en C 5 et empêche aussi Blanc d’essayer de se connecter en D 1.
+
+**3.** Blanc A 7. Blanc gagne un « Me » par ce coup.
+
+**6.** Noir C 4. Nécessaire parce que la connexion en C 5 est maintenant en danger immédiat, mais Noir remplit par là un autre de ses « Me », et Blanc garde le « Sente ».
+
+## V
+
+[pl36-a]
+
+Si Blanc a le « Sente », cela fait une différence de six « Me ».
+
+**2.** Noir O 18. Noir ne peut arrêter l’invasion en O 19, car Blanc jouerait alors en O 18 et tuerait les pierres noires sur la ligne N.
+
+**3.** Blanc O 19. Blanc pousse plus loin son invasion.
+
+**4.** Noir P 19. Noir peut maintenant arrêter l’avance.
+
+Blanc garde le « Sente ».
+
+## VI
+
+[pl36-b]
+
+*Note de cette édition : la liste des pierres du livre omet Noir P 4, qui figure sur son image et qui est nécessaire ici.*
+
+Noir a le « Sente » et gagne neuf « Me ».
+
+**2.** Blanc Q 2. La réponse évidente est en T 2, mais si Blanc y joue, Noir répond en Q 2 et Blanc perd toutes ses pierres, à moins qu’il ne puisse gagner par un « Ko ». Il joue en Q 2 afin de former les deux « Me » nécessaires.
+
+**3.** Noir S 2. Noir poursuit son invasion.
+
+**4.** Blanc P 1. Si Blanc essaie de sauver sa pierre en jouant en R 3, Noir répond en P 1, et le groupe blanc est mort.
+
+Noir garde le « Sente ».
+
+## VII
+
+[pl36-c]
+
+**1.** Noir B 14. Ce coup est en réalité « Go te » ; c’est-à-dire que Blanc n’est pas forcé d’y répondre, mais il est très avantageux pour Noir, car il sépare efficacement les deux pierres blanches.
+
+**2.** Blanc C 14. C 15 n’est pas aussi bon.
+
+**3.** Noir B 15. La pierre blanche en B 16 est maintenant sans espoir.
+
+Noir a cédé le « Sente », mais il a gagné un terrain considérable.
+
+## VIII
+
+[pl36-d]
+
+À Noir de jouer.
+
+Ces coups semblent évidents, mais on risque de sous-estimer l’importance de l’occasion offerte à Noir ; Noir gagne ainsi environ onze « Me ». Si les lignes opposées courent un rang plus près du bord du goban, le territoire gagné par une attaque semblable n’est pas à beaucoup près aussi grand.
+
+## IX
+
+[pl37-a]
+
+À Blanc de jouer.
+
+Blanc a cédé le « Sente », mais ces coups font en sa faveur une différence d’environ quatorze « Me ».
+
+## X
+
+[pl37-b]
+
+À Blanc de jouer.
+
+Ce coup est en réalité « Go te », mais si Noir néglige d’y répondre, Blanc peut alors sauter en T 5. Ce saut porte un nom particulier, « O zaru », ou le « grand singe », et rapporterait à Blanc environ huit « Me ».
+
+## XI
+
+[pl37-c]
+
+À Blanc de jouer.
+
+Blanc a cédé le « Sente » et il a gagné quelque chose, mais si Noir néglige maintenant de se défendre et joue ailleurs, Blanc peut sauter en B 18 et gagner en tout environ dix-sept « Me ».
+
+## XII
+
+[pl37-d]
+
+À Blanc de jouer.
+
+**3.** Blanc A 7. Capture.
+
+Blanc a cédé le « Sente », mais cette manière de jouer rapporte environ quatorze « Me », car il n’est plus nécessaire désormais de protéger la connexion en C 8.
+
+## Positions tirées de l’ouvrage de Korschelt
+
+Nous insérons ici huit positions tirées du livre de Korschelt. Les notes au pied des diagrammes sont de lui.
+
+[pl38-a]
+
+Vaut six « Me » (S 17, 18, 19 ; T 17, 18, 19) ; le « Sente » est gardé.
+
+[pl38-b]
+
+Vaut cinq « Me » ; le « Sente » est gardé.
+
+[pl38-c]
+
+Vaut treize « Me » ; le « Sente » est gardé.
+
+[pl38-d]
+
+Vaut huit « Me » ; le « Sente » est gardé.
+
+[pl39-a]
+
+Vaut 29 « Me » ; le « Sente » est perdu.
+
+[pl39-b]
+
+Vaut environ 8 « Me » ; le « Sente » est gardé.
+
+[pl39-c]
+
+Vaut 12 « Me » ; le « Sente » est gardé.
+
+[pl39-d]
+
+Vaut 18 « Me » ; le « Sente » est perdu.

@@ -1,0 +1,157 @@
+# Partie d’exemple numéro II
+
+Blanc : Murase Shuho, septième degré.
+
+Noir : Uchigaki Sutekichi, cinquième degré.
+
+Cette partie est tirée de Korschelt, et les notes sont de lui. On trouvera dans certaines d’entre elles de simples répétitions de ce que j’ai inséré dans les chapitres précédents, ou de ce que l’on trouvera plus loin au chapitre sur le « Joseki ». Ces notes sont toutefois très complètes et précieuses, et un peu de répétition, en aidant peut-être la mémoire de l’étudiant, ne fera aucun mal. Contrairement à la coutume, cette partie fut jouée sans handicap.
+
+[pl15-1]
+
+**1.** Noir R 16. Au début de la partie, on occupe d’abord les coins et les bords, parce que c’est là que l’on peut le plus facilement prendre des positions qui ne peuvent être tuées, et qui contiennent en outre du territoire. Des bords et des coins, le joueur progresse vers le centre. Ce processus se répète à chaque partie.
+
+**3.** Noir Q 3. Pour prendre un coin encore libre, on a le choix entre sept points ; *par exemple*, dans le coin désigné par D 4, ces points sont D 3, D 4, D 5, C 4, C 5, E 3 et E 4. En revanche, C 3 et E 5 sont mauvais, parce que le territoire obtenu par C 3 est trop petit, et qu’à E 5 l’adversaire répondrait par D 4, ce qui couperait E 5 du bord. Parmi les coups qui sont bons, D 3–C 4 sont les plus sûrs et les plus fréquemment employés. E 4–D 5 étaient autrefois les coups favoris, mais on leur préfère aujourd’hui les précédents. E 3–C 5 sont rarement employés. Tout ceci s’applique, bien entendu, aux points correspondants des trois autres coins.
+
+**4.** Blanc P 17. L’attaque aurait pu aussi être commencée en P 16.
+
+[pl15-2]
+
+**6.** Blanc Q 6. Pour faire pendant au n° 4, ce coup aurait dû être joué en R 5 ou en Q 5, mais Blanc joue en Q 6, parce que, s’il avait joué en Q 5, Noir aurait répondu en R 10 ou en R 9, puis auraient suivi Blanc P 5 et Noir O 4, avec ce résultat que Blanc n’a rien, tandis que Noir a obtenu deux positions, l’une sur O–Q et l’autre sur R.
+
+[pl15-6a]
+
+**7.** Noir O 4. Des débutants auraient répondu à Q 6 par Q 5 ou R 5. Ils attaquent leur adversaire au corps à corps dès le commencement, parce qu’ils ne peuvent embrasser d’un coup d’œil l’ensemble du champ. Tout leur effort consiste à absorber la dernière pierre que leur adversaire a jouée. Quand deux débutants jouent ensemble, la bataille progresse lentement depuis un coin à travers le goban, et l’un des côtés du goban se remplit entièrement de pierres, tandis que l’autre reste complètement vide. C’est un signe certain de mauvais jeu. Au début, les bons joueurs répartissent leurs pierres sur le goban autant que possible, et évitent les combats rapprochés.
+
+**8.** Blanc D 15. La position D 15–D 17 est très forte, et les joueurs aiment à la prendre. Ceci s’applique, bien entendu, aux positions correspondantes dans d’autres parties du goban, lesquelles sont au nombre de sept ; *à savoir*, C 16–E 16, Q 3–Q 5, etc. Dès qu’un joueur obtient une position de ce genre, son adversaire prend souvent au coup suivant une position semblable, afin de contrebalancer l’avantage gagné par l’autre ; c’est un peu comme le roque aux échecs.
+
+[pl15-3]
+
+**10.** Blanc C 10. Si Blanc n’occupait pas ce point, nous pourrions avoir la suite que voici :
+
+[pl15-10a]
+
+Et Noir a l’avantage, parce que les pierres de Blanc en C 7–E 7 ne peuvent obtenir qu’un seul « Me » sur le bord du goban, et devront plus tard chercher à se connecter à quelque autre groupe. En harcelant sans cesse de tels groupes en danger, on obtient souvent du territoire.
+
+**11.** Noir R 13. Au lieu de prendre cette position sûre sur la ligne R, Noir aurait dû attaquer la pierre blanche en P 17 avec L 17 ; de cette manière, Noir aurait obtenu des positions à la fois sur la ligne 17 et sur la ligne R.
+
+**12.** Blanc C 5. Blanc voit que Noir joue trop prudemment, et le défie donc par une attaque hardie mais prématurée qui donne à toute la partie son caractère.
+
+[pl15-4]
+
+**20.** Blanc H 3. Dès que Noir aura répondu à ce coup, Blanc prendra du territoire à droite ou à gauche de H 3.
+
+**21.** Noir G 2. Est joué très prudemment. K 3 aurait probablement été meilleur. En ce cas, Blanc aurait joué H 5 afin de sauver H 3, sur quoi voici ce qui aurait suivi :
+
+[pl15-21a]
+
+Ou bien Blanc aurait répondu en K 4.
+
+**22.** Blanc M 3. Deux pierres qui se soutiennent mutuellement sur le bord du goban et forment une position ne peuvent être séparées de plus de deux espaces ; par exemple, R 13–R 16. Dans ce cas, l’adversaire ne peut couper l’une de l’autre. (Korschelt insère ici des suites semblables à ce que nous avons montré dans un chapitre précédent.) Par conséquent, les vingtième et vingt-deuxième coups, de Blanc, sont uniquement destinés à remplir un territoire qui sans cela reviendrait à Noir, et ne visent pas à former un nouveau groupe.
+
+[pl15-5]
+
+**23.** Noir H 2. La seule réponse correcte aurait été K 3, qui aurait séparé les pierres blanches des vingtième et vingt-deuxième coups.
+
+**24.** Blanc M 5. Blanc cherche à se connecter au n° 6, ce que Noir fait échouer par son vingt-cinquième coup. Il est de la plus haute importance d’empêcher la réunion des groupes que l’adversaire a formés sur le bord, afin qu’ils restent faibles et réclament une défense continuelle.
+
+Le joueur qui a le « Sente » la plupart du temps sera généralement le vainqueur.
+
+**26.** Blanc Q 9. Est très nécessaire pour ne pas abandonner à Noir tout le côté droit.
+
+**27.** Noir K 17. Tous les bons joueurs s’accordent à dire que le coup 27 n’aurait pas dû être joué en K 17, mais en L 17. Cela est difficile à comprendre, parce que K 17 peut être soutenu des deux côtés, en G 17 et en N 17, mais L 17 est meilleur parce que Noir ne devrait pas s’occuper seulement de prendre une position, mais plus particulièrement de tuer la pierre blanche du quatrième coup. Dans la suite, K 17 est effectivement capturé par Blanc.
+
+**28.** Blanc H 17. Ce coup a pour effet d’abandonner la pierre n° 4 en P 17. Après le vingt-neuvième coup, de Noir, en N 17, le n° 4 pourrait encore s’échapper au moyen de P 15, mais son abandon rapporte ailleurs plus de territoire qu’il n’en est perdu ici. C’est un procédé favori des joueurs forts que d’abandonner en apparence une position à leur adversaire après l’avoir préparée de façon qu’elle puisse finalement vivre, ou qu’elle puisse plus tard aider à encercler l’un des groupes de l’adversaire. La position abandonnée se réveille souvent à la vie si l’adversaire plus faible laisse son groupe encerclant être lui-même encerclé et pris avant que la capture de la position abandonnée ait été achevée.
+
+[pl15-6]
+
+**32.** Blanc K 3. Il aurait peut-être mieux valu jouer en G 8. Alors, si Noir répondait en H 7, Blanc pourrait jouer en G 10, et le territoire blanc dans le voisinage de la ligne D serait très grand. Certes, en ce cas, H 3 aurait été abandonné, mais non M 3–M 5. Comme 32 K 3 est purement défensif, Noir obtient l’attaque, et réduit sensiblement le territoire blanc dans le voisinage de la ligne D.
+
+[pl15-32a]
+
+*Note de cette édition : le livre porte ici C 10 au lieu de G 10, mais il y a déjà une pierre blanche en C 10 (coup 10) ; G 10 est la lecture la plus vraisemblable.*
+
+[pl15-7]
+
+**42.** Blanc G 6. Si ce coup n’avait pas séparé les groupes noirs, Noir serait devenu trop puissant.
+
+**44.** Blanc E 9. Ceci connecte les deux parties de la position blanche, connexion que menaçait la pierre noire du trente-troisième coup. De plus, le « Sente » reste à Blanc, parce que Noir ne peut pas laisser percer sa position par F 10.
+
+[pl15-8]
+
+**52.** Blanc R 11. Le débutant s’étonnera que 52 Q 15 n’ait pas suivi 51 R 15. C’est qu’il en résulterait 53 R 10–54 R 9, et que Blanc serait désavantagé. Les coups 46–52 font partie d’un plan profondément médité de la part de Blanc. Noir pouvait se permettre d’ignorer le n° 4 tant que celui-ci restait seul. Là-dessus, Blanc le renforce par les n° 48 et 50, et Noir doit accepter le sacrifice, parce qu’autrement les n° 27–29 sont menacés. Par ce sacrifice, Blanc obtient le territoire autour du n° 27, et trouve aussi l’occasion d’agrandir sa position sur la ligne Q par son cinquante-deuxième coup.
+
+[pl15-52a]
+
+**54.** Blanc M 16. Au cinquante-troisième coup, Noir procède à la capture des n° 4, 48 et 50, tandis que Blanc, à son cinquante-quatrième coup, cerne le n° 27.
+
+**55.** Noir H 16. Blanc ne tient pas compte de ce coup, parce que Noir doit répondre à ses cinquante-sixième et cinquante-huitième coups afin de sauver les n° 29 et 53.
+
+[pl15-9]
+
+**67.** Noir P 16. Ce coup est nécessaire pour éviter la suite que voici :
+
+[pl15-67a]
+
+Et Blanc a l’avantage.
+
+[pl15-10]
+
+**73.** Noir E 15. Il est de la plus extrême importance pour Noir d’occuper ce point, car autrement Blanc pénétrerait loin dans son territoire par cette ouverture. Il va d’abord, toutefois, à son soixante et onzième coup, en R 5, parce que Blanc doit suivre, et ne joue le coup 73 qu’ensuite, parce qu’à ce coup il perd le « Sente ». Noir aurait pu aussi occuper S 5, à quoi Blanc aurait répondu par S 6, parce qu’autrement la suite que voici se serait produite :
+
+[pl15-73a]
+
+Et la position blanche est disloquée. C’est parce que Noir a joué en E 15 avec trop de hâte et sans occuper d’abord S 5 que Blanc peut disloquer la position de Noir par la suite de coups des n° 74–82.
+
+**74.** Blanc Q 5. Murase Shuho pensait que 74 était un mauvais coup et que S 5 aurait été meilleur. La partie aurait alors continué comme suit :
+
+[pl15-74a]
+
+Il pensait aussi que les coups de Blanc de 76 à 82 étaient mauvais, parce que l’on n’obtenait rien de particulier en séparant O 4 d’O 6, puisqu’il était impossible de les tuer.
+
+[pl15-11]
+
+[pl15-12]
+
+**91.** Noir E 5. Noir a joué sur ce point parce qu’autrement E 6–F 6 mourront ; ainsi : Blanc E 5, Noir F 5 capture, Blanc E 5 reprend.
+
+[pl15-91a]
+
+**93.** Noir G 4. Ce coup est destiné à assurer H 2, G 2 et G 3. La manière la plus simple de le faire serait de jouer en F 2, mais G 4 gagne six « Me » de plus, parce que F 3–F 4 peuvent être considérés comme pris.
+
+**94.** Blanc H 14. À partir d’ici, le territoire du centre se remplit. Noir et Blanc semblent s’y faire des parts à peu près égales.
+
+[pl15-13]
+
+[pl15-14]
+
+**121.** Noir A 7. Ce coup mérite d’être étudié.
+
+[pl15-15]
+
+[pl15-16]
+
+**152.** Blanc M 6. Non en M 7, parce que cela conduirait à la perte de K 8–L 8.
+
+[pl15-17]
+
+[pl15-18]
+
+La partie n’est pas relevée plus loin dans la revue de go publiée par Murase Shuho. Un bon joueur peut dès maintenant en prévoir le résultat au prix d’un peu de peine. Noir a gagné de cinq points.
+
+Selon l’opinion de Korschelt, le jeu se serait poursuivi comme suit :
+
+[pl15-19]
+
+**203.** Noir J 19. Capture.
+
+[pl15-20]
+
+[pl15-21]
+
+Les pierres qui restent à jouer sont des « Dame ». En les jouant, on ne peut ni gagner ni perdre aucun « Me », et il est le plus souvent indifférent qu’ils soient remplis par Noir ou par Blanc. Les voici :
+
+O 15, N 16, H 5, H 6, F 13, E 13, H 9, H 15, F 10, E 12.
+
+*Note de cette édition : la liste du livre répète certains points (H 5, H 15, F 10 et E 13) et omet H 9.*
+
+Noir a soixante-quatre « Me » et Blanc cinquante-sept « Me ».

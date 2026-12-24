@@ -1,0 +1,241 @@
+# Partie d’exemple numéro III
+
+Noir : Ito Kotaro, cinquième degré.
+
+Blanc : Karigane Junichi, sixième degré.
+
+Cette partie fut jouée à Tokio vers janvier 1907, et c’est une belle illustration de la règle du « Ko ». Aucun handicap ne fut accordé.
+
+[g3-1]
+
+**1.** Noir C 4. (« Komoku ».) Noir, étant le joueur le plus faible, adopte une ouverture prudente.
+
+**5.** Noir E 3. L’ouverture est jusqu’ici classique.
+
+**6.** Blanc C 9. C’est là un coup inhabituel.
+
+[g3-2]
+
+**18.** Blanc D 12. Ce n’est pas le meilleur coup. P 16 aurait été meilleur. Cette phase de la partie est d’ordinaire consacrée à la répartition générale des pierres.
+
+**19.** Noir P 16. La pierre de Blanc en Q 17 est maintenant enfermée. Si la pierre noire en N 17 se trouvait en M 17, Blanc aurait pu s’échapper.
+
+[g3-3]
+
+**29.** Noir O 19. Probablement pas le meilleur. O 15 aurait offert de plus grandes possibilités.
+
+**30.** Blanc S 19. Le coin est un problème de go typique. Blanc devait placer cette pierre avec beaucoup de soin afin de se ménager les deux « Me » nécessaires.
+
+**31.** Noir J 16. Pas le meilleur. O 15 aurait été préférable.
+
+[g3-4]
+
+**34.** Blanc P 15. Coupe la connexion de Noir. La nécessité d’une pierre noire en O 15 apparaît maintenant.
+
+**43.** Noir R 8. Ce n’est pas le meilleur coup. N 11 aurait été plus offensif.
+
+**44.** Blanc K 16. Blanc commence à présent une suite de coups pour détruire le territoire de Noir en haut du goban.
+
+[g3-5]
+
+[g3-6]
+
+**67.** Noir K 12. Un coup sans effet ; B 17 aurait été meilleur.
+
+**71.** Noir F 18. Noir doit défendre son coin, qui est déjà fort réduit.
+
+**75.** Noir K 14. Les trois pierres blanches J 15, K 15 et K 16 sont mortes. Elles ont été sacrifiées afin de détruire le territoire de Noir en haut du goban.
+
+[g3-7]
+
+**83.** Noir Q 9. Capture.
+
+**85.** Noir O 13. Un effort pour priver le groupe blanc des « Me » nécessaires et pour l’envelopper.
+
+[g3-8]
+
+**91.** Noir K 10. K 11 ne conviendrait pas ; Blanc pourrait percer en ce cas.
+
+**98.** Blanc S 13. Capture.
+
+**99.** Noir T 13. « Watari ».
+
+[g3-9]
+
+**105.** Noir J 11. Blanc est maintenant enfermé.
+
+**106.** Blanc O 12. Blanc sauve son groupe de cette manière parce qu’il peut obtenir la position appelée « Magari shimoku wa me », quoi que fasse Noir.
+
+[g3-10]
+
+**115.** Noir S 1. Le coin de Noir est petit, mais il vivra sûrement.
+
+**116.** Blanc Q 8. Capture. « Ko ».
+
+**119.** Noir R 8. « Ko ».
+
+**120.** Blanc T 3. Un effort pour détruire le coin.
+
+[g3-11]
+
+**122.** Blanc Q 8. « Ko ».
+
+**124.** Blanc N 4. Blanc gagne finalement la partie grâce au territoire qu’il délimite à présent.
+
+**127.** Noir D 14. « Nozoku ».
+
+[g3-12]
+
+**135.** Noir G 11. Pas très bon. Noir aurait dû jouer en K 8.
+
+**139.** Noir L 9. Noir doit jouer ici pour protéger ses deux pierres.
+
+[g3-13]
+
+**145.** Noir C 6. Une manière inhabituelle de jouer le coin.
+
+[g3-14]
+
+**163.** Noir J 7. Remarquez comme le centre se remplit sans qu’aucun des deux camps y obtienne de territoire.
+
+[g3-15]
+
+**177.** Noir R 8. « Ko ». Un coup faible. La position de Blanc est déjà meilleure, et Noir devrait jouer en B 14, où il pourrait avoir une chance de tuer le groupe de Blanc dans le coin supérieur gauche.
+
+**178.** Blanc B 14. Le groupe de Blanc est maintenant en sûreté.
+
+[g3-16]
+
+**182.** Blanc B 16. C’est là un problème intéressant. Si Blanc jouait en B 15, Noir pourrait tuer le groupe.
+
+**189.** Noir A 4. Capture.
+
+[g3-17]
+
+**193.** Noir A 6. Capture.
+
+**194.** Blanc F 2. Défend son grand territoire sur le bord inférieur du goban.
+
+**196.** Blanc Q 8. « Ko ». Attaque le groupe de Noir qui doit encore former les deux « Me » nécessaires.
+
+**198.** Blanc H 9. Blanc ne peut pas se permettre de remplir le « Ko » en R 8.
+
+**199.** Noir R 8. « Ko ».
+
+[g3-18]
+
+**202.** Blanc Q 8. « Ko ». Revient à l’attaque.
+
+**203.** Noir O 9. Capture.
+
+**204.** Blanc E 6. Une connexion nécessaire.
+
+**205.** Noir G 4. Envahit le territoire de Blanc.
+
+**206.** Blanc G 5. Capture. Blanc doit le faire, sous peine de perdre dix pierres.
+
+[g3-19]
+
+**214.** Blanc M 3. Ceci met fin à l’invasion de Noir.
+
+**217.** Noir R 13. « Ko ».
+
+**218.** Blanc B 19. « Sente ».
+
+**219.** Noir D 18. Noir doit connecter.
+
+**220.** Blanc S 13. « Ko ».
+
+[g3-20]
+
+**223.** Noir R 13. « Ko ». Noir doit gagner ce « Ko » ou perdre cinq pierres.
+
+**226.** Blanc S 13. « Ko ».
+
+**227.** Noir L 4. « Sente ».
+
+**229.** Noir R 13. « Ko ». Le groupe de Noir est maintenant en sûreté.
+
+**231.** Noir S 13. « Ko tsugu ».
+
+[g3-21]
+
+[g3-22]
+
+**245.** Noir R 8. « Ko ». **248.** Blanc Q 8. « Ko ». **251.** Noir R 8. « Ko ». **254.** Blanc Q 8. « Ko ». **257.** Noir R 8. « Ko ».
+
+[g3-23]
+
+**258.** Blanc G 12. « Sente ».
+
+**260.** Blanc Q 8. « Ko ». **263.** Noir R 8. « Ko ».
+
+**265.** Noir T 2. Noir doit défendre son groupe.
+
+**266.** Blanc Q 8. « Ko ». **269.** Noir R 8. « Ko ».
+
+[g3-24]
+
+**271.** Noir T 5. Noir doit arrêter la progression de Blanc.
+
+**272.** Blanc Q 8. « Ko ». **275.** Noir R 8. « Ko ». **276.** Blanc P 19. « Ko ». **278.** Blanc Q 8. « Ko ».
+
+**279.** Noir S 18. Si Noir peut aussi jouer en T 19, le coin de Blanc est mort.
+
+**281.** Noir R 8. « Ko ».
+
+[g3-25]
+
+**283.** Noir L 13. Commence à dessein un autre « Ko ».
+
+**284.** Blanc K 13. « Ko ».
+
+**286.** Blanc L 13. « Ko tsugu ».
+
+**287.** Noir A 11. Capture.
+
+**288.** Blanc Q 8. « Ko ».
+
+**290.** Blanc R 8. « Ko tsugu ».
+
+[g3-26]
+
+**291.** Noir K 9. Noir doit sur-le-champ former un autre « Me » pour ce groupe.
+
+**299.** Noir C 1. Capture.
+
+**301.** Noir T 9. La partie est ici pratiquement terminée.
+
+**303.** Noir J 14. Capture trois pierres.
+
+[g3-27]
+
+**305.** Noir T 7. Capture.
+
+*Note de cette édition : le livre porte ici T 19, où Noir ne peut pas jouer et où rien ne serait capturé. T 7 prend la pierre en T 6, et dès lors les pierres mortes et le décompte donnés à la fin concordent.*
+
+**307.** Noir P 9. Connexion.
+
+**308.** Blanc T 15. Capture.
+
+**320.** Blanc Q 19. « Ko tsugu ».
+
+La partie telle qu’elle a été publiée s’arrête ici, mais il reste encore à jouer des coups qui ne sont pas strictement des « Dame ». Blanc doit tuer les trois pierres noires en E 8, F 8 et G 8, car le sort de cette partie du goban n’est pas tout à fait réglé, et un « Seki » pourrait aisément se produire si Blanc jouait mal. La partie pourrait continuer comme suit :
+
+[g3-28]
+
+**326.** Blanc H 10. Blanc doit connecter.
+
+**330.** Blanc G 9. Blanc doit capturer les trois pierres.
+
+**331.** Noir D 1. Arrête la progression de Blanc.
+
+**332.** Blanc T 16. « Tsugu ».
+
+Les coups suivants sont strictement des « Dame » : F 14, H 18, M 8, O 15, T 14. L’un ou l’autre camp peut remplir ces « Me ».
+
+Les pierres suivantes sont mortes et peuvent maintenant être enlevées : Blanc : K 8, L 17, T 3, T 4. Noir : N 12, N 13, O 13, S 18.
+
+Blanc gagne de quatre pierres. Une fois que les pierres mortes auront servi à combler les espaces vides et que le goban aura été réarrangé, on trouvera que Blanc a quatorze « Me » et Noir dix « Me ».
+
+Cette partie a compté plus de coups qu’à l’ordinaire.

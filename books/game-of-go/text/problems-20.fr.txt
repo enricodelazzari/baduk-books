@@ -1,0 +1,123 @@
+# Exercices : « Oi otoshi »
+
+## Problème 1
+
+[pl45-a]
+
+À Blanc de jouer.
+
+[right]
+
+[pl45-a-1]
+
+## Problème 2
+
+[pl45-b]
+
+À Noir de jouer.
+
+[right]
+
+[pl45-b-1]
+
+## Problème 3
+
+[pl45-c]
+
+À Noir de jouer.
+
+[right]
+
+[pl45-c-1]
+
+## Problème 4
+
+[pl45-d]
+
+À Blanc de jouer.
+
+[right]
+
+[pl45-d-1]
+
+## Problème 5
+
+[pr19-5]
+
+À Blanc de jouer.
+
+[right]
+
+[pr19-5-1]
+
+## Problème 6
+
+[pr19-6]
+
+À Noir de jouer.
+
+[right]
+
+[pr19-6-1]
+
+## Problème 7
+
+[pr19-7]
+
+À Noir de jouer.
+
+[right]
+
+[pr19-7-1]
+
+*Note de cette édition : le livre s’arrête ici, mais la position est encore un « Ko » : Blanc peut prendre la pierre en T 2 en jouant en T 1, et Noir doit alors faire une menace ailleurs avant de pouvoir reprendre. Si Blanc gagne le « Ko », le groupe noir est perdu.*
+
+## Problème 8
+
+[pr19-8]
+
+À Blanc de jouer.
+
+[right]
+
+[pr19-8-1]
+
+## Problème 9
+
+[pr19-9]
+
+À Blanc de jouer.
+
+[right]
+
+[pr19-9-1]
+
+## Problème 10
+
+[pr19-10]
+
+À Noir de jouer.
+
+[right]
+
+[pr19-10-1]
+
+## Problème 11
+
+[pr19-11]
+
+À Blanc de jouer.
+
+[right]
+
+[pr19-11-1]
+
+## Problème 12
+
+[pr19-12]
+
+À Noir de jouer.
+
+[right]
+
+[pr19-12-1]

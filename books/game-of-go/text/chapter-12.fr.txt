@@ -1,0 +1,425 @@
+# « Joseki » sans handicap
+
+Nous en venons maintenant aux « Joseki » sans handicap. Dans ce cas, naturellement, Noir a le premier coup. La première pierre est généralement jouée sur une intersection voisine du point sur lequel on place la pierre de handicap quand il en est accordé une. Il y a par conséquent huit intersections sur lesquelles la première pierre pourrait être jouée. Dans le coin inférieur gauche, par exemple, ce seraient C 3, C 4, C 5, D 3, D 5, E 3, E 4, E 5. D’un commun accord, C 3 a été rejeté comme désavantageux pour le premier joueur, parce que le territoire ainsi obtenu est trop petit. E 5 a été rejeté parce qu’il permet à l’adversaire de jouer derrière lui et de prendre le coin. D 4, ou le point de handicap, n’est pas employé non plus. Les six autres points peuvent se diviser en deux séries équivalentes de trois points chacune, et il n’y a donc que trois méthodes bien reconnues de jouer la première pierre. Ce sont, dans le coin inférieur gauche : C 4 ou D 3, la plus usuelle et la plus prudente, qu’on appelle « Komoku », ou le « petit “Me” » ; E 4 ou D 5, qui est plus hardie, appelée « Takamoku », ou le « haut “Me” » ; et E 3 ou C 5, qui est moins employée que les deux autres, appelée « Moku hadzushi », ou le « “Me” détaché ». Nous donnerons un nombre à peu près égal d’exemples de chacune de ces méthodes d’ouvrir la partie, en commençant, comme il est d’usage dans les ouvrages japonais, par « Takamoku ».
+
+## I. Sans handicap
+
+[pl22-d]
+
+**1.** Noir D 5. « Takamoku ». C’est la plus offensive des trois méthodes d’ouverture.
+
+**2.** Blanc D 3. C’est la meilleure réponse de Blanc. E 3 est bon également. C 3 est mauvais.
+
+**3.** Noir C 3. Noir joue pour obtenir du territoire à gauche ; il attaque de l’intérieur.
+
+**4.** Blanc C 2. Le meilleur ; s’il tente de couper en C 4, il aura une mauvaise partie.
+
+**5.** Noir C 4. Noir allonge.
+
+**6.** Blanc E 2. Nécessaire pour assurer la connexion en D 2.
+
+**7.** Noir C 9. Noir prend du territoire sur le côté gauche.
+
+**8.** Blanc G 4. Blanc prend de l’espace vers la droite.
+
+Partie égale.
+
+## II. Sans handicap
+
+[n2-1]
+
+**1.** Noir Q 15. « Takamoku ».
+
+**3.** Noir P 17. Noir attaque de l’extérieur.
+
+**6.** Blanc O 17. Blanc joue pour obtenir du territoire d’un côté ou de l’autre ; il sacrifiera l’une de ses pierres sur la ligne 17.
+
+**7.** Noir O 18. Cette pierre est destinée à un sacrifice qui aidera Noir à obtenir le coin. Elle vaut mieux que Q 18.
+
+**8.** Blanc N 18. Blanc joue pour assurer le côté gauche.
+
+[n2-2]
+
+**9.** Noir Q 18. Noir assure maintenant le coin.
+
+**10.** Blanc O 19. Capture.
+
+**12.** Blanc O 16. Une pierre importante ; elle est jouée pour assurer le territoire de Blanc à gauche, et aussi pour aider à une attaque sur le côté droit.
+
+**13.** Noir P 14. Ce coup aussi est important, car il étend le territoire de Noir ; celui-ci ne peut pas le négliger.
+
+**14.** Blanc K 16. Blanc revient à son plan primitif et s’assure un territoire à gauche.
+
+Partie égale.
+
+Supposons que Noir néglige P 14 à son treizième coup ; nous aurions alors la suite que voici :
+
+[n2-v1]
+
+**13.** Noir « Tenuki ».
+
+[n2-v2]
+
+Blanc a l’avantage.
+
+## III. Sans handicap
+
+[pl22-a1]
+
+**1.** Noir P 16. « Takamoku ».
+
+**3.** Noir Q 14. Le but de ce coup est de confiner Blanc dans le coin.
+
+**4.** Blanc P 17. Blanc essaie de sortir à gauche.
+
+**5.** Noir O 17. Noir l’en empêche.
+
+[pl22-a2]
+
+**8.** Blanc R 14. Blanc essaie de l’autre côté.
+
+**9.** Noir R 13. Noir l’arrête.
+
+**11.** Noir Q 16. Si Noir souhaite jouer « Tenuki », ce coup est bon ; autrement S 13 serait meilleur.
+
+**13.** Noir E 17. « Tenuki », mais néanmoins joué en considération des pierres de la ligne O.
+
+Partie égale. Blanc a le coin, mais Noir a de meilleures possibilités.
+
+## IV. Sans handicap
+
+[n4-1]
+
+**1.** Noir E 16. « Takamoku ».
+
+**5.** Noir D 16. Noir menace de faire irruption dans le coin.
+
+**7.** Noir C 17. Noir répète sa menace ; en réalité c’est une pierre sacrifiée.
+
+[n4-2]
+
+**9.** Noir C 18. Cette pierre sera peut-être perdue, mais elle aide Noir à attaquer de l’extérieur.
+
+**10.** Blanc B 18. Blanc doit jouer ici pour sauver ses pierres.
+
+**16.** Blanc C 19. Capture deux pierres.
+
+C’est là un ancien « Joseki » qui eut autrefois la faveur ; il tomba en désuétude et fut remis en honneur par Murase Shuho. Il est assez bon pour Blanc s’il a une pierre ou deux en avant-poste dans le voisinage ; autrement, c’est mal jouer de la part de Blanc.
+
+## V. Sans handicap
+
+Les pierres suivantes sont supposées se trouver sur le goban : Noir, Q 13, R 13, R 15 ; Blanc, Q 14, P 16, Q 17.
+
+[n5-1]
+
+**1.** Noir Q 5. Noir joue « Takamoku », pensant se connecter aux pierres de la ligne 13.
+
+**2.** Blanc R 3. Blanc projette d’empêcher la connexion de Noir et de réduire le territoire noir.
+
+**3.** Noir P 3. C’est une erreur ; si Noir veut faire échouer le plan de Blanc, R 4 est le coup correct.
+
+[n5-2]
+
+**12.** Blanc S 8. Blanc a maintenant mené une attaque formidable contre le territoire noir.
+
+**14.** Blanc P 5. Si Noir obtenait ce point, sa ligne serait trop forte.
+
+**16.** Blanc Q 2. Important ; il n’attaque pas seulement Noir sur la ligne P, il empêche aussi Noir de venir en R 2, ce qui représenterait 10 « Me » ; il prépare en outre O 2.
+
+Blanc a l’avantage.
+
+Variante commençant au seizième coup, de Blanc :
+
+[n5-v]
+
+**16.** Blanc O 5. Pas aussi bon que le n° 16, Q 2.
+
+**20.** Blanc S 4. Blanc s’assure les deux « Me » nécessaires.
+
+Noir s’est maintenant assuré un territoire en bas du goban et a confiné Blanc dans le coin, avec la meilleure partie.
+
+## VI. Sans handicap
+
+[pl22-b]
+
+**9.** Noir « Tenuki » en Q 15.
+
+Blanc a le coin ; Noir peut se permettre de jouer « Tenuki » au neuvième coup, parce que, si Blanc coupe en Q 6, Noir peut encore avoir une bonne partie. En fait, Q 15 défend indirectement la connexion en Q 6.
+
+## VII. Sans handicap
+
+[pl22-c1]
+
+**3.** Noir G 16. Ancien « Joseki », créé par Konno Genko au Moyen Âge.
+
+[pl22-c2]
+
+**19.** Noir A 16. Ce coup donne à Noir deux « Me ».
+
+[pl22-c3]
+
+**28.** Blanc F 18. Coup de défense important.
+
+Noir a l’avantage.
+
+## VIII. Sans handicap
+
+[pl23-a]
+
+**1.** Noir P 17. « Moku hadzushi » ; moins employé que les deux autres ouvertures. Il est plus prudent que « Takamoku ».
+
+**2.** Blanc Q 15. Ceci est appelé « Takamoku kakari » ; c’est l’une des deux méthodes générales pour répondre au « Moku hadzushi ».
+
+**3.** Noir R 16. Noir joue pour assurer le coin.
+
+**5.** Noir S 16. Le coin est maintenant en sûreté.
+
+**6.** Blanc R 11. S 15 serait bon également.
+
+Partie égale.
+
+## IX. Sans handicap
+
+[n9-1]
+
+**1.** Noir R 15. « Moku hadzushi ».
+
+**3.** Noir P 15. Noir joue pour confiner Blanc.
+
+**5.** Noir P 14. Nécessaire pour empêcher Blanc de faire irruption.
+
+**6.** Blanc Q 16. Blanc joue pour obtenir le coin.
+
+**8.** Blanc N 16. Très important ; s’il le néglige, Noir obtient le coin, et détruit en outre le territoire voisin de Blanc.
+
+[n9-2]
+
+Le coin est également partagé, et aucun des deux camps n’a l’avantage.
+
+## X. Sans handicap
+
+[n10-1]
+
+**2.** Blanc Q 15. « Takamoku kakari ».
+
+**4.** Blanc P 16. C’est une invention de Murase Shuho.
+
+**5.** Noir O 16. Noir ne peut pas jouer en Q 16 sans se retrouver dans une très mauvaise position.
+
+[n10-2]
+
+**16.** Blanc N 18. Cette pierre et les deux précédentes sont sacrifiées ; Noir s’attend naturellement à ce que Blanc coupe en O 15. Le coup du texte est une brillante invention de Murase Shuho.
+
+**17.** Noir M 17. Noir ne peut pas négliger ce coup.
+
+**20.** Blanc P 14. Capture.
+
+**21.** Noir K 17. Défensif ; Noir perd le « Sente ».
+
+Blanc a de beaucoup la meilleure partie.
+
+## XI. Sans handicap
+
+[pl23-b1]
+
+**1.** Noir P 3. « Moku hadzushi ».
+
+**2.** Blanc Q 5. « Takamoku kakari ».
+
+**5.** Noir Q 4. Ce n’est pas un bon coup pour Noir, et il aura pour résultat de le mettre dans une position resserrée.
+
+[pl23-b2]
+
+**15.** Noir S 8. Noir ne peut pas jouer en R 8, car Blanc couperait en R 7.
+
+Blanc a la meilleure position.
+
+## XII. Sans handicap
+
+[pl23-c1]
+
+**2.** Blanc D 17. « Komoku kakari ». C’est l’autre méthode de défense contre cette ouverture.
+
+**3.** Noir F 17. Noir attaque des deux côtés.
+
+**4.** Blanc E 17. C’est le coup crucial. Blanc joue ainsi d’abord pour obtenir une forte position sur la ligne 17, et aussi pour se préparer à sortir en D 15. Deux pierres connectées forment toujours une base solide.
+
+[pl23-c2]
+
+**9.** Noir B 16. Noir envahit maintenant le coin ; il souhaite occuper C 17, un point important.
+
+[pl23-c3]
+
+**19.** Noir D 13. Protège la connexion en C 14.
+
+Noir a la meilleure position. C’est là un ancien « Joseki ». Il n’est guère aimé à présent.
+
+## XIII. Sans handicap
+
+[n13]
+
+**3.** Noir F 16. C’est une variante ; l’intention est de confiner Blanc sur le bord.
+
+**5.** Noir E 15. Ce coup est destiné à empêcher Blanc de venir en D 15.
+
+**8.** Blanc H 18. C’est un coup correct. H 17 serait inférieur.
+
+Partie égale.
+
+## XIV. Sans handicap
+
+[pl23-d]
+
+**5.** Noir C 3. Ceci est inhabituel ; E 5 est le coup ordinaire.
+
+Partie égale ; le coin est partagé.
+
+## XV. Sans handicap
+
+[pl24-a]
+
+**1.** Noir R 16. Ce coup, appelé « Komoku », est l’ouverture la plus fréquemment employée quand il n’y a pas de handicap ; c’est aussi la plus sûre pour le joueur le plus faible.
+
+**2.** Blanc P 17. La meilleure réplique de Blanc.
+
+**3.** Noir N 17. Ce coup est appelé « Ikken basami » ; c’est la manière la plus usuelle de continuer : elle donne à Noir une attaque immédiate.
+
+**4.** Blanc R 17. Blanc joue pour obtenir le coin.
+
+**7.** Noir R 15. Noir doit allonger ; R 18 serait mauvais.
+
+**8.** Blanc R 18. Blanc doit faire de même ; il ne peut pas jouer en S 18.
+
+**10.** Blanc S 18. Blanc ne peut pas négliger ce coup après que Noir a joué en Q 13 ; si Noir avait joué en R 12, Blanc aurait pu jouer ailleurs.
+
+Noir a la meilleure position.
+
+## XVI. Sans handicap
+
+[n16-1]
+
+**1.** Noir Q 17. « Komoku ».
+
+**3.** Noir R 13. « Ikken basami ».
+
+**4.** Blanc Q 13. Cette fois Blanc ne cherche pas à obtenir le coin, mais attaque la pierre noire en R 13.
+
+**7.** Noir N 17. Noir abandonne la pierre en R 13 afin d’obtenir un plus grand territoire ; s’il la défend en R 11, Blanc joue en N 17 avec une meilleure partie.
+
+[n16-2]
+
+**11.** Noir Q 11. S 11 serait mauvais.
+
+Noir a la meilleure position.
+
+## XVII. Sans handicap
+
+[n17-1]
+
+**1.** Noir D 3. « Komoku ».
+
+**4.** Blanc H 3. Blanc attaque à son tour la pierre noire en D 3 ; G 3 serait trop près.
+
+**5.** Noir D 5. Noir connecte ses pierres et enferme Blanc.
+
+[n17-2]
+
+**14.** Blanc L 3. Blanc peut se permettre de jouer pour un plus grand espace, car ses pierres dans le coin vivront même s’il perd la pierre en D 2.
+
+**19.** Noir D 1. Capture.
+
+Partie égale.
+
+## XVIII. Sans handicap
+
+[pl24-b1]
+
+**1.** Noir R 4. « Komoku ».
+
+**3.** Noir M 3. « Nikken basami ». C’est la seconde variante de cette ouverture.
+
+**4.** Blanc Q 5. Blanc joue pour sortir vers le centre.
+
+[pl24-b2]
+
+**10.** Blanc S 7. « Sute ishi ».
+
+**13.** Noir R 8. Ce serait mal jouer que de capturer immédiatement.
+
+**15.** Noir T 7. Capture.
+
+**18.** Blanc S 3. Ce coup est joué pour assurer des « Me » dans le coin.
+
+La partie est à peu près égale.
+
+## XIX. Sans handicap
+
+[n19-1]
+
+**1.** Noir C 4. « Komoku ».
+
+**3.** Noir H 3. « Nikken basami ».
+
+**4.** Blanc D 5. Blanc attaque la pierre en C 4.
+
+**7.** Noir E 5. C’est un mauvais coup si Blanc répond correctement ; autrement Noir prend l’avantage.
+
+[n19-2]
+
+**10.** Blanc D 2. C’est un coup important ; il attaque les pierres noires sur la ligne 4 et prépare aussi l’extension de Blanc en G 4. C 2 serait mauvais, car Noir jouerait en F 4.
+
+**11.** Noir B 6. Noir défend sa position menacée.
+
+**14.** Blanc D 8. Blanc doit s’étendre.
+
+La pierre noire du troisième coup, en H 3, est maintenant appelée « Uke ishi », ou « pierre flottante ». Blanc a la meilleure position.
+
+## XX. Sans handicap
+
+[pl24-c]
+
+**1.** Noir D 17. « Komoku ».
+
+**3.** Noir C 12. « Nikken basami ».
+
+**4.** Blanc D 12. Dans cette variante, Blanc attaque la pierre en C 12.
+
+**8.** Blanc G 17. Blanc attaque l’autre pierre noire.
+
+**11.** Noir C 16. Le coup des anciens livres était E 15, mais il permettait à Blanc de jouer « Tenuki ».
+
+Partie égale.
+
+## XXI. Sans handicap
+
+[n21-1]
+
+**1.** Noir C 4. « Komoku ».
+
+**3.** Noir J 3. « Sangen basami ». Ce coup attaque la pierre blanche, mais pas aussi directement que la variante précédente. C’est l’invention de Honinbo Dosaku.
+
+**4.** Blanc R 4. Blanc profite de l’occasion et joue dans un autre coin.
+
+[n21-2]
+
+**9.** Noir M 3. On verra dans cette variante que les pierres sont jouées plus loin les unes des autres que dans le « Joseki » précédent.
+
+**13.** Noir D 8. C’est un coup important pour Noir.
+
+**16.** Blanc L 4. « Nozoku ». Il menace la connexion de Noir sur les lignes M et 3.
+
+**17.** Noir L 3. Si Noir se défend en M 4, Blanc répond en K 2.
+
+Ce « Joseki » concerne en réalité deux coins.
+
+## XXII. Sans handicap
+
+[pl24-d]
+
+**1.** Noir D 3. « Komoku ».
+
+**3.** Noir C 9. « Sangen basami ».
+
+**9.** Noir E 4. Préparation du coup 11 en C 15 ; généralement le n° 9 est joué en H 3.
+
+**10.** Blanc D 6. Un bon coup. E 5 serait mauvais, parce que Noir répondrait en D 6 avec une meilleure partie.

@@ -1,0 +1,3 @@
+# Problèmes : jouer pour le « Ko »
+
+L’avantage que procure cette opération n’apparaît pas dans le groupe lui-même, mais dépend de la question de savoir lequel des deux joueurs a ailleurs le plus grand groupe menacé.

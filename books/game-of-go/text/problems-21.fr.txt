@@ -1,0 +1,43 @@
+# Exercices : couper
+
+## Problème 1
+
+[pl46-a]
+
+À Blanc de jouer.
+
+[right]
+
+[pl46-a-1]
+
+## Problème 2
+
+[pl46-b]
+
+À Blanc de jouer.
+
+[right]
+
+[pl46-b-1]
+
+## Problème 3
+
+[pr20-3]
+
+À Blanc de jouer.
+
+[right]
+
+[pr20-3-1]
+
+## Problème 4
+
+[pr20-4]
+
+À Noir de jouer.
+
+[right]
+
+[pr20-4-1]
+
+*Note de cette édition : le livre donne F 4 pour le coup 5, mais alors Blanc se connecte en J 5. J 4 coupe les cinq pierres blanches de J 3 à M 2, qui sont perdues.*

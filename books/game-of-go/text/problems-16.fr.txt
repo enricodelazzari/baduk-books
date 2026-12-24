@@ -1,0 +1,205 @@
+# Exercices : tuer des groupes
+
+## Problème 1
+
+[pl41-a]
+
+À Blanc de jouer.
+
+[right]
+
+[pl41-a-1]
+
+## Problème 2
+
+[pl41-b]
+
+À Noir de jouer.
+
+[right]
+
+[pl41-b-1]
+
+[pl41-b-2]
+
+## Problème 3
+
+[pl41-c]
+
+À Noir de jouer.
+
+[right]
+
+[pl41-c-1]
+
+## Problème 4
+
+[pl41-d]
+
+À Blanc de jouer.
+
+[right]
+
+[pl41-d-1]
+
+## Problème 5
+
+[pr15-5]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-5-1]
+
+## Problème 6
+
+[pr15-6]
+
+À Noir de jouer.
+
+[right]
+
+[pr15-6-1]
+
+[pr15-6-2]
+
+[pr15-6-3]
+
+## Problème 7
+
+[pr15-7]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-7-1]
+
+## Problème 8
+
+[pr15-8]
+
+À Noir de jouer.
+
+[right]
+
+[pr15-8-1]
+
+## Problème 9
+
+[pr15-9]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-9-1]
+
+[pr15-9-2]
+
+## Problème 10
+
+[pr15-10]
+
+À Noir de jouer.
+
+[right]
+
+[pr15-10-1]
+
+[pr15-10-2]
+
+## Problème 11
+
+[pr15-11]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-11-1]
+
+## Problème 12
+
+[pr15-12]
+
+À Noir de jouer.
+
+[right]
+
+[pr15-12-1]
+
+[pr15-12-2]
+
+## Problème 13
+
+[pr15-13]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-13-1]
+
+## Problème 14
+
+[pr15-14]
+
+À Noir de jouer.
+
+[right]
+
+[pr15-14-1]
+
+[pr15-14-2]
+
+## Problème 15
+
+[pr15-15]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-15-1]
+
+## Problème 16
+
+[pr15-16]
+
+À Noir de jouer.
+
+[right]
+
+[pr15-16-1]
+
+## Problème 17
+
+[pr15-17]
+
+À Noir de jouer.
+
+[right]
+
+[pr15-17-1]
+
+## Problème 18
+
+[pr15-18]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-18-1]
+
+## Problème 19
+
+[pr15-19]
+
+À Blanc de jouer.
+
+[right]
+
+[pr15-19-1]
