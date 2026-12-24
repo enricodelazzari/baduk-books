@@ -39,7 +39,8 @@ Changes to the original:
 - the illustrations are left out;
 - some misprints in the moves were corrected. Notes, which start with "Note of this edition", tell which ones, and
   explain what is different today in the rules and in the words;
-- the Japanese words are written as the author does, also in the translation; for the readers of Japanese, Chinese and Korean they are written in their script, with the terms they use;
+- the Japanese words are written as the author does, also in the translation; for the
+  readers of Japanese, Chinese and Korean they are written in their script, with the terms they use;
 - the Italian, German, French, Spanish, Portuguese and Japanese texts are automatic translations,
   checked against the English but not by a professional translator.
 
