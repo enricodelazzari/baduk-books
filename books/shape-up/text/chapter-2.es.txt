@@ -90,7 +90,7 @@ La piedra negra marcada está la mayoría de las veces mejor colocada donde est�
 
 La forma que se hace con D es comparable al nudo de bambú. Podría decirse que A y D están demasiado cerca de las otras piedras negras, y por eso pueden ser menos eficientes que las otras tres jugadas. En cambio, B y C pueden resultar demasiado lejanas. Si es así, la piedra marcada logra una especie de equilibrio.
 
-Sin embargo, esa no es toda la historia. La forma que se hace con C resultó ser buena forma cuando la vimos en las secciones 1.4 y 1.5. Aparece también en los problemas, más adelante. La forma que se hace con A está en la sección 3.5L, en un esquema muy particular. La forma que se hace con D es muy importante (por ejemplo, en el Capítulo 8). Quizá solo la forma que resulta de B sea realmente inusual, y relativamente rara como buena forma; cuando se produce un poco más allá, es demasiado floja.
+Sin embargo, esa no es toda la historia. La forma que se hace con C resultó ser buena forma cuando la vimos en las secciones 1.4 y 1.5. Aparece también en los problemas, más adelante. La forma que se hace con A está en la sección 3.5L, en un esquema muy particular. La forma que se hace con D es muy importante (por ejemplo, en el Capítulo 8). Quizá solo la forma que resulta de B sea realmente inusual, y relativamente rara como buena forma; cuando aparece, un poco más adelante, es demasiado holgada.
 
 **Desarrollo y previsión**
 

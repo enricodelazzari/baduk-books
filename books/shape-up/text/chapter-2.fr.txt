@@ -90,7 +90,7 @@ La pierre noire marquée est le plus souvent mieux placée là où elle est qu�
 
 La forme obtenue avec D est comparable au nœud de bambou. On pourrait dire que A et D sont trop près des autres pierres noires, et qu’ils risquent donc d’être moins efficaces que les trois autres coups. En revanche, B et C pourraient s’avérer trop éloignés. Si tel est le cas, alors la pierre marquée réalise une sorte d’équilibre.
 
-Mais ce n’est pas toute l’histoire. La forme obtenue avec C s’est révélée être une bonne forme dans les sections 1.4 et 1.5. On la retrouve aussi plus loin, dans les problèmes. La forme obtenue avec A figure dans la section 3.5L, dans un schéma très particulier. La forme obtenue avec D est très importante (par exemple au chapitre 8). Seule la forme qui suit B est peut-être vraiment inhabituelle, et relativement rare comme bonne forme ; quand elle se présente un peu plus loin, elle est trop lâche.
+Mais ce n’est pas toute l’histoire. La forme obtenue avec C s’est révélée être une bonne forme dans les sections 1.4 et 1.5. On la retrouve aussi plus loin, dans les problèmes. La forme obtenue avec A figure dans la section 3.5L, dans un schéma très particulier. La forme obtenue avec D est très importante (par exemple au chapitre 8). Seule la forme qui suit B est peut-être vraiment inhabituelle, et relativement rare comme bonne forme ; quand on la retrouve, un peu plus loin, elle est trop lâche.
 
 **Développement et prévoyance**
 
