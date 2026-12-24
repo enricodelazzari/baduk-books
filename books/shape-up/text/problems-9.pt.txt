@@ -1,0 +1,509 @@
+# Série de problemas 2: Pontos de corte
+
+## Problema 1
+
+[p129-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p130-1]
+
+A resposta correta é A. Esta é uma posição comum e, ao conectar solidamente, Preto ganha vida imediata.
+
+[p130-2]
+
+O ataque de Branco neste diagrama só vale a pena no final de jogo.
+
+[wrong]
+
+[p130-3]
+
+[p130-4]
+
+A escolha da conexão suspensa com 1 é ruim. Quando Branco fizer o peep com 2, o canto de Preto ficará sem os dois olhos.
+
+## Problema 2
+
+[p129-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p130-5]
+
+Neste caso, Preto deve fazer a conexão suspensa (resposta B) para ter mais influência externa.
+
+[p130-6]
+
+Agora Preto 3 é possível.
+
+[wrong]
+
+[p130-7]
+
+A conexão sólida Preto 1 aqui é um relativo fracasso.
+
+[p130-8]
+
+Preto só consegue saltar até 3.
+
+## Problema 3
+
+[p131-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p132-1]
+
+[p132-2]
+
+Jogando B, Preto consegue capturar as duas pedras de corte.
+
+[wrong]
+
+[p132-3]
+
+[p132-4]
+
+Dar *atari* aqui (resposta A) é um claro fracasso.
+
+## Problema 4
+
+[p131-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p132-5]
+
+[p132-6]
+
+A opção B é a correta, pois aproveita a pedra marcada para capturar a pedra de corte. (Este tipo de jogada bem escondida, que cria um ponto de corte a partir de uma jogada diagonal, chama-se em japonês *atekomi*, “mirar por dentro”.)
+
+[wrong]
+
+[p132-7]
+
+[p132-8]
+
+A colocação Preto A, no ponto-chave da forma de olho, tem a desvantagem de não conseguir de fato capturar nada.
+
+## Problema 5
+
+[p133-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p134-1]
+
+A conexão suspensa (resposta A) é o modo de Preto viver aqui e salvar duas pedras.
+
+[p134-2]
+
+Quando Branco joga 2, Preto joga 3 para evitar o snapback.
+
+[wrong]
+
+[p134-3]
+
+[p134-4]
+
+O salto de um até a borda fracassa. Preto não tem espaço para dois olhos depois que Branco joga 2. Dos quatro modos de defender as duas pedras, a resposta A é a que faz mais espaço para olhos.
+
+## Problema 6
+
+[p133-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p134-5]
+
+Este problema é sobre a jogada de final correta, não sobre vida e morte. Neste caso, a resposta B, o salto de um, é a que rende mais pontos.
+
+[p134-6]
+
+Preto espera jogar aqui em *sente*.
+
+[wrong]
+
+[p134-7]
+
+Bloquear em 1 permite Branco 2.
+
+[p134-8]
+
+Branco terá dois pontos de território a mais, em comparação com a resposta correta de Preto.
+
+## Problema 7
+
+[p135-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p136-1]
+
+Com a resposta B, Preto obedece ao padrão da seção 7.4. Isso é o melhor neste caso.
+
+[p136-2]
+
+Branco 2 ocupa o ponto da protuberância, mas Preto 3 faz boa forma no centro e se prepara para bloquear o lado inferior.
+
+[wrong]
+
+[p136-3]
+
+Conectar deste modo é ruim. A forma de Preto é ineficiente.
+
+[p136-4]
+
+Pior ainda, Branco pode cortar de imediato e começar uma luta dura; o canto de Branco é resistente.
+
+## Problema 8
+
+[p135-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p136-5]
+
+Aqui Preto deve permitir a desconexão (resposta B).
+
+[p136-6]
+
+Branco toma o canto com 2 e 4, e então Preto se estende com 5. (Esta linha é aceita na Coreia; a opinião profissional japonesa pode ser diferente...)
+
+[wrong]
+
+[p136-7]
+
+Jogar 1 desta maneira, agarrando-se à pedra no canto, é um convite a ser pressionado para baixo.
+
+[p136-8]
+
+A posição do problema surge nesta abertura de canto.
+
+## Problema 9
+
+[p137-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p138-1]
+
+O modo correto de jogar aqui é o grampo (resposta B).
+
+[p138-2]
+
+Se Branco jogar 2, o corte em 3 é mais doloroso para Branco, e Preto pode aumentar a pressão.
+
+[wrong]
+
+[p138-3]
+
+Fazer um peep com 1 aqui é um erro de princípio.
+
+[p138-4]
+
+As pedras de Preto até 5 não estão em boa forma, e Branco C, Preto D, Branco E é um modo atraente de fazer um olho. Preto está jogando perto demais. (Branco 6 é uma jogada paciente.)
+
+## Problema 10
+
+[p137-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p138-5]
+
+O modo correto de Preto sair é com a conexão sólida (resposta B).
+
+[p138-6]
+
+Assim a forma de Preto fica à prova de Branco 2 e 4.
+
+[wrong]
+
+[p138-7]
+
+Se Preto usar o salto de um em vez disso, os dois pontos “x” combinados criam uma fraqueza.
+
+[p138-8]
+
+Branco pode cortar como neste diagrama.
+
+## Problema 11
+
+[p139-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p140-1]
+
+Preto deve primeiro fazer o peep (resposta B) e depois defender o canto com 3.
+
+[p140-2]
+
+As pedras marcadas ficam então bem colocadas, enquanto Branco tem uma forma ineficiente e precisa se preocupar com Preto C mais tarde.
+
+[wrong]
+
+[p140-3]
+
+Dar *atari* com 1 é frouxo.
+
+[p140-4]
+
+Depois que Preto conecta com 3, Preto 1 não parece uma jogada urgente: Preto preferiria deslocar essa pedra para a luta que está por vir. Branco certamente não jogaria em 1.
+
+## Problema 12
+
+[p139-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p140-5]
+
+A resposta correta é B, para cortar com êxito.
+
+[p140-6]
+
+Branco é apanhado numa típica falta de liberdades.
+
+[wrong]
+
+[p140-7]
+
+[p140-8]
+
+Se Preto empurrar para baixo com 1 imediatamente, Branco tem um modo de resistir com 4.
+
+## Problema 13
+
+[p141-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p142-1]
+
+Como a resposta B prepara um snapback para capturar as três pedras brancas, ela é claramente o melhor modo de jogar em termos de final de jogo.
+
+[p142-2]
+
+A troca das pedras marcadas é uma vantagem para Preto.
+
+[wrong]
+
+[p142-3]
+
+Retirar as pedras brancas é uma jogada fraca: perde a iniciativa e também pontos.
+
+[p142-4]
+
+Este resultado final esperado mostra que Preto jogou uma pedra supérflua que perde um ponto.
+
+## Problema 14
+
+[p141-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p142-5]
+
+O correto é Preto primeiro fazer o peep (resposta B).
+
+[p142-6]
+
+Depois, Preto 3 é uma preparação para uma jogada em C, que cerca Branco.
+
+[wrong]
+
+[p142-7]
+
+É um erro de ordem jogar primeiro na segunda linha. Branco pode responder em 2, contando com o snapback Preto C, Branco D.
+
+[p142-8]
+
+Branco consegue romper o cerco e impedir o domínio central de Preto.
+
+## Problema 15
+
+[p143-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p144-1]
+
+O correto é Preto conectar com B.
+
+[p144-2]
+
+Branco não tem chance de cortar a ligação do salto do macaco.
+
+[wrong]
+
+[p144-3]
+
+O problema com a resposta A é que Branco consegue cortar combinando jogadas nos pontos “x”.
+
+[p144-4]
+
+Esta é a ordem errada, embora funcione; Branco deve jogar em 4 para entregar menos pontos.
+
+## Problema 16
+
+[p143-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p144-5]
+
+A tranquila jogada diagonal A vale mais aqui, porque Branco fica com um ponto de corte na segunda linha.
+
+[p144-6]
+
+Branco 4 é aconselhável, para evitar um *ko*.
+
+[wrong]
+
+[p144-7]
+
+O outro modo de jogar só será melhor se Branco o ignorar.
+
+[p144-8]
+
+Ao responder a ele, Branco garante que o resultado de Preto seja um ou dois pontos pior que no caso da resposta A.
+
+## Problema 17
+
+[p145-1]
+
+*Nota desta edição: no livro, falta neste diagrama a pedra branca no ponto estrela do lado inferior, que todas as respostas têm.*
+
+Preto joga em A ou B.
+
+[right]
+
+[p146-1]
+
+O grampo em A permite a Preto irromper no território de Branco.
+
+[p146-2]
+
+Branco não consegue cortar Preto empurrando para baixo em 2 (se Branco 4 for em 5, Preto corta em 4).
+
+[wrong]
+
+[p146-3]
+
+O outro modo de jogar só será melhor quando for importante conservar *sente*.
+
+[p146-4]
+
+Branco defende muito mais território.
+
+## Problema 18
+
+[p145-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p146-5]
+
+A melhor forma aqui é a resposta A, o alongamento sólido.
+
+[p146-6]
+
+Branco provavelmente responderá a ela jogando 2 um pouco mais tarde.
+
+[wrong]
+
+[p146-7]
+
+A jogada diagonal 1 é uma forma defeituosa.
+
+[p146-8]
+
+Branco pode reduzir o território de Preto em *sente* com um truque de sacrifício.
+
+## Problema 19
+
+[p147-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p148-1]
+
+A jogada diagonal em B é o modo de consertar a forma de Preto.
+
+[p148-2]
+
+Branco pode jogar 2 e 4 em *sente*, mas sobra para Preto a captura em C (que vale 10 pontos).
+
+[p148-3]
+
+Branco 2 é uma tática interessante em posições deste tipo; mas Preto não deve jogar em 3, como mostrado aqui, e sim em 4, quando fica um pouco pior para Branco.
+
+[wrong]
+
+[p148-4]
+
+Preto 1 aqui, a resposta A, é claramente ruim.
+
+## Problema 20
+
+[p147-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p148-5]
+
+Preto pode jogar em A para se conectar para fora.
+
+[p148-6]
+
+Branco tem um problema de falta de liberdades e por isso não consegue desconectar Preto ao longo da borda.
+
+[wrong]
+
+[p148-7]
+
+Este modo de jogar é um fracasso.
+
+[p148-8]
+
+A forma de Preto é fina demais para cercar Branco.

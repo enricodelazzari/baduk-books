@@ -1,0 +1,175 @@
+# Capítulo catorze: Haengma
+
+Os dois últimos capítulos deste livro têm algo em comum. Ambos tocam em temas mais avançados, dos quais se pode dizer que exigem raciocínio de meio de jogo. Isto é, eles avançam para além do círculo de ideias da Introdução e dos primeiros capítulos, rumo a aspectos mais profundos da luta. Tratam também de maneiras de jogar que podem parecer perigosas a quem não as estudou.
+
+Este capítulo examina exemplos do que os jogadores coreanos chamam de *haengma* (literalmente, o cavalo em movimento), uma espécie de destilação da sensação de movimento no tabuleiro que acompanha o desenvolvimento dos grupos.
+
+## 14.1 As formas seguintes
+
+Vamos examinar as formas “seguintes”, depois das do Capítulo 3.
+
+[p184-1]
+
+Da esquerda para a direita, elas são: o *grande salto de cavalo*, o *salto diagonal*, o *salto de dois*. Estas formas são difíceis de manejar. Tipicamente, podem ser cortadas, de várias maneiras. Elas têm, sim, vantagens: desenvolvem-se depressa (importante numa luta em fuga: saltar uma linha mais longe pode trazer um ganho instantâneo); mantêm a flexibilidade da sua posição e são jogadas inerentemente leves; e oferecem chances de construir boa forma com mais uma ou duas jogadas.
+
+## 14.2 O grande salto de cavalo
+
+Um típico raciocínio de forma pode ser visto neste exemplo.
+
+[p185-1]
+
+Esta sequência faz uma forma leve para Branco (a protuberância grande, forma J da seção 3.5). Branco poderá tratar a pedra 1 com leveza se Preto tentar cortar aqui.
+
+[p185-2]
+
+Que tal saltar direto para 1, guardando o peep em A (princípio 123)? Afinal, as jogadas forçantes em geral perdem alguma coisa; e não se pode ter certeza absoluta de que o adversário vai responder como previsto.
+
+[p185-3]
+
+Este diagrama e o próximo são típicos do que se deve considerar. Aqui Preto corta, fazendo uma forma forte para as pedras à direita. Branco 7 tem de ser uma boa jogada para Branco; se não for, o plano de Branco é ruim.
+
+[p185-4]
+
+Este diagrama é uma sequência de corte grosseira para Preto, e normalmente o resultado de Branco será bom.
+
+### Haengma como forma dinâmica
+
+As formas mais soltas podem se fixar de várias maneiras. O uso bem-sucedido do *haengma* pode depender de que a melhor escolha do adversário sobre como fixar a forma também seja boa para você, do ponto de vista da luta como um todo.
+
+[p186-1]
+
+Aqui, numa partida profissional, a forma é fixada de imediato. Preto 2 está num ponto-chave da forma: uma pedra branca ali também faria boa forma. Branco 3 conecta com segurança, e agora Branco 1 está bem colocado (Branco deseja avançar em direção ao grupo preto no lado inferior, e para longe da pedra marcada à direita, para evitar um ataque duplo). Neste caso, sair para o centro com saltos de um não é tão interessante para Branco.
+
+[p186-2]
+
+Aqui, em outra partida de alto nível, Branco combina ataque e defesa, tratando as pedras marcadas com leveza. Branco espera cobrir os pontos fracos “x” atacando o grupo preto.
+
+### O estilo de Go Seigen
+
+Estes exemplos são tirados das partidas de Go Seigen (n. 1915), o jogador chinês Wu Qingyuan, que se naturalizou no Japão, para onde se mudou no começo da adolescência, e que é geralmente considerado o jogador mais destacado do século XX. Ao lado de suas numerosas inovações no jogo de abertura, Go Seigen cultivou um estilo leve de meio de jogo. O uso livre do grande salto de cavalo é típico de seu brilhantismo.
+
+O jogador coreano Cho Hun-hyeon, como Go Seigen um discípulo de Segoe Kensaku, é o principal expoente atual do *haengma*.
+
+## 14.3 O salto diagonal
+
+[p187-1]
+
+Há uma dúvida tática imediata e natural sobre o uso do salto diagonal: e se o adversário jogar pelo meio?
+
+[p187-2]
+
+Aqui Branco 3 supera a crise; Preto não tem uma continuação decisiva.
+
+[p187-3]
+
+Por exemplo, uma das maneiras de Preto cortar leva à captura da pedra inicial;
+
+[p187-4]
+
+e outra entrega o canto.
+
+[p187-5]
+
+Este exemplo mostra um uso clássico do salto diagonal (foi tirado das partidas de Meijin Shusai, o protagonista do romance *O mestre de go*, de Kawabata). Nesta posição, Branco já jogou uma vez em outro lugar. Preto ataca com o contato diagonal 1. Branco 4 é uma maneira de lidar com o grupo.
+
+[p187-6]
+
+Até 11, Branco conseguiu algum tipo de forma.
+
+[p188-1]
+
+[p188-2]
+
+Então Branco corta Preto ao meio (cf. seção 3.5H). Os dois lados vivem na borda esquerda. Com a jogada de chapéu 33, a luta volta ao centro.
+
+[p188-3]
+
+Este exemplo é de uma partida mais recente (Cho Chikun-Yamabe). Desta vez, a pedra de pinça está na quarta linha.
+
+[p188-4]
+
+Preto tenta arruinar a forma de Branco. No entanto, o resultado até 16 é equilibrado; Branco pode visar o corte em A.
+
+Aqui estão duas variações para explicar essas manobras.
+
+[p188-5]
+
+Branco não quer jogar o lance de contato 1. Depois que Preto responde em 2, haveria pouca chance de Branco usar a jogada em A para cortar Preto ao meio. Na sequência da partida, Branco ainda está ameaçando isso no lance 14; é por isso que Preto, com 15, escolhe fazer uma forma sólida.
+
+[p188-6]
+
+Branco recusa a chance de fazer a forma de mesa assim, preferindo o triângulo vazio em A. Além da razão que acabamos de explicar, Branco quer que o corte por fora seja *atari*.
+
+## 14.4 O salto de dois
+
+O salto de dois pode ser cortado de várias maneiras.
+
+[p189-1]
+
+Isto acaba como uma luta de corte cruzado.
+
+[p189-2]
+
+Branco ocupa um ponto da *orelha* (os outros estão marcados “x”); esta é uma boa preparação para cortar (cf. os últimos diagramas da seção 1.4).
+
+[p189-3]
+
+Esta é em geral a maneira de Branco cortar em boa forma, ficando em seguida com A ou B.
+
+[p189-4]
+
+Com a ordem errada, Preto pode conseguir resistir em 2 (mais tarde há a possibilidade de Preto C, Branco D).
+
+[p189-5]
+
+Este uso do salto de dois pode parecer solto. No entanto, enquanto Preto A, Branco B, Preto C continuar possível no canto, não é muito perigoso para Preto.
+
+[p189-6]
+
+Esta continuação é boa forma para os dois. Agora Branco tem de pensar com cuidado antes de cortar o salto, olhando para a pedra de pinça.
+
+[p190-1]
+
+Se Branco quiser cortar imediatamente, 4 e 6 neste diagrama são corretos.
+
+[p190-2]
+
+Esta maneira de jogar 6 prejudica a pedra de pinça marcada.
+
+## 14.5 Os quadriláteros como formas ideais
+
+[p190-3]
+
+[p190-4]
+
+O *haengma* mais solto pode ser usado para construir formas muito boas, até excelentes, se o adversário não impedir sua formação. Este *trapézio* é uma maneira ideal de reforçar um salto ou uma extensão de dois.
+
+[p190-5]
+
+Uma sequência normal de abertura, depois da qual Branco poderá barrar o lado esquerdo, ou atacar no lado superior.
+
+[p190-6]
+
+Estes peeps de Preto farão uma diferença importante na luta em fuga, fazendo forma para as pedras marcadas. Branco deve, portanto, resistir, jogando 2 em A.
+
+[p191-1]
+
+Esta jogada 1 visa a forma de trapézio em A; se Branco B, Preto C.
+
+[p191-2]
+
+Branco 1 está no ponto-chave desta forma, e Preto pode agora ter dificuldades com estas pedras.
+
+[p191-3]
+
+Branco 1 faz de 2 e 3 *miai* para um paralelogramo baseado nas pedras marcadas, em geral uma maneira eficiente de cobrir a fraqueza em A.
+
+[p191-4]
+
+Este grande quadrado já apareceu no jogo profissional; é uma forma leve.
+
+[p191-5]
+
+[p191-6]
+
+Estes outros exemplos são de formas robustas e influentes, que de fato aparecem de vez em quando em partidas reais. Normalmente o adversário vai intervir para impedir que se completem. A primeira é uma combinação de duas formas de “protuberância grande” baseadas num grande salto de cavalo inicial. Como comentário geral sobre as formas fortes: sua eficiência depende do estado da luta.

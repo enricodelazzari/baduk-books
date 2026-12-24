@@ -1,0 +1,251 @@
+# Capítulo sete: Oito faces do corte
+
+## 7.1 De moinhos de vento a panquecas
+
+[p103-1]
+
+[p103-2]
+
+Há vários padrões fundamentais nas lutas de corte cruzado. O primeiro é o simples alongamento Preto 1 aqui. Segundo o provérbio, para Preto ele é melhor que qualquer um dos quatro modos de dar *atari*: **Corte cruzado? Alongue!**
+
+[p103-3]
+
+A questão é que Preto 1 neste diagrama dá mau resultado se Preto precisar também de 3 e Branco conseguir capturar numa escada.
+
+[p103-4]
+
+O *moinho de vento*.
+
+[p104-1]
+
+Preto 2 é uma jogada excessiva, a não ser que Preto já seja forte no local. Preto 6 completa a forma de moinho de vento, que dá quatro liberdades a cada um dos grupos em dificuldade.
+
+[p104-2]
+
+Branco ganha a vantagem simplesmente desenvolvendo-se de cada lado. Preto 14 deixa o canto de Preto pequeno e vulnerável (Branco em A é *ko*), e Preto ainda tem um grupo fraco no centro com que se preocupar.
+
+[p104-3]
+
+Preto 2 aqui também é normalmente uma jogada excessiva.
+
+[p104-4]
+
+Com a pedra de pinça marcada no lugar, porém, Branco 1 é discutível. O *ponnuki* mais uma pedra não é eficiente. Se Branco jogasse 5 em 6, e Preto jogasse 6 em 5, o desenvolvimento em moinho de vento seria avaliado a favor de Preto (o grupo branco de baixo precisa se esforçar muito para viver, o grupo preto central é relativamente forte).
+
+[p104-5]
+
+[p104-6]
+
+Esta forma em T (primeiro diagrama) e a forma assimétrica (segundo diagrama) também aparecem, na luta de perto. Naturalmente, Preto 3 cria uma falta de liberdades, para os dois lados.
+
+[p105-1]
+
+Aqui Branco 1 é claramente melhor que permitir que Preto jogue em 3. Em seguida, Preto deve jogar A, B ou C?
+
+[p105-2]
+
+A ideia de Preto em A: sacrificar uma pedra e atacar no centro. Branco 2 é ruim quando Branco já está vivo.
+
+[p105-3]
+
+O problema da conexão suspensa em B é que Preto talvez precise também jogar em A, de qualquer modo.
+
+[p105-4]
+
+Se Preto omitir 3 no diagrama anterior, Branco 2 e 4 são poderosos. (Veja a seção 9.1 para mais sobre este padrão.)
+
+[p105-5]
+
+Portanto, em alguns casos (embora não neste em particular, em que Branco já é forte na borda), a conexão sólida C pode ser a melhor. Ela mantém Branco fraco dos dois lados, mesmo não sendo intrinsecamente uma boa forma.
+
+[p105-6]
+
+Chamamos este exemplo extremo de falta de liberdades de *panqueca*. Os próximos diagramas mostram alguns casos que levam a ela. Como é natural, a luta pode ficar extremamente difícil.
+
+[p106-1]
+
+[p106-2]
+
+Isto pode acontecer no exemplo da seção 5.6. No entanto, para Branco é fácil explorar a falta de liberdades de Preto, portanto Preto 1 é o modo errado de lutar.
+
+[p106-3]
+
+[p106-4]
+
+Lutas nesta linha podem estourar em várias aberturas diferentes, levando a continuações parecidas com a panqueca. Para jogar o corte em 2, Preto realmente precisa de uma pedra em apoio como a mostrada, ou num dos pontos “x”, e também de uma escada favorável. O plano de Branco com 5 e 7, até 17 (e contando com A), tem de fracassar. Se Preto tiver de jogar 8 em 9 para sair, nada de bom pode vir disso.
+
+[p106-5]
+
+[p106-6]
+
+Quando Branco joga 5 deste modo, tem a intenção de forçar Preto a uma posição baixa. A pedra preta marcada acaba num bom ponto depois de 18; se ela estivesse na quarta linha, esta variante seria discutível para Preto. Este é um exemplo de luta que depende muito do contexto, em que uma escada que corre para nordeste e pedras a oeste têm grande importância.
+
+## 7.2 Cortes cruzados: exceções
+
+[p107-1]
+
+[p107-2]
+
+O *atari* depois de um corte cruzado é comum quando há outras pedras por perto. Quando ele toma a forma de uma sequência “de perseguição”, uma espécie de curta escada quebrada, ou escada frouxa, que consegue enfraquecer as outras pedras do adversário, pode ser muito bom. Neste caso, Preto 1 cai numa armadilha: Branco 2 é forte. Branco consegue colocar sob ataque as duas pedras pretas marcadas.
+
+[p107-3]
+
+[p107-4]
+
+Jogada diagonal depois do corte cruzado. Esta jogada de abertura de Preto, para fins especiais, foi mencionada na seção 5.3. Branco aproveita ao máximo a forma esticada de Preto.
+
+[p107-5]
+
+[p107-6]
+
+Salto de um depois do corte cruzado: um *tesuji* muito útil. A ideia de Branco é montar uma trava de *ko* (seção 5.6). Preto 6 resiste, mas Branco 5 acaba de qualquer modo num bom ponto (cf. seção 7.1).
+
+## 7.3 Jogue leve para contrariar a influência
+
+[p108-1]
+
+Muitas vezes, o sentido aparente de jogar leve é que você deixa pontos de corte. Branco 6 é uma ideia apropriada para o go com handicap alto. Conectar solidamente seria pesado.
+
+[p108-2]
+
+Branco abrirá mão de uma pedra de bom grado em troca de boa forma.
+
+[p108-3]
+
+Se Preto simplesmente defender o território, Branco pode sacrificar duas pedras, abrindo o lado esquerdo.
+
+[p108-4]
+
+Esta é a ocasião errada para Preto 3.
+
+[p108-5]
+
+Se Preto cortar do outro lado, Branco pode revidar com 8 (mirando A mais tarde) e depois 10 para sair.
+
+[p108-6]
+
+Branco 1 é pesado. Preto 4 e 6 são um bom modo de atacar a forma de Branco. Depois de 8, Branco está em apuros.
+
+## 7.4 Conexões em degraus
+
+[p109-1]
+
+Conectar solidamente para não deixar nenhuma fraqueza costuma ser prerrogativa de quem ataca. Chamamos a forma deste diagrama de *conexão em degraus*.
+
+[p109-2]
+
+O resultado aqui é um que foi visto na seção 7.1. A ideia, portanto, se relaciona com alongar depois de um corte cruzado (veja também a seção 13.2): dependendo da escada, Preto 1 aqui pode se revelar supérfluo, ou mais bem jogado como *atari* em 2.
+
+[p109-3]
+
+Vamos comparar aqui Preto 10, que pode parecer lento, com o duplo *hane* em 11 (próximo diagrama). Na verdade, Branco está em maus lençóis depois de Preto 16, e Preto está sólido.
+
+[p109-4]
+
+Seguir a seção 4.1 às cegas neste caso não é tão bom. Depois de 10, Branco está vivo e tem o corte em A para mirar. Se Preto quiser jogar o duplo *hane*, um segundo *hane* em 7, na outra ponta da cadeia de duas pedras de Branco, tem de vir primeiro.
+
+## 7.5 Ataque a cintura do salto de cavalo
+
+[p110-1]
+
+Este é um provérbio único, com um par de recomendações. Podendo escolher como cortar o salto de cavalo de Branco, Preto é instado a fazer a jogada de corte mostrada na “cintura”.
+
+[p110-2]
+
+Isto depende da escada: Preto precisa ter uma escada boa, ou aceitar de bom grado sacrificar a pedra jogada (p. ex. na seção 7.1).
+
+[p110-3]
+
+Este é o outro corte numa “cintura” (um termo japonês mal traduzido que pegou); de novo, uma escada pode ter importância.
+
+[p110-4]
+
+Neste caso, porém, o corte alternativo também é boa forma.
+
+[p110-5]
+
+A rasteira, vista nas seções 5.4 e 6.4, é muitas vezes a ocasião para este padrão. Neste caso, com Preto 2 em 3, Branco em A é perigoso para Preto.
+
+[p110-6]
+
+Um padrão fixo na abertura chinesa. Agora A é o ponto-chave para os dois.
+
+## 7.6 Empurrando para dentro do salto de cavalo
+
+[p111-1]
+
+Um comentário necessário sobre a seção 7.5 é que o modo de Branco cortar neste diagrama, com 1 e 3, é má forma. Branco 8 cria um triângulo vazio.
+
+*Nota desta edição: no diagrama, 1 e 3 são jogados por Preto.*
+
+[p111-2]
+
+Contudo, Preto 7 aqui perde a pedra marcada depois de 8.
+
+[p111-3]
+
+Em geral, empurrar para dentro do salto de cavalo, sem cortar, faz uma forma feia. Preto 1 deve ser omitido; Branco A se tornou uma boa jogada possível.
+
+[p111-4]
+
+Simplesmente jogar deste modo é normalmente melhor para Preto. Sobra uma chance de cortar em A, mais tarde.
+
+[p111-5]
+
+Nestes casos, empurrar para dentro do salto de cavalo é aceitável. Branco 1 é má forma, e Preto 2 é apropriado. Branco não tem boa resposta.
+
+[p111-6]
+
+Nesta abertura, Preto normalmente joga 1 antes de 3, fixando a forma aqui.
+
+## 7.7 Peep direto e em diagonal
+
+[p112-1]
+
+No curso normal da luta, os peeps devem ser jogados diretamente contra o ponto de corte. Branco 1 é correto, e depois 3, em vez do mais pesado A.
+
+[p112-2]
+
+É uma perda permitir a Preto o ponto 2 aqui.
+
+[p112-3]
+
+Um ponto de corte na terceira linha é excepcional. Branco 1 aqui é bom; se Preto 2 for em A, Branco joga B, e *vice-versa*.
+
+[p112-4]
+
+Se Branco fizer o peep deste modo, Preto joga uma das duas, 3 ou 4. Isso é claramente pior para Branco.
+
+[p112-5]
+
+Branco 1 é o modo certo de ameaçar cortar Preto, e Preto 2 é a forma correta em resposta.
+
+[p112-6]
+
+Nesta luta, Preto 1 é uma boa forma de protuberância. Ela prepara a jogada em A, que dá a Preto um *ko* para cortar Branco, e também uma continuação na borda direita.
+
+## 7.8 Qualquer tolo sabe conectar contra um peep
+
+[p113-1]
+
+Preto pode conectar em 4 aqui quase sem pensar, e Branco continuará com A ou B, dependendo da situação em volta.
+
+[p113-2]
+
+Se, em vez disso, Preto jogar em 1 aqui, Branco toma o canto e fica bem contente. Branco A agora é ganancioso (Preto joga C), então Branco escolhe 8 entre B e C.
+
+[p113-3]
+
+A conexão não deve ser automática. Preto pode considerar as jogadas em A, B ou C.
+
+[p113-4]
+
+Branco 2 é pesado; Preto ganhou impulso na luta.
+
+[p113-5]
+
+Esta ideia não é tanto um padrão comum quanto um acréscimo ao repertório, algo para guardar no fundo da mente para uma boa ocasião.
+
+[p113-6]
+
+Preto 1, com as ameaças de A ou B, é uma boa resposta à pedra marcada.

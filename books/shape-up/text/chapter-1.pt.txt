@@ -1,0 +1,175 @@
+# Capítulo um: Formas de mesa
+
+## 1.1 Três formas fortes
+
+Este capítulo apresenta várias formas fortes. A forma forte não é o único tipo de boa forma, mas é um lugar por onde começar.
+
+[p11-1]
+
+A forma de *mesa* básica.
+
+[p11-2]
+
+A *mesa dupla*, uma forma de olho perfeita, constituída de duas formas de mesa sobrepostas, a segunda delas marcada.
+
+[p11-3]
+
+A *junta de bambu*, que difere da forma de mesa apenas pelo que está marcado.
+
+[p11-4]
+
+Quando Branco joga 2 aqui, o grupo branco desenvolve uma forma perfeita.
+
+[p11-5]
+
+Se a estratégia de Branco exigir depois jogadas empurrando no centro, elas são fáceis de encontrar, e a pedra marcada está colocada exatamente onde deve.
+
+## 1.2 Construindo mesas
+
+[p12-1]
+
+Preto constrói uma forma de mesa. O salto de um de Preto sai reforçado.
+
+[p12-2]
+
+Agora é provável que Branco ocupe o ponto-chave para os olhos.
+
+[p12-3]
+
+Preto joga a firme forma de junta de bambu com 5, para impedir que Branco conecte pela borda.
+
+[p12-4]
+
+Sem a pedra branca no lado, Preto poderia jogar desta outra maneira. O ponto de corte em A permanece, Preto 5 trata de tirar uma liberdade da cadeia branca de duas pedras, e Preto tem a chance de fazer um olho com uma jogada em B.
+
+[p12-5]
+
+Como Branco está com má forma, é difícil responder a Preto 1 aqui. Branco não consegue se sair bem nesta luta. Por isso o ponto de corte precisa ser defendido imediatamente.
+
+[p12-6]
+
+Em alguns casos, Preto pode até armar um *ko* obstinado.
+
+[p13-1]
+
+Em contraste, considere o que pode acontecer se Preto jogar 3 como aqui.
+
+[p13-2]
+
+Se Branco continuar sacrificando uma pedra, o resultado de Preto é um fracasso do ponto de vista da forma – a pedra preta marcada está fazendo pouco trabalho, está perto demais de um grupo preto que agora é forte. A eficiência é um fator de grande peso no go.
+
+[p13-3]
+
+Em outras circunstâncias, Preto pode escolher um plano diferente.
+
+[p13-4]
+
+A intenção é sacrificar uma pedra. Neste diagrama, Branco 8 conecta abaixo de 4. Depois de Preto 9, o grupo preto desenvolveu boa forma no centro; e a troca anterior das duas pedras marcadas favorece claramente Preto. A captura de uma única pedra com 4 e 6 é uma forma famosa (veja o quadro abaixo).
+
+### O ponnuki
+
+[p13-5]
+
+Esta forma forte, que resulta da captura de uma única pedra no centro do tabuleiro, chama-se *ponnuki*. Há um provérbio que diz: **um ponnuki vale trinta pontos**.
+
+Em termos gerais, isso significa que as três jogadas brancas (líquidas – Preto teve uma pedra capturada) que compõem a forma valem dez pontos cada uma. Isso é normal para jogadas no meio de jogo. Mas, se o *ponnuki* estiver confinado, como no exemplo mostrado logo acima, sua influência é menor, e seu valor também.
+
+Quando surge no centro do tabuleiro, um *ponnuki* pode ter uma influência considerável.
+
+[p14-1]
+
+Esta é uma posição comum, na qual pode ser uma boa troca para Branco fazer um *ponnuki*, ao custo de muitos pontos no canto. O valor pleno de Branco 2 e 4 será visto nas lutas do meio de jogo.
+
+[p14-2]
+
+Aqui, depois de uma invasão em 3-3, deve ser melhor para Branco capturar a pedra única, como mostrado, mesmo que Preto então recapture o canto. O grupo branco formado pelo *ponnuki* é bastante robusto: já tem boa forma de olho, e Branco provavelmente não precisa acrescentar uma pedra a ele de imediato.
+
+[p14-3]
+
+Neste diagrama, Branco toma o canto, mas Preto tem boa influência por fora. Quando Preto captura com 6, trata-se de tirar do tabuleiro uma pedra presa numa escada, antes que se jogue um quebra-escada. A captura também forma um *ponnuki*. Preto tem um ponto de corte, mas, fora isso, uma forma espessa e útil na luta.
+
+O valor de 30 pontos que o provérbio atribui a um *ponnuki* precisa ser relativizado, como vimos, quando ele é impedido de exercer plenamente sua influência; mas também quando está perto demais de outra influência.
+
+## 1.3 A fraqueza à cunha
+
+[p15-1]
+
+Às vezes a forma de mesa é pior do que seria a junta de bambu, por ter uma *fraqueza à cunha*. Neste caso, Preto não pode fazer nada quando Branco mete uma cunha no ponto-chave 1.
+
+[p15-2]
+
+Não há como cobrir todos os três cortes, A, B e C.
+
+[p15-3]
+
+Uma forma aparentada é vista com frequência numa tática de escada frouxa. Branco consegue capturar Preto.
+
+[p15-4]
+
+A colocação 1 está no ponto que corresponde à fraqueza à cunha.
+
+[p15-5]
+
+Suponha que Branco deixe passar a chance da escada frouxa e saia rastejando em 1. Preto deve então fazer uma junta de bambu.
+
+[p15-6]
+
+A fraqueza da forma de mesa diante de Branco 5 é evidente. O ponto fraco em 5 continuou lá: o que muda é apenas o método para explorá-lo (Branco 3 em 5 é boa forma, mas não captura as pedras de corte de Preto).
+
+## 1.4 A mesa alta
+
+[p16-1]
+
+Chamamos esta forma mais estendida de *mesa alta*.
+
+[p16-2]
+
+Branco 4 faz boa forma para as pedras que estão saindo para o centro.
+
+[p16-3]
+
+A mesa alta pode precisar de uma modificação, para ganhar força pelo lado. Quando Branco quer dar ênfase ao lado de cima, esta é uma boa maneira.
+
+[p16-4]
+
+Jogar 1 desta maneira permite que Preto 2 exponha alguns pontos fracos.
+
+[p16-5]
+
+Aqui Preto se complica assim que Branco joga o ponto-chave 6.
+
+[p16-6]
+
+Quando se desenvolve um muro de duas pedras no centro, o salto de dois exige mais previsão que o salto de um. Depois de Branco 2, Preto pode achar necessário se reforçar, com uma jogada como A ou B.
+
+[p16-7]
+
+Se aqui Preto saltar apenas até 1, tanto 2 como 3 fazem boa forma em seguida.
+
+## 1.5 Para além das formas de mesa
+
+[p17-1]
+
+Aqui Preto pode saltar para fora, em vez de completar a forma de mesa em A, considerando a troca das duas pedras marcadas como puro ganho.
+
+[p17-2]
+
+Esta sequência (Branco 9 conecta), que dá ênfase à captura de pedras, é péssima para Branco.
+
+[p17-3]
+
+Com 1, induzindo 2, e depois 3 em vez de A, Branco faz uma forma mais leve.
+
+[p17-4]
+
+Preto continua atacando no ponto-chave, mas Branco está disposto a sacrificar todas as pedras marcadas em troca de força por fora.
+
+[p17-5]
+
+Neste caso, Branco 1 sai para o centro mais depressa do que A.
+
+[p17-6]
+
+Preto não tem como lucrar com um corte imediato. Há um pequeno ganho em capturas, mas uma grande perda por vir na parte de cima.
+
+O tema comum aqui é o jogo leve, sacrificando quando for o caso, em vez das virtudes sólidas da forma de mesa.

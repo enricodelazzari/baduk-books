@@ -1,0 +1,197 @@
+# Capítulo cinco: Jogo a curta distância 2
+
+## 5.1 Jogadas de aproximação e linhas de ganho
+
+As jogadas de aproximação (*kakari* em japonês) são os primeiros elementos que se aprendem no jogo de abertura. Elas podem acontecer em qualquer parte do tabuleiro.
+
+[p64-1]
+
+[p64-2]
+
+Onde elas ocorrem, há um confronto através de uma *linha de ganho*, marcada nestes diagramas. Uma maneira de obter vantagem local é empurrar o adversário para trás em relação a essas linhas.
+
+[p64-3]
+
+[p64-4]
+
+Essas jogadas, que são as convencionais *jogadas de contato com apoio*, são então de interesse primordial. Em cada caso, Preto 1 busca a máxima vantagem, medida por quanto ultrapassa a linha de ganho, ficando ao mesmo tempo perto o bastante da pedra preta inicial para tirar algum benefício da proximidade. Por causa de sua importância, e da variedade de resultados possíveis, dedicamos duas páginas a cada uma delas.
+
+## 5.2 Respondendo ao contato por fora
+
+[p65-1]
+
+Quando Preto joga 1, Branco tem uma escolha de respostas, de A até D.
+
+[p65-2]
+
+Este diagrama, depois que Branco joga A, leva a uma luta de corte cruzado (seção 7.1).
+
+[p65-3]
+
+A resposta B é uma jogada de choque (seção 4.5) e, portanto, normalmente má forma.
+
+[p65-4]
+
+Depois de C, Preto pode continuar com P, Q, R, S ou T.
+
+[p65-5]
+
+A resposta P permite que Branco imponha a Preto um triângulo vazio, mas consolida além da linha de ganho. Esse padrão às vezes é visto quando as duas pedras iniciais estão na terceira linha.
+
+[p65-6]
+
+Depois de Q, que é uma ideia mais normal, Branco pode conectar solidamente; mas também pode jogar em qualquer um dos pontos “x” para cobrir o corte indiretamente, ou pôr a cabeça para fora em “y”.
+
+[p66-1]
+
+Uma ideia normal é Preto alongar em 1, uma das entradas para o padrão básico de contato-extensão. Preto 3 em A causa má forma para os dois.
+
+[p66-2]
+
+A resposta S é uma técnica para um fim especial, usada aqui para viver depressa.
+
+[p66-3]
+
+Branco deve dar *atari* em 2 e deixar Preto viver pequeno e em *gote*. Mais tarde, Preto A será grande.
+
+[p66-4]
+
+Este é um caso típico da resposta T. Branco 4 parece dar a vida a Preto com facilidade demais, considerando que Preto aqui já tinha jogado em outro lugar. Estes dois exemplos fazem parte do material da seção 12.1.
+
+[p66-5]
+
+Falta examinar Branco 2 aqui, a resposta D da lista original. Quando Branco está atacando e Preto defendendo, Branco pode escolher esta maneira para dar a Preto o mínimo de ajuda. Se Branco precisa de todo modo do ponto 2, isso é teoricamente correto (cf. seção 13.2).
+
+[p66-6]
+
+Branco pode agora continuar com 4 em qualquer um dos pontos de A até D deste diagrama; mas Preto recebeu ajuda para chegar a uma boa forma com 3, e o ponto de corte de Branco permanece.
+
+## 5.3 Respondendo ao contato por cima
+
+[p67-1]
+
+As respostas normais de Branco aqui vão de A até D. (Cf. também a seção 4.4, para uma forma a evitar.)
+
+[p67-2]
+
+Pode-se dizer que Branco em A depende da escada deste diagrama.
+
+[p67-3]
+
+Se essa escada for boa para Branco, e Preto tiver de dar *atari* por cima, Branco está indo bem por causa dos pontos de corte marcados com “x”.
+
+[p67-4]
+
+Branco em B simplifica o desenvolvimento a uma troca de influências.
+
+Quando Branco responde em C, podem ocorrer dois padrões habituais.
+
+[p67-5]
+
+A forma de contato-bloqueio feita por Preto 3 é uma abertura de canto, na qual Preto 7 é importante para proteger a fraqueza no “nariz”, no canto (veja a seção 4.3).
+
+[p67-6]
+
+De novo o padrão de contato-extensão, que já apareceu na seção 5.2 sob outra forma.
+
+[p68-1]
+
+[p68-2]
+
+Para entender o padrão de contato-extensão em termos da linha de ganho, compare-o com a jogada de chapéu (pedra marcada). Pode-se dizer que Preto avançou além da linha de ganho, mas também fez uma forma mais forte e deu a Branco um ponto de corte.
+
+[p68-3]
+
+Antes de alongar no padrão de contato-extensão, pode-se jogar o ponto da protuberância (3 neste diagrama). Neste caso, Preto deixa atrás de si a útil sequência de corte Preto A, Branco B, Preto C.
+
+[p68-4]
+
+Há esta possível corrida de liberdades em perspectiva. Branco 6 salva o canto, mas Preto consegue fazer jogadas úteis por fora, que afetam a pedra branca marcada.
+
+A resposta D de Branco facilita para Preto a tomada do ponto da protuberância.
+
+[p68-5]
+
+Preto 1 aqui é uma jogada reconhecida quando Preto está tentando deixar Branco superconcentrado na borda de baixo (mais sobre isso na seção 7.2).
+
+[p68-6]
+
+Preto 1 é uma ideia leve, adequada a algumas lutas defensivas.
+
+## 5.4 Formas contidas
+
+[p69-1]
+
+Esta jogada de choque serve apenas a propósitos especiais. Ela não visa ultrapassar a linha de ganho. Sai perdendo em influência, porque Preto 1 acaba ficando perto demais de Branco.
+
+[p69-2]
+
+O contato diagonal ainda representa uma certa perda, e deve ser usado para atacar. Em cada caso, Preto 1 é uma concessão local.
+
+[p69-3]
+
+O *poste de aço* às vezes funciona bem, quando Preto consegue defender território à esquerda e também atacar à direita.
+
+[p69-4]
+
+A *rasteira* é uma jogada que trabalha mais, mas tem uma fraqueza em A (veja a seção 7.5).
+
+[p69-5]
+
+[p69-6]
+
+Estas são jogadas construtivas, por influência ou território central. Visam apenas a um resultado razoável, empurrando o adversário para trás. Na verdade, há virtudes reais nas jogadas que deixam o adversário se perguntando como construir força.
+
+## 5.5 Contato sem apoio e jogadas angulares
+
+[p70-1]
+
+[p70-2]
+
+Esses dois tipos de aproximação imediata têm em comum que uma resposta é muito urgente, e que as linhas de ganho marcadas devem na maioria dos casos ser disputadas.
+
+Jogadas tão próximas assim, em geral, não devem ser temidas, nem ignoradas quando são feitas.
+
+[p70-3]
+
+O *hane* de Preto 2 é a maneira combativa de responder. Depois, Preto 4 é a maneira de consolidar o ganho territorial.
+
+[p70-4]
+
+Branco bem pode fazer um corte cruzado. A luta depois de um corte cruzado é tratada nas seções 7.1 e 7.2.
+
+[p70-5]
+
+No caso da jogada angular, Preto pode mais uma vez empurrar através da linha de ganho.
+
+[p70-6]
+
+Outra vez um corte cruzado; normalmente Branco 3 parece descabido.
+
+## 5.6 Trava de ko
+
+Este é um nome novo, vindo da China via África do Sul, para uma ideia antiga.
+
+[p71-1]
+
+O padrão básico. O *atari* duplo de Branco 2 em geral deixa a Preto pouca escolha senão capturar a pedra branca; e então Branco pode bloquear o avanço de Preto para cima.
+
+[p71-2]
+
+Branco 7 completa o padrão, encerrando Preto.
+
+[p71-3]
+
+O que é, na prática, a mesma forma pode surgir com uma ordem de jogadas diferente. Branco 1 é um *tesuji* para algumas lutas de corte cruzado.
+
+[p71-4]
+
+Branco 7 toma o *ko*. Preto 8 deixa Branco ponderando se deve: jogar por influência com A, Preto B; lutar com C; ou repetir a ideia com Branco D.
+
+[p71-5]
+
+Branco 1 aqui é quase uma jogada-armadilha. Com 6, Preto cai na trava de *ko*.
+
+[p71-6]
+
+Em vez disso, Preto deve cortar resolutamente e lutar. (Veja também a seção 7.1.)

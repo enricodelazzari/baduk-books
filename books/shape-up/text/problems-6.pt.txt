@@ -1,0 +1,523 @@
+# Série de problemas 1: Criando boa forma
+
+## Problema 1
+
+[p81-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p82-1]
+
+A resposta B é a correta. Preto deve simplesmente alongar a cadeia de três pedras.
+
+[p82-2]
+
+Então a jogada mais forte à disposição de Branco é o *hane* em 2, uma jogada de final de jogo que vale cerca de 13 pontos.
+
+[wrong]
+
+[p82-3]
+
+Se Preto saltar para o canto (resposta A), Branco 2 fica na posição de *hane* na cabeça de três pedras em relação às pedras marcadas.
+
+[p82-4]
+
+Branco pode capturar o canto com 4, ameaçando 5.
+
+## Problema 2
+
+[p81-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p82-5]
+
+Preto deve fazer a conexão suspensa (resposta B).
+
+[p82-6]
+
+Então Preto tem a chance de jogar o corte por fora em 5, antes de se preocupar com a segurança do grupo.
+
+[wrong]
+
+[p82-7]
+
+Descer (resposta A) é má forma. Se Branco atacar imediatamente, Preto só sobrevive por um triz, e Branco ganha influência.
+
+[p82-8]
+
+O plano de Preto de entregar duas pedras, como aqui, é ruim, já que os pontos de corte “x” desaparecem.
+
+## Problema 3
+
+[p83-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p84-1]
+
+Preto deve saltar em 1 (resposta A). Este é um exemplo de forma leve.
+
+[p84-2]
+
+Se Branco cortar em 2, independentemente de qualquer escada Preto pode entregar uma pedra e espremer com 3 e assim por diante.
+
+*Nota desta edição: no livro falta o número 10. Aqui Branco 10 conecta onde 8 capturou uma pedra, que é o único lance que faz sentido.*
+
+[wrong]
+
+[p84-3]
+
+A resposta B, a conexão suspensa, é uma forma pesada.
+
+[p84-4]
+
+Branco pode jogar 2 e depois esperar uma chance de cortar com C, Preto D, Branco E.
+
+## Problema 4
+
+[p83-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p84-5]
+
+Aqui, mais uma vez, a resposta certa é B, o salto de um. Preto deve jogar com leveza, visando o ponto C, sem se preocupar com 2 e 4 no próximo diagrama.
+
+[p84-6]
+
+O ponto fraco que fica em D não é tão grave.
+
+[wrong]
+
+[p84-7]
+
+Alongar (resposta A) é uma forma pesada.
+
+[p84-8]
+
+É fácil para Branco saltar à frente de Preto na luta em fuga.
+
+## Problema 5
+
+[p85-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p86-1]
+
+Preto deve fazer a forma de mesa (resposta B). Esta é uma boa forma. Nesta posição, Preto deve pensar primeiro em sair para o centro.
+
+[p86-2]
+
+Este resultado seria bom para Preto (8 conecta).
+
+[wrong]
+
+[p86-3]
+
+Preto A deixa uma forma incompleta. Branco 2 é óbvio e o melhor.
+
+[p86-4]
+
+Então 3 é a jogada apropriada para Preto, mas naturalmente esta não é uma forma muito boa.
+
+## Problema 6
+
+[p85-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p86-5]
+
+O correto neste caso é a pressão em salto de cavalo (resposta A).
+
+[p86-6]
+
+Preto sai depressa, e logo pode atacar as pedras brancas marcadas.
+
+[wrong]
+
+[p86-7]
+
+Neste caso, a forma de mesa A é lenta.
+
+*Nota desta edição: a forma de mesa é a resposta B; o livro traz A aqui por engano.*
+
+[p86-8]
+
+Branco salta à frente de Preto e toma território.
+
+## Problema 7
+
+[p87-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p88-1]
+
+Preto deve fazer a jogada diagonal (resposta B). Ela defende território.
+
+[p88-2]
+
+Se Branco gastar tempo capturando duas pedras pretas com 2 e 4, Preto obtém lucro em outro lugar.
+
+[wrong]
+
+[p88-3]
+
+A forma de mesa (resposta A) é uma jogada fraca aqui. A forma de Preto é ineficiente.
+
+[p88-4]
+
+Branco pode trocar 2 por 3 e ficar satisfeito.
+
+## Problema 8
+
+[p87-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p88-5]
+
+Neste problema, a forma de mesa (resposta A) é a melhor.
+
+[p88-6]
+
+Ela prepara o resgate da pedra preta isolada mostrada aqui.
+
+[wrong]
+
+[p88-7]
+
+Saltar para B é uma forma solta neste caso.
+
+[p88-8]
+
+Branco empurra para cima em 2 e depois joga 4: Preto está em apuros. Portanto, Preto 3 é ruim, embora esteja num ponto da protuberância. Como a pedra de corte marcada também parece agora que vai ser engolida, tudo indica que Preto escolheu a direção errada para enfatizar.
+
+## Problema 9
+
+[p89-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p90-1]
+
+A jogada de contato (resposta B) é a maneira de Preto fazer boa forma aqui.
+
+[p90-2]
+
+Na continuação mostrada, Preto saiu para o centro, e Branco tem um ponto de corte para resolver.
+
+[wrong]
+
+[p90-3]
+
+Simplesmente saltar para fora (resposta A) é lento.
+
+[p90-4]
+
+Preto sai correndo para o centro, mas continua sujeito a um ataque prolongado.
+
+## Problema 10
+
+[p89-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p90-5]
+
+A jogada de contato (resposta B) é de novo correta aqui (a jogada de contato do outro lado da mesma pedra também é boa).
+
+[p90-6]
+
+Este Branco 2 não é um problema, pois Preto sai para o centro com boa forma.
+
+[wrong]
+
+[p90-7]
+
+Se Preto responder em A, é fácil para Branco encontrar outras jogadas de ataque, como no próximo diagrama.
+
+[p90-8]
+
+## Problema 11
+
+[p91-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p92-1]
+
+Preto se sai melhor aqui com o corte cruzado (resposta A).
+
+[p92-2]
+
+Entregando uma pedra, Preto consegue assegurar alguma forma à esquerda e depois jogar 7.
+
+[wrong]
+
+[p92-3]
+
+O problema da resposta B, a protuberância aqui, é que Preto acaba com uma forma rígida.
+
+[p92-4]
+
+Preto já não tem a opção de responder a 2 em C ou em D. Branco também tem a opção de conectar em 5 com 4, em busca de força no centro.
+
+## Problema 12
+
+[p91-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p92-5]
+
+A correta é a resposta B, a jogada de contato por baixo do fechamento de canto de Branco.
+
+[p92-6]
+
+Com o resultado mostrado, as duas pedras marcadas de Branco viraram alvo de ataque.
+
+[wrong]
+
+[p92-7]
+
+Simplesmente conectar (resposta A) é pesado e sem forma.
+
+[p92-8]
+
+Quando Branco joga 2, Preto tem pela frente uma luta difícil.
+
+## Problema 13
+
+[p93-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p94-1]
+
+A correta é a resposta B, bloqueando o caminho direto de Branco para o centro.
+
+[p94-2]
+
+Preto não tem nada a temer neste diagrama, nem se Branco 2 for jogado um ponto à esquerda.
+
+[wrong]
+
+[p94-3]
+
+Simplesmente alongar para trás é uma forma frouxa.
+
+[p94-4]
+
+Mais adiante, Branco pode conseguir cortar Preto, e com boa forma, pelo salto de cavalo 2.
+
+## Problema 14
+
+[p93-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p94-5]
+
+Neste caso, Preto deve alongar (resposta A). Isso assegura, por ora, o grupo no lado esquerdo.
+
+[p94-6]
+
+Se acontecer algo como este diagrama, Preto se estabilizou dos dois lados.
+
+[wrong]
+
+[p94-7]
+
+Jogar *hane* aqui é atrair o desastre imediato.
+
+[p94-8]
+
+Com 2, Branco ameaça um snapback para capturar as pedras de corte. O resultado até 6 é muito ruim para Preto.
+
+## Problema 15
+
+[p95-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p96-1]
+
+A resposta B, com intenção de sacrifício, é a correta aqui do ponto de vista da forma.
+
+[p96-2]
+
+Neste diagrama, Branco já está com má forma.
+
+[wrong]
+
+[p96-3]
+
+Simplesmente alongar é menos eficiente.
+
+[p96-4]
+
+Dar *atari* é um erro de principiante: não há motivo para Branco salvar as duas pedras marcadas.
+
+## Problema 16
+
+[p95-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p96-5]
+
+Neste caso, o salto para A cai no ponto-chave do fechamento de canto de Branco.
+
+[p96-6]
+
+Se Branco tentar cortar Preto imediatamente, como aqui, Preto ficará feliz com uma troca.
+
+[wrong]
+
+[p96-7]
+
+O toque de ombro Preto 1 neste diagrama não é tão bom. Branco toma o ponto-chave 2.
+
+[p96-8]
+
+Depois que Preto fez forma como mostrado, Preto 1 remenda os pontos fracos.
+
+## Problema 17
+
+[p97-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p98-1]
+
+Aqui o toque de ombro A é o melhor para Preto.
+
+[p98-2]
+
+É natural que Branco empurre com 2; mas então Preto desenvolve boa forma com 3. Preto agora pode tranquilamente responder a Branco C com Preto D.
+
+[wrong]
+
+[p98-3]
+
+O salto de um é aqui uma forma solta.
+
+[p98-4]
+
+Com 2, Branco pode deixar Preto com um grupo flutuante, pesado e sem olhos. É possível até a jogada afiada 4.
+
+## Problema 18
+
+[p97-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p98-5]
+
+A resposta B é o ponto-chave desta forma.
+
+[p98-6]
+
+Como mostra este diagrama, esse seria também o melhor lugar para Branco ocupar a fim de atacá-la.
+
+[wrong]
+
+[p98-7]
+
+Aqui o toque de ombro Preto 1 não é uma boa ideia.
+
+[p98-8]
+
+Simplesmente empurrando para cima, Branco pode fazer a forma de Preto parecer redundante: as três pedras marcadas estão perto demais umas das outras.
+
+## Problema 19
+
+[p99-1]
+
+Preto joga em A ou B.
+
+[right]
+
+[p100-1]
+
+A jogada de protuberância B é boa forma aqui.
+
+[p100-2]
+
+Sacrificando uma pedra, Preto consegue romper o confinamento e, ao mesmo tempo, transformar as pedras brancas marcadas num grupo fraco.
+
+[wrong]
+
+[p100-3]
+
+Se Preto descer até A para impedir que Branco conecte pela borda, a cunha Branco 2 causa problemas imediatos.
+
+[p100-4]
+
+Preto não consegue defender ao mesmo tempo C e D.
+
+## Problema 20
+
+[p99-2]
+
+Preto joga em A ou B.
+
+[right]
+
+[p100-5]
+
+Preto deve jogar A imediatamente.
+
+[p100-6]
+
+Se Branco jogar 2, Preto pode responder em 3 e 5. Como as pedras pretas marcadas não são muito importantes, Preto tem boa forma: Branco não tem uma boa maneira de combinar os cortes C e D.
+
+[wrong]
+
+[p100-7]
+
+Descer em B é coisa de quem não enxerga longe.
+
+[p100-8]
+
+Branco 2 pode causar problemas agora ou no futuro, em E ou F.

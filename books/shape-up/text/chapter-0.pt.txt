@@ -1,0 +1,273 @@
+# Introdução: O alcance da forma
+
+## O que é forma?
+
+Os jogadores fortes de go têm em seu arsenal muitos padrões fixos de jogo. Embora forma (em japonês, *katachi*) possa significar qualquer padrão que apareça com regularidade no tabuleiro, convém restringir um pouco a ideia. As ideias de forma de maior valor imediato são as que revelam a posição dos *pontos vitais*. Um ponto vital é um lugar decisivo. Se você o ocupar, isso por si só lhe dará um bom resultado, não por alguma mágica, mas pela própria natureza da posição.
+
+Isso é muito importante na prática: do ponto de vista da leitura, jogar no ponto vital é olhar só um lance à frente! Os jogadores fortes conseguem jogar bem sem pensar muito, aparentemente, só por se concentrarem na forma correta (o que não quer dizer que a leitura profunda não tenha lugar no go).
+
+Para começar, há uma pequena coleção de provérbios de go que ajudam a reconhecer esses pontos vitais da forma. (Veja o índice de provérbios na p. 216 do livro.) São heurísticas, não regras rigorosas, e por isso é melhor estudá-los junto com suas exceções: o metaprovérbio diz “cuidado ao aplicar provérbios às cegas”.
+
+## Qual é a relação de joseki e tesuji com a forma?
+
+Ao aprender a tática básica do go, a pessoa logo descobre que os pontos de corte são cruciais. Algum tempo depois, o estudo de problemas de *tesuji* mostra que certas jogadas padrão podem render grandes ganhos táticos, em especial as que se aproveitam da falta de liberdades. As jogadas de boa forma podem ser menos extremas ou dramáticas do que as tratadas sob o título de *tesuji*, e mesmo assim oferecer vantagens importantes. As oportunidades de jogar um *tesuji* surgem só umas poucas vezes numa partida entre adversários equilibrados, mas a boa forma é exigida o tempo todo.
+
+Antes de estudar forma, a maioria dos jogadores já terá topado com algumas aberturas fixas, chamadas em japonês de *joseki*. *Joseki* são sequências padrão, incluindo as aberturas de canto convencionais. São padrões que foram avaliados pelo consenso dos profissionais.
+
+Uma dada sequência de *joseki* abre caminho por muitas variações possíveis, algumas das quais são descartadas como fracassos táticos evidentes. Normalmente, muitas outras variações são rejeitadas por serem má forma: algumas das pedras dos jogadores são ineficientes ou redundantes, um dos grupos criados não tem forma de olho suficiente ou é difícil de desenvolver, e assim por diante.
+
+## Objetivos deste livro
+
+• Explicar quais pontos são vitais em determinadas formas.
+
+• Mostrar como se consegue boa forma, e como se explora a má forma, em situações de luta.
+
+• Integrar os provérbios de forma ao seu conhecimento de go.
+
+• Olhar por trás dos provérbios, até um outro nível de mecanismos mais explícitos, para fornecer material de apoio e explicar as exceções.
+
+• Derrubar a barreira entre os pontos de vista do *tesuji* e do *joseki*, ligando as intuições puras ao conhecimento aprendido.
+
+• Desmistificar muitos *tesuji* comuns.
+
+• Ajudar o leitor a visualizar como e onde um *tesuji* pode vir a acontecer, um requisito para quem é *dan*.
+
+• Discutir a escolha da variação num ponto de um *joseki*, quando as razões táticas sozinhas não são um guia suficiente.
+
+• Tratar, pelo caminho, das questões de *suji*, ou estilo correto, cobrindo parte do conteúdo dos muitos textos sobre “*kata* e *suji*” da literatura japonesa.
+
+• Contribuir para a teoria local e crítica do go, tentando listar sistematicamente as possibilidades de um padrão, com critérios para escolher entre elas.
+
+• Desenvolver no leitor um respeito arraigado pelos princípios da boa forma (por exemplo: conecte, mas continue leve e flexível; não preencha suas próprias liberdades sem um motivo muito bom; desenvolva-se depressa, mas leve em conta também a forma de olho).
+
+• Oferecer uma obra de referência sobre forma (há um índice de formas e um índice de provérbios no final, para ajudar você a consultar padrões específicos).
+
+• Mostrar em ação o método comparativo de estudo do go.
+
+## O que devo estudar no meu nível?
+
+Entre 10 *kyu* e 5 *kyu*, você provavelmente deve se concentrar em reconhecer as formas padrão quando elas aparecem em suas próprias partidas, ou reproduzir partidas de profissionais à procura delas. Pode ser difícil entender por que os erros de forma são jogadas ruins enquanto você não tiver estudado também os conceitos básicos de forma. Em especial, o estudo de *joseki* nesse estágio pode parecer pouco recompensador, pura e simples decoreba.
+
+A resolução de problemas, primeiro sobre o básico de vida e morte e depois sobre táticas mais gerais, sob o título de *tesuji*, provavelmente vai parecer mais atraente para quem quer passar de 10 *kyu*. Depois de resolver bastantes problemas da literatura de go, você deve começar a encontrar os pontos vitais nas formações. Este livro pode servir de referência para essas formas padrão.
+
+O longo exemplo de *joseki* estudado nesta Introdução é adequado para jogadores de cerca de 5 *kyu* ou mais fortes. Você pode usá-lo como um teste para diagnosticar o que já sabe. Se de início não tirar muito proveito dele, é provável que deva ler antes algumas das seções mais simples (veja abaixo).
+
+## A abordagem deste livro
+
+Os livros de *joseki* são organizados por variação; os de *tesuji*, de uma de duas maneiras: pela forma de base ou pela função (como no *Fujisawa Shuko Tesuji Dictionary*, a atual obra de referência). Nenhuma dessas estruturas favorece uma leitura fluente, mas elas são adequadas para obras de consulta. Nós normalmente adotamos uma combinação das abordagens por forma e por função.
+
+## Como estudar este livro
+
+Algumas pessoas vão ler esta obra inteira como se lê um livro (se você for *dan*, talvez goste disso), quem sabe alternando com um livro de *tesuji*. Há cinco partes principais, cada uma começando um assunto novo, e dentro delas os capítulos em geral vão ficando mais difíceis. As partes também ficam mais difíceis à medida que o livro avança. Cada capítulo é dividido em seções curtas, cada uma sobre um tópico específico. Há ainda três séries de problemas, a terceira bem mais difícil que as outras.
+
+Você também pode achar útil estudar um destes “cursos” de forma. Pode usar estas listas de seções como a nossa indicação de dificuldade.
+
+**Primeira leitura (curso de 10 kyu):**
+
+• 1.1, 1.2, 1.3.
+
+• 2.1 a 2.5.
+
+• 3.1, 3.4, 3.5B, G e M.
+
+• 4.1, 4.2, 4.4, 4.5, 4.6.
+
+• 5.1, 5.3, 5.4.
+
+• Primeira metade da Série de problemas 1.
+
+• 7.1, 7.4, 7.5, 7.6.
+
+• Os seis primeiros problemas da Série de problemas 2.
+
+• 11.1.
+
+• 13.1, 13.2, 13.4.
+
+**Segunda leitura (curso de 5 kyu):**
+
+• Introdução.
+
+• 1.4, 1.5.
+
+• 2.6.
+
+• 3.2, 3.3.
+
+• 4.3, 4.7, 4.8, 4.9.
+
+• 5.2, 5.5, 5.6.
+
+• 6.1, 6.3.
+
+• O restante da Série de problemas 1.
+
+• 7.2, 7.3, 7.7, 7.8.
+
+• 8.1, 8.2, 8.3.
+
+• 9.1.
+
+• O restante da Série de problemas 2.
+
+• Capítulo 10.
+
+• 11.2, 11.4.
+
+• 12.4.
+
+• 13.3, 13.7.
+
+• 14.1, 14.2.
+
+**Terceira leitura:**
+
+• 3.5.
+
+• 6.2, 6.4.
+
+• 8.4, 8.5.
+
+• 9.2, 9.3.
+
+• 11.3, 11.5.
+
+• Capítulo 12.
+
+• 13.5, 13.6.
+
+• Capítulos 14 e 15.
+
+• Série de problemas 3.
+
+**Referências**
+
+Seria proveitoso ler este livro em paralelo com *Tesuji*, de James Davies (Kiseido), *Get Strong at Tesuji*, de Richard Bozulich (Kiseido; este livro tem muitos exemplos de *suji* correto), *Tesuji and Anti-Suji of Go*, de Eio Sakata (Yutopian), e *Proverbs*, com tradução de Max Golem (Yutopian). Para uma introdução geral ao go, leia *Teach Yourself Go*, de Charles Matthews (Hodder & Stoughton/NTC), que dá base suficiente para começar este livro. No texto, fazemos referência a ideias de Bruce Wilcox; *EZGO – Oriental Strategy in a Nutshell* (Ki Press, ISBN 0-9652235-4-X), escrito com Sue Wilcox, é um livro representativo.
+
+## Um exemplo tratado ao estilo joseki
+
+O restante desta Introdução trabalha um único padrão de abertura. Essa abordagem é típica dos livros de *joseki*: pega-se uma única abertura de canto e discute-se uma série de variações. Você pode seguir lendo para ter uma noção do alcance geral das ideias de forma, e exemplos de alguns provérbios básicos, no contexto da tomada de decisões. Há, portanto, a desvantagem de não haver uma única conclusão ou ideia central. Isso explica em parte por que não é esse o caminho adotado na maior parte do resto do livro. Em geral, pegamos um padrão e o examinamos em vários contextos. Assim há alguma base para o raciocínio comparativo, e um pouco mais de dogmatismo.
+
+São dadas referências ao texto principal, caso em algum momento você queira acompanhá-las, e vários provérbios aparecem destacados assim, como **este**.
+
+[p4-1]
+
+Esta é uma sequência normal num canto ocupado primeiro por Preto, no ponto 3-3. É relativamente simples: o controle do canto por Preto não é contestado, enquanto Branco joga para evitar formar um grupo fraco. O grupo branco exerce então influência no centro.
+
+Fica decidido cedo que o canto é de Preto, e depois disso pode-se dizer que os dois jogadores estão “fazendo forma”.
+
+Por trás até mesmo de um desenvolvimento tão corriqueiro pode haver dezenas de variações. Vamos ver um bom número delas no restante desta introdução, como maneira de percorrer as facetas da ideia de forma.
+
+Outros padrões de 3-3 relacionados estão nas seções 1.4, 1.5, 3.1 e 3.3.
+
+**Perda imediata da boa forma**
+
+[p4-2]
+
+Para começar com um exemplo fundamental: a escolha de Branco para o lance 3, aqui, é má forma. Com 4, Preto aplica o provérbio **jogue hane na cabeça de duas pedras**. Depois disso, Branco não consegue um bom resultado nesta parte do tabuleiro.
+
+Se é comum você deixar isso acontecer com as suas pedras, provavelmente dá para melhorar na hora evitando esse tipo de resultado.
+
+Este provérbio e outros relacionados são estudados no Capítulo 4.
+
+**Jogando por uma forma leve**
+
+[p5-1]
+
+Há outra possibilidade reconhecida para Branco 3. Branco pode fazer o salto de um mostrado neste diagrama. Branco precisa entender o propósito deste lance. Quando Preto joga 4 como mostrado, Branco não vai conseguir conectar solidamente as duas pedras. Por isso, Branco 3 é uma forma chamada *leve*.
+
+A principal razão para preferir uma forma leve (seção 2.6) é que ela facilita as tarefas de defesa. Um erro característico dos jogadores amadores é fazer forma *pesada*: desenvolver grupos sem dar a devida atenção às necessidades de defesa que eles terão no futuro.
+
+Esse problema se manifesta de várias maneiras: relutância em sacrificar pedras, mesmo as que não têm grande importância estratégica; uma atitude gananciosa nas invasões, sem admitir que o adversário mereça pelo menos algum território; jogadas de redução fundas demais, que acabam tendo de lutar pela vida; conexões sólidas em excesso e grupos pouco desenvolvidos por um medo descabido de cortes ou invasões futuras.
+
+Os jogadores fortes gostam de sacrificar pedras. Conseguem fazer isso com sucesso por várias razões: entendem quais pedras podem ser sacrificadas e quais são essenciais; têm boa técnica para tirar o máximo de um sacrifício; avaliam com precisão a posição resultante; e têm um olho afiado para o uso posterior das pedras entregues.
+
+[p5-2]
+
+Normalmente Branco joga 5 e 7 por fora, como neste diagrama, e trata a pedra branca marcada como um possível sacrifício.
+
+[p5-3]
+
+Se Branco se esforçasse mais para salvá-la, como neste diagrama, iria se meter imediatamente numa luta difícil quando Preto cortasse com 8.
+
+**Táticas para o jogo de perto**
+
+[p6-1]
+
+Outra possibilidade para Preto, a jogada de grampo 2, nem sempre é uma forma forte e confiável.
+
+[p6-2]
+
+Branco pode tentar 3 e 5. E agora, o que faz Preto?
+
+[p6-3]
+
+Preto 10, neste diagrama, se mete em apuros na hora. É realmente perto demais. Branco 23 prende Preto numa rede.
+
+[p6-4]
+
+Seria melhor saltar para trás. Aqui a luta é mais complexa, mas parece que o plano de Branco é descabido.
+
+Mais sobre o grampo nas pp. 29, 31 e 62 do livro.
+
+**Quais são as minhas opções?**
+
+[p6-5]
+
+Voltando agora um pouco atrás: que escolha tinha Preto para responder ao “toque de ombro” de Branco em 1? Que tal A, B ou C?
+
+Esses são exemplos de jogadas raramente consideradas nos livros. Duas delas são bem ruins; uma delas apareceu numa partida de alto nível jogada por um mestre do ponto 3-3.
+
+Seria uma tarefa enorme listar as variantes imagináveis de um *joseki*, ou mesmo as perguntas razoáveis a fazer. A única certeza é que as jogadas correntes nas partidas profissionais de uma determinada época foram cuidadosamente consideradas.
+
+**A extensão ortodoxa**
+
+[p7-1]
+
+Preto 2 vem de partidas profissionais, embora não seja muito comum. Este desenvolvimento é o esperado. Branco 5 aplica o provérbio **de um muro de duas pedras, estenda três**; às vezes também se poderia jogar em A. Esta foi a jogada de Sakata, 9 *dan*, vista na disputa do título Judan de 1969 contra Otake. Naquele contexto, Branco 5 não era possível.
+
+**Capturando uma pedra de corte**
+
+[p7-2]
+
+A escolha B é má forma. Branco pode criar dois pontos de corte com 3. Preto não tem escolha senão jogar 4, para não ser cortado nitidamente em dois.
+
+Branco pode agora cortar de um lado ou de outro, dependendo da posição geral. Aqui Branco pode tomar o canto.
+
+[p7-3]
+
+Com uma escada favorável, Branco também pode jogar pelo lado de fora. Os dois resultados são bons, considerando que Preto começou aqui.
+
+[p7-4]
+
+Preto faz bem em obedecer ao provérbio **capture a pedra de corte**. Se Preto 6 conectar como mostrado aqui, o resultado é uma forma pior do que capturar a pedra e entregar o lado de fora.
+
+A captura de uma única pedra, muitas vezes chamada de *ponnuki*, pode ter um valor alto. Ela pode criar forma de olho, ou influência; e normalmente é fácil desenvolvê-la em mais de uma direção.
+
+Dissemos que o jogo de Preto foi um erro. E foi mesmo. Entregar o canto é uma perda séria, e a boa forma de Branco custa caro demais a Preto.
+
+O quadro da seção 1.2 discute o valor proverbial (30 pontos) do *ponnuki*.
+
+**Um uso ardiloso da simetria**
+
+[p8-1]
+
+A resposta C é, na verdade, uma autêntica jogada-armadilha. Ela visa a esta situação, em que Preto 6 garante a vida no canto (um caso do provérbio **preserve a simetria**).
+
+Agora Branco não consegue impedir que Preto viva ou se conecte com o exterior. A esperança de Preto é que Branco se complique do lado de fora.
+
+[p8-2]
+
+A forma de *contato-bloqueio* é boa, neste caso, se Branco quiser jogar por território. Branco pode acabar tomando o canto, mas precisa ter muito cuidado para não ser encerrado.
+
+[p8-3]
+
+Outra maneira de Branco lidar com essa jogada-armadilha é aplicar a forma de *contato-extensão* com 5 e 7 e fazer uma pinça com 15. No entanto, Branco 13 é *empurrar por trás*, o que em geral é mau estilo; e a pedra preta no lado esquerdo poderia contra-atacar com força, mais adiante.
+
+**Uma discussão sobre o futuro**
+
+[p8-4]
+
+[p8-5]
+
+Não se pode obrigar o adversário a responder. A forma que Preto faz no primeiro diagrama com 1 e 3, quando Branco ignora 1, é melhor que a forma do segundo. Há um ponto fraco concreto, “x”, que se pode ver, ligado à possibilidade de Branco jogar em A, ao que Preto gostaria de responder solidamente em B.

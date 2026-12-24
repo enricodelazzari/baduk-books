@@ -1,0 +1,125 @@
+# Capítulo seis: Barrando a passagem
+
+## 6.1 Saias abertas e jogadas rastejantes
+
+As jogadas na quarta linha são muito usadas no go moderno, apesar da *saia aberta* que deixam na segunda linha. Elas dão mais ênfase à influência que ao território. Ter a forma apropriada para barrar é essencial, já que só o jogo de ataque não basta.
+
+[p72-1]
+
+Branco deslizou por baixo de uma jogada na quarta linha. Como a partida deve continuar?
+
+[p72-2]
+
+Preto normalmente recua com uma diagonal em 1. Cabe então a Branco o trabalho de fazer boa forma. A “estranha diagonal” em 4 é apropriada, depois que Preto respondeu a 2 com 3. Ela procura fazer uma boa forma de olho em 5. Se Preto negar a Branco essa chance, como mostrado, Branco 6 e 8 garantem a Branco uma forma razoável.
+
+[p73-1]
+
+É um erro de principiante saltar para dentro em 2 neste tipo de posição. O território na borda é menos importante que a forma de olho, até o final de jogo. Preto 5 é forte, e Branco fica com uma fraqueza em A.
+
+[p73-2]
+
+Outro erro é partir para a violência com Preto 1, para fechar a borda. Branco normalmente vai ficar bem contente em sacrificar à direita, para ganhar um *ponnuki* e segurança para um grupo à esquerda, dentro da antiga estrutura de Preto.
+
+[p73-3]
+
+Se a situação exigir, Preto pode barrar o avanço de Branco na segunda linha. Como mostrado aqui, Preto tem pouca chance de atacar o grupo de Branco, que se fortaleceu com jogadas à direita. Faz sentido, portanto, tratar a pedra marcada com leveza, com 1 e 3. Preto se contenta em assegurar o canto da esquerda, em *sente*.
+
+## 6.2 Toupeiras e submarinos
+
+[p74-1]
+
+Jogadas sem apoio na segunda linha, como Branco 1, A, B ou C aqui, têm sido chamadas em inglês de “jogadas submarino”. Elas vão de jogadas-armadilha a técnicas de invasão propriamente ditas.
+
+[p74-2]
+
+Os japoneses falam em jogadas “toupeira” ou “de bainha”, sendo estas últimas jogadas como Preto 1 na barra da saia.
+
+[p74-3]
+
+Jogar por cima constrói uma forma forte e mantém Preto baixo.
+
+[p74-4]
+
+Recuar correndo com um salto de cavalo constrói influência, mas custa território.
+
+[p74-5]
+
+A jogada diagonal pode levar a táticas afiadas. Preto poderia escapar com 10 em 15, tendo apenas um olho falso pela captura de Branco 1; Preto 10 aqui é uma ideia nova. Repare na jogada 7, que chega mais longe do que chegaria uma conexão sólida.
+
+[p74-6]
+
+Buscar o confronto com Branco 1 pressupõe que 2 fracasse. Quando Branco 3 é uma boa ideia, presume-se que Preto jogue 2 em 4 de imediato. (Cf. seção 4.9.)
+
+[p75-1]
+
+Com esta outra jogada mirando a saia aberta de um ponto 4-4, Preto tem espaço para uma vida confortável no canto.
+
+[p75-2]
+
+Branco normalmente vai defendê-la, como aqui.
+
+[p75-3]
+
+Branco também pode jogar em contato. Aqui Preto está perto de viver, jogando em seguida A ou B. Branco tem a opção de jogar 3 em 4 nesta linha (cf. seção 15.1).
+
+[p75-4]
+
+Aqui Branco tenta tornar Preto pesado com o contato diagonal em 1. A jogada correta de Preto aqui é jogar 2 em 3; tomar o lado de fora traz o risco de um grupo pesado. Depois de 5, Preto escolhe entre A, B e C. O *atari* em D deve ser evitado, em nome das possibilidades no canto.
+
+[p75-5]
+
+É raro que a aproximação 1 deste diagrama seja boa; mas neste contexto ela parece ser a certa. Depois de Preto 1, Preto em A, no canto, seria eficiente, por isso Branco 2 bloqueia o caminho. Mas então Preto 3 combina ataque e defesa com perfeição, pondo em dúvida a segurança da pedra branca marcada.
+
+## 6.3 Jogadas de meio bloqueio
+
+As ameaças de barrar são uma classe importante de jogadas práticas. Muitas vezes elas contam como *quase sente*: têm uma continuação de peso.
+
+[p76-1]
+
+Na posição mostrada aqui, Branco 1 mira primeiro o ponto A e depois, quando Preto responde em 2, deixa algumas possibilidades residuais em B.
+
+[p76-2]
+
+Este Preto 1 é um erro.
+
+[p76-3]
+
+Às vezes a diagonal Branco 1 ganha mais influência do que a simples curva, um ponto à esquerda. Mas, neste caso, Branco abre mão da maior parte das chances de uma jogada posterior em A.
+
+[p76-4]
+
+A continuação em 1, aqui, teria de se combinar com outras pedras perto dos pontos “x” para justificar essa escolha.
+
+[p76-5]
+
+O salto de cavalo de Branco 1, aqui, pode ser visto como uma estratégia central. Preto provavelmente desliza para 2.
+
+[p76-6]
+
+Cortar aqui deve acabar se revelando uma jogada excessiva, já que depois de 4, 6 e 8 Preto precisa cuidar bem do canto.
+
+## 6.4 Usando a quarta linha
+
+[p77-1]
+
+Esta sequência ocorreu muitas vezes em partidas profissionais. Qual é o sentido de Branco 3? A ideia normal aqui é jogar em A, para assegurar uma base definida ao grupo branco; e isso também é comum.
+
+[p77-2]
+
+A ideia é saltar em 2 como resposta a Preto 1. Então Branco em A é uma jogada de meio bloqueio, à qual Preto quase certamente responderá em B. Essa troca faria muito para neutralizar a influência da pedra preta marcada. Preto normalmente defende o lado esquerdo, e Branco toma a iniciativa. De todo modo, aqui Branco não está tão preocupado com pontos na borda de baixo.
+
+[p77-3]
+
+A lógica de jogar na quarta linha inclui o uso da rasteira da seção 5.4, como Preto 1 aqui, para selar a borda, antes de jogar por uma estrutura com 3. Assim que Branco invadir em A, a diferença será perceptível.
+
+[p78-1]
+
+Branco joga 1 para viver dentro da estrutura de Preto. Depois de Branco 3, Preto se estende até 4 em busca de boa forma, mas isso deixa escapar uma oportunidade. Branco 5 desvaloriza tranquilamente a posição de Preto, embora reste a chance de Preto jogar em A.
+
+[p78-2]
+
+Preto poderia ter jogado a rasteira 1 aqui. Se Branco resistir com 2, Preto 3 deixa Branco em apuros. Há chances táticas para Branco em A e B; mas Branco não pode esperar um bom resultado com pedras tão fracas aparecendo numa fase inicial da partida.
+
+[p78-3]
+
+Uma história sobre a posição anterior, da disputa de 1997 entre Macfadyen e Matthews. Matthews tinha visto Branco 1 numa partida entre Macfadyen e Janssen, elogiado por Miyamoto Naoki, 9 *dan*. Esta variação é dada por Miyamoto como boa para Branco (portanto, a invasão imediata de Preto 4 não é sensata). Anotar ideias de forma novas é uma maneira de se preparar contra jogadores fortes.

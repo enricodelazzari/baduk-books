@@ -1,0 +1,181 @@
+# Capítulo quinze: Sabaki
+
+O conceito de *sabaki* é um dos mais importantes desenvolvidos na tradição japonesa do go profissional.
+
+[p192-1]
+
+Este exemplo apareceu na seção 13.3. Branco deveria ter planejado como jogar antes de chegar a esta posição. Preto jogou uma pedra a mais, a marcada, para cobrir o possível corte na formação de contato-extensão. Depois disso, as pedras brancas marcadas são, na visão de Branco, *pedras descartáveis, que não são essenciais*, e podem ser sacrificadas. Isso porque elas já não têm relação com um corte.
+
+[p192-2]
+
+Branco imagina uma continuação para enfraquecer a pedra preta no lado inferior. Esta é uma ideia de *sabaki*.
+
+[p192-3]
+
+[p192-4]
+
+Em contraste, se Branco tentar se agarrar à pedra isolada quando Preto jogar *atari*, Preto 5 é forte. O resultado de Branco é pior do que antes.
+
+## 15.1 Um padrão fundamental
+
+[p193-1]
+
+Quando Preto fechou o canto desta maneira, ou com uma pedra em um dos pontos “x”, Branco muitas vezes entra no ponto 4-3. Se Preto bloquear por fora (cf. seção 11.4), Branco 3 (contra-*hane*) é jogado como uma possível pedra descartável.
+
+[p193-2]
+
+Esta captura imediata por Preto leva a um resultado que bem pode ser ruim no conjunto. Depois de 19, Branco vai romper para fora em A, ou capturar três pedras.
+
+Neste padrão, a jogada 3 de Branco muitas vezes depende de várias outras ideias de *sabaki*.
+
+[p193-3]
+
+Esta maneira de jogar para Preto visa capturar mais pedras. No entanto, Branco conserva a flexibilidade depois de 6.
+
+[p193-4]
+
+Mau jogo de Branco.
+
+[p193-5]
+
+[p193-6]
+
+Dependendo das circunstâncias, Branco deve usar o potencial das pedras no canto de maneiras como estas. Branco precisa prever tudo isso desde o começo.
+
+[p194-1]
+
+Jogando *atari* em 4, Preto pode conseguir tornar Branco pesado; em todo caso, Branco não vai poder usar táticas de sacrifício da mesma maneira que acabamos de ver. Preto tenta negar a Branco a chance de jogar *sabaki*.
+
+[p194-2]
+
+Os pontos-chave nesta forma são A, B e C. Branco precisa de um plano baseado em um deles.
+
+[p194-3]
+
+O grampo 1 é a maneira de Branco viver depressa. Aqui Branco está vivo no canto.
+
+[p194-4]
+
+Se Preto resistir com 2, Branco mais uma vez rompe o fechamento de canto, em *sente*.
+
+[p194-5]
+
+[p194-6]
+
+Com a pedra branca marcada já no lugar, Branco 1 e 3 são boa forma. Agora nenhuma das duas jogadas de *atari* de Preto em 4, como mostrado, funciona bem.
+
+Vale a pena lembrar o padrão da pedra marcada com Branco 1 e 3 (chamado de contra-*hane*). Ele será visto de novo na seção 15.2.
+
+[p195-1]
+
+Outras ideias aqui dependem muito do contexto. A jogada no nariz constrói influência ao longo do lado superior.
+
+[p195-2]
+
+O corte em 1 pode ser uma maneira de construir influência central.
+
+[p195-3]
+
+Na continuação de uma sequência do jogo profissional, as três pedras marcadas são usadas como sacrifício para construir no centro. Preto 12 é a forma correta.
+
+[p195-4]
+
+Preto 12 jogado aqui é em geral má forma, e Branco vai ganhar jogadas extras por fora, porque Preto agora sofre com a falta de liberdades.
+
+[p195-5]
+
+No caso do fechamento de um (pedra marcada), Branco normalmente corta antes de tudo. A ideia é sacrificar duas pedras e ainda deixar Branco 5 do lado de fora. Isso é sugerido pelo triângulo vazio que deixa a Preto.
+
+[p195-6]
+
+Quando Branco salta para fora em 13, este grupo pode viver com mais uma jogada no canto, e tem um olho definido ali.
+
+## 15.2 Um exemplo em grande escala
+
+[p196-1]
+
+Esta é uma posição de uma partida amadora. O que a torna interessante são as jogadas de chapéu de Preto (as pedras marcadas). Com elas, Preto conseguiu uma expansão muito rápida da estrutura no lado inferior. Branco precisa achar uma maneira imediata de lidar com o tamanho dela. Branco A, Preto B é bom demais para Preto. Branco precisa achar um plano de invasão ou de redução.
+
+A ideia de Preto pode ser solta demais aos olhos de um profissional, mas pressiona Branco a achar boas jogadas cedo na partida.
+
+[p196-2]
+
+Dado o tema da seção 15.1, é natural dar alguma atenção a esta invasão em 4-3. Branco também deveria pensar na invasão em 3-3 (Branco 1 em 3). Ambas são medidas normais a tomar. Depois de Branco 5, o canto direito de Branco se tornou bastante grande. A posição não é tão fácil de avaliar depois de Preto 6; mas será que esta variação vai mesmo acontecer?
+
+[p197-1]
+
+Preto tem aqui a opção de fazer a invasão parecer uma invasão em 3-3, jogando 4 desta maneira. Então as pedras marcadas de Branco se tornam fracas. Deve ser fácil para Preto construir o centro atacando-as.
+
+Reconhecemos, portanto, um problema com as duas invasões comuns: elas oferecem a Preto opções para escolher, uma das quais é fácil de jogar.
+
+[p197-2]
+
+As jogadas de redução nos pontos marcados “x” estão na profundidade sugerida pela seção 9.3. No entanto, elas não parecem ter um grande efeito sobre Preto.
+
+[p197-3]
+
+Seguindo a ideia, também da seção 9.3, de inclinar uma jogada de redução para o lado mais fraco, pode-se chegar a esta sugestão. Branco 1 vai um pouco mais fundo, tendo em mente a jogada 3 para cortar o salto de cavalo. Isso de fato ataca diretamente a forma mais fina de Preto. É preciso dizer, porém, que a forma de Branco também tem defeitos. Preto vai empurrar imediatamente para o centro.
+
+[p198-1]
+
+Esta é a sequência real da partida. Preto está indo bem. Branco 3 em 4 seria uma jogada pesada, e provavelmente se meteria em apuros à medida que Preto jogasse lances que ameaçam também o canto esquerdo. Porém, Branco 3 aqui ainda deixa problemas no manejo do grupo. Do ponto de vista da direção, é claro que a luta está acontecendo perto da força de Preto, e não perto da posição preta mais fina à direita. Branco está lutando no lugar errado.
+
+[p198-2]
+
+Branco escolheu a jogada de contato 1, mas o resultado não foi bom. Isso poderia ter sido previsto com base na seção 15.1: este padrão provavelmente só funciona muito bem para Branco na presença de uma pedra branca em W. Esta é uma pista.
+
+Vamos oferecer uma resposta “correta” para Branco na posição inicial. Até agora, as jogadas experimentadas para Branco parecem ou ser ineficazes, ou oferecer a Preto opções demais. O que se requer é uma jogada num ponto-chave, que portanto tenha um efeito sobre Preto, mas que torne a escolha posterior de Preto sobre a direção do jogo menos importante do que nas variações mostradas até agora. No caso das invasões consideradas até aqui, Preto conseguiu obter um bom resultado bloqueando do lado correto.
+
+A escolha entre invasão e redução aqui se decide em favor da invasão. Essa decisão deve ser uma questão de ir eliminando as jogadas ineficazes, por exemplo reduções rasas demais do ponto de vista da contagem (seção 13.7), e de favorecer o exame de invasões que se ajustem às ideias das seções 13.2 a 13.6. Provavelmente há uma real dificuldade, para jogadores abaixo do nível de amador forte, em jogar metodicamente numa posição dessas.
+
+[p199-1]
+
+Examinemos esta escolha de Branco 1. Consideramos que esta ideia é a melhor jogada do ponto de vista conceitual. Um dos objetivos é a sequência mostrada, relacionada à seção 15.1 (Branco também pode deslizar até o ponto 10-2). Por outro lado, Branco 1 prepara também uma jogada em 2. Preto não vai conseguir impedir que Branco faça *sabaki*.
+
+[p199-2]
+
+Preto 6 aqui não é bom para Preto quando a pedra branca marcada já está em posição. Podemos ver isso como Branco usando a ideia de *miai* da seção 13.3. Branco 1 é o ponto-chave: ele se relaciona bem com esta tática de contra-*hane* no lado, e também com uma tática de corte cruzado no canto. Não é tão mau oferecer a Preto opções que são *miai* de verdade, em vez de uma escolha clara.
+
+[p199-3]
+
+Se Preto, de maneira simplória, tomar uma pedra branca com 6 e 8, Branco vai poder empurrar para o centro desta forma. A troca das pedras marcadas é um ponto negativo para Branco, mas a grande perda de Preto à esquerda é evidente.
+
+[p200-1]
+
+[p200-2]
+
+Neste caso, o contato diagonal 2 não é boa forma para Preto. Branco 3 e 5 não deixam a Preto nenhuma maneira muito boa de se defender tanto de A quanto de B.
+
+[p200-3]
+
+É, portanto, natural que Preto se aproxime pelo outro lado, como neste diagrama. Agora Branco tem uma chance de explorar a posição bastante fina de Preto no centro. No entanto, atravessar cortando diretamente não é o caminho.
+
+[p200-4]
+
+Branco faz um corte cruzado com 3 e 5. Isso deixa as pedras de Branco bem colocadas, e as pedras de Preto no centro parecendo distantes demais da ação. Há um bom número de variações. Mas talvez o leitor tenha a sensação de que as coisas estão começando a correr bem para Branco.
+
+Não seria razoável que Branco esperasse anular a estrutura inteira, mas tomar um grande canto melhoraria muito a posição de Branco.
+
+[p201-1]
+
+Esta é agora a melhor maneira de Preto jogar. Branco precisa jogar 9 para conectar com o exterior, e então Preto 10 toma território de maneira limpa. No entanto, o canto de Branco se tornou substancial: quase 20 pontos.
+
+[p201-2]
+
+Preto 10 aqui é um erro importante (vai contra a teoria da seção 13.2 e a forma da seção 7.4). Branco tem um truque de final de jogo: Branco A, Preto B, Branco C.
+
+### O sentido de sabaki
+
+Talvez seja mais fácil reconhecer o *sabaki* do que defini-lo. Ele é um objetivo, não um tipo de forma. Sua principal característica é que, com uma sequência de *sabaki*, você pode jogar onde o adversário já é forte e obter um resultado útil. A técnica mais comum é a criação deliberada de pedras descartáveis; e o objetivo é um resultado final (a “resolução”): uma forma leve, um grupo vivo ou o enfraquecimento de algumas das pedras do adversário. Naturalmente, isso também exige habilidade, além de boas intenções.
+
+Quando você aprende a capturar, é um soldado no tabuleiro de go. Quando aprende a contar, se torna um homem de negócios. O conhecimento da forma e do *tesuji* faz de você um engenheiro, ciente das questões estruturais na construção dos grupos. Mas o domínio do *sabaki* qualifica você como um alquimista, capaz de transformar a natureza fundamental das posições.
+
+### Visão geral
+
+Os jogadores de go, ou pelo menos os mais reflexivos entre eles, muitas vezes exprimem um anseio por uma compreensão melhor e mais abrangente do jogo. Em alguns casos, isso chega a ser uma genuína fome intelectual por explicações. Os autores de livros de go podem adotar a atitude de que pedir a lua é muito bonito, mas um tanto irrealista: o go é uma questão complexa, seu domínio tende a excluir todas as outras considerações da vida, pelo menos por um tempo, e não há estrada real.
+
+Os jogadores amadores, como os dois autores deste livro, podem ter para com a habilidade no go uma atitude mais prazerosa do que é possível para os jogadores profissionais, que de fato dependem dela para viver. Por exemplo, numa partida profissional, boa forma e técnica são pressupostas dos dois lados. Simplesmente fazer a forma correta em geral não basta para ganhar: as jogadas corretas sozinhas não são suficientemente decisivas. Um jogador como Otake Hideo, que dá grande valor à forma, precisa respaldá-la com profundos recursos de combatividade. De fato, sua longa carreira no topo atesta a validade de sua abordagem, um comentário que precisa ser matizado apontando os êxitos de outros jogadores que, por exemplo, confiam mais na avaliação da posição ou na leitura. Mas, para os amadores, concentrar-se na boa forma e nos pontos vitais, deixando o adversário cometer erros de forma ou empurrar a partida infrutiferamente para padrões sem vantagem correspondente, pode ser um grande passo à frente rumo ao domínio do bom jogo.
+
+Assim, a forma como tema pertence ao domínio dos grandes aspectos do go, necessários para progredir a níveis mais altos, mas não suficientes em si mesmos para se tornar forte. Outros pilares do jogo, desse tipo, são a direção do jogo, o julgamento, a leitura, a avaliação das trocas, a teoria da abertura. A força se abre em leque em muitas habilidades. Pode parecer a muitos jogadores que o poder na luta sem quartel é o senhor de todas elas. Quando as partidas esquentam até virar conflitos decisivos, isso pode ser verdade, se não houver mais nada que separe as posições dos jogadores.
+
+Na prática, uma luta pode se resumir à diferença de uma liberdade, ou a uma fração de forma de olho, ou a uma última chance desesperada de cortar. Mas não há nada de aleatório nisso. Não é preciso dominar a forma, basta apreender seus princípios básicos, para ver que essas questões são assunto de boa gestão e não devem ser deixadas à sorte.

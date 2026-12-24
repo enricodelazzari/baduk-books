@@ -1,0 +1,169 @@
+# Capítulo oito: Mistérios do contato-extensão
+
+## 8.1 Os pontos de corte comuns
+
+[p114-1]
+
+Este padrão de contato-extensão é jogado por Preto para ficar sólido e avançar através da linha de ganho. Mas na verdade ele deixa vários pontos de corte (A para Branco, D depois de Branco B, Preto C, e E para Preto).
+
+[p114-2]
+
+Jogadas-armadilha (o ponto de corte de Branco importa muito). Uma luta de *ko*, e Preto tem uma ameaça em A.
+
+[p114-3]
+
+Depois de Preto 14, Branco está em apuros aqui.
+
+[p115-1]
+
+Sair empurrando sem nenhuma sutileza costuma ser ruim para Preto (a não ser que Branco fique com a má forma ligada ao *hane* por causa de uma pedra preta num ponto “x”).
+
+[p115-2]
+
+A jogada diagonal 1 aqui, mais sutil e normalmente melhor, ameaça cortar em 3.
+
+[p115-3]
+
+Um truque tático para Branco nesta forma.
+
+[p115-4]
+
+Quando já tem a extensão, com a pedra marcada no lugar, Branco deve jogar 2 em vez de 3 ao ser cortado em 1, para evitar a superconcentração e deixar Preto com má forma. Branco agora tem jogadas forçantes em A ou B.
+
+[p115-5]
+
+Se Branco empurrar para cima, para o centro, Preto tem de jogar 2 por uma questão de brio. Agora Branco corta com 3, e Preto se defende em boa forma com 4. Branco 9 é uma ideia possível, que mira A e B.
+
+[p115-6]
+
+Branco 5 prepara uma tática de trava de *ko* (seção 5.6), mas Preto a evita. Preto agora tem de atacar com vigor no lado superior, já que Branco fez uma bela forma à esquerda.
+
+## 8.2 A dupla aproximação
+
+[p116-1]
+
+Preto 2 em resposta à segunda aproximação de Branco em 1 é uma abertura venerável. Preto 6 é bem seguro, já que Branco 1 está na terceira linha.
+
+[p116-2]
+
+Na maioria dos casos, esta sequência de corte é uma perda para Branco.
+
+[p116-3]
+
+A sequência padrão, com várias jogadas que poderiam facilmente passar despercebidas; por exemplo, Preto 10 em resposta a Preto 9 evita um possível corte.
+
+*Nota desta edição: no diagrama, 9 é jogado por Branco.*
+
+[p116-4]
+
+O sentido de 16 é impedir este ataque de grampo.
+
+[p116-5]
+
+Branco não deve dar *atari* (pedra marcada), senão o grampo falha: Preto 4 impede Branco A.
+
+[p116-6]
+
+Preto pode, em vez disso, jogar 1 para cobrir o ponto fraco no canto. Branco em 2 permite, portanto, que Preto fique com *sente*. Talvez seja difícil chamar Branco 2 de erro sem levar em conta o resto do tabuleiro.
+
+## 8.3 O ataque com pinça alta
+
+[p117-1]
+
+Preto 1 aqui é uma forma de ataque fundamental, quando por alguma razão Branco deixa de se estender ao longo do lado superior. Branco tem de decidir se é mais importante viver na lateral ou sair correndo.
+
+[p117-2]
+
+Qualquer uma, de A a E, pode servir de resposta conforme a ocasião.
+
+[p117-3]
+
+O mais usual é sair correndo com 2 e 4 neste diagrama. Mas isto exige alguma explicação.
+
+[p117-4]
+
+A explicação está no peep, jogado de acordo com a seção 7.7. O recurso de Branco com 2 e 4, para ficar com *sente*, é a razão pela qual Branco se resigna a fazer um triângulo vazio. Eis outro caso em que cabe empurrar para dentro do salto de cavalo (seção 7.6). Na verdade, Preto deveria jogar 3 em 4, para resistir.
+
+[p117-5]
+
+A resposta B implica que Branco terá de reagir passivamente a 5 aqui,
+
+[p117-6]
+
+pois a mesma ideia dá em má forma com 10 e numa luta de *ko* desesperada.
+
+[p118-1]
+
+Entre os modos de buscar a vida, Branco C é fácil de entender. Branco abre espaço para olhos, deixando a Preto alguns pontos de corte.
+
+[p118-2]
+
+Outra opção é o duplo *hane* com 6 aqui, saindo para o centro.
+
+[p118-3]
+
+Branco D pretende fazer um corte cruzado e depois viver na borda.
+
+[p118-4]
+
+Já que Preto 7 em A é um fracasso tático, e 7 em B leva Preto a uma forma ruim e um tanto pesada depois de Branco A, esta é uma tática razoável; Preto 7 deve alongar calmamente, como mostrado, e deixar as decisões para Branco.
+
+[p118-5]
+
+Deslizar até E é talvez o modo mais simples de Branco jogar.
+
+[p118-6]
+
+Ela já conta com Preto 3 e 5, que isolam uma pedra. Branco concedeu a influência central a Preto, mas os pontos A e B são agora meios úteis para Branco atacar a forma de Preto. Este último modo de jogar é o que mais se aproxima da ideia de risco calculado, a ser apresentada no começo do Capítulo 12. De qualquer modo, Branco deve pensar duas vezes antes de permitir que Preto ataque desta maneira.
+
+## 8.4 A pinça alta como boa forma
+
+[p119-1]
+
+A pinça alta é versátil e aparece em outras aberturas. Preto 2 aqui permite Preto 4 e 6, que a deixam perfeitamente colocada.
+
+[p119-2]
+
+Esta variante é fruto de pesquisa recente; Preto continuará em A ou B.
+
+[p119-3]
+
+Quando, em vez disso, Branco 7 invade o canto, depois de Preto 10 a pinça está num ponto de “centro de três pedras” (seção 4.6),
+
+[p119-4]
+
+como revela este diagrama.
+
+## 8.5 O ataque com pinça baixa
+
+[p119-5]
+
+Preto também poderia jogar 1 na terceira linha, talvez quando estiver um pouco mais forte no local.
+
+[p119-6]
+
+O modo padrão. Preto poderia agora fazer um peep em A ou B, mas parece precisar de uma jogada em C com bastante urgência.
+
+[p120-1]
+
+Branco não deve cair na armadilha de jogar 2 deste modo. A cunha de Preto em 3 é forte aqui.
+
+[p120-2]
+
+Branco 4 jogado deste modo significa que Preto corta em A ou B.
+
+[p120-3]
+
+Portanto, Branco 4 tem de ser jogado do outro lado, o que leva a complicações. Depois de 15, Preto tem uma escada (A) ou rede e espremida (B).
+
+[p120-4]
+
+Nesta outra variante, Branco não tem como romper o cerco de maneira razoável.
+
+[p120-5]
+
+Não funciona: Branco está simplesmente criando cada vez mais influência para Preto.
+
+A pinça baixa é mais severa para Branco, mas é uma forma pior e potencialmente uma jogada excessiva, já que a pedra de pinça pode sofrer um contra-ataque.
+
+Estas variantes táticas são, portanto, possivelmente enganosas. No jogo profissional, qualquer uma das pinças pode ser empregada, dependendo das exigências da posição no tabuleiro inteiro.

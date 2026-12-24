@@ -1,0 +1,361 @@
+# Capítulo dois: Noções básicas de forma
+
+## 2.1 Introdução: funções e comparações
+
+O Capítulo 1 mostrou algumas formas fortes e úteis, mas você também precisa de princípios. Os primeiros passos para entender a forma não vêm de olhar padrões específicos, mas da ideia de que certas jogadas funcionam bem, onde outras decepcionam.
+
+[p18-1]
+
+O salto de um de Branco 1 neste diagrama não permite que Branco mantenha as duas pedras pretas separadas: depois de Preto 6, Preto vai poder jogar em A ou em B.
+
+[p18-2]
+
+Mas a jogada diagonal 1 funciona perfeitamente.
+
+[p18-3]
+
+O salto de um é a maneira de defender as duas pedras marcadas,
+
+[p18-4]
+
+já que a jogada diagonal permite a Preto a ameaça de snapback em 2.
+
+[p19-1]
+
+Preto deve usar a jogada diagonal 1 para capturar as duas pedras brancas.
+
+[p19-2]
+
+Descer em direção à borda é desajeitado: Preto 3 se torna necessário por causa da ameaça de Branco A. Agora Preto não consegue capturar uma pedra branca na borda, uma grande jogada de final de jogo que também cria um ponto de corte.
+
+## 2.2 Triângulos vazios – todo mundo tem seu dia de glória
+
+[p19-3]
+
+Quem aprendeu como um axioma que o *triângulo vazio* – esta forma preta marcada, na qual o ponto A não está ocupado por uma pedra branca – é uma má forma pode se surpreender mais tarde ao descobrir que ele tem algumas vantagens possíveis. Do ponto de vista da seção 2.1, é uma questão de ver como ele atende às necessidades da posição.
+
+Para começar, duas razões pelas quais o triângulo vazio é considerado uma má forma.
+
+[p19-4]
+
+Primeiro, ele é ineficiente. Se Preto fizer a forma diagonal deste diagrama, as duas pedras já estão conectadas.
+
+[p19-5]
+
+Se Branco jogar 1 aqui, Preto pode conectar com 2; e *vice-versa*.
+
+[p20-1]
+
+Segundo, a forma resultante tem falta de liberdades. Três pedras em linha têm, de início, oito liberdades.
+
+[p20-2]
+
+No triângulo vazio, elas têm só sete. A diferença pode parecer bem pequena, mas logo se faz sentir em qualquer luta corpo a corpo.
+
+[p20-3]
+
+Esta forma tem dois triângulos vazios, e nenhuma liberdade a mais para justificar a quarta pedra.
+
+[p20-4]
+
+O bloco 2x2 tem a mesma falta de liberdades, mas também é muito claramente uma forma ineficiente, que aproveita mal as pedras.
+
+[p20-5]
+
+Alguns casos práticos. Ineficiência grosseira: Preto deveria simplesmente jogar 1 em 7.
+
+[p20-6]
+
+Preto 1 está errado, e Branco 2 mata o canto; Preto poderia viver jogando no ponto-chave 2 (cf. seção 4.6).
+
+[p21-1]
+
+Em contraste, dois exemplos do triângulo vazio como ótima forma. Preto 2 evita ser encerrado.
+
+[p21-2]
+
+Se Preto não puder lutar o *ko*, esta jogada 1 começa a parecer boa depois de Branco A, Preto B.
+
+Embora um triângulo vazio seja má forma na maioria das vezes, parece impossível dar uma lista exaustiva dos casos em que ele pode se qualificar como boa forma. Há exemplos nas pp. 12, 26, 49, 55, 105, 117, 171, 188, 192 e 195 do livro.
+
+## 2.3 Em torno da forma de mesa
+
+A forma de mesa da seção 1.1 foi apresentada sem muita explicação. Isso é típico dos comentários secos do tipo “é boa forma”. Esta seção examina dois caminhos para ir além disso.
+
+**Ajustando uma única pedra**
+
+[p21-3]
+
+A pedra preta marcada está, na maioria das vezes, mais bem colocada onde está do que em qualquer um dos pontos A, B, C e D. Por que isso? Por exemplo, A faz uma forma de triângulo vazio, o que não é em princípio uma boa ideia.
+
+A forma feita com D é comparável à junta de bambu. Pode-se dizer que A e D ficam perto demais das outras pedras pretas, e por isso podem ser menos eficientes que as outras três jogadas. Por outro lado, B e C podem acabar ficando longe demais. Se for esse o caso, então a pedra marcada alcança uma espécie de equilíbrio.
+
+Mas essa não é a história toda. A forma feita com C se revelou uma boa forma quando vista nas seções 1.4 e 1.5. Ela também aparece nos problemas, mais adiante. A forma feita com A está na seção 3.5L, num padrão muito particular. A forma feita com D é muito importante (por exemplo no Capítulo 8). Talvez só a forma depois de B seja realmente incomum, e relativamente rara como boa forma; quando ela aparece um pouco mais adiante, está solta demais.
+
+**Desenvolvimento e previsão**
+
+As pedras são postas uma a uma no tabuleiro. Qualquer forma mais complexa que a diagonal ou os saltos precisa ser montada com plena consciência de que o adversário pode intervir. As primeiras ideias sobre forma podem vir de padrões estáticos; mas há também o processo por baixo deles com que se preocupar.
+
+[p22-1]
+
+Estudamos esta parte da forma de mesa. Ela contém três pedras, mas, do jeito que está, parece incompleta. Espera-se que ela apareça junto com algumas pedras brancas, que podem estar distribuídas em volta dela de várias maneiras. A discussão sobre se as pedras pretas estão bem colocadas e conectadas fica interessante e nada simplória.
+
+[p22-2]
+
+Agora acrescente algumas pedras brancas, para reduzir o nível de abstração, e traga à cena possíveis variações táticas. O desenvolvimento deste diagrama é bem normal (mais sobre isso no Capítulo 5).
+
+[p22-3]
+
+Preto 5 faz uma forma muito sólida, o que só se confirma quando Branco joga 6 e Preto responde em 7, formando uma junta de bambu.
+
+[p23-1]
+
+A escolha mais solta de Preto 5, aqui, pode trazer alguma redundância ou deixar problemas para o futuro. Aqui 5 e 7 estão perto demais um do outro, e a forma de Preto é um tanto ineficiente.
+
+[p23-2]
+
+A colocação 8 salta aos olhos. É uma maneira habilidosa de Branco cortar Preto mais adiante.
+
+Perguntemos, porém, por que esta jogada, Branco 8, está visivelmente num ponto vital. A razão pode ser uma destas duas:
+
+• Este é o ponto que completa a forma de mesa dupla da seção 1.1.
+
+• Esta é a maneira de criar uma relação de roubo de olho com a pedra branca jogada como 6.
+
+Se você pensar bem, a primeira razão também tem a ver com a forma de olho. Eis, portanto, um motivo pelo qual o estudo da forma não é tão simples: a forma de olho pode estar envolvida no que, à primeira vista, é principalmente uma questão de se manter conectado.
+
+[p23-3]
+
+Se Branco tivesse reagido de maneira mais passiva, com 2 aqui, Preto poderia saltar para 3. Um resultado eficiente para Preto. Quão perigoso é 3?
+
+[p23-4]
+
+Talvez Branco possa resistir com 4. O sentido das jogadas até 14 não é difícil de entender. Quem leva vantagem nesta luta? Depois de Preto 15, parece que os dois grupos pretos vão ficar mais bem desenvolvidos; não é tão importante que Preto tenha sacrificado uma pedra.
+
+Quando há vários grupos fracos no centro do tabuleiro, o equilíbrio dos fatores dinâmicos da luta é o que mais importa. Um desses fatores é a boa forma dos grupos, para fugir ou fazer olhos.
+
+[p24-1]
+
+Aqui 3 é estranho: Branco vai tomar o ponto-chave 4.
+
+[p24-2]
+
+Um resultado horrível. Embora Preto continue conectado, esta forma tem um triângulo vazio, sinal de ineficiência, e ainda uma pedra branca instalada num ponto-chave da forma de olho, geralmente chamado de ponto *angular* em relação a Preto 5 (seções 4.8, 4.9).
+
+## 2.4 Lutando: o problema das liberdades
+
+[p24-3]
+
+Eis uma história triste em quatro partes. Preto se esforça muito para sair, mas simplesmente tem liberdades de menos. Assim que Branco joga 5, a forma de Preto passa a ter falta de liberdades.
+
+[p24-4]
+
+[p24-5]
+
+[p24-6]
+
+O fim chega depois que Preto 20 conecta, ficando com apenas três liberdades. Não se pode contar com a captura de uma única pedra com 16 para ganhar liberdades, se ela só fizer um olho falso. Numa luta, até uma única liberdade faz diferença.
+
+*Nota desta edição: Preto 16 apenas dá atari: a pedra é capturada com 18.*
+
+[p25-1]
+
+Considerando só as liberdades, Preto 1 é o ponto-chave; ele dá a Preto cinco liberdades, enquanto tanto Preto A como Preto B fazem triângulos vazios, com apenas quatro liberdades.
+
+[p25-2]
+
+Por essa razão, Branco 1 é uma boa maneira de atacar.
+
+[p25-3]
+
+Às vezes se dá mais prioridade a acrescentar uma segunda dimensão a um grupo. Preto 1, aqui, visa jogar 3.
+
+[p25-4]
+
+Mas, se Branco responder em 2, a forma de Preto fica frouxa, com um ponto fraco em A. Portanto, Preto 1 é má forma.
+
+[p25-5]
+
+Seria melhor saltar em 1. Se Branco jogar num dos pontos-chave, 2 neste diagrama, a forma de mesa de Preto com 3 fica muito boa, deixando a escolha entre A e B em seguida.
+
+[p25-6]
+
+Preto 3 em geral continua sendo bom, mas Preto terá de ficar atento à possível fraqueza em C no decorrer da partida, porque Branco 2 causou uma falta de liberdades. Neste caso, Preto às vezes pode preferir jogar 3 em C, uma junta de bambu. (Cf. seção 1.3).
+
+[p26-1]
+
+As jogadas mostradas neste diagrama e no próximo são as únicas maneiras de Preto vencer as corridas de liberdades. Aqui Preto ganha duas liberdades alongando a partir de uma cadeia. (Esta é uma jogada no nariz no sentido da seção 4.3).
+
+[p26-2]
+
+Preto liga duas cadeias: outras jogadas de conexão, por exemplo a junta de bambu, rendem menos liberdades. Na contagem de liberdades, com os triângulos vazios, *o que você vê é o que você tem*.
+
+[p26-3]
+
+Neste caso, Preto está atrás na contagem de liberdades. Que tal Preto 1?
+
+[p26-4]
+
+Será que Preto consegue ganhar liberdades suficientes pela borda depois de 5?
+
+[p26-5]
+
+Depois do sacrifício interno de 6, fica claro que Preto está atrás na corrida (9 conecta em 6).
+
+[p26-6]
+
+Na verdade, Preto deve se concentrar em reduzir as liberdades de Branco. Aqui Preto vence porque Branco precisa conectar. Preto 1 ou 3 é o ponto-chave nesta corrida de liberdades.
+
+### Resumo sobre a forma na luta
+
+O estudo da forma não trata de como evitar lutas, mas de como entrar nelas só nas suas próprias condições, bem posicionado.
+
+Os fatores-chave na luta corpo a corpo são as liberdades, a forma de olho e as conexões. A maneira mais rápida de perder uma luta local é reduzir as próprias liberdades com um jogo desajeitado. Os padrões comuns de falta de liberdades são bem fáceis de aprender. Já a discussão detalhada das conexões toma muito tempo numa introdução à forma.
+
+Alguns princípios sobre as liberdades na luta corpo a corpo:
+
+• acrescentar uma pedra a uma cadeia normalmente soma uma ou duas liberdades, das quais o seu adversário pode preencher uma no lance seguinte;
+
+• pode ser difícil se recuperar da perda de uma liberdade; portanto, evite todo empurrão sem motivo contra o adversário;
+
+• olhos falsos e conexões suspensas podem causar a perda de liberdades aparentes, como no último exemplo; o mesmo vale para as juntas de bambu.
+
+Em vários momentos das partidas, você terá de se preocupar com:
+
+• se pode conectar (muitos aspectos difíceis);
+
+• se deve conectar, e como fazê-lo então;
+
+• se pode cortar, e qual a melhor maneira de cortar;
+
+• cortes que levam a grupos fracos e lutas em fuga;
+
+• peeps, isto é, ameaças de corte, e como responder a eles.
+
+Tudo isso pode envolver raciocínio de forma. A ambição está sempre se esticando, em busca de mais eficiência; o motivo habitual para se conter é que você pode ser cortado. (Há também o medo da invasão.)
+
+A forma capaz de fazer olhos atrai a atenção de todos os jogadores experientes. Alguma reserva de forma de olho nos grupos amplia o leque de possibilidades de luta numa dada parte do tabuleiro; já cuidar de um grupo que está vivo por um triz pode restringir bastante os seus outros projetos.
+
+O assunto da forma de olho é complicado. Há boas razões para que livros inteiros sejam dedicados à vida e morte, especialmente nos lados e nos cantos – e no centro o contexto se torna crucial.
+
+Preste sempre muita atenção ao contexto nas lutas (pedras vizinhas, influência, o lado do tabuleiro); a boa forma teórica é uma grande ajuda, mas sozinha não basta.
+
+## 2.5 Como conectar
+
+[p28-1]
+
+O que há de errado, se é que há, com Branco 1 aqui?
+
+[p28-2]
+
+Uma questão fundamental é: como conectar, dado um leque de jogadas possíveis, como de A até D. Branco certamente não deve se deixar cortar por aqui, mas qual é a jogada certa? A conexão sólida A não mostra nenhuma ambição de ser eficiente, mas não deixa a Preto absolutamente nada em matéria de jogadas forçantes posteriores.
+
+[p28-3]
+
+[p28-4]
+
+As conexões suspensas C (primeiro diagrama) e B (segundo diagrama) permitem ambas a Preto o peep 2. Se Branco for forte à direita, B pode ser melhor; o peep é um desperdício se acabar engolido. Depois de C, Branco não tem motivo para conectar com 3.
+
+[p28-5]
+
+A escolha D é a boa forma normal. Essa conexão indireta se apoia em duas escadas (e aqui também numa rede).
+
+[p28-6]
+
+A jogada forçante de Preto não vale grande coisa: não há uma boa maneira de dar continuidade a ela.
+
+## 2.6 Lutando: a forma de olho
+
+Há exemplos como estes sobre olhos individuais.
+
+**Olhos individuais na borda**
+
+[p29-1]
+
+Reconhecer meios olhos não é tão fácil quanto você talvez pense. Preto 3 completa um olho.
+
+[p29-2]
+
+Branco fracassa.
+
+[p29-3]
+
+Preto 1 faz o olho: agora Branco A é respondido com Preto B, e depois de Branco C em seguida, Preto D basta.
+
+[p29-4]
+
+Preto 1 aqui fracassa; Preto precisa tanto de E como de F para fazer o olho.
+
+A vida e morte ilustra o velho princípio de que *casos difíceis fazem má jurisprudência*.
+
+**Atacando a forma de olho**
+
+[p29-5]
+
+[p29-6]
+
+Só no centro do tabuleiro a forma de olho segue regras relativamente simples. As formas fundamentais para o atacante são a *jogada rouba-olho* (primeiro diagrama) e o *grampo* (segundo diagrama), em relação com as pedras brancas marcadas.
+
+O entusiasmo por destruir olhos ou fazê-los pode ir longe demais, como veremos. Essas jogadas são um tipo de *suji* (estilo de jogo, tática ou técnica básica). A jogada do primeiro diagrama é muitas vezes descrita como o *tesuji* rouba-olho, quando feita em posições mais abertas, nas quais o olho potencial ainda não se formou.
+
+**Defender a forma de olho ou sair correndo**
+
+É errado supor que a primeira tarefa na defesa de um grupo fraco seja construir forma de olho. Se vale a pena salvar as pedras, o dever pode ser primeiro sair correndo com elas, o que facilita a conexão com outro grupo e também acrescenta liberdades para o caso de uma eventual corrida de liberdades.
+
+[p30-1]
+
+O defensor precisa decidir quanto peso relativo dar à construção de olhos e quanto à saída. Branco faz um olho garantido. Em algumas ocasiões esta jogada poderia parecer pesada (veja o quadro abaixo).
+
+[p30-2]
+
+Branco pode se desenvolver mais depressa permitindo que o olho seja destruído. Se Preto jogar 2, Branco sacrifica uma pedra (Preto 6 conecta). Em geral este é um jogo melhor.
+
+### Leve e pesado
+
+Duas das maneiras mais importantes de qualificar uma forma são como *leve* ou *pesada*.
+
+Fazer uma forma leve é levar em conta a conveniência futura e a flexibilidade, acima da solidez de curto prazo e da segurança de cada pedra.
+
+[p30-3]
+
+A forma leve costuma ser reconhecida pela mobilidade e por evitar conexões sólidas. A flexibilidade se ganha com a disposição de sacrificar pedras. Branco 1, aqui, “resolve” o problema da conexão, ao estar pronto para sacrificar uma pedra se Preto cortar em B, forçando com A ou C.
+
+A forma pesada, por outro lado, dá mais peso ao lucro e à conexão imediatos do que às preocupações de longo prazo com a defesa e com a possível necessidade de sacrificar algumas das próprias pedras mais tarde. As conexões de Branco em A, B ou C são jogadas relativamente pesadas.
+
+O jogo pesado talvez seja o erro que todos os jogadores *kyu* têm em comum.
+
+Os ataques ambiciosos demais, ou que comprometem o jogador a matar grandes grupos, muitas vezes implicam a necessidade de salvar cada uma das pedras atacantes, para negar forma de olho ao defensor. Isso, por sua vez, pode levar à falta de liberdades e a pontos de corte demais na forma do atacante. Dois termos técnicos japoneses muito importantes do ponto de vista profissional, mas menos conhecidos do que deveriam ser, são *amarigatachi* e *amashi*. *Amarigatachi* é o tipo de forma enfraquecida ou esticada demais que sobra ao atacante depois de um ataque forçado além da conta. *Amashi* é uma estratégia defensiva de alto nível, que consiste em deixar um grupo fraco o bastante para tentar o adversário a atacar; se daí resultar *amarigatachi*, o plano dá certo.
+
+**Fixação na forma de olho**
+
+[p31-1]
+
+A jogada de grampo em ação. Se Branco atacar com uma jogada mais distante, como A, Preto pode ganhar um olho no centro com facilidade. Isso não significa que Branco 1 seja necessariamente bom. Branco deveria mesmo jogar primeiro num dos pontos “x”, num plano menos frontal, de ataque indireto.
+
+[p31-2]
+
+As pedras marcadas roubam um olho, de modo que o grupo preto parece estar sob pressão. No entanto, quando Branco joga 5, exigido pela coerência, essa é uma jogada pesada: ela compromete Branco a salvar estas duas pedras. Isso é típico de onde pode levar o desejo natural de atacar de forma decisiva.
+
+[p32-1]
+
+Agora substitua o Branco 5 do diagrama anterior por 1 aqui. Em seguida, Branco 3 perde pontos. A menos que Branco mate Preto, esta será uma jogada evidentemente ruim. A concepção que Branco tem de como lutar é direta demais. Um raciocínio mais avançado e apropriado é atacar primeiro a pedra preta marcada, de alguma maneira indireta.
+
+[p32-2]
+
+Uma jogada preta no ponto marcado é *sente*, contra o canto, porque Preto 1 (outra jogada rouba-olho) é forte.
+
+[p32-3]
+
+Aqui, por exemplo, Branco morre. Mas, ainda assim, Branco não deve se apressar em tirar este meio olho.
+
+### Pela flexibilidade, atacante e defensor devem ficar leves
+
+Os últimos diagramas mostram jogadas pesadas ou que desperdiçam pedras, usadas para sustentar um ataque.
+
+A forma leve é muito importante tanto para o defensor como para o atacante:
+
+• o defensor se beneficia de poder entregar algumas pedras e salvar ao mesmo tempo a maior parte de um grupo;
+
+• o atacante deve atacar de um modo que não pressuponha que o grupo fraco visado vá morrer, mantendo ao mesmo tempo uma boa forma do ponto de vista da construção de território ou influência.
+
+Talvez essas conclusões vão contra as intuições dos iniciantes.

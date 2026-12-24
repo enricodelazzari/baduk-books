@@ -1,0 +1,171 @@
+# Capítulo dez: Extensões e pontos de invasão
+
+## 10.1 A extensão de dois é estável
+
+[p151-1]
+
+Esta extensão com um intervalo de dois pontos é o bloco de construção fundamental do jogo nos lados. Boa parte do raciocínio comum sobre como achar uma base para os grupos na abertura gira em torno de estender dessa maneira.
+
+De todas as maneiras de construir um grupo de duas pedras no lado, esta é a mais estável. Veremos no restante deste capítulo como cada um dos outros membros da família das extensões comuns tem algum inconveniente.
+
+Isso de forma alguma quer dizer que a extensão de dois é a única forma que você precisa conhecer. Em alguns casos, você pode fazer jogadas baixas, de olho em conseguir vida imediata. Em outras ocasiões, a estratégia geral impõe o uso de jogadas na quarta linha, subindo depressa a pontos pivôs ou focais.
+
+A característica que destacamos neste capítulo é a existência de *pontos de invasão*, pontos vitais da forma onde uma invasão é possível (ou pode se tornar possível mais tarde). A seção 13.7 discute um pouco se tais invasões em espaços pequenos valem a pena.
+
+A própria extensão de dois não está livre de ataques. Tratamos desse tema no Capítulo 11.
+
+## 10.2 A extensão de três
+
+[p152-1]
+
+A extensão de três na terceira linha é útil neste tipo de situação. Preto constrói um grupo seguro.
+
+[p152-2]
+
+Considerada em si mesma, a extensão de três é uma forma leve, isto é, uma forma que pode ser defendida por meio de sacrifícios. Há um ponto de invasão em A.
+
+[p152-3]
+
+Dependendo do contexto, Preto em geral consegue se arranjar desta maneira, entregando uma pedra.
+
+[p152-4]
+
+No go profissional, a sequência do começo desta seção seria considerada pouco severa da parte de Branco. O que se espera, em vez disso, é ver Branco invadir de imediato e depois abrir mão da pedra invasora por enquanto, como aqui. Ela tem ótimas chances de ressuscitar mais tarde, a menos que Preto jogue mais uma vez para eliminá-la.
+
+## 10.3 Na terceira e na quarta linha
+
+[p153-1]
+
+Em termos estratégicos, Preto 3 tem o sentido de tornar menos importantes as jogadas nos pontos “x”. Isto é, ele trabalha contra a estratégia central.
+
+[p153-2]
+
+Considerada isoladamente, a forma tem um ponto de invasão em A.
+
+[p153-3]
+
+Quando a pedra branca marcada está presente, normalmente é possível invadir. As táticas podem ser difíceis.
+
+[p153-4]
+
+Esta maneira é simples, mas Preto perde território com pouco em troca.
+
+[p153-5]
+
+Se Preto resistir em 4, a luta se torna complexa, e Branco terá de levar em conta o espaço para olhos (jogar em B) e os cortes C e D.
+
+[p153-6]
+
+Preto também pode tentar 2 e 4. Branco consegue escapar com 5 e 7, mas precisa se preocupar com o momento certo.
+
+[p154-1]
+
+Em contraste, Preto 3 aqui deixa a Preto uma boa jogada em A, e a Branco uma em B. Numa partida de estruturas em grande escala, os dois jogadores estariam ansiosos por jogar nesta área focal.
+
+[p154-2]
+
+Branco pode invadir em C, ou jogar em contato em D.
+
+[p154-3]
+
+[p154-4]
+
+Branco pode obter um bom resultado invadindo na terceira linha, se estas duas escadas lhe forem favoráveis. Como na seção 5.3, se Preto 4 for em 5, Branco consegue boa forma. Quando Branco começa em 3, Preto 4, Branco 1, podemos ter os mesmos resultados.
+
+[p154-5]
+
+Um exemplo de raciocínio baseado na forma numa posição em grande escala. Preto ignorou uma jogada focal de Branco. Branco 1 aqui impede a conexão de Preto em A (cf. seção 2.1). Preto pode fazer uma invasão em 3-3 no canto superior esquerdo, para resolver essa situação local. No entanto, Branco desenvolverá uma posição muito sólida, e a influência de Preto sobre o lado superior ficará muito diminuída. Branco pode ter confiança nas lutas futuras.
+
+## 10.4 Na segunda e na terceira linha
+
+[p155-1]
+
+Pode-se dizer que uma jogada na segunda linha no começo da partida sempre tem algum propósito estratégico, para compensar sua posição baixa. Aqui Preto 1 é uma jogada “toupeira” (seção 6.2), tentando viver numa estrutura branca.
+
+[p155-2]
+
+A letra A marca o ponto de invasão normal nesta forma.
+
+[p155-3]
+
+Este é um padrão de abertura com forma eficiente para os dois lados.
+
+[p155-4]
+
+Branco pode lucrar invadindo aqui mais tarde; mas Preto acaba fortalecido.
+
+[p155-5]
+
+Esta é uma ideia para invadir a estrutura de Branco, montada no estilo da abertura chinesa revisada, ou alta. Há espaço para Preto estender até 3. A posição resultante é complexa; Branco tem de considerar jogadas em A, B ou C. Por que Preto jogaria assim? Com mais uma jogada em B, Preto está estabilizado. Mas Branco pode intervir, um ponto já abordado na seção 2.3.
+
+[p156-1]
+
+[p156-2]
+
+Há estas lutas de *ko* em potencial (ambas exemplos da ideia de trava de *ko* do Capítulo 5). São lutas grandes, e difíceis de julgar.
+
+[p156-3]
+
+Há também este ataque para Branco. Até 10, Preto viveu, e ainda evitou ser encerrado.
+
+[p156-4]
+
+Preto provavelmente não morreria sem o Preto 10 do último diagrama. Mas ainda assim é importante jogá-lo, para manter o acesso ao centro e preservar uma grande jogada de final de jogo no canto, em A. Não é razoável que Branco corte Preto agora que a pedra marcada foi jogada.
+
+[p156-5]
+
+O grampo imediato de Branco 1 é simplório demais para matar Preto (cf. seção 2.6), e representa uma perda. Preto poderia jogar como mostrado, cortando em 4 para criar uma falta de liberdades, ou guardar 2 e 4 para depois, já que Preto 2 aqui normalmente é pior, em termos de final de jogo, do que entrar saltando até 3. Mas Preto não pode contar com um ataque tão grosseiro de Branco: Branco vai esperar um momento inconveniente.
+
+## 10.5 Na quarta linha
+
+[p157-1]
+
+Quando uma partida é jogada em escala muito grande, veem-se jogadas na quarta linha como 1, a ser seguida por 3 num ponto-chave. Neste caso, Preto está pensando mais no desenvolvimento central do que em pontos no lado superior.
+
+[p157-2]
+
+Jogar 3 e assim por diante antes de saltar para 7 é grande, mas há algum risco de que Branco jogue em A em vez de 6, um plano experimentado por profissionais de ponta.
+
+[p157-3]
+
+Se Preto saltar para 3 imediatamente, Branco pode jogar 4 e 6, para os quais Preto não tem uma resposta muito boa (conectar em 8 é superconcentrado). Se Preto jogar em outro lugar com 7, Branco pode cortar em 8. Preto 9 pretende sacrificar Preto 5 para construir força externa.
+
+[p157-4]
+
+Um exemplo raro (neste livro, não nas partidas) de como jogar e cair numa forma muito ruim. Preto 9 é terrível. Preto ganha apenas um grupo fraco.
+
+[p158-1]
+
+A extensão de três pode ser invadida em A ou B. É uma extensão solta, de modo que, a menos que Preto seja localmente forte, essas invasões provavelmente vivem.
+
+[p158-2]
+
+Não há um ponto de invasão definido na extensão de dois na quarta linha. No entanto, ela não segura nenhum território com firmeza.
+
+[p158-3]
+
+No lado superior, Preto 1 e 3 podem vir à mente. Branco 4, mais cedo ou mais tarde, é um ponto focal. A maneira normal de Preto pensar é se conter, com 3 e não A. Se Preto 3 fosse em A, Branco 4 teria mais efeito sobre Preto; as invasões sugeridas acima seriam mais severas.
+
+[p158-4]
+
+[p158-5]
+
+É preciso entender que Preto, ao colocar duas pedras na quarta linha, visa em primeiro lugar a influência. O número de sequências táticas possíveis mais tarde, como estas, é bastante grande. Acrescentando à discussão da seção 10.1: podemos dizer que, neste caso, a formação preta na quarta linha não é estável por natureza.
+
+## 10.6 A ameaça de conectar para fora
+
+[p159-1]
+
+As ideias táticas deste capítulo se aplicam a muitas outras situações, algumas das quais precisam ser estudadas a fundo. Branco 1 aqui está num ponto-chave para a invasão, e Branco A ou B virá em seguida.
+
+[p159-2]
+
+Neste caso, a pedra branca marcada torna possível a invasão em 1. Depois de 2, há sequências estabelecidas para Branco. Mas o prioritário é identificar Branco 1 como um ponto vital, que ameaça conectar para fora pela esquerda.
+
+[p159-3]
+
+Mais dois exemplos comuns de pontos vitais. Branco 1 se baseia na dupla ameaça de A ou B para conectar para fora.
+
+[p159-4]
+
+Não há realmente contradição com o provérbio da seção 7.7 sobre como fazer o peep, já que aqui Branco 3, conectando por baixo depois de Preto 2, é grande. Preto tem, sim, outras opções (Preto 2 conecta solidamente, ou em 3 para espremer depois de cortado, por exemplo).

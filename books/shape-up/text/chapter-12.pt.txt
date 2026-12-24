@@ -1,0 +1,149 @@
+# Capítulo doze: Em inferioridade numérica
+
+## 12.1 Riscos calculados
+
+Há várias boas razões pelas quais você pode querer deixar uma situação no tabuleiro e jogar em outro lugar. No terreno da tática, você pode querer ignorar uma ameaça de *ko* ou um quebra-escada. Isto é, espera uma vantagem maior jogando em outra parte. Também pode haver boas razões estratégicas. Estratégias de abertura de centenas de anos atrás mostravam os dois jogadores ignorando as jogadas um do outro. Na verdade, o vasto desenvolvimento da teoria das aberturas de canto provavelmente afetou de maneira negativa o jogo amador, especificamente porque os jogadores relutam em ignorar os lances do adversário. Isso pode resultar no defeito de *seguir o adversário pelo tabuleiro*.
+
+Naturalmente, é muito mais fácil empregar a estratégia de deixar situações inacabadas quando se consegue calcular de antemão os riscos envolvidos.
+
+[p169-1]
+
+Quando Preto ignora Branco 1, Branco normalmente joga em seguida em 3.
+
+[p169-2]
+
+Então Preto pode escapar do canto em 4, para estabelecer um grupo no lado com 6. A pedra preta do canto ainda pode ser útil. Branco tem outra opção de ataque, que é jogar 3 em A. No entanto, Preto em B é uma resposta normal (cf. seção 3.5L), e Preto sobreviverá, a menos que Branco seja localmente muito forte.
+
+## 12.2 Ignorar uma pinça a um ponto
+
+Os exemplos desta seção têm um tema comum: as consequências de ignorar uma pinça a um ponto.
+
+[p170-1]
+
+Branco pode viver metendo uma cunha em 2. Branco em 8 é correto; jogar em A também vive, mas depois de Preto B o ponto de corte em C perde a importância.
+
+[p170-2]
+
+Branco 4 ameaça tanto A quanto B.
+
+[p170-3]
+
+Branco deve evitar ignorar a pinça alta.
+
+[p170-4]
+
+Preto se torna muito espesso. Esse tipo de troca cedo na partida vai tornar as lutas difíceis para Branco.
+
+No caso de uma aproximação alta, é a pinça baixa que mais precisa de resposta.
+
+[p170-5]
+
+Preto se sai bem com 1, já que Branco não consegue impedir a conexão. Branco joga 2, no ponto da protuberância, e depois espera o momento de jogar em A.
+
+[p170-6]
+
+Outra maneira de Preto jogar, deixando as pedras brancas bastante pesadas.
+
+[p171-1]
+
+Quando a pedra de pinça está na quarta linha, Branco pode ignorar mais uma jogada, e depois buscar a vida no canto com 4 e 6. Este é um exemplo de *sabaki* (Capítulo 15).
+
+[p171-2]
+
+Preto 1 aqui é uma má ideia. A captura em *ponnuki* de Branco com 6 faz uma forma resistente.
+
+A pinça a um ponto depois do ponto 4-4 é frequente no go profissional moderno.
+
+[p171-3]
+
+A continuação usual se baseia na seção 5.3.
+
+[p171-4]
+
+A invasão em 3-3 é outra maneira simples de responder a Preto 1. Preto se torna espesso, mas em *gote*; Preto 9 também poderia ser em 10.
+
+[p171-5]
+
+Quando Branco jogou o deslize para o canto e depois ignorou a pinça, a estranha diagonal 2 é a maneira de fazer forma depois de Preto 1.
+
+[p171-6]
+
+As duas variações são razoáveis para Branco, na posição local. Preto 7 em 8 seria passivo, e Branco faria boa forma facilmente usando a ameaça de A.
+
+## 12.3 Em torno dos fechamentos de canto
+
+É inevitável sentir alguma desvantagem local ao jogar perto de um fechamento de canto bem fortificado. Estes exemplos tratam de construir uma forma viável.
+
+[p172-1]
+
+A jogada de contato Branco 2 é um bom recurso defensivo.
+
+[p172-2]
+
+Preto 3 neste diagrama é um pouco passivo. Branco 6 e 8 são leves.
+
+[p172-3]
+
+Se Preto jogar 3 como um *hane* por cima, Branco pode recorrer a um *ko*.
+
+[p172-4]
+
+Outra resposta passiva de Preto. Branco salta para fora, visando A e B.
+
+[p172-5]
+
+Quando Preto responde em 5 aqui, Branco 6 é bom. Preto 7 e Branco 8 neste diagrama são naturais; Branco conserva alguma esperança de jogar mais tarde em A. Branco está contente por saltar à frente em direção ao centro.
+
+[p172-6]
+
+Este corte imediato de Preto é um grande fracasso.
+
+[p173-1]
+
+Este diagrama e os próximos examinam aproximações diretas, frontais, a outros fechamentos de canto. Neste caso, Branco 3 é um ponto vital para fazer forma (por fora, cf. seção 10.3; Branco também pode jogar em A para viver no canto, dependendo da posição geral).
+
+[p173-2]
+
+Branco pode se dar por satisfeito com a boa forma construída neste diagrama.
+
+[p173-3]
+
+Com o fechamento de dois, Branco pode agir de imediato com 3 e 5.
+
+[p173-4]
+
+Branco vai viver, embora Preto se torne espesso.
+
+[p173-5]
+
+No caso do fechamento de um, Branco 1 não é uma boa ideia. Branco 3 no ponto 3-3 parece interessante, mas Branco não deve esperar um bom resultado.
+
+[p173-6]
+
+Preto pode garantir o canto e tomar *sente* para cuidar do lado esquerdo. Em comparação com a variação do fechamento de dois que acabamos de dar, Branco se saiu mal. Em todo caso, Branco precisa estar muito atento aos pontos-chave do fechamento em questão ao planejar uma defesa.
+
+## 12.4 Duas jogadas contra o ponto estrela
+
+As razões normais para o aparecimento destas formas seriam ameaças de *ko* ou quebra-escadas ignorados.
+
+[p174-1]
+
+[p174-2]
+
+Depois de 1 e 3, Preto pode fazer forma jogando para preservar a simetria em 4. Então Branco simplesmente conecta com 5. A questão é que nenhuma das duas jogadas de *atari*, em A ou em B, é muito boa. Preto se aproveita disso deslizando para fora até 6.
+
+[p174-3]
+
+Se Branco de fato jogar *atari*, podemos esperar um resultado como o deste diagrama. Branco não tirou o máximo desta posição.
+
+[p174-4]
+
+Se Preto tivesse descido, Branco se desenvolveria de maneira parecida, mas com muito mais influência.
+
+[p174-5]
+
+Isso significa também que Branco 3 aqui é questionável.
+
+[p174-6]
+
+Preto pode responder com 4. Branco A, Preto B nos leva de volta a uma variação anterior. Mas Branco B, Preto A é uma luta dura, em que Branco quer uma vantagem clara.

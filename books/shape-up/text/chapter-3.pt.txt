@@ -1,0 +1,493 @@
+# Capítulo três: Jogo a curta distância 1
+
+Imagine que você se muda para uma cidade grande. No começo, vai a todo lugar de carro ou a pé. Depois de um tempo, descobre como usar o transporte público, e sua vida fica um pouco mais fácil, ainda que menos individualista. Faz parte da experiência de passar a pertencer ao seu ambiente urbano.
+
+Este capítulo e os dois que o seguem estão no coração da nossa concepção de forma. Depois, nos Capítulos 6 a 12, examinamos temas especiais ligados a tipos particulares de luta. Mas antes procuramos estabelecer os princípios básicos do jogo a curta distância. Para se sentir “em casa” como jogador de go, é preciso aprender aos poucos o mapa que está por baixo do modo como as pedras interagem. Como sugere a nossa metáfora, esse pode ser um processo lento, que depende de mudar alguns hábitos e de se ajustar mais aos padrões usuais.
+
+A ideia de luta usada no Capítulo 2 precisa ser ampliada para mostrar como a forma realmente funciona. Neste capítulo, concentramo-nos nos aspectos monocromáticos (de uma só cor) do desenvolvimento das pedras. Eles são de dois tipos:
+
+• unidimensional, isto é, esticar-se mais longe sem deixar de estar conectado;
+
+• desenvolvimento bidimensional, que inclui a futura forma de olho, mas também formas que protegem indiretamente contra cortes, curvas e protuberâncias, e formas que criam território.
+
+No Capítulo 4, a ênfase está nas jogadas nos pontos-chave da forma do adversário (jogadas de *hane*, o centro de três pedras, jogadas angulares que estragam a forma de olho). Se você ocupar sistematicamente esses pontos, ou melhor, se o seu adversário deixar que você fique com eles, você ganhará uma grande vantagem na luta local sem precisar capturar, nem sequer cortar. A menos que os dois jogadores conheçam mais ou menos igualmente esses pontos vitais, a partida pode logo parecer desigual, com as formações de um deles dobradas sobre si mesmas e com falta de liberdades e de olhos; em suma, como uma partida com handicap.
+
+O Capítulo 5 retoma as formas depois dos principais tipos de jogada de contato. É normal que as lutas de contato resolvam as coisas rapidamente, mas há muitas maneiras. Damos ênfase a começar bem essas lutas.
+
+## 3.1 Aspectos táticos das conexões
+
+Este capítulo trata dos problemas de desenvolver as suas pedras levando em conta os efeitos de curto alcance. Quando se trata de escadas, escadas frouxas ou redes, a “curta distância” precisa ser entendida com certa reserva.
+
+[p34-1]
+
+[p34-2]
+
+Nestes casos simples, as tentativas de corte fracassam diante da tática básica.
+
+[p34-3]
+
+Repare que esta forma é composta de dois pares de pedras, cada um separado por um salto de cavalo. Um salto de cavalo isolado pode ser cortado, dependendo de uma escada. Os exemplos acima mostram que a terceira pedra da formação está bem colocada para essas escadas (que se transformam numa escada muito curta e numa rede). Há outros cortes a tentar, é claro.
+
+[p34-4]
+
+Às vezes é necessária uma leitura muito mais profunda. Neste exemplo, Preto 1 funciona?
+
+[p34-5]
+
+Há duas variantes importantes a levar em conta. Preto precisa responder a Branco 8 em 9, e não em A, senão Branco consegue capturar numa escada frouxa com 12 e B. Branco 10 exige uma resposta, pois ameaça Branco A. No fim, Preto sobrevive e Branco de fato fica cortado.
+
+[p35-1]
+
+Um exemplo do tipo de ideia que os profissionais usam para “fazer as pedras trabalharem mais”, para forçar a eficiência. Esta é outra variante 3-3 possível, que constrói numa direção diferente das sequências mostradas na Introdução (na variante principal, Branco 1 salta para o outro lado, ao longo do lado superior). Aqui Branco tem influência central e uma chance de controlar o lado esquerdo.
+
+[p35-2]
+
+Mas até que ponto 5 é uma jogada confiável?
+
+[p35-3]
+
+Há aqui uma escada que Branco pode usar se Preto tentar cortar. A jogada de Branco, porém, não depende estritamente de escada nenhuma.
+
+[p35-4]
+
+Se Preto cortar, Branco tem em mente esta possível sequência de sacrifício, caso a escada seja ruim. Tanta força central para Branco mudaria completamente o meio de jogo. Este é um caminho de mão única; é natural que Preto empurre para fora com 15, a fim de deixar pontos de corte para mais tarde. É claro que Preto 17 não pode ser omitido, e então Branco faz boa forma com 18.
+
+Ser capaz de ver sequências como essas dá muito mais flexibilidade; por exemplo, Branco não precisa se preocupar tanto com um quebra-escada. Elas podem envolver escadas, escadas frouxas, redes e jogadas de rede que se transformam em espremidas. Nesse sentido, a tática fundamental de captura se entrelaça com a questão fundamental de forma da seção 2.5: “como eu conecto?”
+
+A próxima seção examina um exemplo complexo desse tipo.
+
+## 3.2 Salto de um: um estudo aprofundado
+
+Surgem questões tanto de amplitude de escolha quanto de profundidade de leitura. A complexidade do go não é toda de um tipo só. Se você acha irritante ouvir que “a boa forma é intuitiva”, talvez a análise detalhada lhe seja útil.
+
+Eis uma discussão bastante completa de uma posição que nasce da fraqueza à cunha no salto de um. Escadas, redes, espremidas e sacrifícios, escolha da conexão, táticas contra a espremida e questões de direção: tudo está à mostra.
+
+[p36-1]
+
+Este é o nosso texto. Branco tem em apoio a pedra aqui marcada, e Preto tenta a cunha. Há toda uma gama de respostas a experimentar para Branco 4. Mesmo com a restrição, que vamos adotar, de que Branco dá *atari* por cima, há meia dúzia a considerar.
+
+[p36-2]
+
+**A**
+
+[p36-3]
+
+**B**
+
+[p36-4]
+
+**C**
+
+[p36-5]
+
+**D**
+
+[p36-6]
+
+**E**
+
+[p36-7]
+
+**F**
+
+Na hora de cobrir os dois pontos de corte, Branco pode pensar em qualquer uma das jogadas, de A a F.
+
+[p37-1]
+
+Este corte fracassa contra A.
+
+[p37-2]
+
+No entanto, este peep é útil para Preto.
+
+[p37-3]
+
+Se Preto empurrar para a direita, A não está bem colocada.
+
+[p37-4]
+
+B está mais bem colocada para resistir ao empurrão de Preto 1.
+
+[p37-5]
+
+Ela também cobre aqui o corte em 1, com uma rede.
+
+[p37-6]
+
+C é um estudo interessante depois de 1 e 3.
+
+[p37-7]
+
+Evitando uma escada, Branco consegue fazer uma forma forte.
+
+[p37-8]
+
+O objetivo é sacrificar.
+
+[p37-9]
+
+Branco também pode planejar espremer Preto, em troca de influência.
+
+[p37-10]
+
+[p37-11]
+
+Preto 9 aqui ajuda Branco a construir um muro por fora.
+
+[p37-12]
+
+Deve ser melhor para Preto capturar com 9, considerando os defeitos de Branco.
+
+[p38-1]
+
+Branco pode conectar em 12 na posição do diagrama anterior.
+
+[p38-2]
+
+E se Preto cortar aqui em 1, para estragar a influência de Branco? Depois de 2 e 4, Branco pode conectar em 6 e lutar duro. Há também Branco 6 em 7, Preto A, Branco B a considerar. Nessa variante, Branco consegue construir uma espessura sólida sacrificando pedras, mas perderá a iniciativa.
+
+[p38-3]
+
+Caso D: o corte de Preto em 1 dá numa rede que já vimos.
+
+[p38-4]
+
+Branco em E leva a mais um par de espremidas. Primeiro, vejamos Preto 5 aqui.
+
+[p38-5]
+
+Branco obtém um resultado no mínimo satisfatório com 8. Na verdade, capturar uma pedra branca não rendeu tanto assim para Preto.
+
+[p38-6]
+
+Preto 5 aqui é obrigatório e leva à posição do próximo diagrama.
+
+[p38-7]
+
+Esta é outra posição em que o corte em A está coberto por uma escada ou uma espremida com B.
+
+[p38-8]
+
+Branco em F, que leva a mais uma espremida, mas com sérios pontos de corte para Branco.
+
+As 20 variantes apresentadas talvez não esgotem a posição. É possível fazer um resumo? O quadro abaixo conta a história vista puramente do ponto de vista da forma, para comparar com toda esta análise tática.
+
+### Em resumo
+
+[p39-1]
+
+[p39-2]
+
+As formas B e C são as mais recomendáveis. Elas têm potencial para se tornar as formas de mesa mostradas aqui.
+
+## 3.3 Um estudo sobre a direção de jogo
+
+Este exemplo é em certos aspectos semelhante ao da seção 3.2, mas desta vez o examinamos num contexto mais amplo.
+
+[p39-3]
+
+É razoável supor que, quando Preto 4 é jogado, virão em seguida Branco 5 e Preto 6 (um ponto da *protuberância* se Branco jogar ali): como diz o provérbio, **o ponto vital do meu adversário é o meu ponto vital**. Agora a bola está com Branco. É preciso uma jogada eficiente, como uma das de A a D, antes que Branco bloqueie Preto de um lado ou do outro.
+
+Veja as seções 3.5G e 4.4 para mais sobre a protuberância.
+
+[p39-4]
+
+Branco 7 forma a mesa A, que foi discutida no Capítulo 1. Aqui ela parece um pouco menos eficiente que B (próximo diagrama), se Preto continuar exatamente da mesma maneira.
+
+[p39-5]
+
+Aqui 7 é aparentemente menos sólido, mas ganha uma linha ao cercar o lado esquerdo, o que se consegue tratando como leve a pedra marcada com triângulo. Preto também tem a opção de saltar para fora no lado esquerdo para impedir 9 (próximo diagrama).
+
+[p40-1]
+
+Vimos que B é a escolha interessante. A troca de Preto 8 por Branco 9 testa o quanto Branco se apega às duas pedras antes de jogar 10 (veja a seção 13.6 para este conceito). Mais tarde, Branco poderia, em vez disso, sacrificá-las. Preto 12 é boa forma no lado esquerdo, e o canto é grande. Onde jogar 13 é uma questão delicada, levando em conta a jogada de final Preto 14. Este é um exemplo de “go vivo”.
+
+[p40-2]
+
+Esta é outra variante animada, em que Preto 12 é um desafio a Branco. Com 13 e 15, Branco conseguirá fechar o lado esquerdo. A pedra marcada no centro torna essa tática forte possível para Branco.
+
+[p40-3]
+
+[p40-4]
+
+As outras escolhas, C e D, têm em comum o fato de protegerem contra o corte por meio de escadas, uma de curto alcance e a outra, longa. Elas pretendem bloquear de um lado ou do outro. A escolha entre elas não pode ser feita só com considerações locais.
+
+## 3.4 Formas compostas
+
+[p41-1]
+
+Imagine uma única pedra parada em algum lugar no meio do tabuleiro. Para ela, as pedras amigas e inimigas mais importantes são as que estão tão perto quanto as duas marcadas, ou nos outros pontos “x”.
+
+O que chamamos de *forma composta* é uma forma de três pedras da mesma cor, sem nenhuma conexão sólida, que pode ser obtida acrescentando à pedra central duas jogadas como as marcadas. Todos os 15 tipos estão listados na próxima seção, para consulta quando necessário.
+
+### Desastres da decoreba
+
+Há alguns riscos táticos elementares em aprender as formas compostas como conectadas ou não.
+
+[p41-2]
+
+[p41-3]
+
+Nestes exemplos, uma forma branca de base (as pedras marcadas) está devidamente conectada, a não ser que Preto seja forte nas proximidades. Presume-se que Branco a tenha feito quando isso era verdade, e simplesmente deixou de verificar se os desenvolvimentos posteriores não haviam mudado a situação tática.
+
+Na verdade, as jogadas Preto 1, quando feitas, claramente cortam Branco. Esse tipo de erro de Branco é bem comum.
+
+## 3.5 Coleção de referência das formas compostas
+
+### A: Dois saltos de um
+
+[p42-1]
+
+*Esta é a forma mais comum para sair correndo para o centro. A formação tem profundezas escondidas.*
+
+Há um bom número de táticas de corte a considerar nesta forma. Em geral, Branco só pode esperar ter êxito com uma delas se tiver o apoio de outras pedras nesta região.
+
+[p42-2]
+
+Preto pode responder à jogada de cunha Branco 1 com 2 e 4, do lado que Preto escolher. Normalmente, um dos modos de jogar 2 funciona bem para Preto. Por isso, Branco tem de examinar as duas lutas de corte cruzado iniciadas por uma jogada 5.
+
+[p42-3]
+
+Preto tem ainda a opção de sacrificar a pedra marcada e continuar com A, ou com B para uma rede e espremida.
+
+Se acrescentarmos pedras para Branco, amplia-se o leque de táticas de força possíveis.
+
+[p42-4]
+
+Com esta pedra marcada a mais, Branco conseguirá cortar em algum lugar com mais apoio.
+
+[p42-5]
+
+A dupla cunha 1 e 3 pode ser severa, contanto que cortar Preto compense um *ponnuki* dado em troca. Neste caso, as duas pedras marcadas de Branco significam que Branco pode se preparar para Preto 4 (se Preto jogar do outro lado com C, Branco D é um corte espetacular).
+
+### B: A curva grande
+
+[p43-1]
+
+*O outro modo de combinar dois saltos de um. É visto com muita frequência com uma pedra de Branco no quarto vértice do quadrado.*
+
+[p43-2]
+
+O defeito óbvio desta forma é o peep duplo Branco 1.
+
+[p43-3]
+
+Quando esta posição ocorre na lateral do tabuleiro, Preto tem o recurso tático em 6. Branco pode então não conseguir ganhar nada com o corte em 5.
+
+[p43-4]
+
+Se Branco sair para o centro com 7 e 9, Preto pode conectar por baixo com 12. Normalmente esta luta vai bem para Preto.
+
+[p43-5]
+
+A resistência direta com Branco 7 neste diagrama é um simples fracasso.
+
+[p43-6]
+
+A própria curva, como Preto 1 neste diagrama, é uma forma básica, aprendida cedo na carreira de todo jogador de go. Ela pode causar uma grande mudança, tanto em termos de território quanto no equilíbrio de influência.
+
+### C: A jogada diagonal como proteção contra a cunha
+
+[p44-1]
+
+*Acrescentar uma jogada diagonal normalmente cobre a fraqueza à cunha no salto de um, e também permite mudar de direção. Mas esta forma nem sempre é boa.*
+
+[p44-2]
+
+Este é o padrão fundamental por trás do acréscimo de uma jogada diagonal a um salto de um. Preto continua conectado até 4.
+
+[p44-3]
+
+Neste caso, porém, Preto 1 é inferior a Preto em A (veja a forma J). Branco pode jogar em 2, no ponto *angular*, que é chave. Em seguida, Branco em A é bom, ou um peep um ponto à esquerda.
+
+### D: Acrescentando a cobertura em salto de cavalo
+
+[p44-4]
+
+*Esta não é uma forma geralmente recomendada; mas tem um uso especial como alternativa à curva grande (B).*
+
+[p44-5]
+
+Eis um ponto útil sobre a luta no centro.
+
+[p44-6]
+
+Branco pode fazer um peep e depois cortar Preto. No entanto, o salto de cavalo de Preto tem a vantagem de que Preto 4 está conectado à pedra ao lado, a qual, por isso, fica mais bem colocada onde está do que em A. Depois de Preto 6 é uma luta dura, mas Preto vai bem. Branco não pode esperar atravessar em A e cortar de imediato.
+
+### E: A leve extensão em salto de cavalo
+
+[p45-1]
+
+*Esta forma é fácil de cortar. O sucesso dela vai depender de esse corte ter sido previsto ou não.*
+
+[p45-2]
+
+Costuma ser desastroso para Preto ser cortado como neste diagrama. Branco 2 segue o provérbio da seção 7.5, atacando a cintura do salto de cavalo.
+
+[p45-3]
+
+Preto pode reforçar, mas a troca de 1 por 2 aqui é uma perda (veja a seção 5.4). Compare com a forma I.
+
+### F: Duas jogadas diagonais para sair correndo
+
+[p45-4]
+
+*Esta é uma jogada conservadora para correr no centro.*
+
+[p45-5]
+
+Branco 1 sai para o centro. Preto se desenvolveu dos dois lados, mas Branco poderá jogar em seguida em A ou B.
+
+[p45-6]
+
+Esta formação dos *três corvos* no canto tem um ponto fraco no ponto 3-3. Depois de Preto 2, Branco A é uma grande jogada de final em *sente*; Preto tem dificuldade de resistir a ela. Este é um exemplo de um canto grande que talvez seja um pouco grande demais para dar sossego.
+
+### G: A protuberância
+
+[p46-1]
+
+*Esta forma é poderosa numa direção, mas tem uma fraqueza óbvia na outra, no ponto que completa o olho em potencial. Sua orientação em relação à borda pode ter importância. Também é chamada de “cara de gato”.*
+
+Esta forma é 75% de um *ponnuki*, mas isso não implica que deva ser desenvolvida até virar um.
+
+[p46-2]
+
+Aqui Branco 1 é bom, embora Preto possa então fazer um peep em A.
+
+[p46-3]
+
+Branco 1 e 3 fazem uma forma resistente para lutar o *ko* com 5.
+
+[p46-4]
+
+Esta conexão suspensa, Branco 1, é uma excelente forma como prelúdio a uma batalha de empurrões no centro.
+
+[p46-5]
+
+Branco 5 cria a forma de protuberância. Branco responderá a Preto 6 em A ou B, evitando Branco C e um triângulo vazio.
+
+[p46-6]
+
+Preto 5 aqui é poderoso, impedindo Branco de formar uma protuberância (de uma partida Sakata-Takemiya).
+
+### H: Forma máxima
+
+[p47-1]
+
+*Esta é uma forma fina, mas eficiente, que pode ser usada para um ataque máximo baseado no contato em diagonal.*
+
+[p47-2]
+
+Preto ataca Branco, aproveitando a pedra de pinça no lado esquerdo.
+
+[p47-3]
+
+O reforço em 5 no diagrama anterior impede o corte Branco 1 mostrado aqui.
+
+Atenção: “máximo” quer dizer o melhor para tomar território enquanto se ataca, e não para matar.
+
+### I: Conexão diagonal ao salto de cavalo em fuga
+
+[p47-4]
+
+*Esta forma tem um uso comum em lutas em fuga, como uma versão corrigida da forma E.*
+
+[p47-5]
+
+Este diagrama mostra que o corte está defendido por uma escada. Aqui a jogada diagonal é vantajosa, em comparação com a forma E.
+
+[p47-6]
+
+Preto joga 1 para montar uma escada que cobre o corte mostrado no diagrama anterior. Esta forma funciona bem num contexto assim, contanto que Preto possa atacar no lado esquerdo. É melhor que a sequência Preto A, Branco B, Preto C, Branco D para cobrir o corte, mencionada na forma E.
+
+### J: A protuberância grande
+
+[p48-1]
+
+*Dos padrões formados por dois saltos de cavalo, este é o único que é uma boa forma versátil.*
+
+[p48-2]
+
+O modo correto de conectar por baixo aqui. Branco 2 pode ameaçar a sequência de Branco A até Preto E, mas Preto 3 (que acabamos de ver em I) é bom. Compare com C.
+
+[p48-3]
+
+Um bom modo de tomar território enquanto se ataca. Preto pode sacrificar uma pedra com B e depois D, após Branco A.
+
+### K: A cara de cachorro
+
+[p48-4]
+
+*Também conhecida como a garrafa de saquê, quando olhada de cabeça para baixo. É bem conectada, mas pior que a curva grande para a forma de olho. (A propósito, a progressão das caras é gato, cachorro, cavalo, monstro do Lago Ness...)*
+
+[p48-5]
+
+Quando Preto leva um chapéu da pedra marcada de Branco, a combinação do peep em 1 com a jogada de contato em 3 é um bom modo de lutar. Há mais material deste tipo na seção 9.2.
+
+[p48-6]
+
+Como jogar quando Preto não levou um chapéu? Uma interessante questão de forma. Depois de 1, jogar 3 como cara de cachorro vai se revelar boa forma se Preto jogar 5 na terceira linha.
+
+[p48-7]
+
+Saltar para fora vai se revelar boa forma se Preto 5 estiver na quinta linha. Em geral, porém, Preto deve omitir o peep e saltar para fora primeiro.
+
+### L: A estranha diagonal
+
+[p49-1]
+
+*Uma forma para fins especiais. Ela tende a conceder alguma coisa em termos de pontos-chave, e por isso exige uma justificativa local.*
+
+[p49-2]
+
+A razão do nome é mostrada neste diagrama. Depois de Branco 2, nenhuma das jogadas A, B ou C é uma forma perfeita para Preto.
+
+[p49-3]
+
+Um exemplo muito comum. Preto sai para o centro com a forma em *ponta de flecha* 3. Se Branco 2 estiver em A, Preto B é bom.
+
+### M: Ataque com o salto de cavalo
+
+[p49-4]
+
+*Este é o padrão clássico de ataque, para os casos em que o adversário não tem tempo de atravessar e cortar.*
+
+Há, na verdade, dois modos de se apoiar num ataque desses.
+
+[p49-5]
+
+Preto constrói uma estrutura à direita por pressão direta.
+
+[p49-6]
+
+Pode parecer que Preto está recuando, mas na verdade está atacando ao se manter à frente de Branco (cf. seção 4.9).
+
+Ataques rápidos como esses naturalmente deixam para trás algumas fraquezas para Preto.
+
+### N: O V voador
+
+[p50-1]
+
+*Normalmente esta é apenas uma forma territorial da família da protuberância, mas tem fama de atacante graças aos ensinamentos de Bruce Wilcox.*
+
+[p50-2]
+
+Aqui 1, e não A, é a forma correta: completa o território e estabiliza um grupo.
+
+[p50-3]
+
+O começo do V voador, que mais tarde pode ser estendido dos dois lados, como no padrão M.
+
+### O: A forma anônima
+
+[p50-4]
+
+*Esta completa a lista; não é muito vista em lutas.*
+
+[p50-5]
+
+Esta é uma jogada num ponto-chave, o foco de duas estruturas.
+
+[p50-6]
+
+Um desenvolvimento comum na lateral durante uma luta em fuga. A próxima jogada de Branco por aqui seria em A, mais que em qualquer outro lugar. Esta forma pode ser cortada por Preto B. Mas normalmente basta que Branco recue em C em resposta.

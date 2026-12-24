@@ -1,0 +1,183 @@
+# Série de problemas 3: Problemas avançados de forma
+
+## Problema 1
+
+[p205-1]
+
+Preto joga.
+
+[right]
+
+[p206-1]
+
+[p206-2]
+
+O toque de ombro Preto 1 estabiliza primeiro a forma no lado superior. Os dois diagramas mostram Preto em posição de barrar o lado direito.
+
+## Problema 2
+
+[p205-2]
+
+Preto joga.
+
+[right]
+
+[p206-3]
+
+O alongamento simples é uma boa jogada. Depois dele, Preto pode atacar no lado direito.
+
+[wrong]
+
+[p206-4]
+
+Preto 1 aqui é pesado, e ainda deixa para trás o corte em A.
+
+## Problema 3
+
+[p205-3]
+
+Preto joga.
+
+[right]
+
+[p206-5]
+
+Neste caso, Preto deve jogar de maneira compacta, no ponto da protuberância. Depois de 5, Branco não consegue segurar o canto e defender o lado.
+
+[wrong]
+
+[p206-6]
+
+Jogar no canto deixa a forma solta; Preto precisa também de 3.
+
+## Problema 4
+
+[p205-4]
+
+Preto joga.
+
+[right]
+
+[p206-7]
+
+[p206-8]
+
+Este é um exemplo de forma fraca para Branco. Preto faz um corte cruzado com 1 e 3, e consegue irromper.
+
+## Problema 5
+
+[p207-1]
+
+Preto joga.
+
+[right]
+
+[p208-1]
+
+O salto a partir do centro das três pedras é correto, levando a um *ko*. Preto 11 é uma ameaça local.
+
+[wrong]
+
+[p208-2]
+
+Preto se mete em má forma e em apuros.
+
+## Problema 6
+
+[p207-2]
+
+Preto joga.
+
+[right]
+
+[p208-3]
+
+[p208-4]
+
+Preto deve cortar em 1, ampliando o campo de ação. Em qualquer das duas variações, Preto 5 se torna uma boa jogada. Preto 1 funciona como uma sondagem útil.
+
+## Problema 7
+
+[p207-3]
+
+Preto joga.
+
+[right]
+
+[p208-5]
+
+[p208-6]
+
+O grampo Preto 1 faz boa forma. As tentativas de Branco de cortar Preto depois disso são infrutíferas: nos dois casos, até Preto 9, Branco não está chegando a lugar nenhum.
+
+## Problema 8
+
+[p207-4]
+
+Preto joga.
+
+[right]
+
+[p208-7]
+
+[p208-8]
+
+O salto de dois em 1 é bom neste caso. Os diagramas mostram duas maneiras pelas quais os ataques de Branco podem ser contidos.
+
+## Problema 9
+
+[p209-1]
+
+Preto joga.
+
+[right]
+
+[p210-1]
+
+[p210-2]
+
+O salto diagonal 1 prepara *miai* em A e em 3 do primeiro diagrama.
+
+## Problema 10
+
+[p209-2]
+
+Preto joga.
+
+[right]
+
+[p210-3]
+
+[p210-4]
+
+O salto de cavalo 1 prepara *miai* nos lados esquerdo e superior.
+
+## Problema 11
+
+[p209-3]
+
+Preto joga.
+
+[right]
+
+[p210-5]
+
+Preto deve fazer a sólida conexão em degraus 1. Então Preto pode cortar e lutar contra Branco em boa forma.
+
+[p210-6]
+
+Branco tem esta maneira alternativa de jogar. Os dois resultados são razoáveis; o que Preto não deve permitir a Branco é a chance de cortar ou de jogar lances forçantes.
+
+## Problema 12
+
+[p209-4]
+
+Preto joga.
+
+[right]
+
+[p210-7]
+
+[p210-8]
+
+A jogada de contato Preto 1 funciona bem para *sabaki*. Nestas duas variações, Preto se torna forte.

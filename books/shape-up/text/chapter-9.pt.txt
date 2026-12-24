@@ -1,0 +1,109 @@
+# Capítulo nove: Escapologia
+
+**Achando a saída**
+
+O ponto de vista no Capítulo 6 era simplesmente descrever a boa forma para barrar o adversário e para impedir que isso aconteça com você. No meio de jogo, a necessidade de escapar acrescentará outra dimensão.
+
+Escapar é mais do que apenas evitar ficar encerrado. Escapar é encontrar um caminho para o centro com um grupo fraco. Se o seu grupo fraco não conseguir escapar, pode até morrer. Mas não é só isso. Ficar encerrado normalmente causa, no mínimo, uma perda em termos de final de jogo: o adversário poderá fazer algumas jogadas em *sente*, pois ignorar jogadas que ameaçam o espaço para olhos de um grupo que ficou encerrado normalmente não é uma opção. Escapar em bom estilo, e não de qualquer jeito, é uma habilidade defensiva de primeira ordem.
+
+## 9.1 Táticas de fuga
+
+[p121-1]
+
+Neste canto apertado da seção 7.1, Preto tem um recurso inesperado em 1, preparando jogadas em A ou B como continuação depois de 5. Em matéria de tática, há pouca coisa nova debaixo do sol do go: esta ideia está no *Guanzi Pu* (leitura japonesa *Kanzufu*), publicado há quatro séculos na China.
+
+[p122-1]
+
+No entanto, Branco pode, em vez disso, deixar Preto escapar numa posição muito baixa. Sem C, Preto não tem forma de olho. Portanto, Preto tem pouco de que se orgulhar aqui.
+
+**Grandes fugas**
+
+[p122-2]
+
+Há algumas ideias elegantes para evitar uma rede. Preto 1 é bom quando Preto de qualquer modo tem interesse em sair em direção a 5, enfraquecendo as pedras à esquerda.
+
+[p122-3]
+
+A fuga com a jogada diagonal é uma forma tão ruim quanto quando exatamente este padrão surgiu, na seção 7.6, de um empurrão para dentro do salto de cavalo.
+
+[p122-4]
+
+Para duas pedras prestes a cair numa rede, há aqui Preto 1. Se Branco 2 for a curva, Preto 3 é boa forma.
+
+[p122-5]
+
+Como antes, suponha que Preto levou em conta Branco 2 e está satisfeito com o efeito desta luta. Veja a seção 13.3 para um pouco de teoria sobre esta posição.
+
+## 9.2 Jogadas de chapéu e formas de raio cinco
+
+[p123-1]
+
+Uma *forma de raio cinco* é a combinação da pedra preta marcada com uma jogada em A, B, C ou D (a uma distância entre quatro e cinco unidades). Um dos modos padrão de atacar é conduzir o adversário por uma brecha desse calibre.
+
+[p123-2]
+
+Brechas mais estreitas, como esta, convidam a jogadas simples para empurrar para fora, pois as pedras pretas de um dos lados acabarão ficando perto demais.
+
+[p123-3]
+
+Tipo A. Branco sai com boa forma.
+
+[p123-4]
+
+Branco não tem problemas de verdade com esta jogada de chapéu: A, B ou C podem servir tão bem quanto 5. Nestes casos, a tarefa de Branco parece fácil.
+
+[p123-5]
+
+Tipo B. Talvez Branco tenha entrado fundo demais.
+
+[p123-6]
+
+Branco está em apuros, se isto for o melhor que se pode esperar.
+
+[p124-1]
+
+[p124-2]
+
+Lutas do tipo C. Preto parece ter a vantagem de forma.
+
+[p124-3]
+
+Lutas do tipo D, em que Branco vai bem, cobrindo a fraqueza de corte em A neste diagrama.
+
+[p124-4]
+
+Preto pode resistir a Branco 5?
+
+[p124-5]
+
+Preto pode de fato tentar o *hane* por dentro em 6, mas em geral isso não impede Branco de desenvolver uma boa forma.
+
+[p124-6]
+
+Nesta formação aparentada, Branco geralmente pode fazer as duas jogadas de contato 1 e 3, para sair em boa forma (veja também os problemas da p. 89 do livro). Preto 4 leva a uma posição em que a forma de Branco é melhor que a de Preto, a qual tem o tipo de fraquezas associadas a atacar com força demais. Estes dois últimos diagramas são exemplos do conceito de *amarigatachi* mencionado na seção 2.6. Preto deve se abster de gestos agressivos quando eles não dão bom resultado.
+
+## 9.3 Sobre linhas de setor e o ponto médio
+
+[p125-1]
+
+Um aspecto do meio de jogo em que a fuga é muito importante é o jogo de redução. Este é um exemplo esquemático. Preto tem dois muros perfeitos. Onde Branco deve jogar para reduzir a estrutura de Preto? A linha com as letras é equidistante dos muros; isso faz sentido à luz do provérbio **fique longe da espessura**. A experiência mostra que o ponto C é fundo o bastante.
+
+[p125-2]
+
+O problema imediato com D é a jogada de chapéu. Aqui parece que Branco consegue escapar com 3 e 5.
+
+[p125-3]
+
+Preto faz valer a força do muro da direita. A combinação de 8 e 10 é poderosa, e parece provável que Branco morra.
+
+[p126-1]
+
+A jogada de Branco em C é muito mais confortável quando Preto dá o chapéu. Branco 1, jogado nessa profundidade, não pode ser encerrado à força.
+
+Isso não quer dizer que C seja a correta; uma jogada em B poderia ser sensata, sendo os muros de Preto tão perfeitos. Há alguma discussão no fim do Capítulo 13 sobre essas decisões e sobre a contagem.
+
+[p126-2]
+
+Agora traçamos a linha de setor (no sentido de Bruce Wilcox), que une os topos dos muros de Preto. Ela passa entre os pontos C e D. Com muita frequência, a jogada no ponto médio da linha de setor, ou logo fora dele, é a correta para a redução. As configurações são um pouco numerosas demais para estudar todas, por isso esse tipo de regra prática pode ser útil. Ela complementa as variantes listadas na seção 9.2.
+
+Uma linha de setor, sendo uma linha traçada entre pedras da mesma cor, difere das linhas de ganho do Capítulo 5. Fugas ousadas precisam atravessar linhas de setor. Há duas partes da regra a explicar. Um aspecto da regra do ponto médio é o respeito pelas linhas já existentes, de modo que, ao levar um chapéu, você só precisa cruzar as recém-criadas. Olhar para o ponto central supõe, até informação em contrário, que os muros de Preto são igualmente fortes. Se houver uma fraqueza perceptível num dos muros, o bom senso (a recíproca de “fique longe da espessura”) diz que você deve deslocar a sua jogada mais para esse lado. (Exemplo na seção 15.2.)

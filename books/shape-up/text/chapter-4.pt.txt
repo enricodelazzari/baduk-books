@@ -1,0 +1,257 @@
+# Capítulo quatro: Começando pelo hane
+
+## 4.1 Jogue hane na cabeça de duas pedras
+
+[p53-1]
+
+A pedra preta marcada com um triângulo é um exemplo da jogada de *hane* (“ha-nê”), que contorna a ponta das pedras do adversário, deixando um ponto de corte.
+
+[p53-2]
+
+Preto 1 é um *hane* na cabeça de duas pedras brancas, e Preto 3 é um segundo *hane*. Quando funciona, esse duplo *hane* é um modo poderoso de jogar.
+
+[p53-3]
+
+Branco precisa se defender em 6, e assim Preto tem êxito, dobrando Branco para trás em 90 graus.
+
+[p53-4]
+
+Depois de uma invasão 3-3, Preto pode jogar o duplo *hane* com 4 e 6, já que Preto B retoma o canto se Branco agora jogar em A.
+
+## 4.2 Jogue hane na cabeça de três pedras
+
+[p54-1]
+
+A jogada de *hane* Preto 1 também serve para deixar as pedras brancas em má forma,
+
+[p54-2]
+
+especialmente se, como neste diagrama, Preto puder jogar nas duas pontas.
+
+[p54-3]
+
+Vejamos neste diagrama o efeito da jogada de duplo *hane*. Embora menos contundente que o exemplo da seção 4.1, ela ainda faz Branco sentir algum desconforto.
+
+[p54-4]
+
+Branco pode capturar com 4 e 6, mas 7 se infiltra no canto. Depois de 12, Preto deixa esta região para mais tarde. A Branco A pode-se responder com Preto B para uma luta de *ko*, mas normalmente Preto daria *atari* pelo outro lado, sacrificando sem grandes arrependimentos.
+
+[p54-5]
+
+Eis um uso típico do *hane* para selar a borda inferior.
+
+[p54-6]
+
+Até 5, Preto coloca um problema para Branco.
+
+[p55-1]
+
+Em geral, estará fora de questão para Branco seguir por esse caminho, perdendo três pedras e sendo cortado.
+
+[p55-2]
+
+Branco pode escolher este modo de sacrificar 6, dependendo da utilidade de um quebra-escada.
+
+[p55-3]
+
+Se a escada for ruim ou incômoda para Preto, há outra jogada a tentar. Preto 5 aqui é afiado: resistir com Branco 6 (Branco 10 conecta) normalmente vai parecer ruim depois de Preto 11.
+
+[p55-4]
+
+Portanto, Preto pode conseguir selar a borda com 7, à custa de melhorar a forma de olho de Branco.
+
+[p55-5]
+
+Preto 9 no diagrama anterior costuma ser preferido a uma conexão suspensa, para reduzir ao mínimo os peeps de Branco, como 1 e A aqui.
+
+[p55-6]
+
+Às vezes Branco pode jogar 2 deste modo, um triângulo vazio, mas não tão ruim, para ficar com *sente* e se proteger contra a sequência de corte Preto A, Branco B, Preto C do outro lado.
+
+## 4.3 Jogadas no nariz e aumento de liberdades
+
+[p56-1]
+
+Aqui 1 é uma jogada-chave no *nariz* numa luta feroz. Se Preto resistir jogando 2, Branco capturará em A ou B.
+
+[p56-2]
+
+Branco se conecta para fora.
+
+Há uma boa razão para os iniciantes tentarem com frequência jogadas no nariz; mas é preciso ser bem forte para empregá-las como se deve. Há aqui uma ideia geral que vale a pena.
+
+[p56-3]
+
+As duas liberdades marcadas com N (de nariz) na cadeia de Preto têm um papel especial. Uma jogada preta em qualquer uma delas aumenta o número de liberdades para sete, a partir do número atual, cinco. Se Preto acrescentar uma pedra nas outras liberdades, a cadeia acabará com seis ou só cinco liberdades. Os pontos N são as direções em que as liberdades crescem mais depressa.
+
+[p56-4]
+
+Outro exemplo, em que o ponto N é o único “nariz”: só jogando ali Preto consegue chegar a sete liberdades nesta cadeia.
+
+É claro que achar os pontos do nariz é uma simples questão de contar. No entanto, atacar neles com sucesso exige uma habilidade considerável. Os provérbios sobre o *hane* ajudam aqui.
+
+Um computador conseguiria identificar as jogadas no nariz muito mais depressa que um ser humano. Os jogadores de go humanos têm as vantagens de olhar mais longe, para o contexto geral da luta, e de ser muito seletivos quanto aos tipos de padrões e heurísticas que aplicam. Isso parece mesmo importar mais.
+
+[p57-1]
+
+Aqui, numa luta de corte cruzado, a cadeia de Branco tem um ponto do nariz em N. Em geral, é um erro de principiante Preto atacar ali de imediato.
+
+[p57-2]
+
+Depois de Preto 1, Branco 2 é uma jogada muito boa. Agora, de repente, Preto tem um grupo a mais (o terceiro) para cuidar. Em 4, Branco pode jogar como mostrado, se Preto não tiver uma escada para capturar a pedra branca solitária. De qualquer modo, Branco obterá um bom resultado.
+
+“Seja sábio: generalize”, dizem, mas não existe o provérbio “jogue *hane* na cabeça de quatro pedras”. Pode-se ver que isso se relaciona com a ideia de que “cinco liberdades numa cadeia bastam para a viabilidade tática”, junto com o conceito de jogada no nariz.
+
+Podemos avaliar a força do *hane* na cabeça de quatro pedras com uma simples contagem.
+
+[p57-3]
+
+Note que Branco 1 faz oito liberdades. A cadeia branca ficará então, sem dúvida, a salvo da falta de liberdades.
+
+[p57-4]
+
+A jogada de *hane* preta aqui reduz Branco de seis liberdades para cinco.
+
+Branco provavelmente responderá a Preto 1, mas por causa do território e da influência. Contra cadeias com cinco liberdades não se esperam táticas afiadas; já é bem difícil encontrá-las contra cadeias com quatro liberdades, como ilustra o exemplo do corte cruzado acima. Reduzir uma cadeia de seis liberdades para cinco nem sempre é rápido o bastante.
+
+## 4.4 Não permita a protuberância
+
+[p58-1]
+
+[p58-2]
+
+Esta formação, que pode ocorrer em qualquer lugar do tabuleiro, é explosiva em termos de forma. As jogadas 1 fazem uma diferença líquida de quatro pontos de corte.
+
+[p58-3]
+
+A protuberância da seção 3.5G, isto é, a pedra branca marcada, é um ponto-chave em muitas formas.
+
+[p58-4]
+
+Se Preto 1 for jogado ali, Preto A, Branco B, vai deixar Branco com o fardo de dois pontos de corte perigosos. Compare com os diagramas anteriores.
+
+[p58-5]
+
+Neste caso, Preto 4 deveria na verdade estar em 5, mas Preto 6 é um sério erro de forma. Branco 7 prepara uma jogada de Branco em A, para a qual Preto não tem uma resposta muito boa. Este é o tipo de protuberância que não se deve permitir ao adversário.
+
+[p58-6]
+
+Preto 6 jogado no ponto da protuberância protege a forma de Preto e ataca a de Branco. Se Branco jogar 7 e 9, Preto coloca um problema para Branco até 16. A pinça de Preto agora estaria melhor em A, e é por isso que Preto 4 está errado.
+
+[p59-1]
+
+Nesta posição, porém, o ponto da protuberância A não é importante para nenhum dos jogadores. Preto deve jogar em 1, como mostrado; Preto A, Branco B, Preto C deixa à mostra um triângulo vazio.
+
+[p59-2]
+
+Branco 1, na prática, se sobrepõe à pedra com triângulo, e viola outro provérbio: **não faça peep dos dois lados de uma junta de bambu**. Ele ficaria mais bem colocado em D, já que Preto não tem interesse em jogar em 1.
+
+## 4.5 Não bata de frente em direção ao centro
+
+[p59-3]
+
+Branco 3 é uma jogada de *choque*, que bate de frente numa pedra preta.
+
+[p59-4]
+
+Até 12, a forma de Branco é péssima. Branco cometeu o mesmo tipo de erro duas vezes.
+
+[p59-5]
+
+Em geral, Branco 2, que bate de frente em direção ao centro, é um padrão de má forma.
+
+[p59-6]
+
+A forma de Branco aqui é ruim. Depois do duplo *hane* de Preto com 6, Branco precisa se defender, em vez de jogar 9 em A.
+
+## 4.6 Jogue no centro de três pedras
+
+[p60-1]
+
+Estas próximas seções são cruciais e integram ideias de todos os quatro primeiros capítulos. Branco 1 é boa forma para sair. Ele se antecipa ao duplo *hane* e prepara uma forma de mesa. Esta pedra, colocada simetricamente no centro de três pedras, defende um ponto vital.
+
+[p60-2]
+
+A pedra branca marcada, sozinha, também é mais eficiente que as duas pedras pretas marcadas.
+
+[p60-3]
+
+[p60-4]
+
+Os triângulos formados por estas pedras marcadas são exemplos ideais de forma de ataque (primeiro diagrama) e de defesa no ponto-chave (segundo diagrama).
+
+[p60-5]
+
+Preto toma o ponto-chave, e a forma de olho de Branco se foi (Branco A, Preto B deixa um olho falso; Preto 3 poderia ser omitido).
+
+[p60-6]
+
+Compare com este padrão básico de roubo de olho e com a mesa dupla (seção 1.1).
+
+## 4.7 Padrões de roubo de olho
+
+[p61-1]
+
+[p61-2]
+
+Depois da seção 4.6, voltamos a ideias levantadas na seção 2.6. Eis dois modos de resistir a uma jogada rouba-olho. No segundo diagrama, a Preto A responde-se com Branco B, e a Preto C com Branco D.
+
+[p61-3]
+
+Nesta luta, Branco deveria ter jogado 12 em 13. Assim que Preto joga 13, fazendo uma forma de mesa alta, Preto fica forte e Branco está em apuros.
+
+[p61-4]
+
+A jogada simples em Branco 2, aparentada com as jogadas no nariz da seção 4.3, talvez passe facilmente despercebida numa partida. Ela corrige a má forma de Branco, que se deve à posição da pedra preta marcada.
+
+[p61-5]
+
+Branco 2 aqui se mete em apuros, pois Preto pode cortar em 3 com segurança, sem perder a pedra jogada como 1. A pedra preta marcada causa a Branco uma falta de liberdades.
+
+## 4.8 Escolhendo o grampo
+
+[p62-1]
+
+A conexão de Preto em A, um triângulo vazio, é pior que 2, no centro de três pedras.
+
+[p62-2]
+
+Depois de 3, o grampo em 4 é boa forma, como também seria uma jogada em B.
+
+[p62-3]
+
+Aqui Branco 7, um grampo de mesa, por assim dizer, é ótima forma. Branco joga 11, prevendo uma luta em fuga na qual Branco A será útil.
+
+[p62-4]
+
+Branco 3 é um bom grampo, que mira tanto A quanto B. Preto 4 é uma resposta em bom estilo. Branco 5 desenvolve com leveza.
+
+[p62-5]
+
+O grampo, mais violento, sai perdendo na comparação com o salto diagonal quando Branco atravessa e corta. As pedras de Preto são enfraquecidas por 2. Preto precisa ter uma boa razão para jogar deste modo.
+
+[p62-6]
+
+As pedras pretas estão em pontos-chave angulares da forma de olho de Branco, e não perdem liberdades depois de 2.
+
+## 4.9 Salto diagonal: perspectivas de ataque
+
+[p63-1]
+
+Quando Branco atravessa o salto diagonal, este diagrama mostra um bom jogo de Preto. Preto 4 é uma jogada leve, para manter o ataque.
+
+[p63-2]
+
+Preto 2 aqui é uma má ideia, pois Branco vai jogar 3 de qualquer jeito. Evite forçar o adversário a fazer boas jogadas!
+
+[p63-3]
+
+[p63-4]
+
+Para enfatizar de novo: as pedras marcadas estão em pontos angulares vitais da forma de olho de Branco. Se Preto está atacando Branco, isso faz uma enorme diferença.
+
+[p63-5]
+
+[p63-6]
+
+Nestes dois casos práticos, Preto deixa Branco conectar (em 5, A), mas só com uma forma de olho ruim. Diz-se que as jogadas angulares *comprometem* a conexão diagonal do salto diagonal. Há mais sobre o salto diagonal nas seções 11.2 e 14.3.

@@ -1,0 +1,147 @@
+# Capítulo treze: Teoria aplicada ao jogo eficaz
+
+## 13.1 Fazer o necessário ou perder o fio da meada?
+
+O personagem central de *A dama de espadas*, de Pushkin, é levado à ruína por passar por cima do princípio que tanto prezava, o de “não arriscar o necessário para ganhar o supérfluo”. No go, muitas vezes é difícil entender como distinguir os dois. Parte do caminho para ficar mais forte é se livrar de todas as jogadas desnecessárias. Em certo sentido, isso é mais importante do que fazer boa forma. O ganho de fazer a forma correta pode ser de apenas uns dois pontos, em comparação com a segunda melhor jogada. Alguns lances mal direcionados são quase completamente desperdiçados.
+
+É comum caracterizar os lances inferiores como valendo 80% ou 50% do valor pleno, e assim por diante. Um amador 1 *dan* provavelmente joga lances de 90%, em média ao longo da partida; os jogadores de ponta operam com cerca de 98% ou 99% de eficiência. Esses números de fato pressupõem que o jogo perfeito no go se pareça com o que se pode ver no go profissional. Isso é simplesmente uma hipótese, uma extrapolação do estado atual do conhecimento, e é difícil ver como testá-la.
+
+Quais são as causas mais comuns de jogadas desperdiçadas? No topo da lista estão:
+
+• jogar para salvar um grupo que já está vivo;
+
+• ameaçar um grupo com uma jogada que na verdade não é *sente*;
+
+• capturar pedras que não têm nenhum sentido estratégico;
+
+• defender território mal localizado (por exemplo, de saia aberta);
+
+• continuar uma sequência estabelecida só por inércia.
+
+Classes gerais de erros são as *jogadas de segurança* (não há segurança nenhuma em jogar mal), os *erros de cálculo sobre o ônus da prova* (se uma jogada forçante não é claramente forçante e claramente necessária agora mesmo, é bem provável que seja ruim) e os *equívocos* sobre quais são as áreas ou pedras decisivas.
+
+## 13.2 123 e o uso das ameaças
+
+[p178-1]
+
+[p178-2]
+
+As duas sequências permitem que Branco escape. Mas no primeiro diagrama Preto ganha mais influência externa. Como a troca de Branco 1 por Preto 2 nesse diagrama não é necessária, ela deve ser omitida.
+
+### Princípio 123
+
+Não jogue 1-2-3, simplesmente jogue em 3.
+
+[p178-3]
+
+Não há boa razão para jogar 1 aqui. Isso faz Preto perder uma liberdade e uma ameaça de *ko*; e também um pouco do potencial de Preto para jogar mais tarde em 2 ou um ponto acima.
+
+[p178-4]
+
+Um corte cruzado: veja a seção 7.1 para Preto 3 conectando solidamente depois do *atari* de Preto 1. Um caso muito comum do princípio é: “não jogue *atari* para depois conectar”. Isso pode parecer jogo sem plano. Preto 3 neste diagrama faz parte de um plano, o de sacrificar uma pedra, com Branco A, Preto B, Branco C, Preto D. Isso constrói uma forma forte para Preto em uma direção. De modo bem geral, se sua jogada 1 tem uma resposta óbvia, você já deve ter a jogada 3 preparada.
+
+Um dos provérbios fundamentais é **não volte para remendar**. O jogo eficaz normalmente busca gerar um impulso sustentável para a frente.
+
+## 13.3 Miai e ABC
+
+[p179-1]
+
+[p179-2]
+
+Um fenômeno comum nas lutas. Branco 1 prepara uma de duas continuações em boa forma com 3 (veja a seção 15.1 para saber mais sobre o segundo caso).
+
+[p179-3]
+
+[p179-4]
+
+O mecanismo por trás de tais jogadas é um aspecto do termo japonês *miai*. Depois de jogar 1 nesta posição, vista pela primeira vez na seção 9.1, Preto ficará satisfeito com qualquer uma das jogadas 3.
+
+[p179-5]
+
+Resumindo, a jogada de Preto em C faz de A e B *miai*, um par de pontos dos quais Preto pode ter certeza de um. Podemos enunciar mais um princípio útil:
+
+Não jogue nem A-B-C nem B-A-C, simplesmente jogue C.
+
+## 13.4 Jogadas de duplo propósito
+
+**Matar dois coelhos com uma cajadada só** é um provérbio em muitas línguas. Se você quer que suas pedras trabalhem mais para você, coloque-as onde seu propósito na vida (ou na morte) não se limite a uma única direção futura de jogo.
+
+[p180-1]
+
+Neste diagrama, Preto ataca Branco com uma ideia só na cabeça.
+
+[p180-2]
+
+Aqui Preto 2 prepara jogadas posteriores em A, para atacar, ou em B, para construir uma estrutura. Isso é mais razoável. Os pontos A e B são como *miai* (seção 13.3).
+
+[p180-3]
+
+Se Branco desafiar Preto no lado superior com 3, Preto 4 tem um duplo propósito (atacar Branco, reforçar o canto superior direito), e Preto 6 tem três objetivos (atacar os grupos brancos à esquerda e à direita, e evitar ser encerrado).
+
+[p180-4]
+
+[p180-5]
+
+Uma armadilha bem disfarçada no final de jogo (Branco 4 deveria ser em 7). Preto 9 arma dois *kos*, ambos perigosos para Branco (que tem de achar a primeira ameaça de *ko*).
+
+## 13.5 Forçar: jogar por um efeito definido
+
+[p181-1]
+
+Uma jogada forçante é aquela que o adversário, na prática, vai responder. Aqui Branco 1 é uma jogada forçante de nível profissional. Quando Preto responde em 2, Branco tem pontos de *miai* em A ou B para viver.
+
+[p181-2]
+
+Sem esta troca, pode ser possível mais tarde para Preto matar Branco, como neste diagrama. Mas, uma vez jogada a troca, o grupo branco está definitivamente vivo. (Da análise do Campeonato Britânico de 1999.)
+
+É bastante tentador, portanto, para Preto ignorar Branco 1 quando ele é jogado. No entanto, a forma de Preto fica então cheia de pontos de corte. Se Branco der seguimento empurrando em 2 no primeiro diagrama, Preto terá uma posição de luta muito desfavorável.
+
+As jogadas forçantes são altamente eficazes se conseguem algo definido, conservam a iniciativa e podem ser abandonadas depois de jogadas.
+
+Você deve questionar o valor de uma jogada forçante se alguma das seguintes coisas puder ser verdade:
+
+• ignorá-la é uma opção real para o adversário;
+
+• ela vai provocar uma troca de jogadas que não faz nada de claro por você, ou até beneficia o adversário;
+
+• pode ser melhor, mais tarde, jogar de outra maneira naquela parte do tabuleiro;
+
+• ela desperdiça uma ameaça de *ko*;
+
+• ela pode ser respondida de um jeito que resiste à sua intenção, ou que leva a partida por um caminho inesperado;
+
+• você sente alguma obrigação de salvar a pedra jogada, ou pode ser arrastado para uma luta local que perde a iniciativa.
+
+Todos os jogadores fortes parecem concordar, em geral, quanto às questões de forma, mas não se pode dizer o mesmo sobre as jogadas forçantes. Jogue lances forçantes cedo, e a partida terá uma abundância de *formas fixas*, que já não têm nenhuma flexibilidade. As formas fixas eram uma característica das partidas do grande campeão Sakata Eio.
+
+## 13.6 Sondagens: efeitos guiados pela informação
+
+Uma sondagem é uma jogada que faz o adversário revelar informação. É uma jogada forçante, em certo sentido, mas de um tipo diferente. Depois de uma sondagem bem-sucedida, você deve sentir que seu adversário assumiu algum tipo de compromisso ou fez alguma concessão, sobre a qual você antes não tinha certeza.
+
+[p182-1]
+
+Branco 1 obtém a resposta Preto 2, o que significa que Branco talvez possa viver mais tarde no canto com B. Preto também poderia ter respondido em A, B ou C. Tendo descoberto a intenção de Preto de dar ênfase ao exterior, Branco talvez possa se voltar para outra parte do tabuleiro. Se Branco volta para jogar em B, antes que Preto suprima a pedra branca com C, depende do resto do tabuleiro.
+
+[p182-2]
+
+Este diagrama mostra mais uma sondagem, Branco 3. Se Preto responder com 4, Branco pode viver jogando em D (então Preto F, Branco G). Se Preto se tornasse forte no centro, seria concebível que mais tarde ele respondesse a Branco 3 com Preto D. Então Branco em 4, Preto em E faz Branco fugir para o centro. Se essa for uma possibilidade real, Branco pode jogar 3 para testar a reação de Preto, sem necessariamente viver no canto em *gote*.
+
+## 13.7 Contagem e autocrítica
+
+Uma maneira ineficaz de jogar é começar ou continuar uma estratégia que não tem chance de ganhar a partida, mesmo que funcione em seus próprios termos.
+
+Isso pode parecer tão óbvio que nem precisaria ser dito. Por outro lado, a menos que você conte a partida, pode cair nessa armadilha sem perceber. Se você contar com cuidado suficiente para revelar que está um pouco atrás numa partida, ainda resta a questão do que fazer a respeito. Continuar jogando na esperança de que o adversário cometa um erro é uma estratégia prática; mas não uma que vá levar você a melhorar muito (exceto no final de jogo). Em resumo, quando lhe oferecerem a chance de seguir um plano que leva a um *beco sem saída*, você deve recusá-la. Cada jogada sua deve ter como objetivo colocar você à frente do adversário; de modo que simplesmente jogar um ponto grande passivo, ou simplificar as coisas começando o final de jogo, não seja uma opção para o outro lado.
+
+### Avaliar os efeitos dos planos de meio de jogo
+
+Considere três tipos de jogo vigoroso de meio de jogo que foram vistos antes neste livro: as *lutas de corte cruzado*, as *invasões* e as *jogadas de redução*. São ações típicas que se pode tomar quando aparentemente se está atrás na partida. Elas ainda exigem alguma contagem para se avaliar seus resultados.
+
+Isso é mais claramente necessário no caso das jogadas de redução (veja a seção 9.3). Se a jogada de redução mais profunda que se pode fazer com segurança ainda deixa ao adversário território seguro suficiente para ganhar, esse plano deve ser rejeitado. Outras possibilidades a considerar são: reduzir com uma jogada mais profunda e torcer pelo melhor (coisa de amador), invadir fundo e desafiar o adversário a matar você de uma vez, ou tentar primeiro acumular força com base num ataque em outra parte do tabuleiro.
+
+No caso das invasões de extensões no lado, que foi o tema do Capítulo 10, o ponto de vista da contagem traz à tona um paradoxo instrutivo. O território definido pelo grupo invadido pode ser de apenas seis ou oito pontos. A criação de um pequeno grupo vivo lá dentro pode valer outro tanto: no total, uns 12 a 15 pontos. Esse é o valor de uma grande jogada de final de jogo, não mais. O valor dos maiores pontos de abertura é o dobro disso, e as jogadas no meio de jogo raramente caem muito abaixo de 20 pontos (e muitas vezes são consideravelmente mais valiosas).
+
+É preciso, porém, contar também valores negativos para os grupos fracos que se criem, na faixa de 10 a 20 pontos. Esse número se explica: suponha que o adversário vai jogar o equivalente a uma jogada de final de jogo substancial contra eles, em *sente*, antes que se estabilizem. Uma invasão que cria um grupo fraco é muito diferente de uma que simplesmente afeta o território.
+
+Com isso em mente, pode-se ver que a verdadeira avaliação das lutas de corte cruzado, como as que foram vistas na seção 7.1, tem a ver principalmente com o valor dos até quatro grupos fracos criados nelas. Um dos exemplos da seção 7.1 resultou em dois grupos estabilizados para Branco, e num pequeno canto inseguro e um grupo central fraco para Preto. Portanto, foi favorável a Branco.
+
+Parece que um senso aguçado de avaliação da posição se liga naturalmente à objetividade sobre a posição no tabuleiro e à descoberta de um plano de jogo eficaz, um que tenha alguma chance de ganhar a partida se der certo.
