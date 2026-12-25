@@ -190,7 +190,7 @@ Si Blanc 1 fait plutôt atari en Noir 2, Noir fait double atari en Blanc 1.
 
 Échanger l’atari en Blanc 1 avant de sectionner la queue avec 3 n’aide pas Blanc.
 
-Noir peut connecter en 10 après avoir échangé 4 contre Blanc 9, et s’obstiner à couper avec 11 et 13 mène Blanc au désastre jusqu’à Noir 14 (A et B sont miai pour Noir).
+Noir peut connecter en 10 après avoir joué les échanges de 4 à Blanc 9, et s’obstiner à couper avec 11 et 13 mène Blanc au désastre jusqu’à Noir 14 (A et B sont miai pour Noir).
 
 Cela est arrivé parce que Blanc a échangé 1 contre Noir 2. Sans Noir 2, Noir ne pourrait pas couper en 12, car ce serait un auto-atari.
 

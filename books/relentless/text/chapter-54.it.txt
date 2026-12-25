@@ -190,7 +190,7 @@ Se invece con 1 Bianco gioca atari in Nero 2, Nero gioca doppio atari in Bianco 
 
 Scambiare l'atari in Bianco 1 prima di mozzare la coda con 3 non aiuta Bianco.
 
-Nero può collegarsi in 10 dopo aver scambiato 4 con Bianco 9, e ostinarsi a tagliare con 11 e 13 porta Bianco al disastro con le mosse fino a Nero 14 (A e B sono miai per Nero).
+Nero può collegarsi in 10 dopo aver giocato gli scambi da 4 a Bianco 9, e ostinarsi a tagliare con 11 e 13 porta Bianco al disastro con le mosse fino a Nero 14 (A e B sono miai per Nero).
 
 Questo succede perché Bianco ha scambiato 1 con Nero 2. Senza Nero 2, Nero non potrebbe tagliare in 12, perché sarebbe auto-atari.
 

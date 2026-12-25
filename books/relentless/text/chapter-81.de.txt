@@ -156,7 +156,7 @@ Spielt Schwarz einen Stein auf A, spielt Weiß B bis D, um ihn zu fangen.
 
 [v8-34]
 
-Verteidigt Schwarz die Ecke auf 1, will Weiß in Sente 2 gegen Schwarz 5 abtauschen, bevor er als Teil des Spielflusses auf Weiß 6 den Schlüsselpunkt für den Augenraum besetzt.
+Verteidigt Schwarz die Ecke auf 1, will Weiß in Sente 2 bis Schwarz 5 abtauschen, bevor er als Teil des Spielflusses auf Weiß 6 den Schlüsselpunkt für den Augenraum besetzt.
 
 Auch wenn sie oft klein aussehen, sind Schlüsselpunkte für den Augenraum eine wichtige Art von Schlüsselpunkten der Kraft.
 
@@ -186,7 +186,7 @@ Schwarz hat keinen besonders starken Zug gegen die markierte weiße Gruppe, dahe
 
 [v8-36]
 
-Auch Schwarz 1 ist ein vitaler Punkt, doch Weiß kann eine behelfsmäßige Verteidigung improvisieren, indem er in Sente 2 gegen Schwarz 5 abtauscht.
+Auch Schwarz 1 ist ein vitaler Punkt, doch Weiß kann eine behelfsmäßige Verteidigung improvisieren, indem er in Sente 2 bis Schwarz 5 abtauscht.
 
 Danach ist Weiß 6 der Schlüsselpunkt der Kraft, weil der Zug den gemeinsamen Augenraum beider Gruppen berührt.
 
@@ -288,7 +288,7 @@ Die weißen Steine trieben wie Schnee über das Brett, so leicht, dass sie gerad
 
 [v8-42]
 
-Tauscht Weiß 1 gegen Schwarz 4 ab, ohne die Form in der Ecke oben rechts festzulegen, antwortet Schwarz später vielleicht anders.
+Tauscht Weiß 1 bis Schwarz 4 ab, ohne die Form in der Ecke oben rechts festzulegen, antwortet Schwarz später vielleicht anders.
 
 Spielt Weiß zum Beispiel trotzdem 5 und 7, trifft Schwarz 8 den vitalen Punkt und macht zugleich Weiß 9 und Schwarz 10 zu Miai.
 
