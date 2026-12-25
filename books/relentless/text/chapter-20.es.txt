@@ -1,0 +1,289 @@
+# Febrero (1): Pinghu
+
+**23 de febrero de 2014, Pinghu, China:** *Gu Li 9 dan (Negro) contra Lee Sedol 9 dan*
+
+**Diagrama 1** (jugadas 1–287) – 108, 114, 120, 146, 152 en 102; 111, 117, 123, 165 en 105; 149, 166 en 91; 160 en 103; 162, 281 en 100; 215, 274 en 145; 228 en 113; 230 en 168; 271 en 52; 277 en 56; 280 en 179
+
+[d2-1]
+
+## Pinghu
+
+La segunda partida se disputó en Pinghu, en la provincia china de Zhejiang, el 23 de febrero de 2014. Gu Li jugó con negras.
+
+Pinghu es un próspero centro agrícola e industrial en las afueras de Shanghái. Los organizadores eligieron esta sede un tanto desconocida por su importancia histórica como escenario de las célebres Partidas de Danghu.
+
+Las Partidas de Danghu fueron una serie disputada entre dos insignes maestros chinos de go de la dinastía Qing, Fan Xiping y Shi Xiangxia (más conocido entre los jugadores de go occidentales como Shi Ding’an). El registro oficial es de cinco victorias para cada uno (tras 10 partidas), pero se cree que los dos jugaron al menos 11 partidas en Danghu (algunos dicen que 13). Los historiadores sitúan este acontecimiento en el año 1739.
+
+Fan y Shi nacieron con un año de diferencia en familias aficionadas al go que vivían en la misma ciudad. Fan fue un prodigio del go y llegó a ser Guoshou (un título reservado en aquella época a los mejores jugadores) siendo adolescente.
+
+Shi fue un niño enfermizo, al que se consideró demasiado delicado para dominar el go. Su padre hizo que lo instruyeran en las Cuatro Artes y en los clásicos, pero, ante la tenaz insistencia de Shi, le permitió centrarse en el go.
+
+Con el tiempo, Shi también alcanzó el rango de Guoshou, varios años después que su amigo Fan. Fan y Shi, junto con Cheng Lanru y Liang Weijin, pasaron a ser conocidos como los «Cuatro Maestros de Go de la dinastía Qing».
+
+Wu Songsheng 9 dan comentó una vez que Fan y Shi estaban a la altura de los profesionales modernos en cuanto a su capacidad de lectura y de combate, y los historiadores actuales del go los consideran de los mejores jugadores que había en cualquier parte del mundo en aquella época.
+
+Como Lee había ganado el primer enfrentamiento de este encuentro, para Gu se volvió importante restablecer el equilibrio ganando esta partida.
+
+Antes de que empezara el Jubango, mucha gente esperaba que Gu Li tuviera cierta ventaja, porque la mayoría de las partidas se iban a disputar en China. Sin embargo, ya empezaba a ser evidente que los viajes, la comida distinta y el entorno desconocido no afectaban a Lee Sedol.
+
+## Una apertura amplia favorece a Negro
+
+**Diagrama 2** (jugadas 1–3)
+
+[d2-2]
+
+Negro hizo una vez más sus dos primeras jugadas en esquinas adyacentes, con 1 y 3.
+
+Las aperturas diagonales son relativamente poco frecuentes hoy en día, porque si Negro juega 3 en A, Blanco tomará la última esquina libre con B y la escala de la partida se reducirá (es decir, la partida se volverá más estrecha).
+
+A menudo se dice que una apertura diagonal lleva a una partida orientada al combate. Esto es cierto hasta cierto punto, pero otra manera de verlo es que una apertura diagonal lleva a una partida con batallas más pequeñas, grupos más pequeños y territorios más pequeños. Esto reduce la ventaja que Negro obtiene por jugar primero.
+
+En cambio, cuando Negro juega en esquinas adyacentes, le resulta mucho más fácil desarrollar un gran marco que abarque cerca de medio tablero. Esto permite a Negro sacar el máximo partido a la ventaja de la primera jugada y mantener la presión sobre Blanco.
+
+En el Japón del período Edo, mucho antes de que el go con komi se volviera habitual entre los profesionales, las aperturas diagonales estaban tan extendidas que la variante más común llegó a conocerse simplemente como el «fuseki reglamentario». Estas aperturas tenían sentido en aquel tiempo porque Negro, que no daba komi y partía con ventaja, quería hacer la partida más estrecha (reducir las posibilidades) y conservar su ventaja. Blanco, por su parte, quería hacer la partida más amplia para crear oportunidades de remontar.
+
+Quizá por esta influencia temprana, la popularidad de las aperturas diagonales se prolongó muchos años, pero cuando se introdujo el komi en el go de torneo moderno (en Japón, al principio, de 4,5 puntos), Negro tuvo que emplear una estrategia de apertura más amplia para hacerle frente. A lo largo de las décadas siguientes, el komi fue aumentando, y vimos cómo Negro prefería cada vez más formaciones amplias y rápidas basadas en esquinas adyacentes, como la apertura de las tres estrellas (Sanrensei), la apertura Kobayashi y las aperturas de estilo chino.
+
+La conclusión de todo esto es que Blanco no tiene por qué preocuparse por una apertura diagonal después de jugar 2. De hecho, puede que le venga bien. Por parte de Negro, la enseñanza es que por lo general es una buena estrategia crear grandes marcos y hacer la partida lo más amplia posible. Así puede usted atraer al rival a su esfera de influencia y tomar la iniciativa atacando.
+
+## La aproximación inmediata
+
+**Diagrama 3** (jugada 4)
+
+[d2-3]
+
+La aproximación inmediata de Blanco 4 fue una jugada poco habitual que, en los últimos tiempos, ha sido relativamente rara en las partidas de los mejores profesionales.
+
+Es mucho más común que Blanco ocupe la última esquina vacía, en A o en B. Sin embargo, Blanco 4 no es en absoluto nueva, ni es mala. Lee eligió Blanco 4 deliberadamente porque era probable que Gu no la esperara.
+
+Como a Gu le gusta jugar aperturas de estilo chino, Lee optó por seguir otro camino. Estudiar las partidas del rival, frustrar sus aperturas y su estilo preferidos y dejar sin efecto cualquier apertura concreta que pudiera haber preparado: todo ello forma parte del metajuego psicológico en los encuentros importantes.
+
+**Variante 1** (para Blanco 4)
+
+[v2-1]
+
+Blanco 1 es la jugada más común en esta apertura, aunque, por supuesto, también son posibles otras.
+
+A Blanco le gusta jugar en 1 por su relación con Negro A y Blanco B. Si Negro se aproxima desde el lado derecho, por la zona de C, Blanco cerrará la esquina con D y (localmente) el intercambio es mejor para Blanco.
+
+Por eso, normalmente es mejor aproximarse por la zona de D, lo que significa que Blanco puede dictar hasta cierto punto la dirección de juego.
+
+Puede usted considerarlo una especie de apertura de estilo antichino para Blanco.
+
+**Variante 2** (para Blanco 4)
+
+[v2-2]
+
+Si a continuación Negro se aproxima por la zona de 2, Blanco 3 es una respuesta tranquila. Estas aproximaciones también podrían estar en A y en B.
+
+Las dos esquinas de puntos 3-4 pueden considerarse miai en esta apertura, y como los jugadores se reparten las dos esquinas, esta apertura está equilibrada.
+
+Si no quiere que Negro desarrolle un gran marco, esta apertura puede convenirle con blancas. Negro 2 en Blanco 3 es otra opción, que estudiaremos en el capítulo 6 (julio).
+
+**Variante 3** (para Blanco 4)
+
+[v2-3]
+
+Como Blanco cuenta con el apoyo de Blanco A, puede que prefiera hacer pinza con 3, como comentamos en el capítulo 1 (enero).
+
+Proponer un joseki taisha con Negro 4 solía ser la continuación más popular para Negro, pero últimamente ha perdido el favor de los jugadores.
+
+Blanco suele continuar con 5 a 11 —ganando libertades antes de saltar hacia fuera en 13—, y el plan de Negro es desarrollar fuerza antes de hacer pinza en 14.
+
+Blanco 15 y Negro 16 son ambas naturales, y Blanco 17 es un punto clave para el ataque y la defensa.
+
+El grupo central de Blanco es más fuerte de lo que parece, porque más adelante Blanco tiene un tesuji en B. Esto ha contribuido a que cada vez interese menos jugar Negro 4 en esta apertura.
+
+**Variante 4** (para Blanco 4)
+
+[v2-4]
+
+Sondear en Negro 4 es una estrategia más interesante y activa. Negro decidirá cómo manejar su piedra en 2 según cómo trate Blanco a Negro 4.
+
+Si Blanco hace pinza con 5, Negro puede considerar entregar 2 para jugar 6 y 8 en sente.
+
+Esto se debe a que Blanco forma una extensión de dos estable con 3 y 5, lo que significa que en el futuro habrá poco potencial para atacar 3 después de sacar Negro 2.
+
+Blanco consolida la esquina con las jugadas hasta 9, pero hasta ahora todas sus piedras están en el lado izquierdo. Negro, mientras tanto, se desarrolla con rapidez con 6, 8 y 10.
+
+Negro 6 también puede ir en A y 8 en B, pero 6 en C es peor para Negro después de Blanco 9, Negro 8 y Blanco D. Después de Negro 6, si Blanco juega en 9, Negro resiste con D.
+
+**Variante 5** (para Blanco 4)
+
+[v2-5]
+
+Si Blanco responde a Negro 4 con Blanco 5 y 7, Negro no sacrificará 2 como hizo en la variante anterior.
+
+En su lugar, Negro planea presionar con 8 y 10 antes de hacer pinza con 12.
+
+Blanco 5 o 7 también podrían ir en A, pero esto no afecta sustancialmente a la estrategia de Negro.
+
+Tanto esta variante como la anterior son aceptables para los dos jugadores, pero da la sensación de que aquí las cosas van según el plan de Negro, así que muchos jugadores preferirían oponerse a este desarrollo.
+
+**Variante 6** (para Blanco 4)
+
+[v2-6]
+
+Si Blanco hace una pinza firme en 3, Negro todavía puede hacer un canje con la contrapinza en 4 y la extensión a 6. Blanco debe reforzar la esquina con 7, y Negro tendrá el sente para tomar un punto grande como 8.
+
+El intercambio de Negro 2 por Blanco 7 es bueno para Blanco, pero en conjunto es como si el orden de las jugadas hubiera sido Negro 6, Blanco 5, Negro 4, Blanco 3, Negro 2, Blanco 7, Negro 8. Blanco es muy grueso, pero un poco lento.
+
+**Variante 7** (para Blanco 4)
+
+[v2-7]
+
+Si Blanco hace tenuki para tomar un punto grande, como 7, Negro puede movilizar sus piedras y vivir en la esquina de inmediato, con 8 a 14.
+
+Cuando se asienta el polvo, a Blanco le queda un muro de aspecto desastrado frente a la extensión de dos estable de Negro en el lado inferior. Como la escalera favorece a Negro, el punto de corte en B es también motivo de preocupación.
+
+En lugar de Blanco 9, si Blanco hace atari en Negro 10, cabe esperar Negro en Blanco 9, Blanco en Negro 12, Negro en Blanco 11, Blanco A, Negro B, Blanco C y Negro por la zona de D.
+
+Negro estará contento con cualquiera de los dos resultados.
+
+Las pinzas más holgadas, como E o F, dan más provecho a Blanco cuando Negro hace el canje con 4 y 6, lo que explica en parte que Blanco 3 rara vez se juegue en el go actual.
+
+**Variante 8** (para Blanco 4)
+
+[v2-8]
+
+La aproximación alta en Negro 2 es otra buena jugada en esta apertura, y puede ser más fácil de manejar que la aproximación baja a un punto en Blanco 3.
+
+Tomar territorio con Blanco 3 es natural, y hacer las primeras jugadas del joseki de la avalancha, de Negro 4 a Blanco 7, es una continuación común para ambos jugadores.
+
+Continuar con ligereza en A (con la intención de montar a continuación una formación de estilo chino con B) conduce a una apertura flexible y rápida para Negro.
+
+Negro también puede seguir el joseki de la gran avalancha con C, que probablemente dará lugar a una configuración a gran escala que domine el cuadrante inferior izquierdo del tablero.
+
+Para Negro, jugar 4 en Blanco 7 también sería natural, y la decisión es cuestión de gustos.
+
+**Variante 9** (para Blanco 4)
+
+[v2-9]
+
+Una vez más, si no le gusta la idea de que Negro desarrolle un gran marco, no hay ningún problema en aproximarse a la esquina inferior derecha.
+
+Esto tiene el efecto de dividir (potencialmente) el tablero en territorios más pequeños, lo que puede ser un plan de juego eficaz para Blanco cuando hay komi.
+
+Las jugadas de Blanco 3 a Negro 6 llevan a un canje, y a continuación Blanco puede seguir con cualquiera de A a D. Es otra partida.
+
+**Variante 10** (para Blanco 4)
+
+[v2-10]
+
+Hacer pinza en Blanco 3 (u 11) es otra posibilidad, que aprovecha eficientemente Blanco A. Blanco 3 pretende conectar por el borde jugando en contacto en B, pero Negro 4 frustra ese plan.
+
+Blanco 5 es interesante, y Blanco se desarrolla con rapidez con las jugadas hasta 13. Blanco 5 la jugó por primera vez Sonoda Yuichi 9 dan en 2005. Desde entonces se ha vuelto muy popular.
+
+Responder a Blanco 5 con Negro en Blanco 7 parece natural, pero después el contra-hane de Blanco en C es sorprendentemente difícil de afrontar. Del mismo modo, Negro 12 permite a Blanco golpear el punto vital en D, así que Negro 6 es una elección robusta.
+
+Bajar a Blanco 7 es más eficiente que alargar en E, y a continuación Negro tiene muchos caminos que considerar. Por ejemplo, Negro 8, D y 10 son todas posibles.
+
+Jugar Blanco 5 en Negro 12 también es bueno, pero Blanco 5 en C no se adapta a la apertura y lleva a un joseki obsoleto.
+
+## Las esquinas sin ocupar son grandes
+
+**Diagrama 4** (jugada 5)
+
+[d2-4]
+
+Como Blanco se aproximó en Blanco A en lugar de ocupar la esquina inferior izquierda, Negro se la quedó con 5. En la apertura, las esquinas sin ocupar suelen ser los puntos más grandes del tablero.
+
+La colocación de Negro 5 en el punto 5-3, de cara a Blanco A, es significativa. Negro pretende hacer pronto pinza a Blanco A, sobre todo si a continuación Blanco juega en B, y Negro 5 está bien situada para apoyar esas tácticas.
+
+**Variante 11** (para Negro 5)
+
+[v2-11]
+
+Jugar en contacto por debajo, para asegurar el territorio de la esquina, también es posible.
+
+El hane en Blanco 2 es natural, y conectar sólidamente en 4 suele ser bueno en este tipo de situaciones. Aunque Blanco todavía no ha formado una base para su grupo de la parte inferior derecha, tomar la esquina con 6 es muy grande.
+
+Si a continuación Negro hace pinza con Negro 7 al grupo blanco de la parte inferior derecha, Blanco puede contrapinzar en 8.
+
+Como ahora los dos jugadores tienen un grupo sin estabilizar, cabe esperar un combate en fuga en el centro. En esta batalla, ninguno de los dos tiene una desventaja especial. Recuerde: *huir es más divertido con un amigo*.
+
+Sería otra partida.
+
+**Variante 12** (para Negro 5)
+
+[v2-12]
+
+Blanco 6 sigue el proverbio básico del go: «Desde un muro de dos piedras, extiende tres».
+
+Esto da a Blanco una base en el lado inferior (completando un joseki), pero Negro podrá tomar la última esquina libre con 7.
+
+Negro ha jugado primero en tres esquinas, así que es difícil negar que la apertura de Blanco es lenta.
+
+Negro 7 también podría ir en A o en B, si Negro lo prefiere. Cuando Negro juega en 7, está diciendo que el lado izquierdo es más importante para él que el inferior.
+
+**Variante 13** (para Negro 5)
+
+[v2-13]
+
+Si Blanco entra en la esquina con 8, el plan de Negro es presionar a Blanco hacia abajo con Negro 9 y dejar la posición de Blanco en el lado inferior plana y sobreconcentrada. Negro también puede intercambiar más adelante B a E, y luego hacer atari en F o jugar en contacto en G.
+
+Si a Blanco no le gusta este resultado, no usará Blanco 8 para impedir que Negro cierre la esquina. Eso haría de Negro A una táctica eficiente para quedarse de hecho con la esquina en una sola jugada.
+
+**Variante 14** (para Negro 5)
+
+[v2-14]
+
+La conexión colgante en Blanco 4 también es posible. Es algo más delgada que la conexión sólida, pero además llega más lejos hacia la esquina inferior izquierda.
+
+Esta variante se jugó en la segunda partida del 16.º encuentro por el título del Tengen China-Corea, entre Choi Cheolhan 9 dan y Chen Yaoye 9 dan. Choi jugó Blanco 4 en aquella partida, y siguió la secuencia hasta Negro 11.
+
+Negro 5 fue una jugada estratégica y flexible (A también es posible). Después de Blanco 6, hacer la extensión de dos en 10 o jugar en contacto en Negro 11 eran miai para Negro.
+
+Esta apertura es aceptable para los dos jugadores.
+
+## No cambies de caballo a mitad del río
+
+**Diagrama 5** (jugadas 6–8)
+
+[d2-5]
+
+Como Negro no respondió (localmente) a Blanco A, darle un mordisco a la esquina con la jugada de contacto en 6 fue natural. Negro completó su cierre de esquina en 7 y Blanco tomó un punto grande con 8, pero esta última fue una jugada dudosa. En lugar de jugar en la izquierda, Blanco debería haber continuado lo que había empezado en la parte inferior derecha. Después de Blanco 8, la apertura pasó a ser algo mejor para Negro.
+
+**Variante 15** (para Blanco 6)
+
+[v2-15]
+
+Si Blanco entra en la esquina inferior izquierda con 1, Negro cambiará territorio por fuerza con las jugadas de 2 a Blanco 5. Estos intercambios sirven de apoyo al ataque de pinza de Negro en 6.
+
+A Negro no le debe preocupar demasiado dar a Blanco dinero contante en la esquina inferior izquierda, porque Blanco A está dentro de la esfera de influencia de Negro, así que Negro puede esperar un rendimiento de su inversión en esta parte del tablero.
+
+**Variante 16** (para Blanco 8)
+
+[v2-16]
+
+Continuar en la esquina inferior derecha sería mejor para Blanco.
+
+Cuando Negro hace tenuki, como en la parte inferior derecha, Blanco puede continuar en 1 o en A.
+
+Después de Blanco 3, Blanco puede considerar B y C como miai, y la apertura está igualada.
+
+## La estrategia siempre prevalece sobre la táctica
+
+**Diagrama 6** (jugadas 9–11)
+
+[d2-6]
+
+Gu volvió a la esquina inferior derecha con Negro 9 a 11, y la apertura ya favorecía ligeramente a Negro. Negro 11 es una jugada relativamente moderna, que deja a los dos grupos de la parte inferior derecha en una situación estable por el momento.
+
+Desde el punto de vista de Blanco, sus tres piedras están a salvo porque A y B son miai. Desde el punto de vista de Negro, jugar 11 en C provoca Blanco B, y Negro quedará igualmente en gote si completa su forma en D.
+
+Esta jugada flexible y de ritmo rápido ilustra el principio de que la estrategia de todo el tablero debe preceder siempre a las tácticas locales. Las tácticas que no sirven a una estrategia más amplia están vacías, y pueden ser ruinosas.
+
+**Variante 17** (para Negro 11)
+
+[v2-17]
+
+Si Negro juega en 1, Blanco estará encantado de extender a 2 como parte del flujo natural del juego.
+
+Blanco 2 limita el potencial del cierre de esquina de Negro en la parte inferior izquierda (marcado), así que Negro no quiere dar a Blanco el impulso para jugar ahí, si puede evitarlo.
+
+A Negro le gustaría tomar a continuación el punto grande en 3, pero entonces Blanco puede desarrollar el lado derecho mientras ataca con 4 a 8.
+
+Con las jugadas hasta Blanco 16, el resultado es algo mejor para Blanco.
+
+Negro también podría hacer forma con A, en lugar de 3, pero entonces Blanco usaría el sente para aproximarse en B. Ambos resultados son satisfactorios para Blanco.

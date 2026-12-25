@@ -1,0 +1,277 @@
+# Septiembre (6): La jugada fantasma de Lee Sedol
+
+**Diagrama 20** (jugadas 191–198)
+
+[d8-20]
+
+Negro se lo jugó todo, y 195 parecía una jugada brillante. La mayoría de los observadores pensó que Lee se había derrumbado, pero, cuando Negro cortó en 197, empujar en la primera línea con Blanco 198 fue una asombrosa «jugada fantasma». Esta técnica es rarísima y casi nadie la vio antes de que se jugara. Parece que Lee ya había encontrado esta jugada cuando jugó Blanco 188 (o incluso antes), lo cual es extraordinario.
+
+**Variante 115** (para Blanco 196)
+
+[v8-115]
+
+Si Blanco conecta en 1, caerá en la trampa de Negro.
+
+Cortar en Negro 2 es tesuji, y con las jugadas hasta 12 Negro puede crear un ko favorable con una jugada de aproximación.
+
+**Variante 116** (para Blanco 198)
+
+[v8-116]
+
+La amenaza de corte de Blanco 1 no funciona.
+
+Aunque Blanco le quita a Negro la forma de ojo con Blanco 3 y 5, Negro puede hacer otro ojo en la esquina con las jugadas 6 a 10.
+
+En lugar de Blanco 1, si Blanco juega en A, Negro hará atari en B y después la secuencia es prácticamente la misma.
+
+## Tras la victoria, ajústate el casco
+
+**Diagrama 21** (jugadas 199–214)
+
+[d8-21]
+
+Blanco 200 fue el golpe de gracia. Cuando Negro jugó hane en 203, Blanco 204 capturó las piedras marcadas sin disputar un ko. El resultado con las jugadas hasta Blanco 212 fue excelente para Blanco y el Jubango estaba prácticamente terminado.
+
+Aunque Negro hizo una pequeña vida en la esquina, perdió casi 10 puntos en las negociaciones.
+
+Sin embargo, después de Negro 213, Blanco debería haber defendido en A. De haberlo hecho, habría ganado sin ninguna duda, y esta partida se habría convertido en la obra maestra de Lee Sedol.
+
+Blanco 214 fue un descuido enorme. Este tipo de situación, en que una partida importante está prácticamente terminada, es el momento más crítico para mantener la atención. Esto vale tanto para los profesionales como para los aficionados.
+
+Al concluir la batalla de Sekigahara, en Japón, mientras contemplaba lo que quedaba del campo de batalla, el futuro shogun Tokugawa Ieyasu pidió que le trajeran su casco. La petición parecía extraña, pues no lo había llevado puesto en el fragor del combate, pero se dice que Tokugawa pronunció entonces una frase que se haría famosa en todo Japón: «Tras la victoria, aprieta los cordones de tu casco».
+
+**Variante 117** (para Negro 199)
+
+[v8-117]
+
+Si Negro juega en contacto en 1 (en lugar de 199), Blanco alarga hasta 2.
+
+Después de Blanco 10, Negro no puede hacer otro ojo en la esquina porque Blanco A garantiza que solo tenga un ojo falso en B.
+
+**Variante 118** (para Negro 199)
+
+[v8-118]
+
+Negro también puede pensar en cortar en 1 y 3, pero no le queda ninguna jugada en absoluto después de que Blanco 8 lo aplaste.
+
+**Variante 119** (para Blanco 202)
+
+[v8-119]
+
+Alargar hasta Blanco 1 antes de jugar el hane en 7 (202) es torpe.
+
+El hane de Negro en 2 es diabólico, y consigue arrancar un ko con 4 y 8.
+
+Esto es un desastre absoluto para Blanco.
+
+**Variante 120** (para Blanco 202) – 11 en a
+
+[v8-120]
+
+Si en cambio Blanco corta en 3, Negro volverá a 4 para aumentar sus libertades.
+
+Blanco le quita a Negro el segundo ojo con Blanco 5 y 7, pero Negro puede estrujar con las jugadas de 8 a Blanco 11, y Blanco estará en graves apuros después de Negro 12.
+
+Cabe esperar un ko directo después de las jugadas de A a C, pero Negro tiene algunas buenas amenazas de ko en torno a D, así que es otro desastre para Blanco.
+
+**Variante 121** (para Blanco 204)
+
+[v8-121]
+
+Si Blanco conecta en 1, en lugar de alargar hasta A, Negro puede empujar y cortar con 4 y 6 en sente.
+
+El grupo marcado de Blanco está en serios apuros después de Negro 8, y Blanco tendrá que disputar un ko muy desfavorable en B.
+
+**Variante 122** (para Blanco 204)
+
+[v8-122]
+
+Blanco puede tratar de aumentar sus libertades con 7, pero Negro no se inmutará.
+
+Negro 8 y 10 forman una combinación de tesuji severa, y las piedras marcadas de Blanco quedan capturadas con las jugadas hasta Negro 14 (recuerde que A y B son miai).
+
+En lugar de Blanco 9, si Blanco captura de inmediato en 11, Negro jugará igualmente hane con 12 y la situación es más o menos la misma.
+
+**Variante 123** (para Blanco 206) – 5 en a
+
+[v8-123]
+
+Blanco podría considerar alargar hasta 1 en un intento de capturarlo todo, pero es una jugada excesiva.
+
+Negro puede estrujar en sente con 2 y 4, y las piedras marcadas de Blanco quedan capturadas con las jugadas hasta Negro 8.
+
+Si Blanco juega 7 en A, Negro intercambiará Negro en Blanco 7 por Blanco B en sente, y luego seguirá con las jugadas de C a G como en la variante anterior.
+
+**Variante 124** (para Blanco 214)
+
+[v8-124]
+
+Blanco debería haber jugado en 1 la jugada 214 de la partida.
+
+Contemos juntos una última vez...
+
+**Negro:**
+
+Lado superior: 27; lado izquierdo: 32; lado inferior: 10; parte inferior derecha: 3; y prisioneros en A, B y C: 3.
+
+Total: *75 puntos*.
+
+**Blanco:**
+
+Parte superior izquierda: 16; parte inferior derecha: 50; parte inferior izquierda: 5; parte superior derecha: 8; y komi: 7,5.
+
+Total: *86,5 puntos*.
+
+Blanco va claramente por delante en el tablero, así que la partida habría terminado.
+
+## Cuando vayas por detrás, rastrea el tablero en busca de aji
+
+**Diagrama 22** (jugadas 215–232) – 229 en 223; 232 en 224
+
+[d8-22]
+
+Gu Li había estado rastreando el tablero en busca de una manera de remontar, y cuando Blanco alargó hasta Blanco A, se lanzó sobre su presa.
+
+Negro 215 fue afiladísima, y 217 una continuación ceñida. Negro explotó sin piedad el mal aji de Blanco, y la partida volvió a ponerse tensa de repente.
+
+Conectar en Blanco 218 fue una buena jugada, pero la forma de Blanco ya se había vuelto frágil. Negro separó las piedras marcadas de Blanco del lado derecho con Negro 219 y 221, y Blanco 222 se hizo necesaria para conectar.
+
+Con Negro 223 empezó un ko inverosímil, que ofrecía a Negro una resistencia viable. Es muy difícil idear aquí este tipo de jugada, pero como Blanco no tenía muchas libertades en el lado inferior funcionó sorprendentemente bien.
+
+Negro trataba de complicar la partida, y hasta ese momento lo estaba consiguiendo. Blanco no tenía suficientes amenazas de ko, así que conectó en 230, pero Negro mantuvo la presión en 231.
+
+**Variante 125** (para Blanco 218)
+
+[v8-125]
+
+En lugar de conectar en Blanco 218 como arriba, responder en 1 también es concebible.
+
+Si Negro juega en 2, Blanco manejará de buena gana el centro con las jugadas hasta 7, pero Negro tiene un plan mejor...
+
+**Variante 126** (para Blanco 218)
+
+[v8-126]
+
+Jugar la abrazadera en Negro 2 reduce las libertades de Blanco, y Blanco acaba viéndose en apuros.
+
+Negro puede volver a 6 después de intercambiar las jugadas de 2 a Blanco 5, y Blanco debe tener cuidado con su falta de libertades.
+
+Si Blanco hace atari en 7 de todos modos, Negro resucitará su grupo muerto con un snapback en 18.
+
+**Variante 127** (para Blanco 218) – 24 en a
+
+[v8-127]
+
+Si en cambio Blanco conecta en 15, Negro salvará sus piedras de corte con 16.
+
+Blanco debería conectar su grupo del centro con 17 y 19, pero Negro puede bloquear en 20 mientras Blanco conecta sus piedras.
+
+Como puede ver, el enorme dragón de Blanco del lado inferior está en graves apuros con las jugadas hasta Negro 24 (que toma el ko en a).
+
+Blanco no tiene amenazas de ko, pero a Negro todavía le quedan algunas en A y B.
+
+**Variante 128** (para Blanco 218)
+
+[v8-128]
+
+Blanco debería reforzar su debilidad con 5, pero Negro cortará en 6 y las piedras marcadas quedarán desperdiciadas.
+
+Esto sería una gran pérdida para Blanco, pero aún puede jugar así porque antes iba ganando por más de 10 puntos.
+
+**Variante 129** (para Blanco 222)
+
+[v8-129]
+
+Si Blanco corta con 1 y 3, en lugar de conectar en A (222), Negro jugará la abrazadera en 4 y amenazará con cortar.
+
+Aunque Blanco conecte en 5, Negro todavía puede causar problemas con las jugadas hasta 14, que acaban en un snapback.
+
+Al final, el resultado es el mismo que en la Variante 126.
+
+**Variante 130** (para Blanco 222)
+
+[v8-130]
+
+Conectar en Blanco 3 también es concebible, y las jugadas hasta 14 darán como resultado un ko con una jugada de aproximación para Negro.
+
+Sin embargo, Lee pensó que las jugadas de la partida eran más seguras que esta variante, y tenía razón.
+
+**Variante 131** (para Negro 223)
+
+[v8-131]
+
+Empujar y cortar con Negro 1 y 3 es prematuro. Blanco puede conectar en 6 en sente y conectar su grupo del centro con 8.
+
+En esta secuencia, Blanco 6 resuelve el problema de libertades de Blanco en el lado inferior y hace miai Negro 7 y Blanco 8.
+
+Después de Blanco 8, A y B son miai.
+
+Si Negro omite 7 para conectar en B, Blanco en Negro 7 captura las piedras marcadas. Si en algún momento las libertades son un problema, girar en C las captura más deprisa.
+
+**Variante 132** (para Blanco 232) – 8 en a; 10 en 5
+
+[v8-132]
+
+Después de que Negro empuje en Negro A (231), Blanco tiene muchas ganas de alargar en 1, pero no funciona.
+
+Negro puede aislar el grupo del centro de Blanco con Negro 2 y 4, y Blanco no puede ganar el ko en 5 porque Negro tiene más amenazas de ko.
+
+Como puede ver, B y C son miai para Negro, así que las piedras marcadas de Blanco mueren después de Negro 16.
+
+## Las batallas no se ganan solo con la fuerza
+
+**Diagrama 23** (jugadas 233–270) – 238, 244, 258 en a; 241, 247 en 235; 260 en b; 261 en c
+
+[d8-23]
+
+La partida se había complicado otra vez a causa de la jugada excesiva de Blanco en Blanco A (214). El atari de Blanco 248 fue la jugada correcta, pero Blanco ya había perdido muchos puntos aquí.
+
+Sin embargo, Lee mantuvo la calma, a pesar de que la partida había dado un giro decepcionante, y eliminar el ko con Blanco 252 aseguró su ventaja. Las batallas no se ganan solo con la fuerza; el estado de ánimo también es importante.
+
+**Variante 133** (para Blanco 248) – 4 en a
+
+[v8-133]
+
+Si Blanco conecta en 1, Negro podrá crear un ko más serio con las jugadas hasta 6.
+
+Es un ko con una jugada de aproximación, y es una pesada carga para Blanco.
+
+A Negro todavía le quedan algunas grandes amenazas de ko, como A, B y C, pero Blanco solo tiene una en D.
+
+## Un final implacable
+
+**Diagrama 24** (jugadas 271–314) – 274, 280, 286, 292, 298, 304, 310 en a; 277, 283, 289, 295, 301, 307, 313 en 271
+
+[d8-24]
+
+Gu Li siguió luchando sin tregua, aunque su llama se iba apagando. Dada la importancia de la partida, su espíritu de lucha era comprensible. La cultura china concede un gran valor a la perseverancia.
+
+**Diagrama 25** (jugadas 315–349) – 320 en a; 322 en 317; 332 en b; 339 en c; 341 en 336
+
+[d8-25]
+
+La partida continuó hasta el mismísimo final, como en este diagrama.
+
+## Lee Sedol gana el encuentro
+
+**Diagrama 26** (jugada 350)
+
+[d8-26]
+
+**350 jugadas: Blanco ganó por 2,5 puntos.**
+
+¡Lee Sedol ganó el Jubango MLily Gu contra Lee con un resultado de 6–2! Como Lee venció tras ocho partidas, las dos últimas previstas no se jugaron, lo que decepcionó un poco a los aficionados al go. Estas eran las reglas acordadas al comienzo del encuentro.
+
+Lee Sedol recibió un premio de 5.000.000 de RMB, que en aquel momento equivalía a más de 800.000 dólares estadounidenses. Era el mayor premio de un encuentro de go en el mundo hasta la fecha.
+
+Lee cometió un pequeño error en Blanco 120 (A), pero logró mantener su ventaja, y su juego en esta partida fue casi impecable hasta 214 (B). Si hubiera jugado B en Blanco C, la partida habría terminado mucho antes y habría sido su obra maestra.
+
+El conjunto del encuentro debió de ser a estas alturas muy decepcionante para Gu Li, pero conservó su espíritu de lucha hasta el mismísimo final y no dejó de acosar a Lee.
+
+El invitado se convirtió en anfitrión con Blanco 30 (D), y con las jugadas hasta 34 (E) Blanco iba por delante. Negro 51 (F) fue una jugada excelente, y Blanco 52 (G) una respuesta muy astuta que provocó un canje complicado. Blanco no sacrificó a la perfección, pero mantuvo su ventaja con 66 (H).
+
+Blanco 92 y 94 (I y J) formaron una combinación afiladísima, y Blanco se destacó con las jugadas hasta 98 (K). Negro 107 (L) fue un tesuji brillante, y Negro ganó terreno con las jugadas hasta 125 (M), pero Blanco seguía por delante.
+
+Negro 131 (N) fue un pequeño error: debería haberse jugado en Blanco O. Blanco 174 (P) fue una astuta estocada, y Blanco consiguió una clara ventaja. Negro resistió con 183 y 185 (Q y R), lo cual era apropiado porque iba por detrás. Sin embargo, Blanco 188 (en Negro S) fue poderosa e inesperada, y resultó ser la jugada que ganó la partida. La jugada fantasma de Blanco en 198 (T) asestó el golpe de gracia.
+
+La partida debería haber terminado después de que Blanco jugara en 212 (en Negro U), pero Blanco vaciló un momento con 214 (B) y Gu pudo complicar de nuevo la partida con su juego incisivo y enérgico. Negro ganó después casi 10 puntos, pero no fue suficiente para cambiar el resultado.

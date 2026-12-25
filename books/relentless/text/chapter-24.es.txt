@@ -1,0 +1,377 @@
+# Febrero (5): Cuenta mientras recobras el aliento
+
+**Diagrama 27** (jugadas 135–142)
+
+[d2-27]
+
+Blanco 142 fue otro error. Lee pensaba que la partida seguía igualada, pero Blanco ya iba por detrás.
+
+Blanco debería haber jugado 142 en A. Conectar en el lado inferior es más grande de lo que parece, y la partida habría seguido siendo apretada si Blanco hubiera jugado ahí.
+
+¿Cómo habría sido la situación si Blanco hubiera jugado en A? Veámoslo juntos y hagamos balance de la partida.
+
+Imagine que los triángulos son piedras negras, los cuadrados son piedras blancas y las piedras muertas (que normalmente valen dos puntos cada una) están rodeadas con un círculo. Contemos los puntos de cada zona...
+
+**Variante 82** (para Blanco 142)
+
+[v2-82]
+
+**Negro:**
+
+Lado derecho: 32, parte inferior izquierda: 22, y centro: 8.
+
+Total: *62 puntos*.
+
+(Piedras blancas A = 4 × 50% de probabilidad = 2 puntos.)
+
+**Blanco:**
+
+Lado inferior: 23, parte superior derecha: 12, parte superior izquierda: 18, lado izquierdo: 4, centro: 1, y komi 7,5.
+
+Total: *65,5 puntos*.
+
+La partida está muy apretada, pero es favorable para Negro, porque tiene el sente.
+
+Negro puede esperar además hacer algunos puntos extra en el final, porque sus piedras son más gruesas y fuertes que las de Blanco.
+
+## A veces no hay margen para echarse atrás
+
+**Diagrama 28** (jugadas 143–158) – 149 en a; 152 en 146
+
+[d2-28]
+
+Negro 143 fue muy grande, y Blanco 144 inició una delicada secuencia de final. Negro tenía que empezar un ko con 145, porque solo llevaba un par de puntos de ventaja. A veces, en una partida apretada, uno sencillamente no puede permitirse echarse atrás. Blanco 158 fue la única respuesta a Negro 157. Si Negro continúa con A, Blanco vive con las jugadas B a D.
+
+**Variante 83** (para Blanco 144)
+
+[v2-83]
+
+A Blanco le gustaría cortar en 1 y aislar Negro A dentro de su territorio, si es posible.
+
+Sin embargo, Negro puede resistir con 4 a 8, y el resultado hasta Blanco 11 es un ko.
+
+Por desgracia para Blanco, Negro tiene demasiadas amenazas de ko grandes (empezando en la parte inferior izquierda), así que Blanco 1 es una jugada excesiva.
+
+**Variante 84** (para Negro 145)
+
+[v2-84]
+
+Por eso en la partida Blanco hizo primero atari en Blanco B.
+
+Si Negro conecta en 1, Blanco puede cortar a Negro en Blanco 2 y Negro A quedará abandonada a su suerte.
+
+Ya no hay manera de que Negro capture la piedra de corte de Blanco en 2, y por eso Negro jugó 1 en C.
+
+**Variante 85** (para Negro 147)
+
+[v2-85]
+
+Si Negro se repliega en 1, jugar en contacto en Blanco 2 sigue siendo una buena jugada de final, y 8 conecta por el borde.
+
+**Negro:**
+
+Lado derecho: 32 (incluye piedras blancas A = 2), parte inferior izquierda: 22, zona central: 7, y lado inferior: 2.
+
+Total: *63 puntos*.
+
+**Blanco:**
+
+Lado inferior (ambos grupos): 14, lado superior: 42, lado izquierdo: 4, centro: 2, y komi: 7,5.
+
+Total: *69,5 puntos*.
+
+En comparación con nuestro recuento anterior, el territorio de Blanco ha aumentado, mientras que el de Negro es más o menos el mismo.
+
+La partida sigue apretada, pero se ha invertido. En conclusión, Negro no debe echarse atrás con 1.
+
+**Variante 86** (para Blanco 158)
+
+[v2-86]
+
+Si Blanco defiende en 1, como es habitual en la esquina, Negro 2 es un tesuji de doble amenaza y Blanco se ve en grave peligro con las jugadas hasta Negro 8.
+
+**Variante 87** (para Blanco 158)
+
+[v2-87]
+
+Si Blanco defiende el grupo de la parte inferior derecha con 3, Negro golpea el punto vital de Blanco en Negro 4, y el grupo blanco de la parte inferior izquierda muere.
+
+Por eso Negro intercambió primero Negro A por Blanco B y solo después cortó en Negro C.
+
+Después de Negro 4, D y E son miai, como lo son F y G.
+
+## Juega el doble sente cuanto antes
+
+**Diagrama 29** (jugadas 159–170) – 165 en a
+
+[d2-29]
+
+El atari en Negro 169 fue una jugada de final de doble sente, y defender en Blanco 170 fue la mejor respuesta. Si en cambio Blanco jugara en Negro 169, seguirían las jugadas A a C. En este caso, Blanco aún puede optar por reforzar en 170 después del intercambio en sente, pero no está obligado. Negro ganaba por entre 1,5 y 2,5 puntos hasta Blanco 170.
+
+**Variante 88** (para Blanco 170)
+
+[v2-88]
+
+Si Blanco no defiende en el lado inferior, su grupo muere con las jugadas hasta Negro 5.
+
+**Variante 89** (para Blanco 170)
+
+[v2-89]
+
+Blanco podría pensar en crear un ko con 2, pero no tiene suficientes amenazas de ko para ganarlo.
+
+Replegarse al punto vital con Blanco 2 en A tampoco funciona. Negro capturará igualmente en 3 y Blanco morirá.
+
+**Variante 90** (para Blanco 170)
+
+[v2-90]
+
+Conectar en Blanco 1 es un descuido. Negro 2 golpea el punto vital y Blanco no tiene una buena respuesta.
+
+Lo mejor que puede hacer Blanco es suplicar por su vida con las jugadas hasta 9, pero ha perdido prácticamente todo su territorio del lado inferior y Negro todavía puede hostigar a su grupo de la parte inferior derecha en A.
+
+Por eso, Blanco puede jugar igualmente 170 en el Diagrama 29, incluso si puede jugar primero Negro 169. En rigor, en esta partida Negro 169 solo es doble sente en sentido local.
+
+**Variante 91** (para Blanco 170) – 12 en 8
+
+[v2-91]
+
+Si Blanco hace atari en 3, Negro intercambiará 4 por Blanco 5 antes de revelar su maravillosa doble amenaza en Negro 6.
+
+Las jugadas hasta Blanco 11 son forzadas y, cuando Negro recapture el ko con 12 (en 8), Blanco debería abandonar.
+
+El momento de Negro 6 es importante. Negro debe esperar a ver cómo responde Blanco a Negro 2 y 4 antes de jugar 6. Si Negro intercambia 6 por Blanco 7 demasiado pronto, puede renunciar innecesariamente a una gran jugada de final en A.
+
+**Variante 92** (para Blanco 170)
+
+[v2-92]
+
+Blanco puede defender el grupo de la parte inferior izquierda con 7, pero Negro 12 es otro tesuji y Blanco todavía tiene que combatir un ko con las jugadas hasta 15.
+
+Si Blanco juega 13 en A, el resultado sigue siendo ko después de Negro B, Blanco C y Negro 14.
+
+Si Blanco 11 o 13 está en D, Blanco muere después de Negro C.
+
+**Variante 93** (para Blanco 170)
+
+[v2-93]
+
+Capturar una piedra en Blanco 5 también lleva a un ko, porque Negro 6 hace miai conectar por debajo en A e iniciar un ko con 2.
+
+## El go es un duelo de voluntades
+
+**Diagrama 30** (jugadas 171–185)
+
+[d2-30]
+
+*El poder militar gana batallas, pero el poder espiritual gana guerras.*
+
+—George Marshall
+
+Al final Negro tuvo que defender en 173. La partida estaba apretada, pero Negro conservaba una pequeña ventaja.
+
+Negro 181 fue otra gran jugada de final. Este tipo de jugada vale normalmente siete puntos, pero en esta partida valía aún más, porque Negro planeaba seguir hostigando a Blanco en la esquina.
+
+Negro quería que Blanco viviera en gote, pero Blanco resistió con 184. Este contacto fue característico del estilo de Lee. Es difícil decir si Blanco 184 es correcta o no, pero a Negro le resulta difícil responder.
+
+Las feroces jugadas de final de Lee ejercen presión psicológica sobre sus rivales y a veces les hacen cometer errores. Blanco 184 puede verse como una expresión del espíritu de lucha de Lee en el final.
+
+Era una elección difícil, pero Gu optó por resistir con Negro 185.
+
+**Variante 94** (para Negro 185)
+
+[v2-94]
+
+Si Negro intenta contraatacar con 1 y 3, Blanco todavía puede vivir con las jugadas hasta 8.
+
+Mientras tanto, Negro necesita volver y defender en A en gote.
+
+Si Negro no se ocupa de capturar en 3, Blanco puede alargar él mismo a Negro 3.
+
+## Sacrifica ciruelas por duraznos
+
+**Diagrama 31** (jugadas 186–189)
+
+[d2-31]
+
+Blanco vivió con 188, que hizo miai A y B, y Negro capturó Blanco C (184) con Negro 189. Blanco pudo tomar el sente, pero tuvo que pagarlo con Blanco C. Esto es lo que hace poco convencional el final de Lee.
+
+**Variante 95** (para Negro 189)
+
+[v2-95]
+
+Negro puede hacer tenuki y defender el lado izquierdo con 1, que también es grande.
+
+Sin embargo, Blanco contraatacará con 2 a 12, iniciando una carrera de libertades dentro del territorio de Negro.
+
+**Variante 96** (para Negro 189)
+
+[v2-96]
+
+Aquí las libertades cuentan, y Negro 13 es el tesuji que salva a Negro del desastre.
+
+No obstante, Blanco todavía puede exprimir ocho puntos a Negro en sente con las jugadas hasta 27. En cambio, Negro A solo vale seis puntos, así que en la partida Negro decidió no hacer tenuki.
+
+Si en cambio Negro juega 13 en Blanco 14, Blanco ganará la carrera de libertades después de hacer atari en 18.
+
+## La codicia no lleva al éxito
+
+**Diagrama 32** (jugadas 190–194)
+
+[d2-32]
+
+Negro 193 llegó en el momento justo, y Blanco 194 ayudó indirectamente al grupo marcado de Blanco.
+
+La situación en esta parte del tablero estaba en un delicado equilibrio, así que Blanco debía mantener la cabeza fría y resistir la tentación de ser temerario o codicioso.
+
+En partidas largas como esta es natural cansarse, y entonces es cuando hay que poner más cuidado.
+
+**Variante 97** (para Blanco 194)
+
+[v2-97]
+
+Puede parecer que Blanco puede saltar hasta 1, pero eso es demasiado codicioso.
+
+Negro contraataca con 2 a 6, y el grupo marcado de Blanco muere de repente.
+
+## De la copa a los labios hay mucho trecho
+
+**Diagrama 33** (jugadas 195–209)
+
+[d2-33]
+
+Negro 195 fue otro exquisito tesuji de final. El final de Negro hasta aquí fue excelente, y Gu seguía llevando unos 1,5 puntos de ventaja.
+
+La jugada de final de Blanco en 208 valía ocho puntos. Si Negro puede jugar aquí primero, cortará en A, seguido de Blanco B, Negro en Blanco 208, Blanco C y Negro D, capturando las piedras marcadas.
+
+En ese caso, Negro no necesitará reforzar más adelante en E, lo que le reporta siete puntos (incluidas las piedras marcadas). El centro de Blanco es además un punto más pequeño, lo que nos da ocho puntos en total.
+
+En ese momento, Negro jugó de repente 209. Fue la jugada que perdió la partida.
+
+La desgracia puede abatirse sobre nosotros, frágiles humanos, en cualquier momento. En el mito griego de Anceo, rey de Samos, un adivino le dijo al rey que no viviría para probar el vino de su viñedo. Poco después, Anceo se embarcó en una expedición con los argonautas, pero cuando regresó sano y salvo, el vino estaba listo.
+
+Anceo hizo llamar al adivino y se regodeó mientras alzaba su copa, pero el hombre se limitó a responder: «De la copa a los labios hay mucho trecho». De repente hubo un alboroto, pues un jabalí andaba cerca. Anceo dejó el vino para ocuparse del jabalí, pero este acabó quitándole la vida.
+
+**Variante 98** (para Negro 209)
+
+[v2-98]
+
+Negro debería haber intercambiado primero 1 por Blanco 2; así habría mantenido su posición ganadora con las jugadas hasta Negro 5.
+
+Veamos cómo habría transcurrido el final a partir de aquí, y practiquemos el recuento una vez más...
+
+**Variante 99** (para Negro 209)
+
+[v2-99]
+
+**Negro:**
+
+Lado derecho: 34, parte inferior izquierda: 25, centro: 3, y una ventaja neta de 1 prisionero.
+
+Total: *63 puntos*.
+
+**Blanco:**
+
+Lado inferior (ambos grupos): 12,5, parte superior izquierda: 19, parte superior derecha: 12,5, centro: 7,5, lado izquierdo: 2, y komi: 7,5.
+
+Total: *61 puntos*.
+
+Es el turno de Blanco, y A y Blanco B son miai para Negro.
+
+Dado el tamaño de las jugadas de final que quedan, Negro lleva medio punto de ventaja.
+
+**Variante 100** (para Negro 209)
+
+[v2-100]
+
+Blanco 2 también es concebible, pero entonces Negro 9 se vuelve más grande.
+
+Cortar en Negro 15 es un bonito tesuji, y 19 y 21 son buenas continuaciones. Responda donde responda Blanco, Negro puede reducir el territorio de Blanco en dos puntos más con Negro 23.
+
+Con las jugadas hasta Negro 37, Negro gana por 1,5 puntos.
+
+**Variante 101** (para Negro 209)
+
+[v2-101]
+
+Si Blanco responde con 8, Negro todavía puede cortar en 9.
+
+Blanco puede salvar algunos puntos en la parte superior izquierda, pero Negro 11 y 13 son sente.
+
+Después de Negro 19, Negro sigue ganando por 1,5 puntos.
+
+## Blanco le da la vuelta a la partida
+
+**Diagrama 34** (jugadas 210–246) – 215 en a; 230 en b
+
+[d2-34]
+
+Blanco 212 fue una jugada de sente inverso de cuatro puntos. La partida seguía muy apretada, pero Blanco tomó la delantera. Blanco 218 puede parecer extraña, pero impedía Negro A. Mientras tanto, Negro 223 impidió que Blanco cortara en B y hostigara al grupo central de Negro. Negro 229 solo valía dos puntos, porque Blanco 236 era sente.
+
+Negro no podía ganar el ko en Blanco 230 (b), porque el doble ko en C y D daba a Blanco amenazas de ko ilimitadas, así que perdió medio punto con Negro 235 y Blanco 236. Perdió otros dos tercios después de Blanco 238 y 240, y medio en Negro 245. Blanco 246 valía más de dos puntos y medio, y la partida quedó completamente decidida.
+
+**Variante 102** (para Blanco 218)
+
+[v2-102]
+
+Bloquear en Blanco 1 es un gran error.
+
+Negro puede iniciar un ko con 2 a 6, lo que sería un desastre para Blanco a estas alturas de la partida.
+
+En lugar de Blanco 3, si Blanco captura de inmediato en 5, Negro en Blanco 3, Blanco en Negro 6 y Negro A llevan a un ko aún más cómodo para Negro.
+
+**Variante 103** (para Negro 229)
+
+[v2-103]
+
+En lugar de Negro 229 de la partida, 1 es sente, e intercambiar esta jugada ahora elimina el mal aji de la forma de Negro.
+
+A continuación, Negro debería conectar en 3, pero sigue medio punto por detrás.
+
+Podemos jugar el resto del final con las jugadas de Blanco 4 a Negro 43, y vemos que Negro lleva siete puntos de ventaja en el tablero. Esto significa que Blanco ganará por medio punto tras sumar el komi.
+
+Fíjese en que Blanco todavía necesita hacer una jugada más en A y Negro tiene que defender en B más adelante.
+
+**Variante 104** (para Negro 245)
+
+[v2-104]
+
+Capturar en Negro 1 es una jugada de final de 2,5 puntos. Comparemos esta variante con la posición después de que Blanco jugara en 246 en la partida real (Diagrama 34).
+
+La parte inferior de Blanco es 1,5 puntos más pequeña, porque si Negro juega más adelante A a C, Blanco quizá tenga que gastar al final una jugada más en E (si Negro toma D).
+
+Negro también ganó dos tercios de punto en F. Lo calculamos como ⅔ porque Blanco puede hacer atari en G para capturar Negro 1 más adelante.
+
+Si Negro intercambia G a I en sente, Blanco ganará más puntos en el lado inferior (o el sente), porque 6 será atari. Jugar G no supone ningún beneficio para Negro.
+
+En la partida, Blanco tiene el potencial de hacer otro punto en H. Lo contamos como medio punto porque H es gote para ambos bandos, así que cualquiera de los dos podría jugar ahí.
+
+Por lo tanto, el valor de Negro 1 es en realidad algo mayor que 2,5 puntos: 1,5 + ⅔ + 0,5 = 2 + ⅔ = 8/3.
+
+## Perder una partida ganada
+
+**Diagrama 35** (jugadas 247–287)
+
+[d2-35]
+
+**287 jugadas: Blanco ganó por medio punto.**
+
+Lee Sedol ganó la partida con un vuelco sorprendente en el último minuto. Ahora ganaba el encuentro por 2–0.
+
+Gu Li volvió a empezar bien en la apertura, pero Lee cambió las tornas después de estabilizar sus grupos débiles en el lado inferior y en el izquierdo, sin sufrir ningún daño significativo.
+
+Blanco 90 (A) fue un error, y Gu pudo atacar el grupo central de Blanco. Además, Lee juzgó mal las implicaciones del combate de ko, y la partida volvió a invertirse.
+
+El final de Gu fue bueno, casi hasta el último momento, pero cometió varios pequeños errores y perdió una partida ganada.
+
+Blanco solo ganó por medio punto, pero con el recuento por territorio Blanco habría ganado por 1,5. Las reglas chinas usan el recuento por área, así que Negro gana un punto cuando juega el último. En parte por esto el komi es de 7,5 puntos.
+
+La incertidumbre sobre la última jugada hace que una ventaja de medio punto pueda ser cómoda o incómoda. En general, salvo que haya un seki inusual, con este método de recuento Blanco gana las partidas apretadas por 0,5 o 2,5, y Negro por 1,5 o 3,5 puntos. Esto puede resultar bastante confuso si no está acostumbrado.
+
+El final de Lee es distinto del de otros profesionales de élite. Su juego es feroz y está respaldado por una lectura profunda. Sus jugadas poco convencionales y sus constantes sondeos hacen que el final les resulte a sus rivales más difícil de lo habitual. Esta intensa presión psicológica a veces hace que sus rivales cometan errores, de modo que Lee da la vuelta a muchas partidas con sus mágicas tácticas de final.
+
+Perder la partida de esta manera fue un duro golpe para Gu, porque mantuvo su ventaja durante la mayor parte del final, para acabar cometiendo varios errores pequeños e increíbles justo al final.
+
+Estaba sometido a una gran presión; no solo porque disputaba un jubango contra Lee, sino porque el numeroso contingente de aficionados y periodistas chinos presentes en la sede esperaba que ganara.
+
+En general, los mejores profesionales no cometen muchos errores en el final, y esta partida fue una anomalía para Gu. Su reto ahora era dejar atrás la desesperación y recuperar el equilibrio a tiempo para la tercera partida.

@@ -1,0 +1,279 @@
+# Agosto (1): Lhasa
+
+**31 de agosto de 2014, Lhasa, Tíbet:** *Lee Sedol 9 dan (Negro) contra Gu Li 9 dan*
+
+**Diagrama 1** (jugadas 1–237) – 113 en 96; 219 en 170
+
+[d7-1]
+
+## Lhasa
+
+La séptima partida del Jubango MLily Gu contra Lee se jugó en Lhasa, Tíbet, el 31 de agosto de 2014. Lee Sedol llevó negras.
+
+Lee Sedol llegaba a esta partida ganando por 4–2, así que era muy importante que Gu Li venciera. Si perdía, Lee ampliaría su ventaja a 5–2, lo que significaba que un empate sería el mejor resultado al que Gu podría aspirar.
+
+En la sexta partida, Gu tuvo una buena ocasión muy cerca del final, después de que Lee le permitiera complicar la partida. Por desgracia, no supo aprovecharla del todo, y sus perspectivas pasaron de un posible 3–3 a estar dos partidas por detrás.
+
+Como Shangri-La, Lhasa está a más de 3000 metros sobre el nivel del mar, así que los jugadores volvieron a estar sometidos a condiciones extremas. En una entrevista tras la partida anterior, le preguntaron a Lee cómo se prepararía para la gran altitud. Animado por su victoria, Lee bromeó con desenfado diciendo que fumaría menos en los días previos a la partida.
+
+A algunos periodistas y aficionados al go les preocupaba que los jugadores volvieran a sufrir mal de altura, y cuestionaron la elección de la sede, pero ambos jugadores aprendieron de la quinta partida y viajaron al lugar varios días antes para aclimatarse.
+
+## El cierre alto
+
+**Diagrama 2** (jugadas 1–7)
+
+[d7-2]
+
+Negro intercambió 5 por Blanco 6 y formó un cierre alto de esquina con Negro 3 y 7. En comparación con el cierre estándar, cuando Negro 7 está en A, el cierre alto es más grueso y está más orientado hacia el centro.
+
+Cuando Negro cierra, en cambio, con A, Blanco puede presionar la esquina hacia el borde con el golpe de hombro en B, pero presionar Negro 7 con C le da a Negro más territorio (después de Negro B) y suele ser malo para Blanco.
+
+Este cierre concentra más fuerza hacia el lado derecho —porque la forma es más compacta— y menos fuerza hacia el lado inferior, porque la esquina está abierta y Blanco puede aproximarse en D. El potencial de Negro en el lado derecho es parecido, pero su potencial en el lado inferior es mayor después de 7.
+
+**Variante 1** (para Negro 5)
+
+[v7-1]
+
+Lee Sedol siguió esta secuencia hasta Blanco 14 en la final de la 26.ª Copa Asiática de TV, contra Kono Rin, 9 dan. Aquella partida se disputó unas dos semanas antes que esta, el 19 de agosto de 2014.
+
+Es otra partida, pero como Lee jugó así con blancas, probablemente Gu no quería seguir este camino. Cabía esperar que Lee hubiera investigado esta apertura después de aquella partida y preparado algunas jugadas nuevas.
+
+Parece que Lee pensaba que intercambiar A por B antes de jugar en la parte superior derecha era bueno para Negro. Probablemente le preocupaba que, si se aproximaba en A más tarde, Blanco pudiera hacer pinza en C o D.
+
+En el capítulo 6 (julio) criticamos la pinza en D cuando se combina con el punto estrella, pero esta situación es distinta, porque Blanco quiere ante todo dividir el lado inferior y reducir el potencial de la esquina de Negro.
+
+## La pinza holgada desalienta el sacrificio
+
+**Diagrama 3** (jugadas 8–9)
+
+[d7-3]
+
+Blanco redujo de inmediato el potencial de Negro en el lado inferior con Blanco 8. Después de cerrar el puño con Blanco A, la pinza holgada en 8 en realidad ejercía más presión sobre Negro de la que habría ejercido C, porque hacía más difícil sacrificar Negro B y reducía el potencial del cierre marcado de Negro. Si Blanco 8 estuviera en C, Negro haría una contrapinza en Blanco 8 y desarrollaría a mayor escala el potencial de su cierre alto.
+
+**Variante 2** (para Blanco 8)
+
+[v7-2]
+
+La pinza alta a tres puntos en Blanco 1 también da buena impresión en esta posición.
+
+En comparación con la pinza baja en A (Blanco 8 en la partida), 1 es más ligera y sale hacia el centro con más rapidez.
+
+Sin embargo, no ataca Negro B con tanta severidad, y a Blanco le resulta más difícil apuntar más tarde a jugadas como C o D.
+
+La secuencia hasta Negro 10 es natural, y tanto E como F son buenas continuaciones para Blanco.
+
+**Variante 3** (para Blanco 8)
+
+[v7-3]
+
+Después de Blanco 1, deslizarse hasta Negro 2 es natural, y esta variante muestra la continuación más habitual.
+
+Si Blanco defiende la esquina con sumisión en A, Negro piensa completar su base con B. Esto sería bueno para Negro, porque deja Blanco 1 débil y fuera de lugar.
+
+Blanco 3 y 5 son tesuji que permiten a Blanco conectar sus piedras mientras presiona a Negro hacia el borde. El resultado hasta Blanco 9 es aceptable para ambos jugadores.
+
+**Variante 4** (para Blanco 8)
+
+[v7-4]
+
+Como el tesuji del corte cruzado (Blanco 5) de la variante anterior ayuda a Negro a hacer forma de ojo, los profesionales empezaron a experimentar con Blanco 5 en 2012.
+
+Antes, esta jugada no se veía prácticamente nunca, porque en términos de forma básica el intercambio de Blanco 3 por Negro 4 se vuelve malo para Blanco después de que Negro alargue hasta 6.
+
+Sin embargo, las jugadas de Blanco 7 a 13 constituyen una continuación fuerte, y el resultado es razonable para ambos jugadores.
+
+Más adelante, Blanco puede jugar A (o, en raros casos, B) en sente.
+
+**Variante 5** (para Blanco 8)
+
+[v7-5]
+
+Jiang Weijie, 9 dan, jugó Blanco 5 contra Lee Sedol en la 1.ª Copa Bailing, en 2012.
+
+En aquel momento, Lee intentó resistir empujando hacia el centro con Negro 6, pero Blanco 7 y 9 fueron fuertes.
+
+Negro 12 fue una jugada creativa y de apariencia flexible, pero resultó ser demasiado delgada después de que Blanco cortara en 13.
+
+Cuando Jiang volvió a probar Blanco 5 contra Lee en junio de 2014, Lee jugó, en cambio, como en la variante anterior.
+
+**Variante 6** (para Blanco 8)
+
+[v7-6]
+
+En lugar de la pinza de Blanco 8 en la partida, también es posible dividir en 1. Como respuesta, lo más probable es que Negro juegue 2 con vistas a aproximarse en A más adelante.
+
+Esta estrategia de apertura se comentó en detalle en el capítulo 6 (julio), así que no la repetiremos aquí.
+
+**Variante 7** (para Negro 9)
+
+[v7-7]
+
+Si Negro hace una contrapinza en 1, Blanco puede dar una patada en 2 para hacer pesado a Negro, y las jugadas hasta Blanco 6 fluyen con naturalidad. Esto lleva a otra partida.
+
+En lugar de Blanco 2, el pilar de hierro en A evita ayudar a Negro a salir hacia el centro y también es posible, pero le da tiempo a Negro para jugar el golpe de hombro en B.
+
+Usar Blanco 2 para presionar en C es un poco flojo, sobre todo cuando no es fácil invadir más tarde la parte inferior derecha.
+
+## Desarróllate hacia el lado más amplio
+
+**Diagrama 4** (jugadas 10–15)
+
+[d7-4]
+
+Blanco jugó en contacto en 10 para ampliar su territorio en la esquina, y empezar el joseki de la avalancha con Negro 11 y 13 seguía la dirección de juego. Esta forma se llama «avalancha» porque los colores estaban invertidos cuando se jugó por primera vez, y Negro 11 y 13 (cuando eran piedras blancas) parecen nieve que rueda montaña abajo.
+
+El lado superior es más valioso que el izquierdo en esta apertura, porque Negro ya ha intercambiado Negro A por el cierre bajo de Blanco B a la izquierda, mientras que el lado superior está completamente abierto y sin tocar. En otras palabras, hay más potencial arriba que en el lado izquierdo.
+
+El tenuki y el cierre de Negro 15 eran típicos del estilo de juego moderno. Negro consideró sus jugadas de arriba a la izquierda como intercambios forzantes y las trató con ligereza (por ahora), haciendo miai D y E.
+
+En el capítulo 5 (mayo) comentamos las ventajas del cierre de esquina desde el punto estrella (Negro 15 y C).
+
+En cuanto al lado derecho, Negro D (en lugar de 15) crearía una forma ideal con las piedras marcadas. Sin embargo, como ya hemos comentado, el go moderno se centra más en crear equilibrio en todo el tablero.
+
+Más abajo investigaremos qué ocurre si Negro juega 15 en D.
+
+**Variante 8** (para Blanco 10)
+
+[v7-8]
+
+Hacer pinza en Blanco 1 (o en A) parece combinar bien con la esquina inferior izquierda de Blanco, pero no es especialmente interesante para Blanco.
+
+La presión en gran salto de caballo de Negro 2 es elástica, y cabe esperar Blanco 3 a 5.
+
+Jugar en contacto con Negro 6 es una técnica flexible que apunta a vivir en la esquina y tomar el sente.
+
+Aunque el resultado es igualado, Negro se mueve con agilidad con las jugadas hasta 16 y su posición da sensación de ser más activa.
+
+**Variante 9** (para Blanco 10)
+
+[v7-9]
+
+El contra-hane de Blanco 9 también es concebible, pero por lo general se considera mejor cortar en 9, como en la variante anterior.
+
+En último análisis, Blanco ha intercambiado 9 por Negro 12, lo que es ligeramente mejor para Negro.
+
+Negro conserva una vez más el sente y toma el punto grande en 16, así que esta apertura favorece a Negro.
+
+**Variante 10** (para Negro 11)
+
+[v7-10]
+
+El hane de Negro 1 no es ideal en esta apertura.
+
+Blanco ya ha cerrado el lado izquierdo con Blanco H, así que el potencial del lado izquierdo es pequeño.
+
+No obstante, las jugadas de Negro 1 a 5 son razonables localmente hablando, y los principales problemas son que Negro no está desarrollando su potencial en el lado derecho ni haciendo que su inusual cierre de Negro J trabaje con eficiencia.
+
+Blanco puede dar una patada en 6 y extender hasta 8, que es una jugada excelente. Blanco se estabiliza en el lado inferior y se desarrolla con rapidez, a la vez que reduce el potencial de Negro en la esquina y a la derecha.
+
+Es como si la apertura se hubiera jugado así: Negro A, Blanco B, Negro C, Blanco D, Negro E, Blanco F, Negro 1, Blanco 2, Negro G, Blanco H, Negro 3, Blanco 4, Negro 5, Blanco I y Negro J. Todas las jugadas de esta secuencia son buenas excepto Negro J, que se vuelve mala después de Blanco 6 a 8.
+
+**Variante 11** (para Negro 15)
+
+[v7-11]
+
+El punto clave en Negro 1 también es jugable, y le sigue Blanco 2.
+
+Aunque la posición de Negro en el lado derecho es ideal, da la vaga sensación de que no tiene ninguna manera especialmente eficaz de hacer pesar su fuerza sobre Blanco 2.
+
+Hacer pinza con Negro 3 y esquivar hacia la esquina con Blanco 4 son tácticas que a estas alturas conocemos muy bien. Cuando Negro ya tiene una piedra en 1, puede desarrollarse hacia el lado más amplio con 5, pero cabe esperar Blanco 8.
+
+Comentamos esta forma por primera vez en el capítulo 3 (marzo), y quizá recuerde que Blanco toma la esquina en sente, a la vez que deja defectos en el moyo de Negro en torno a A y B.
+
+Extender hasta Blanco 20 es importante, porque limita el moyo de Negro en el lado derecho. Blanco puede esperar hasta más adelante en la partida para invadir en A o en B.
+
+**Variante 12** (para Negro 15) – 32 en 26
+
+[v7-12]
+
+Investiguemos el aji de Blanco en el lado derecho.
+
+Blanco 22 golpea el punto vital y hace miai 24 y A. Después de Negro 23, Blanco desata una feroz combinación de tesuji desde 24 hasta 28.
+
+Blanco no hará estas jugadas en esta fase de la partida, porque hacen muy grueso a Negro, pero la táctica estará disponible más adelante.
+
+Si Negro juega 27 en B, Blanco aplastará su resistencia con C, Negro D, Blanco en Negro 27, Negro en Blanco 24, y 28.
+
+Si, en lugar de Negro 29, Negro baja en Blanco 30, Blanco empezará un ko con Negro 33. En la mayoría de los casos, el ko es demasiado pesado para que Negro lo dispute, así que Blanco puede reducir en sente el lado derecho con las jugadas de esta variante.
+
+**Variante 13** (para Negro 15)
+
+[v7-13]
+
+Si Negro impide que Blanco conecte por el borde jugando el kosumi en Negro 23, Blanco puede sacrificar y estabilizarse en el lado derecho con las jugadas 24 a 28.
+
+En esta variante, alargar hasta Blanco 26 hace miai Negro 27 y Blanco 28, así que las piedras de Blanco son flexibles.
+
+**Variante 14** (para Negro 15)
+
+[v7-14]
+
+Si la posición de Negro abajo a la derecha es demasiado gruesa, Blanco también puede hacer un corte cruzado en 26 y lanzarse al centro sacrificando 24.
+
+El moyo de Negro en el lado derecho se ha reducido drásticamente con las jugadas hasta Blanco 32, y todavía queda un poco de aji en 24.
+
+El tesuji de Blanco en 22 es muy eficaz y, como puede ver, estas tácticas son flexibles y molestas para Negro.
+
+Por eso muchos profesionales, incluido Lee Sedol, se lo piensan dos veces antes de montar este tipo de formación con Negro A y B (en el momento de escribir esto).
+
+**Variante 15** (para Negro 15)
+
+[v7-15]
+
+Responder a Blanco 2 en Negro 3 también es posible, pero Blanco estará encantado de tomar el punto clave en 4.
+
+Negro improvisa una posición provisional arriba a la izquierda con las jugadas 5 a 7, pero Blanco 8 es una jugada tranquila que cierra la puerta al espacio para ojos de Blanco y apunta a jugar a continuación en contacto en A.
+
+Reforzar con Negro 9 prepara la resistencia a Blanco A con las jugadas B a D. Después de Negro 9, Blanco puede hacer un peep en E, pero Negro hará forma con Negro B, Blanco F y Negro A. En lugar de Negro 9, C deja expuesto un punto vital en E.
+
+Blanco toma el sente y ocupa el punto grande en 10. Si mira el tablero entero, Blanco tiene potencial en varios sitios, mientras que Negro está concentrado en el lado derecho y Blanco todavía puede invadir más tarde en G o H.
+
+**Variante 16** (para Negro 15)
+
+[v7-16]
+
+Si Negro intenta hacer forma con las jugadas 5 a 7, Blanco 8 golpea el punto vital y el grupo de Negro queda un poco pesado.
+
+Si repasa las variantes de ejemplo del joseki de la gran avalancha (que se ofrecen más abajo), podrá ver que Blanco 4 acabará siendo una pinza útil si Negro intenta continuar con esas secuencias.
+
+Por lo tanto, continuar con Negro 5 en A, después de que Blanco juegue en torno a 4, tampoco es buena idea.
+
+**Variante 17** (para Negro 15)
+
+[v7-17]
+
+En lugar de A, continuar el joseki de la gran avalancha con Negro 1 no es interesante en esta apertura.
+
+El resultado hasta Blanco 26 es ligeramente mejor para Blanco, porque puede quitar fácilmente la forma de ojo de Negro a la izquierda con las jugadas B a D.
+
+Por eso, a Negro no le gusta jugar la avalancha cuando Blanco tiene una piedra en torno a E.
+
+Este es otro ejemplo de por qué conviene tener en cuenta todas las piedras propias y esforzarse por hacer que trabajen juntas con eficiencia, en lugar de limitarse a recorrer un joseki como un sonámbulo.
+
+En esta secuencia, Negro empezó desarrollándose hacia el lado más amplio, pero se obsesionó con la táctica y acabó jugando en el lado estrecho con 17, 19 y 23.
+
+**Variante 18** (para Negro 15)
+
+[v7-18]
+
+La variante hasta Blanco 24 también es ligeramente mejor para Blanco.
+
+Como Blanco A ya está en el tablero, Blanco puede inducir 24 intercambiando 22 por Negro 23, y Negro acaba con dos grupos débiles.
+
+El joseki de la gran avalancha fue muy popular a finales de los años noventa y principios de los 2000, pero desde entonces su popularidad ha decaído.
+
+Este tipo de joseki a gran escala abarca demasiado tablero. Es como si dos elefantes llegaran y pisotearan todo el lado izquierdo, aplastando los brotes de la apertura antes de que tuvieran ocasión de florecer.
+
+Los jugadores contemporáneos prefieren aperturas más amplias y flexibles, y les disgusta este tipo de formas grandes y definidas.
+
+**Variante 19** (para Negro 15)
+
+[v7-19]
+
+Hacer forma con Negro 1 y 3 también es posible, y es una buena manera de simplificar la posición de arriba a la izquierda.
+
+Si Blanco se aproxima en 4, la pinza de Negro 5 es una jugada equilibrada, y hacer un canje con Blanco 6 es natural. Con las jugadas hasta Blanco 14 es otra partida.
+
+Si Blanco juega 4 en Negro 5, entonces Negro A, Blanco 4, Negro 13, Blanco B y Negro C es otro camino. Si, en cambio, Blanco 4 hace pinza en torno a A, Negro hace una contrapinza en torno a 5 y combate.
+
+Negro 15 en la partida apuntaba a jugar después 1 y 3.

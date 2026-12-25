@@ -1,0 +1,321 @@
+# Mayo (1): Shangri-La
+
+**25 de mayo de 2014, Shangri-La, Yunnan, China:** *Lee Sedol 9 dan (Negro) contra Gu Li 9 dan*
+
+**Diagrama 1** (jugadas 1–223) – 123, 131 en 45; 126 en 48; 187 en 64; 188, 194, 200, 206, 212 en 182; 191, 197, 203, 209 en 185
+
+[d5-1]
+
+## Shangri-La
+
+La quinta partida del Jubango se jugó el 25 de mayo de 2014 en Shangri-La, Yunnan, China. Lee Sedol jugó con negras.
+
+El carácter del encuentro cambió drásticamente cuando Gu Li derrotó a Lee Sedol en cuatro partidas consecutivas —entre ellas la tercera y la cuarta de este encuentro— y el marcador global quedó empatado a 2–2.
+
+Esta partida era muy importante para Lee, porque con otra derrota le resultaría difícil superar el daño psicológico de perder cinco partidas seguidas e ir además por detrás en el encuentro.
+
+De vez en cuando vemos una larga racha de victorias entre dos profesionales de fuerza similar. Cuanto más se prolonga la racha, más se derrumba la confianza del jugador que pierde, y hace falta una inmensa fuerza de voluntad para escapar de una situación así.
+
+Por eso, aunque objetivamente el marcador estaba empatado, en este momento el encuentro era más difícil para Lee Sedol. Como saben los jugadores de go, el orden de las jugadas es importante, tanto en el tablero como en el metajuego de un encuentro largo.
+
+Shangri-La es una famosa ciudad de las tierras altas de China, en la meseta tibetana. La ciudad —antes llamada Zhongdian, pero rebautizada en 2001 para promover el turismo— tomó su nombre del país ficticio de Shangri-La de la novela de James Hilton *Horizontes perdidos*. Se dice que el propio libro se inspiró en antiguos relatos sobre las tierras fronterizas tibetanas, entre ellas Zhongdian, así que hay en ello una lógica circular.
+
+La sede del encuentro estaba a más de 3000 metros (10 000 pies) sobre el nivel del mar. Visto en retrospectiva, no fue la mejor elección.
+
+Es de suponer que los organizadores escogieron Shangri-La por su pintoresco paisaje de cumbres altísimas, espolvoreadas de nieve y cubiertas por un espeso glaseado de nubes blancas; y la verdad es que era espectacular.
+
+Por desgracia, ambos jugadores sufrieron mal de altura en mayor o menor grado a medida que avanzaba la partida, lo que hizo de la quinta partida un desafío tanto físico como mental. Siendo el go como es, con solo mirar el registro de la partida podremos detectar los momentos en que la concentración de los jugadores empezó a resquebrajarse.
+
+En cierto sentido, esto fue decepcionante para la comunidad del go. Fue como si un transeúnte hubiera derramado torpemente pintura sobre una obra maestra inacabada. Sin embargo, para los fines de este libro también nos brinda una oportunidad, porque podemos ver cómo afrontó cada jugador los errores del otro.
+
+Las partidas de los profesionales son a veces demasiado perfectas, lo que puede hacer más difícil aprender ciertas destrezas al estudiarlas. Por ejemplo, rara vez vemos un ataque unilateral. En esta partida podremos analizar algunos errores más graves y ver cuáles fueron las consecuencias. Ese es el lado bueno de esas nubes blancas, esponjosas y faltas de oxígeno.
+
+## El cierre desde el punto estrella
+
+**Diagrama 2** (jugadas 1–8)
+
+[d5-2]
+
+Una vez más, Lee Sedol empezó la partida con la apertura china de Negro 1, 3 y 5 (analizada en el capítulo 3, marzo), y Gu Li respondió con el cierre de Blanco 6, que es su jugada favorita en esta apertura.
+
+Puede que a algunos lectores les parezca extraño cerrar las esquinas de punto estrella con un salto de caballo, como en Blanco 6, Negro 7 y Blanco 8, pero en los últimos años se ha vuelto bastante habitual y conserva todo el valor de una jugada.
+
+En otros tiempos, los cierres de esquina basados en el punto estrella no se jugaban muy a menudo al principio de la apertura, porque los mejores jugadores de la época pensaban que eran inferiores a los cierres basados en el punto 3-4.
+
+Esta concepción se basaba en la idea de que el cierre desde el punto 3-4 (que en esta partida podría formarse con Negro 3 y A) reclamaba «por completo» el territorio de la esquina. En cambio, el cierre de Negro arriba a la derecha (con 1 y 7) no controla del todo la esquina, y Negro tendrá que añadir más tarde otra jugada en B si quiere convertir toda la esquina en territorio.
+
+Por ello, los cierres desde el punto estrella se consideraron tabú durante cientos de años, y todavía hoy, cuando escribimos esto, la mayoría de los libros dicen que no deben jugarse. Sin embargo, los jugadores actuales consideran que el cierre desde el punto estrella es casi tan bueno como el cierre 3-4, y que la diferencia es microscópica.
+
+Aunque el cierre en salto de caballo de Negro arriba a la derecha no sujeta con tanta firmeza el territorio de la esquina, tiene un potencial similar hacia la derecha y algo más de fuerza hacia arriba y hacia el centro. En comparación con el cierre 3-4, a Blanco le cuesta más presionar contra el borde el cierre desde el punto estrella, y también es más difícil sondear la esquina y hacer tenuki en C, porque al hacerlo se borra otro aji y se ayuda a Negro.
+
+Esto significa que el cierre desde el punto estrella es más amplio y obliga más a Blanco a hacer pronto algo arriba a la derecha.
+
+El go moderno se centra más en crear equilibrio en todo el tablero y menos en crear formaciones que sean ideales localmente. Conviene ver el cierre desde el punto estrella desde esa perspectiva.
+
+**Variante 1** (para Negro 7)
+
+[v5-1]
+
+Negro también puede considerar la aproximación en 1, y defender la esquina con Blanco 2 es lo habitual.
+
+A continuación Negro tiene muchas opciones, y 3 es una posibilidad.
+
+Negro 3 intenta establecer un equilibrio entre las posiciones del lado superior y del lado derecho. Localmente, Blanco puede continuar más tarde con A, B o C.
+
+**Variante 2** (para Negro 7)
+
+[v5-2]
+
+También es habitual aproximarse con Negro 1 y deslizarse a 3.
+
+Blanco 4 es un sondeo especialmente eficaz en esta apertura. Como vimos en el capítulo 3 (marzo), hacer pinza en A como respuesta a Blanco 4 no funciona bien después de haber desplegado una formación china a la derecha (con Blanco B, Blanco hace un canje).
+
+Blanco puede jugar tanto arriba como en el lado izquierdo con las jugadas hasta 10, pero Negro hace territorio en la esquina y toma el sente.
+
+El resultado hasta Blanco 10 es jugable para ambos.
+
+**Variante 3** (para Negro 7)
+
+[v5-3]
+
+Si Negro emplea 7 para tomar la esquina de inmediato (en lugar de saltar a A), Blanco conecta por fuera con las jugadas 8 a 10.
+
+El grupo de Negro queda confinado en la esquina y la apertura de Blanco se vuelve amplia.
+
+Esto es lo que quiere Blanco.
+
+**Variante 4** (para Negro 7)
+
+[v5-4]
+
+Negro podría considerar intercalar el hane en 9, que deja algo de aji en la piedra de corte, pero Blanco estará contento de haber omitido el intercambio de A por B.
+
+Normalmente, en este joseki, Blanco juega 8 en A, Negro B, Blanco 8, Negro 9, Blanco 10, Negro 11 y Blanco juega C o 12 (según si la escalera le funciona a Blanco).
+
+Sin embargo, Blanco prefiere evitar intercambiar A por B, porque esta variante le deja más potencial de final en la esquina. A Blanco no le importa alargar hasta 12 cuando ya cuenta con apoyo en 4.
+
+**Variante 5** (para Blanco 8)
+
+[v5-5]
+
+Las jugadas de Blanco 1 a 9 son una estrategia para desarrollar un gran moyo abajo. Esta línea de juego fue bastante popular entre 2010 y 2012.
+
+Puede parecer que Blanco 1 está demasiado cerca del cierre de esquina de Negro después de 2, pero como Negro A ya está en el tablero, la estrategia de Blanco es forzar con 3 y 5 antes de extender hasta 9.
+
+Negro cuela el intercambio forzante de 6 por Blanco 7 antes de defender en Negro 8. Esta jugada, rápida e ingeniosa, recuerda el proverbio de go «Fuerza antes de defender».
+
+Negro desarrolla la tierra fértil de arriba, y después de 10 es otra partida.
+
+**Variante 6** (para Blanco 8)
+
+[v5-6]
+
+Si Negro no refuerza el lado derecho, Blanco puede invadir en 7.
+
+El resultado hasta Blanco 15 es un problema para Negro, porque Blanco 15 hace miai A y B.
+
+Cuando se tiene una extensión en salto de caballo gigante a lo largo del lado —como la forma que componen Negro 2 y C—, hay que desconfiar de las jugadas en las proximidades de Blanco 5, D, E, etc. Es un consejo sencillo pero útil.
+
+**Variante 7** (para Blanco 8) – 16 en 8; 20 en 11; 22 en 7
+
+[v5-7]
+
+A algunos jugadores les gusta jugar el contra-atari de Negro 12 y conectar por el borde siempre que pueden.
+
+Esta técnica puede ser eficaz en ocasiones, pero su aplicación tiene límites.
+
+Blanco responde con 15 y 17, estrujando a Negro hasta convertirlo en un dango, y captura la esquina con las jugadas hasta Blanco 23.
+
+Si, en lugar de Negro 18, Negro alarga hasta Blanco 19, Blanco retoma el ko en 7. Cabe esperar que sigan Negro en Blanco 21 y Blanco A.
+
+**Variante 8** (para Blanco 8) – 16 en 8; 21 en 11
+
+[v5-8]
+
+Puede parecer que repetir el contra-atari en Negro 20 conserva el territorio de Negro, pero la posición de Negro ha sido reducida en sente y Blanco se ha vuelto magníficamente poderoso en el centro.
+
+Blanco usa el sente para jugar 23, y el resultado es excelente para Blanco.
+
+En el lado derecho hay una forma de doble ko, y la forma de Blanco es ligera y flexible. Si Negro captura en 2, Blanco puede retomar en 7.
+
+**Variante 9** (para Blanco 8)
+
+[v5-9]
+
+El cierre de Negro en Negro A hace miai Blanco 1 y Negro 2.
+
+Si Blanco se pone a arar el lado izquierdo con 1, Negro reclama la parte superior con 2 y 4.
+
+Las jugadas de Blanco 5 a 9 son una táctica corriente al invadir esta formación (volveremos sobre ello), pero Negro 10 es una jugada que pregunta al rival y que en este caso es difícil de contestar.
+
+La apertura hasta Negro 14 es otra partida, pero el resultado es algo mejor para Negro.
+
+**Variante 10** (para Blanco 8)
+
+[v5-10]
+
+Localmente, a Blanco le gustaría conectar sus piedras con 11.
+
+El problema es que hacerlo permite a Negro intercambiar en sente 12 por Blanco 13, antes de encerrar a Blanco con Negro 14.
+
+¿Recuerda cuál es el cuarto principio del ataque y la defensa? *Evita que te rodeen*.
+
+Negro desarrolla una posición amplia con las jugadas hasta 14, y Blanco todavía no está vivo en el lado derecho.
+
+## Haz miai cuando dividas
+
+**Diagrama 3** (jugadas 9–11)
+
+[d5-3]
+
+Negro dividió el lado izquierdo con 9. Esto impidió que Blanco jugara él mismo en Negro 9, y el valor de la jugada era similar al de una jugada que ocupa el punto clave entre un cierre de esquina negro y otro blanco.
+
+Cuando haga una jugada que divide como Negro 9, antes de colocar la piedra piense en el espacio que hay a ambos lados. Por lo general, conviene tener al menos espacio suficiente para hacer miai A y B.
+
+Extender desde la parte inferior izquierda con Blanco 10 seguía la dirección de juego, porque la parte inferior promete a Blanco más potencial para desarrollarse después. Como puede ver, Negro C limita el potencial de Blanco arriba.
+
+Aproximarse con Negro 11, en lugar de extender hasta A, fue una forma activa de jugar.
+
+**Variante 11** (para Negro 11)
+
+[v5-11]
+
+Negro también puede considerar la extensión más corta en 1.
+
+Ambas jugadas tienen ventajas e inconvenientes. Negro 1 es más sólida, pero Blanco 2 puede frenarla, mientras que A es delgada, pero más flexible.
+
+En el go, como en la vida, no hay técnica ni estrategia que funcione siempre. Todo depende del contexto.
+
+Por ejemplo, las jugadas compactas son más fuertes y fiables, pero a veces conducen a un juego pesado. En cambio, las jugadas delgadas dejan debilidades, pero también pueden ser ligeras y flexibles.
+
+Park Junghwan 9 dan (Negro) jugó la apertura hasta 5 contra Gu Li 9 dan en la segunda partida de la semifinal de la Copa Samsung 2012. Gu Li ganó por abandono.
+
+## Mata dos pájaros de un tiro
+
+**Diagrama 4** (jugadas 12–15)
+
+[d5-4]
+
+Jugar abajo con Blanco 12 era más amplio y más valioso que extender hasta A arriba. Ambos jugadores ya habían cerrado sus puertas con Negro B y Blanco C, y con ello el lado superior perdió importancia.
+
+Negro 15 mató dos pájaros de un tiro. Reforzó el grupo de Negro del lado izquierdo y, de paso, redujo indirectamente la parte inferior izquierda de Blanco. Si Blanco invade más tarde en D, Negro contraataca con E.
+
+El estilo de juego típico de Lee es sólido y potente. No suele precipitarse, sobre todo en partidas muy importantes. Prefiere una partida territorial pero a la vez gruesa, y el salto de Negro en 15 fue un ejemplo de ese estilo.
+
+**Variante 12** (para Blanco 12)
+
+[v5-12]
+
+Si Blanco invade en 1, Negro responde con las jugadas 2 a 8. En mitad de esta secuencia, Negro 6 es una jugada interesante que hace miai Blanco 7 y Negro 8.
+
+Blanco tiene muchos otros caminos, y la invasión no es urgente, pero podemos imaginar que las jugadas hasta 7 podrían formar parte de un gran moyo después de intercambiar Blanco A, Negro B y Blanco C. Así pues, leer hasta aquí revela una estrategia posible.
+
+La secuencia hasta Negro 8 ya no se juega muy a menudo, porque Blanco dispone de tácticas más incisivas e interesantes. Las veremos enseguida.
+
+Si, en lugar de Blanco 7, Blanco captura en D, Negro puede forzar con Negro E, Blanco 7, Negro F y Blanco G, antes de tomar la esquina en Negro 8. El resultado es mejor para Negro.
+
+**Variante 13** (para Blanco 12)
+
+[v5-13]
+
+Blanco también puede pensar en el hane de 3.
+
+El sacrificio de Negro 12 recuerda a un joseki de punto 3-4, y más tarde hace que A o B sean sente para Negro. El problema es que, con una esquina de punto estrella, la ganancia de Blanco es grande.
+
+Negro podría considerar jugar así si estuviera en clara inferioridad numérica y la escalera en C favoreciera a Blanco, pero esta táctica suele reservarse para la extensión de tres desde la esquina 3-4, que es más pequeña.
+
+Negro todavía tiene que preocuparse de las debilidades de C y D.
+
+**Variante 14** (para Blanco 12)
+
+[v5-14]
+
+Como Blanco obtuvo demasiada ganancia en la variante anterior, el contacto de Negro 12 es una idea mejor ante una esquina de punto estrella.
+
+Esta jugada no permite que Blanco se quede con la esquina tan fácilmente, y hace miai 13 y Negro 14.
+
+Conectar en Blanco 13 es lo habitual, y Negro puede vivir fácilmente en la esquina con las jugadas hasta 14.
+
+El resultado después de Negro 16 favorece a Negro.
+
+**Variante 15** (para Blanco 12)
+
+[v5-15]
+
+En vista de las variantes anteriores, una estrategia interesante es intercambiar Blanco 1 por Negro 2 antes de invadir en Blanco 3.
+
+Blanco 1 hace miai 3 y A, y Negro 2 es una estupenda respuesta local, pero la gracia de Blanco 1 es que es un rompeescaleras.
+
+Si Negro continúa a ciegas con las jugadas habituales hasta 16, el corte de Blanco 17 (en lugar de B) es severo. Negro ha caído en la trampa de Blanco y está en serios apuros.
+
+Por ello, Negro tendrá que idear otra estratagema arriba a la izquierda.
+
+En lugar de Negro 14, Negro podría considerar entregarle a Blanco una gran esquina (con C) como en la Variante 13, pero el resultado sigue siendo mejor para Blanco.
+
+Veamos de qué otra manera podría Negro responder a Blanco 1.
+
+**Variante 16** (para Blanco 12)
+
+[v5-16]
+
+La aproximación de Blanco en 1 es muy holgada, así que a Negro le resulta más fácil hacer tenuki y resolver el problema de arriba a la izquierda con 2.
+
+Continuar con Blanco 3 es natural, y Blanco puede estabilizar su grupo en la esquina con la secuencia hasta 11.
+
+Si, en lugar de Negro 8, Negro empuja en Blanco 9, Blanco puede simplemente conectar en B. Cabe esperar que sigan Negro C y Blanco A.
+
+Si, en lugar de Negro 10, Negro hace atari en Blanco 11, Blanco se abre paso en Negro 10 y el resultado es bueno para Blanco.
+
+Esta es una buena estrategia para quienes quieran desbaratar la apertura china de Negro. Después de Negro 12, Blanco A es a continuación una jugada bastante grande, pero Blanco también puede hacer tenuki e invadir en D (considerando A y E como miai).
+
+**Variante 17** (para Blanco 12)
+
+[v5-17]
+
+Si Blanco invade en 3 después de Negro 2, Negro salta a 4 y hace miai Blanco 5 y Negro 6.
+
+Con las jugadas hasta Blanco 7, es otra partida. Sin embargo, continuar abajo a la derecha, jugando Blanco 3 en A o en B, es más activo y muestra espíritu de lucha.
+
+**Variante 18** (para Negro 15)
+
+[v5-18]
+
+Si Negro juega en otra parte después de Blanco 14 en la partida (en Negro 1, por ejemplo), Blanco planea atacar con 2 y 4.
+
+Jugar en contacto en Negro 5 es la forma más sencilla de mantener conectadas las piedras negras, pero también permite que Blanco se labre una base con las jugadas 6 a 10.
+
+A veces, encerrar a Blanco jugando Negro 5 como jugada diagonal en 7 puede ser una respuesta rigurosa a la invasión de Blanco en 4, pero en este caso se encontraría con Blanco en Negro 5, Negro B y Blanco C, que dejan D y 8 como miai.
+
+**Variante 19** (para Negro 15)
+
+[v5-19]
+
+Jugar en contacto por el lado del borde con Negro 5 es una táctica mejor, y cabe esperar la continuación hasta Blanco 12.
+
+El grupo de Negro no está en apuros (localmente), porque 15 hace miai A y 17, pero Blanco 16 también es una jugada muy buena en esta apertura.
+
+Blanco desarrolla un profundo moyo abajo con 16, y puede responder a Negro 17 en Blanco 18. Blanco B es sente, así que Blanco prefiere hacer la extensión de tres hasta 18 (si Negro ignora B, a continuación C).
+
+Como Blanco tiene rompeescaleras abajo, también puede optar por jugar como en la Variante 15, pero las jugadas de esta variante son más contundentes y decisivas.
+
+**Variante 20** (para Negro 15)
+
+[v5-20]
+
+Si Blanco defiende en 16, Negro contraataca con 17 y 19. El corte en A no le funciona a Blanco, porque la piedra de corte blanca queda capturada con la secuencia de A a F.
+
+Esta variante revela el sentido de Negro 13 y 15. Normalmente, jugadas así se criticarían por toscas, pero en este caso son fuertes porque miran de reojo en dos direcciones a la vez.
+
+Si Negro no intercambia 13 y 15 en sente y juega de inmediato las jugadas 17 a 19, no podrá hacer frente al corte de Blanco en A.
+
+El salto de Negro a Blanco 18 (Negro 15 en la partida real) conjuró esta situación.
+
+**Variante 21** (para Negro 15)
+
+[v5-21]
+
+Si Negro baja en 3, Blanco 4 y 6 forman una combinación interesante. Después de Negro 7, Blanco tiene buenas continuaciones en A y en B.
+
+En esta partida, B ayuda a crear un gran moyo.
+
+Lee Changho 9 dan inventó Blanco 4 y 6. También nos abrió los ojos a las ventajas tácticas de la patada de Blanco 2 cuando Blanco ya tiene una piedra en Blanco C.

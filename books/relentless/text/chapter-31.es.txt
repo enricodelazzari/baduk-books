@@ -1,0 +1,323 @@
+# Marzo (2): Una aproximación táctica
+
+**Diagrama 5** (jugadas 9–12)
+
+[d3-5]
+
+Aproximarse en el lado inferior con Negro 9 en Blanco 12 es más común, pero Lee prefirió reducir a Blanco con Negro 9.
+
+Negro 11 fue un planteamiento táctico de la apertura. Negro también podía continuar con 11 en A o B, lo que sería más sencillo. Jugar Negro 11 en Blanco 12, seguido de Blanco en Negro 11 y Negro C, es otra táctica posible.
+
+**Variante 23** (para Blanco 10)
+
+[v3-23]
+
+Hacer pinza en Blanco 1 es otra estrategia.
+
+Este es un joseki muy conocido y el resultado es satisfactorio para ambos jugadores, pero cabe esperar que Lee empujara más bien hacia el centro con Negro 6 en A.
+
+En comparación con la forma de la siguiente variante, la posición de Negro en la esquina es más delgada, con algo menos de territorio, y las jugadas cerca de B amenazan potencialmente a Negro.
+
+Sin embargo, la posición exterior de Blanco también es más delgada, así que cada joseki tiene sus pros y sus contras.
+
+Más adelante, si Negro está en apuros en la esquina o la zona de la izquierda se queda pequeña, Negro puede jugar en contacto en C para ampliar su espacio para ojos. Blanco suele responder a C en D, porque si juega hane en E, el corte cruzado de Negro en D es difícil de manejar.
+
+**Variante 24** (para Blanco 10)
+
+[v3-24]
+
+Después de las jugadas de Blanco 1 a Blanco 5, cabe esperar que Negro empuje hacia el centro con 6. Esta jugada es más apropiada en esta situación.
+
+Las jugadas de Blanco 1 a Blanco 17 forman otro joseki, pero el resultado es ligeramente mejor para Negro que en la variante anterior.
+
+Eso se debe a que más adelante Negro puede invadir el lado superior con A o con B. Examinaremos A en el capítulo 7 (agosto).
+
+Después de Blanco 17, Negro puede tomar el sente y desarrollar su moyo en el lado inferior.
+
+**Variante 25** (para Blanco 12)
+
+[v3-25]
+
+Blanco también podría considerar hacer pinza a Negro A (11 en la partida) con Blanco 1.
+
+Sin embargo, tras las jugadas hasta Negro 8, Negro tiene buenas continuaciones en B y en 10, y las jugadas hasta 12 son jugables para Negro.
+
+La secuencia de Negro 2 a Negro 8 forma parte de un joseki obsoleto, y Blanco normalmente lo completaría haciendo atari con 9 en C.
+
+El resultado local después de C se considera ligeramente mejor para Blanco, porque Blanco queda grueso y aproximarse más tarde con Blanco D será potente.
+
+Recuerde, no obstante, que el tablero es amplio, y si Blanco completa el joseki en C, Negro estará encantado de deslizarse hasta B. En esta variante, Blanco 9 lo impide, pero aun así Negro está satisfecho.
+
+**Variante 26** (para Blanco 12)
+
+[v3-26]
+
+Blanco 1 se juega a menudo en las partidas con hándicap, porque hace pinza a A y a B al mismo tiempo e impide que Negro establezca una formación ideal en el lado izquierdo.
+
+A primera vista parece una táctica excelente, pero la experiencia práctica demuestra que le falta severidad.
+
+Negro responderá con las jugadas 2 a 14 y, después de que Blanco encierre a Negro con Blanco 15, Negro puede desarrollarse rápidamente con 16.
+
+La piedra negra en A sigue siendo ligera y este resultado es bueno para Negro.
+
+Si estudia en detalle las tácticas relativas a las esquinas con punto estrella, verá que *a los puntos estrella les gusta la pinza firme*, con una pinza a uno o dos puntos (en la mayoría de los casos). Hablaremos más de ello en el capítulo 6 (julio).
+
+**Variante 27** (para Blanco 12)
+
+[v3-27]
+
+Blanco podría considerar hacer pinza en 13 para evitar la variante anterior, pero Negro 14 es un punto clave para la fuerza y Negro puede contraatacar con 18.
+
+En la variante anterior, Blanco ocupó el punto clave para la fuerza en Negro 14 y conectó Blanco 1 con el resto de su grupo. También encerró a Negro, lo que suele prometer ganancias futuras aunque no se pueda capturar un grupo.
+
+En esta variante, Blanco 1 está aislada y bajo ataque, y Blanco no tiene compensación suficiente.
+
+**Variante 28** (para Blanco 12)
+
+[v3-28]
+
+Como vimos en el capítulo 2 (febrero), responder a la pinza de Blanco en 1 proponiendo un canje con Negro 2 es a menudo una estrategia simple y eficaz.
+
+Sin embargo, en este caso es demasiado simple y entrega la iniciativa a Blanco. Eso significa que es una mala estrategia en esta situación.
+
+Las jugadas desde Blanco 1 hasta Negro 10 siguen el joseki básico, pero las piedras negras en A y B quedan abandonadas a su suerte.
+
+En lugar de jugar honte en C, Blanco dará una patada a Negro A con Blanco 11 y, si Negro alarga en 12, tomará el punto vital en Blanco 13. Este resultado es bueno para Blanco.
+
+Recuerde buscar maneras de hacer que sus piedras trabajen juntas, como hizo Negro en la variante anterior.
+
+**Variante 29** (para Blanco 12)
+
+[v3-29]
+
+La pinza baja de Blanco 1 también es concebible. Intenta con algo más de fuerza quitarle a Negro su espacio para ojos, pero también hace más difícil salir al centro más tarde.
+
+Cabe esperar las jugadas hasta Negro 10, tras las cuales es difícil saber quién ataca a quién. Este resultado es aceptable para Negro.
+
+Si Negro empuja en A más adelante, Blanco jugará de B a F y canjeará 3 y 5 por Negro 2 y algo de territorio.
+
+## El monte Fuji es un volcán
+
+**Diagrama 6** (jugadas 13–18)
+
+[d3-6]
+
+Negro 13 y las piedras marcadas completaron una formación ideal conocida como monte Fuji. Aun así, Blanco estaba contento de jugar en los lados superior e inferior, y la apertura hasta 16 quedó equilibrada.
+
+Aunque la formación del monte Fuji tiene un aspecto agradable, en realidad todavía es bastante débil. Más adelante Blanco puede desbaratar fácilmente la forma con jugadas como A, B, C o D. Técnicamente, el monte Fuji sigue siendo un volcán activo.
+
+Jugar Blanco 14 en el lado inferior funcionó bien en esta apertura. Blanco también podía jugar en E, pero la 14 de la partida fue más práctica y le facilitó reclamar el territorio del lado inferior.
+
+Negro ocupó los lados izquierdo y derecho, mientras Blanco tomaba el superior y el inferior. Este tipo de apertura, en la que los jugadores se limitan a tomar todos los puntos grandes, es bastante aburrido. Es raro ver aperturas así en las partidas de los mejores profesionales, porque normalmente intentan oponerse a los planes del otro y jugar de forma más activa.
+
+Negro 17 fue la primera jugada de contacto de la partida. Lee Sedol estaba listo para combatir y ahora Gu Li tenía varias opciones. Alargar tranquilamente con Blanco 18 era la mejor respuesta.
+
+**Variante 30** (para Blanco 18)
+
+[v3-30]
+
+Como la forma de Blanco en el lado superior también recuerda al monte Fuji, las siguientes variantes le darán algunas ideas sobre cómo se puede desbaratar una formación así. Volveremos a este tema más adelante en la partida.
+
+Si Blanco juega hane en 1, cabe esperar las jugadas hasta Negro 8. Esta variante es concebible para ambos jugadores.
+
+A continuación, Blanco puede considerar conectar en Negro 2 o hacer atari en A...
+
+**Variante 31** (para Blanco 18)
+
+[v3-31]
+
+Conectar en Blanco 9 es un poco pasivo.
+
+Negro estará encantado de capturar Blanco A en escalera.
+
+**Variante 32** (para Blanco 18)
+
+[v3-32]
+
+El atari en Blanco 9 es la jugada correcta de Blanco en este caso, y el resultado hasta 13 es jugable para ambos bandos.
+
+Sin embargo...
+
+**Variante 33** (para Blanco 18) – 13 en a
+
+[v3-33]
+
+Responder en Negro 12 es mejor para Negro en esta partida.
+
+Jugando así, Negro consigue jugar dos veces seguidas en el lado inferior mientras Blanco resuelve el ko.
+
+Esta variante favorece a Negro.
+
+**Variante 34** (para Blanco 18)
+
+[v3-34]
+
+Empujar hacia el centro con Blanco 5 también es concebible para Blanco.
+
+En general, es buena técnica empujar por el lado donde está su piedra de corte, en lugar de hacerlo en A. Pero esta no es una regla inflexible.
+
+Negro puede levantar un muro en el centro con 10 y 12, y esto funciona bien con el moyo que ya tiene.
+
+Esta no es una buena estrategia para Blanco en esta apertura.
+
+**Variante 35** (para Blanco 18) – 19 en 12
+
+[v3-35]
+
+Hacer atari en Blanco 9 es un error, porque Negro 12 es un hábil tesuji de sacrificio.
+
+El resultado después de Blanco 19 (en Negro 12) es terrible para Blanco, porque Negro se vuelve fuerte y poderoso en el centro, en sente.
+
+Si en lugar de Blanco 15 Blanco intenta resistir con el triángulo vacío en Negro 16, Negro en Blanco 15, 17 y Negro A dejarán a Blanco en una situación difícil.
+
+**Variante 36** (para Blanco 18)
+
+[v3-36]
+
+Conectar en Blanco 5 no es una buena elección en este caso.
+
+Con las jugadas hasta Blanco 9, Negro ha levantado en la práctica un muro que cierra el lado superior, en sente, y puede desarrollar un moyo profundo en el lado derecho con 10.
+
+Si Blanco omite 9 y toma el sente para reducir de antemano el lado derecho, Negro puede iniciar un ko en cualquier momento con Negro A, Blanco 9 y Negro B.
+
+Para Negro es un ko de pícnic. Perder el ko no dañará gravemente la posición de Negro, mientras que Blanco sufrirá mucho si lo pierde: muy malas noticias para Blanco.
+
+Después de Negro 10, Negro puede aspirar a jugar más adelante en C.
+
+## Usa la fuerza para invadir
+
+**Diagrama 7** (jugadas 19–35)
+
+[d3-7]
+
+Negro 21 fue el haengma correcto después de 19 y Blanco 20. Si Negro se limita a alargar en Blanco 28, Blanco jugará hane en A, y el intercambio de 20 por Negro en Blanco 28 será bueno para Blanco.
+
+El tesuji de acoso de Negro en 23 suele ser buena técnica, pero en esta partida habría sido mejor jugar simplemente en 25. Negro 31 aseguró el territorio de la esquina a la vez que reducía el grosor de Blanco sobre el centro.
+
+El gran territorio de Negro en la esquina puede tener buen aspecto, pero el resultado global favoreció a Blanco. Blanco quedó muy grueso y poderoso en el lado superior, y esto volvió delgadas las piedras marcadas de Negro.
+
+Blanco aprovechó su fuerza recién adquirida para invadir en 32. Después de Negro 33, Blanco 34 fue hábil y Negro 35, natural.
+
+Invadir el lado izquierdo no era urgente, porque había debilidades tanto en B como en C, y Negro no podía repararlas de forma eficiente con una sola jugada.
+
+En cambio, la zona inferior derecha de Negro estaba casi completa y, como ya sabemos, el mejor momento para invadir es justo antes de que se complete un territorio.
+
+**Variante 37** (para Negro 19)
+
+[v3-37]
+
+El hane de Negro en A (19 en la partida) fue diestro.
+
+El golpe de hombro de Negro 1 es demasiado corriente, y Blanco 2 y 4 se convierten en una combinación potente.
+
+B y C son miai para Blanco a continuación. Negro no puede lograr un resultado decente después de Blanco 4.
+
+**Variante 38** (para Blanco 20)
+
+[v3-38]
+
+Si Blanco corta en 1, cabe esperar la variante hasta Negro 16, y el resultado es igualado. Sin embargo, puede que Gu pensara que el territorio de Negro en la esquina era demasiado grande.
+
+Si Blanco gira en A en lugar de jugar 11, Negro jugará doble hane en B y el resultado será parecido al de la Variante 35 (que era bueno para Negro).
+
+Si en lugar de Blanco 1 Blanco juega hane en 15, cabe esperar Negro en Blanco 1, Blanco C, Negro 6 y Blanco en Negro 14, tras lo cual Negro dará gustosamente una patada en D para atacar Blanco E.
+
+**Variante 39** (para Negro 23)
+
+[v3-39]
+
+Si Negro se limita a empujar hacia el borde en 1, Blanco alargará hasta 2 y Negro puede asegurar la esquina con el hane en 3.
+
+Este resultado es mejor para Negro que el de la partida real, porque Blanco no queda tan grueso en el lado superior.
+
+Conectar en A en lugar de Negro 1 es *demasiado* simple, porque Blanco puede conectar por el borde con un elegante kosumi en B.
+
+**Variante 40** (para Negro 35)
+
+[v3-40]
+
+Pasando a la invasión de Blanco, si Negro conecta en 1 (en lugar de 35 en la partida), Blanco puede jugar la secuencia de 2 a 10 para obtener un resultado satisfactorio.
+
+Es importante observar cómo la esquina de Negro se debilita después de que el kosumi de Blanco en 8 le quite la base.
+
+Esto es algo incómodo para Negro, porque hay puntos de corte en A y en B.
+
+**Variante 41** (para Negro 35)
+
+[v3-41]
+
+Si Negro bloquea en 1, Blanco creará debilidades con 2 antes de vivir con las jugadas 4 a 10.
+
+El punto de corte en A será molesto para Negro, así que Lee no eligió esta variante.
+
+En lugar de Blanco 10, Blanco también puede hacer atari primero en B, pero Negro C haría a Negro más fuerte en el lado inferior y dejaría a Blanco más delgado cerca de D.
+
+## En un combate no hay jugadas forzantes
+
+**Diagrama 8** (jugadas 36–37)
+
+[d3-8]
+
+Blanco 36 fue una jugada insólita e interesante. Parece que Negro quería intercambiar en sente 37 por A antes de jugar en B. Había en Negro 37 un asomo de jugada forzante, o de jugada que pregunta al rival.
+
+Sin embargo, una vez que un combate empieza en serio, no se puede contar con las jugadas forzantes; solo se puede proponer un canje.
+
+**Variante 42** (para Blanco 36)
+
+[v3-42]
+
+Si Blanco simplemente conecta en 1, que es lo normal, Negro puede tomar el sente con las jugadas hasta Blanco 9 y reforzar su posición en el lado izquierdo con Negro 10.
+
+Si Blanco juega hane en A más adelante, bloquear en B aspira a jugar C. Esto significa que la esquina de Negro es más fuerte, con más espacio para ojos que el que tenía en la Variante 40.
+
+A Gu no pareció gustarle esta variante, así que jugó en D (Blanco 36 en la partida).
+
+**Variante 43** (para Negro 37)
+
+[v3-43]
+
+Si Negro responde a Blanco A con la conexión en Negro 1, las jugadas hasta Blanco 8 transponen a la forma que vimos en la Variante 40.
+
+Esta variante es mejor para Blanco que jugar Blanco A en B (como arriba), porque la base de Negro ha quedado erosionada.
+
+Ahora, si Negro juega hane en C, Blanco puede responder con D, que es más severa que en la variante anterior.
+
+Esto es lo que Blanco espera.
+
+**Variante 44** (para Negro 37)
+
+[v3-44]
+
+En lugar de A (Negro 37), Lee debería haber jugado en 1.
+
+Si Blanco intercambia las jugadas hasta Negro 7 y luego juega en contacto en Blanco 8, Negro puede resistir con 9 y 11.
+
+De esta manera, Negro puede capturar las piedras marcadas de Blanco con la ayuda de su piedra en Negro 1.
+
+**Variante 45** (para Negro 37)
+
+[v3-45]
+
+Empujar primero hacia el centro en Blanco 2 es el orden correcto de las jugadas para Blanco.
+
+Si Negro juega hane en 3, el contacto en Blanco 4 vuelve a funcionar.
+
+Blanco estará contento con este resultado, que es parecido al de las Variantes 40 y 43.
+
+**Variante 46** (para Negro 37)
+
+[v3-46]
+
+Si Negro aun así resiste con el hane en 5, Blanco sacrificará sus piedras con las jugadas hasta 10.
+
+Este resultado es jugable para Blanco, porque Blanco evitó los malos intercambios de A a D que vimos en la variante anterior.
+
+**Variante 47** (para Negro 37)
+
+[v3-47]
+
+Canjear con Negro 3 es la estrategia correcta para Negro.
+
+Blanco saldrá al centro con 4 y 6, pero el resultado global no es malo para Negro.
+
+Negro tendrá el sente para reforzar el lado izquierdo en A.

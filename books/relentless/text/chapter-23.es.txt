@@ -1,0 +1,287 @@
+# Febrero (4): Arregla el techo mientras brilla el sol
+
+**Diagrama 21** (jugadas 75–80)
+
+[d2-21]
+
+*Haga al principio el cuerdo lo que el necio al fin. Lo mismo obra el uno que el otro; solo se diferencian en los tiempos: aquel en su sazón y este sin ella.*
+
+—Baltasar Gracián, *Oráculo manual y arte de prudencia*
+
+A y B eran miai para Blanco después de 78, y con las jugadas hasta 80 la partida se puso favorable para Blanco. Blanco había manejado con éxito sus dos grupos débiles y consolidado la esquina superior izquierda, sin sufrir ningún daño grave.
+
+Capturar una piedra con C habría sido demasiado lento, así que Negro jugó 79 con la intención de tragarse a gran escala las piedras marcadas de Blanco.
+
+Blanco 80 parecía pequeña, pero en realidad era muy grande. Blanco podía ahora jugar en el centro sin tener que preocuparse por ningún otro grupo débil.
+
+**Variante 61** (para Negro 79)
+
+[v2-61]
+
+Blanco puede conectar por debajo en A si es necesario, así que Negro podría pensar en planes que incluyan el hane en 1. Si Blanco responde a Negro 1 en 3, Negro puede hostigar al grupo blanco de la parte inferior izquierda con B o C.
+
+Sin embargo, Blanco reforzaría tranquilamente su grupo de la parte inferior izquierda con 2 y respondería a Negro 3 con Blanco 4.
+
+Como no es fácil seguir atacando, Negro ha estado manteniendo abiertas sus opciones. Por ejemplo, quizá prefiera intercambiar más adelante Negro en Blanco 4 por Blanco A.
+
+**Variante 62** (para Blanco 80)
+
+[v2-62]
+
+Para ver el valor de Blanco 80 en la partida, imagine que en su lugar Blanco reduce en 1. Si la partida continúa hasta Blanco 7, el grupo blanco de la parte inferior derecha ha quedado aislado.
+
+*Nota: estas jugadas son hipotéticas y no son las ideales.*
+
+Ahora Blanco tiene que responder a Negro 8 con Blanco 9 y, aunque ninguno de los grupos de Blanco puede ser capturado, a Negro le basta con hostigar a Blanco y obligarlo a vivir en pequeño con las jugadas hasta 15.
+
+Como ahora Negro puede capturar en cualquier momento las piedras de corte marcadas de Blanco con A, la piedra de corte de Blanco en B se convierte en un peso muerto.
+
+Debido a esto, las piedras marcadas de Negro son más fuertes que antes, y Negro puede empezar a atacar el grupo central de Blanco con Negro 16.
+
+**Variante 63** (para Blanco 80)
+
+[v2-63]
+
+Salir volando con Blanco 1 también es concebible, pero el empuje de Negro en A o el hane en B podrían seguir siendo molestos para Blanco más adelante.
+
+Como ninguna de las estrategias de estas dos variantes parecía prometedora, Lee optó por poner en orden sus asuntos con Blanco 80 en la partida.
+
+**Variante 64** (para Blanco 80)
+
+[v2-64]
+
+Después de Blanco 80 en la partida (1 en esta variante), si Negro separa a Blanco con Negro 2, Blanco capturará en 3 y puede vivir con facilidad, porque A y B son miai.
+
+Como jugar Negro 2 en sente es un derecho que Negro tiene en cualquier momento, es mejor para él dejarlo en suspenso por ahora.
+
+Esto se debe a que Negro quizá prefiera capturar más adelante una piedra con B (obligando a Blanco a jugar en Negro 2), y también puede querer usar 2 como amenaza de ko en algún momento.
+
+Como comentamos en el capítulo 1 (enero), en el go suele ser mejor mantener abiertas sus opciones durante el mayor tiempo posible.
+
+## Combate desde una posición de fuerza
+
+**Diagrama 22** (jugadas 81–98)
+
+[d2-22]
+
+Negro 81 nos mostró la aguda intuición de Gu Li para el juego en el centro. La zona central no era ni fuerte ni sólida, así que Gu jugó Negro 81, una jugada flexible que aspiraba a tomar el control de una parte o de la otra.
+
+La reducción de Blanco en 82 fue una respuesta equilibrada, y Negro desarrolló el lado derecho con 83. La reducción iba bien hasta Blanco 90, que fue pesada. Lee tenía un plan concreto en mente cuando jugó ahí, pero había cometido un pequeño descuido, como veremos enseguida.
+
+Como Negro había reforzado con paciencia sus posiciones, con 83 y 85, ahora podía atacar con energía con 91 y 93. Esto permitió a Negro consolidar un gran territorio a la derecha mientras atacaba.
+
+**Variante 65** (para Negro 81)
+
+[v2-65]
+
+Saltar a Negro 1 también es concebible, pero entonces Blanco puede reducir el centro con 2 a 6, que es una continuación más fácil para Blanco que las jugadas de la partida.
+
+A Negro le resulta difícil atacar este grupo con severidad, porque las piedras blancas son ligeras y flexibles.
+
+Blanco 6 hace miai A y B, e iza limpiamente la bandera de Blanco en el centro en cualquiera de los dos casos.
+
+**Variante 66** (para Negro 83)
+
+[v2-66]
+
+Si Negro juega 83 en 1, para aislar las piedras marcadas, Blanco reducirá el lado derecho con 2 y 4.
+
+Después de Blanco 4, las piedras blancas del centro parecen bastante difíciles de atacar, y Negro ha rodeado las piedras marcadas a una escala relativamente pequeña.
+
+**Variante 67** (para Negro 89) – 18 en a
+
+[v2-67]
+
+En lugar de Negro 89, también es posible combatir con 1 y 3, pero el resultado hasta Blanco 12 es satisfactorio para Blanco.
+
+Puede parecer que Negro puede completar un gran territorio con 13, pero tiene una debilidad en Blanco 14. Aunque Negro corte en 15, Blanco 16 es una excelente respuesta que explota sin piedad la delgadez de Negro.
+
+Después de que Blanco conecte en 18 (a), A y B son miai. Si Negro refuerza por la zona de 15, en lugar de jugar 13, Blanco empujará hacia el centro en C y el resultado sigue siendo mejor para Blanco.
+
+**Variante 68** (para Blanco 90)
+
+[v2-68]
+
+En lugar de Blanco 90 en la partida real, saltar en 1 habría sido más ligero y flexible.
+
+Si Negro intenta atacar a Blanco con Negro 2 y 4, Blanco puede manejar fácilmente sus piedras con las jugadas hasta 5. Negro necesita cuidar ahora de su piedra en Negro A, porque el punto de corte en B ha quedado expuesto.
+
+Esta variante es algo mejor para Blanco.
+
+**Variante 69** (para Blanco 98)
+
+[v2-69]
+
+Si Blanco intenta reducir el lado derecho de forma más agresiva, con 1 y 3, Negro partirá en dos el grupo blanco con las jugadas de Negro 4 a 8.
+
+El grupo central de Blanco está ahora en serio peligro, y esto es demasiado arriesgado para Blanco.
+
+## A los jugadores fuertes les encanta el ko
+
+**Diagrama 23** (jugadas 99–105)
+
+[d2-23]
+
+Un ko en Blanco 102 era inevitable después de que Blanco jugara 100. Lee lo venía planeando desde que jugó en Blanco A.
+
+Muchos jugadores de go odian combatir un ko y parecen evitarlo a toda costa, pero todos los mejores jugadores son maestros del ko. Si usted practica el combate de ko y aprende a amarlo, se ganará un arma poderosa.
+
+En este caso, Lee pensó que el ko resolvería rápidamente las cosas a su favor, así que lo buscó activamente. Sin embargo, parece que pasó por alto un pequeño detalle al analizar el combate de ko que se avecinaba.
+
+**Variante 70** (para Blanco 100)
+
+[v2-70]
+
+Blanco debería haber jugado en 1, en lugar de la 100 de arriba.
+
+Si Negro sigue atacando el grupo central de Blanco con Negro 2 y 4, Blanco puede contraatacar con 5 y 7.
+
+Negro está en serios apuros después de que Blanco corte con 9.
+
+**Variante 71** (para Blanco 100)
+
+[v2-71]
+
+Bloquear en Negro 6 es otra posibilidad, pero lleva a un ko enorme en Blanco 7.
+
+Blanco captura primero y Negro no tiene suficientes amenazas de ko, así que el ko es demasiado pesado para Negro.
+
+**Variante 72** (para Blanco 100)
+
+[v2-72]
+
+Si Negro quiere jugar hane en 4, intercambiar primero 2 por Blanco 3 es el orden correcto de las jugadas.
+
+Blanco necesita salvar sus piedras marcadas con 3, así que Negro puede volver al centro y jugar 4.
+
+Negro cuida en sente de su grupo del lado izquierdo con las jugadas hasta Blanco 11, pero el resultado global sigue favoreciendo a Blanco, porque sus piedras centrales se hacen fuertes tras capturar las piedras de corte marcadas de Negro.
+
+**Variante 73** (para Blanco 100)
+
+[v2-73]
+
+Reforzar en Negro 2 es la mejor jugada para Negro, y Blanco puede manejar tranquilamente su grupo central con las jugadas hasta 5.
+
+Negro A se ve en situación precaria, así que Negro debería gastar otra jugada para impedir que Blanco corte a continuación en B. Esto es más flexible para Blanco que su juego en la partida.
+
+Si a continuación Negro defiende en B, Blanco puede empujar hacia el centro en C.
+
+## Cada amenaza de ko tiene un coste
+
+**Diagrama 24** (jugadas 106–118) – 111, 117 en a; 114 en 108
+
+[d2-24]
+
+Después de intercambiar una amenaza de ko en Blanco 106, Blanco cortó en 110 para agrandar el ko. Todo seguía saliendo según el plan de Lee.
+
+Negro tuvo que responder a la amenaza de ko de Blanco en 112. Como siguiente amenaza de ko, Blanco eligió 118 en lugar de A, porque esta última perdería más puntos en el lado derecho. Los profesionales son muy sensibles al territorio.
+
+Toda amenaza de ko tiene su precio, y de poco vale ganar un ko si cuesta mucho más de lo que se gana.
+
+**Variante 74** (para Negro 113) – 15 en 2; 17 en a
+
+[v2-74]
+
+Si Negro ignora la amenaza de ko de Blanco en Blanco A, la cuña en 2 es un tesuji de sacrificio que gana terreno al estrujar a Negro con Blanco 4 y 6.
+
+Después de que Blanco conecte en 8, Negro puede conectar por el borde con 9. Blanco 12 a 16 son jugadas forzantes muy oportunas, hechas antes de defender en 18.
+
+El resultado hasta Blanco 20 es bueno para Blanco, que sigue llevando ventaja.
+
+**Variante 75** (para Negro 113) – 15 en 2; 17 en a
+
+[v2-75]
+
+Conectar en Blanco 18 también es concebible, pero entonces Negro cortará en sente con 19 y reforzará su posición con 23.
+
+El resultado es un canje a gran escala de los grupos marcados. Negro captura las piedras del centro y Blanco captura la parte superior derecha, pero el resultado es mejor para Negro.
+
+Esto significa que la conexión de Blanco en 18 es demasiado codiciosa.
+
+**Variante 76** (para Blanco 118)
+
+[v2-76]
+
+Si en cambio Blanco hace atari en 1, puede ganar el combate de ko, pero esta amenaza de ko pierde puntos.
+
+Blanco era reacio a jugar así.
+
+Continuamos...
+
+**Variante 77** (para Blanco 118) – 9 en a
+
+[v2-77]
+
+Después de Blanco 9 (en a), Negro tiene que replegarse a 10.
+
+Negro no puede hacer una amenaza de ko en otra parte, porque todo su grupo de la parte superior izquierda está en peligro. No tiene más amenazas locales y sus otras amenazas son demasiado pequeñas.
+
+Aunque Blanco gana el combate de ko con 11, la partida vuelve a igualarse con las jugadas hasta Negro 16. Esto se debe a que la amenaza de ko de Blanco en Blanco A pierde cuatro o cinco puntos.
+
+Para entender cómo pierde puntos Blanco en esta variante, piense que Blanco podría jugar Blanco A como doble atari en Negro B. En ese caso, Blanco podría capturar Negro C, y el territorio negro del lado derecho sería más pequeño que después de Blanco A.
+
+## Cuenta con cuidado tus amenazas de ko
+
+**Diagrama 25** (jugadas 119–122)
+
+[d2-25]
+
+Defender en Blanco 122 era necesario, y esta es la jugada que Lee había pasado por alto antes.
+
+Cuando jugó en Blanco A (90), pensaba que podría simplificar la partida y consolidar su ventaja ganando el ko después de las jugadas de Blanco B a C.
+
+Por desgracia para Lee, juzgó mal la eficacia de la amenaza de ko de Negro en 121.
+
+**Variante 78** (para Blanco 122)
+
+[v2-78]
+
+Al principio, Lee pensó que Negro tendría que defender en Blanco 1, en lugar de jugar en Negro A.
+
+El plan de Lee era capturar ahora en Blanco 1, pero Negro 2 y 4 son más potentes de lo que Lee esperaba en un principio.
+
+El canje hasta Negro 8 perjudica a Blanco, porque en realidad no hace mucho territorio en el centro: solo fortalece su grupo.
+
+Mientras tanto, perder las piedras marcadas le sale muy caro.
+
+**Variante 79** (para Blanco 122) – 11 en a; 13 en b
+
+[v2-79]
+
+Si Blanco juega en 5, para cortar la piedra marcada de Negro, su grupo marcado con cuadrados será capturado con las jugadas hasta 14.
+
+Continuamos...
+
+**Variante 80** (para Blanco 122)
+
+[v2-80]
+
+Blanco puede construir un enorme territorio que abarque el lado superior y el centro del tablero con las jugadas hasta 23, pero la partida sigue siendo mejor para Negro.
+
+Dejar que Negro capture las piedras marcadas de Blanco es una concesión demasiado grande, y Negro toma una clara ventaja.
+
+## Algo es mejor que nada
+
+**Diagrama 26** (jugadas 123–134)
+
+[d2-26]
+
+A Blanco no le quedaban amenazas de ko adecuadas, así que jugó en 124. No era suficientemente buena, pero era mejor que nada. A veces simplemente hay que tomar lo que se pueda para seguir en la partida.
+
+El resultado hasta Negro 129 fue un gran éxito para Negro y la partida volvió a invertirse. Las piedras marcadas de Blanco quedaron todas desperdiciadas, y solo habían contribuido a hacer más fuerte la posición de Negro en el centro.
+
+Lee jugó en Blanco 130 para apoyar su grupo central, pero no hacía ningún punto. En su lugar debería haber jugado en A, lo que habría sido algo mejor para Blanco.
+
+Negro 133 fue una gran jugada de final en sente en esta fase, y la respuesta de Blanco en 134 fue obligada.
+
+**Variante 81** (para Blanco 124)
+
+[v2-81]
+
+Blanco 1 parece que podría ser una amenaza de ko, pero Negro la ignorará y capturará en 2.
+
+Después de que Blanco corte en 5, Negro 6 hace miai Blanco 7 y Negro 8.
+
+Negro y Blanco canjean los grupos marcados con las jugadas hasta Negro 12, pero el resultado es bueno para Negro.
+
+Las piedras marcadas con cuadrados de Blanco valen mucho más que las cinco piedras marcadas con triángulos de Negro del lado inferior.

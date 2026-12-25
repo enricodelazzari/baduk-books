@@ -1,0 +1,257 @@
+# Agosto (5): No responder también es una respuesta
+
+**Diagrama 19** (jugadas 147–159)
+
+[d7-19]
+
+El nudo de bambú de Negro 147 aclaró la situación: A y 149 eran miai para Negro. Blanco 148 fue una manera astuta de reforzar la debilidad de A, pero Negro la ignoró y asaltó el grupo marcado de Blanco. No responder también es una respuesta. Gu sacudió el árbol con las jugadas de Blanco 150 a 154, pero Negro replicó con precisión hasta 159.
+
+**Variante 97** (para Blanco 148)
+
+[v7-97]
+
+Si Blanco se ocupa de su grupo del lado derecho con 1, Negro puede cortar y capturar el gran dragón de Blanco con Negro 2 y 4.
+
+**Variante 98** (para Negro 149)
+
+[v7-98]
+
+Después del kosumi de Blanco en Blanco A, Negro 1 y 3 ya no funcionan bien.
+
+Blanco jugará en 4 para atacar las piedras marcadas y habrá un ko después de que Negro juegue de B a D, pero disputar un ko es un riesgo innecesario para Negro.
+
+**Variante 99** (para Negro 149) – 22 en a
+
+[v7-99]
+
+Si Negro responde localmente con 1 y 3, Blanco volverá y defenderá con 6 (lo que además reduce las libertades de Negro).
+
+Negro 7 sigue siendo una manera poderosa de atacar, pero Blanco puede ofrecer un canje con 8 y 10.
+
+Si Negro defiende su grupo de la esquina, Blanco puede hacer dos ojos con las jugadas hasta 26.
+
+Negro puede cortar en A y capturar las piedras marcadas del centro, pero son mucho más pequeñas que el grupo del lado derecho.
+
+**Variante 100** (para Negro 149) – 22 en a
+
+[v7-100]
+
+Intentar capturar con Negro 25 no funciona, porque Blanco 26 hace miai Negro 27 y Blanco 28.
+
+El grupo marcado de Negro muere con las jugadas hasta Blanco 30, y la partida da un vuelco.
+
+Si Negro conecta en Blanco 4, Blanco jugará hane en A.
+
+**Variante 101** (para Negro 149)
+
+[v7-101]
+
+Negro 11 acepta el canje que Blanco ofrece con 10.
+
+Negro puede capturar el grupo marcado de Blanco con Negro 13, pero Blanco puede sacrificar en sente con las jugadas hasta 16 y el provecho de Negro se va reduciendo.
+
+Blanco toma las piedras marcadas como compensación, con 18, y una vez más la partida da un vuelco.
+
+**Variante 102** (para Blanco 150) – 5 en a
+
+[v7-102]
+
+Blanco no puede salvar su grupo con las jugadas 1 a 5, porque Negro 6 y 8 son severas.
+
+Con las jugadas hasta Negro 12, A y B son miai y las piedras marcadas de Blanco están muertas.
+
+Esta vez, el meticuloso tesuji de Negro en 8 es absolutamente necesario. Veamos qué ocurre si en cambio Negro juega 8 en B...
+
+**Variante 103** (para Blanco 150) – 5 en a
+
+[v7-103]
+
+Después de las jugadas de Blanco 1 a Negro 8, Blanco empujará en 9 y contestará a Negro 10 con las jugadas de Blanco 11 a 15.
+
+Blanco vive con 15, porque A y B son miai para formar un segundo ojo.
+
+En lugar de Negro 10, si Negro bloquea en 14 como en la variante anterior, Blanco C, Negro 10 y Blanco D hacen vida.
+
+La ventaja de jugar Negro 8 en C es que permite a Negro contestar a Blanco 9 con Negro 14 sin ningún problema. Puede parecer un poco extraño, pero es un tesuji maravilloso.
+
+**Variante 104** (para Blanco 158)
+
+[v7-104]
+
+Replegarse en Blanco 1 acaba en fracaso, porque Negro 6 es un tesuji que prepara un estrujamiento.
+
+Las piedras de corte de Blanco quedarán capturadas con las jugadas hasta Negro 10, porque A y 6 son miai.
+
+## Simplifica la partida cuando vayas por delante
+
+**Diagrama 20** (jugadas 160–177)
+
+[d7-20]
+
+Blanco sondeó las debilidades de Negro con Blanco 160 y 162, pero Negro esquivó el sondeo con facilidad con las jugadas hasta 163.
+
+Las jugadas de Blanco 164 a 176 eran lo mejor que Blanco podía hacer, pero no pudo encontrar ninguna oportunidad de remontar.
+
+En lugar de Negro 177, replegarse en A habría sido más seguro y más fácil, pero 177 era típica del estilo sin concesiones de Lee Sedol.
+
+Parece que Lee pensó que sacrificar como lo hizo en la partida era más claro que salvar sus piedras con A. En la partida, tomó el sente para reforzar la esquina inferior derecha en B.
+
+Como iba ganando y le preocupaba el aji de la parte inferior derecha, Negro 177 no fue un error.
+
+Gu tiene un talento extraordinario para aprovechar el mal aji, así que Negro 177 fue la manera que tuvo Lee de jugar sobre seguro.
+
+**Variante 105** (para Blanco 160)
+
+[v7-105]
+
+Si Blanco alarga hasta 1, ¡Negro 2 es una red fantástica!
+
+Blanco no puede cortar en A después de Negro 8, porque es un auto-atari.
+
+**Variante 106** (para Blanco 160) – 11 en 4
+
+[v7-106]
+
+Blanco puede sacar su piedra de corte con 1 y 3, pero Negro puede hacer dos ojos con las jugadas hasta 12.
+
+Esto no es suficientemente bueno para Blanco.
+
+**Variante 107** (para Negro 163)
+
+[v7-107]
+
+Responder directamente con Negro 1 es lo que Blanco quiere.
+
+Blanco 2 y 4 hacen miai A y B, y esto es irritante para Negro.
+
+Negro no necesitaba jugar de forma tan compacta, así que lo esquivó yéndose a C (163 en la partida).
+
+**Variante 108** (para Blanco 164)
+
+[v7-108]
+
+Después de Negro A, si Blanco continúa con su plan en la parte superior izquierda, Negro sacrificará las piedras marcadas y tomará el sente.
+
+Si Blanco no juega en 5, Negro capturará con las jugadas B a D.
+
+Echarse atrás en Negro 6 o reforzar la esquina inferior derecha es suficientemente bueno para Negro.
+
+## Canjea para simplificar la partida
+
+**Diagrama 21** (jugadas 178–191)
+
+[d7-21]
+
+Cortar con Negro 183 fue la jugada correcta. Lee pensó que esto era mejor y más claro que salvar su grupo en gote.
+
+Aunque Blanco capturó el grupo marcado de Negro, este no era tan grande como parecía.
+
+En primer lugar, Negro tomó el sente para asegurar su ventaja en la parte inferior derecha y, en segundo lugar, Negro podía cortar más tarde en A para capturar las piedras marcadas de Blanco (y reducir el territorio de la esquina de Blanco).
+
+A Lee le quedaba mucho tiempo en el reloj y ya lo había leído todo en la parte superior izquierda y en la inferior derecha, así que pensó que Negro 187 era la manera natural de castigar a Blanco por haberse distraído en la parte superior izquierda. Sin embargo, fue angustioso para los espectadores, porque parecía que Lee estaba corriendo riesgos innecesarios.
+
+La respuesta de Blanco en 188 era necesaria para mantener la conexión de su grupo central (de lo contrario, Negro puede cortar con B).
+
+Negro volvió al lado superior con 191, pero jugar primero de C a E habría sido más sencillo.
+
+**Variante 109** (para Negro 183)
+
+[v7-109]
+
+Si Negro hace atari en 1, Blanco cortará en 2 para reforzar su punto de corte en A.
+
+Negro todavía necesita hacer una jugada más en B para vivir, lo que significa que Negro entrega las piedras marcadas a cambio de nada.
+
+**Variante 110** (para Negro 187) – 15 en a
+
+[v7-110]
+
+Negro todavía tiene aji en la parte superior izquierda después de 1.
+
+Si Blanco intenta salvar las piedras marcadas con 6, Negro puede revivir su grupo con las jugadas hasta 15.
+
+Sin embargo, después de eso, Blanco volverá a la parte inferior derecha con 16. Esto es lo que Lee quería impedir en la partida.
+
+**Variante 111** (para Blanco 188)
+
+[v7-111]
+
+Si Blanco elimina el aji de la parte superior izquierda con 1, Negro meterá una cuña en 2.
+
+Esto hace miai A y B, y las piedras marcadas de Blanco quedarán capturadas.
+
+## Fin de la partida
+
+**Diagrama 22** (jugadas 192–224)
+
+[d7-22]
+
+Gu intentó hacer que ocurriera algo en el lado derecho, con las jugadas de Blanco 192 a 200, pero era demasiado tarde.
+
+Las piedras marcadas de Blanco estaban todas muertas después de Negro 201. A continuación, Negro tomó su compensación en la parte superior izquierda, con las jugadas desde 203 hasta Blanco 210.
+
+El contacto de Blanco 214 fue un elegante tesuji de final, pero la partida ya había terminado.
+
+**Variante 112** (para Blanco 200) – 6 en a
+
+[v7-112]
+
+Blanco no puede cortar en 1 después de Negro 199 (en Negro A), porque Negro puede empezar un ko de pícnic por la vida del dragón marcado de Blanco con las jugadas hasta Negro 6 (en a).
+
+Este ko es enorme y Blanco no tiene muchas amenazas de ko grandes, mientras que Negro tiene amenazas de ko en el lado derecho, empezando por B, C y D.
+
+Este es un ko con una jugada de aproximación para Blanco.
+
+**Variante 113** (para Blanco 202) – 7 en a
+
+[v7-113]
+
+Blanco ya no puede iniciar una carrera de libertades con las jugadas 1 a 11, porque Negro 12 captura con firmeza las piedras de Blanco marcadas con un triángulo.
+
+Blanco sigue sin tener dos ojos a la derecha, así que su grupo marcado con un cuadrado está muerto.
+
+**Variante 114** (para Negro 211)
+
+[v7-114]
+
+Negro no puede ganar la carrera de libertades de la esquina con las jugadas 1 a 3.
+
+Blanco 4 es un tesuji básico que quita libertades a Negro y en la práctica hace ganar a Blanco una libertad más.
+
+Después de Blanco 6, las piedras marcadas quedan capturadas.
+
+**Variante 115** (para Blanco 224) – 7 en 2
+
+[v7-115]
+
+Blanco 224 de la partida puede parecer extraña, pero si en cambio Blanco juega en 1, el resultado es aún peor.
+
+El corte de Negro en 2 es un tesuji de final, y Negro puede estrujar en sente con la secuencia hasta 10.
+
+A continuación, Negro 12 es la jugada más grande.
+
+## Jugar a empatar
+
+**Diagrama 23** (jugadas 225–237)
+
+[d7-23]
+
+**237 jugadas: Negro ganó por abandono.**
+
+Blanco abandonó después de Negro 237, porque Negro ya iba cómodamente por delante y Blanco había agotado todas las posibilidades de dar la vuelta a la partida.
+
+Esta fue otra partida amarga para Gu Li, porque su juego en la apertura y en el principio del medio juego tenía todo para ser una obra maestra, pero se convirtió en cenizas tras un solo error en Blanco 130 (A).
+
+El contacto de Lee Sedol en Negro 131 (B) fue devastador, y su juego posterior fue implacable.
+
+Desde el punto de vista profesional, la partida estaba claramente terminada cuando Negro defendió en 147 (C), pero era demasiado importante, así que Gu no podía abandonar tan pronto. Necesitaba hacer todo lo posible por darle la vuelta a la partida para que no le quedara ningún remordimiento.
+
+Por otra parte, Lee Sedol iba ligeramente por detrás en la primera parte de la partida, después de defender de forma inadecuada en Negro 65 (D) y de encajar un golpe en Blanco 68 (E), una ingeniosa jugada por parte de Blanco.
+
+Lee no hizo jugadas excesivas en un intento precipitado de remontar, sino que esperó su momento hasta que se presentó una oportunidad.
+
+Después de tomar la delantera con Negro C, el juego de Lee fue meticuloso —en marcado contraste con la sexta partida— y Gu no tuvo ninguna ocasión de remontar.
+
+Ahora que Lee Sedol iba ganando por 5–2, le era imposible perder el Jubango. Gu Li, en cambio, jugaba ya solo para empatar, lo que debió de minar su espíritu de lucha.
+
+Gu se enfrentaría a un kadoban (una partida que decide el encuentro) en cada una de las tres partidas restantes, así que sus posibilidades se iban desvaneciendo.

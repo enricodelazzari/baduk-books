@@ -1,0 +1,311 @@
+# Septiembre (4): Los principios se pueden romper
+
+**Diagrama 13** (jugadas 79–93)
+
+[d8-13]
+
+El canje con las jugadas de Negro 81 a 89 fue extraordinario. La mayoría de los jugadores no consideraría esta secuencia, porque los principios básicos de la forma piden a gritos que Negro 87 corte en Blanco 88. Localmente, Blanco 88 fue magnífica para Blanco.
+
+Sin embargo, Negro capturó Blanco 80, 82 y la piedra marcada, y el resultado local quedó igualado, lo que muestra la solidez de la intuición y del juicio de Gu.
+
+A lo largo de este libro hemos destacado los principios generales de juego y los conceptos estratégicos para ofrecerle una gama variada de modelos prácticos que pueda aplicar en sus propias partidas.
+
+No obstante, queremos insistir una vez más en que son principios, no leyes. Como señala Carl von Clausewitz en *De la guerra*, «... los principios y las reglas pretenden ofrecer al hombre que piensa un marco de referencia».
+
+Sin embargo, añade: «... el talento y el genio actúan al margen de las reglas, y la teoría entra en conflicto con la práctica».
+
+En otras palabras, los principios son solo una guía y no se puede permitir que se conviertan en dogma. Siempre habrá situaciones que no encajen en el molde, en las que habrá que recurrir a la lectura, la intuición y la experiencia.
+
+Jugadores como Gu Li y Lee Sedol pueden salirse de las reglas con más facilidad que la mayoría, pero todo jugador tiene que hacerlo de vez en cuando. No se fíe nunca de quien afirme tener un «sistema» completo para el go.
+
+Negro recortó un poco más de distancia con 89, pero Blanco mantuvo una ligera ventaja con 90. Como Blanco había hecho una gran jugada de final en 90, Negro mantuvo el equilibrio territorial y debilitó la esquina de Blanco con Negro 91.
+
+El contacto de Blanco 92 era típico del estilo de juego de Lee, y Gu resistió con Negro 93. Mientras una batalla se acercaba a su fin, otra comenzaba.
+
+**Variante 68** (para Negro 81)
+
+[v8-68]
+
+Bajar de inmediato en Negro 1 es un error de momento.
+
+Blanco puede contraatacar con 2, 4 y 6, y las piedras marcadas de Negro están en peligro.
+
+**Variante 69** (para Negro 81)
+
+[v8-69]
+
+Negro no tiene tiempo de salir con 5, porque la combinación de tesuji de Blanco en 6 y 8 es severa.
+
+Negro 9 y Blanco 10 son miai, así que las piedras marcadas de Negro quedan capturadas.
+
+**Variante 70** (para Negro 81)
+
+[v8-70]
+
+Negro todavía puede recuperar el equilibrio haciendo forma en 3, pero Blanco conectará en 4 y el resultado es mejor para Blanco que en la partida.
+
+En esta variante, Negro solo captura dos piedras (marcadas) y su forma es más delgada porque Blanco no ha intercambiado A por B.
+
+Más adelante, Blanco podría intercambiar las jugadas de C a E, y la debilidad de Negro en B resultará molesta.
+
+**Variante 71** (para Blanco 84)
+
+[v8-71]
+
+Cuando Negro juega la abrazadera en Negro A (83), cortar con Blanco 1 suele ser un poco codicioso.
+
+El contacto de Negro 2 funciona en armonía con Negro A, y bajar en Blanco 3 es la mejor respuesta de Blanco.
+
+Este intercambio es provechoso para Negro, porque más adelante puede continuar con jugadas como B, C o D.
+
+**Variante 72** (para Blanco 84)
+
+[v8-72]
+
+El hane por debajo de Blanco 3 es una jugada excesiva, y el contacto de Negro en 4 es una réplica incisiva.
+
+Blanco está en apuros después de Negro 6, porque A y B son miai. Si Blanco juega de A a C, Negro empujará en D.
+
+**Variante 73** (para Blanco 84)
+
+[v8-73]
+
+Agazaparse con Blanco 5 no mejora las perspectivas de Blanco.
+
+Negro seguirá hasta 10, tras lo cual su grupo ha quedado muy grueso.
+
+Esto se debe a que Negro todavía puede jugar de A a C y estrujar a Blanco desde fuera más adelante. El territorio de la esquina de Blanco se desmoronará cuando Negro lo haga.
+
+En lugar de Blanco 9, si Blanco alarga hasta C, Negro puede cortar en B. Esto hace miai A y Blanco 9.
+
+**Variante 74** (para Blanco 86)
+
+[v8-74]
+
+Antes de empujar en Blanco 5 (86 en la partida), Blanco debería haber metido una cuña en 1.
+
+Si Negro defiende con 2 y 4, Blanco puede intercambiar 5 por Negro 6 en sente y después tomar un punto grande como Blanco 7.
+
+Después de Negro 6, las piedras marcadas de Blanco están a salvo porque A y B son miai. Además, como B es sente para Blanco más adelante, las piedras marcadas de Negro están prácticamente capturadas.
+
+Si Negro corta por detrás con 2 en 3, cabe esperar Blanco en Negro 2 y Negro C. Después, Blanco podrá hacer atari en A y conectar por debajo en sente.
+
+Si Negro 87 en la partida hubiera sido el corte en 6, Blanco habría metido una cuña en 1 y se habría llegado a la misma posición.
+
+Por eso Gu jugó Negro 87 como nudo de bambú en Blanco 1.
+
+**Variante 75** (para Negro 91)
+
+[v8-75]
+
+Si Negro intenta separar a Blanco con Negro 1, Blanco pellizcará en 2 y cortará en 4.
+
+Las piedras marcadas de Negro quedan capturadas, así que Negro 1 no es razonable.
+
+**Variante 76** (para Blanco 92)
+
+[v8-76]
+
+Jugar Blanco 92 en 1 también es concebible. Contemos juntos y veamos quién va por delante si Blanco defiende aquí.
+
+**Negro:**
+
+Lado superior: 28; lado izquierdo: 20; y lado inferior: 8.
+
+Total: *56 puntos*.
+
+**Blanco:**
+
+Parte superior izquierda: 22; parte inferior derecha: 13; parte inferior izquierda: 11; parte superior derecha: 7; y komi: 7,5.
+
+Total: *60,5 puntos*.
+
+Blanco tiene más territorio, pero Negro tiene el sente y más potencial en la zona central. La partida está casi igualada después de Blanco 1.
+
+Por tanto, vemos que Blanco 1 es un poco floja, y también que 92 y Negro 93 en la partida fueron lo que cabía esperar.
+
+**Variante 77** (para Negro 93)
+
+[v8-77]
+
+Ahora que ha contado, puede ver que replegarse a Negro 1 es demasiado pasivo.
+
+Blanco 2 y 4 navegan tranquilamente hacia la victoria.
+
+Por eso Negro resistió con 93 en la partida.
+
+## Los campos de moreras se vuelven mar azul
+
+**Diagrama 14** (jugadas 94–106)
+
+[d8-14]
+
+*Siglos de existencia humana, prodigio y destino entrelazados en conflictos, campos de moreras convertidos en mar abierto: se ha visto bastante para derretir el corazón.*
+
+—Nguyen Du, *La historia de Kieu*
+
+El contra-hane de Blanco en 94 fue muy severo, y a Negro se le hizo difícil manejar la situación. Contraatacar con las jugadas de Negro 95 a 99 fue sensato: Negro 99 era el punto vital del espacio para ojos de Blanco.
+
+Blanco manejó su grupo débil con ligereza con el hane de 100. Ya había capturado tres piedras negras en la parte inferior derecha, así que no necesitaba salvar todas sus piedras marcadas.
+
+La fluidez del juego mientras los grupos marcados cambiaban de manos fue impresionante. Los jugadores de go describen este tipo de situación como *campos de moreras que se vuelven mar azul*.
+
+La expresión alude a una leyenda asiática en la que un inmortal le comenta a otro: «Tres veces he visto el mar del Este convertirse en campos de moreras... . Me temo que pronto volverá a ser campos de moreras». La historia alude a lo efímero de la vida y al ineludible paso del tiempo. Los mares se vuelven campos de moreras y los campos de moreras, mares. Las piedras de go viven y mueren, y vuelven a vivir. Nada está a salvo ni es permanente.
+
+En el go, esta expresión se usa para describir un canje a gran escala, como el que acababa de producirse en la partida. Por lo general implica que ambos jugadores pueden seguir jugando.
+
+Esta partida (como la séptima) contiene muchos ejemplos de juego ligero y flexible que vale la pena estudiar. Cuando uno se encuentra dentro de la esfera de influencia del rival, lo más importante es establecer una posición viable, en lugar de tratar de salvar todas las piedras.
+
+Estar abierto a todo tipo de canjes —incluso a intercambios espectaculares— es la manera en que los profesionales mantienen el equilibrio. Si abre la mente a las posibilidades, hay más caminos de los que jamás podría imaginar.
+
+**Variante 78** (para Blanco 94) – 6 en a
+
+[v8-78]
+
+Cortar en Blanco 1 es normal, pero poco inspirado.
+
+Como puede ver, Blanco gana poco con las jugadas hasta Negro 8.
+
+**Variante 79** (para Negro 95) – 7 en 1; 10 en A
+
+[v8-79]
+
+Si Negro corta en 1 después de Blanco A, Blanco hará atari en 2.
+
+Negro puede crear un ko con 3 y 5, pero Blanco 8 es una excelente amenaza de ko.
+
+Negro tiene que responder en 9, pero no tiene ninguna amenaza propia suficiente después de Blanco 10 (en Blanco A).
+
+**Variante 80** (para Negro 95)
+
+[v8-80]
+
+Si Negro se limita a tomar la piedra de Blanco con Negro 3, Blanco estará encantado de capturar las piedras marcadas con las jugadas hasta 6.
+
+En esta secuencia, Blanco 4 hace miai A y Negro 5, y después de Blanco 6, Blanco responderá a A con B.
+
+En comparación con la partida, a Negro le cuesta atacar el grupo marcado de Blanco en la parte inferior izquierda.
+
+**Variante 81** (para Negro 97)
+
+[v8-81]
+
+A Negro le resulta difícil sacar las piedras marcadas enseguida.
+
+Blanco presiona con soltura con 2 y 4, y 6 hace miai Negro 7 y Blanco 8.
+
+En lugar de Negro 3, si Negro empuja y corta empezando por A, Blanco puede responder con B, Negro C, Blanco 6, Negro D y Blanco E, haciendo miai Negro 3 y Negro 7.
+
+**Variante 82** (para Negro 99)
+
+[v8-82]
+
+Si Negro ataca las piedras marcadas de Blanco con Negro 1, Blanco intercambiará 2 por Negro 3, meterá una piedra en Blanco 4 y bloqueará en 6.
+
+El grupo de Blanco ya está prácticamente vivo, porque Blanco puede capturar Negro A y 5 después de bajar a B.
+
+Por eso Negro empujó en Blanco 6 (Negro 99 en la partida).
+
+**Variante 83** (para Negro 99)
+
+[v8-83]
+
+Si Negro intenta atacar con 7, Blanco puede bajar a 10 y Negro no puede impedir que Blanco capture algunas piedras.
+
+Si Negro se obstina en seguir hasta 13, el tesuji a la nariz de Blanco 14 captura todas las piedras marcadas.
+
+Fíjese en la importancia de haber intercambiado antes, en esta secuencia, Blanco A por Negro B.
+
+**Variante 84** (para Blanco 100)
+
+[v8-84]
+
+Si Blanco protege servilmente su espacio para ojos con 1, Negro atacará con 2 y 4.
+
+Blanco no tiene espacio suficiente para hacer dos ojos, así que bloquear en 1 es pesado en este caso.
+
+**Variante 85** (para Blanco 106)
+
+[v8-85]
+
+En la partida, Blanco usó 106 para alargar hasta Negro 2.
+
+Alargar en Blanco 1 parece más seguro, pero es flojo y pesado.
+
+Negro 2 y 6 dejan a Blanco sin posibilidad de apoyo, y Negro 4 le quita a Blanco la forma de ojo.
+
+El grupo de Blanco queda desesperadamente a la deriva con las jugadas hasta Negro 8.
+
+## Por caminos indirectos se halla el camino
+
+**Diagrama 15** (jugadas 107–117)
+
+[d8-15]
+
+La cuña de Negro 107 fue una táctica indirecta increíble, dirigida contra las piedras marcadas de Blanco. Según cómo respondiera Blanco, Negro pensaba elegir entre 111 y Blanco 112. En este sentido, era una jugada que preguntaba al rival.
+
+«Por caminos indirectos se halla el camino». —William Shakespeare, *Hamlet, acto 2, escena 1*
+
+**Variante 86** (para Negro 107)
+
+[v8-86]
+
+El atari y el empuje de Negro 1 y 3 son demasiado prosaicos.
+
+Blanco sacrificará de buena gana dos piedras y conectará con las jugadas hasta 10.
+
+Negro gana más puntos que en la partida, pero la posición de Blanco queda conectada y poderosa.
+
+Si en lugar de Negro 3, Negro conecta en Blanco 4, Blanco puede conectar con elegancia en A.
+
+**Variante 87** (para Negro 107)
+
+[v8-87]
+
+En cambio, si Negro se limita a cortar en 1, presionar a Negro con Blanco 4 es sente.
+
+Blanco puede estabilizar su grupo con 8, porque puede jugar A y B en sente.
+
+**Variante 88** (para Blanco 108)
+
+[v8-88]
+
+Cortar por detrás con Blanco 1 parece la manera natural de castigar Negro A, pero 2 es sente y esconde una intención secreta.
+
+Negro intercambiará las jugadas de 4 a Blanco 7 antes de cortar con Negro 8 y 10, ¡y Blanco no puede capturar las piedras de corte!
+
+De no ser por Negro 2, Blanco podría capturar en red en B o en escalera en C.
+
+Esto es un desastre para Blanco.
+
+**Variante 89** (para Negro 117)
+
+[v8-89]
+
+Blanco A (116) en la partida fue una jugada ingeniosa.
+
+Si Negro responde en 1, Blanco intercambia las jugadas de 2 a Negro 7 en sente, y continuar con el kosumi en Blanco 8 es astuto.
+
+Negro puede quitarle a Blanco la forma de ojo con Negro 9, pero Blanco puede contraatacar con 10 y las piedras marcadas de Negro correrán un grave peligro.
+
+Blanco ganará la carrera de libertades después de 14 y estará encantado de que Negro haya aceptado este trato tan desigual.
+
+**Variante 90** (para Negro 117)
+
+[v8-90]
+
+Negro debería considerar sus debilidades antes de atacar, y defender en 9.
+
+Blanco, sin embargo, estará contento de vivir con 12.
+
+La partida ya no tiene esperanza para Negro, porque Blanco tiene demasiados puntos.
+
+**Variante 91** (para Negro 117)
+
+[v8-91]
+
+Jugar en contacto en Negro 5 antes en la secuencia también es concebible, pero Blanco no defenderá en Negro 7.
+
+En su lugar, Blanco conectará en 6 y vivirá en la esquina.
+
+Localmente, el canje con las jugadas hasta Negro 9 es justo, pero Blanco toma el sente y la partida sigue favoreciéndolo.

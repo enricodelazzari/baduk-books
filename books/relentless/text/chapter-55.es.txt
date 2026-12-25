@@ -1,0 +1,231 @@
+# Mayo (6): Hasta un buen tirador puede fallar
+
+**Diagrama 23** (jugadas 119–123)
+
+[d5-23]
+
+El corte cruzado de Blanco 122 fue una amenaza severa, pero no era la mejor jugada. La concentración de Gu Li había empezado a flaquear. Blanco dejó pasar aquí una ocasión de sentenciar la partida, y todo se complicó después de Negro 123.
+
+**Variante 131** (para Blanco 122) – 7 en a
+
+[v5-131]
+
+La secuencia de Blanco 1 a 7 (en a) es el camino más seguro hacia la victoria.
+
+Negro captura las tres piedras blancas, pero conectar por el borde y reducir el territorio de Negro deshace el ko, y basta para ganar.
+
+En mitad de esta variante, Blanco 3 es un brillante tesuji que ambos jugadores pasaron por alto.
+
+**Variante 132** (para Blanco 122) – 7 en a
+
+[v5-132]
+
+Capturar en Negro 6 tampoco funciona, porque Blanco captura las piedras marcadas con 7 en a.
+
+**Variante 133** (para Blanco 122) – 7 en a
+
+[v5-133]
+
+Negro no tiene amenazas de ko lo bastante grandes.
+
+Negro 6 y 8 no obtienen compensación suficiente, y las piedras negras marcadas se quedan muy débiles cuando Blanco captura en a (7).
+
+Tomar la piedra blanca en Negro 8 es gote, y Blanco ataca las piedras marcadas con 9.
+
+Si, en lugar de Negro 4, Negro captura en A, Blanco toma el otro ko con a. Cabe esperar que sigan Negro 6, Blanco 5, Negro 8 y Blanco 9, y el resultado será prácticamente el mismo que en esta variante.
+
+Blanco tiene una posición ganadora después de 9.
+
+**Variante 134** (para Blanco 122) – 7 en a
+
+[v5-134]
+
+Hacer un canje con Negro 6 y 8 tampoco es lo bastante grande.
+
+Blanco todavía puede salvar su grupo jugando más tarde de A a C, y 9 ataca el grupo débil de Negro aún más severamente que en la variante anterior.
+
+Aquí Blanco puede jugar de forma más agresiva con 9, porque en esta variante Negro D y E no han debilitado las piedras blancas de abajo.
+
+**Variante 135** (para Blanco 122) – 7 en a; 10 en b
+
+[v5-135]
+
+Negro puede pensar en ayudar a su grupo marcado con 6 y 8, pero con las jugadas hasta Blanco 11 sigue sin ser suficiente.
+
+**Variante 136** (para Negro 123) – 5 en a; 8 en 2
+
+[v5-136]
+
+Responder con Negro 1 al corte cruzado de Blanco en Blanco A permite a Blanco continuar el combate de ko con 2 y 4.
+
+El canje hasta Blanco 12 es excelente para Blanco.
+
+Recuerde que Blanco todavía puede vivir más tarde en el lado derecho con las jugadas de B a D.
+
+Si los jugadores hubieran seguido cualquiera de las variantes de esta sección, la partida habría terminado y habría ganado Blanco.
+
+## Obliga al rival a gastar amenazas de ko
+
+**Diagrama 24** (jugadas 124–128)
+
+[d5-24]
+
+Era un poco pronto para conectar en Blanco 128. Blanco debería haber jugado en A o en B.
+
+Si Blanco hubiera tomado el ko en A, Negro se habría visto obligado a jugar su siguiente amenaza de ko en C. Capturar en el ko no solo hace gastar una amenaza de ko; en muchos casos también obliga al rival a consumir aji o a perder puntos.
+
+En este caso, C quita libertades a Negro de una forma que deja al descubierto más tarde el punto de corte de D.
+
+**Variante 137** (para Blanco 128) – 4, 10 en a; 7 en 1
+
+[v5-137]
+
+Como comentamos más arriba, Blanco debería haber tomado primero el ko en 1, obligando a Negro a intercambiar 2 por Blanco 3.
+
+Si Negro tiene que acabar conectando en 8, Blanco puede ahorrarse una jugada.
+
+Esto puede ser difícil de entender, pero si compara esta variante con el resultado de la partida real, verá que, si Negro tuviera una piedra en 8, habría acabado siendo una jugada desperdiciada.
+
+**Variante 138** (para Blanco 128) – 5 en a; 8 en 2
+
+[v5-138]
+
+Cerrar simplemente la boca de tigre en Blanco 1 también habría sido jugable.
+
+En este caso, Negro tiene que volver a intercambiar 6 por Blanco 7 (como amenaza de ko), lo que deja al descubierto el punto de corte de Negro en A.
+
+Continuamos...
+
+**Variante 139** (para Blanco 128)
+
+[v5-139]
+
+Después de que Negro pierda una libertad en A, es posible cortar en Blanco 17.
+
+Por ejemplo, si Negro defiende la esquina superior derecha con 14, Blanco puede intercambiar 15 por Negro 16, antes de cortar en Blanco 17.
+
+Intentar capturar con las jugadas de Negro 18 a 22 ya no funciona, porque Blanco 23 es doble atari.
+
+Esta variante debería dejar más claro el verdadero coste de Negro A.
+
+Si a continuación Negro intercambia B por C, Blanco está fuerte en casi todas partes, mientras que las piedras negras marcadas quedan desperdigadas sin sentido, como arena en la brisa.
+
+**Variante 140** (para Blanco 128)
+
+[v5-140]
+
+Si Negro corta en 4 en lugar de bajar en 6, Blanco puede simplemente capturar Negro A con Blanco 5 y 7.
+
+**Variante 141** (para Blanco 128)
+
+[v5-141]
+
+Si Negro ignora Blanco 3 para eliminar el ko en Negro 4, Blanco puede capturar Negro A en sente con las jugadas hasta 10.
+
+Esto deja un punto de corte en B para más adelante.
+
+## La victoria no se puede forzar
+
+**Diagrama 25** (jugadas 129–140)
+
+[d5-25]
+
+*Los hábiles comandantes del pasado se hacían primero invulnerables y después esperaban el momento de vulnerabilidad del enemigo. La invulnerabilidad depende del propio esfuerzo, mientras que la victoria sobre el enemigo depende de la negligencia de este... . Por eso se dice que la victoria puede preverse, pero no forzarse.*
+
+—Sun Zi, *El arte de la guerra*
+
+Cuando Negro jugó Negro A, Gu dejó escapar una oportunidad de oro para decidir la partida. Lee había dejado su flanco al descubierto solo un momento, pero Gu no asestó un golpe decisivo, y ahora podía pasar cualquier cosa.
+
+El salto de caballo de Blanco 132 fue demasiado suave. Blanco debería haber intercambiado en cambio una amenaza de ko en 134, y después retomar en Blanco B tras Negro 135. Gu quizá pensara que ya iba por delante, y así era, pero la posición se estaba volviendo poco a poco caótica y difícil de resolver.
+
+En el caos hay oportunidad, sobre todo para el jugador que va por detrás. Sin embargo, como deja claro Sun Zi, no se pueden forzar las cosas contra un jugador de igual nivel. Solo se puede procurar que las posiciones propias sean fuertes y esperar el momento. Así es como se ganan las partidas en la realidad, y exige mucha paciencia.
+
+Negro sintió alivio cuando ganó el ko con 133. En comparación con la Variante 131, en la que Blanco ganaba el ko, la diferencia era de unos 65 puntos, y las jugadas 130 a 136 no daban compensación suficiente.
+
+En verdad, la arriesgada jugada de Negro en Negro A había funcionado mucho mejor de lo que merecía, y ahora Negro podía permitirse esperar una brecha en la posición de Blanco.
+
+Blanco 138 fue un sondeo muy oportuno, pero 140 fue un error. Blanco debería haber continuado en C de inmediato.
+
+En el aire enrarecido de las cumbres, una niebla de incertidumbre envolvía a ambos jugadores y les nublaba el juicio.
+
+**Variante 142** (para Negro 135) – 6 en 1
+
+[v5-142]
+
+Estrujar con Negro 1 también es concebible, pero Blanco puede acabar golpeando el punto vital con 10.
+
+Como podemos prever Blanco 10, es mejor para Negro no quitarse sus propias libertades de esta manera.
+
+**Variante 143** (para Blanco 140)
+
+[v5-143]
+
+En lugar de Blanco 140 (en Negro 2 en esta variante), Blanco debería haber jugado en el centro con 1.
+
+A continuación Negro 2 y Blanco 3 son miai, y la partida sigue siendo favorable a Gu.
+
+Recuerde que Blanco también puede aspirar a cortar en A después de quitar libertades a Negro con Blanco 3.
+
+## Hasta una jugada brillante puede echarse a perder
+
+**Diagrama 26** (jugadas 141–146)
+
+[d5-26]
+
+El kosumi de Negro 141 fue una excelente jugada de múltiples propósitos, y Blanco 142 fue una respuesta sublime. Sin embargo, Gu no la continuó correctamente, y Blanco 146 echó a perder 142. Sin la continuación adecuada, Blanco 142 no fue más que un espejismo.
+
+**Variante 144** (para Blanco 142) – 11 en 4
+
+[v5-144]
+
+Negro A mira de reojo en dos direcciones a la vez.
+
+Si Blanco se refuerza en 1, Negro puede estrujar en sente con las jugadas 2 a 10.
+
+Después de eso, Negro puede vivir con 12 y 14, y Blanco quedará abatido.
+
+Las piedras negras marcadas han cumplido su cometido después de Blanco 11 (en Negro 4), así que pasan a ser ligeras y prescindibles.
+
+**Variante 145** (para Blanco 142) – 17 en 4
+
+[v5-145]
+
+Si Blanco intenta abrirse paso hacia el centro con 1, las jugadas de Negro 2 a 6 forman una brillante combinación.
+
+Negro puede salvar milagrosamente sus dos grupos de arriba con las jugadas hasta 18, y Blanco 1 resulta ser pequeña. Si esto ocurre, Negro tiene un camino despejado hacia la victoria.
+
+Cuando se jugó, A (Blanco 142) parecía una respuesta brillante que impedía que esta secuencia funcionara, pero Gu siguió otro camino.
+
+**Variante 146** (para Blanco 146) – 22 en a
+
+[v5-146]
+
+Después de jugar en Blanco A, Blanco puede hacer atari en 1.
+
+Si Negro todavía intenta salvar sus grupos de arriba, con las jugadas 2 a 12, todo su grupo morirá con las jugadas hasta Blanco 29.
+
+Merece la pena señalar la importancia de Blanco 17 en esta secuencia.
+
+Por desgracia, parece que Gu pasó por alto esta posibilidad en la partida.
+
+**Variante 147** (para Blanco 146)
+
+[v5-147]
+
+Conectar en Negro 16 no ayuda a Negro, porque Blanco 17 hace un ojo y Negro no puede capturar ninguna piedra blanca.
+
+**Variante 148** (para Blanco 146) – 20 en a
+
+[v5-148]
+
+Negro 14 tampoco mejora la situación.
+
+Con las jugadas hasta Blanco 21, Negro queda aplastado.
+
+**Variante 149** (para Blanco 146)
+
+[v5-149]
+
+Por lo tanto, si Blanco hace atari en 1, Negro tendrá que cambiar de rumbo.
+
+En este caso Negro puede bloquear en 2 en sente y desarrollarse con 6, pero esto sigue siendo mucho mejor para Blanco que la partida real.

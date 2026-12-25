@@ -1,0 +1,345 @@
+# Agosto (4): Proteger obliga a seguir protegiendo
+
+**Diagrama 14** (jugadas 97–106)
+
+[d7-14]
+
+Bloquear en Negro 97 era muy grande. No era solo una jugada de final: además reforzaba el grupo de Negro en el lado superior y mantenía el grosor de Negro.
+
+Blanco 98 era una reducción apropiada, y Negro no podía conformarse con proteger su territorio en A.
+
+Como advierte Tucídides en la *Historia de la guerra del Peloponeso*: «... las concesiones a los adversarios solo acaban en el reproche a uno mismo, y cuanto más estrictamente se eviten, mayor será la posibilidad de seguridad».
+
+En términos de go, si usted se echa atrás y protege su territorio una vez, el rival podrá reducirlo y hacer jugadas de final por todos los lados en sente. Esto se debe a que, cuantas más piedras se comprometen en una zona, menos puede uno permitirse abandonarla. Así, proteger obliga a seguir protegiendo.
+
+Piense que su territorio se vuelve pesado. Cuando solo se han jugado unas pocas piedras en una zona, uno puede permitirse canjear y jugar con flexibilidad, pero una vez que se han jugado muchas piedras es difícil dejar que pierdan todo su valor, así que todo el cuerpo se pone rígido. En este aspecto, los grupos y los territorios se parecen.
+
+Resistirse con Negro 99 era natural y, aunque ahora el territorio central de Negro podía quedar destruido, su estrategia era canjearlo por una compensación en otra parte atacando.
+
+Con 100, Blanco salió despacio pero con paso seguro, y las jugadas de Negro 101 a 103 prepararon un ataque de apoyo en combinación con 105.
+
+Alejarse de la fuerza de Negro en el lado inferior con Blanco 106, a la vez que reducía la zona central de Negro, fue una estrategia sensata.
+
+**Variante 76** (para Negro 97)
+
+[v7-76]
+
+Si Negro intenta desarrollar el centro con las jugadas hasta 7, en lugar de defender en A (97), Blanco puede jugar en contacto en 8 para destruir la zona superior izquierda de Negro y desestabilizar su grupo.
+
+La partida real todavía era algo mejor para Blanco: Blanco tenía más territorio, pero Negro tenía más fuerza. En esta clase de partida hay que conservar la fuerza e impedir que aparezcan grietas en la superficie.
+
+Si Blanco puede atacar a Negro con Blanco 8, podrá tomar la iniciativa y la partida se le hará demasiado fácil. Después, a Negro le resultará aún más difícil remontar.
+
+**Variante 77** (para Negro 99)
+
+[v7-77]
+
+Proteger el territorio de Negro con 1 permite a Blanco hostigar a Negro con Blanco 2 y 4. Negro 1 compromete a Negro a proteger repetidamente su territorio con 3 y 5.
+
+Después de Negro 5, Blanco puede cortar con 6 y 8, y el grupo marcado de Negro se siente abandonado tras las jugadas hasta Blanco 12.
+
+En lugar de Negro 5, echarse atrás en 9 suele ser más correoso, pero Negro seguirá en apuros después de Blanco en Negro 5, Negro en A, Blanco 6, Negro 7 y Blanco 8. Para satisfacer a los lectores curiosos...
+
+Después de lo anterior, Negro puede combatir con Negro B, Blanco 10 y las jugadas C a I; pero Blanco devuelve el golpe con J a N, capturando las piedras de corte en una escalera floja. Aunque su situación parezca precaria, verá que no hay manera de capturar el grupo de Blanco marcado con un cuadrado, gracias a L.
+
+Ninguna de las dos secuencias le sirve a Negro, así que Negro no debería proteger pasivamente su territorio con 1.
+
+**Variante 78** (para Blanco 106)
+
+[v7-78]
+
+Si Blanco intenta escapar con 1, Negro intercambiará 2 por Blanco 3 antes de abrirse paso a través de la forma de Blanco con las jugadas hasta Negro 8.
+
+Negro puede jugar D en sente en cualquier momento, e incluso puede jugar de A a E para capturar las piedras marcadas, si está dispuesto a disputar un ko.
+
+Si Blanco bloquea en D, Negro puede cortar en F en sente y volver a atacar a Blanco en el centro con G.
+
+## Espera el momento oportuno
+
+**Diagrama 15** (jugadas 107–117) – 113 en a
+
+[d7-15]
+
+Una respuesta directa a Blanco A (106) no parecía prometedora, así que Negro 107 trasladó el campo de batalla al lado superior, a la espera de una ocasión mejor. *El arte de la guerra* de Sun Zi aconseja: «Actúa solo si te conviene. De lo contrario, no lo hagas. Pues un hombre enfurecido puede recobrar la compostura, y una persona resentida, la felicidad; pero un Estado que ha perecido no se puede restaurar, ni se puede devolver la vida a los muertos».
+
+Las jugadas de Blanco 110 a 114 fueron una técnica evasiva que ayudó a Blanco a esquivar el empuje principal del ataque. Cuando Negro cortó en 115, el triángulo vacío de Blanco 116 protegió a la vez todas las debilidades de Blanco.
+
+**Variante 79** (para Blanco 110)
+
+[v7-79]
+
+Responder en Blanco 1 parece normal, pero eso es lo que Negro quiere.
+
+Las piedras marcadas de Blanco quedarán aisladas con las jugadas hasta Negro 4.
+
+Si Blanco sale caminando con 5, Negro puede intercambiar 6 y 8 en sente antes de volver a cortar con 10.
+
+El dragón de Blanco en la parte inferior derecha será hostigado, y Blanco perderá su territorio del lado inferior con las jugadas hasta Negro 14.
+
+En esta variante, Negro toma la delantera.
+
+**Variante 80** (para Blanco 116)
+
+[v7-80]
+
+En lugar de Blanco 116 de la partida (5 aquí), Blanco también puede considerar salvar su piedra de corte con 1.
+
+Si Negro contraataca con las jugadas 2 a 8, Blanco 9 es un tesuji mortal y las piedras marcadas de Negro quedan capturadas de repente.
+
+En lugar de Negro 8, si Negro alarga hasta A, Blanco intercambiará B por Negro en Blanco 9 y después conectará en C.
+
+Después de que Blanco conecte en C, Negro no puede cortar en D, porque las jugadas E a G crean una red. Blanco además tiene en la mira una red en H, así que esta variante es desastrosa para Negro.
+
+**Variante 81** (para Blanco 116)
+
+[v7-81]
+
+Por lo tanto, después de que Blanco alargue hasta 1, Negro debería hacer atari de inmediato en 2.
+
+Blanco no puede permitirse conectar en Negro 4, porque dejar que Negro capture Blanco A haría que 1 no valiera nada.
+
+El canje hasta Negro 12 es algo mejor para Negro, así que, si esto ocurriera, la partida volvería a estar igualada.
+
+A Blanco le resulta difícil capturar las piedras marcadas y Negro tiene un aji útil alrededor de B y C, así que Gu no eligió esta variante.
+
+**Variante 82** (para Blanco 116)
+
+[v7-82]
+
+Conectar en Blanco 1 es flojo.
+
+Negro se hará fuerte con las jugadas 2 a 4 en sente, y puede tomar un punto grande en 6.
+
+Si esto ocurriera, la partida daría un vuelco.
+
+## Procura defender con eficiencia
+
+**Diagrama 16** (jugadas 118–128)
+
+[d7-16]
+
+El alargamiento de Blanco en 118 era necesario, y Negro empujó en 119 para quitarle libertades a Blanco antes de saltar a Negro 121.
+
+Cuando defienda, debe procurar hacerlo con eficiencia. Por ejemplo, el salto a Blanco 122 aisló las piedras marcadas de Negro a la vez que defendía, y la partida seguía marchando sin tropiezos para Blanco.
+
+Reforzar en Negro 123 fue interesante y eficiente, e hizo necesario el mal intercambio de Blanco 126 por Negro 127 para conservar el sente. Si Blanco hubiera ignorado Negro 123, Negro habría salvado su piedra de corte con A.
+
+Jugar en contacto en Blanco 128 también fue eficiente, pues aspiraba a hacer vida en el lado superior en lugar de limitarse a vivir en pequeño con B.
+
+**Variante 83** (para Blanco 122)
+
+[v7-83]
+
+Es un poco tarde para salvar la piedra de corte con Blanco 1, porque las jugadas de contacto de Negro 2 y 6 son respuestas fuertes.
+
+Negro puede manejar fácilmente su grupo central con las jugadas hasta 10, y A y B son miai.
+
+**Variante 84** (para Negro 125) – 10 en 4
+
+[v7-84]
+
+Después de que Blanco salte a Blanco A, Negro podría pensar en capturar el grupo de Blanco del lado superior con Negro 1. Es una jugada poderosa, pero es demasiado pronto para jugar así.
+
+Las jugadas de contacto de Blanco en 2 y 4 forman una incisiva combinación de tesuji, y Negro estará en apuros tras las jugadas hasta Blanco 10.
+
+Es un ko, pero Negro no tiene bastantes amenazas de ko lo bastante grandes y Blanco toma el ko primero con 10.
+
+Negro todavía puede capturar las piedras marcadas de Blanco con las jugadas B a D, pero en el proceso Blanco se hará increíblemente poderoso y las piedras marcadas de Negro morirán.
+
+Si cuenta el número de piedras intercambiadas, verá que Blanco sale claramente ganando al canjear los grupos marcados.
+
+**Variante 85** (para Negro 125)
+
+[v7-85]
+
+Alargar en Negro 3 también es concebible, pero las jugadas de Blanco 2 a 8 fluyen con naturalidad y el grupo marcado de Negro morirá una vez más.
+
+No hay manera de que Negro escape ni haga dos ojos después de Blanco 8.
+
+**Variante 86** (para Blanco 128)
+
+[v7-86]
+
+Si Blanco se limita a hacer dos ojos con 1, en lugar de jugar en contacto en A (128), Negro forzará con 2 antes de tomar el sente para jugar el salto de caballo en B.
+
+En esta variante Blanco también vive, pero es demasiado pasiva y lenta.
+
+Negro volvería a alcanzarlo si esto ocurriera, así que Blanco debería aspirar a algo más que a vivir.
+
+## Une la velocidad y el secreto
+
+**Diagrama 17** (jugadas 129–131)
+
+[d7-17]
+
+El salto de caballo de Negro 129 fue una buena reducción. Parecía bastante inocente, pero ocultaba la posibilidad de un ataque afilado como una navaja.
+
+El hane de Blanco en 130 también parecía natural, y quizá lo motivó el espíritu de lucha después de que Negro ignorara Blanco A (128), pero fue un error crítico que hizo que el curso del juego cambiara bruscamente.
+
+Negro golpeó como un rayo en 131, y la partida dio un vuelco de un solo golpe. Blanco fue tomado por sorpresa y, a partir de ese momento, todo se le hizo difícil. Los ataques sorpresa como Negro 131 pueden ser arrolladoramente poderosos, pero las oportunidades de ejecutar maniobras así se presentan rara vez y son fugaces.
+
+Carl von Clausewitz sugiere que «los dos factores que producen la sorpresa son el secreto y la rapidez», y subraya la eficacia de las tácticas de sorpresa. Esto implica que los ingredientes clave son un rival que no es consciente del plan de uno y una reacción veloz para aprovechar su descuido.
+
+Sin embargo, Clausewitz también se esmera, en *De la guerra*, en explicar que, si bien «... la sorpresa está en la base de todas las operaciones sin excepción... es igualmente cierto que, por su propia naturaleza, la sorpresa rara vez puede tener un éxito *extraordinario*». Por lo tanto, no se puede confiar en el factor sorpresa como parte fundamental de la estrategia. Es una fuerza omnipresente en todas las batallas, pero no se puede domar.
+
+En otras palabras, una sorpresa devastadora por lo general no se planea, sino que más bien se atrapa en un momento de suerte. Sus planes no deben depender de que el rival cometa un error. Eso es poco fiable y peligroso.
+
+En esta partida, Lee sabía que Negro 131 era una continuación poderosa cuando jugó 129, pero jugó 129 porque era una buena jugada, no porque esperara cortar en 131. De hecho, Lee esperaba que Gu defendiera en B, y entonces planeaba volver al lado superior para jugar en Blanco 130.
+
+Gu, por supuesto, sabía que Negro podía cortar en 131. Su error no fue pasar por alto esta posibilidad, sino subestimar su eficacia.
+
+Cuando se presente en sus partidas una oportunidad fugaz como esta, debe planear con cuidado y después actuar con rapidez para hacerse con la ventaja. Si necesita intercambiar algunas jugadas forzantes para prepararse, hágalo, pero no retrase su ataque más de lo necesario.
+
+Si retrasa el ataque, el rival podría hacer jugadas que reparen la debilidad, a veces sin querer, sin darse cuenta siquiera de la naturaleza del problema.
+
+Por ejemplo, si Negro hubiera protegido el territorio de su esquina en C, Blanco habría reforzado en B y la única oportunidad de Negro se habría esfumado.
+
+Blanco 130 se convirtió en la jugada que perdió la partida.
+
+**Variante 87** (para Blanco 130)
+
+[v7-87]
+
+Defender en Blanco 1 es esencial, y Negro a continuación también necesita volver atrás y defender en 2.
+
+Después de eso, Blanco puede ocuparse de su grupo débil con 3 y 5. Esta variante es la mejor para Blanco, que mantiene una pequeña ventaja con las jugadas hasta 5.
+
+Sin embargo, el intercambio de Negro A por Blanco 1 sigue siendo provechoso para Negro, así que Negro va remontando poco a poco.
+
+**Variante 88** (para Negro 131) – 6 en a; 16 en 10
+
+[v7-88]
+
+Si Negro estruja con las jugadas 1 a Blanco 6 antes de cortar en Negro 7, después le será difícil combatir en el centro.
+
+Blanco responderá a Negro 7 y 9 con las jugadas de Blanco 10 a 14.
+
+Con las jugadas hasta Blanco 26, las piedras de corte marcadas de Negro quedan capturadas.
+
+Por eso en la partida Negro cortó de inmediato con 131 (7 en esta variante).
+
+## Divide y vencerás
+
+**Diagrama 18** (jugadas 132–146)
+
+[d7-18]
+
+Cuando se ataca un solo grupo de forma directa, al rival le resulta relativamente fácil defenderlo, porque puede concentrar en ello toda su energía. Defender es, en general, mucho más fácil que atacar.
+
+El verdadero arte de atacar consiste en hacer jugadas que planteen varias amenazas simultáneas. Estas jugadas son sumamente eficientes, porque el rival solo puede defender en un sitio cada vez.
+
+Antes hablamos de los ataques indirectos, pero cuando se puede lanzar un ataque directo contra varios grupos a la vez, se llama ataque que divide. En tales casos, puede ser posible capturar un grupo.
+
+Las jugadas de Negro 135 a 143 atacaron los dos grupos marcados. La partida estaba prácticamente terminada cuando Negro golpeó en 145.
+
+**Variante 89** (para Blanco 132)
+
+[v7-89]
+
+Alargar en Blanco 1 tampoco funciona.
+
+Negro todavía puede cortar con 2 y 4, y a Blanco le es imposible manejar sus dos grupos marcados.
+
+Si a continuación Blanco juega en A, Negro puede continuar su ataque que divide con las jugadas B a F, y el resultado será muy parecido al de la partida real.
+
+El grupo central de Negro está a salvo, porque conectar con G o con H es miai.
+
+Si a continuación Blanco juega en I, el pellizco en H es bueno para Negro.
+
+En general, debe tratar de evitar tener a la vez dos grupos débiles en el tablero, debido al imponente poder de los ataques que dividen.
+
+**Variante 90** (para Blanco 134)
+
+[v7-90]
+
+La mejor esperanza de supervivencia de Blanco es 1, porque impide que Negro corte por detrás en Blanco 5.
+
+Negro 2 y Blanco 3 son naturales, y forzar en Negro 4 antes de defender en 6 suele ser buena técnica. Este es el orden de jugadas correcto para esta posición.
+
+Blanco puede complicar la partida con 7 y 9, pero Negro 10 es una jugada recia que busca volver a simplificarla.
+
+La cuña de Negro 12 hace miai A y 14, y Blanco está en apuros en el lado derecho tras las jugadas hasta Negro 16.
+
+Blanco intenta contraatacar con las jugadas 17 a 21, pero todas las piedras marcadas de Blanco quedan capturadas con las jugadas hasta Negro 24, porque B y C son miai para Negro.
+
+Si a continuación Blanco hace atari en D, Negro aun así lo captura todo con las jugadas E a I.
+
+En lugar de Blanco 11, si Blanco conecta en 13, Negro corta en Blanco 11 y va por delante por unos 15 puntos en el tablero.
+
+**Variante 91** (para Blanco 134)
+
+[v7-91]
+
+Si Blanco conecta en 17, Negro atravesará con 18 y 20.
+
+Negro 22 deja a Blanco sin aliento; después, A y B son miai, y C y D son miai, así que las piedras marcadas siguen quedando capturadas.
+
+En lugar de Blanco 21, Blanco también puede considerar jugar en Negro 22, pero Blanco solo tendrá un ojo falso después de Negro en Blanco 21, Blanco E, Negro F y Blanco B.
+
+Si en cualquier momento Blanco hace atari en G, Negro sacrificará con las jugadas H a J y las piedras marcadas seguirán quedando capturadas.
+
+**Variante 92** (para Blanco 134)
+
+[v7-92]
+
+Bloquear en Blanco 21 es una jugada interesante, pero Negro empujará en 22 y Blanco no puede conectar.
+
+Si a continuación Blanco hace un ojo con 23, Negro 24 llega en el momento justo, y A y 26 son miai. El grupo marcado de Blanco queda capturado una vez más en esta variante.
+
+Si Blanco juega 25 en Negro 26, puede salvar las piedras marcadas, pero Negro hará atari en A y las piedras de Blanco del lado inferior quedarán capturadas. Cuando esto ocurra, el territorio de Blanco se convertirá en territorio de Negro, así que esta es una alternativa desastrosa para Blanco.
+
+En lugar de Blanco 25, si Blanco hace atari en B, Negro aun así capturará las piedras marcadas con 26 y podrá hacer doble atari en C en cualquier momento.
+
+**Variante 93** (para Blanco 134)
+
+[v7-93]
+
+Como hemos visto en las variantes anteriores, hacer atari en A no es prometedor, así que Blanco debería considerar 13 en su lugar.
+
+Sin embargo, Negro 14 es bastante grande, y la forma de Negro en el lado superior queda sólida después de 16.
+
+El sacrificio interior de Blanco 17 es un tesuji ingenioso, pero Negro 18 es una respuesta serena y decidida.
+
+Si Negro juega 18 en B, Blanco empezará un ko en Negro 18 y sus grupos débiles se volverán más resistentes.
+
+Con las jugadas hasta Negro 20, Negro ha obtenido suficiente provecho en la parte superior derecha como para ganar la partida. Negro va unos 15 puntos por delante en el tablero.
+
+Blanco todavía puede salvar su dragón central con C, pero no sirve de nada.
+
+En lugar de Blanco 17, si Blanco captura en Negro 18, Negro debería conectar en Blanco 17, haciendo una vez más miai D y E.
+
+**Variante 94** (para Blanco 134) – 17 en a
+
+[v7-94]
+
+Blanco puede salvar sus piedras centrales cortando en 9, pero esto deja su grupo marcado a merced de Negro.
+
+El estrujamiento con las jugadas de Negro 10 a 16 es ceñido, y las jugadas de 18 a Blanco 21 dejan a Blanco con solo un ojo y medio.
+
+Jugar en contacto en Negro 22 es un tesuji llamativo que hace miai A y B. Hay otras maneras de capturar en este caso, pero Negro 22 es la técnica más limpia.
+
+Aunque Blanco 23 sea una amenaza (en este caso no lo es), Negro puede simplemente bloquear en 24, y A y B siguen siendo miai.
+
+Compare Negro 22 con jugar en B. Las dos jugadas capturan a Blanco en este caso, pero Negro tendrá que responder a Blanco 23 en C si elige esta última táctica.
+
+**Variante 95** (para Blanco 134)
+
+[v7-95]
+
+Si Blanco hace atari en 1 y sale con las jugadas hasta 5, Negro 6 y 8 forman una combinación poderosa.
+
+Negro puede estrujar a Blanco con las jugadas hasta 17 y encerrarlo con Negro 18.
+
+Blanco puede salvar el grupo del lado derecho con 19 y 21, pero sus piedras marcadas morirán después de Negro 22.
+
+A y B son miai en el centro, y C es sente, así que Blanco no tiene manera de continuar.
+
+**Variante 96** (para Negro 135)
+
+[v7-96]
+
+Cortar por detrás con Negro 135, como en la partida, era la mejor jugada (9 en esta variante).
+
+Negro no debería salvar su piedra de corte con 1, porque Blanco alargará hasta 6 después de intercambiar en sente las jugadas de 2 a Negro 5.
+
+Negro puede conectar en 7 y capturar las piedras marcadas con 9, pero al final Blanco bloqueará en 10. Los grupos de Blanco ya están vivos a ambos lados, porque pudo jugar 6 y 8 en sente.

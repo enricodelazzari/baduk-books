@@ -1,0 +1,429 @@
+# Julio (6): Define la forma para asegurar tu ventaja
+
+**Diagrama 19** (jugadas 125–144)
+
+[d6-19]
+
+La combinación de Negro de 125 a 129 opuso resistencia al negarle a Blanco la sencilla estrategia de sacrificio que vimos en las dos variantes anteriores. Negro iba por detrás, pero empezaba a volver caótica la partida.
+
+No obstante, el sombrero de Blanco 134 fluyó con suavidad, y la partida seguía siendo buena para Blanco.
+
+Blanco 138 y 140 fueron fuertes. Aunque Negro perforó la forma de Blanco, Blanco pudo capturar en 142. No hay que preocuparse por cuestiones de forma cuando se tiene una continuación fuerte.
+
+Saltar a Blanco 144 fue un error. Si Blanco hubiera intercambiado antes el atari en A, la partida todavía le habría resultado fácil de ganar, pero se resistía a borrar el atari en B por su valor en el final de partida.
+
+Los jugadores fuertes tienen un sentido del aji muy desarrollado y suelen intentar conservarlo todo el tiempo posible.
+
+Cuando se mantienen vivas las opciones, las propias piedras se vuelven más flexibles, pero en muchos casos también se le dan más opciones al rival, así que este instinto puede ser a veces un estorbo a la hora de rematar una partida claramente ganada.
+
+**Variante 131** (para Negro 125)
+
+[v6-131]
+
+Si Negro se limita a conectar ante el peep de 1, Blanco tiene otra oportunidad de sacrificar con las jugadas 2 a 10.
+
+Gu intentaba remontar, así que impidió que Blanco eligiera esta variante en la partida.
+
+Si, en lugar de Negro 3, Negro juega hane por el otro lado en Blanco 4, Blanco cortará en A, y el resultado será todavía mejor para Blanco después de que Negro haga atari en 3 y conecte en 5.
+
+**Variante 132** (para Blanco 134)
+
+[v6-132]
+
+El atari de Blanco 1 no es tan bueno como poner el sombrero en Negro 2 (Blanco 134 en la partida).
+
+Negro puede salir fácilmente saltando a 2, y a Blanco le resulta difícil atacar este grupo.
+
+Además, ahora a Blanco le es difícil proteger su territorio del lado izquierdo.
+
+Poner el sombrero en Negro 2 (Blanco 134) en la partida obligó a Negro a seguir un camino torcido.
+
+**Variante 133** (para Blanco 144)
+
+[v6-133]
+
+Blanco debería haber intercambiado 1 por Negro 2 antes de jugar en Blanco 3 (144). Blanco puede conectar su grupo débil con 5, y todavía tiene una ventaja clara.
+
+**Negro:**
+
+Arriba a la derecha: 33; abajo: 25; y centro: 16.
+
+Total: *74 puntos*.
+
+**Blanco:**
+
+Lado izquierdo: 45; lado derecho: 31; y komi: 7,5.
+
+Total: *83,5 puntos*.
+
+Como puede ver, Blanco va ganando ahora por casi 10 puntos, así que el peep de Lee en Blanco A en la partida no fue un error, pero 3 (144 en la partida) sí lo fue.
+
+Blanco está 4 puntos mejor que la última vez que contamos, pero pagar 4 puntos para reducir el riesgo y preparar una victoria segura es razonable cuando se lleva tanta ventaja.
+
+**Variante 134** (para Blanco 144)
+
+[v6-134]
+
+Si Negro ataca el grupo superior de Blanco con Negro 4 y 6, Blanco puede contraatacar con 7 y 11.
+
+Blanco estará encantado de salvar su grupo con las jugadas hasta 13, y Negro 14 y Blanco 17 son después miai para Blanco.
+
+Si Negro corta en el centro con 14 y 16, intercambiar Blanco 17 por Negro 18 asegura en sente la captura de las piedras marcadas de Negro, como veremos en detalle más adelante.
+
+Negro puede capturar las piedras marcadas de Blanco en el centro y resucitar su grupo del lado derecho, pero en conjunto el canje es bueno para Blanco.
+
+Blanco sigue ganando por más de cinco puntos en el tablero tras las jugadas hasta 25 (sin contar el komi).
+
+## Quien siembra vientos, recoge tempestades
+
+**Diagrama 20** (jugadas 145–153)
+
+[d6-20]
+
+La partida se complicó cuando Negro jugó en 145. Esta jugada parece bastante inocente, pero en realidad era el comienzo de un ataque indirecto contra el grupo marcado de Blanco.
+
+Empujar para salir con Blanco 146 era necesario para ayudar a las piedras marcadas de Blanco, pero la forma de Blanco quedó forzada.
+
+Salir en diagonal con Blanco 150 era esencial, porque Blanco no podía ganar una carrera de libertades contra el grupo marcado de Negro en el lado superior.
+
+Parecía que las piedras marcadas de Negro estaban en peligro, pero Gu encontró una excelente secuencia desde 151 hasta 153, que hizo la partida todavía más caótica. Blanco había sembrado vientos y ahora recogía tempestades.
+
+Apenas 10 jugadas antes, la partida no ofrecía ninguna esperanza a Negro, pero en este tipo de combate a muerte las probabilidades estaban más cerca del cincuenta por ciento.
+
+Aquí vemos la fuerza de Gu Li y su capacidad para remontar. Jugadores de menor nivel habrían sido presa del pánico en una situación así, pero Lee mantuvo la sangre fría y siguió adelante. Blanco todavía tenía una pequeña ventaja.
+
+**Variante 135** (para Blanco 146)
+
+[v6-135]
+
+Replegarse a Blanco 1 es localmente la forma correcta, pero permite a Negro atacar las piedras marcadas de Blanco con Negro 2 y 4.
+
+Blanco no tiene libertades suficientes para ganar la carrera de libertades, y Negro capturará a Blanco con las jugadas hasta Negro 14.
+
+**Variante 136** (para Blanco 146)
+
+[v6-136]
+
+Jugar primero el hane en Blanco 5 es ligeramente mejor para Blanco, pero Negro todavía puede ganar la carrera de libertades por una libertad con las jugadas hasta 12.
+
+**Variante 137** (para Blanco 146)
+
+[v6-137]
+
+Blanco también puede pensar en bloquear en 9, pero el kosumi de Negro 10 es el punto vital para ambos jugadores.
+
+La continuación desde Blanco 11 hasta 21 es complicada, pero Negro 22 tiene una fuerza callada. Salva las tres piedras negras del lado superior y deja en peligro las piedras marcadas de Blanco.
+
+Por lo tanto, Lee no podía jugar en Blanco 1 en la partida.
+
+**Variante 138** (para Blanco 150)
+
+[v6-138]
+
+Si Blanco elimina el mal aji con 1 en lugar de salir en Negro 6 (Blanco 150), Negro puede atacar el grupo de Blanco con Negro 4 y 6.
+
+Las piedras marcadas de Blanco quedarán capturadas una vez más con las jugadas hasta Negro 10.
+
+**Variante 139** (para Negro 153)
+
+[v6-139]
+
+Si Negro juega en contacto en 1, en lugar de empujar en A (153), Blanco podrá salvar sus piedras marcadas con 2 y 4.
+
+Si Negro juega 1 en B, Blanco todavía puede pellizcar en 2 y después hacer atari en A.
+
+## Cuando vayas perdiendo, deja las cosas sin definir
+
+**Diagrama 21** (jugadas 154–157)
+
+[d6-21]
+
+*Actúe según lo exija la situación: concéntrese o dispérsese, sea fuerte o sea débil, lance un ataque por sorpresa o un ataque rutinario, sea rápido o sea lento, sea numeroso o sea escaso, esté descansado o esté fatigado.*
+
+—Sun Bin, *El arte de la guerra*
+
+Salir con el kosumi de Blanco 154 era el único camino, y la partida se acercaba a su clímax. Por desgracia, Negro 157 golpeó el tablero con una disonancia estridente, y la música se detuvo de golpe.
+
+El problema de Negro 157 era que ayudaba a Blanco a hacer forma para su grupo débil de la esquina. Negro debería haber bloqueado en A, y la partida se habría vuelto increíblemente complicada.
+
+Antes comentamos que es bueno definir las posiciones cuando se va ganando, para que las cosas sean más claras y seguras. Sin embargo, cuando se va perdiendo, conviene hacer justo lo contrario: dejarlo todo sin definir el mayor tiempo posible y volver la partida turbulenta e incierta.
+
+**Variante 140** (para Blanco 154)
+
+[v6-140]
+
+En lugar del kosumi en Negro 4 (Blanco 154 en la partida), Blanco también puede pensar en pellizcar en 1.
+
+Si Negro conecta ingenuamente en 2, Blanco puede salvar sus piedras marcadas con el hane en 3.
+
+Aunque Negro resista con 4, Blanco todavía puede capturarlas con 5 y 7.
+
+Sin embargo...
+
+**Variante 141** (para Blanco 154)
+
+[v6-141]
+
+Negro resistirá, en cambio, con 2 y presionará con severidad las piedras blancas de la esquina.
+
+Blanco puede salvar la esquina con el tesuji de 11, pero Negro gana impulso con las jugadas hasta 10 y puede hacer un peep en 12.
+
+Blanco ni siquiera tiene tiempo de conectar en Negro 16 y tiene que hacer una humillante retirada con las jugadas de Blanco 13 a 17, mientras Negro vive en sente.
+
+El territorio de Blanco en el lado izquierdo ha quedado destruido, y Negro puede volver a defender la esquina inferior derecha en 18.
+
+Esta variante es un gran éxito para Negro, y la partida vuelve a estar igualada.
+
+**Variante 142** (para Blanco 154)
+
+[v6-142]
+
+El hane de Blanco 1 también es concebible, pero no funciona.
+
+El atari de Negro en 4 es potente, y Blanco 5 y Negro 6 son miai para Negro.
+
+Esto es todavía peor para Blanco que la variante anterior.
+
+Si Blanco usa 5 para conectar en Negro 6, Negro conectará en Blanco 5 y las piedras marcadas de Blanco quedarán capturadas.
+
+**Variante 143** (para Blanco 154)
+
+[v6-143]
+
+Si Blanco juega en 3 y 5, Negro puede responder con 6 y 8. Negro puede crear un ko con las jugadas hasta 20, lo que es un resultado extraordinario para Negro.
+
+Si Blanco hace atari en Negro 10 en lugar de conectar en Blanco 9, Negro hará contra-atari en Blanco 9 y capturará Blanco A después de estrujar en B.
+
+En lugar de Blanco 15, Blanco también puede concebir el kosumi en Negro 18, pero Negro intercambiará B por Blanco 15 y después hará atari en Negro 16. Haga lo que haga Blanco ahora, el resultado sigue siendo, en el mejor de los casos, un ko.
+
+**Variante 144** (para Blanco 154)
+
+[v6-144]
+
+Cortar primero con Blanco 3 parece hábil, pero Negro 8 capturará las piedras marcadas de Blanco en un snapback.
+
+**Variante 145** (para Negro 157)
+
+[v6-145]
+
+En lugar del hane en I (Negro 157 en la partida), Negro debería haber bloqueado en 1.
+
+Blanco puede vivir en la esquina con 2 y 4, pero la posición todavía no es segura.
+
+Negro no está vivo arriba a la izquierda, pero intercambiar 7 por Blanco 8 hace resistente a su grupo y deja aji en la esquina.
+
+Empujar con Negro 9 es una jugada muy importante, y se produce un canje enorme con las jugadas hasta 19. Al final, las piedras marcadas con triángulos escapan y las marcadas con cuadrados caen.
+
+Blanco todavía necesita terminar de capturar en E el grupo negro marcado con círculos; de lo contrario, Negro enredará la esquina en un ko con las jugadas A a I.
+
+Esta variante lleva a una partida muy reñida.
+
+**Variante 146** (para Negro 157)
+
+[v6-146]
+
+Si Blanco corta en 14 (en lugar de jugar en 22), Negro puede jugar hane en 15. Esto defiende las piedras marcadas en sente, después de Negro 17 y Blanco 18.
+
+La continuación de Negro con 19 y 21 es precisa, y Blanco se ve obligado a conectar en 22.
+
+Negro 23 permite a Negro proteger en sente con 29 el punto de corte en A.
+
+Al final, Negro vive con 33 y le da la vuelta a la partida.
+
+Si Blanco intenta capturar a Negro con Blanco 32 en B, Negro intercambia 33 por Blanco C y conecta por el borde con Negro D, Blanco 32, Negro E.
+
+**Variante 147** (para Negro 157)
+
+[v6-147]
+
+Si Blanco corta en 6, Negro estará encantado de devolverle el favor en 7. Blanco podría cortar a continuación en 8, pero jugar en contacto con Negro 9 es un tesuji muy conocido, y Blanco no puede evitar un ko en la esquina.
+
+Si Blanco hace atari en 10, Negro puede hacer contra-atari con la abrazadera en 11 y capturar las dos piedras blancas con las jugadas hasta Negro 15.
+
+Después de Negro 15, todavía cabe esperar un ko entre los grupos marcados, pero para Negro es un ko de pícnic.
+
+**Variante 148** (para Negro 157) – 23 en 15
+
+[v6-148]
+
+Si Blanco baja en 10, saltar a Negro 11 sigue golpeando el punto vital.
+
+Blanco 12 es la única jugada, e intercambiar Negro 13 por Blanco 14 antes de empezar el ko demuestra una técnica impecable.
+
+Cabe esperar un gran ko tras las jugadas hasta Negro 15, y la secuencia desde 17 hasta Blanco 22 es una amenaza de ko para Negro. Negro continúa con las jugadas desde 19 hasta Blanco 22 porque, de lo contrario, Blanco tendrá una amenaza de ko en Negro 19.
+
+Después de que Negro recapture con 23, Blanco no tiene ninguna amenaza de valor suficiente.
+
+**Variante 149** (para Negro 157)
+
+[v6-149]
+
+El hane de Blanco 2 no sirve de ayuda en este combate.
+
+Empujar con Negro 11 y 13 sigue siendo potente, y Blanco no tiene ninguna jugada especial para manejar la situación.
+
+Si Blanco corta en 14, Negro puede aislar el grupo superior de Blanco con Negro 19, después de intercambiar en sente las jugadas desde 15 hasta Blanco 18.
+
+El grupo superior de Blanco no tiene manera de vivir por dentro, y la carrera de libertades favorece a Negro.
+
+A causa de Negro 3, Blanco no puede capturar Negro 9 con las jugadas A a D, lo que significa que el intercambio de Blanco 2 por Negro 3 ayuda a Negro.
+
+**Variante 150** (para Negro 157)
+
+[v6-150]
+
+Si Blanco vive en la esquina con 2 y 4, Negro puede intercambiar en sente las jugadas 5 a 9.
+
+Después de eso, Negro puede hacer un ojo en el lado izquierdo con las jugadas hasta 15, y la partida quedará muy reñida.
+
+Negro no necesita preocuparse de que lo corten en A, porque puede hacer atari en B.
+
+## Entre la espada y la pared
+
+**Diagrama 22** (jugadas 158–167)
+
+[d6-22]
+
+Alargar hasta Blanco 158 fue la mejor respuesta a Negro A (157), y el intercambio de Negro A por Blanco 158 se volvió contra Negro.
+
+El kosumi de Negro 159 era la continuación correcta, pero a Negro ya le resultaba muy difícil remontar.
+
+Empujar con Blanco 162 fue el golpe de gracia. La partida quedó prácticamente terminada en cuanto Blanco jugó allí.
+
+Negro se vio entre la espada y la pared: la destrucción segura o consumirse en un final de partida sin incidentes.
+
+Intentó complicar la partida con Negro 167, pero era demasiado tarde para que tuviera alguna posibilidad real de éxito.
+
+**Variante 151** (para Blanco 158)
+
+[v6-151]
+
+En lugar de alargar hasta A (Blanco 158), conectar en 1 es torpe.
+
+Negro estará encantado de bloquear en 2, y a Blanco le costará vivir en la esquina, así que el resultado será todavía mejor para Negro que en las variantes anteriores.
+
+**Variante 152** (para Negro 159)
+
+[v6-152]
+
+Después de que Negro haya intercambiado Negro A por Blanco B, girar con Negro 1 ya no es especialmente fuerte.
+
+Si aun así Negro insiste en las jugadas 1 a 5, Blanco no conectará en Negro 7, sino que cortará en Blanco 6.
+
+De no ser por el intercambio de Negro A por Blanco B, Negro podría, en cambio, empezar un ko jugando en contacto en B, como vimos en la Variante 148.
+
+Uno de los grupos marcados de Negro morirá, porque C y D son miai, así que la partida se decide a favor de Blanco.
+
+**Variante 153** (para Negro 159)
+
+[v6-153]
+
+Si Negro conecta en 7, Blanco puede conectar en 8.
+
+Aunque Negro puede vivir por dentro con las jugadas hasta 13, Blanco 12 es un tesuji que apunta a impedir que Negro conecte en A en sente.
+
+Si Negro hace atari a Blanco 12 en 14, Blanco B capturará a Negro.
+
+Intercambiar Negro 13 por Blanco 14 es inevitable, pero el daño que sufre el territorio de Negro arriba a la derecha es demasiado para soportarlo.
+
+**Variante 154** (para Negro 159)
+
+[v6-154]
+
+Cortar con las jugadas de Negro 7 a 11 no funciona después de Blanco 6, porque Blanco puede meter una cuña en 12 y las piedras marcadas de Negro quedan atrapadas.
+
+Si Negro hace atari en A, Blanco puede conectar en B, haciendo miai C y D.
+
+**Variante 155** (para Negro 167)
+
+[v6-155]
+
+Esta variante es una de las mejores opciones que le quedan a Negro.
+
+Consigue conectar por el borde con Negro 9, pero Blanco mantiene la ventaja y toma el sente.
+
+Gu no jugó así porque sabía que no bastaba para ganar.
+
+## Negro busca dónde abandonar
+
+**Diagrama 23** (jugadas 168–177)
+
+[d6-23]
+
+Cortar con Blanco 168 definió la partida limpiamente, y ya no había nada que Negro pudiera hacer.
+
+Negro empujó en 169, pero ya era demasiado tarde. Conectar con Blanco 172 hizo que 174 y 176 fueran miai para Blanco.
+
+**Variante 156** (para Blanco 168)
+
+[v6-156]
+
+Blanco no debe conectar en 1, porque Negro puede jugar en 2 y 4, haciendo después miai Blanco 5 y Negro 6.
+
+Como puede ver, las piedras marcadas de Negro tienen ahora una libertad más. Si, en lugar de Blanco 1, Blanco conecta en A, el resultado será el mismo que en la variante anterior.
+
+Si Blanco conecta en 5, pierde la carrera de libertades con las jugadas hasta Negro 12. Si Blanco juega 9 en 11, pierde igualmente la carrera de libertades después de Negro B, Blanco 9 y Negro C.
+
+**Variante 157** (para Negro 169)
+
+[v6-157]
+
+El atari de Negro 1 no funciona porque Blanco 2 es sente.
+
+Si Blanco no intercambia 2 por Negro 3, Negro capturará a Blanco con las jugadas A a C después de que Blanco conecte en 4.
+
+Blanco 8 es una jugada ingeniosa que le permite a Blanco tomar el sente. Después de que Blanco haga dos ojos con 12, Negro tendrá que volver atrás y vivir con D.
+
+**Variante 158** (para Negro 169)
+
+[v6-158]
+
+En lugar de empujar en A, como en la variante anterior, Negro puede estrujar a Blanco con las jugadas hasta 18 después de cortar en Negro 13. Consigue salvar sus piedras marcadas y, de paso, reducir el territorio de Blanco.
+
+Sin embargo, Negro todavía tiene que gastar otra jugada en 19, así que Blanco puede tomar el sente.
+
+Blanco 20 es una gran jugada de final en sente, y la partida sigue siendo buena para Blanco.
+
+**Variante 159** (para Negro 173)
+
+[v6-159]
+
+Después de Blanco A (172) no hay manera de capturar las piedras marcadas de Blanco en el lado superior.
+
+Como hemos visto, Negro 1 evita que las piedras marcadas de Negro queden desconectadas, pero Blanco 2 y 4 son fuertes.
+
+Aunque Negro conecte en 5, Blanco todavía puede capturar con las jugadas hasta 12 (8 y B son miai).
+
+Si Negro ataca desde fuera con 5 en C, Negro andará corto de libertades después de Blanco B, Negro 5 y Blanco 6.
+
+**Variante 160** (para Negro 177) – 5 en a
+
+[v6-160]
+
+Negro hizo atari en 1 en la partida, pero Blanco 2 fue la señal para que abandonara.
+
+Si Negro sigue jugando, Blanco puede capturar el grupo negro del centro con las jugadas hasta Blanco 12, así que Gu abandonó después de 178 (2 en esta variante).
+
+## Un tren de carga sin frenos
+
+**Diagrama 24** (jugada 178)
+
+[d6-24]
+
+**178 jugadas: Blanco ganó por abandono.**
+
+Lee Sedol ganó la sexta partida, y el resultado global quedaba ahora en 4–2 a favor de Lee.
+
+Esta partida era una oportunidad importante para que Gu Li igualara el marcador, pero tropezó. Estaba sometido a una gran presión, y pareció costarle encontrar su mejor forma en Lu’an.
+
+Lee, por su parte, sintió un gran alivio. También él había tenido problemas con su estado de forma cuando perdió cuatro partidas consecutivas contra Gu, pero consiguió ganar esta partida y darse un respiro. Ahora, tras recuperar su ventaja de dos partidas y necesitando solo una victoria más para asegurarse (en el peor de los casos) un empate, Lee iba montado en un tren de carga sin frenos.
+
+Gu comenzó la partida con otra apertura lograda, pero alargar hasta Negro 45 (A) fue una jugada excesiva y perdió su ventaja.
+
+El corte de Negro 75 (B) llegó un poquito antes de tiempo, y el resultado hasta Blanco 102 (C) era mejor para Blanco.
+
+Cortar con Blanco 104 (D) fue una jugada dudosa, y dio a Negro la oportunidad de recuperar terreno. Sin embargo, Negro 109 (E) fue un error, y Blanco tenía una ventaja sólida después de 122 (F).
+
+Blanco 124 (G) fue un poco arriesgada, y saltar a 144 (H) fue un error. Negro aprovechó la oportunidad para complicar la partida, pero 157 (I) fue un error grave que resultó ser la jugada que perdió la partida.
+
+Esperamos que, al estudiar este comentario, perciba la profundidad y el alcance de la lectura de ambos maestros. El comentario de este libro solo puede ofrecer una idea de sus estrategias y planes, porque el espacio es limitado. Se podría escribir un libro entero solo sobre esta partida.

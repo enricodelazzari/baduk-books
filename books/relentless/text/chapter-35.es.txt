@@ -1,0 +1,233 @@
+# Marzo (6): Inténtalo siempre una última vez
+
+**Diagrama 23** (jugadas 154–162)
+
+[d3-23]
+
+Blanco 154 y 156 fueron jugadas muy oportunas, y Negro jugó 157 para capturar las piedras blancas de la parte inferior derecha sin combate de ko ni seki.
+
+Negro 159 y 161 fueron jugadas fuertes e insistentes, que demostraron que Negro se lo estaba jugando todo.
+
+Si Negro no podía capturar el grupo de Blanco, la partida estaría perdida sin remedio para él, así que tenía que jugar con severidad. Incluso cuando una partida parece perdida, siempre hay que intentarlo una última vez antes de rendirse.
+
+Gu no siguió jugando en el lado derecho. Volvió con Blanco 162 para atacar en sente las piedras marcadas de Negro, y planeaba regresar al lado derecho más tarde. Fue una gran idea, y Lee estaba en apuros.
+
+**Variante 114** (para Blanco 162)
+
+[v3-114]
+
+A Blanco le gustaría estropear en sente la forma de Negro antes de jugar la abrazadera en A, pero esto es demasiado optimista.
+
+Negro resistirá con 2. Después de esto, Blanco B queda capturada y el grupo de Negro es fuerte.
+
+Negro C ya no es muy importante, porque Blanco ha capturado las piedras que estaban en los puntos marcados.
+
+Blanco no puede canjear así Blanco B por Negro C, y debe jugar la abrazadera en A sin demora.
+
+## Usa los miai para mantener la ventaja
+
+**Diagrama 24** (jugadas 163–174)
+
+[d3-24]
+
+Blanco 166 fue una jugada suave pero eficaz, que hacía miai A y B. Blanco no necesitaba salvar ni capturar nada, solo necesitaba mantener su ventaja.
+
+Negro 167 se jugó no solo para salvar el grupo de Negro en el lado izquierdo, sino también para mantener viva la posibilidad de D. Blanco 168 y 172 fueron las respuestas correctas, y ahora B y C eran miai.
+
+Negro 173 fue una jugada diabólica, típica de Lee Sedol. Jugar en contacto con Blanco 174 fue la respuesta correcta, y B y C seguían siendo miai para Blanco.
+
+**Variante 115** (para Blanco 166)
+
+[v3-115]
+
+Si Blanco intenta salvar sus piedras del lado derecho con 1, Negro puede capturarlas jugando 2 y 4.
+
+Continuamos...
+
+**Variante 116** (para Blanco 166)
+
+[v3-116]
+
+Es una secuencia larga, pero Negro consigue mantenerlo todo unido con las jugadas hasta 26.
+
+Todas las piedras marcadas de Blanco quedan capturadas.
+
+**Variante 117** (para Negro 173)
+
+[v3-117]
+
+Si Negro refuerza su grupo de la izquierda con 1, Blanco puede salvar sus piedras del lado derecho con 2.
+
+Negro 3 ya no funciona y la partida terminará aquí.
+
+Esta variante hace más fácil comprender el efecto del suave salto de caballo de Blanco en Blanco A, ya que ahora bloquea la vía de escape de Negro.
+
+**Variante 118** (para Blanco 174)
+
+[v3-118]
+
+Si Blanco no defiende el centro con 174 e intenta capturar el grupo de Negro con Blanco 1, Negro puede cortar en 2 y las piedras marcadas de Blanco en el centro quedarán capturadas.
+
+## No hay un camino fácil hacia el éxito
+
+**Diagrama 25** (jugadas 175–178)
+
+[d3-25]
+
+Blanco A (174) y 176 formaron una combinación precisa, y la partida se acercaba a su fin.
+
+Sin embargo, cortar en Blanco 178 fue un grave error. Parece que Gu quería asegurarse de que todo estuviera en orden antes de capturar el grupo de Negro con B, pero este corte resultó ser un mal intercambio.
+
+A medida que se acerca la victoria, es increíblemente tentador intentar rematar las cosas lo antes posible. En ese momento, todos los jugadores se enfrentan a una lucha crucial contra las vicisitudes de la naturaleza humana. Sin embargo, no hay atajos, y hay que seguir leyendo y jugando con la misma intensidad que lo ha llevado a uno hasta aquí, justo hasta que la última piedra toca el tablero y se asienta en la quietud.
+
+**Variante 119** (para Negro 177)
+
+[v3-119]
+
+Si Negro corta primero en 1, Blanco 4 es una buena jugada, y Negro 7 y Blanco 8 siguen siendo miai para Blanco.
+
+Después de Blanco 20, Blanco tiene suficientes libertades para ganar una carrera de libertades contra las piedras marcadas, así que Negro se derrumba.
+
+**Variante 120** (para Negro 177)
+
+[v3-120]
+
+Si Negro refuerza ahora en 1, Blanco todavía puede conectar en 2.
+
+Como puede ver en estas variantes, Negro no tiene manera de ganar la carrera de libertades.
+
+**Variante 121** (para Blanco 178)
+
+[v3-121]
+
+En lugar de cortar en A (Blanco 178), Gu habría ganado fácilmente la partida si hubiera atacado en 1.
+
+Negro no puede hacer dos ojos, y cortar en 6 tampoco funciona.
+
+Si Negro juega 10 en B, Blanco puede girar en C. Blanco responderá al bulto de Negro en D con el corte en A.
+
+## Sé lento para la ira
+
+**Diagrama 26** (jugadas 179–185)
+
+[d3-26]
+
+*Un buen soldado no es violento. Un buen luchador no se enfurece. Un buen vencedor no es vengativo.*
+
+—Lao Zi, *Dao De Jing*
+
+A pesar de tropezar en Blanco A, Gu conservó la calma y mantuvo el equilibrio con 182. No debe ponerse nervioso ni enojarse cuando se equivoque, o acumulará error sobre error. Aunque Negro vivió con 183, 185 fue dudosa. Después Negro ya no tuvo más oportunidades.
+
+**Variante 122** (para Blanco 182)
+
+[v3-122]
+
+Si en lugar de Blanco 182 Blanco ataca en 1 para capturar el grupo de Negro, cortar en 2 es el comienzo de un elaborado contraataque.
+
+Con las jugadas hasta Blanco 9, Negro ha logrado capturar en sente las piedras marcadas de Blanco.
+
+Después de esto, Negro puede volver al lado izquierdo y crear un ko con las jugadas 10 a 14. Puede que Blanco siga ganando, pero la partida se ha complicado bastante.
+
+*Nota: En una partida real, Blanco capturaría en el ko en A antes de continuar con cada una de las jugadas 5, 7 y 9. Esto obliga a Negro a gastar amenazas de ko. Esas jugadas solo se omiten aquí para que la estrategia general quede más clara.*
+
+**Variante 123** (para Negro 185) – 8 en a
+
+[v3-123]
+
+Negro debería haber vivido con 1 en lugar de A (185).
+
+Es necesario reforzar en Blanco 2 para borrar el mal aji en B, y Negro puede crear un ko en el lado izquierdo con las jugadas 3 a 9.
+
+En esta fase sigue siendo muy difícil que Negro recorte la distancia, pero con esta variante podría haber tenido una oportunidad. Algo es mejor que nada.
+
+Si en cambio Negro 5 es el hane en Blanco 6, Blanco golpea el punto vital en Negro 5 y se convierte en una carrera de libertades de «un ojo gana a ninguno». Negro pierde una carrera de libertades así.
+
+**Variante 124** (para Negro 185)
+
+[v3-124]
+
+Si Negro simplemente juega en 7 de inmediato, Blanco puede jugar en 8 para evitar el ko.
+
+Las piedras negras quedan capturadas una vez más en una carrera de libertades de «un ojo gana a ninguno».
+
+La razón por la que un grupo con un ojo suele ganar una carrera de libertades contra un grupo sin ojos es que el grupo con ojo cuenta como suyas todas las libertades compartidas.
+
+Esto significa que, para ganar, el grupo sin ojos necesita tener más libertades exteriores que la suma de las libertades exteriores e interiores (compartidas) del grupo con un ojo.
+
+Por eso, un ojo casi siempre gana a ninguno (de ahí el proverbio), pero no es una regla inflexible.
+
+## Un final impecable
+
+**Diagrama 27** (jugadas 186–219) – 195, 203 en a; 198 en 192
+
+[d3-27]
+
+Blanco 186 y 188 disolvieron la posibilidad de un ko en el lado izquierdo y dejaron la esquina en orden. El final de partida avanzaba sin sobresaltos para Blanco, y 204 fue la manera correcta de tratar el ko del centro.
+
+El salto de Negro 207 y el salto de caballo de Blanco 208 eran miai. El hane de Blanco en 210 fue un tesuji pulcro, que garantizaba que la piedra en 208 quedara conectada.
+
+Negro no podía capturar Blanco 208, así que volvió al lado inferior con Negro 211. Blanco 218 fue otro hábil tesuji de final de partida, y Negro 219, la mejor respuesta. El final de partida de Gu Li fue impecable.
+
+**Variante 125** (para Blanco 204)
+
+[v3-125]
+
+Si en cambio Blanco corta en 1, Negro puede bloquear con 2 y 6 en sente.
+
+A continuación Negro saltará en A, y la partida volverá a estar bastante reñida.
+
+**Variante 126** (para Blanco 210)
+
+[v3-126]
+
+Blanco debe tener cuidado de no empujar primero en 1.
+
+Ahora Blanco no puede salvar la piedra en Blanco A, porque si hace atari en B, Negro amenazará con un snapback con C.
+
+**Variante 127** (para Negro 211)
+
+[v3-127]
+
+Si Negro se lo juega todo para capturar Blanco A, Blanco puede responder con las jugadas 2 a 8.
+
+Negro no puede conectar con 9 en Blanco 10, porque le faltan libertades.
+
+Después de que Blanco haga doble atari en 10, sus piedras marcadas están rescatadas y la partida ha terminado (B y Blanco C son miai).
+
+**Variante 128** (para Negro 219)
+
+[v3-128]
+
+Si Negro hace atari en 1 después de Blanco A (218), 2 y 4 son sente.
+
+La secuencia hasta Blanco 10 sería un desastre para Negro.
+
+## Gu Li consigue su primera victoria
+
+**Diagrama 28** (jugadas 220–222)
+
+[d3-28]
+
+**222 jugadas: Blanco ganó por abandono.**
+
+Blanco ganó algunos puntos con las jugadas hasta 222, y llevaba unos cinco puntos de ventaja sobre el tablero cuando Negro abandonó.
+
+Fue una partida fascinante, desde el mismísimo principio hasta el final. La primera batalla empezó cuando Negro jugó en 17 (A), y el resultado hasta 31 (B) favoreció ligeramente a Blanco.
+
+El contacto de Negro en 37 (C) fue muy interesante, pero debería haber sido en Negro D. En la secuencia posterior a Negro C, sacrificar con Blanco 62 (E) fue una idea brillante, y Blanco estableció una clara ventaja.
+
+Negro 91 (F) fue dudosa, y Blanco tenía una posición ganadora después de 102 (G). Lee se esforzó mucho por reducir la esquina inferior izquierda de Blanco, y Gu jugó con demasiada cautela. Esto dio a Lee la oportunidad de recortar la distancia.
+
+Sin embargo, Negro 135 (H) fue un error decisivo y la partida pronto volvió a ser difícil para Negro. Negro 147 (I) fue otro error por descuido, y resultó ser la jugada que perdió la partida. Negro no tuvo otra oportunidad.
+
+Aun así, a Blanco no le fue fácil rematar la partida, pero Gu logró llevar su ventaja hasta el mismo final.
+
+Con su primera victoria en el bolsillo, Gu había dado un paso importante para remontar. El marcador estaba ahora 2 a 1 a favor de Lee.
+
+El encuentro se le habría puesto muy difícil a Gu si hubiera perdido también esta partida, pero esta victoria le devolvió la confianza en su final de partida contra Lee y alivió parte de la presión mental.
+
+En cambio, el ánimo de Lee estaba recibiendo un duro castigo: tres partidas perdidas seguidas en el plazo de una semana. Por suerte, faltaba un mes para la siguiente partida, así que Lee tenía tiempo para recuperarse de esta debacle.
+
+A principios de 2014, Lee dijo que el calendario de torneos estaba demasiado apretado. Probablemente Gu sentía lo mismo. En los últimos años ha habido cada vez más torneos nuevos y el circuito profesional es agotador para los mejores jugadores. En esta partida vimos algunas jugadas descuidadas, algo poco habitual en Lee y Gu.
+
+La siguiente partida iba a disputarse en Corea, y el ambiente sería muy distinto...

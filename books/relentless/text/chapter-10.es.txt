@@ -1,0 +1,317 @@
+# Enero (1): Pekín
+
+**26 de enero de 2014, Pekín, China:** *Lee Sedol 9 dan (Negro) contra Gu Li 9 dan*
+
+**Diagrama 1** (jugadas 1–251) – 234 en 225; 235 en 110; 239 en 130
+
+[d1-1]
+
+## Pekín
+
+La primera partida del Jubango MLily Gu contra Lee se disputó en Pekín, China, en pleno invierno, el 26 de enero de 2014.
+
+Pekín es la capital de China y lo ha sido durante casi todo el último milenio. Gracias a su larga tradición como sede del gobierno, la ciudad está llena de antiguos palacios, templos y extensos parques.
+
+Hoy Pekín es una potencia económica en la que domina un gran sector de servicios. Alberga además innumerables instituciones culturales, entre ellas la sede de la Asociación China de Go, así que era natural que los organizadores eligieran empezar allí.
+
+Desde el principio fue muy difícil pronosticar quién ganaría el Jubango, porque los dos jugadores estaban igualadísimos. Antes de esta partida, el historial entre Lee Sedol y Gu Li era de 18 a 17 a favor de Lee, tras 36 partidas. Una de las partidas entre ambos terminó sin resultado, a causa de un rarísimo cuádruple ko (vea el capítulo 37).
+
+Para muchos aficionados al go daba igual quién ganara. Les bastaba con poder ver a los dos maestros jugar juntos una serie de partidas de gran calidad.
+
+En estas partidas no estaba prevista una pausa formal para comer, pero se sirvió comida y los jugadores podían levantarse a comer cuando quisieran.
+
+Sin duda ambos jugadores deseaban una victoria temprana, para marcar el rumbo del encuentro a su favor. A Lee Sedol le tocaron las piedras negras en el nigiri, y a partir de entonces los jugadores alternaron los colores.
+
+## El punto estrella
+
+**Diagrama 2** (jugada 1)
+
+[d1-2]
+
+*El Conejo Blanco se puso las gafas. «¿Por dónde he de empezar, con la venia de Su Majestad?», preguntó. «Empieza por el principio», dijo el Rey con gravedad, «y sigue hasta que llegues al final; entonces, para».*
+
+—Lewis Carroll, *Alicia en el país de las maravillas*
+
+Lee Sedol comenzó el encuentro con Negro 1 en el punto estrella.
+
+El punto estrella es la primera jugada más habitual de Negro en el go actual, sobre todo porque le ofrece una gran flexibilidad para elegir sus siguientes jugadas después de ver la estrategia de apertura de Blanco.
+
+Los puntos fuertes del punto estrella son su flexibilidad, rapidez, influencia y sencillez. Su principal debilidad es que no asegura con firmeza el territorio y, por consiguiente, tampoco el espacio para ojos en la esquina.
+
+Si Negro quiere controlar la esquina, es más eficaz jugar en A o en B. Después de Negro 1, Blanco puede invadir fácilmente en A y quedarse con el territorio de la esquina. Sin embargo, como al hacerlo Negro desarrollará una poderosa influencia exterior, acertar con el momento de la invasión en A puede ser bastante difícil.
+
+En esta fase de la partida es demasiado pronto para que Blanco invada en A, y es probable que el valor de una invasión siga siendo dudoso durante algún tiempo. Por eso la debilidad en A no es tan importante como podría pensarse, sobre todo si Negro desarrolla un gran marco alrededor de 1, que disimule su debilidad.
+
+Esto, unido a que la piedra simétrica del punto estrella no se inclina hacia ninguna de las dos direcciones y le simplifica a Negro las consideraciones tácticas locales, explica que el punto estrella sea tan flexible. Tras jugar Negro 1, el plan de Negro es desarrollarse deprisa, a gran escala, y adaptarse a las circunstancias cambiantes.
+
+Negro puede cerrar más tarde la esquina con una jugada en C o en D, pero no se apresurará a hacerlo antes de que se revele la dirección de juego ideal. Cerrar la esquina demasiado pronto le resta flexibilidad a Negro, porque orienta la esquina en una dirección determinada. Hablaremos con más detalle del cierre desde el punto estrella en el capítulo 5 (mayo).
+
+## El punto 3-4 y la dirección de juego
+
+**Diagrama 3** (jugadas 2–4)
+
+[d1-3]
+
+Gu Li jugó Blanco 2 en el punto estrella diagonalmente opuesto y Negro jugó 3 en el punto 3-4, de cara a Blanco 2.
+
+El punto estrella es también la jugada más habitual de Blanco en la apertura, pero es más común jugar en una esquina adyacente (por ejemplo, en A). Al jugar así en la esquina diagonalmente opuesta, se reduce el número de formaciones de apertura posibles para ambos jugadores.
+
+Puede ser una buena manera de jugar cuando Blanco quiere evitar una apertura diagonal (es decir, cuando Negro coloca piedras en Negro C y Blanco 2, y Blanco juega en A y en B). A muchos jugadores les gusta jugar en Blanco 2 porque no les agradan las aperturas diagonales cuando llevan las blancas. Sin embargo, no hay razón para que Blanco evite una apertura diagonal, y jugar 2 en A ofrece otras ventajas estratégicas, de las que hablaremos en el capítulo 3 (marzo).
+
+Hoy en día Negro suele preferir las formaciones de apertura compuestas por una esquina de punto estrella y otra de punto 3-4. En el pasado vimos tendencias hacia estilos más territoriales o más orientados al centro, pero el go contemporáneo busca un equilibrio más fino entre territorio e influencia.
+
+Cuando se juega en el punto 3-4, la dirección de juego importa más, porque la piedra no descansa sobre un eje de simetría. En esta partida, Negro jugó en 3 para crear buenas continuaciones en D o en E.
+
+Negro 3 era antes menos popular que jugar en B o en F, porque algunos jugadores pensaban que aproximarse a continuación en E era bueno para Blanco. Sin embargo, el criterio de los profesionales ha cambiado, y con Negro 3 se forma la que es hoy la formación más habitual frente a Blanco 2.
+
+Por lo general Blanco no se aproxima en E, porque prefiere tomar la última esquina libre con 4 o con A.
+
+A diferencia de Negro 3, jugar Blanco 4 en G no es una jugada especialmente buena, como veremos en las siguientes variantes.
+
+**Variante 1** (para Blanco 4)
+
+[v1-1]
+
+También es posible aproximarse a Negro A con Blanco 1, pero Negro tomará con mucho gusto la última esquina libre con 2.
+
+Blanco 3 y 5 están bien desde el punto de vista táctico, pero Negro se defiende con naturalidad con 4 y 6. El kosumi de Negro 6 impide que Blanco encierre a Negro jugando él mismo en 6.
+
+Negro 8 hace miai B y C, y esta apertura parece algo mejor para Negro. Blanco ha gastado muchas jugadas en el lado derecho, y muy pronto en la partida.
+
+**Variante 2** (para Blanco 4)
+
+[v1-2]
+
+La situación es distinta cuando Blanco juega en 1, porque ya no quedan esquinas libres.
+
+Negro se aproximará en 2 y, si Blanco hace pinza en torno a 3, a Negro le conviene el combate con las jugadas Negro 4 a 6.
+
+Negro A apoya la pinza de Negro en 6, así que Blanco preferiría que Negro A fuera una piedra blanca.
+
+En lugar de Negro 6, también es posible B. Como regla general, suele ser más eficaz hacer pinza desde la cuarta línea a las piedras que están en la cuarta línea (si lo que se quiere es atacar).
+
+Una pinza en la tercera línea es más fácil de ignorar o de aplastar desde arriba, aunque es evidente que una regla tan simple tiene excepciones.
+
+**Variante 3** (para Blanco 4)
+
+[v1-3]
+
+Cuando no resulta eficaz hacer pinza a Negro 2, el kosumi de Blanco 3 es una jugada paciente y consagrada por el tiempo.
+
+Aunque Blanco 3 parece lenta, es una jugada fuerte que acumula calladamente fuerza en la esquina de Blanco, y todavía hoy se juega a menudo.
+
+Sin embargo, en esta apertura las piedras de Blanco están todas en el lado izquierdo, y el intercambio de Negro 2 por Blanco 3 resulta algo forzado.
+
+Aun cuando una jugada suele ser eficaz, hay que adaptar la estrategia a la apertura que se está jugando.
+
+## El go moderno es amplio
+
+**Diagrama 4** (jugada 5)
+
+[d1-4]
+
+Con la aproximación de Negro en 5 se busca crear un gran marco en combinación con Negro A y B. Si Blanco defiende la esquina en C, Negro tiene la intención de montar una posición amplia con D o con E.
+
+«Amplio» significa tener en cuenta y meter en juego la mayor parte posible del tablero; abrazar y explorar las innumerables posibilidades del go, y ensanchar las opciones estratégicas. En cambio, cerrar la esquina con Negro 5 en F sería más estrecho (y apretado), aunque eso no la convierte necesariamente en una mala jugada.
+
+También hay momentos en los que conviene hacer jugadas estrechas, para controlar las opciones del rival, pero la tendencia ha sido que las partidas se hagan más amplias a medida que evoluciona el arte del go.
+
+**Variante 4** (para Negro 5)
+
+[v1-4]
+
+También cabe aproximarse en Negro 1. Sin embargo, a diferencia de la variante anterior, ahora Blanco puede hacer pinza en 2 con el apoyo de Blanco A.
+
+Aunque Negro continúe con las jugadas 3 a 7, Blanco sigue teniendo una posición cómoda con las jugadas hasta 8. A Negro le resulta bastante difícil contraatacar con severidad, porque Blanco 2 es una pinza holgada y la zona inferior izquierda es la esfera de influencia de Blanco.
+
+Blanco también puede jugar 6 en B, pero entonces a Negro le resulta más fácil jugar en contacto en C.
+
+Blanco no está obligado a hacer pinza en 2 de inmediato. Jugar Blanco 2 en D es otra posibilidad.
+
+## El cierre alto da prioridad al grosor
+
+**Diagrama 5** (jugada 6)
+
+[d1-5]
+
+El cierre bajo en A es más habitual que Blanco 6, pero a Gu Li le gusta hacer el cierre alto en 6 porque su estilo da prioridad al grosor y al combate. Blanco 6 tiene más efecto que A sobre Negro B, pero a costa de dejar una debilidad en C. El desagrado que produce esta debilidad es lo que lleva a la mayoría de los profesionales a preferir el cierre bajo. La partida es más difícil de manejar después de Blanco 6, pero eso a Gu no le preocupa.
+
+**Variante 5** (para Blanco 6)
+
+[v1-5]
+
+Si Blanco quiere impedir el gran marco de Negro, puede hacer pinza en Blanco 1.
+
+Negro 2 es una respuesta flexible, que crea buenas continuaciones en torno a A y B.
+
+Blanco 3 es una manera firme de defender la esquina sin jugar demasiado apretado.
+
+**Variante 6** (para Blanco 6)
+
+[v1-6]
+
+Jugar en la zona inferior derecha con una jugada como Blanco 1 es otra estrategia posible si Blanco no quiere que Negro desarrolle un gran marco en el lado inferior.
+
+Negro tiene buenas continuaciones en A, B y C, y la partida sigue siendo jugable para ambos bandos.
+
+## La apertura microchina
+
+**Diagrama 6** (jugadas 7–11)
+
+[d1-6]
+
+Lee optó por la apertura microchina y creó un marco en el lado inferior con Negro A, 7 y B.
+
+La apertura minichina (con Negro 7 en C) también es popular, pero 7 ha ido ganando adeptos en los últimos años. Para abreviar, a lo largo de este libro llamaremos a este tipo de posiciones *aperturas* (o formaciones) *de estilo chino*.
+
+Blanco dio una patada a Negro A con Blanco 8 porque quería volver pesado a Negro antes de atacar. Dar la patada y hacer pinza con Blanco 8 y 10 es típico del estilo de juego de Gu Li. Si Negro 7 estuviera en C, Blanco 8 podría ir en D.
+
+Negro dividió el lado izquierdo con 11, en lugar de responder directamente a Blanco 10. Con ello E y F quedaron miai.
+
+**Variante 7** (para Blanco 8)
+
+[v1-7]
+
+La jugada que divide en Blanco 1 es una contramedida habitual frente a las aperturas de estilo chino, y las jugadas Negro 2 a 4 son una continuación natural.
+
+Negro juega el golpe de hombro en 4 porque la extensión de dos de Blanco en el lado derecho ya es sólida.
+
+Negro juzga que tiene más que ganar en el lado inferior que Blanco en el lado derecho (si las posiciones de ambos se consolidan con un combate de contacto).
+
+Esta estrategia es más activa que limitarse a defender la esquina con Negro 4 en A y, si Blanco llega a hacerse fuerte en el lado derecho, guardar la distancia con Negro 2 puede resultar una sabia decisión.
+
+En lugar de Negro 2, Negro también puede considerar B o C. La aproximación cercana en C ejerce más presión sobre Blanco, pero deja a Negro expuesto a quedar delgado más adelante.
+
+**Variante 8** (para Blanco 8)
+
+[v1-8]
+
+Las jugadas hasta Blanco 11 muestran la variante más habitual después del diagrama anterior.
+
+Si Blanco A estuviera en B, Negro jugaría 12 en C. Sin embargo, como Blanco hizo el cierre alto en Blanco A, en este caso Negro prefiere defenderse de forma compacta en 12.
+
+Tras reforzarse en Negro 12, Negro puede proponerse hacer la aproximación en D más adelante.
+
+**Variante 9** (para Blanco 8)
+
+[v1-9]
+
+Resistir con Negro 10 demuestra espíritu de lucha.
+
+Gu Li (Negro) jugó así contra Lee Sedol en la fase de grupos de la Copa Samsung 2012. La partida se analiza en el capítulo 37.
+
+La apertura de aquella partida fue algo distinta, pero la variante hasta Negro 16 sigue siendo aceptable para ambos jugadores en la partida que nos ocupa.
+
+Negro 14 es posible (y mejor que jugar 16 sin más), porque la esquina de Blanco todavía no está viva después de 13.
+
+**Variante 10** (para Blanco 8)
+
+[v1-10]
+
+Si Blanco juega en 9 (en lugar de en Negro 10), 10 es una jugada fuerte para Negro.
+
+Blanco no puede esperar un buen resultado si corta en 11, porque las jugadas Negro 14 a 22 son muy potentes. Negro A ayuda a Negro a ganar la carrera de libertades con las jugadas hasta 36.
+
+En esta situación Negro tiene además otras jugadas posibles, pero esta variante muestra una manera relativamente sencilla de capturar las piedras de corte de Blanco.
+
+**Variante 11** (para Blanco 8)
+
+[v1-11]
+
+Blanco 19 tampoco funciona. Negro 20 es una respuesta fuerte y 26 es un tesuji muy útil.
+
+Blanco vuelve a perder la carrera de libertades.
+
+**Variante 12** (para Blanco 8)
+
+[v1-12]
+
+Si Blanco se limita a responder en 5, Negro cercará con mucho gusto un gran territorio con las jugadas hasta 10.
+
+Si Blanco juega más tarde en A, Negro responderá en B, y dentro no hay espacio suficiente para que Blanco viva.
+
+**Variante 13** (para Blanco 8)
+
+[v1-13]
+
+Blanco podría pensar en intercambiar 5 por Negro 6 antes de jugar en Blanco 7.
+
+Esto deja aji en la esquina, pero el problema es que también refuerza la posición de Negro. Por eso, Negro hará tenuki después de Blanco 7.
+
+Si Blanco no hubiera hecho el intercambio en la esquina, después podría continuar en A o en B, pero a causa de 5 y Negro 6 esas jugadas carecen de fuerza.
+
+**Variante 14** (para Negro 11)
+
+[v1-14]
+
+Después de Blanco A, en lugar de Negro 11 de la partida, Negro podría pensar en conectar por debajo con 1, pero es pasivo.
+
+Blanco tomará el sente y, como Negro 1 está muy baja, Blanco puede considerar forzante el intercambio de Blanco A por Negro 1.
+
+**Variante 15** (para Negro 11)
+
+[v1-15]
+
+Negro podría salir con 1, pero entonces Blanco 2 correrá a la par de Negro y Blanco 4 obtendrá provecho de forma natural en el lado izquierdo.
+
+Negro puede continuar poniendo el sombrero con 5, pero es difícil atacar con eficacia las tres piedras de Blanco después de que Blanco haga forma con 6.
+
+La forma que componen Blanco A, 2 y 6 se llama *cabeza de caballo*.
+
+## Acuérdate de cerrar la puerta
+
+**Diagrama 7** (jugadas 12–14)
+
+[d1-7]
+
+La extensión de Blanco 12 era más importante para Blanco que hacer el cierre de la esquina superior izquierda en Negro 13. La razón es que la jugada alta de Blanco en Blanco A dejaba la puerta abierta en la zona inferior izquierda (en lo que al territorio se refiere).
+
+En cambio, Blanco 12 cerró la puerta, es decir, ayudó a consolidar el territorio de Blanco abajo a la izquierda.
+
+El kosumi de Blanco en B seguiría un joseki básico (con la intención de invadir después en C), pero parece flojo. ¡Blanco eligió en cambio la aproximación en 14, dinámica y vivaz!
+
+**Variante 16** (para Blanco 12)
+
+[v1-16]
+
+Si Blanco hace el cierre de la esquina superior izquierda, en 1 (o en A), las piedras de Blanco marcadas con un cuadrado quedarán mucho más débiles después de que Negro se extienda hasta 2.
+
+Además, el territorio potencial de Blanco en la zona inferior izquierda se verá muy mermado, porque ahí abajo la puerta sigue abierta.
+
+Negro 2 también ayuda indirectamente a las piedras marcadas de Negro y reduce la escala en la que Blanco puede rodearlas. Así a Negro le será más fácil sacrificar más adelante, si hace falta, las piedras marcadas con un triángulo.
+
+**Variante 17** (para Negro 13)
+
+[v1-17]
+
+También cabe extenderse en Negro 1, pero después de que Blanco frene al grupo de Negro con Blanco 2, las dos piedras de Negro quedan oprimidas y aún no están del todo estabilizadas.
+
+En este caso, extenderse una línea más (en A) le da a Negro más aire para respirar. Aunque la forma parece más delgada, también es más flexible.
+
+**Variante 18** (para Blanco 14)
+
+[v1-18]
+
+Si Blanco invade más tarde en 1, Negro puede responder con las jugadas 2 a 4, y a Blanco le cuesta sacar 1.
+
+Como puede ver, Negro tiene jugadas de sente latentes contra la esquina de Blanco (como Negro 2 o A), que hacen que su extensión de tres sea más fuerte de lo que parece.
+
+Es mejor estilo que Negro deje en suspenso esas jugadas hasta que de verdad las necesite, porque intercambiar 2 por Blanco 3 cede territorio en el lado superior, y más adelante Negro quizá prefiera hacer pinza en torno a B.
+
+**Variante 19** (para Blanco 14)
+
+[v1-19]
+
+Si Blanco juega en 3, Negro puede encerrar la piedra de esquina de Blanco con Negro 4.
+
+El potencial de Blanco en el lado superior ha quedado borrado y sustituido por el de Negro. Es más, Blanco A todavía no está viva en la esquina, así que esto no es buena idea para Blanco.
+
+**Variante 20** (para Blanco 14)
+
+[v1-20]
+
+En lugar de Negro 2 de la variante anterior, Negro también puede presionar con 2 y 4.
+
+Negro todavía puede volver para encerrar a Blanco 1 con Negro 6, así que el resultado es parecido.
+
+Como intentar salvar Blanco 1 no conduce a un buen resultado, Blanco la sacrificará intercambiando 7 por Negro 8, antes de jugar en otra parte.

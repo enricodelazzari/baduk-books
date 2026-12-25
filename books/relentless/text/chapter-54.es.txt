@@ -1,0 +1,297 @@
+# Mayo (5): Ataca de cerca las piedras sueltas
+
+**Diagrama 18** (jugadas 81–85)
+
+[d5-18]
+
+El salto de caballo de Negro 81 parecía incisivo, pero Blanco 82 atenazó de cerca la conexión suelta de Negro.
+
+Jugar en contacto en Blanco 84 mantuvo la presión, y meter una cuña en Negro 85 fue la defensa más fuerte. Lee pareció recuperarse de su aturdimiento momentáneo, y en lo que siguió los maestros intercambiaron una serie de jugadas sutiles.
+
+**Variante 106** (para Negro 81)
+
+[v5-106]
+
+El kosumi de Negro 1 parece pasivo, porque sale despacio y ayuda a Blanco a hacerse más fuerte en el centro, pero es la jugada correcta en esta situación.
+
+Como Negro 1 parece ser el punto vital, lo mejor que puede hacer Negro es jugar ahí él mismo y después alejarse de un salto con 3.
+
+**Variante 107** (para Negro 81)
+
+[v5-107]
+
+Si Negro juega en contacto en 1, Blanco puede simplemente capturar las piedras de corte con 2 y 4.
+
+Si a continuación Negro hace atari en A, Blanco B prepara un snapback.
+
+**Variante 108** (para Blanco 82)
+
+[v5-108]
+
+Las jugadas hasta Negro 6 son lo que Lee quería.
+
+Después de intercambiar Negro A por Blanco 1, Negro puede salir de forma más activa con el contacto en 2.
+
+Topar con Blanco 3 en B (como en la variante anterior) ya no funciona. Negro responde en 4 y, después de que Blanco pellizque en C, puede conectar en D.
+
+El corte en E está ahora protegido por una escalera en F, gracias a Negro A.
+
+**Variante 109** (para Blanco 82)
+
+[v5-109]
+
+Atacar con el salto de caballo de Blanco 1 también parece severo, pero Negro 2 es una buena forma de defender, y con las jugadas hasta 4 Negro respira aliviado.
+
+El kosumi ceñido de Blanco en A presiona más la forma suelta de Negro que Blanco 1.
+
+**Variante 110** (para Blanco 82)
+
+[v5-110]
+
+Aunque Blanco dé un salto hasta 3, Negro puede abrirse paso hacia el centro con las jugadas 4 a 8.
+
+**Variante 111** (para Blanco 82)
+
+[v5-111]
+
+Si Blanco intenta atacar la forma de Negro con Blanco 3 y 5, Negro puede desviar el golpe con 6.
+
+A continuación A y B son miai para Negro.
+
+**Variante 112** (para Blanco 82)
+
+[v5-112]
+
+En vista de los resultados de las tres últimas variantes, Blanco podría decidir que 3 es el punto vital y replegarse ahí de inmediato. Esto hace miai A y Blanco 5.
+
+Blanco puede capturar las piedras negras marcadas con Blanco 5, pero Negro puede contraatacar con las jugadas 6 a 14, y las piedras blancas marcadas están en apuros.
+
+En conclusión, vemos que Blanco 3 es el punto clave y que Blanco debería llegar ahí cuanto antes, en vez de intercambiar primero 1 por Negro 2.
+
+**Variante 113** (para Blanco 82)
+
+[v5-113]
+
+Saltar a Blanco 1 no aplica suficiente presión sobre la forma de Negro, y Negro sale con soltura con las jugadas hasta 4.
+
+Un antiguo proverbio de go nos dice que ataquemos de lejos las piedras compactas y de cerca las piedras sueltas.
+
+Significa que ante un grupo sólido y pesado debemos mantener las distancias, flanquear y evitar un combate de contacto.
+
+En cambio, ante posiciones delgadas debemos golpear con severidad los puntos vitales, para explotar las debilidades o hacer pesados los grupos. Blanco 1 ataca de lejos un grupo suelto...
+
+**Variante 114** (para Negro 83)
+
+[v5-114]
+
+Después de que Blanco A ponga una daga en el cuello de Negro, intentar seguir conectado con 1 es una ingenuidad.
+
+Blanco puede rodear por completo a Negro con Blanco 2, y no hay forma de escapar.
+
+¡De poco sirve seguir conectado si no se evita que lo rodeen a uno!
+
+**Variante 115** (para Blanco 84)
+
+[v5-115]
+
+Después de Negro A, defender en Blanco 1 (en lugar de jugar en contacto en B) le deja a Negro más margen con las jugadas hasta 4.
+
+Después de esto, el ataque de Blanco pierde fuelle, y sus piedras marcadas del centro están más débiles de lo que estaban en la partida.
+
+**Variante 116** (para Blanco 84)
+
+[v5-116]
+
+Lanzarse sobre las piedras marcadas sin preparación suficiente permite a Negro hacer un canje con 2.
+
+Blanco consigue capturar las piedras marcadas con un triángulo, pero solo a costa de sus piedras marcadas con un cuadrado.
+
+El resultado hasta Negro 8 favorece a Negro. Si Blanco no refuerza, las piedras negras pueden escabullirse más tarde con A (si Blanco B, Negro C hace miai D y E), porque intercambiar 6 por Blanco 7 deja a Blanco falto de libertades.
+
+**Variante 117** (para Blanco 84)
+
+[v5-117]
+
+Pellizcar en Blanco 1 es muy severo, y permite a Blanco capturar las piedras marcadas.
+
+Sin embargo, con las jugadas hasta Negro 6 Blanco pierde más puntos de los que gana, porque sus piedras marcadas también quedan capturadas.
+
+**Variante 118** (para Negro 85)
+
+[v5-118]
+
+Cuando Blanco juega en contacto en Blanco A (84 en la partida), Negro debe tener cuidado de no jugar hane a la ligera en 1.
+
+Si lo hace, Blanco podrá pellizcar en 2.
+
+Aunque Negro capture las piedras marcadas con B, ya no recibe compensación suficiente por sus propias piedras marcadas, así que no es un canje justo.
+
+Compare esto con la variante anterior.
+
+**Variante 119** (para Negro 85)
+
+[v5-119]
+
+Alargar con cautela hasta Negro 1 es demasiado lento.
+
+Blanco refuerza el lado inferior con 2, y las debilidades que hemos visto en las variantes anteriores permanecen en la forma de Negro.
+
+Si Negro remienda su delgada forma con 3, Blanco sale hacia el centro con las jugadas hasta 8 y queda satisfecho con el resultado.
+
+## La forma sigue a la función
+
+**Diagrama 19** (jugadas 86–89)
+
+[d5-19]
+
+La forma de Negro hasta 87 era fea, pero no había más remedio. Las líneas de juego prácticas son más importantes que la forma. Lo que hace buena una forma es el efecto que tiene. Cuando una forma es eficaz la mayoría de las veces la llamamos «buena forma», pero una buena forma sin propósito está vacía. Lo importante son los resultados. Como dijo Deng Xiaoping, «no importa que el gato sea blanco o negro, con tal de que cace ratones».
+
+**Variante 120** (para Negro 89)
+
+[v5-120]
+
+Meter una cuña con Negro 89, como en la partida, fue de buen estilo.
+
+Forcejear con Negro 1 y 3 es lo que quiere Blanco.
+
+Por lo general, conviene evitar jugar una serie de atari como esta, a menos que no haya otra forma de escapar.
+
+Blanco puede forzar en 6 en sente y capturar las piedras de corte marcadas con 8.
+
+**Variante 121** (para Negro 89)
+
+[v5-121]
+
+Aunque Negro juegue para capturar las tres piedras de corte de Blanco con Negro 7 y 9, Blanco capturará agradecido las piedras negras marcadas con Blanco 10.
+
+## Corta la cola cuando la cabeza escape
+
+**Diagrama 20** (jugadas 90–105)
+
+[d5-20]
+
+Una vez que el pequeño dragón de Negro se liberó, Blanco le cortó la cola con 96 (si Negro A, B es un snapback). Blanco podría haber capturado antes las piedras marcadas, pero atacar primero el grupo entero fue más eficiente.
+
+Las piedras marcadas todavía no estaban capturadas del todo, así que Negro buscó compensación con las jugadas 97 a 105.
+
+**Variante 122** (para Blanco 90)
+
+[v5-122]
+
+Conectar en Blanco 1 deja un punto de corte en A, y esto se convertirá en una carga para Blanco.
+
+La conexión de Blanco en A (90) como en la partida era mejor.
+
+Si en cambio Blanco 1 hace atari en Negro 2, Negro hace doble atari en Blanco 1.
+
+**Variante 123** (para Blanco 96)
+
+[v5-123]
+
+Intercambiar el atari de Blanco 1 antes de cercenar la cola con 3 no ayuda a Blanco.
+
+Negro puede conectar en 10 después de intercambiar las jugadas de 4 a Blanco 9, y empeñarse en cortar con 11 y 13 lleva a Blanco al desastre con las jugadas hasta Negro 14 (A y B son miai para Negro).
+
+Esto ocurrió porque Blanco intercambió 1 por Negro 2. De no ser por Negro 2, Negro no podría cortar en 12, porque sería auto-atari.
+
+**Variante 124** (para Blanco 96)
+
+[v5-124]
+
+Si Blanco se da cuenta de que Negro puede escapar y vuelve atrás a defender en Blanco 9, Negro no tendrá piedad con 10 y 12.
+
+Las piedras blancas marcadas quedan todas capturadas, y Negro ha obtenido más ganancia que en la partida.
+
+**Variante 125** (para Blanco 102)
+
+[v5-125]
+
+Aunque Blanco bloquee por el otro lado con 1, Negro todavía puede capturar las piedras marcadas con 4 después de hacer atari en 2.
+
+Si Blanco empuja en A, Negro puede bloquear en B, y Blanco está demasiado falto de libertades para hacer atari en C.
+
+**Variante 126** (para Negro 105)
+
+[v5-126]
+
+Conectar en Negro 105 como en la partida (3 en esta variante) parecía extraño, pero era la jugada más eficiente (porque preparaba una respuesta fuerte a A para más adelante).
+
+Si Negro juega en otra parte —en 1, por ejemplo—, Blanco resucita sus piedras muertas con 2 y 4.
+
+Bloquear en Negro 1 es bastante grande, pero Blanco 2 es aún más valiosa.
+
+## Si no puedes triunfar, muere con gloria
+
+**Diagrama 21** (jugadas 106–117)
+
+[d5-21]
+
+Con las jugadas de Negro A a 117 la situación de Blanco mejoró. Blanco iba por delante, pero la partida estaba reñida. El final de partida de Gu Li de Blanco 106 a 112 fue incisivo, y para Negro defender en Negro 113 era inevitable.
+
+El hane de Blanco 116 era una jugada de final en sente, y si Blanco no hubiera jugado ahí, la bajada de Negro en Blanco 116 también habría sido sente más tarde. Negro 117, sin embargo, era muy arriesgada.
+
+Lee debió de sentir que iba por detrás, así que intentó complicar la partida. En realidad, fue una jugada excesiva, pero si no se castiga rápidamente este tipo de jugada excesiva, puede convertirse fácilmente en una buena jugada.
+
+Ya hemos hablado de que el jugador que va por detrás necesita hacer jugadas inesperadas y buscar la forma de cambiar el rumbo. En coreano, esto se llama «sacudir» la partida, y Lee Sedol es un maestro en ello.
+
+Sin embargo, la altitud parece haber afectado una vez más al juicio de Lee. No iba tan por detrás como pensaba, y era demasiado pronto para medidas tan desesperadas.
+
+Si hace una jugada excesiva, le da al rival la oportunidad de asestar un golpe definitivo. Es mucho mejor y más eficaz (aunque más difícil) complicar la partida poco a poco, mientras se baila justo fuera de su alcance. Si de verdad cree que no puede triunfar, muera con gloria, pero resérvelo como último recurso.
+
+**Variante 127** (para Negro 113)
+
+[v5-127]
+
+Si Negro no defiende su territorio de arriba, Blanco 4 y 6 resultan molestas para Negro.
+
+A continuación A y B son miai, y la pérdida es demasiado grande para que Negro pueda tolerarla.
+
+**Variante 128** (para Blanco 116)
+
+[v5-128]
+
+En lugar de Blanco 116 como en la partida (9 en este diagrama), el atari de 1 es otra táctica posible para Blanco.
+
+Si Negro ignora Blanco 1 (para jugar Negro 2, por ejemplo), el aji de Blanco en las inmediaciones de 3 se reaviva, y Blanco puede aspirar más tarde a la secuencia de 3 a 9.
+
+Con las jugadas hasta 9, Blanco tiene una cómoda ventaja, así que 1 es sente en el lado izquierdo.
+
+**Variante 129** (para Negro 117)
+
+[v5-129]
+
+Si Negro conecta sólidamente en 1, que es la jugada correcta, la partida seguirá muy reñida.
+
+Con las jugadas hasta 4, Blanco va ligeramente por delante.
+
+## Prepara amenazas de ko antes de lanzarte al ko
+
+**Diagrama 22** (jugada 118)
+
+[d5-22]
+
+El contacto de Blanco en 118 fue afilado como una navaja. Cuando se jugó, daba la impresión de que la partida estaba a punto de ponerse muy difícil para Negro, y de que Negro se vería obligado a abandonar pronto.
+
+El propósito de Blanco 118 era preparar algunas amenazas de ko grandes antes de iniciar el combate de ko en A. Cuando se tiene tiempo para hacerlo, es mucho mejor considerar de qué tipo de amenazas de ko se dispone antes de iniciar un ko. Si no tiene suficientes amenazas de ko del tamaño necesario, busque la forma de crear algunas en sente.
+
+**Variante 130** (para Blanco 118)
+
+[v5-130]
+
+Si Blanco conecta pasivamente en 1, Negro 2 salva unos cuantos puntos valiosos. ¿Puede Blanco jugar así?
+
+**Negro:**
+
+Parte inferior derecha: 40, lado izquierdo: 21, y lado superior: 19.
+
+Total: *80 puntos*.
+
+**Blanco:**
+
+De la parte inferior izquierda al centro: 35, parte superior izquierda: 26, lado derecho: 8, y 7,5 de komi.
+
+Total: *76,5 puntos*.
+
+Le toca jugar a Blanco, y Blanco tiene más potencial en el centro, pero no podemos decir que lleve una ventaja segura.
+
+Después de contar, vemos también que insistir en Negro A era lógico, aunque en este caso fuera demasiado.

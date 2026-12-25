@@ -1,0 +1,253 @@
+# Marzo (3): La fortuna favorece a los audaces
+
+**Diagrama 9** (jugada 38)
+
+[d3-9]
+
+Al pasar a jugar en Negro A, Negro proponía implícitamente un canje. Blanco 38 aceptó el trato con vigor.
+
+**Variante 48** (para Blanco 38)
+
+[v3-48]
+
+Si Blanco responde en 1, Negro jugará de 2 a 6 y la piedra en A podría ayudar a Negro a atacar el grupo de Blanco en el lado derecho.
+
+Este era el plan de Lee, pero Gu tenía otras ideas.
+
+**Variante 49** (para Blanco 38)
+
+[v3-49]
+
+Echarse atrás en Blanco 1 es demasiado tranquilo en este caso. En cuanto Negro toma el punto vital en 2, el grupo de Blanco se debilita. Empujar y cortar con Blanco 3 y 5 no funciona, porque Negro puede manejar la situación con las jugadas hasta 8.
+
+Si el intercambio de Negro A por Blanco 1 no estuviera en el tablero, Blanco podría capturar ahora Negro 4 con B. En este caso Blanco no puede hacerlo, así que está en apuros.
+
+Si Blanco corta en B en lugar de 5, Negro conecta en Blanco 5 y hace miai C y D.
+
+## Lucha por el sente
+
+**Diagrama 10** (jugadas 39–43)
+
+[d3-10]
+
+El corte de Blanco en 40 fue una respuesta enérgica, y de repente la batalla se volvió complicada e intensa.
+
+Negro 43 parece una jugada excesiva, pero Lee probablemente pensó que combatir así era inevitable. Era también una lucha por el sente, porque los dos jugadores querían ser el primero en volver al lado izquierdo.
+
+**Variante 50** (para Negro 41)
+
+[v3-50]
+
+Si Negro transige con 1 y 3, Blanco estará encantado de tomar el sente con 2 e invadir el lado izquierdo.
+
+Esto es demasiado fácil para Blanco.
+
+**Variante 51** (para Negro 43)
+
+[v3-51]
+
+Después de Blanco A (42), Negro sigue sin poder transigir con 1 y 3, porque de nuevo Blanco tomará el sente e invadirá a la izquierda.
+
+Blanco también podrá invadir en B más adelante, porque su grupo de abajo a la derecha está estabilizado.
+
+## Déjate llevar por la corriente
+
+**Diagrama 11** (jugadas 44–57)
+
+[d3-11]
+
+El combate se recrudeció con Blanco 44 y 46, y Negro 47 fue la única jugada para Negro.
+
+Negro 47 y 49 trabajaron en tándem, y las piedras siguieron una calle de sentido único hasta 57. Hay momentos para resistir o buscar variantes novedosas, pero también hay momentos para simplemente esperar y dejarse llevar por la corriente.
+
+**Variante 52** (para Negro 47)
+
+[v3-52]
+
+Negro no puede permitirse sacrificar las dos piedras marcadas con 1 y 3, porque pierde todo el territorio de la esquina y no obtiene a cambio suficiente influencia en el centro.
+
+**Variante 53** (para Negro 55)
+
+[v3-53]
+
+Si Negro conecta en 1 para capturar la esquina, Blanco jugará de 2 a 10.
+
+Negro puede iniciar un combate de ko con las jugadas A a C, pero para Blanco es un ko de pícnic.
+
+Este es un mal resultado para Negro, así que Lee lo evitó.
+
+**Variante 54** (para Negro 57)
+
+[v3-54]
+
+Si Negro intercambia 1 por Blanco 2 y después conecta en Negro 3, la colocación en Blanco 4 es un buen tesuji.
+
+Después de Blanco 6, Negro no puede hacer atari en A porque le faltan libertades, así que Negro está en apuros.
+
+## Usa el ko para resistir
+
+**Diagrama 12** (jugadas 58–61)
+
+[d3-12]
+
+Cuando se encuentre en una situación difícil, crear una forma de ko puede ser una manera poderosa de resistir. Como puede ver a continuación, la naturaleza precisa del ko importa. Negro 61 creó una forma flexible y resistente.
+
+**Variante 55** (para Negro 61)
+
+[v3-55]
+
+Si Negro se apresura a capturar la esquina con 1 y 3, Blanco puede hacer un ko algo distinto con 4.
+
+Para Negro es difícil disputar este ko de dos etapas, porque en esta variante Blanco captura primero.
+
+A veces puede haber un mundo de diferencia entre un ko en el que usted captura primero y un ko en el que tiene que encontrar la primera amenaza.
+
+## Haz las paces cuando estés aislado
+
+**Diagrama 13** (jugadas 62–68)
+
+[d3-13]
+
+Las jugadas de Blanco 62 a Blanco 68 fueron una táctica brillante. Gu percibió en el aire el sabor acerado del peligro y transigió. Blanco todavía podía iniciar un ko tanto en A como en B, así que era flexible. Como exhorta el seco ingenio de Baltasar Gracián en el *Oráculo manual y arte de prudencia*: «No aprehender fuertemente. Todo necio es persuadido, y todo persuadido necio, y cuanto más erróneo su dictamen, es mayor su tenacidad».
+
+**Variante 56** (para Blanco 62)
+
+[v3-56]
+
+Si Blanco juega 1, Negro puede intercambiar las jugadas de Negro 2 a Blanco 7 antes de bloquear en Negro 8.
+
+Esto lleva a una complicada carrera de libertades, que es arriesgada para Blanco.
+
+Si Blanco juega 7 en Negro 8, Negro A captura limpiamente las piedras marcadas.
+
+**Variante 57** (para Blanco 62)
+
+[v3-57]
+
+Blanco puede iniciar un ko con 1, pero es demasiado pronto para hacerlo ahora.
+
+Blanco no tiene suficientes amenazas de ko y esta vez es Negro quien consigue capturar primero en el ko (a diferencia de la Variante 55).
+
+Además, es un ko de dos etapas que favorece a Negro. Esto significa que Blanco tendrá que gastar tres jugadas para eliminar el ko.
+
+Si Blanco conecta en A, Negro jugará de B a D.
+
+**Variante 58** (para Negro 63)
+
+[v3-58]
+
+Si Negro se repliega con 1, Blanco puede vivir en sente con las jugadas hasta Negro 5.
+
+Recuerde que Negro no quiere dar el sente a Blanco, porque este lo usará para invadir el monte Fuji.
+
+**Variante 59** (para Negro 63)
+
+[v3-59]
+
+Quizá algunos lectores se pregunten si Negro puede salvar sus piedras marcadas con 1.
+
+Blanco puede mantener a Negro encerrado con Blanco 2 y 4 porque 6 es sente. Después de Blanco 6, A y B son miai.
+
+Si en lugar de Negro 5 Negro intenta ganar más libertades bajando a C, Blanco simplemente le quita libertades a Negro desde fuera, empezando en 5. Blanco ganará la carrera de libertades por una libertad.
+
+**Variante 60** (para Negro 65)
+
+[v3-60]
+
+Si Negro hace atari en 1 en lugar de jugar 65 como en la partida, Blanco puede jugar de 2 a 12.
+
+Blanco 6 y 8 son una combinación incisiva, y Negro está en serios apuros después de Blanco 12, porque A y B son miai para Blanco.
+
+**Variante 61** (para Blanco 66)
+
+[v3-61]
+
+Alargar en Blanco 1 no es posible.
+
+Negro 2 y 8 son jugadas fuertes, y si Blanco sigue combatiendo con la secuencia hasta 19, se encuentra en una situación peligrosa.
+
+Las piedras marcadas de Blanco quedan capturadas y su grupo de la esquina inferior derecha también está en apuros.
+
+Además, hay un punto de corte en A.
+
+## Cuidado con la indigestión al comer piedras
+
+**Diagrama 14** (jugadas 69–73)
+
+[d3-14]
+
+Negro intercambió el atari en 69 por Blanco 70 para definir la posición lo mejor que pudo. Sin embargo, no tenía manera de arreglarlo todo con una sola jugada, porque quedaba mal aji en A y en B.
+
+Negro 71 fue la jugada correcta para atacar las piedras marcadas y, a primera vista, parecía que Negro llevaba ventaja. En realidad, sin embargo, la partida ya era favorable para Blanco.
+
+Cuando juegue para tragarse piedras, tiene que estar atento a este tipo de situación. Si no puede digerirlas por completo, se quedará con un malestar en el estómago que será un lastre para usted.
+
+Blanco 72 fue un sondeo, y alargar tranquilamente con Negro 73 dejó claro que la esquina era territorio de Negro.
+
+**Variante 62** (para Negro 69)
+
+[v3-62]
+
+Si Negro hace atari en 1, Blanco iniciará un ko con 2.
+
+Aunque Negro puede ganar el ko con 5, Blanco obtiene compensación con 4 y 6, y todavía hay ruidos de fondo en la esquina inferior derecha.
+
+Blanco puede iniciar otro ko en A más adelante, así que esta variante le revuelve el estómago a Negro.
+
+**Variante 63** (para Blanco 72) – 5, 11, 17 en 1; 8, 14, 20 en 2
+
+[v3-63]
+
+Después de Negro 71 en la partida, empezar un combate de ko con Blanco 1 sigue siendo prematuro.
+
+A Blanco le faltan amenazas de ko y Negro todavía tiene amenazas locales cerca de A.
+
+**Variante 64** (para Blanco 72) – 7 en a; 10 en 4
+
+[v3-64]
+
+Blanco también puede pensar en 1 y 3, que llevan a otro complicado combate de ko.
+
+Blanco 11 es una jugada ingeniosa que crea un doble ko, y Negro necesita resolver el primer ko con 12.
+
+Al final Blanco ganará el ko, pero Negro podrá jugar dos veces seguidas como compensación.
+
+El resultado hasta Negro 16 es jugable para Negro, que puede definir el lado derecho con 12 y reducir su delgadez en el lado izquierdo.
+
+Esto significa que es demasiado pronto para iniciar un ko con Blanco 1.
+
+**Variante 65** (para Negro 73)
+
+[v3-65]
+
+Si Negro responde a Blanco A con Negro 1, Blanco jugará 2 y 4, y habrá algo de mal aji después de jugadas como B, C y D más adelante.
+
+Usar Negro 5 para cortar en E entraría en los planes de Blanco. Blanco iniciaría un ko con D, lo que sería un serio problema para Negro.
+
+La tranquila respuesta de Negro en F (73) en la partida fue mejor.
+
+## No uses la fuerza para rodear territorio
+
+**Diagrama 15** (jugadas 74–86)
+
+[d3-15]
+
+Blanco 78 aspiraba a explotar el aji de la esquina, y Negro 79 fue interesante. Lee no quería que Blanco pudiera capturar Negro A en sente, pero no está claro que intercambiar 79 por Blanco 80 fuera bueno para Negro, porque Blanco se volvió aún más poderoso. La invasión de Blanco, largamente esperada, llegó con 86. Usó su considerable influencia en el lado superior (marcada) para invadir y combatir, en lugar de para rodear territorio inmediato.
+
+**Variante 66** (para Blanco 86)
+
+[v3-66]
+
+Si Blanco alarga con 1, saltar a Negro 2 se convierte en una excelente jugada preventiva y Blanco pierde su oportunidad de invadir.
+
+Negro 2 además reduce con prudencia la influencia de Blanco en el lado superior.
+
+**Variante 67** (para Blanco 86)
+
+[v3-67]
+
+La mayoría de los jugadores pasan por una etapa de aprendizaje en la que se centran en rodear territorio directamente. Esos jugadores quizá queden satisfechos con el territorio de Blanco en el lado superior después de las jugadas 1 a 5, pero es una estrategia ineficiente.
+
+Blanco no obtiene un rendimiento adecuado de las muchas piedras que ha invertido en el lado superior, y provocar el refuerzo de Negro en 2 es un precio muy alto por Blanco 1.
+
+Si lo duda, compare esta variante con el resultado posterior de la partida. Vea, por ejemplo, el Diagrama 17.

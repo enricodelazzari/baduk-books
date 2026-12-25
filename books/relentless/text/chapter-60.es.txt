@@ -1,0 +1,205 @@
+# Julio (1): Lu’an
+
+**27 de julio de 2014, Lu’an, Anhui, China:** *Gu Li 9 dan (Negro) contra Lee Sedol 9 dan*
+
+**Diagrama 1** (jugadas 1–178)
+
+[d6-1]
+
+## Lu’an
+
+La sexta partida del Jubango se celebró en Lu’an, Anhui, China, el 27 de julio de 2014. Gu Li llevó negras.
+
+La partida se jugó en las montañas Dabie, un parque nacional y concurrido destino de vacaciones en las afueras de Lu’an. Por suerte para ambos jugadores, ¡la altitud no tenía nada que ver con la de Shangri-La!
+
+Entre la quinta y la sexta partida hubo un descanso de dos meses, a causa del Mundial de fútbol de 2014. A los chinos les gusta el fútbol tanto como el go, así que el patrocinador decidió no programar ninguna partida en junio. Sin duda, Gu agradeció poder entregarse a otra de sus grandes pasiones.
+
+Lee Sedol ganaba el encuentro por 3–2, tras una angustiosa partida en las montañas de Shangri-La.
+
+Como Gu acababa de perder una partida «ganada», estaba sometido a una gran presión por parte de los medios y los aficionados chinos.
+
+Vimos antes que Lee no jugó muy bien en la cuarta partida, que se disputó en su propia casa, en Corea. El peso de las expectativas en Corea lo sometió a una presión considerable, porque todos allí esperaban que ganara.
+
+Esta partida era más importante para Gu, porque al ganarla empataría la serie a 3–3.
+
+Al comienzo de un encuentro largo, evidentemente no es ideal perder, pero uno puede permitirse ceder una o dos partidas. Sin embargo, a medida que la contienda se acerca a su final, la situación se vuelve cada vez más angustiosa con cada nueva derrota. Psicológicamente hablando, quedan menos oportunidades de recuperarse, así que aumenta lo que está en juego.
+
+## La apertura paralela
+
+**Diagrama 2** (jugadas 1–5)
+
+[d6-2]
+
+Gu decidió combinar un punto estrella en Negro 1 con un cierre de esquina en 3 y 5. Esta apertura equilibrada y popular ha resistido la prueba del tiempo; tanto, que se la llama sencillamente «apertura paralela».
+
+En el capítulo 5 (mayo) hablamos del cierre desde el punto estrella, pero todavía no hemos prestado mucha atención a este cierre estándar, que se apoya en los puntos 3-4 y 5-3 (Negro 3 y 5).
+
+A diferencia del cierre desde el punto estrella, el cierre desde el punto 3-4 reclama el territorio de la esquina en dos jugadas.
+
+Este cierre de esquina suele conducir a una partida estable y territorial. Es menos activo que las aperturas de estilo chino o el Sanrensei, y cuando Negro juega esta apertura cuenta con una partida más larga y lenta.
+
+Cuando el cierre estándar se combina con el punto estrella de Negro 1, reúne lo mejor de ambas formaciones: la flexibilidad del punto estrella y la estabilidad del cierre de esquina. Por eso decimos que la apertura paralela es equilibrada.
+
+La principal dirección de desarrollo del cierre estándar es hacia el lado derecho (en torno a A o B), más que hacia el lado inferior. Esto se debe a que el cierre es «más alto» por el lado derecho que por abajo.
+
+Se puede ver imaginando una caja esbozada por Negro 3, 5, A y C. La caja resultante es en conjunto más alta que la que esbozan Negro 3, 5, D y E. Esto significa que, en este caso, Negro tiene más potencial en el lado derecho; pero si 3 y 5 se trasladaran a F y G, el lado inferior pasaría a ser la dirección principal.
+
+Aunque este cierre tiene más potencial en el lado derecho, es más fuerte hacia abajo. Esto se debe a que la formación es sólida y compacta en su orientación hacia el lado inferior.
+
+Piense en el cierre como si fuera una espada. La punta, bien afilada, mira hacia abajo, mientras que la empuñadura está en Negro 3. Es peligroso acercarse demasiado a la punta y más fácil hacer contacto con la empuñadura, en torno a G o H. Esta analogía vale también para el cierre desde el punto estrella.
+
+Esto significa que, después de Negro 5, el lado inferior le interesa a Blanco menos que los otros tres lados, porque no conviene jugar demasiado cerca de la fuerza y el potencial de abajo ya está limitado por 5.
+
+## Controla las opciones
+
+**Diagrama 3** (jugada 6)
+
+[d6-3]
+
+Hasta alrededor de 2006, muchos jugadores consideraban que dividir el lado derecho en A era prácticamente la única jugada en esta formación. Sorprendentemente, esta doctrina había imperado durante décadas.
+
+Sin embargo, desde 2008 aproximadamente, la aproximación con Blanco 6 se ha vuelto más habitual que A.
+
+Cuando Blanco juega 6, busca conservar la iniciativa y controlar las opciones de Negro en el lado derecho. Esto lleva a una apertura más activa y complicada para ambos jugadores (en comparación con jugar Blanco 6 en A).
+
+Negro puede elegir la carta que quiera, pero está jugando la mano que ha repartido Blanco.
+
+**Variante 1** (para Blanco 6)
+
+[v6-1]
+
+Dividir el lado derecho con Blanco 1 sigue siendo posible, y hace miai las extensiones a uno y otro lado.
+
+Esto lleva a otra partida.
+
+La razón por la que se ha vuelto menos habitual jugar en Blanco 1 es que Negro puede elegir más tarde entre jugadas como A, B y C, según cómo se desarrolle la partida.
+
+De momento, Negro se aproximará en torno a 2, con la idea de volver al lado derecho más adelante, después de ver cómo responde Blanco arriba a la izquierda.
+
+Esta idea quedará más clara en las variantes que siguen.
+
+**Variante 2** (para Blanco 6)
+
+[v6-2]
+
+Por ejemplo, una opción es tomar el territorio de la esquina con Blanco 3. Es una respuesta natural arriba a la izquierda, pero Negro tiene pensado intercambiar las jugadas iniciales del joseki de la avalancha, desde 4 hasta Blanco 7, y luego hacer tenuki para presionar a Blanco con Negro 8.
+
+Extender hasta Blanco 9 también es natural, pero presionar a Blanco hacia el borde con Negro 10 y 12 es una técnica que Negro ya había previsto emplear.
+
+Es previsible la continuación hasta Negro 18, y Negro tiene buenas continuaciones en torno a A, B y C. A Blanco le gustaría seguir en B, C, D o E, pero solo puede elegir una jugada.
+
+Como Negro tiene muchas opciones y un gran potencial desde el lado superior hasta el centro, la posición es como una definición de manual de *amplio*.
+
+Pero, más que amplia, esta variante es sencillamente mejor para Negro.
+
+**Variante 3** (para Blanco 6)
+
+[v6-3]
+
+Jugar en contacto con Blanco 9 es una solución improvisada, con la intención de contrarrestar la estrategia de Negro en la variante anterior.
+
+Negro 10 es una buena forma de resistir, pero Blanco todavía puede manejar la situación con las jugadas hasta 15.
+
+Como Negro aún puede jugar en contacto en A más tarde —y responder a B con las jugadas C a E—, Blanco tiene aquí una secuencia mejor.
+
+**Variante 4** (para Blanco 6)
+
+[v6-4]
+
+Primero, veamos cómo funciona Blanco 13.
+
+Si Negro alarga con solidez en 14, Blanco apunta a cortar en 15. El resultado hasta Blanco 17 es mejor para Blanco, porque la piedra marcada y Negro 16 quedan capturadas.
+
+En otras palabras, Blanco 13 es un tesuji que hace miai Negro 14 y Blanco 15.
+
+**Variante 5** (para Blanco 6)
+
+[v6-5]
+
+Jugar en contacto con Blanco 13 es más ligero, y es una expresión más refinada de las ideas que había detrás de 13 en la variante anterior.
+
+Si Negro aun así baja en 14, el resultado hasta Blanco 15 es ligeramente mejor para Blanco, porque aquí no está presente el aji que vimos en la Variante 3.
+
+Si Negro continúa con A a C, Blanco defenderá en D y su grupo quedará más fuerte que antes.
+
+Una vez que Blanco se estabiliza abajo a la derecha, queda al descubierto la delgadez de Negro en torno a E.
+
+**Variante 6** (para Blanco 6)
+
+[v6-6]
+
+Si Negro conoce el plan de Blanco, debe resistir con Negro 14 y forzar en sente con 16 antes de defender la esquina en 18.
+
+Hasta Blanco 19, el resultado local es igualado. Este es un ejemplo de la evolución del joseki.
+
+Si Negro juega más tarde las jugadas A a C, Blanco puede hacer contra-atari en D y aplastar la incursión.
+
+No obstante, la mayoría de los profesionales todavía prefiere aproximarse en E, como en el Diagrama 3, para evitar por completo esta situación.
+
+**Variante 7** (para Blanco 6)
+
+[v6-7]
+
+Alargar con firmeza hasta Negro 10 es flojo en esta situación.
+
+Blanco estará encantado de hacer forma con 11, y a Negro le resulta más difícil que antes presionarlo hacia el borde.
+
+Si Negro juega más tarde hane en A, Blanco adoptará una política de tierra quemada desde Blanco B hasta Negro E, tras lo cual puede jugar en otra parte.
+
+Puede tener en cuenta esta táctica cuando el rival ataque piedras ligeras con jugadas prematuras como A.
+
+Si Negro hace atari en F (después de las jugadas de Negro A a E y del tenuki de Blanco), el espíritu de lucha exige que Blanco siga quemando la tierra con G y haga tenuki una vez más.
+
+En lugar de F, Negro G es una continuación más fuerte, pero Blanco está preparado para responder con flexibilidad en H. Esto hace miai F e I.
+
+**Variante 8** (para Blanco 6)
+
+[v6-8]
+
+El hane y la conexión de Negro 10 y 12 también son demasiado blandos con Blanco.
+
+Hasta Blanco 13, Blanco se estabiliza con una forma ideal en el lado derecho y queda mucho más grueso y poderoso que en las variantes anteriores.
+
+Como el grupo de Blanco abajo a la derecha es grueso, a Negro le será más difícil manejar el marco que está desarrollando en el lado superior.
+
+**Variante 9** (para Blanco 6)
+
+[v6-9]
+
+Cerrar la esquina superior izquierda con Blanco 1 lleva a otra partida.
+
+Antes era habitual que Negro desarrollara el lado derecho en torno a Blanco 3 en esta situación, pero Negro 2 concuerda más con el estilo de juego contemporáneo.
+
+Si Negro juega en Blanco 3 (en lugar de Negro 2), Blanco puede aproximarse desde el lado más amplio, en Negro 2; y si siguen Negro A y Blanco B, Blanco construirá una posición en el lado superior para desafiar el lado derecho de Negro.
+
+Este es otro ejemplo de cómo el énfasis del juego se ha desplazado hacia una mayor atención a todo el tablero y menor a los desarrollos locales ideales. Lo comentaremos con más detalle en el capítulo 7 (agosto).
+
+Continuamos...
+
+**Variante 10** (para Blanco 6)
+
+[v6-10]
+
+Si Negro juega para desarrollar el cuadrante inferior derecho con las jugadas 4 a 8, Blanco se deslizará hacia la esquina con 9 y se estabilizará cómodamente.
+
+Antes era muy habitual que Negro se aproximara a la jugada con la que Blanco divide en A desde el lado de su cierre marcado, con Negro 6.
+
+Esta forma de pensar busca desarrollar el potencial del cierre de esquina, pero no es necesariamente la mejor, porque Blanco A ya ha reducido el potencial de Negro en el lado derecho.
+
+Blanco puede estabilizar sus piedras en el lado derecho mientras toma territorio y socava un poco, con Blanco 9, el grupo de Negro de arriba a la derecha.
+
+Negro no puede completar fácilmente su moyo en el lado inferior, porque Blanco puede invadir más tarde en B o en C.
+
+**Variante 11** (para Blanco 6)
+
+[v6-11]
+
+Los cierres de esquina no solo crean potencial, sino que también almacenan fuerza al establecer una base compacta y sólida.
+
+Cuando Negro se aproxima en 4, piensa más en usar la fuerza almacenada en las piedras marcadas que en desarrollar su potencial en el lado derecho.
+
+Blanco 5 no amenaza el cierre de esquina de Negro porque este ya es fuerte, así que Negro desarrollará el cuadrante superior derecho con 6. Como Negro apunta después a presionar a Blanco con las jugadas A a C, saltar a 7 es natural.
+
+En comparación con Blanco 9 de la variante anterior, 7 en esta variante es más pequeña y está más constreñida. Esto se debe a que el cierre estándar agarra la esquina con más fuerza que el cierre desde el punto estrella (ambas piedras están en la tercera línea), de modo que a Blanco le cuesta estabilizarse cómodamente en el lado derecho.
+
+En lugar de Blanco 5, Blanco debería jugar en contacto en D, pero aun así la dirección de juego exige Negro 4.

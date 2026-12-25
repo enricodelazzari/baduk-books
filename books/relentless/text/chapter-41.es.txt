@@ -1,0 +1,399 @@
+# Abril (2): Nunca subestimes el grosor
+
+**Diagrama 7** (jugadas 26–27)
+
+[d4-7]
+
+Blanco creó con 26 una forma extremadamente gruesa, y fue necesario reforzar la posición de Negro en el lado inferior con 27. Fue un clásico intercambio de territorio por fuerza. Muchos jugadores de go cuestionaron este resultado y pensaron que era mejor para Negro, pero la mayoría de los profesionales que seguían la partida (incluido el autor profesional) lo valoraron como igualado porque:
+
+1. Negro tiene que defender en 27, así que Blanco toma el sente.
+
+2. Negro partía con cuatro piedras en esta zona, mientras que Blanco solo tenía una, así que cabe esperar que Negro acabe con más provecho que Blanco en esta parte del tablero.
+
+3. Incluso después de Negro 27, la posición de Negro en el lado inferior sigue siendo débil, debido a la fuerza del grupo grueso de Blanco. Por ejemplo, a Blanco le será fácil invadir más tarde en A.
+
+4. Como Negro todavía está débil en el lado inferior, la esquina inferior izquierda de Blanco es en realidad mucho más grande de lo que parece. Negro no puede esperar invadir en B sin provocar un severo contraataque, y Blanco puede ampliar la esquina en sente hostigando más tarde a Negro (vea la Variante 27).
+
+5. Como el grupo de Blanco en la parte inferior derecha tiene buen potencial de ojos, es mucho más poderoso de lo que sería un simple muro. Es más que un muro: es grosor. Extender a lo largo del lado inferior es menos importante para este tipo de grupo, porque no hay urgencia por crear una base (piense en espacio para ojos).
+
+6. Aunque Negro 27 reduce el potencial del grosor de Blanco, Negro tampoco tiene un potencial digno de mención. El grosor de Blanco convierte el lado inferior en una tierra de nadie, donde ninguno de los dos puede esperar hacer muchos puntos. Entretanto, la esquina inferior derecha está definida, en su mayor parte sobre la tercera línea. La piedra negra en Negro C está ligeramente sobreconcentrada.
+
+7. Blanco tiene potencial en el lado izquierdo y en el superior, que puede desarrollar con el sente.
+
+8. Cada jugador cambió una piedra por otra (Blanco D y Negro E), pero Blanco D todavía tiene algo de aji para el final de partida, como veremos más adelante, así que la esquina inferior derecha de Negro es algo más pequeña de lo que parece.
+
+## Las aguas mansas son profundas
+
+**Diagrama 8** (jugada 28)
+
+[d4-8]
+
+Lee cerró pacientemente la esquina superior izquierda con Blanco 28. Esta jugada fue algo lenta, pero también sólida.
+
+Como todos los grupos de Blanco eran fuertes, más adelante podría combatir sin reservas. Aun así, hace falta un alto grado de destreza y una fuerza de combate explosiva para jugar bien este tipo de partida.
+
+**Variante 27** (para Blanco 28)
+
+[v4-27]
+
+Más adelante Blanco puede jugar de 1 a 3 en sente, gracias a la presencia del grosor de Blanco (marcado).
+
+Esto significa que la esquina de Blanco es más grande de lo que parece y que la fuerza de Blanco ya está dando dividendos.
+
+**Variante 28** (para Blanco 28)
+
+[v4-28]
+
+Después de la partida, Lee se preguntó si Blanco 1 y 3 habrían sido mejores. Sin duda habría sido una manera más activa de jugar, pero no podemos decir que A (Blanco 28 en la partida) fuera un error.
+
+Negro puede jugar por el territorio con 2, porque la posición de Negro en la derecha ya es bastante fuerte. Este tipo de jugada reta a Blanco a invadir y a crear un objetivo de ataque.
+
+Las jugadas hasta Blanco 3 llevarían a otra partida.
+
+## Reclama la tierra entre dos esquinas
+
+**Diagrama 9** (jugadas 29–30)
+
+[d4-9]
+
+La zona de A es un punto clave para desarrollar el cierre de esquina marcado de Blanco. Del mismo modo, el lado superior es una zona de alta prioridad para Negro B, porque el punto estrella quiere formar un moyo a ambos lados. Era evidente la ventaja de reclamar pronto con Negro 29 una finca tan codiciada.
+
+**Variante 29** (para Blanco 30)
+
+[v4-29]
+
+Sondear con Blanco 1 antes de invadir en 3 es un estilo de juego anticuado.
+
+La lógica de esta combinación es que, después de que Blanco invada la esquina en 3, Negro levantará un muro poderoso con A o con B y, en ambos casos, 2 acabará pareciendo un poco sobreconcentrada.
+
+Si Blanco invade primero la esquina y después intenta intercambiar 1 por Negro 2, probablemente Negro se resistirá jugando en contacto en C. Después de C, Negro planea responder a D con un corte cruzado en E. Seguirá un combate complicado.
+
+**Variante 30** (para Blanco 30)
+
+[v4-30]
+
+Aproximarse desde el lado derecho, con Blanco 1, delata una actitud envidiosa y es una mala idea.
+
+Negro estará encantado de desarrollar su posición en el lado superior y todavía puede aspirar a seguir atacando más adelante el grupo de Blanco de arriba a la derecha.
+
+Es mejor evitar jugar cerca de posiciones fuertes cuando no hace falta.
+
+**Variante 31** (para Blanco 30)
+
+[v4-31]
+
+Invadir la esquina de inmediato en Blanco 1 también es concebible.
+
+El resultado hasta Negro 12 no es un verdadero joseki para Negro, porque Negro A no está trabajando con eficiencia.
+
+Negro A estaría mejor en B, porque la puerta está abierta en el lado superior cerca de C; y ahora el centro y la parte superior izquierda son más importantes que el lado superior.
+
+**Variante 32** (para Blanco 30)
+
+[v4-32]
+
+Negro 4, 6 y 8 son jugadas astutas.
+
+Negro encierra a Blanco y hace un uso eficiente de Negro A, lo que es suficientemente bueno para Negro.
+
+Por eso Blanco no invadió en 1 en la partida.
+
+**Variante 33** (para Blanco 30)
+
+[v4-33]
+
+En medio de la variante anterior, si Negro juega hane en 6 sin intercambiar A por B, Blanco capturará Negro 6 con Blanco 11.
+
+El resultado hasta Blanco 15 es jugable para Blanco.
+
+Continuamos...
+
+**Variante 34** (para Blanco 30)
+
+[v4-34]
+
+Cortar en Negro 18 es una jugada excesiva, porque Blanco puede reactivar sus piedras marcadas con 21.
+
+Blanco 23 hace miai A y B, así que Negro se queda sin fuelle.
+
+En lugar de Negro 18, Negro debe alargar hasta C, dando tiempo a Blanco para conectar en Negro 20.
+
+## La defensa no es un simple escudo
+
+**Diagrama 10** (jugadas 31–43)
+
+[d4-10]
+
+Negro eligió 31 y 33 porque Negro A ya ahogaba el desarrollo de Blanco y lo presionaba en el lado superior.
+
+Blanco 34 se aproximó a Negro A y estableció una pequeña base para Blanco, lo que movió a Negro a crear su propia base con 35. Este es el flujo y reflujo del ataque y la defensa, y estas progresiones son naturales.
+
+El golpe de hombro de Blanco en 36 aspiraba a desarrollar influencia a la vez que ayudaba al grupo de Blanco de arriba a la derecha. Negro sondeó hábilmente con las jugadas de Negro 37 a Blanco 40, y jugó para reducir al mínimo la influencia de Blanco en el centro con Negro 41 a 43.
+
+Como señala Carl von Clausewitz en *De la guerra*, la defensa no es «... un simple escudo, sino un escudo formado por golpes hábilmente asestados». En la práctica, el ataque y la defensa están en delicado equilibrio y a menudo se combinan.
+
+**Variante 35** (para Negro 31)
+
+[v4-35]
+
+Exploremos cómo deben (y no deben) combinar los jugadores el ataque y la defensa en esta posición.
+
+«Atacar» con Negro 1 es una estrategia dudosa.
+
+Blanco 2 se escabulle hacia la esquina veloz como una golondrina, y Negro se ve ante la elección entre 3 y Blanco 4. Elige Negro 3 porque el lado derecho es grande.
+
+Blanco vive en la esquina en sente con las jugadas hasta Negro 7, y volar hasta Blanco 8 reduce muy bien el territorio de Negro en el lado derecho.
+
+Negro A se ha convertido en una jugada floja, y esta variante es cómoda para Blanco.
+
+Negro está pensando en atacar, pero lo hace de una manera que no se ajusta bien a las circunstancias del tablero.
+
+**Variante 36** (para Negro 31)
+
+[v4-36]
+
+El cierre alto en Negro 1 pone demasiado énfasis en la defensa.
+
+Blanco puede ampliar su espacio para ojos con 2, que hace miai Negro 3 y Blanco 4.
+
+Con las jugadas hasta Blanco 4, Blanco se estabiliza fácilmente en el lado superior.
+
+En esta variante no se aprovecha todo el potencial de Negro A, y la piedra se está debilitando. Como ninguna de estas tácticas prometía, Negro eligió sabiamente B (31) en la partida, en lugar de 1.
+
+**Variante 37** (para Blanco 36)
+
+[v4-37]
+
+Después de que Negro extienda hasta Negro A, robarle la base con Blanco 1 y 3 pone demasiado énfasis en el ataque.
+
+Aunque las jugadas de Blanco 1 a 5 dejan a Negro a la deriva y lo obligan a buscar la vida en el centro, las tácticas de Blanco no equilibran como es debido el ataque y la defensa.
+
+Negro tiene el sente para contraatacar las piedras marcadas y puede ocupar el terreno elevado con las jugadas hasta 8.
+
+Blanco 1 sería posible si las piedras marcadas fueran más fuertes, pero en este caso cede la iniciativa.
+
+**Variante 38** (para Blanco 36)
+
+[v4-38]
+
+El salto de caballo de Blanco 1 ocupa lo que a menudo es un punto clave entre dos extensiones de dos, pero en esta partida es un poco flojo.
+
+Negro amplía su base hacia el centro, empezando con 2, y su grupo queda en la práctica estabilizado con las jugadas hasta 6.
+
+Negro tiene una forma cómoda, y el potencial de Blanco en el lado izquierdo se ha reducido.
+
+**Variante 39** (para Blanco 36)
+
+[v4-39]
+
+Blanco eligió el golpe de hombro en A en la partida, pero poner el sombrero en 1 es otra estrategia poderosa.
+
+Cuando Negro sale al centro con 2, Blanco puede reforzar su propio grupo a la vez que ataca con 3.
+
+Negro 4 evita una jugada de sombrero en ese mismo punto, y las piedras siguen un ritmo agradable hasta Blanco 5.
+
+Es otra partida.
+
+**Variante 40** (para Blanco 36)
+
+[v4-40]
+
+El otro golpe de hombro, en Blanco 1, va en la dirección equivocada. Una vez más, Blanco no logra combinar como es debido las necesidades del ataque y la defensa.
+
+Cuando Negro gira en 4, el grupo marcado de Blanco se debilita.
+
+Después de las jugadas de Blanco 5 a 13, Negro juega en 14 y disminuye el valor de las piedras de Blanco de 1 a 7.
+
+Puede que Blanco 11 en este diagrama no parezca grande, pero es el punto clave del ataque y la defensa. Exploremos qué ocurre si Blanco omite esta jugada...
+
+**Variante 41** (para Blanco 36)
+
+[v4-41]
+
+Los principios fundamentales del ataque y la defensa son:
+
+1. Divide las fuerzas del rival,
+
+2. Rodea al rival y, a la inversa,
+
+3. Sigue conectado,
+
+4. Evita que te rodeen y, por último,
+
+5. Conoce tus próximas jugadas.
+
+Blanco 11 es grande, pero saltar a A era urgente.
+
+El cerco ligero de Negro en 12 parece delgado, pero si Blanco se debate por vivir como un pulpo en una olla, las posiciones de Negro que lo rodean se endurecen como la piedra con las jugadas hasta Blanco 19.
+
+Negro consolida un gran territorio en la esquina y sus piedras del centro se vuelven poderosas, mientras Blanco pasa apuros. A continuación, conectar con Negro 20 hace miai B y 22.
+
+Aunque pueda vivir, debe evitar que lo rodeen, a menos que sepa muy bien lo que está haciendo.
+
+**Variante 42** (para Negro 37)
+
+[v4-42]
+
+Limitarse a defender en Negro 1 es ingenuo. Negro está siguiendo el plan de Blanco sin pensar en lo que Blanco quiere ni buscar un contragolpe.
+
+Blanco podrá reforzar su grupo y acumular fuerza en sente, con las jugadas 2 a 8.
+
+Puede usar esa fuerza para invadir el moyo de Negro de arriba a la derecha, con Blanco 12.
+
+Entretanto, por muy orgulloso que esté de su ojo perfecto en Blanco A, el grupo de Negro está sobreconcentrado.
+
+**Variante 43** (para Blanco 38)
+
+[v4-43]
+
+Negro sondeó en Negro A en la partida, antes de defender con Negro en Blanco 1.
+
+Si Blanco resiste con 1, Negro canjeará gustosamente Negro B por el territorio de la esquina con las jugadas hasta 6.
+
+La ganancia neta de Negro es el doble de grande de lo que parece, porque el territorio de Blanco en la esquina ha desaparecido y se ha convertido en territorio de Negro en la esquina.
+
+Esta variante es mejor para Negro.
+
+**Variante 44** (para Blanco 38)
+
+[v4-44]
+
+Si Blanco intenta resistir con 1, solo conseguirá que la posición de Negro sea más fuerte.
+
+Tarde o temprano Blanco tendrá que defender en 7, y Negro aprovechará la oportunidad para contraatacar las piedras marcadas con 8 y 10.
+
+Aunque las jugadas son distintas, el resultado es parecido al de la Variante 37.
+
+Negro tiene la iniciativa y puede hacer forma en el centro con A más tarde.
+
+**Variante 45** (para Blanco 40)
+
+[v4-45]
+
+Resistir con Blanco 1 es una mala jugada, porque intercambiar 1 por Negro 2 hace más fuerte a Negro, y 4 daña Blanco A.
+
+Bloquear con Blanco 3 en Negro 4 tampoco funciona bien. Negro estará encantado de cortar en Blanco 3 y capturar Blanco B.
+
+En lugar de Blanco 3, Blanco C provoca Negro 4, Blanco D, Negro E, y Blanco A queda desperdiciada. Blanco A es más valiosa que Negro F, y Negro G será sente más adelante (porque aspira a volver a hacer atari en Blanco 3), así que Negro quedará satisfecho.
+
+## Haz territorio mientras atacas
+
+**Diagrama 11** (jugadas 44–55)
+
+[d4-11]
+
+Gu lamentó Negro 45 y dijo más tarde que debería haber sido en A. En ese caso, Blanco habría jugado 46 en B para impedir que Negro ampliara su espacio para ojos con C. Blanco 46 fue la jugada correcta después de Negro 45.
+
+El grupo marcado de Negro en el lado superior aún no estaba estabilizado, y salió saltando con 47 para conjurar el ataque de Blanco en D. En aquel momento de la partida, Blanco había desarrollado una fuerza considerable en el lado superior y en la parte inferior derecha, pero no tenía tanto territorio como Negro.
+
+Cuando tenga mucha fuerza y poco territorio, debe buscar una manera de hacer territorio mientras ataca. La mayor zona de potencial de Blanco estaba en el lado izquierdo, así que su plan ahora era desarrollar territorio atacando a Negro en el lado superior y, al hacerlo, mantener el equilibrio territorial global.
+
+Blanco 48 golpeó con firmeza un punto clave de la forma de Negro a la vez que desarrollaba el lado izquierdo. Si Blanco no hubiera jugado en 48, Negro habría dado un golpe de hombro en Blanco 48, reduciendo el lado izquierdo y estabilizando prácticamente al mismo tiempo su grupo superior.
+
+A veces hay que hacer jugadas de apariencia lenta como Blanco 48, para prolongar el ataque y preparar continuaciones potentes. Blanco 48 preparaba un potente ataque en Negro 49, así que Negro saltó él mismo a 49, anticipándose una vez más a un ataque más severo contra su dragón de arriba a la izquierda.
+
+La invasión de Blanco en 50 fue un sondeo, y Negro 51 fue la respuesta correcta. En los casos en que las piedras marcadas con cuadrados ya son relativamente fuertes, no hay tanto potencial de contraataque después de bajar a E, así que Negro 51 es mejor.
+
+Después de ver la respuesta de Negro en 51, centrada en la esquina, Blanco siguió tomando territorio mientras atacaba con 52. El dragón de Negro huyó a cielo abierto con las jugadas hasta 53, fortaleciéndose poco a poco.
+
+Blanco 54 siguió ampliando la zona de Blanco en el lado izquierdo, y Gu Li demostró su delicado sentido del juego en el centro con Negro 55, que presionaba ligeramente las piedras marcadas de Blanco en el lado superior.
+
+El péndulo del ataque y la defensa había oscilado hacia Negro, y ahora le tocaba a él atacar.
+
+**Variante 46** (para Blanco 46)
+
+[v4-46]
+
+Si en cambio Blanco defiende en 1, Negro puede hacer un peep en 4 en sente.
+
+A Lee no le gustó esta perspectiva, así que en la partida alargó con solidez con Blanco 5.
+
+**Variante 47** (para Negro 51)
+
+[v4-47]
+
+Bajar en Negro 1 no es la estrategia correcta en esta partida, porque las piedras marcadas de Blanco son difíciles de atacar.
+
+Observe cómo Lee sondeó en Blanco A antes de intercambiar B por C en la partida. Si Negro se empeña de todos modos en intentar atacar con 1 (lo que no es bueno), Blanco quizá prefiera jugar más tarde cerca de C, en lugar de B.
+
+En lugar de Negro 1, bloquear en D es casi siempre malo, porque permite que Blanco hostigue la esquina con el hane en Negro 1 y gana poco a cambio.
+
+**Variante 48** (para Negro 55)
+
+[v4-48]
+
+Jugar en Negro 1 (en lugar de 55) también es concebible, pero entonces Blanco se abrirá paso con las jugadas 4 a 12 y el dragón marcado de Negro se verá amenazado.
+
+**Variante 49** (para Negro 55) – 13 en 5; 16 en 4
+
+[v4-49]
+
+Si en cambio Negro corta a Blanco con Negro 9 y 11, Blanco iniciará un ko cortando en 12.
+
+Blanco tiene más amenazas de ko, empezando por 14, así que estará contento con este desarrollo.
+
+## El ataque es la mejor defensa
+
+**Diagrama 12** (jugadas 56–60)
+
+[d4-12]
+
+Salir saltando con Blanco 56 era típico del estilo de juego de Lee. Prefiere contraatacar en lugar de defender siempre que es posible. Blanco 56 impedía que el dragón marcado de Negro conectara con el lado derecho.
+
+Como Blanco contraatacó en lugar de limitarse a defender su grupo en A, Negro devolvió el golpe con 57.
+
+Bajar con Blanco 58 era más eficiente que limitarse a bloquear en B. Lanzaba un salvavidas a Blanco C, para que más adelante pudiera conectar por el borde o vivir en la esquina. Negro cortó en 59 y Blanco 60 fue la mejor respuesta.
+
+**Variante 50** (para Blanco 56)
+
+[v4-50]
+
+Defender en Blanco 1 es paciente, pero pasivo.
+
+Negro tomará el sente y la partida será ligeramente mejor para él después de que salte a 2.
+
+El valor de Negro 2 es que reduce el potencial de Blanco en el lado izquierdo, a la vez que fortalece el grupo de Negro en el lado inferior.
+
+Recuerde que el grosor marcado de Blanco sigue al acecho en la parte inferior derecha, esperando el momento ideal para atacar.
+
+**Variante 51** (para Negro 57)
+
+[v4-51]
+
+Si Negro intenta cortar con 1 y 3, conectar en Blanco 4 y replegarse con 6 es jugable para Blanco.
+
+Negro A quedará dañada y Negro no puede esperar separar a Blanco, porque Blanco tiene demasiadas jugadas sente como B, C y D.
+
+**Variante 52** (para Negro 57) – 9 en 1
+
+[v4-52]
+
+Cortar en Negro 3 no funciona, porque Blanco 8 es un tesuji ingenioso. Blanco irrumpe en el lado derecho con las jugadas hasta 12.
+
+Si Negro hace atari en Blanco 12 en lugar de capturar con Negro 9 (1), Blanco hará doble atari en A y Negro estará en apuros.
+
+Si Negro juega 11 en Blanco 12, tendrá que vérselas con el corte de Blanco en Negro 11.
+
+**Variante 53** (para Negro 57)
+
+[v4-53]
+
+Si Negro juega en contacto en 1 sin ningún tipo de preparación, Blanco intercambiará 2 por Negro 3 y después jugará Blanco 4 y 6 para conectar.
+
+Negro no puede esperar ganar mucho con tácticas tan burdas.
+
+Veamos cómo la preparación de Negro en la partida resolvía este obstáculo...
+
+**Variante 54** (para Blanco 60)
+
+[v4-54]
+
+La idea del intercambio de Negro A por Blanco B queda más clara después de leer la variante anterior.
+
+Una vez que Negro A está en el tablero, cortar con Negro C se vuelve mucho más eficaz.
+
+Si Blanco intenta todavía conectar sus piedras con 1, Negro no se lo permitirá.
+
+Gracias a la presencia de Negro A, Negro puede jugar hane en 4 y defender en 8 en sente, partiendo a Blanco en dos con las jugadas hasta Negro 10.
+
+Blanco está en apuros.

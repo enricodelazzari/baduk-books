@@ -1,0 +1,283 @@
+# Septiembre (5): Las cosas más simples son difíciles
+
+**Diagrama 16** (jugadas 118–131)
+
+[d8-16]
+
+Jugar la abrazadera en Blanco 120 fue un paso en falso que permitió a Negro jugar 125 en sente. Blanco tuvo que jugar una vez más en 126 para vivir. Conectar en Negro 131 fue grande, pero jugar en A habría sido ligeramente mejor.
+
+Como se lamenta Clausewitz en *De la guerra*: «Todo en la guerra es muy simple, pero hasta lo más simple es difícil».
+
+**Variante 92** (para Blanco 120)
+
+[v8-92]
+
+Blanco debería haber sacrificado una piedra con las jugadas 1 a 3 y luego haber hecho forma con 5.
+
+Ahora Blanco está completamente vivo, porque ya tiene un ojo en A y puede hacer otro en B o en C.
+
+En esta variante, si Negro corta en D, Blanco puede hacer tenuki. Esto es mejor para Blanco que la secuencia de la partida.
+
+**Variante 93** (para Negro 125)
+
+[v8-93]
+
+En lugar de cortar en A (Negro 125 arriba), 1 y 3 son una combinación de tesuji para quitarle a Blanco la forma de ojo.
+
+A Blanco le gustaría proteger su ojo respondiendo a Negro 5 con Blanco 6, pero no puede hacerlo porque Negro hará atari a las piedras marcadas con 7.
+
+**Variante 94** (para Negro 125) – 13, 19 en a; 16, 22 en 10
+
+[v8-94]
+
+En consecuencia, Blanco debería intercambiar 6 por Negro 7 y crear un ko con Blanco 8.
+
+Una vez que los jugadores toman este camino, el combate de ko es inevitable, pero Negro no tiene suficientes amenazas de ko para ganarlo.
+
+Aunque Negro capture las piedras marcadas de Blanco con las jugadas hasta Negro 23, el resultado favorece a Blanco, porque las piedras marcadas de Negro valen más.
+
+**Variante 95** (para Negro 125) – 13, 19 en a; 16, 22 en 10; 24 en b
+
+[v8-95]
+
+Si Negro se repliega a 23, Blanco recupera el ko con 24 (en b) y Negro se queda sin fuelle.
+
+Si Negro juega en otra parte, Blanco capturará las piedras de la esquina con A; y si Negro conecta en B, Blanco puede vivir con C.
+
+**Variante 96** (para Negro 125) – 13, 19 en a; 16 en 10
+
+[v8-96]
+
+Si Negro elimina el ko con 21, Blanco capturará las piedras de la esquina con 22.
+
+Aunque Negro capture más adelante las piedras blancas marcadas con A, no obtiene ganancia suficiente para remontar.
+
+**Variante 97** (para Negro 125)
+
+[v8-97]
+
+El hane de Negro 3 no funciona.
+
+Blanco puede vivir sin más con 4 y 6.
+
+**Variante 98** (para Blanco 126)
+
+[v8-98]
+
+Intentar salvar las piedras de corte de Blanco con 1 es demasiado codicioso.
+
+Negro puede simplemente alargar desde 2 hasta 8, y la piedra que Negro ya tiene en Negro A encierra a Blanco a la perfección.
+
+Blanco no puede escapar y tampoco puede ganar la carrera de libertades entre los grupos marcados.
+
+Negro puede aumentar sus libertades con jugadas como B y C si hace falta.
+
+**Variante 99** (para Negro 131)
+
+[v8-99]
+
+Negro 1 habría sido ligeramente mejor que 131 en la partida. Evaluemos la posición después de las jugadas de Negro 1 a Blanco 10.
+
+**Negro:**
+
+Lado superior: 37; lado izquierdo: 27; y lado inferior: 6.
+
+Total: *70 puntos*.
+
+**Blanco:**
+
+Parte superior izquierda: 22; parte inferior derecha: 34; parte inferior izquierda: 5; parte superior derecha: 7; y komi: 7,5.
+
+Total: *75,5 puntos*.
+
+Le toca a Negro y tiene más potencial en el centro, así que la partida está más igualada de lo que parece, pero Blanco aún tiene una pequeñísima ventaja.
+
+## Evitar las complicaciones sale caro
+
+**Diagrama 17** (jugadas 132–156)
+
+[d8-17]
+
+El final de partida continuó desde Blanco 132 hasta 144, y conectar en Negro 145 apuntaba a explotar la debilidad de Blanco en Negro 149. El contacto de Blanco en 150 fue flexible, pero el peep de Negro en 151 y la continuación hasta 155 fueron incisivos.
+
+Blanco quería conectar en A, pero hacerlo era arriesgado. El hane de Blanco 156 fue la mejor manera de manejar la situación (renunciando a A), pero solo compró un respiro pasajero al precio de unos cuatro puntos.
+
+Evitar las complicaciones rara vez sale gratis. Como observa Nicolás Maquiavelo en *El príncipe*: «Los romanos, por tanto, previendo los males cuando aún estaban lejos, siempre los remediaron ... pues sabían que la guerra no se evita así, sino que solo se aplaza para ventaja del otro».
+
+**Variante 100** (para Negro 133)
+
+[v8-100]
+
+Hay mal aji en el lado derecho.
+
+Si Negro no defiende (por ejemplo, en 133 en la partida), Blanco puede iniciar un ko con las jugadas 4 a 8.
+
+Si Negro conecta en Blanco 4, Blanco cortará en A y las piedras marcadas quedarán capturadas.
+
+**Variante 101** (para Negro 135)
+
+[v8-101]
+
+En lugar de Negro 135 (en 5 en esta variante), Negro debería haber intercambiado las jugadas de 1 a Blanco 4 en sente.
+
+Si Blanco juega hane en Negro 3, en lugar de Blanco 2, Negro puede hacer un corte cruzado en Blanco 2, y el combate resultante le vendrá muy bien a Negro.
+
+Si Blanco juega 2 y 4, como cabe esperar, Negro puede volver al lado inferior para capturar en 5.
+
+**Variante 102** (para Negro 141)
+
+[v8-102]
+
+Negro también podría jugar 141 en 1.
+
+En ese caso, Blanco 2 y 4 son sente y Blanco simplificará la partida con las jugadas hasta 6.
+
+Permitir que Blanco simplifique la posición es malo para Negro, porque va por detrás.
+
+**Variante 103** (para Negro 145)
+
+[v8-103]
+
+Negro 145 conectó en Blanco 12 en la partida, pero Negro también puede pensar en ampliar su territorio central con las jugadas 1 a 7.
+
+Sin embargo, cortar en Blanco 12 le reporta a Blanco una compensación suficiente, y el hane de Blanco en A será sente más adelante.
+
+En lugar de Negro 5, si Negro retrocede para conectar en Blanco 12, Blanco capturará Negro 3 en escalera con las jugadas de B a D.
+
+Si Negro juega 3 en B, Blanco corta igualmente en 12.
+
+**Variante 104** (para Negro 149)
+
+[v8-104]
+
+Cortar en Negro 1 también es concebible, pero es peligroso.
+
+Aunque la escalera que empieza en Blanco 2 no le funciona del todo a Blanco, aún puede manejar la situación con las jugadas hasta 12.
+
+Las piedras marcadas de Negro se verán de pronto atacadas.
+
+**Variante 105** (para Blanco 150)
+
+[v8-105]
+
+Si Blanco intenta salvar todas sus piedras con 1 y 3, Negro 4 y 6 desatan un ataque severo.
+
+Todo el grupo de Blanco está en peligro después de Negro 10, así que esta variante es demasiado arriesgada para que Blanco la contemple.
+
+**Variante 106** (para Negro 155) – 13 en a
+
+[v8-106]
+
+Si Negro da una estocada en 1, en lugar de conectar en 3 (155 en la partida), Blanco conectará con 2 y 4.
+
+Negro todavía quiere cortar con 9 y 15, pero Blanco puede hacer un sacrificio con las jugadas 6 a 16.
+
+Después de que Blanco conecte en 18, las piedras marcadas de Negro vuelven a estar en peligro.
+
+## Llévate la cabra al pasar
+
+**Diagrama 18** (jugadas 157–174)
+
+[d8-18]
+
+Alargar con las jugadas de Negro 157 a 163 fue inevitable, y Blanco conectó con 164 y 166. Negro capturó por fin las piedras marcadas al tiempo que separaba a Blanco con Negro 173. Esto hizo miai A y B, así que Blanco no podía conectar.
+
+Blanco 174 fue una defensa indirecta ejemplar: tomar una ganancia rápida antes de volver a defender el centro con más firmeza. A Negro le costaba resistirse a causa de su debilidad en torno a C y D.
+
+Las *Treinta y seis estratagemas* nos aconsejan: «Llévate la cabra al pasar». Aunque esto pueda sonar extraño a oídos contemporáneos, significa que debemos estar siempre atentos a las oportunidades de obtener pequeñas ganancias mientras llevamos adelante nuestra estrategia general. Blanco 174 fue un excelente ejemplo de ello.
+
+**Variante 107** (para Blanco 174)
+
+[v8-107]
+
+Si Blanco empuja desde atrás en 1, Negro jugará en contacto en 4 para ampliar su zona central.
+
+Sin embargo, antes de eso puede intercambiar Negro 2 por Blanco 3 en sente, y Blanco no quería que eso ocurriera.
+
+Por eso Blanco intercaló una rápida estocada en A (174) en la partida.
+
+## Quien cabalga un tigre difícilmente puede bajarse
+
+**Diagrama 19** (jugadas 175–190)
+
+[d8-19]
+
+Gu Li estaba en byo-yomi en este momento, así que tenía cinco períodos de byo-yomi de un minuto cada uno. A Lee Sedol todavía le quedaba cerca de media hora en el reloj. Gu intercambió en sente las jugadas de Negro 175 a 181 para darse más tiempo de reflexión. Su siguiente jugada era importante, así que ganar tiempo con jugadas de final en sente fue sensato.
+
+Gu estaba leyendo con cuidado el hane de Negro 183, porque si jugaba en otra parte a Negro le sería muy difícil remontar una vez que Blanco reforzara en 184.
+
+Alargar hasta Blanco 188 fue una jugada sorprendente pero poderosa. Los profesionales coreanos que seguían la partida se sorprendieron y se preocuparon cuando Lee jugó aquí, porque todavía no habían leído tan a fondo como Lee.
+
+Como Blanco jugó en 188 en lugar de A, Negro tenía que hacer que pasara algo dentro de la zona inferior derecha de Blanco. Su plan comenzó con Negro 189.
+
+Un proverbio chino nos advierte de que, cuando cabalgamos a lomos de un tigre, es difícil bajarse. A veces, una vez que uno se compromete con una acción, no puede permitirse pararse a medio camino. En este momento de la partida, ambos jugadores se aferraban con todas sus fuerzas, con los nudillos blancos, al lomo del tigre.
+
+**Variante 108** (para Blanco 186) – 12 en a
+
+[v8-108]
+
+Jugar en contacto en Blanco 1, en lugar de empujar en 3 (186), es una técnica tosca.
+
+Negro cortará en 8, y la forma de Blanco está plagada de debilidades.
+
+Si Blanco refuerza con 11 y 13, Negro jugará en contacto en 18 para capturar las piedras de corte marcadas de Blanco.
+
+**Variante 109** (para Blanco 186) – 12 en a
+
+[v8-109]
+
+Si Blanco se ocupa de sus piedras del centro con 13, Negro empujará en 14.
+
+Conectar en Blanco 15 no tiene sentido, porque Negro 16 y 18 capturan de todos modos todas las piedras marcadas.
+
+Si Blanco juega en Negro 16, en lugar de Blanco 15, Negro se dará por satisfecho con cortar en Blanco 15 y capturar las cuatro piedras de Blanco del lado inferior.
+
+**Variante 110** (para Blanco 186)
+
+[v8-110]
+
+Aunque Blanco no intercambie A por Negro en Blanco B, Negro todavía puede cortar en 14 y capturar las piedras marcadas de Blanco.
+
+**Variante 111** (para Blanco 188)
+
+[v8-111]
+
+En lugar de hacer la audaz jugada de Lee en Blanco 3 (188 en la partida), la mayoría de los profesionales cortaría en 1 para simplificar la partida.
+
+El atari de Negro 2 es la única jugada, y Blanco puede salvar Blanco A con 3 y 5.
+
+Aunque Negro capture las piedras marcadas de Blanco, Blanco tiene una cómoda ventaja de medio punto con las jugadas hasta 11.
+
+Como las partidas de este encuentro se jugaron con las reglas chinas, se usó el recuento por área. Contar con el recuento por área es un poco distinto, y en este momento parece probable que Blanco gane por 0,5 o por 2,5.
+
+La diferencia depende de quién juegue la última jugada, porque cada piedra jugada vale un punto.
+
+Por tanto, aunque demos a Blanco una ventaja de 1,5 puntos, puede que al final gane solo por medio punto, pero es una situación más cómoda que una simple ventaja de medio punto.
+
+**Variante 112** (para Blanco 188) – 5 en a
+
+[v8-112]
+
+Hacer atari en Blanco 1 es un error.
+
+Negro puede conectar con su grupo principal con las jugadas 2 a 6, y la partida dará un vuelco.
+
+En lugar de Blanco 3, podría parecer que Blanco todavía puede cortar jugando en Negro 4, pero quedará atrapado en un snapback después de que Negro haga atari en 6.
+
+**Variante 113** (para Negro 189)
+
+[v8-113]
+
+Después de Blanco A (188), si Negro juega igualmente en 1, Blanco seguirá la misma secuencia que en la Variante 111 de arriba.
+
+Blanco se ahorra dos puntos en comparación con la variante anterior, porque evita intercambiar B por C.
+
+Sin duda Blanco ganaría la partida si ocurriera esto.
+
+**Variante 114** (para Blanco 190)
+
+[v8-114]
+
+Blanco no tiene tiempo de capturar las piedras marcadas con 1 después de Negro A (189), porque Negro puede hacer un canje con las jugadas hasta 4.
+
+Negro está contento con este resultado y la partida da un vuelco.

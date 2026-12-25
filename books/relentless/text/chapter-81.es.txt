@@ -1,0 +1,341 @@
+# Septiembre (2): Aproxímate por debajo a las posiciones altas
+
+**Diagrama 5** (jugadas 17–23)
+
+[d8-5]
+
+Negro 17 era el punto vital para aproximarse al cierre alto de Blanco. Esta jugada abría continuaciones como A, B o Blanco 22. En ese sentido, Negro 17 se parece a una aproximación en salto de caballo al punto estrella: según la respuesta de Blanco, Negro puede formar una base con A, ofrecer un canje con B o deslizarse a Blanco 22.
+
+En general, aproximarse a las posiciones altas (las de la cuarta línea) jugando en la tercera línea es la técnica más flexible. Si usted se aproxima en la cuarta línea, sus continuaciones serán más limitadas, mientras que aproximarse en la segunda línea aporta poco y suele reservarse para las invasiones profundas.
+
+Debido a Negro 17, Blanco no suele saltar a C y prefiere el cierre en salto de caballo de D.
+
+Blanco hizo pinza en 18 para sacar el máximo potencial a su cierre de esquina marcado, y también porque combinaba bien con la continuación que planeaba en 20.
+
+El hane de Negro 21 fue una jugada ligera que pretendía tomar el sente para jugar a continuación en 23. Saltar a Negro 23 era de mejor estilo que poner el sombrero en E, porque apuntaba con más intención a la debilidad de Blanco en los alrededores de B y creaba a la vez una mejor relación con las piedras marcadas de Negro en el lado superior.
+
+**Variante 23** (para Negro 17)
+
+[v8-23]
+
+Cerrar la esquina inferior derecha con Negro 1 sería una manera más estable de plantear la apertura.
+
+Esta estrategia hace miai Blanco 2 y Negro 3.
+
+Si Blanco juega en 2 y permite que Negro extienda hasta 3, la posición de Negro parece algo mejor que la de Blanco.
+
+Por eso, Blanco debería jugar 2 en los alrededores de A, pero entonces Negro puede aproximarse en 17 (como en la partida real) y el intercambio de 1 por A es bueno para Negro.
+
+**Variante 24** (para Blanco 18)
+
+[v8-24]
+
+La pinza a dos puntos de Blanco 1 también es concebible, pero Blanco no suele jugar así si tiene previsto dar a continuación una patada en 3.
+
+Esto se debe a que la pinza a dos puntos da a Negro margen suficiente para jugar el flexible haengma de 4.
+
+Esta jugada diagonal crea elegantes continuaciones para Negro, como de A a C, o D (con la mira puesta después en E).
+
+Si Blanco 1 estuviera en F, estaría en el punto vital después de Negro 4, así que Negro no elegiría esta forma.
+
+En esta apertura, Negro probablemente jugaría de todos modos C y G (como hizo en la partida), pero 4 es una forma que merece la pena aprender para sus propias partidas.
+
+**Variante 25** (para Blanco 20)
+
+[v8-25]
+
+Salir saltando con Blanco 1 también es posible, pero es un poco suelto para Blanco en esta apertura.
+
+Negro puede reforzar su grupo con 2 y 4 en sente, y después salir con 6.
+
+Jugar de forma compacta con Blanco 5 amenaza con cortar más tarde con las jugadas A a C, pero el salto a Negro 6 refuerza indirectamente la debilidad. Después de Negro 6, Negro puede contestar a Blanco A con las jugadas B a D.
+
+La parte inferior izquierda todavía no es territorio de Blanco, porque Negro puede invadir más tarde en E, F o G.
+
+Una vez que Negro ha establecido una posición en el lado superior con las piedras marcadas, Blanco 1 no tiene mucho interés, porque las perspectivas de Blanco de atacar Negro H parecen escasas.
+
+Blanco 1 es más adecuada para situaciones en las que de manera convincente hace miai atacar a continuación Negro H o I.
+
+**Variante 26** (para Negro 21)
+
+[v8-26]
+
+Bajar a Negro 1 es un poco pesado en este caso.
+
+Blanco saltará con 2 y Negro tendrá que preocuparse por el punto de corte en A.
+
+Este es el plan de Blanco cuando juega la pinza firme en Blanco B y da una patada con Blanco C.
+
+## Invierte los papeles de invitado y anfitrión
+
+**Diagrama 6** (jugadas 24–32)
+
+[d8-6]
+
+Una de las *Treinta y seis estratagemas* es: «Invierte los papeles de invitado y anfitrión».
+
+En la antigua terminología militar china, al ejército que defendía su propio territorio se le llamaba *anfitrión*, mientras que *invitado* designaba a la fuerza invasora. Piense en el equipo local y el equipo visitante en el deporte.
+
+Por lo general, el anfitrión tiene ventaja, porque sus fuerzas ocupan el mejor terreno y se enfrentan a menos dificultades logísticas, pero hay ocasiones en que la naturaleza táctica de una posición permite dejar al anfitrión sin suelo bajo los pies y usurparle el papel. Ser consciente de ello puede ayudarle a detectar tales oportunidades.
+
+Invadir en Blanco 24 era en este momento la jugada más grande del tablero. Aunque Blanco hacía el papel de invitado, las piedras marcadas de Negro no eran tan fuertes, así que Blanco tenía la intención de atacarlas más tarde.
+
+Negro se mantuvo bajo con 25 en un intento de impedir que Blanco acumulara fuerza para atacar las piedras marcadas, pero 26 y 28 constituyeron una técnica inusual, aunque eficaz, para hacerlo de todos modos.
+
+Negro no quiso seguir el plan de Blanco, así que ignoró 28 y tomó el punto clave para la fuerza en Negro 29. Sin embargo, esto permitió a Blanco hacerse con el control del lugar estratégico de la esquina, y el invitado se convirtió en anfitrión con las jugadas hasta 32. Este desenlace se habría podido evitar si antes Negro hubiera jugado Negro A (17) en B.
+
+**Variante 27** (para Blanco 24)
+
+[v8-27]
+
+El contacto de Blanco 1 también es concebible, pero Negro hará de inmediato un peep en 2.
+
+El resultado hasta Negro 10 es bueno para Negro, porque el territorio de la esquina ha cambiado de manos en favor de Negro.
+
+En lugar de Blanco 3, si Blanco conecta en Negro 4, tendrá dificultades para continuar después de que Negro juegue el doble peep en A.
+
+**Variante 28** (para Blanco 24)
+
+[v8-28]
+
+Aproximarse en Blanco 1 es posible, pero es un poco blando.
+
+Con las jugadas hasta Negro 4, Negro tiene un gran moyo y ha podido fortificar sus piedras marcadas.
+
+**Variante 29** (para Negro 25)
+
+[v8-29]
+
+Jugar en contacto en Negro 1 no es una buena idea en esta situación, porque las piedras marcadas se debilitan después de Blanco 2 y 4.
+
+En lugar de Negro 1, si Negro juega el salto de caballo en A, Blanco se apoyará y acumulará fuerza con el contacto en B.
+
+**Variante 30** (para Blanco 26)
+
+[v8-30]
+
+La táctica habitual es esbozar el comienzo de una base con el contacto de Blanco 1 y la extensión hasta 5.
+
+Esto es posible, pero en este caso Blanco no quiere intercambiar 5 por Negro 6, porque eso ayuda a Negro a escapar hacia el centro y debilita el grupo de arriba.
+
+El plan de Blanco en la partida fue preparar en sente una forma flexible con A, 3, etcétera, y después tomar con B el punto clave para el espacio para ojos.
+
+**Variante 31** (para Blanco 26)
+
+[v8-31]
+
+Entrar primero en la esquina con Blanco 1 no es el orden de jugadas correcto, y es un error habitual entre los principiantes.
+
+Esto no es lo mismo que lo que hizo Blanco en la partida, porque el peep de Blanco en A ya no es sente.
+
+Blanco sale peor parado en esta variante.
+
+**Variante 32** (para Negro 27)
+
+[v8-32]
+
+Resistirse con Negro 1 no conduce a un resultado satisfactorio, porque Blanco puede desarrollar fuerza en el centro con las jugadas 2 a 6.
+
+Al hacerlo, Blanco tiene en la mira el grupo débil marcado de Negro en el lado derecho.
+
+Además aspira a atacar las piedras marcadas de Negro en el lado izquierdo (empezando, por ejemplo, con A) a medida que se extienda el combate.
+
+Girar en B es ahora una continuación provechosa para Blanco, pero si a continuación Negro salta a C, la situación general se volverá desesperada después de que Blanco ponga el sombrero en D.
+
+**Variante 33** (para Negro 27)
+
+[v8-33]
+
+Empujar y cortar con Negro 3 y 5 es una jugada excesiva.
+
+Blanco puede responder con calma con 4 y 6, y Negro no puede conectar en A.
+
+Si Negro juega una piedra en A, Blanco juega de B a D para capturarla.
+
+**Variante 34** (para Negro 29)
+
+[v8-34]
+
+Si Negro defiende la esquina en 1, Blanco planea intercambiar en sente las jugadas de 2 a Negro 5 antes de tomar el punto clave para el espacio para ojos en Blanco 6 como parte del flujo del juego.
+
+Aunque a menudo parezcan pequeños, los puntos clave para el espacio para ojos son un tipo importante de punto clave para la fuerza.
+
+Negro puede salir con 7, pero Blanco huye en compañía de su nuevo amigo con las jugadas hasta 8.
+
+La forma de Blanco en la parte inferior derecha está pensada para salir rápidamente, más que para formar una base en el pequeño espacio disponible.
+
+En esta variante, las piedras marcadas de Blanco se hacen fuertes después de 6, lo que significa que el grupo de Blanco de la parte inferior derecha también es más fuerte de lo que parece.
+
+El resultado hasta Blanco 8 es favorable para Blanco.
+
+**Variante 35** (para Negro 29)
+
+[v8-35]
+
+Si Negro intercambia 1 por Blanco 2 y después hace tenuki para jugar Negro 3, Blanco hará una forma excelente con 4.
+
+Aunque pueda parecer extraño, esta forma es mejor para Blanco que el resultado de la partida.
+
+Esto se debe a que Negro todavía debería extender hasta 5, para impedir una pinza en A, y esto da a Blanco tiempo para ocuparse de su grupo superior derecho con 6.
+
+Después, B parece un punto vital y a Negro le gustaría atacar ahí, pero C es un elegante contra-tesuji para Blanco, y el intercambio de B por C perjudica a Negro.
+
+Negro no tiene ninguna jugada especialmente fuerte contra el grupo marcado de Blanco, así que este ya está a salvo.
+
+**Variante 36** (para Negro 29)
+
+[v8-36]
+
+Negro 1 también es un punto vital, pero Blanco puede improvisar una defensa provisional intercambiando en sente las jugadas de 2 a Negro 5.
+
+Después de eso, Blanco 6 es el punto clave para la fuerza, porque afecta al espacio para ojos compartido por ambos grupos.
+
+El grupo inferior derecho de Blanco todavía no está del todo estabilizado, pero a Negro le resulta difícil atacarlo porque su grupo del lado derecho tampoco lo está. Recuerde que huir es más divertido con un amigo.
+
+Podemos considerar miai Negro 1 y Blanco 6.
+
+**Variante 37** (para Blanco 32)
+
+[v8-37]
+
+Si Blanco refuerza en 1, en lugar de extender hasta Negro 4 (Blanco 32) como en la partida, Negro golpeará el punto vital de Blanco con Negro 2, formando una base y atacando a Blanco al mismo tiempo.
+
+Este es otro ejemplo de la importancia de ser el primero en ocupar el espacio para ojos común.
+
+En comparación con la variante anterior, Negro ha tomado los dos puntos clave para la fuerza, en Negro A y en 2, y se ha hecho fuerte.
+
+Entretanto, el grupo inferior derecho de Blanco sigue sin estar del todo estabilizado y es más débil porque está rodeado de fuertes grupos negros.
+
+## Impide las formas de caja en el centro
+
+**Diagrama 7** (jugadas 33–37)
+
+[d8-7]
+
+Normalmente, después del contacto de Negro en 33, Blanco respondería localmente, así que 34 fue extraordinaria.
+
+Negro 35 asestó un duro golpe en el punto vital de las piedras marcadas de Blanco. Recuerde que, cuando quiere formar una base en el centro, necesita crear una forma parecida a una caja, así que Blanco también quiere jugar Negro 35.
+
+Al jugar en Negro 35, Negro impidió que Blanco izara una bandera. Esta jugada es muy parecida a hacer una pinza en el lado. Procure sentir cómo Negro 35 hace pinza al grupo marcado de Blanco contra las piedras marcadas de Negro.
+
+Blanco sondeó en 36, y Negro 37 suele ser la respuesta más fuerte, pero en esta partida fue dudosa.
+
+**Variante 38** (para Blanco 34) – 7 en a
+
+[v8-38]
+
+Si Blanco responde en 1, Negro intercambiará en sente las jugadas desde 2 hasta Blanco 7 (en a) y empezará a estabilizarse en el lado derecho.
+
+El hane de Negro 8 es una buena continuación, y el resultado hasta 12 es satisfactorio para Negro.
+
+El alargamiento de Negro en A será molesto para Blanco más tarde, pero si ahora Blanco corta en B, Negro hará tenuki.
+
+En lugar de Blanco 9, si Blanco corta en C, Negro intercambiará 12 por Blanco B y después encerrará las piedras marcadas de Blanco con D.
+
+**Variante 39** (para Negro 35)
+
+[v8-39]
+
+Si Negro juega hane en 1, el resultado es muy distinto del de la Variante 37.
+
+Esto se debe a que Blanco puede hacer atari en 6 en sente, y jugar en contacto en A también será sente más tarde.
+
+El grupo inferior derecho de Blanco está prácticamente vivo, así que Blanco puede sondear la esquina superior derecha en 8.
+
+**Variante 40** (para Negro 37)
+
+[v8-40]
+
+Replegarse con Negro 1 suele ser una mala táctica en esta clase de situaciones.
+
+Esto se debe a que Blanco hostigará a Negro con Blanco 2, y Negro no gana nada con la transacción. Solo protege lo que ya tiene, y por el camino acaba con menos.
+
+Después de Negro 3, Blanco A apunta a continuar en B, así que Blanco presionará a Negro en Blanco 4 con la intención de convertir más tarde A en una doble amenaza.
+
+Negro se resistirá con 5, pero Blanco puede hacer una forma sorprendentemente flexible con las jugadas hasta 10.
+
+Si Negro juega 3 como hane en C, Blanco hará atari en Negro 3 y aun así jugará Blanco 4 después de Negro B. Blanco podrá jugar más tarde A o D en sente.
+
+**Variante 41** (para Negro 37)
+
+[v8-41]
+
+El triángulo vacío de Negro 1 es otra buena manera de responder a Blanco A.
+
+Por lo general conviene elegir entre Negro 1 y B según la situación. Cuando las piedras marcadas son difíciles de atacar o el lado derecho es pequeño (como en esta partida), Negro 1 es mejor.
+
+Blanco saltará ahora en 2 y todavía tiene algo de aji en C para más tarde. Es otra partida.
+
+Esta variante es mejor para Negro que la partida.
+
+## La verdadera fuerza es ligera como una pluma
+
+**Diagrama 8** (jugadas 38–48)
+
+[d8-8]
+
+Cuando Blanco sondeó en Blanco A, esperaba que Negro respondiera en B y tenía la intención de continuar después en Blanco 46, pero cuando Negro bajó a Negro C, modificó su plan e intercambió antes en sente las jugadas desde Blanco 38 hasta Negro 45.
+
+Después de Negro 45, Blanco podía vivir en la esquina con D en cualquier momento, pero sacrificó con ligereza sus piedras marcadas con 46 y volvió a hacer tenuki para dividir a Negro con Blanco 48.
+
+Puede parecer extraño que Blanco jugara de 38 a 44 y después hiciera tenuki en lugar de hacer vida, pero lo hizo para definir la forma en la esquina antes de sacrificar las piedras marcadas, sacándoles el máximo valor. Las piedras de Blanco estaban medio vivas en la esquina y Negro no tenía tiempo de capturarlas.
+
+El salto de caballo de Blanco 48 fue un contraataque en el momento justo, que cambió el curso de la partida.
+
+Las piedras de Blanco flotaron por el tablero como copos de nieve, con tanta ligereza que se mantenían justo fuera del alcance. Blanco tomó la delantera con las jugadas hasta 48.
+
+**Variante 42** (para Blanco 38) – 20, 23 en 14; 21 en 16
+
+[v8-42]
+
+Si Blanco intercambia las jugadas de 1 a Negro 4 sin definir la forma en la esquina superior derecha, Negro podría responder de otra manera más tarde.
+
+Por ejemplo, si Blanco aun así juega 5 y 7, Negro 8 golpea el punto vital a la vez que hace miai Blanco 9 y Negro 10.
+
+Si Blanco alarga en 11, sus piedras de la esquina quedarán capturadas en un estrujamiento de la lápida con las jugadas hasta Negro 18.
+
+Negro gana con eficiencia la carrera de libertades con 24. Si a continuación Blanco juega hane en A, el sacrificio interior en B lo captura en un snapback.
+
+**Variante 43** (para Blanco 38)
+
+[v8-43]
+
+En lugar de alargar hasta Negro 12 (Blanco 11 en la variante anterior), el kosumi en 11 sigue siendo un recurso potente.
+
+Negro tiene que hacer atari en 12, y esto da a Blanco tiempo para empujar y cortar con 13 y 15.
+
+Sin embargo, girar en Negro 16 es fuerte, y el grupo marcado de Blanco muere con las jugadas hasta Negro 20.
+
+Estas variantes muestran por qué los intercambios aparentemente inusuales de la partida, desde Blanco 38 hasta 44, llegaron en realidad en el momento perfecto.
+
+**Variante 44** (para Blanco 42)
+
+[v8-44]
+
+Después de Negro A (41 en la partida), conectar en Blanco 1 sería por lo general eficaz, pero en este caso no funciona porque la posición de Negro en el exterior es demasiado fuerte (con Negro B, C y D).
+
+Empujar y jugar la abrazadera con Negro 2 y 4 es severo, y Blanco no puede hacer dos ojos en la esquina.
+
+Por lo general, Blanco podría combatir con las jugadas 9 a 13, pero Negro puede conectar por el borde con 12, y cortar en Blanco 13 tampoco funciona, así que toda la esquina quedará capturada.
+
+**Variante 45** (para Negro 43)
+
+[v8-45]
+
+El kosumi de Blanco en Blanco A (42 en la partida) era la mejor manera de hacer una forma viva (a pesar del posterior tenuki de Blanco).
+
+Atacar en Negro 1 no funciona, debido a la debilidad en Blanco 4 y a la continuación hasta 8.
+
+En lugar de capturar a Blanco, Negro descubrirá que es él quien está muerto en la esquina.
+
+**Variante 46** (para Negro 43)
+
+[v8-46]
+
+Es demasiado pronto para que Negro haga pinza en 1, porque hacerlo permitirá a Blanco conectar en 2 en sente.
+
+Después de Negro 3, Blanco está completamente vivo en la esquina y el moyo de Negro en el lado superior es delgado en los alrededores de A y B.
+
+Blanco planeaba sacrificar las piedras marcadas de todos modos, así que dar a Blanco más provecho en la esquina para atacarlas concuerda con los planes de Blanco.
+
+Si Negro no conecta en 3, Blanco cortará con Blanco en Negro 3, Negro C y Blanco D. Esto hace miai E y F, así que las piedras marcadas se salvarán.

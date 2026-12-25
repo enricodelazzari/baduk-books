@@ -1,0 +1,361 @@
+# Septiembre (1): Chongqing
+
+**28 de septiembre de 2014, Chongqing, China:** *Gu Li 9 dan (Negro) contra Lee Sedol 9 dan*
+
+**Diagrama 1** (jugadas 1–350) – 226 en 174; 227 en 188; 229, 235, 241, 247 en 223; 232, 238, 244, 258, 320 en 224; 250 en 92; 253, 332 en 1; 260 en 138; 261 en 212; 271, 277, 283, 289, 295, 301, 307, 313, 339 en 137; 274, 280, 286, 292, 298, 304, 310, 336, 341 en 252; 306 en 21; 314 en 135; 316 en 134; 317, 322 en 219; 329 en 12; 331 en 40; 334 en 239; 335 en 78; 337 en 230; 338 en 249; 340 en 299; 343 en 296
+
+[d8-1]
+
+## Chongqing
+
+La octava partida del Jubango MLily Gu contra Lee se jugó el 28 de septiembre de 2014 en Chongqing, China. Gu Li llevó negras.
+
+Chongqing, la ciudad natal de Gu, fue una de las dos sedes que los organizadores eligieron por su vínculo personal con los jugadores. La otra fue Jeung-do (capítulo 4, abril).
+
+Como hombre de la casa, Gu juega en el equipo de Chongqing, en la Liga A china, desde que comenzó el formato actual en 1999. El equipo de Chongqing ha dominado la liga, que ha ganado nueve veces hasta ahora. Ningún otro equipo ha encabezado la clasificación más de tres veces.
+
+Chongqing es un importante centro económico próximo al centro de China. La zona está muy industrializada, con una gran base manufacturera. La región ha crecido y se ha urbanizado rápidamente desde que, a finales de la década de 1990, fue designada como uno de los cuatro «municipios bajo jurisdicción directa» de China (una ciudad que equivale a una provincia).
+
+El marcador antes de esta partida era de 5–2 a favor de Lee Sedol, lo que significaba que era un kadoban y que Gu tenía que ganar para seguir en el encuentro.
+
+En la séptima partida, Gu jugó una apertura maravillosa y condujo la partida con gran fluidez hasta el medio juego. Por desgracia, hizo una jugada descuidada y Lee dio la vuelta a la partida de un solo golpe.
+
+Después de que Gu perdiera la séptima partida, el ambiente del encuentro cambió considerablemente y, lamentablemente, muchos periodistas y aficionados chinos al go perdieron el interés por el Jubango. Y es que, aunque Gu ganara las tres partidas restantes, lo máximo que podía conseguir era un empate.
+
+Gu Li, sin embargo, no tenía intención de rendirse tan fácilmente.
+
+## La apertura china alta
+
+**Diagrama 2** (jugadas 1–6)
+
+[d8-2]
+
+Gu Li empezó con la apertura china alta de Negro 1, 3 y 5 («alta» porque 5 está en la cuarta línea).
+
+Lee Sedol respondió a la apertura de Negro con una flexible formación de dos estrellas en Blanco 2 y 4, y después jugó «al estilo de Gu Li» con el cierre de esquina en 6. Estudiamos juntos esta jugada en el capítulo 5 (mayo).
+
+Si en cambio Blanco 6 estuviera en los alrededores de D, Negro podría ampliar a continuación la formación china hacia E, F o G. También podría reducir el moyo de Blanco en la zona de H. Examinamos la apertura china (baja) en el capítulo 3 (marzo), y algunas continuaciones son parecidas. Más abajo veremos algunas variantes que no tratamos antes.
+
+En la actualidad, la apertura china alta se ve rara vez en las partidas de los mejores profesionales, porque la estructura es menos flexible y más difícil de manejar que la formación china estándar (en la que Negro 5 está en A).
+
+El hecho de colocar tres piedras en la cuarta línea, con respecto al centro, hace que la china alta se parezca a la apertura de las tres estrellas (Sanrensei), pero la primera está equilibrada con más finura entre territorio e influencia. En comparación con la apertura china estándar, pone más énfasis en el centro.
+
+La razón por la que la formación alta es más difícil de manejar es que, al colocar Negro 5 en la cuarta línea, resulta más difícil convertir más tarde en territorio el moyo de Negro.
+
+Por ejemplo, si en algún momento Blanco invade en los alrededores de B o de C (que ahora mismo no son necesariamente buenas jugadas), Negro deseará que 5 estuviera en A.
+
+Sin embargo, el plan de juego de Negro es crear un moyo profundo extendiendo hacia D o E y acabar provocando a Blanco para que invada. Cuando eso ocurra, Negro atacará.
+
+Al atacar a Blanco, Negro espera conservar la iniciativa y crear territorio de forma natural, mientras Blanco pasa apuros para estabilizar sus piedras invasoras.
+
+Esta estrategia aprovecha los puntos fuertes de la apertura de Negro, que se esforzará por disimular las debilidades de la china alta jugando a lo ancho y ejerciendo sobre Blanco la mayor presión posible.
+
+**Variante 1** (para Blanco 6)
+
+[v8-1]
+
+Comentamos Blanco 1 y 3 en el capítulo 3 (marzo) y señalamos que Negro podría hacer tenuki para jugar 4 y 6.
+
+Una vez que Negro ha desarrollado un gran marco a ambos lados, con Negro A y 6, ha llegado el momento de que Blanco se aproxime en 7. Así impide que Negro dé cuerpo a su moyo jugando él mismo en Blanco 7.
+
+El salto de caballo de Negro 8 es una continuación típica cuando se juega la apertura china estándar, pero es un poco flojo cuando se combina con la china alta.
+
+Esto se debe a que Blanco 13 hace miai B y C, y Negro no tiene después ninguna continuación especialmente eficaz.
+
+Blanco puede invadir más tarde en D, así que esta variante no es tan buena para Negro como cuando juega Negro A en B.
+
+**Variante 2** (para Blanco 6)
+
+[v8-2]
+
+Cuando Negro tiene una piedra alta en Negro A, el kosumi de 8 es más eficaz.
+
+Si Blanco bloquea en B, Negro atacará en Blanco 9 y Blanco quedará demasiado pesado. Vimos una variante parecida en el capítulo 3 (marzo).
+
+Por eso, Blanco 9 es una jugada ingeniosa que pretende reducir el moyo de Negro con ligereza y evitar un ataque severo.
+
+Las jugadas de Negro 10 a 16 son naturales y muestran una posible continuación. El resultado es igualado.
+
+Defender el punto de corte mediante una escalera, con Blanco 13, es ligero y flexible.
+
+Si Blanco conecta en C en lugar de 13, Negro intercambiará 14 por Blanco 15 y hará peep con D y E antes de saltar a F. En este caso Blanco quedará pesado.
+
+**Variante 3** (para Blanco 6)
+
+[v8-3]
+
+Extender hasta el punto clave en Blanco 1 es la manera más sencilla de hacer frente a las aperturas chinas.
+
+Aproximarse en Negro 2 para frenar el incipiente moyo de Blanco es natural, pero hacer pinza en 3 no es una buena idea.
+
+Blanco pierde el sente después de 9 y Negro reducirá el potencial de Blanco en Negro 10, así que Negro queda satisfecho.
+
+En el capítulo 7 (agosto) comentamos A en lugar de Negro 8, pero como en este caso Negro puede reducir con 10, no quiere hacer más gruesa la posición de Blanco empujando en A.
+
+**Variante 4** (para Blanco 6)
+
+[v8-4]
+
+Si Blanco de verdad quiere hacer pinza en 9, antes debería intercambiar las jugadas de 3 a Negro 8.
+
+Negro juega en contacto en 4 en lugar de cerrar la esquina en A, porque Blanco ya tiene una piedra en 1 y esta secuencia lo deja ligeramente sobreconcentrado.
+
+Negro B no funciona tan bien como C para completar el territorio de Negro en la parte inferior derecha (Blanco D será molesta más tarde), pero ayuda más a reducir el potencial del moyo central de Blanco.
+
+Esta es una apertura equilibrada para ambos jugadores.
+
+**Variante 5** (para Blanco 6)
+
+[v8-5]
+
+El salto de caballo de Blanco 3 es más tranquilo y flexible.
+
+Deslizarse a Negro 4 suele ser bueno, y también es concebible extender hacia A o aproximarse a la esquina superior izquierda.
+
+En este caso Blanco ya tiene una extensión en 1, así que puede hacer tenuki si quiere, pero Negro 4 sigue estando bien.
+
+A continuación, Blanco puede elegir entre continuaciones como B, C y D, pero quizá prefiera aplazar su elección.
+
+Si Negro juega en B después de que Blanco haga tenuki, Blanco se aproximará en E y aspirará a tomar de nuevo el sente.
+
+**Variante 6** (para Blanco 6)
+
+[v8-6]
+
+Hacer pinza en Blanco 5 es una buena continuación para Blanco.
+
+Negro se meterá en la esquina con 6, pero Blanco puede encerrarlo con 7 y 9.
+
+El doble hane de Negro 10 es un tesuji para dejar tras de sí una debilidad, pero Blanco simplemente alargará en 13.
+
+Como Blanco tiene una extensión en Blanco A, su grupo del lado inferior ya es fuerte. Por consiguiente, no necesita capturar Negro 10 en una escalera con B: hacerlo solo permitiría a Negro jugar más tarde un rompeescaleras.
+
+**Variante 7** (para Blanco 6)
+
+[v8-7]
+
+Resistirse al cierre de Blanco con Negro 8 también es concebible, pero esta táctica no suele dar fruto.
+
+Blanco debería responder con 9 y 11, y si Negro captura Blanco A en una red con Negro 14, las jugadas de Blanco 15 a 19 forman una espléndida combinación para encerrar a Negro y conectar.
+
+El orden de Blanco 15 y 17 es importante. Si Blanco juega 15 en 17, Negro hará el bulto en Blanco 15, y 19 ya no funcionará.
+
+Aquí no es aconsejable jugar Negro 14 en Blanco 15, porque Blanco alargará hasta Negro 14 y Blanco B le ayudará a combatir.
+
+**Variante 8** (para Blanco 6)
+
+[v8-8]
+
+Después de Negro 8, conectar en Blanco 11 es caer en la trampa de Negro.
+
+Negro conectará por el borde con 12, y se hace necesario girar en Blanco 13. A continuación, el tope de Negro 14 amenaza con alargar en A, así que es sensato cortar en Blanco 15.
+
+Sin embargo, las jugadas de Negro 16 a 20 son poderosas y Blanco tiene que preocuparse por Negro A, además de por una pinza en el lado izquierdo.
+
+En lugar de Blanco 13, si Blanco hace atari en B, Negro C es demoledora.
+
+**Variante 9** (para Blanco 6)
+
+[v8-9]
+
+Blanco no necesita preocuparse de que Negro salte a 6, porque defender la esquina con Blanco 7 es suficientemente bueno.
+
+Presionar en Negro 8 es natural después de saltar a 6, pero Blanco se desarrolla sin tropiezos con las jugadas 9 a 15.
+
+Por lo general, Negro puede tomar el sente después de Blanco 15 (por ejemplo, con Negro 16), pero el problema aquí es que en la práctica ha intercambiado Negro A por Blanco 7, lo que hace que su grupo sea inflexible y pesado.
+
+El corte con las jugadas de Blanco 17 a 21 es poderoso, y Negro está en apuros. Si no estuviera Blanco B, 21 podría en cambio cortar en C.
+
+Si Negro no hubiera intercambiado Negro A por Blanco 7, ahora podría hacer un canje jugando Negro en Blanco 7, pero en este caso el grupo marcado de Negro está prácticamente muerto.
+
+Negro debería usar 16 para reforzar en Blanco 17, pero cerrar la esquina en D da a Blanco una partida cómoda.
+
+**Variante 10** (para Blanco 6)
+
+[v8-10]
+
+Saltar en Negro 6 (después de intercambiar Negro A por Blanco 7) solo merece la pena cuando hacer pinza en Negro 8 es una jugada poderosa, pero por lo general no lo es.
+
+En esta partida, Negro 6 y 8 resultan especialmente malas para Negro, porque Blanco B controla la esquina superior izquierda.
+
+Después de Negro 8, Blanco 9 es un paciente haengma que sale despacio a la vez que impide que Negro conecte en C.
+
+Negro tiene dos grupos débiles, mientras que Blanco solo tiene uno, así que este combate será difícil para Negro. A continuación, atacar en D o en E es miai para Blanco.
+
+Si Negro tuviera una posición fuerte en la parte superior izquierda, en los alrededores de Blanco B, esta variante podría ser concebible, porque en ese caso Negro 8 no sería especialmente débil.
+
+Sin embargo, Negro 6 y 8 son jugadas excesivas en esta posición.
+
+**Variante 11** (para Blanco 6)
+
+[v8-11]
+
+Jugar en contacto en Blanco 5 es una manera incisiva de jugar, pero pasó de moda hacia 2012.
+
+Negro 8 se jugaba rara vez en el pasado, porque la opinión establecida era que Blanco A se convertiría en un tesuji roba-ojos después de 9 y 11.
+
+Sin embargo, ¡Negro 12 y 14 constituyen una brillante respuesta!
+
+Después de Negro 16, Blanco 17 y Negro 18 son miai. A continuación, Negro 20 hace miai Blanco 21 y Negro 22. Mientras la escalera en B favorezca a Negro, 8 es sorprendentemente poderosa. Si Blanco juega C, D basta.
+
+**Variante 12** (para Blanco 6)
+
+[v8-12]
+
+Debido a las jugadas de la variante anterior, Blanco defiende en cambio la esquina en 9.
+
+Limitarse a empujar en Negro 10 es una manera fuerte de aprovechar el tenuki de Blanco en el lado izquierdo, y si Blanco salta con ligereza a 11, Negro puede estabilizarse con las jugadas 12 a 20.
+
+En lugar de Blanco 15, si Blanco se agazapa con 19, Negro saldrá volando hacia A y controlará el centro. La posición de Blanco está muy baja en ese caso.
+
+Si Blanco juega 19 en B, la secuencia Negro C, Blanco D y Negro en Blanco 19 captura.
+
+**Variante 13** (para Blanco 6)
+
+[v8-13]
+
+Replegarse con el hane de Blanco 15 es concebible, pero Negro 16 deja a Blanco en un aprieto.
+
+Hacer un canje con Blanco 17 y 19 es lo mejor, pero aun así Negro queda satisfecho de capturar Blanco 11 en una escalera.
+
+Capturar cuanto antes la escalera con Negro 20 es de buen estilo cuando se va por delante.
+
+Esta variante es mejor para Negro, porque la fuerza de Negro en el centro es magnífica.
+
+**Variante 14** (para Blanco 6)
+
+[v8-14]
+
+Si Blanco quiere arruinar la forma de ojo de Negro con Blanco 11, el mejor momento para hacerlo es después de Negro 10.
+
+Negro, sin embargo, no se inmutará y hará un canje con el hane de 12.
+
+En comparación con la variante anterior, esta no es tan mala para Blanco. Se sigue considerando algo mejor para Negro, pero en la partida adecuada estas jugadas podrían ser jugables para Blanco.
+
+Jugar Blanco 11 en Negro 12 es pesado; Negro presionará en A.
+
+## Por dentro también puede estar el lado más amplio
+
+**Diagrama 3** (jugadas 7–10)
+
+[d8-3]
+
+Después de que Blanco A redujera el potencial en el lado inferior, Negro 7 desarrolló en el lado superior la formación china alta de Negro.
+
+Blanco respondió con el cierre alto en 8, porque era consciente de la influencia de las piedras marcadas de Negro y quería disputar el centro.
+
+La extensión de tres de Negro 9 fue inusual (B y C son más habituales). Esta jugada era una de las favoritas de Kobayashi Koichi 9 dan en sus años de esplendor en Japón, pero se ha visto rara vez desde entonces.
+
+Blanco 10 se aproximó desde «dentro», pero como Negro ya tenía extensiones a ambos lados, Blanco 10 era además el lado más amplio. D estaría aún más apretada y, después de Negro 9, era el momento de jugar Blanco 10.
+
+**Variante 15** (para Blanco 10)
+
+[v8-15]
+
+Negro no necesita preocuparse por la invasión de Blanco en 1, porque es demasiado pronto para hacer jugadas tan pequeñas.
+
+Reforzar el moyo de Negro con el cierre alto de 2 es más valioso, y por eso en la partida era el momento de que Blanco se aproximara en A. Negro juega 2 (y no B) en parte porque planea ampliar más tarde en C.
+
+En el capítulo 3 (marzo) dijimos que aproximarse desde dentro en A era malo para Blanco, pero la situación es distinta una vez que Negro ha desarrollado el lado superior.
+
+Si Blanco consolida su provecho en 3, Negro 4 hace a continuación miai D y E, y el moyo de Negro se va haciendo grande y firme.
+
+Ya es difícil para Blanco invadir en los alrededores de F, porque después de Negro 4 Negro responderá con severidad con G.
+
+## Comprime las piedras que se aproximan desde dentro
+
+**Diagrama 4** (jugadas 11–16)
+
+[d8-4]
+
+Como Negro tenía una pinza (muy) holgada en Negro A, podemos considerar Blanco B una aproximación desde dentro.
+
+Para aprovechar con eficiencia Negro A, la manera apropiada de atacar era dar una patada con 11 y saltar a 13.
+
+Después de que Blanco formara una pequeña base con 14, el barrido de Negro 15 fue una jugada fuerte. Las jugadas de Negro 11 a 15 son una combinación de ataque de manual para cuando Blanco entra en la formación china alta de Negro en Blanco B.
+
+Cuando unas piedras se aproximan desde dentro, debe comprimirlas así desde ambos lados.
+
+El gran salto de caballo de Blanco 16 fue ligero y flexible. Blanco evitó ayudar a Negro a consolidar su moyo en la parte inferior derecha al omitir jugadas como C.
+
+**Variante 16** (para Negro 11)
+
+[v8-16]
+
+Hacer pinza en Negro 1 pone demasiado énfasis en quitarle la base a Blanco y no utiliza Negro A con eficiencia.
+
+Como ya hemos visto varias veces, Blanco puede forzar con Blanco 2 un canje que Negro no quiere aceptar, y vivirá en la esquina en sente con las jugadas hasta Negro 7.
+
+Blanco puede entonces reducir de inmediato el potencial de Negro en el lado superior con Blanco 8, y el resultado hasta 10 es satisfactorio para Blanco.
+
+Negro A parece fuera de lugar en esta variante, y Negro preferiría haberla jugado en los alrededores de B.
+
+Si Negro descuida conectar con 7, empujar en C será una jugada poderosa para Blanco.
+
+**Variante 17** (para Negro 11)
+
+[v8-17]
+
+Como sabe por los capítulos anteriores, bloquear en Negro 3 no mejora el resultado para Negro.
+
+Negro A está mal situada después de Blanco 10.
+
+Si Negro ya hubiera comprometido muchas piedras en la parte inferior derecha y 1 completara su territorio, o si Blanco ya tuviera una posición aplastada en el lado superior, esta variante podría ser jugable para Negro.
+
+Sin embargo, situaciones así son bastante inusuales.
+
+**Variante 18** (para Negro 15)
+
+[v8-18]
+
+Es demasiado pronto para poner el sombrero en Negro 1, porque Blanco puede deslizarse a 2 y establecer una base cómoda con las jugadas hasta 8.
+
+El ataque de Negro se queda sin fuelle demasiado pronto una vez que Blanco estabiliza su grupo.
+
+Esto significa que a Negro no le queda ninguna perspectiva de ataque, y todavía no está claro si 1, 3 y 5 se aprovecharán con eficiencia.
+
+Cuando ataca, conviene hacerlo despacio y con firmeza, para mantener las piedras del rival sin estabilizar el mayor tiempo posible.
+
+De este modo, creará más posibilidades para sí mismo en la partida más adelante. También limitará las opciones posteriores del rival, porque tendrá que vivir con el temor constante de un ataque que divide.
+
+**Variante 19** (para Negro 15)
+
+[v8-19]
+
+El pilar de hierro de Negro 1 también es concebible, pero atacar con 1 y 3 ejerce menos presión sobre Blanco que el barrido en A.
+
+Blanco 2 y 4 son buenos haengma y Blanco ya está casi vivo.
+
+**Variante 20** (para Negro 15)
+
+[v8-20]
+
+Dar una patada en Negro 1 tampoco es tan bueno como el barrido en A, pero aun así es jugable.
+
+Cabe esperar la secuencia hasta Blanco 4, y Negro puede reforzar su moyo con 5.
+
+Si Blanco juega más tarde en B, será algo irritante para Negro, y por eso la mayoría de los jugadores prefieren jugar 1 en A.
+
+**Variante 21** (para Blanco 16)
+
+[v8-21]
+
+Después de Negro A (15 en la partida), bloquear en Blanco 1 es un poco lento.
+
+Negro puede intercambiar 2 y 4 en sente, y puede desarrollar su esquina inferior derecha con las jugadas hasta 6.
+
+Negro estará satisfecho con este resultado.
+
+El moyo de la parte inferior derecha todavía no está completo, pero en comparación con la variante anterior no hay ninguna debilidad en los alrededores de B, así que es mucho más firme.
+
+**Variante 22** (para Blanco 16)
+
+[v8-22]
+
+Si Blanco ignora Negro 4, Negro puede rodearlo con 6, creando buenas relaciones entre 4, 6 y A.
+
+Si Blanco no se libera, Negro B será sente.
+
+El veloz haengma de Blanco en C escapa, y Negro no puede cortar con D, porque las jugadas E a K hacen miai L y M.
+
+Sin embargo, después de Blanco C, Negro B sigue siendo sente, porque amenaza con cortar a continuación con I. Por lo tanto, Negro 6, como por arte de magia, deja la esquina de Negro grande y segura en cualquier caso.

@@ -1,0 +1,305 @@
+# Abril (4): Quien sondea, encuentra
+
+**Diagrama 18** (jugadas 102–120)
+
+[d4-18]
+
+Lee se arrepintió de Blanco 102, y más tarde dijo que fue un error. Blanco debería haber jugado en A, y entonces Negro 113 no habría sido nada del otro mundo.
+
+La combinación de Blanco 110 y 112 fue otro pequeño error. Para Blanco habría sido mejor saltar a Negro 119.
+
+El filo de navaja de Negro 113 centelleó al golpear el tablero. Lee no esperaba esta jugada y se vio obligado a parar el golpe como pudo. Blanco 114 fue la mejor respuesta, pero no le sirvió de mucho a Blanco.
+
+La jugada maestra de Negro en 113 obligó a Blanco a defender en 120, así que Negro conservó el sente. Todo esto nació del maravilloso sondeo de Negro B. Con algo de paciencia, Negro pudo disfrutar de los frutos de su trabajo anterior.
+
+**Variante 84** (para Blanco 110)
+
+[v4-84]
+
+Blanco debería saltar a 1 en lugar de jugar 110 como en la partida.
+
+Negro hostiga el grupo blanco de abajo a la derecha con Negro 2, 4 y 6, pero la partida sigue muy reñida.
+
+Después de Negro 6, Blanco puede hacer tenuki, tras haber logrado una vez más defender la parte inferior derecha en sente.
+
+**Variante 85** (para Negro 113)
+
+[v4-85]
+
+Si Negro juega en contacto en 1 (en lugar de 113 como en la partida), Blanco juega hane en 2.
+
+Si ahora Negro intenta jugar en 7, Blanco puede alargar a 8 y capturar su piedra.
+
+Esto es muy distinto del resultado de la partida.
+
+**Variante 86** (para Negro 113)
+
+[v4-86]
+
+Si Negro se limita a poner el sombrero en 1, Blanco reduce la zona central de Negro con las jugadas hasta Blanco 8, y la partida es algo mejor para Blanco.
+
+**Variante 87** (para Blanco 114)
+
+[v4-87]
+
+Veamos por qué Negro A (113 más arriba) fue una jugada brillante.
+
+Si Blanco responde a Negro A con Blanco 1 y 3, Negro desata una formidable combinación con las jugadas 4 a 10.
+
+Negro 10 hace miai B y C, y Blanco está en apuros.
+
+Si Blanco juega 7 en Negro 10, a Negro le basta con jugar en Blanco 7.
+
+Si, en lugar de Blanco 9, Blanco defiende la esquina en Negro 10, Negro penetra en el territorio blanco con 9.
+
+**Variante 88** (para Blanco 114)
+
+[v4-88]
+
+Si Blanco responde a Negro 4 con Blanco 5, Negro gana una enorme cantidad de puntos en el centro con las jugadas hasta 10.
+
+**Variante 89** (para Blanco 114)
+
+[v4-89]
+
+Alargar con Blanco 1 es el intento de resistencia más fuerte de Blanco, pero Negro aun así se abre paso con las jugadas hasta 16.
+
+Si, en lugar de Blanco 15, Blanco salva el lado izquierdo con Blanco en Negro 16, Negro alarga hasta Blanco 15 y hace miai A y B.
+
+Si Blanco emplea 7 para replegarse en Negro 10, Negro corta igualmente en 8 y Blanco no puede capturar ninguna piedra negra.
+
+Si Blanco 9 conecta en Negro 10, Negro empuja en C y las piedras de corte de Blanco (la marcada y Blanco 1) correrán peligro.
+
+**Variante 90** (para Blanco 120)
+
+[v4-90]
+
+Después de Negro 119 (en Negro A), Blanco defendió con 120 en B en la partida.
+
+Si en cambio Blanco empuja en 1, Negro puede hacer otra vez un peep en 2, jugar la abrazadera en 4 y pellizcar con 6.
+
+Si Blanco intenta resistir, Negro captura las piedras blancas de la esquina con las jugadas hasta Negro 12.
+
+El momento y la colocación de Negro 4 son muy importantes, como veremos enseguida.
+
+**Variante 91** (para Blanco 120)
+
+[v4-91]
+
+Blanco puede ganar libertades empujando hacia fuera con atari en las jugadas 11 a 17 y conectando en 19.
+
+Sin embargo, Negro 20 es un punto vital, y 28 es un tesuji para las carreras de libertades. Blanco 29 impide que Negro haga dos ojos, pero con ese intercambio Negro gana libertades.
+
+Negro acabará ganando esta carrera de libertades.
+
+Aunque Blanco intente iniciar un ko con las jugadas de A a C, a Negro no le pasará nada siempre que se limite a quitar las libertades de Blanco desde fuera con las jugadas de D a F.
+
+**Variante 92** (para Blanco 120)
+
+[v4-92]
+
+La abrazadera de Negro en Blanco 9 de las variantes anteriores era muy importante, porque Negro 4 y 8 no funcionan.
+
+Si Negro continúa con 10 y 12, Blanco puede capturar las piedras negras de la esquina con las jugadas hasta Blanco 23.
+
+## El grosor rinde también en el final
+
+**Diagrama 19** (jugada 121)
+
+[d4-19]
+
+La partida dio un vuelco cuando Negro bloqueó en 121. Contemos y veamos qué ventaja tenía Negro.
+
+**Negro:**
+
+Lado derecho: 48, del lado inferior hasta el centro: 25, y el lado superior: 4.
+
+Total: *77 puntos*.
+
+**Blanco:**
+
+Lado izquierdo: 54, lado superior: 6, lado inferior: 10, y 7,5 de komi.
+
+Total: *77,5 puntos*.
+
+La partida todavía parece muy reñida, pero Negro tiene más potencial en el centro y puede esperar ganar más puntos que Blanco en el final. Esto se debe a que las piedras negras son en conjunto más fuertes, lo que juega a favor de Negro y le concede puntos invisibles.
+
+Dicho de otro modo, Negro puede amenazar y hostigar a Blanco más de lo que Blanco puede hostigarle a él. Así, estos puntos invisibles se materializarán como puntos reales en el final.
+
+Si ahora mismo esto no está del todo claro, no se preocupe. En lo que queda de partida observaremos cómo Negro hostiga a Blanco, para ver cómo obra su magia el grosor en el final.
+
+## Toma el camino menos transitado, sobre todo cuando vayas por detrás
+
+**Diagrama 20** (jugadas 122–144)
+
+[d4-20]
+
+Lee se reforzó con Blanco 124, pero ya iba por detrás.
+
+Negro hizo atari en 125, y salir hacia el centro con Blanco 126 fue la idea correcta para Blanco.
+
+Decidió seguir adentrándose en el centro con Blanco 128 y 130. Este camino complicó el final. Cuando uno va por detrás, compensa buscar variantes interesantes en vez de secuencias fáciles de prever.
+
+Blanco aisló el grupo negro de arriba con las jugadas hasta Blanco 142, con la intención de ganar algunos puntos hostigándolo. Sin embargo, no era fácil hacerlo, porque Blanco tenía que preocuparse también de sus propias debilidades.
+
+**Variante 93** (para Blanco 124)
+
+[v4-93]
+
+En lugar de Blanco 124 como en la partida, Blanco también podría alargar hasta 1.
+
+La partida sigue muy reñida, pero es algo mejor para Negro.
+
+**Variante 94** (para Blanco 126)
+
+[v4-94]
+
+Si Blanco corta con 1 y 3, en lugar de meterse en la zona central de Negro con A (Blanco 126), Negro sacrifica piedras en sente y construye un enorme territorio en el centro.
+
+Negro 8 es un bonito tesuji en mitad de esta secuencia. Hace miai Blanco 9 y Negro 10.
+
+**Variante 95** (para Blanco 130)
+
+[v4-95]
+
+Si Blanco salva sus piedras marcadas con 1, Negro defiende la zona central con 4.
+
+Esto sigue siendo algo mejor para Negro. La diferencia es de alrededor de 1,5 puntos.
+
+**Variante 96** (para Blanco 144)
+
+[v4-96]
+
+Localmente, puede parecer que el espacio para ojos de Negro arriba no está estabilizado, pero hay en esta posición un aji que asegura que el grupo negro ya está vivo.
+
+Si Blanco intenta atacar con 1, cortar con Negro 2 es un precioso tesuji. Negro 6 pasa a ser sente, así que Negro puede hacer vida fácilmente con las jugadas hasta 8.
+
+**Variante 97** (para Blanco 144)
+
+[v4-97]
+
+Si Blanco intenta resistir con 3, Negro puede contraatacar y destruir en sente la forma de ojos de Blanco con las jugadas hasta 15.
+
+Negro sigue sin tener ningún problema para vivir, porque 14 hace medio ojo en sente.
+
+Después de Negro 16, A y B son miai para Negro y Blanco está en serios apuros.
+
+## Hasta las piedras muertas tienen valor
+
+**Diagrama 21** (jugadas 145–157)
+
+[d4-21]
+
+Blanco 146 invalidó la variante anterior, así que Negro tuvo que vivir con las jugadas hasta 149. Defender en Negro 157 también era necesario, porque a Blanco A todavía le quedaba algo de vida. Esto significaba que Blanco 154 y 156 eran sente.
+
+**Variante 98** (para Negro 157) – 14 en 8
+
+[v4-98]
+
+Si Negro no defiende la esquina inferior derecha y juega en 1 o en otra parte, Blanco puede movilizar Blanco A con 2, 4 y 6.
+
+La secuencia hasta Blanco 12 muestra una buena técnica para quitar libertades a Negro en la esquina, y Blanco 14 (en 8) es un tesuji que hace miai 10 y B.
+
+Toda la esquina negra queda capturada con las jugadas hasta Blanco 14, así que Negro tendría que hacer concesiones después de Blanco 2.
+
+## Hostiga a los grupos débiles y róbales el dinero del almuerzo
+
+**Diagrama 22** (jugadas 158–173)
+
+[d4-22]
+
+El hane de Blanco 162 fue una gran jugada de final en sente inverso, que valía cinco puntos. Blanco ganó los cuatro puntos marcados dentro de su territorio (al impedir el hane en sente de Negro en Blanco 164) y Negro perdió un punto en 163.
+
+Como regla general, las jugadas en sente inverso tienen el mismo valor que la jugada en sente que impiden.
+
+Negro hostigó a Blanco con Negro 167. Lee no pudo salvar sus tres piedras y tuvo que defender en Blanco 170.
+
+Blanco 172 también era inevitable, y Negro le robó a Blanco el dinero del almuerzo con Negro 173 (las piedras marcadas con un cuadrado).
+
+De Negro 167 a 173 se ve claramente la fuerza del grosor en el final. Observe cómo el territorio de Blanco fue cediendo inevitablemente ante el hostigamiento implacable de Negro, respaldado por el grosor. La partida estaba prácticamente terminada.
+
+**Variante 99** (para Blanco 162)
+
+[v4-99]
+
+Si en cambio Blanco juega en 3, el hane de Negro 4 resulta molesto para Blanco.
+
+Replegarse con Blanco 5 es la jugada correcta, pero Negro ha reducido mucho en sente la esquina de Blanco.
+
+Con las jugadas hasta Blanco 9 se ve por qué están justificados los puntos marcados en el diagrama anterior. En esta variante, el territorio de Blanco es cuatro puntos más pequeño y el de Negro, un punto más grande.
+
+Negro va ganando claramente la partida después de 6.
+
+**Variante 100** (para Blanco 162) – 9 en 4
+
+[v4-100]
+
+Si Blanco juega hane en 5 y no quiere disputar un ko, Negro puede vivir en la esquina con las jugadas 6 a 12.
+
+Como el territorio de Negro abajo no es grande y es bastante sólido, Blanco sale perdiendo en este trato.
+
+Más tarde, Blanco solo puede aspirar a intercambiar A por B en sente, y no podrá capturar nada con C.
+
+Si la zona de abajo fuera un territorio grande y valioso, y no fuera posible responder a A en B, entonces un canje así podría ser aceptable para Blanco.
+
+Si, en lugar de Blanco 11, Blanco juega en D, Negro en Blanco 11, Blanco E, Negro A, Blanco en Negro 8 y Negro F aplastan a Blanco.
+
+**Variante 101** (para Blanco 162) – 10 en 4
+
+[v4-101]
+
+Blanco puede resistir en 9 e iniciar un ko, pero para Negro es un ko de pícnic.
+
+**Variante 102** (para Blanco 170)
+
+[v4-102]
+
+Si, en lugar de Blanco 170 como en la partida, Blanco salva las tres piedras con 1, Negro las estruja en sente con las jugadas hasta Blanco 9.
+
+Blanco todavía tendrá que capturar más tarde (en A y en B) las dos piedras de corte, la marcada y Negro 2, así que su territorio se vendrá abajo como una bolsa de papel.
+
+En este momento Negro va ganando por unos 2,5 puntos.
+
+**Variante 103** (para Blanco 172)
+
+[v4-103]
+
+Después de Negro A (171), si Blanco intenta salvar sus tres piedras con 1, Negro juega 2 y 4 en sente antes de cortar en 6.
+
+El grupo marcado de Blanco solo tiene un ojo, así que la partida ha terminado.
+
+**Variante 104** (para Blanco 172)
+
+[v4-104]
+
+Aunque Blanco conecte en 5, Negro simplemente captura una piedra con 6.
+
+Blanco no puede salvar todas sus piedras, porque A y B son miai para Negro.
+
+## Gu Li empata el marcador
+
+**Diagrama 23** (jugadas 174–179)
+
+[d4-23]
+
+**179 jugadas: Negro ganó por abandono.**
+
+En este momento Negro iba ganando por 3,5 puntos, así que Lee abandonó. El marcador global del Jubango quedaba ahora en 2–2, y Gu Li estaba en plena racha de victorias.
+
+Esta partida fue bastante pacífica para lo que suelen ser las partidas entre Gu Li y Lee Sedol, pero si se fija bien verá que había muchos conflictos sutiles bajo la superficie. No llegaron a jugarse porque ambos leían en profundidad, pero al estudiar la partida con atención descubrirá muchas variantes interesantes.
+
+Los jugadores empezaron con un patrón nuevo hasta Negro 27 (A), y la partida estuvo equilibrada hasta 75 (B).
+
+Lee jugó algunas jugadas demasiado prudentes con Blanco 76 (C) y 82 (D), y Gu tomó la iniciativa con Negro 83 (E) y 85 (F).
+
+Negro 113 (G) fue la jugada que ganó la partida, y después Gu no le dio a Lee ninguna oportunidad de alcanzarle.
+
+Fue una partida poco característica de Lee y Gu. En primer lugar, no hubo una lucha sin cuartel. En segundo lugar, la apertura fue jugable para ambos, y Lee pensaba que iba por delante en el medio juego (cuando jugó Blanco C y D). En tercer lugar, Gu se adelantó cerca de la línea de meta y su final de partida fue excelente.
+
+Contra Gu, Lee suele ir por detrás después de la apertura y vuelve a alcanzarle en el final, pero esta vez Gu no dejó que ocurriera.
+
+Fue la cuarta derrota consecutiva de Lee contra Gu (contando las partidas de otras competiciones). Nunca antes había habido cuatro victorias seguidas entre estos dos jugadores, así que la siguiente partida era muy importante. Si Lee no conseguía pronto cambiar el rumbo del encuentro, la situación se volvería desesperada.
+
+Después de la partida, los jugadores la repasaron juntos durante casi una hora. Luego también charlaron y bebieron mucho en la cena, y volvieron a ser buenos amigos ante unas cervezas.
+
+Ambos jugadores dieron lo mejor de sí en cada partida, pero aun así se llevaban bien una vez terminado el juego. Tienen mucha suerte de ser tan buenos amigos además de rivales.

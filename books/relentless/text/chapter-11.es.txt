@@ -1,0 +1,335 @@
+# Enero (2): Ocupa pronto los puntos clave
+
+**Diagrama 8** (jugadas 15–16)
+
+[d1-8]
+
+Negro salió saltando desde la zona central con 15, porque así dividía y debilitaba a la vez a Blanco A y B, y de paso ayudaba indirectamente a sus piedras marcadas. Presionar las piedras de Negro marcadas con un triángulo con Blanco 16, y desarrollar su piedra de pinza en Blanco A, era más importante que defender Blanco B. Ambos jugadores ocuparon los puntos clave.
+
+**Variante 21** (para Negro 15)
+
+[v1-21]
+
+También es posible reforzar la esquina de Negro con 1.
+
+Blanco podría continuar con un ataque de apoyo, empezando en 4, y ambos jugadores pueden combatir con las jugadas Negro 5 a Blanco 16.
+
+Después Blanco puede apuntar a jugadas como A o B, y es otra partida.
+
+En lugar de Blanco 2, también cabe poner el sombrero en Negro 15.
+
+**Variante 22** (para Blanco 16)
+
+[v1-22]
+
+Si Blanco juega en torno a 1, Negro sacará su grupo de abajo a la izquierda con 2, al tiempo que presiona a Blanco A.
+
+Negro B es ligera y flexible, así que Negro puede tomar la iniciativa en el centro. Esto no es bueno para Blanco.
+
+## En el go el tamaño importa
+
+**Diagrama 9** (jugadas 17–19)
+
+[d1-9]
+
+Después de Negro 17, Blanco A seguía siendo ligera. Negro no tenía manera de tragarse toda la zona inferior derecha (incluida Blanco A) con una sola jugada. Por ejemplo, incluso si Negro encierra a Blanco con B, a Blanco todavía le queda algo de aji en la esquina con C a E. Blanco 18 fue audaz. Al amenazar con capturar las piedras marcadas a la mayor escala posible, indujo a Negro a sacarlas con 19.
+
+**Variante 23** (para Negro 17)
+
+[v1-23]
+
+Si Negro se desliza por debajo en 1, Blanco puede hacer una jugada en torno a 2 y es capaz de manejar sus grupos a ambos lados.
+
+Negro no debe limitarse a seguir a Blanco por el tablero de esta manera.
+
+**Variante 24** (para Negro 19)
+
+[v1-24]
+
+Si Negro se limita a empujar desde atrás con 1, el combate es muy difícil para Negro después de Blanco 6.
+
+Jugar Negro 1 en Blanco 6, como en la partida, fue muy hábil.
+
+## La palabra es plata y el silencio es oro
+
+**Diagrama 10** (jugada 20)
+
+[d1-10]
+
+Alargar con calma hasta Blanco 20 fue la respuesta correcta de Blanco.
+
+Cuando se ataca, jugadas tranquilas como esta son a menudo la manera más fuerte de jugar, porque no ayudan al rival a hacer forma, canjear ni salir.
+
+Una de las paradojas del go es que las jugadas de contacto suelen ser ineficaces cuando se ataca, pero buenas cuando se defiende. Esto se debe a que normalmente obligan a que la situación se resuelva deprisa, y como resultado las posiciones de ambos jugadores se hacen más fuertes. La mayoría tiende a suponer lo contrario cuando empieza a jugar.
+
+El grupo de Negro en la zona inferior izquierda es débil, y nada le gustaría más a Negro que provocar aquí un complicado combate de contacto. La mejor respuesta de Blanco es guardar silencio y mantenerse al margen de la riña.
+
+**Variante 25** (para Blanco 20)
+
+[v1-25]
+
+Si Blanco corta en 1, devolverle el favor con Negro 6 es una buena respuesta, y Blanco tiene que conectar en 7.
+
+Negro entrega las piedras marcadas, pero el territorio de Blanco en la zona inferior izquierda queda muy reducido y Blanco A se debilita.
+
+Este resultado es bueno para Negro.
+
+**Variante 26** (para Blanco 20)
+
+[v1-26]
+
+Si Blanco salva la piedra de corte con 7, Negro hará atari en 8.
+
+A y B son miai para Negro a continuación.
+
+**Variante 27** (para Blanco 20) – 7 en a
+
+[v1-27]
+
+Si Blanco empuja y corta por el otro lado, con 1 y 3, Negro esquivará el ataque de Blanco con las jugadas hasta Negro 10.
+
+Es una continuación relativamente sencilla y el resultado es razonable para Negro.
+
+**Variante 28** (para Blanco 20) – 7 en a
+
+[v1-28]
+
+Salvar la piedra de corte con Blanco 9 no es buena idea. Negro sacrificará tres piedras con las jugadas hasta 16, y las piedras marcadas de Blanco están prácticamente muertas.
+
+Si más tarde Blanco juega en A, jugar B a D es una respuesta segura de Negro, y Blanco no puede separar las piedras de Negro.
+
+**Variante 29** (para Blanco 20)
+
+[v1-29]
+
+También cabe alargar en Negro 4, pero después la posición se complica bastante, así que Negro necesita encontrar antes una continuación clara.
+
+Como las dos últimas variantes eran claras, y satisfactorias para Negro, pocos jugadores elegirían 4.
+
+Si se acostumbra a elegir, siempre que sea posible, secuencias sencillas y razonables que estén al alcance de su capacidad de lectura, su juego ganará en estabilidad y usted ganará más a menudo.
+
+**Variante 30** (para Blanco 20)
+
+[v1-30]
+
+Si Blanco juega hane en 1, Negro puede simplemente alargar en 2. Esto crea una mala relación entre Blanco 1 y A, que es otra razón por la que el sereno alargamiento de Gu en la partida fue de mejor estilo.
+
+Negro no tiene que preocuparse de que Blanco empuje y corte con 3 y 5, porque el canje con las jugadas hasta Negro 10 sigue saliéndole bien. Para Negro esto es incluso mejor que la Variante 25.
+
+**Variante 31** (para Blanco 20)
+
+[v1-31]
+
+Si Blanco conecta en 3, es el momento de que Negro intercambie 4 por Blanco 5. Negro quizá lamente eliminar el aji de la esquina (en A), pero a veces simplemente hay que dejar a un lado los recelos y hacer jugadas con los pies en la tierra.
+
+La jugada de sombrero de Negro en 6 es severa y proporciona una compensación suficiente.
+
+Las piedras marcadas de Blanco son ahora bastante débiles.
+
+**Variante 32** (para Blanco 20)
+
+[v1-32]
+
+Si Blanco empuja con 7, Negro puede simplemente ir saliendo por delante de Blanco con las jugadas hasta Negro 10. Negro tiene la posición dominante en este combate y el grupo de Blanco resulta un poco pesado.
+
+Negro A ocupa un punto vital y el resultado global es malo para Blanco.
+
+**Variante 33** (para Blanco 20)
+
+[v1-33]
+
+Si Blanco intenta combatir con 7, Negro 8 es un tesuji afilado. El hane de Negro 16 impide que Blanco corte en A, y Blanco está demasiado delgado para encerrar a Negro después de 20.
+
+Blanco está encerrado y necesita urgentemente vivir.
+
+Si hace dos ojos con las jugadas Blanco 21 a 25, B se desvanece mientras Negro toma la iniciativa en el centro con las jugadas hasta 30.
+
+Si en cambio Blanco rodea a Negro jugando Blanco 25 en Negro 30, entonces con Negro C a E, Blanco en el punto de 25 y F a H, Blanco pierde la carrera.
+
+## Mantén la presión
+
+**Diagrama 11** (jugadas 21–22)
+
+[d1-11]
+
+Salir con Negro 21 puede parecer prematuro, pero no había alternativas satisfactorias. Saltar a Blanco 22 fue una jugada potente, que mantenía la presión sobre el grupo de Negro marcado con un triángulo y a la vez ayudaba a las piedras de Blanco marcadas con un cuadrado.
+
+La apertura hasta Blanco 22 parece algo mejor para Blanco, pero es difícil encontrar alguna jugada dudosa de Negro.
+
+Después de la partida, Lee Sedol lamentó haber elegido la apertura microchina (con Negro B) tras el cierre alto de Blanco en Blanco A. La razón es que Negro preferiría llevar Negro B a C después de Blanco D. Por eso, en lugar de Negro B, E o Negro F podrían ser mejores para Negro cuando Blanco juega Blanco A en vez de G. Negro F se muestra en el capítulo 45.
+
+Sin embargo, es un matiz muy sutil y no explica del todo la ventaja de Blanco en esta fase de la partida. La intuición de Gu Li para la apertura es extraordinaria, incluso entre los profesionales, y por lo general va por delante en la apertura cuando juega contra Lee Sedol.
+
+**Variante 34** (para Blanco 22)
+
+[v1-34]
+
+Cortar en Blanco 1 sigue sin funcionar. Responder con el corte en Negro 6 es bueno, y Negro puede seguir una estrategia de sacrificio con las jugadas 16 a 22.
+
+Aunque Blanco captura muchas piedras negras, el resultado sigue favoreciendo a Negro. El grupo de Blanco de abajo a la izquierda está (en su mayor parte) enterrado en lo más hondo de la esquina, así que esas piedras tienen poco potencial de futuro en la partida.
+
+La eficacia de las piedras a largo plazo es un factor de su eficiencia global. No cabe esperar que las piedras de esquina de Blanco sigan trabajando mucho después de esto.
+
+**Variante 35** (para Blanco 22)
+
+[v1-35]
+
+Blanco no puede bloquear en 9, porque cinco de las piedras de Blanco (3, 7, 11 y las dos marcadas) quedarán capturadas después de las jugadas Negro 10 a 12.
+
+**Variante 36** (para Blanco 22)
+
+[v1-36]
+
+Si Blanco juega hane en 1, la cuña de Negro en 2 repara sus debilidades en sente. Después, Negro tomará con mucho gusto el punto clave para el ataque y la defensa con 6.
+
+En la partida, Blanco no perdió tiempo en quedarse con el punto clave de Negro 6.
+
+**Variante 37** (para Blanco 22)
+
+[v1-37]
+
+Resistir con Blanco 3 es lo que Negro quiere. Negro puede esquivar el puñetazo de Blanco con Negro 4 y 6.
+
+Este resultado es para Blanco aún peor que el de la variante anterior, porque la piedra marcada sale dañada.
+
+**Variante 38** (para Blanco 22)
+
+[v1-38]
+
+Si Blanco intenta cortar con 1, el hane de Negro 2 llega en el momento justo.
+
+Blanco 3 es necesaria, porque si en su lugar Blanco bloquea en A, Negro intercambiará 4 por Blanco 5 y hará doble atari en B.
+
+La mejor continuación de Negro son las jugadas 4 a 8. Blanco 9 no funciona, porque la respuesta de Negro con las jugadas 10 a 16 hace miai C y D.
+
+Si Blanco juega 3 en Negro 4, Negro puede vivir en la esquina con E.
+
+## Aprende cuándo quedarte las cartas...
+
+**Diagrama 12** (jugadas 23–26)
+
+[d1-12]
+
+*Nota de esta edición: aquí el libro cita la canción* The Gambler *de Don Schlitz, sobre un jugador de cartas que sabe cuándo quedarse las cartas, cuándo tirarlas y cuándo levantarse de la mesa.*
+
+Lee intercambió las jugadas Negro 23 a Blanco 26 para definir la forma e impedir que Blanco cortara en Negro 25.
+
+En las variantes de Negro 19 a 25, ofrecer un canje era la clave para manejar el grupo marcado de Negro. En este momento, sin embargo, Negro quería dejar de pedir cartas y conservar lo que ya tenía en la mano. Por lo general es bueno mantener abierta la posibilidad de un canje mientras usted crea que puede negociar un resultado aceptable. La naturaleza de cada canje, y la respuesta que tiene prevista, a menudo cambian con cada jugada.
+
+Blanco 26 fue otra jugada que encarnaba el estilo de Gu Li. Fue lenta, porque no completaba la esquina, pero creó fuerza en el centro y preparó un posible ataque de apoyo para Blanco en A.
+
+**Variante 39** (para Negro 23)
+
+[v1-39]
+
+Limitarse a alargar en Negro 1 es flojo. Ahora empujar y cortar con Blanco 2 y 4 es una táctica potente, porque Blanco A defiende el punto de corte en B.
+
+Las jugadas hasta Negro 7 pueden parecer naturales para Negro, pero el alargamiento de Blanco en 8 hace miai C y D, y Negro se derrumba.
+
+**Variante 40** (para Blanco 24)
+
+[v1-40]
+
+Cortar en Blanco 1 no conduce a un buen resultado, porque Negro puede contraatacar con las jugadas 2 a 6. Después de que Negro viva en la esquina con 8 y 10, Blanco todavía tiene que preocuparse por las piedras de corte marcadas de Negro.
+
+Negro tomará el sente y someterá a Blanco A con Negro 12. Este resultado es malo para Blanco, porque Negro todavía puede conectar por debajo con B, y Blanco tiene mal aji en las inmediaciones de las piedras marcadas de Negro.
+
+Si en lugar de Blanco 5 Blanco juega en Negro 6, se encontrará con el tesuji de Negro en Blanco 7, que captura las piedras marcadas de Blanco.
+
+**Variante 41** (para Blanco 24)
+
+[v1-41]
+
+Si Blanco bloquea en 3, Negro responderá con las jugadas 4 a 6.
+
+Blanco 7 protege las piedras marcadas, pero Negro conectará con la cuña en 8. Después de Negro 10, A y B son miai para Negro.
+
+Si Blanco usa 7 para cortar en Negro 10, Negro capturará las piedras marcadas de Blanco con C. En ambos casos, el resultado es satisfactorio para Negro.
+
+**Variante 42** (para Blanco 26)
+
+[v1-42]
+
+Reforzarse con Blanco 1 es habitual, y la posición de Blanco sigue estando bien después de esta jugada.
+
+Si Negro sale saltando a 2, Blanco puede simplemente separar los grupos de Negro con Blanco 3, y la partida marcha sobre ruedas para Blanco.
+
+**Variante 43** (para Blanco 26)
+
+[v1-43]
+
+Parece que a Gu no le gustaba la perspectiva de Negro 2.
+
+Si Blanco sale con 3, que es lo natural, Negro puede continuar con las jugadas hasta 6.
+
+Para Blanco es difícil cortar en A, porque Blanco tiene una debilidad en B...
+
+**Variante 44** (para Blanco 26)
+
+[v1-44]
+
+Precipitarse a cortar con Blanco 7 es una temeridad.
+
+Después de Negro 8, Blanco 9 evita la red holgada de Negro en A, pero esto le deja a Negro el atari en 10.
+
+Con las jugadas hasta Negro 12, las piedras marcadas de Blanco quedan atrapadas y (como ya no ayudan a cortar ni ejercen presión sobre nada) 7 y 9 se convierten en un peso muerto.
+
+**Variante 45** (para Blanco 26)
+
+[v1-45]
+
+Cortar con Blanco 7 y 9 es mejor idea, pero Negro todavía puede contraatacar con 10 y 12.
+
+Después de Negro 12, las piedras de corte de Blanco en 9 y 11 son bastante débiles, y podrían convertirse fácilmente en un lastre.
+
+Blanco no puede proponerse cortar con A, porque Negro puede seguir conectado con B.
+
+Además, el hane en C será más adelante sente para Negro, a causa del punto de corte en D, así que el resultado global es bueno para Negro.
+
+**Variante 46** (para Blanco 26)
+
+[v1-46]
+
+Si Blanco separa a Negro con Blanco 3, Negro puede desarrollar su grupo con las jugadas 4 a 8.
+
+Puede que Gu prefiriera evitar un desarrollo de este tipo, porque Negro avanza hacia el centro por delante de Blanco.
+
+## Pisa con ligereza
+
+**Diagrama 13** (jugadas 27–29)
+
+[d1-13]
+
+Tras reforzar su forma, Negro salió con 27. Blanco jugó el hane en 28 para ampliar la esquina y borrar el aji de Negro en torno a A, pero fue un error.
+
+Saltar directamente a Negro 29 —omitiendo el intercambio de B por C— fue una idea brillante que conservó el aji de Negro en la esquina inferior izquierda.
+
+El aji es un recurso muy valioso. Hay que cultivar un toque ligero para sacarle el máximo partido.
+
+**Variante 47** (para Blanco 28)
+
+[v1-47]
+
+Bajar en Blanco 1 habría sido mejor para Blanco. Si Negro aun así salta a 2, Blanco hace forma con 3.
+
+Ahora no hay debilidades en la esquina inferior izquierda y las piedras centrales de Blanco son flexibles.
+
+En lugar de Blanco 3, Blanco A es otra forma posible. Sin embargo, con Blanco 3 se busca salir volando en B más adelante (formando el haengma de la cabeza de caballo, con 3, C y B).
+
+Incluso cuando se defiende, hay que buscar la jugada que ofrezca las mejores continuaciones posibles.
+
+**Variante 48** (para Blanco 28)
+
+[v1-48]
+
+Si Negro se limita a saltar en 2, Blanco puede jugar en contacto en A, o sacar Blanco B.
+
+Blanco puede conectar por debajo con C en cualquier momento, para ayudar a las piedras marcadas.
+
+**Variante 49** (para Negro 29)
+
+[v1-49]
+
+Casi todo el mundo habría esperado que Negro bloqueara en 1, pero eso es lo que Gu quería.
+
+Ahora el aji de Negro en la esquina ha quedado borrado, y el grupo central de Blanco puede salir con buena forma con 4.

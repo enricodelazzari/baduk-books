@@ -1,0 +1,321 @@
+# Febrero (3): El punto clave del rival es también el tuyo
+
+**Diagrama 14** (jugadas 36–38)
+
+[d2-14]
+
+Blanco dio una patada a Negro con Blanco 36 para volverlo pesado y estorbarle en sente el acceso a la esquina, antes de apretar las tuercas con Blanco 38.
+
+La «pinza doble» con Blanco 38 parece pequeña, y puede parecer redundante en presencia de las piedras marcadas con un cuadrado. Sin embargo, fue una jugada importante en esta partida, porque el grupo marcado de Blanco no era muy fuerte.
+
+Blanco 38 es el punto clave para el espacio para ojos de los dos grupos marcados. Si Negro juega ahí, su grupo se volverá al instante mucho más rico en posibilidades de ojo, mientras que las piedras marcadas de Blanco quedarán delgadas.
+
+**Variante 40** (para Blanco 36)
+
+[v2-40]
+
+Jugar Blanco 1 antes de intercambiar la patada en 5 carece de severidad.
+
+Negro 2 y el contra-hane en 4 forman una práctica combinación de tesuji, que ayuda a estabilizar las piedras negras. Negro estará contento de hacer un canje y vivir en la esquina con las jugadas hasta 14.
+
+Puede ver que al final de esta variante Blanco 1 acaba pareciendo sobreconcentrada. Si fuera posible, Blanco preferiría ahora retirar 1 del tablero y colocarla en otro sitio.
+
+**Variante 41** (para Blanco 38)
+
+[v2-41]
+
+Blanco también puede considerar atacar desde arriba en 1.
+
+Encerrar un grupo débil y obligarlo a vivir localmente suele ser una buena estrategia, pero en este caso Negro resistirá con 2 a 6.
+
+El grupo marcado de Blanco es pesado, y se ve en apuros una vez que Negro rompe la línea de contención. Si la posición de alrededor no es lo bastante fuerte para retener a un grupo dentro, empeñarse en encerrarlo de todos modos a menudo sale mal.
+
+**Variante 42** (para Blanco 38)
+
+[v2-42]
+
+Quizá se pregunte si Blanco puede resistir con 5 y 7. En ese caso, Negro puede contraatacar con 8, 10 y 12.
+
+Negro 14 es un tesuji que hace miai A y B, ambas jugadas fuertes para Negro.
+
+Continuamos...
+
+**Variante 43** (para Blanco 38)
+
+[v2-43]
+
+Blanco debería defender en 15, porque, si juega en otra parte, el empuje y corte de Negro con las jugadas A a C será severo.
+
+A continuación, Negro asoma la cabeza hacia el centro con las jugadas hasta 20, antes de quedarse con el espacio para ojos de la esquina con 22.
+
+Hasta Negro 26, es difícil saber quién ataca a quién.
+
+**Variante 44** (para Blanco 38)
+
+[v2-44]
+
+Blanco también podría jugar 13, en lugar de Blanco en Negro 14, pero esto no altera mucho las tácticas de Negro. Negro 16 sigue siendo un hábil tesuji, que hace miai Blanco 19 y Negro 20.
+
+La secuencia hasta Negro 22 es potente. Aunque las piedras de corte de Negro parecen andar muy cortas de libertades, verá que Blanco no puede capturarlas. Esto se debe a que intentar capturarlas en escalera pondría en atari una de las piedras de corte de Blanco.
+
+La presencia de Negro 16 garantiza que Blanco no pueda capturar Negro 2 y 20 con A, porque se le responderá con las jugadas B a F.
+
+## A veces tienes que elegir entre puntos clave
+
+**Diagrama 15** (jugadas 39–40)
+
+[d2-15]
+
+Como Negro no podía estabilizar su grupo localmente, sacó las piedras marcadas hacia el centro con 39. El punto vital de Blanco en el lado izquierdo estaba en A, pero jugar Negro 39 en A invita a un contragolpe en B.
+
+Blanco 40 ocupó un punto clave. Este tipo de jugada suele ser buena porque impide que Negro presione a Blanco contra el borde jugando él mismo en 40. Además, prepara la posibilidad de explotar más adelante la delgadez del salto de dos de Negro.
+
+**Variante 45** (para Blanco 40)
+
+[v2-45]
+
+La situación de la partida es un tanto inusual, pero parece que para Blanco habría sido mejor cuidar de su grupo del lado izquierdo con 1.
+
+El mérito de Blanco 1 es que crea «profundidad» para el grupo débil de Blanco (marcado), a la vez que reduce la profundidad del grupo de Negro. Como con el territorio, hacen falta cuatro piedras para establecer una base en el centro, así que Blanco necesita crear una forma parecida a una caja.
+
+En cambio, después de Blanco 1, el grupo débil de Negro empieza a parecerse a un «palo». Este tipo de grupo unidimensional no tiene muchas posibilidades de ojo y a menudo se ve atacado. La conexión entre B y C se vuelve delgada, y Blanco puede apuntar a cortar en D más adelante.
+
+Si lo piensa, se dará cuenta de que Blanco A (38 en la partida) y 1 son jugadas similares. El propósito de ambas es ocupar el punto clave del espacio para ojos entre dos grupos débiles.
+
+**Variante 46** (para Blanco 40)
+
+[v2-46]
+
+No obstante, Negro 2 es una buena jugada que presiona a Blanco contra el borde, a la vez que se ocupa de la delgadez entre Negro B y C.
+
+Blanco 7 puede parecer pequeña, pero es importante porque niega a Negro el acceso a las ricas posibilidades de ojo del borde del tablero (después de Negro D). Además, garantiza que el grupo de la esquina de Blanco esté completamente a gusto.
+
+Esto significa que Negro tendrá que arreglárselas en el centro, y cabe esperar la continuación hasta 8.
+
+**Variante 47** (para Blanco 40)
+
+[v2-47]
+
+A continuación, si Blanco se pone en marcha con 9 a 13, como hizo en la partida, podemos ver que la posición será mucho más fácil de jugar para Blanco.
+
+Las piedras marcadas de Blanco son fuertes, así que Negro solo tiene un grupo débil al que apuntar. Esto significa que el combate entre el grupo inferior de Negro (marcado) y el grupo blanco de la parte inferior izquierda se vuelve más equilibrado.
+
+Procure recordar que, al jugar en el centro, la profundidad crea espacio para ojos, y que el espacio para ojos es una fuente de fuerza. El proceso de establecer así una base en el centro se llama *izar una bandera*.
+
+**Variante 48** (para Blanco 40)
+
+[v2-48]
+
+Algunos jugadores dudan del valor de deslizarse en la segunda línea, con Blanco en Negro 16, y piensan que es superior atacar desde fuera con algo como Blanco 7 y 9.
+
+Este tipo de estrategia tiene sin duda su lugar, pero pierde territorio y por lo general no tiene éxito, porque Blanco no ha puesto cimientos firmes para su ataque.
+
+Por ejemplo, Negro puede hostigar la esquina de Blanco con Negro 10, 12 y 14. Blanco puede salir del paso con las jugadas 15 a 21, pero los intercambios de Negro 14, 16 y 18 debilitan los grupos exteriores de Blanco y anulan la intención de 7 y 9. Mientras tanto, la esquina de Blanco sigue menguando.
+
+Para que quede más claro, podemos observar que Negro puede hostigar a Blanco en sente con Negro 24 y 26, lo que hace concebible un contraataque con 28, 30 y 32.
+
+## Iza una bandera cuando tu grupo flote
+
+**Diagrama 16** (jugadas 41–43)
+
+[d2-16]
+
+El salto de caballo en Negro 41 inició una secuencia fluida que dio a Negro una forma excelente y dejó a Blanco delgado. Gu no se limitó a huir, sino que golpeó el punto vital y contraatacó el grupo marcado de Blanco.
+
+Hasta Negro 43, podemos ver claramente que Negro dio profundidad a su grupo, a la vez que empezaba a convertir en un palo el grupo marcado de Blanco.
+
+Cuando Negro izó su bandera con 43, la relación de fuerzas se inclinó a su favor.
+
+**Variante 49** (para Negro 43)
+
+[v2-49]
+
+Si Negro salta a 1, Blanco puede ocupar el punto vital en 2.
+
+El grupo de Negro de la parte superior izquierda se vuelve de repente débil y pesado, y Blanco sale al centro por delante de Negro con las jugadas hasta Blanco 6.
+
+## Usa la fuerza para explotar las debilidades
+
+**Diagrama 17** (jugadas 44–45)
+
+[d2-17]
+
+Cuando usted tiene una posición potente, debe buscar maneras de usar esa fuerza para obtener algún tipo de beneficio o ganancia.
+
+Negro usó su recién adquirida fuerza para explotar con Negro 45 la delgadez de los saltos de uno marcados de Blanco. El grupo blanco del lado izquierdo se debilitó y, de paso, quedó expuesto un posible punto de corte en A.
+
+A la vez que amenazaba a Blanco, Negro 45 expandía el moyo de Negro en la parte inferior izquierda, así que fue una jugada excelente.
+
+**Variante 50** (para Blanco 44)
+
+[v2-50]
+
+A Blanco le gustaría hacer forma jugando en contacto en 1, pero en esta partida no es posible.
+
+Negro puede resistir con 2, 4 y 6. Después de Negro 8, cortar en A y cortar en B son miai para Negro, y la posición de Blanco queda hecha trizas.
+
+En lugar de Blanco 5, Blanco también puede formar un nudo de bambú con Blanco A, Negro 8 y Blanco B. A continuación Negro saltará con ligereza a C, y el moyo de Negro en la parte inferior izquierda se está haciendo muy grande.
+
+## Invade justo antes de que el territorio se complete
+
+**Diagrama 18** (jugadas 46–51)
+
+[d2-18]
+
+Cuando Negro agrandó su zona inferior izquierda con Negro A, su territorio en perspectiva en la parte inferior izquierda estaba casi completo. Como Blanco ya iba algo por detrás, necesitaba hacer algo con la esquina inferior izquierda antes de que se volviera demasiado grande y sólida para poder afrontarla.
+
+Normalmente, el momento ideal para invadir es *justo* antes de que el territorio se complete, y no antes. Si su rival ya ha invertido muchas piedras en una zona, al invadir sus objetivos pueden ser modestos.
+
+Una vez que usted logre vivir, las piedras del rival estarán trabajando por lo general con menos eficiencia que si hubiera invadido antes. Pero si no hay manera de vivir, significa que su invasión llegó demasiado tarde. Lo difícil es el momento oportuno.
+
+La jugada de Blanco en 46, que preguntaba al rival, fue una buena forma de empezar, y cuando Negro aseguró la esquina con 47, Blanco empezó a estabilizar su grupo con 48 y 50.
+
+Negro 51 fue una jugada de doble propósito, que defendía las piedras marcadas de Negro y atacaba a la vez el grupo de Blanco.
+
+**Variante 51** (para Negro 47)
+
+[v2-51]
+
+Si Negro alarga en 1, Blanco podrá crear en cualquier momento un combate de ko en la esquina con 2 a 8.
+
+Aunque Negro gane el ko, Blanco se dará por satisfecho con ganar dos jugadas seguidas en otra parte del tablero.
+
+Blanco tiene demasiadas amenazas de ko posibles, así que Negro no puede jugar así.
+
+**Variante 52** (para Negro 47)
+
+[v2-52]
+
+Si Negro baja a 3, Blanco todavía podrá crear más adelante un ko en la esquina, y la mejor estrategia por ahora es hacer tenuki y tomar el punto clave para la fuerza en 4.
+
+Blanco 4 puede parecer prosaica, pero es una jugada formidable que proyecta una sombra imponente sobre Negro.
+
+Corta de raíz cualquier plan que Negro pudiera haber tenido de poner el sombrero en Blanco 4, e irradia fuerza sobre todo el tablero.
+
+En términos más prácticos, la fuerza que Blanco acumula con 4 puede usarse de inmediato para invadir en A o iniciar un combate en B. De hecho, A y B son miai.
+
+Si Blanco decide que ya no desea combatir con B, siempre puede iniciar más adelante un ko con C.
+
+**Variante 53** (para Negro 47)
+
+[v2-53]
+
+Si Blanco decide combatir el ko de la esquina, puede hacerlo en cualquier momento con 4 a 6.
+
+Una vez definida la forma con las jugadas hasta Negro 3, la opción del ko está siempre ahí y no se ve afectada por nada de lo que ocurra después en el centro. Esto significa que esta variante puede jugarse mucho más adelante en la partida, si la situación lo exige.
+
+En lugar de Blanco 6, Blanco A moriría después de Negro B, Blanco 10, Negro en Blanco 8, Blanco en Negro 9, Negro C, Blanco en Negro 7 y Negro D.
+
+**Variante 54** (para Negro 51)
+
+[v2-54]
+
+Ahora mismo es demasiado pronto para meter una cuña en Negro 1. Blanco responderá con 2 a 8 y se abrirá paso a través de la forma de Negro.
+
+Aunque Negro puede jugar de paso 7 y 9, todavía no es lo bastante grueso para usar esa fuerza con eficacia contra las piedras marcadas de Blanco del lado inferior.
+
+Sin embargo, podemos ver por esta secuencia que, si Negro consigue colocar en sente más piedras en las inmediaciones de 7, cortar en 1 se convierte en una amenaza más fuerte.
+
+Por lo tanto, una mejor estrategia para Negro es atacar primero las piedras marcadas de Blanco y contar con cortar en Negro 1 o atacar en A más adelante, según cómo juegue Blanco en el lado inferior.
+
+## Hay cosas demasiado buenas para ser verdad...
+
+**Diagrama 19** (jugadas 52–64)
+
+[d2-19]
+
+Blanco 52 fue una jugada sorprendente e interesante, típica del estilo de juego de Lee Sedol.
+
+El tope de Negro 55 fue dudoso y llevó a un resultado insatisfactorio para Negro. Habría sido mejor para Negro hacer el bulto en A.
+
+Blanco se estabilizó con mucha facilidad en el lado inferior, y con las jugadas hasta 64 la partida volvió a igualarse. Fíjese en que Blanco puede conectar por debajo en B si tiene que hacerlo.
+
+Negro seguía concentrado en la cuña en C. Pensaba que bastaría con reforzar con Negro 59 y tomar el sente para cortar en C. Por desgracia para Negro, las respuestas de Blanco en la partida pusieron de manifiesto el fallo de este plan, como veremos enseguida.
+
+Incluso cuando tenga en mente un tesuji de lo más apetitoso, es crucial mantener una visión desapasionada y clara de todo el tablero.
+
+**Variante 55** (para Blanco 52)
+
+[v2-55]
+
+Blanco 1 es la primera jugada en la que pensaría la mayoría de los jugadores para intentar estabilizar el grupo blanco del lado inferior, pero las jugadas hasta Negro 12 muestran que aquí no funciona.
+
+Sin embargo, imagine por un momento que Blanco ya tiene una piedra en el tablero en A (52 en la partida). En ese caso, Blanco podrá hacer atari en B y capturar la piedra de corte de Negro después de 8.
+
+Este era uno de los objetivos de Lee cuando jugó Blanco 52 en la partida real. ¡Este es también el proceso de pensamiento que le permitirá a usted encontrar esas jugadas!
+
+**Variante 56** (para Negro 55)
+
+[v2-56]
+
+Negro 1 es mejor que A (55 en la partida).
+
+Blanco 2 y 4 son una combinación interesante, pero Negro todavía puede cortar la cola con 7 y capturar las piedras marcadas.
+
+Este resultado sería suficientemente bueno para Negro.
+
+**Variante 57** (para Negro 55)
+
+[v2-57]
+
+Blanco puede intentar vivir cortando en 4, pero es muy difícil hacer dos ojos con las jugadas hasta Negro 11.
+
+**Variante 58** (para Negro 55)
+
+[v2-58]
+
+Deslizarse con Blanco 2 parece la mejor solución para Blanco, pero Negro podrá acumular fuerza con las jugadas hasta 11.
+
+Blanco tiene que defender en gote con 12 (para impedir Negro C), y eso da tiempo a Negro para poner el sombrero en 13.
+
+Negro 13 ataca el grupo marcado de Blanco desde arriba, a la vez que empieza a desarrollar un gran moyo en el lado derecho.
+
+En lugar de Negro 3, el tope en A suele ser una buena técnica cuando Blanco se desliza en la segunda línea (por ejemplo, en 2).
+
+Sin embargo, si en este caso Negro juega 3 en A, Blanco vive con estilo con 6, Negro 7, Blanco 4, Negro B y Blanco 10, así que podemos ver que el tope de Negro sería flojo.
+
+## La estrategia y la táctica son inseparables
+
+**Diagrama 20** (jugadas 65–74)
+
+[d2-20]
+
+Gu tomó el sente y metió una cuña con Negro 65 (todo según el plan), pero la cuña no era tan potente como parecía al principio. El atari de Blanco en Negro 67 ya no funcionaba después de Negro C, así que las jugadas de Blanco 66 a 72 eran la mejor opción.
+
+Sin embargo, cuando Blanco jugó hane en 74, el problema quedó claro. ¡Blanco pudo completar su territorio de la esquina y cuidar de su grupo débil al mismo tiempo! Parece que Gu pasó por alto esta posibilidad cuando planeaba meter la cuña en Negro 65, y eso fue lo que hizo que su estrategia se hiciera pedazos.
+
+Al principio de este capítulo comentamos que *la estrategia siempre prevalece sobre la táctica*, pero eso no significa que la táctica carezca de importancia. De hecho, la destreza táctica orienta la estrategia, al ayudarnos a vislumbrar lo que es posible y descartar las ideas imposibles. Puede sonar obvio una vez dicho, pero es un punto de vital importancia en el que muchos jugadores se equivocan, y que afecta a la claridad de la percepción.
+
+Usted puede imaginar la estrategia más maravillosa jamás concebida, pero si no hay una manera práctica de ejecutarla, es como construir castillos en el aire. Un curioso corolario de esto es que una manera de mejorar la planificación estratégica es centrarse en las habilidades tácticas: tesuji, vida y muerte, haengma y combate.
+
+Por supuesto, la estrategia sigue prevaleciendo sobre la táctica, así que necesita armarse con el conocimiento de los principios estratégicos y la experiencia de aplicarlos; de lo contrario, no podrá hacer un uso eficaz de sus habilidades tácticas. Si todo esto suena muy circular, es porque lo es. La distinción entre estrategia y táctica es útil, pero arbitraria. Son dos mitades inseparables.
+
+Por lo tanto, en el go y en todas las demás actividades, el mejor enfoque es no centrarse ni en el panorama general ni en los detalles, sino en ambos. No permita que su pensamiento se vea limitado solo porque otros esperan eso de usted.
+
+Más arriba vimos la Variante 58, en la que Negro tomaba el sente y ponía el sombrero en A. Atacar todo el grupo de Blanco en lugar de partirlo en dos habría sido una mejor estrategia en esta partida. Por desgracia, a causa de la piedra de corte en Blanco B, las piedras marcadas de Negro estaban ahora delgadas y atacar a gran escala ya no era viable. Sabiéndolo, Negro tuvo que reconsiderar todo el tablero y trazar un nuevo plan.
+
+*Nota de esta edición: en el libro original no hay ninguna piedra marcada en este diagrama; el texto probablemente se refiere a las piedras negras que están debajo de Blanco B y a su derecha.*
+
+**Variante 59** (para Blanco 66)
+
+[v2-59]
+
+Si Blanco hace atari en 1, todavía puede abrirse paso a través de la forma de Negro con las jugadas hasta Blanco 9. Sin embargo, Negro 10 es potente y Negro puede impedir que los grupos de Blanco se conecten en la continuación hasta Negro 18.
+
+Blanco tiene que capturar una piedra con 19, después de lo cual Negro 20 es una jugada que pregunta al rival en el momento perfecto. Si Blanco defiende en 21, Negro tendrá tiempo de defender también, en 22.
+
+Ahora los dos grupos de Blanco están sin estabilizar, así que A y B son miai y uno de los grupos de Blanco morirá.
+
+Si Blanco juega 21 en A, Negro en Blanco 21 y Negro 22 serán miai, así que Negro jugará de inmediato en B y el grupo blanco del lado izquierdo morirá igualmente.
+
+**Variante 60** (para Blanco 74)
+
+[v2-60]
+
+Si Blanco se limita a jugar 1, con la intención de vivir, la bajada en Negro 2 hace miai Blanco 3 y Negro 4.
+
+Blanco no puede defender la esquina en 3, porque Negro 4 y 6 son una combinación potente y el grupo marcado de Blanco morirá.
+
+Por lo tanto, Blanco tendría que jugar 3 en Negro 4, y la esquina quedaría abierta a una reducción o invasión más adelante.
+
+Blanco no estaría contento con este resultado.

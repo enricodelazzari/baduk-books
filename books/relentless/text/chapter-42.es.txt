@@ -1,0 +1,349 @@
+# Abril (3): A veces lo mejor es retirarse
+
+**Diagrama 13** (jugadas 61–72)
+
+[d4-13]
+
+El resultado hasta Blanco 62 era aceptable para ambos jugadores, y la partida seguía equilibrada. Nada más terminar, Lee dijo que se arrepentía de Blanco 64, pero no parece una mala jugada.
+
+Negro 67 fue la respuesta correcta a Blanco 66, y probablemente Negro quedó contento con el territorio adicional en la esquina. A cambio, Blanco pudo conectar en 68, así que la partida seguía igualada.
+
+El contacto de Negro en 71 fue satisfactorio, y con la secuencia que siguió Negro se hizo más fuerte por fuera. A nadie le gusta hacer jugadas como Blanco 72, pero a veces no hay nada mejor. Hace falta cierta madurez para saber cuándo replegarse y defender con firmeza, aunque la jugada parezca tosca y poco inspirada.
+
+*A veces lo mejor es retirarse* es la última y la más famosa de las *Treinta y seis estratagemas*, y de ella nace el conocido dicho chino: «De las treinta y seis estratagemas, la retirada es la mejor». No se refiere solo a huir, sino también a saber cuándo evitar el choque frontal con una fuerza poderosa: retirarse solo temporalmente para reagruparse y esperar un momento más propicio para combatir.
+
+Lee dijo más tarde que Negro 69 y 71 eran dudosas, y que Negro debería haber jugado en A para reducir el lado izquierdo de Blanco. Sin embargo, parece que Gu quedó satisfecho con las jugadas que hizo en la partida.
+
+**Variante 55** (para Blanco 64)
+
+[v4-55]
+
+Lee dijo que debería haber jugado Blanco 64 en 1.
+
+La virtud de Blanco 1 es que ayuda a conservar la fuerza de la influencia blanca. Ahora Blanco no tiene ningún grupo débil, así que le resultará más fácil combatir si Negro intenta reducir el lado izquierdo en A o en B.
+
+Blanco 1 refuerza además la amenaza de invadir más tarde en C o en D, y el grupo de Negro de arriba a la izquierda todavía está algo débil.
+
+**Variante 56** (para Blanco 64)
+
+[v4-56]
+
+Empujar con Blanco 1, antes de jugar 64 como en la partida, es un error en el orden de las jugadas.
+
+Negro deja vivir a Blanco en la esquina, con las jugadas 3 a 11, y más tarde puede devolver el golpe con Negro 12.
+
+A y B son miai, así que Blanco no puede cortar en B. Si Blanco juega de A a C, Negro puede intercambiar D por E. Como las jugadas de F a I son sente para Negro (amenazando la esquina), Blanco se queda con una preocupante debilidad en J.
+
+Si Negro se refuerza en las inmediaciones de K durante las negociaciones en el centro, las piedras marcadas correrán peligro.
+
+**Variante 57** (para Negro 65)
+
+[v4-57]
+
+Si Negro responde a Blanco A con Negro 1, Blanco conecta encantado en 2 para vivir en la esquina con las jugadas hasta 6.
+
+Los intercambios de Blanco 4 a 6 dejan mal aji dentro del territorio negro. Por ejemplo, más tarde Blanco puede jugar la abrazadera en B.
+
+**Variante 58** (para Negro 67) – 15 en a
+
+[v4-58]
+
+Cortar con Negro 1 es una jugada excesiva.
+
+La forma de Negro hasta 5 es horrorosa, y Negro pierde la carrera de libertades en la esquina después de Blanco 16.
+
+Las piedras marcadas están todas muertas.
+
+**Variante 59** (para Blanco 72)
+
+[v4-59]
+
+Blanco no debería intentar combatir con las jugadas 1 a 5, porque Negro hace contra-atari en 4 y deja aisladas las piedras blancas marcadas con la secuencia hasta Negro 6.
+
+El grosor del que Blanco presumía corre ahora un grave peligro.
+
+Cuando la posición no favorece el combate, es mejor tener paciencia y esperar oportunidades futuras.
+
+## La amenaza es más fuerte que su ejecución
+
+**Diagrama 14** (jugadas 73–76)
+
+[d4-14]
+
+Parece que en este momento Lee consideraba que la partida era favorable a Blanco, así que eligió el sencillo contacto en 76. Si hubiera creído que iba por detrás, habría jugado en A o en B, y cualquiera de las dos habría llevado a una partida más complicada.
+
+Puede que, al mirar ahora el grupo blanco marcado en la parte inferior derecha, algunos lectores concluyan que la influencia de Blanco no era poderosa, porque parece muy pequeño. Sin embargo, conviene recordar que Blanco creó este grupo en una zona del tablero donde Negro tenía una ventaja de cuatro a uno, y que después Blanco tomó el sente tres veces (tras Negro C, D y 75).
+
+El grupo de Blanco era poderoso, pero su provecho se ha materializado en otras partes del tablero, tanto en puntos como al limitar el alcance de las acciones de Negro. Es importante comprender que en el go toda decisión implica algún tipo de compensación entre ventajas e inconvenientes.
+
+La mera presencia de la fuerza de Blanco en un momento anterior de la partida condicionó la elección de estrategias de Negro y condujo a la posición actual. Como le gustaba decir al gran maestro de ajedrez Aron Nimzowitsch: «La amenaza es más fuerte que su ejecución».
+
+**Variante 60** (para Blanco 76)
+
+[v4-60]
+
+Jugar en contacto con Blanco 1 es una posibilidad.
+
+Si Negro responde de la forma normal, con las jugadas 2 a 6, Blanco completa encantado un gran territorio con las jugadas hasta 7.
+
+Esta variante es algo mejor para Blanco que la partida real.
+
+**Variante 61** (para Blanco 76)
+
+[v4-61]
+
+Negro también podría plantearse resistir con las jugadas 2 a 6.
+
+Aunque Negro captura una piedra con 8, el resultado hasta Blanco 9 es también un éxito para Blanco, porque se asegura un territorio muy grande en el lado izquierdo.
+
+**Variante 62** (para Blanco 76)
+
+[v4-62]
+
+Reforzar con Blanco 1 y 3 es flojo. Negro toma el sente y reduce el lado izquierdo con 4.
+
+A Blanco le costará atacar Negro 4, porque es el único grupo débil de Negro.
+
+Fíjese en cómo Negro 4 hace que a Blanco le resulte muy difícil conectar las piedras marcadas.
+
+Cuando dos piedras están separadas por más de una línea tanto en vertical como en horizontal, por lo general se las puede separar jugando en uno de los puntos intermedios (en este caso, Negro 4, A o B). A esto lo llamamos una mala relación.
+
+Los saltos de caballo y los saltos (largos y cortos) son formas habituales al desarrollarse, porque es más difícil separarlos de esta manera. Esto se debe a que solo se estiran en una dirección a la vez.
+
+**Variante 63** (para Blanco 76)
+
+[v4-63]
+
+Blanco también podría considerar jugar en 1. Esta jugada diagonal es más grande e importante de lo que parece.
+
+Además de fortalecer el grupo blanco de arriba, enfría las ambiciones de Negro de invadir o reducir el lado izquierdo, porque debilita considerablemente el grupo negro de arriba a la izquierda.
+
+## La prudencia es amiga y enemiga
+
+**Diagrama 15** (jugadas 77–82)
+
+[d4-15]
+
+*La sensación de peligro no debe desaparecer: el camino es sin duda corto y empinado, por suave que parezca desde aquí; mira si quieres, pero tendrás que saltar.*
+
+—W. H. Auden, *Salta antes de mirar*
+
+El hane de Negro 79 fue una gran jugada de final. Por ella vemos que Gu pensaba que la partida favorecía a Negro. Si hubiera creído que la partida era mejor para Blanco, habría buscado una táctica más agresiva para reducir el lado izquierdo de Blanco.
+
+Blanco 82 fue demasiado prudente, una jugada dudosa. Lee no suele jugar así a menos que lleve una clara ventaja. Puede que creyera que Blanco iba por delante, pero (como veremos más adelante) el grosor de Negro le daba un potencial invisible.
+
+En lugar del kosumi de Blanco 82, jugar en A o en B sería más activo.
+
+**Variante 64** (para Negro 79)
+
+[v4-64]
+
+Como Blanco no jugó arriba, reforzarse con Negro 1 y 3 también es una buena idea (en lugar de 79).
+
+Evaluemos la posición en el momento de Blanco 82, mostrada más arriba...
+
+**Variante 65** (para Blanco 82)
+
+[v4-65]
+
+Blanco debería haber jugado en 1. Si Negro juega en contacto con 2, asegurar el lado izquierdo con Blanco 3 es satisfactorio.
+
+**Negro:**
+
+Lado derecho: 44, lado inferior: 19, y de la parte superior al centro: 2.
+
+Total: *65 puntos*.
+
+**Blanco:**
+
+Lado izquierdo: 48, lado superior: 13, lado inferior: 4, y 7,5 de komi.
+
+Total: *72,5 puntos*.
+
+Le toca jugar a Negro, que tiene más potencial en el centro, así que la partida está en realidad más reñida de lo que parece. No obstante, como podemos ver, Blanco tiene más territorio y va ligeramente por delante.
+
+**Variante 66** (para Blanco 82)
+
+[v4-66]
+
+Si Negro invade el lado izquierdo o la esquina —con las jugadas 2 a 6, por ejemplo—, Blanco puede dejarle vivir en pequeño y atacar el grupo negro de arriba con Blanco 9.
+
+Con las jugadas hasta Blanco 17, Blanco compensa la pérdida territorial de la parte inferior izquierda a la vez que borra el potencial de Negro en el centro.
+
+El resultado es igualado.
+
+**Variante 67** (para Blanco 82)
+
+[v4-67]
+
+Reforzarse en Blanco 1 no es buena idea.
+
+Negro puede desarrollar fácilmente el centro con las jugadas 2 a 6, y esta variante es buena para Negro.
+
+## El ingenioso sondeo de Gu Li
+
+**Diagrama 16** (jugadas 83–89)
+
+[d4-16]
+
+El contacto de Negro 83 fue un sondeo ingenioso. Este intercambio le fue de gran ayuda a Negro más tarde, en el final. Es difícil que a uno se le ocurra una jugada así, y replegarse con Blanco 84 era inevitable.
+
+Blanco 88 protegió A en sente, pero a Negro le bastaba con ganar Negro 89 como parte del curso natural del juego.
+
+**Variante 68** (para Blanco 84)
+
+[v4-68]
+
+Si Blanco responde a Negro A (83) en Blanco 1, Negro puede vivir en la esquina con las jugadas hasta 16.
+
+Observe que bloquear en B (con la mira puesta en las jugadas de C a E) será sente para Blanco.
+
+**Variante 69** (para Blanco 84)
+
+[v4-69]
+
+Merece la pena considerar el contacto de Blanco 13, pero Negro aún puede vivir en seki con las jugadas hasta 20.
+
+Esto es peor para Blanco que el diagrama anterior, porque perderá territorio en el lado izquierdo cuando Negro juegue más tarde en A.
+
+**Variante 70** (para Blanco 84)
+
+[v4-70]
+
+Es muy difícil que Blanco capture las piedras negras de la esquina.
+
+Blanco puede probar con 7, pero Negro vive con la secuencia hasta 14.
+
+**Variante 71** (para Blanco 84)
+
+[v4-71]
+
+En lugar de capturar en A la piedra de corte, como en la variante anterior, Blanco podría intentar capturar la esquina con la abrazadera de 13.
+
+Negro no puede hacer dos ojos en la esquina después de Blanco 15 y 17, pero la posición no es tan sencilla, y al atacar hay que estar atento a las debilidades propias.
+
+Las variantes son largas, pero echemos un vistazo para asegurarnos de que Blanco no puede ganar la carrera de libertades...
+
+**Variante 72** (para Blanco 84)
+
+[v4-72]
+
+Cortar con Negro 18 es una astuta jugada que pregunta al rival.
+
+El intercambio en sente de Negro 20 por Blanco 21 le da de hecho a Negro una libertad más en la carrera de libertades, y Blanco queda capturado con las jugadas hasta Negro 38.
+
+Si Blanco juega 37 en A, Negro en Blanco 37 gana la carrera. Si en cambio Blanco prueba 37 en B, Negro A vuelve a ganar.
+
+**Variante 73** (para Blanco 84)
+
+[v4-73]
+
+También merece la pena considerar la maniobra de flanqueo de Blanco 33, que pasa a atacar las piedras negras marcadas.
+
+Negro corta en 34 y todavía puede ganar la carrera de libertades con la precisa combinación de las jugadas 38 a 42.
+
+Jugar Blanco 33 en 35 lleva a un resultado muy parecido después de Negro 36, porque a continuación Blanco 33 y Negro 34 son miai. Blanco se encontrará con la situación de esta variante o la de la anterior, y Negro gana la carrera de libertades en ambos casos.
+
+**Variante 74** (para Blanco 84)
+
+[v4-74]
+
+Alargar con Blanco 19 le niega a Negro una libertad adicional, pero deja mal aji de otro tipo.
+
+Después de Blanco 23, Negro 24 es una jugada tosca pero potente, que hace miai Blanco 25 y Negro 26.
+
+Como las escaleras que empiezan en A y en B favorecen a Negro, Blanco está en apuros.
+
+Una vez que Negro bloquea en 26, Blanco tiene menos libertades que en las variantes anteriores, así que impedir el atari de Negro en C no sirve de nada y Blanco muere.
+
+**Variante 75** (para Blanco 84)
+
+[v4-75]
+
+Forcejear para ganar libertades con las jugadas de Blanco 25 a 27 no consigue nada.
+
+Tarde o temprano, Blanco tiene que volver a defenderse en 29, lo que permite a Negro rematar limpiamente la situación con 30 y 32.
+
+Blanco pierde una vez más la carrera de libertades.
+
+Como se ve por el análisis anterior, Blanco 1 en la Variante 68 acaba en fracaso, lo que significa que Negro puede vivir en la esquina.
+
+*Nota de esta edición: el libro dice «Blanco A», pero en este diagrama no hay ninguna A. El texto se refiere probablemente a Blanco 1 de la Variante 68, la respuesta a Negro 83 de la que parten todas estas variantes.*
+
+**Variante 76** (para Blanco 86)
+
+[v4-76]
+
+Blanco no puede resistirse a Negro A (85 en la partida) con el hane interior de Blanco 1.
+
+Negro contraataca con 4 y 6, y captura las piedras blancas marcadas con las jugadas hasta Negro 10.
+
+**Variante 77** (para Blanco 88)
+
+[v4-77]
+
+Si Blanco no defiende su grupo de arriba después de que Negro alargue hasta Negro A (87), Negro puede cortar en 2 y destrozar la forma de Blanco con las jugadas hasta 5.
+
+Blanco solo tiene un ojo, y Negro podrá incluso salvar su piedra marcada y Negro 2 jugando más tarde en B.
+
+**Variante 78** (para Blanco 88)
+
+[v4-78]
+
+Para Blanco habría sido mejor defender en 1.
+
+Así conserva posibilidades de final para más adelante, como el pequeño salto del mono de Blanco en A.
+
+Si Negro intenta salvar sus piedras de corte con B, Blanco está preparado para responder con las jugadas de C a G.
+
+**Variante 79** (para Negro 89) – 19 en 6
+
+[v4-79]
+
+Bloquear con Negro 1 parece asegurarle a Negro una esquina más grande, pero deja mal aji.
+
+Blanco irá hurgando en la esquina, con 2, 4 y 6, hasta que la posición de Negro ceda, por un lado o por otro.
+
+Por ejemplo, Blanco estará encantado de reducir en sente el territorio negro de la esquina con las jugadas hasta 25.
+
+Después puede aprovechar el sente para tomar un punto grande, como Blanco 26.
+
+**Variante 80** (para Negro 89) – 19 en 6
+
+[v4-80]
+
+Negro no puede cortar y capturar las piedras blancas con Negro 21.
+
+Si lo intenta, Blanco contraataca con 22 y es Negro quien queda capturado con las jugadas hasta Blanco 26.
+
+**Variante 81** (para Negro 89) – 13 en 8
+
+[v4-81]
+
+Pasar al atari de Negro 9 no ayuda a Negro.
+
+La secuencia hasta Blanco 16 es severa, y si a continuación Negro conecta en A, Blanco puede capturar con B todo el dango negro (las piedras marcadas).
+
+**Variante 82** (para Negro 89)
+
+[v4-82]
+
+Aunque Negro conecte sólidamente en 5 y juegue para capturar a los invasores con 7 y 9, Blanco 10 sigue siendo eficaz.
+
+Después de Blanco 10, Negro 11 y Blanco 12 son miai, y Blanco queda satisfecho.
+
+## Sigue conectado
+
+**Diagrama 17** (jugadas 90–101)
+
+[d4-17]
+
+Tras reducir en sente el lado derecho con las jugadas hasta Negro 95, Blanco volvió a hostigar al dragón negro del centro con las jugadas de Blanco 96 a 100. Formar un nudo de bambú con Negro 99 y 101 fue de buen estilo: seguir conectado y fuerte.
+
+**Variante 83** (para Negro 101)
+
+[v4-83]
+
+Negro no debería intentar aislar Blanco A con Negro 1 y 3.
+
+El grupo de Negro queda partido en dos con Blanco 4 y 6, y el resultado es malo para Negro.

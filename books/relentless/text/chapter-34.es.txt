@@ -1,0 +1,281 @@
+# Marzo (5): Juega con cuidado, no actúes con prisa
+
+**Diagrama 17** (jugadas 99–111)
+
+[d3-17]
+
+El resultado hasta Blanco 100 fue satisfactorio para Blanco. Si Blanco hubiera jugado 100 en A, Negro habría podido hacer buena forma con B, así que la conexión sólida de Blanco 100 era apropiada en esta situación.
+
+Lee tomó el sente y volvió a atacar a Blanco en el lado derecho con Negro 101, pero eso no inquietó a Gu.
+
+Girar en Blanco 102 dio a Blanco un grosor muy satisfactorio, y llevaba una clara ventaja. Como el resultado hasta Blanco 102 fue un éxito para Blanco, Lee dijo más tarde que debería haber empujado en Blanco 102 antes de jugar Negro 101.
+
+Negro tenía que aprovechar de algún modo Negro C antes de que Blanco se la tragara entera. Negro 103 y 105 eran típicas del estilo de juego de Lee, pero cortar en Blanco 106 fue en este caso una respuesta enérgica.
+
+Si en lugar de Negro 101 Negro juega en B, Blanco empujará de todos modos hacia el centro en 102 y aspirará a atacar más tarde el grupo de Negro con la abrazadera en D.
+
+**Variante 93** (para Negro 103)
+
+[v3-93]
+
+Si Negro hace tenuki después de Blanco A, por ejemplo para jugar en Negro 1, B queda prácticamente capturada después de que Blanco refuerce la esquina con 2.
+
+Aunque Negro intente huir con 3, Blanco puede cortarle fácilmente la retirada con 4 y Negro no podrá salvar su grupo, porque Blanco es demasiado grueso en el lado inferior.
+
+**Variante 94** (para Negro 103)
+
+[v3-94]
+
+Negro puede vivir fácilmente en la esquina tras invadir en 1, pero Blanco devuelve el golpe con 12 y el grupo marcado de Negro queda bajo ataque.
+
+En este caso Blanco no tiene que preocuparse por el punto de corte en A, porque su posición en el lado inferior ya es muy fuerte.
+
+**Variante 95** (para Blanco 106)
+
+[v3-95]
+
+Después del contacto y el contra-hane de Negro con Negro A y B, Blanco 1 y 3 son más habituales que el atari de Blanco en Negro 2 (Blanco 106 en la partida), pero no son buenas en esta situación.
+
+Negro puede vivir en la esquina con las jugadas 4 a 10, y tiene más puntos que en la variante anterior.
+
+Esta variante no es satisfactoria para Blanco.
+
+**Variante 96** (para Negro 111)
+
+[v3-96]
+
+Si Negro hace atari en 1, Blanco 2 es el punto vital.
+
+Negro puede intentar manejar la situación con 3, pero Blanco estará encantado de capturar las piedras marcadas sin ningún problema.
+
+**Variante 97** (para Negro 111)
+
+[v3-97]
+
+Capturar con Negro 3 es una jugada apática, que anima a Blanco a ponerse firme con 4.
+
+Parece que Negro podría tener algo que hacer contra la esquina con 7 y 9, pero Blanco 10 y 12 son jugadas ingeniosas, que defienden la esquina indirectamente a la vez que asestan severos golpes.
+
+Si Negro conecta en A, Blanco quita una libertad en B y las piedras negras de la parte inferior izquierda están todas muertas.
+
+**Variante 98** (para Negro 111) – 19 en 12
+
+[v3-98]
+
+Negro 11 también merece consideración, pero Blanco 12 y 14 son una combinación de tesuji para conectar por el borde.
+
+Con las jugadas hasta Blanco 20, el grupo marcado de Negro sigue quedando capturado.
+
+Como referencia: Negro espera capturar la esquina de Blanco con algo como las jugadas A a E, pero 10 garantiza que Blanco pueda conectar por el borde si lo necesita.
+
+**Variante 99** (para Negro 111)
+
+[v3-99]
+
+Preocuparse demasiado por la esquina mete a Blanco en toda clase de problemas.
+
+Defender en Blanco 10 da a Negro demasiado margen, y 13 es un punto vital.
+
+Negro tiene dos medios ojos después de intercambiar en sente 15 por Blanco 16, y puede formar un ojo completo con las jugadas de Negro 17 a 21.
+
+Si Blanco sigue intentando capturar a Negro con Blanco 22, el resultado hasta Negro 25 es un ko por la vida de ambos grupos.
+
+**Variante 100** (para Negro 111)
+
+[v3-100]
+
+Como Negro 9 es un punto vital en esta posición, Negro debería pensar primero en intercambiar 9 por Blanco 10.
+
+Sin embargo, Blanco 12 basta para destruir la forma de ojo de Negro y Blanco 14 sigue funcionando.
+
+Aquí hay muchas variantes posibles, pero Negro no puede vivir después de que Blanco lo encierre con 4.
+
+## El caos sonríe al que va perdiendo
+
+**Diagrama 18** (jugadas 112–118)
+
+[d3-18]
+
+Negro A (111 en la partida) se jugó en un momento elegido con mucha sutileza, y Gu se replegó con Blanco 112, que fue algo pasiva, pero aun así sólida. La posición favorecía a Blanco, así que aquí jugó sobre seguro.
+
+Negro 113 y 115 fueron inesperadas. No es fácil pensar en cortar y combatir aquí, porque la posición de Blanco ya es bastante fuerte. Lee está especializado en este tipo de combate cuerpo a cuerpo dentro de la esfera de influencia del rival.
+
+Blanco 116 fue floja, y Lee pudo empezar a complicar la partida. Esto es exactamente lo que hay que hacer cuando se va por detrás. Una partida caótica e imprevisible favorece al jugador que ya va perdiendo.
+
+Gu jugó con mucha cautela para conservar su ventaja, pero estaba siendo demasiado cuidadoso.
+
+Negro 117 era una jugada difícil de responder. El atari en el centro, con Blanco 118, fue la respuesta correcta.
+
+**Variante 101** (para Blanco 112)
+
+[v3-101]
+
+Blanco 1 no tiene nada de malo.
+
+En la partida, puede que a Gu le preocupara que el peep en Negro 8 fuera sente.
+
+En ese caso, más tarde Negro podría intentar algo como las jugadas 2 a 10. Parece que a Gu le desagradó esta perspectiva.
+
+**Variante 102** (para Blanco 116)
+
+[v3-102]
+
+En lugar de capturar con Blanco 116 como en la partida, Blanco debería haber jugado el atari en 1.
+
+Si Negro alarga hasta 2, Blanco puede incluso considerar atacar el grupo marcado de Negro con Blanco 5.
+
+Negro tiene dos grupos débiles, y no parece que le sea posible manejar los dos.
+
+**Variante 103** (para Blanco 118)
+
+[v3-103]
+
+Blanco no debe responder a Negro A directamente.
+
+Si Blanco responde en 1, Negro tiene guardado en la manga el hane en 2, y el resultado hasta 14 es un gran éxito para Negro.
+
+Negro ha reducido en sente la parte inferior izquierda y ha desarrollado su propia fuerza en el centro.
+
+Blanco no puede salvar 7 con B, porque Negro puede hacer una red con C.
+
+**Variante 104** (para Blanco 118)
+
+[v3-104]
+
+En medio de esta secuencia, cortar en Blanco 3 tampoco conduce a un buen resultado.
+
+Negro puede hacer doble atari con 4 y huir con 6 y 8.
+
+Blanco no tiene nada que ganar aquí después de Negro 8.
+
+## Jugar demasiado sobre seguro es arriesgado
+
+**Diagrama 19** (jugadas 119–126)
+
+[d3-19]
+
+Negro 123 fue una brillante jugada de múltiples propósitos, y Blanco 124 debería haber estado en A. Gu se concentró demasiado en proteger su ventaja y permitió que la partida se complicara. Como señala Nicolás Maquiavelo en *El príncipe*, nunca «... se escapa de un mal sin caer en otro. La prudencia, por tanto, consiste en saber distinguir los grados de desventaja y en aceptar como un bien el mal menor».
+
+**Variante 105** (para Negro 123)
+
+[v3-105]
+
+Negro puede intentar rescatar sus piedras con 1, pero Blanco responderá con 4 y 6.
+
+Todas las piedras marcadas de Negro quedarán capturadas porque no tienen adónde ir en el lado inferior.
+
+**Variante 106** (para Blanco 126)
+
+[v3-106]
+
+Si Blanco empuja hacia el centro en 1, capturar con Negro 2 es una jugada grande en sente.
+
+Es necesario reforzar con Blanco 3, y la partida quedaría bastante reñida después de Negro 4.
+
+Todavía hay un asomo de mal aji en el lado izquierdo si Negro juega en A más adelante.
+
+## No celebres antes de tiempo
+
+**Diagrama 20** (jugadas 127–135)
+
+[d3-20]
+
+Negro A, 129 y 131 formaron una delicada combinación, y de repente la partida se igualó. La manera en que Negro volvió a hacer jugable la partida fue increíble.
+
+Puede comparar la situación en Blanco 114 y en Negro 131 para ver la diferencia. Solo Lee Sedol era capaz de lograr contra Gu Li un vuelco mágico como este.
+
+Blanco 132 y 134 demostraron el orden correcto de las jugadas en este tipo de situación, pero el ambiente de la partida ya había cambiado.
+
+Negro estaba ahora muy animado, porque el resultado hasta aquí era un gran éxito. Además, Gu estaba ahora bajo cierta presión psicológica, por su historial de perder contra Lee «partidas ganadas».
+
+Sin embargo, la conexión colgante de Negro en 135 fue un error. En el go es de importancia decisiva no celebrar antes de tiempo. El momento en que uno se relaja y se deleita en su ventaja es el momento en que la pierde.
+
+**Variante 107** (para Blanco 132) – 7 en a
+
+[v3-107]
+
+Conectar en Blanco 1 sin empujar antes en Negro 2 es un error.
+
+Negro 8 es una buena jugada para encerrar a Blanco, y el resultado hasta Negro 10 es muy bueno para Negro.
+
+Más adelante, Blanco se verá obligado a retirar del tablero el grupo marcado de Negro en una carrera de libertades, y perderá puntos en la esquina mientras Negro gana grosor en el centro.
+
+**Variante 108** (para Negro 135) – 6 en a
+
+[v3-108]
+
+Negro debe jugar primero en 1.
+
+Si Blanco juega las mismas jugadas que en la partida, girar con Negro 9 preparará un estrujamiento y Negro tomará el sente para jugar 15.
+
+Como puede ver, Negro consigue sellar el centro en sente, al tiempo que borra el aji del lado derecho.
+
+Este resultado es evidentemente bueno para Negro.
+
+**Variante 109** (para Negro 135) – 6 en a
+
+[v3-109]
+
+Saltar en Blanco 10 es la jugada correcta de Blanco, pero la partida sigue siendo jugable para Negro.
+
+Reforzar con Negro 15 es muy bueno, y A ya no le funciona a Blanco.
+
+## La esperanza tarda solo un instante en derrumbarse
+
+**Diagrama 21** (jugadas 136–146) – 142 en a
+
+[d3-21]
+
+Ahora podemos ver que, en comparación con las variantes anteriores, Negro A fue un error. Negro debería haber jugado simplemente en 137 de inmediato.
+
+El empuje de Blanco 136 y el hane de 146 fueron jugadas fuertes. Parece que Lee no previó Blanco 146.
+
+Todo el duro trabajo de Lee Sedol quedó en nada cuando tropezó en Negro A. Había vuelto a la casilla de salida.
+
+Uno puede recuperar terreno penosamente, punto a punto, y agarrar una oportunidad con las dos manos, pero si la atención flaquea un solo instante, se le escurrirá entre los dedos como polvo.
+
+**Variante 110** (para Blanco 146)
+
+[v3-110]
+
+Puede que Lee esperara que Blanco saliera saltando con 1. En tal caso, Negro puede mantener una buena forma en el lado izquierdo.
+
+Gu jugó varias jugadas pasivas en la parte inferior izquierda, pero jugó con energía con el hane en Negro 2 (Blanco 146 en la partida).
+
+El ambiente de la partida cambió una vez más, a favor de Blanco.
+
+## El go es un amigo implacable
+
+**Diagrama 22** (jugadas 147–153)
+
+[d3-22]
+
+El empuje de Negro en 147 fue otro error por descuido, y resultó ser la jugada que perdió la partida. Parece que Lee estaba demasiado cansado para mantener la concentración en esta fase. Sumó un error a otro.
+
+Cortar en Blanco 148 fue la respuesta correcta de Blanco, y todo su mal aji desapareció.
+
+Negro pudo reducir el territorio de Blanco con Negro 149 y 151, pero no fue suficiente. Para colmo de males, Negro 153 se hizo necesaria, así que Blanco tomó el sente.
+
+**Variante 111** (para Negro 147)
+
+[v3-111]
+
+Negro debe cortar en 1; después todavía puede volver para jugar 5.
+
+Sin embargo, la partida ya favorece de nuevo a Blanco, porque hay debilidades en la posición de Negro en A y en B.
+
+De esto podemos concluir que Negro C fue un gran error.
+
+**Variante 112** (para Blanco 148)
+
+[v3-112]
+
+El plan de Lee era intercambiar Negro A por Blanco 1 antes de volver a Negro 2.
+
+En esta variante, Negro logra reducir el territorio de Blanco en dos puntos más con Negro A, pero esta lectura unilateral era demasiado optimista.
+
+**Variante 113** (para Negro 153)
+
+[v3-113]
+
+Si Negro no refuerza en Blanco 4 (Negro 153 en la partida), Blanco cortará en 2 y a Negro le resultará difícil manejar su grupo del lado inferior.

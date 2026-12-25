@@ -1,0 +1,291 @@
+# Enero (5): La belleza de la omisión
+
+**Diagrama 22** (jugadas 97–99)
+
+[d1-22]
+
+Empujar en Negro 97 seguía siendo sente, y bajar a Blanco 98 era necesario.
+
+Poner el sombrero en Negro 99 seguía la dirección de juego, al empujar el grupo marcado de Blanco contra el potente muro negro del centro. La estrategia de Negro consistía en sacar provecho arriba y, a la vez, cuidar de su grupo de la parte inferior izquierda mientras hostigaba a Blanco.
+
+Este tipo de haengma (el paso del elefante, formado por el salto diagonal de Negro A a 99) se usa a menudo para atacar, pero es especialmente potente cuando Negro puede intercambiar B por C en sente. Como B es sente, usted puede imaginar que ya está en el tablero y ver Negro 99 como una abstracción del salto de caballo (de B a 99).
+
+Es de mejor estilo omitir el intercambio de B por C y jugar Negro 99 directamente, porque así Negro mantiene abiertas sus opciones y su posición resulta más flexible.
+
+**Variante 108** (para Blanco 98)
+
+[v1-108]
+
+Si Blanco juega en otra parte después de Negro A, Negro puede jugar 1 a 3 y todo el grupo blanco de la parte inferior derecha se encuentra en peligro.
+
+Cortar en Blanco 4 habría funcionado antes, pero a causa de Negro A Blanco tiene demasiada falta de libertades para cortar en B.
+
+Las piedras marcadas quedan capturadas y el resto del grupo blanco de la parte inferior derecha también está en apuros.
+
+Si Blanco corta en B en lugar de jugar 6, se llega a un ko, pero es un ko de pícnic para Negro.
+
+**Variante 109** (para Negro 99)
+
+[v1-109]
+
+El sombrero en Negro 1 ataca desde la dirección equivocada.
+
+Negro puede desarrollar la zona superior derecha hasta 7, pero tiene que preocuparse por su dragón marcado después de Blanco 8.
+
+Blanco todavía puede invadir o reducir más adelante el moyo de Negro de la parte superior derecha con jugadas como A, B y C, así que esta variante no es prometedora para Negro.
+
+La diferencia entre poner el sombrero en Negro 1 y ponerlo en Blanco 2 es que el paso del elefante al punto de 2 (Negro 99 en la partida) coloca el dragón marcado de Negro por delante del de Blanco y se apodera de la posición dominante, mientras que Negro 1 en esta variante ayuda a Blanco a escapar y a atacar a Negro.
+
+Negro 99 en la partida aprovecha además el muro negro mejor que 1 en esta variante, pero lo más importante en lo que hay que fijarse es el cambio en la relación de fuerzas entre los dos grupos débiles.
+
+**Variante 110** (para Negro 99)
+
+[v1-110]
+
+El salto de caballo de Negro 1 suele ser un potente haengma de ataque, pero no es la mejor jugada en esta situación.
+
+Blanco puede hacer forma en el centro con las jugadas hasta 8, y el muro marcado de Negro corre el riesgo de convertirse en una carga a medida que su fuerza se va evaporando.
+
+Cuando usted tiene una fuente de fuerza que no vive por sí sola (normalmente un muro sin ojos), debe estar atento a este tipo de situaciones.
+
+Por lo general, al usar su muro para atacar conviene hacer una de estas dos cosas:
+
+1. Lo ideal es encerrar el grupo del rival a la vez que conecta su muro con otras piedras amigas. En este caso, usted se conecta por fuera del grupo encerrado, pero esto no siempre es posible y puede volverse en su contra si no tiene cuidado.
+
+2. Si no, desarrolle su muro mientras ataca, de modo que no pueda quedar rodeado. El juego de Negro en el Diagrama 23 (más abajo) es un buen ejemplo.
+
+## El rico no debe buscar pelea
+
+**Diagrama 23** (jugadas 100–103)
+
+[d1-23]
+
+Negro siguió atacando con naturalidad con 101 y 103. Negro 103 cumplía un doble propósito: defendía el grupo marcado de Negro y negaba a Blanco el acceso a las posibilidades de ojo en el borde del tablero. Si un grupo débil puede llegar al borde, por lo general le resulta más fácil hacer ojos. Por eso, si usted logra confinar un grupo en el centro, normalmente puede sacar más provecho mientras este va consiguiendo vivir poco a poco.
+
+Negro no necesitaba intentar capturar el dragón de Blanco, porque su ataque mesurado seguía un camino más seguro y fiable. Quien va por detrás es quien necesita arriesgar, y las partidas a menudo dan un vuelco cuando nos obsesionamos con capturar un grupo. Como dice Lao Zi en el *Dao De Jing*: «Si te regocijas en la victoria, entonces te deleitas en matar; si te deleitas en matar, no puedes realizarte».
+
+**Variante 111** (para Blanco 100)
+
+[v1-111]
+
+Si Blanco sale con 1, Negro puede seguir atacando con 2. La secuencia hasta Negro 4 es suficientemente buena para Negro.
+
+Esta estrategia es paciente y flexible; Negro no necesita meter una cuña y cortar de inmediato con A, y hacerlo volvería más pesada la posición de Negro.
+
+Blanco todavía puede jugar B o C en sente, así que aquí hay algo de mal aji si Negro juega con demasiada agresividad.
+
+Alargar a D es sente para Negro porque apunta a atravesar después en A, haciendo miai E y F.
+
+**Variante 112** (para Negro 103)
+
+[v1-112]
+
+Negro también podría considerar atacar con las jugadas 1 a 9.
+
+Aunque es algo delgada, la forma que componen Negro A, 1 y 9 suele ser útil para atacar o encerrar un grupo.
+
+Los intercambios forzantes de Negro 3, 5 y 7 hacen más pesado el grupo de Blanco, pero también eliminan aji.
+
+Un jugador como Lee Sedol sería reacio a gastar aji de esta manera. Solo lo haría si estuviera seguro de que podía capturar el grupo de Blanco.
+
+**Variante 113** (para Negro 103) – 19 en 12
+
+[v1-113]
+
+Blanco todavía tiene algo de aji en el corte en 10.
+
+Después de los intercambios de Blanco 10 a 20, Negro juega hane en 21 para proteger su punto de corte (después de 21, Negro puede responder a Blanco A con las jugadas B a H) y Blanco obtiene el sente.
+
+Hasta Blanco 32, el dragón central de Blanco está lejos de ser capturado y la partida se ha vuelto muy complicada.
+
+**Variante 114** (para Negro 103) – 19 en 12
+
+[v1-114]
+
+Conectar de inmediato en Negro 25, en lugar de jugar en Blanco 28 como en la variante anterior, tampoco funciona muy bien.
+
+La forma de Negro se desmoronará bajo la fuerza de Blanco 26 a 30, y el empuje de 32 será más potente que antes.
+
+Esta variante es innecesariamente arriesgada para Negro.
+
+**Variante 115** (para Negro 103)
+
+[v1-115]
+
+Cortar en Negro 11 es una jugada excesiva y peligrosa para Negro.
+
+El atari de Blanco 12 y las jugadas hasta 18 son sente, y Blanco puede ganar libertades con 20 y 22.
+
+A y B son miai para Blanco, así que Negro tiene que elegir cuál de los dos dragones marcados salva. No puede salvar los dos.
+
+Probablemente Lee consideró combatir con Negro C y D, pero decidió que la jugada que hizo en la partida era más sencilla y clara, debido al mal aji de Blanco 10.
+
+**Variante 116** (para Negro 103)
+
+[v1-116]
+
+A Blanco no le resulta fácil separar a Negro con Blanco 10.
+
+El doble hane en Negro 15 es una respuesta interesante, y 19 hace miai A y B, así que los grupos de Negro quedan conectados.
+
+Blanco no puede iniciar un ko ahora, porque sus dos piedras están en atari.
+
+Este es un ejemplo poco común, pero Negro 15 sigue el principio de sacrificar primero en el lado menos importante.
+
+Si, en lugar de 15, Negro juega de inmediato el atari en 19, permite a Blanco iniciar un ko enorme con C. Negro todavía puede esquivarlo con el atari en 15, pero Blanco D gana más.
+
+Si Blanco conecta en Negro 19 después de que Negro juegue 15, Negro conecta por el borde en Blanco 18 y la ganancia de Blanco es mínima.
+
+## Busca las debilidades
+
+**Diagrama 24** (jugadas 104–110)
+
+[d1-24]
+
+Blanco asomó la cabeza con 106 porque decidió que seguir revolviéndose en el lado derecho solo permitiría a Negro consolidar su territorio, tal como tenía previsto.
+
+Cuando uno de sus grupos está bajo ataque, usted debe buscar debilidades en la posición del rival y tratar de agrandarlas o explotarlas. Esta actitud es mejor que pensar únicamente en huir.
+
+La posición de Negro era demasiado delgada para cortar con las jugadas A a E (la Variante 115 mostró el peligro de esas tácticas), así que con 109 Negro pasó a desarrollar su moyo en la parte superior derecha. Jugar Negro 109 en F todavía era posible, pero Lee consideró que 109 era más grande en este momento.
+
+Blanco 110 fue un hábil tesuji de sacrificio. Blanco quería sacrificar esta piedra para reparar en sente sus posibles puntos de corte antes de salir.
+
+Después de la partida, Lee dijo que lamentaba haber omitido el intercambio de A por B antes de jugar Negro 109, porque habría impedido Blanco 110. En cualquier caso, la posición seguía siendo favorable a Negro.
+
+**Variante 117** (para Blanco 110)
+
+[v1-117]
+
+Si Blanco se limita a empujar en 1, tendrá que volver para defender con 3 después de Negro 2 (para impedir Negro A).
+
+Negro 4 lanza un potente ataque de apoyo contra las piedras marcadas, y la partida queda sin esperanza para Blanco.
+
+El desarrollo de Blanco aquí es demasiado pesado y lento.
+
+## Sacrifica piedras para ganar el sente
+
+**Diagrama 25** (jugadas 111–121)
+
+[d1-25]
+
+Blanco completó su sacrificio de una piedra con las jugadas hasta 114 y escapó con 116. Sacrificar Blanco A fue una buena idea, que le valió a Blanco un tiempo en el centro, pero también hizo más fuerte el dragón de Negro.
+
+La presión de Negro en 117 fue un ejemplo de manual de ataque de apoyo, y Negro se dio por satisfecho sacando provecho con 119. Blanco no tuvo más remedio que reforzarse con 118, dejando Blanco B a merced de Negro.
+
+Como vimos en la Variante 92, que Blanco empujara en Negro 119, Negro C, y así sucesivamente, solo fortalecería a Negro a costa del desesperado grupo central de Blanco.
+
+Gu dijo más tarde que consideraba que la posición hasta Blanco 118 todavía era jugable, porque Blanco aún podía tener la oportunidad de complicar la partida después de reforzar su grupo.
+
+La última esperanza de Blanco era iniciar un combate complicado en la parte superior derecha, y 120 fue una buena manera de empezar. Negro empujó en 121, al parecer seguro de sí mismo en ese combate.
+
+**Variante 118** (para Negro 121)
+
+[v1-118]
+
+Cortar en Negro 1 también es concebible, y a continuación Blanco jugará en contacto en 2.
+
+Al final Blanco necesita volver para defender en 6, lo que da tiempo a Negro para hacer atari y conectar con 7 y 9.
+
+Sin embargo, la partida se iguala más con las jugadas hasta Blanco 16, así que esta no es una opción muy buena para Negro.
+
+## Encuentra el equilibrio en medio del caos
+
+**Diagrama 26** (jugadas 122–133)
+
+[d1-26]
+
+En lugar de retirarse, Lee cortó con Negro 123 y 125. Defender en Blanco 124 fue eficiente, porque permitió a Blanco jugar a continuación 128 y 130, y Negro 131 fue la técnica correcta para defender el dragón central de Negro. A algunos lectores puede alarmarles este giro de los acontecimientos, pero para Lee era el camino más claro hacia el éxito. Este aparente caos es esencial en el go y posee su propio punto de equilibrio, que a usted le toca descubrir.
+
+Esfuércese por comprender las relaciones entre las piedras, cómo las fortalezas y las debilidades se contrapesan entre sí, y la natural relación de causa y efecto del combate. Aunque los vientos del caos puedan intimidar, encontrará la paz en el ojo de la tormenta. Si su rival se excede en un momento de codicia, basta el más leve de los movimientos para volver su impulso contra él.
+
+**Variante 119** (para Blanco 124)
+
+[v1-119]
+
+Si Blanco conecta en 1, Negro cortará con 2 y la partida se volverá mucho más fácil para Negro.
+
+Blanco quiere complicar la partida y buscar una oportunidad de darle la vuelta. Esto puede considerarse un fracaso en el intento.
+
+**Variante 120** (para Negro 131)
+
+[v1-120]
+
+Si Negro hace atari en 1, Blanco alargará a 2.
+
+A continuación, A y B son miai para Blanco y el dragón central de Negro está en peligro.
+
+**Variante 121** (para Negro 133)
+
+[v1-121]
+
+Si Negro usa 133 para cortar con 1 y 3, Blanco jugará 4 a 8 en sente y luego conectará en 10.
+
+Negro A queda paralizada, y el grupo central de Negro está en apuros.
+
+Vale la pena observar cómo el intercambio forzante de Blanco 6 por Negro 7 prepara una defensa contra Negro B.
+
+Si Negro juega B, Blanco puede responder con C y contestar a D con las jugadas E a I. Aquí Blanco tiene intención de hacer un canje.
+
+Aunque Negro puede capturar tres piedras con J, intercambiar de inmediato K por L aprovecha la falta de libertades para proteger en sente el punto de corte en M.
+
+En conclusión, Negro salva sus piedras marcadas con las jugadas B a L, pero lo hace a costa de sus grupos de arriba y de la parte superior derecha. Esto vuelve inútiles Negro 1 y 3.
+
+## Las apariencias engañan
+
+**Diagrama 27** (jugadas 134–139)
+
+[d1-27]
+
+*La verdad no siempre es bella, ni las palabras bellas son siempre la verdad.*
+
+—Lao Zi, *Dao De Jing*
+
+Blanco 138 parecía un tesuji incisivo, pero simplificar la partida con Negro 139 era suficientemente bueno para Negro.
+
+Aunque a continuación Blanco podía atacar las piedras marcadas de Negro, estas eran más fuertes de lo que parecían.
+
+**Variante 122** (para Negro 137)
+
+[v1-122]
+
+Si Negro se limita a ocuparse de su grupo de arriba, con 1, Blanco combatirá con las jugadas 2 a 8 y enredará los grupos marcados en una carrera de libertades.
+
+Esta variante es muy complicada, que es lo que Blanco quiere.
+
+**Variante 123** (para Blanco 138)
+
+[v1-123]
+
+Cuando Negro hizo un peep en Negro A, Blanco debería haber conectado en 1. En ese caso, reforzar en Negro 2 seguiría siendo bueno para Negro.
+
+Tanto Negro como Blanco pueden vivir arriba con las jugadas hasta 15. El resultado en la parte superior derecha es bastante parecido al de la partida, pero el resultado global es una mejora para Blanco.
+
+Esta habría sido la mejor opción para Blanco.
+
+**Variante 124** (para Blanco 138)
+
+[v1-124]
+
+Negro podría sentirse tentado de probar algo como 2.
+
+Negro 2 desestabiliza el grupo marcado de Blanco a la vez que prepara una fuerte resistencia contra 3 y 5.
+
+Sin embargo...
+
+**Variante 125** (para Blanco 138)
+
+[v1-125]
+
+Blanco todavía puede presionar a Negro con Blanco 3 y sacrificar en sente las piedras de corte (después de agrandarlas primero con 13).
+
+Negro tiene que tomarse el tiempo de capturar las piedras de corte de Blanco con Negro 20, para evitar una difícil carrera de libertades.
+
+Después de que Blanco viva con 23, podemos ver que el ataque fallido de Negro pierde puntos.
+
+**Variante 126** (para Negro 139)
+
+[v1-126]
+
+Si Negro corta de inmediato en 1, Blanco responderá con 2 y 4.
+
+Los intercambios de Negro 1 a Blanco 4 son malos para Negro.

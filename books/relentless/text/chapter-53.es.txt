@@ -1,0 +1,313 @@
+# Mayo (4): Ejecuta tu plan con decisión
+
+**Diagrama 15** (jugadas 67–76)
+
+[d5-15]
+
+Una vez que Gu decidió entregar las piedras marcadas, empujar hasta Blanco 72 era inevitable y aseguraba que sacara el máximo jugo posible al sacrificio. Una vez echada la suerte, no se puede cambiar de idea.
+
+Blanco quería cortar en 76, así que su plan era resolver en sente la situación de la parte inferior izquierda y después cortar. El juego de Blanco en este diagrama fue decidido, y 76 valía más de 25 puntos.
+
+El juego de Lee en la esquina inferior izquierda había sido realmente exquisito, y con las jugadas hasta Blanco 76 la partida volvía a estar igualada.
+
+**Variante 78** (para Negro 73)
+
+[v5-78]
+
+Si Negro no defiende en A y pasa a jugar en 1, por ejemplo, Blanco 2 es un tesuji.
+
+Después de Blanco 2, A y B son miai, así que la posición de Negro en el lado izquierdo se desmorona.
+
+Pellizcar con Negro C puede parecer duro, pero no consigue nada, porque Blanco D conserva A y E como miai para Blanco.
+
+**Variante 79** (para Blanco 74)
+
+[v5-79]
+
+Puede que a algunos lectores todavía se les vayan los ojos a Blanco 1, pero Negro 2 es una respuesta fuerte que hace miai A y B.
+
+En vez de perder puntos con este intercambio, Blanco debería reservar este aji para más adelante y jugar hane en Negro 2 en el final.
+
+**Variante 80** (para Blanco 76)
+
+[v5-80]
+
+La posición de Blanco abajo se vuelve muy gruesa y fuerte después de 1, pero es algo lenta.
+
+Negro toma el sente y lo usa para defender en 2, que, como sabemos, es enorme.
+
+**Variante 81** (para Blanco 76)
+
+[v5-81]
+
+Blanco también puede considerar capturar a gran escala las piedras marcadas con 1.
+
+Negro defiende igualmente el lado izquierdo con 2, y puede aspirar a reducir más tarde el lado inferior de Blanco con A o B.
+
+## Evalúa con objetividad las fortalezas y las debilidades
+
+**Diagrama 16** (jugadas 77–78)
+
+[d5-16]
+
+*Exagerar la capacidad de las propias fuerzas es tan peligroso como subestimar la fuerza del enemigo.*
+
+—Gueorgui Zhúkov, *Las grandes batallas del mariscal Zhúkov*
+
+Como Blanco jugó Blanco A, Negro puso sus piedras en movimiento con 77. Defender en Blanco 78 era inevitable, porque Blanco no era lo bastante fuerte para atacar en B. Es importante no sobrestimar la propia fuerza.
+
+**Variante 82** (para Blanco 78)
+
+[v5-82]
+
+Si Blanco intenta capturar a Negro con Blanco 1, Negro responde con las jugadas 2 a 12.
+
+Para adelantar la conclusión: Blanco está en apuros, porque es increíblemente difícil capturar las piedras marcadas.
+
+Demostrarlo requerirá muchos diagramas, pero intentaremos satisfacer a continuación la curiosidad de los lectores.
+
+Será una digresión larga (pero rica en tesuji), así que puede pasar al siguiente epígrafe si se fía de los autores y quiere volver a la partida.
+
+Gu Li dedicó mucho tiempo a leer antes de jugar Blanco 78, y las variantes que siguen le permitirán vislumbrar lo que los jugadores ven bajo la punta del iceberg.
+
+**Variante 83** (para Blanco 78)
+
+[v5-83]
+
+La primera jugada que hay que considerar es Blanco 13.
+
+El salto de Negro en 14 aprieta con fuerza las piedras de corte marcadas de Blanco, y esta técnica puede considerarse a veces una forma avanzada de red.
+
+Negro tiene cinco libertades abajo, así que necesita limitar a Blanco a cuatro.
+
+Después de Negro 24, el grupo de Blanco está atrapado y no tiene libertades suficientes para ganar una carrera de libertades.
+
+Las jugadas hasta Negro 30 muestran que intentar escapar es inútil.
+
+**Variante 84** (para Blanco 78)
+
+[v5-84]
+
+Si Blanco juega hane en 17, Negro simplemente puede cortar en 18 y las piedras blancas quedan capturadas.
+
+**Variante 85** (para Blanco 78)
+
+[v5-85]
+
+Como el salto de Blanco en A no funcionó, merece la pena considerar avanzar a duras penas con 13.
+
+Es una técnica fea, pero el triángulo vacío reduce las libertades de Negro e impide que funcione la variante anterior. Además, es un punto ciego para muchos jugadores.
+
+Aunque Blanco 13 es a veces poderosa, aquí no funciona.
+
+Negro puede ganar libertades en sente con 14 y 16, y 18 es una interesante jugada que pregunta al rival.
+
+Si Blanco corta en 19, Negro A será sente, así que Negro puede volver a presionar en 20 a pesar de que Blanco 13 reduzca sus libertades.
+
+El grupo de Blanco queda capturado con las jugadas hasta Negro 30. Puede verse que Blanco pierde la carrera de libertades después de Negro 34.
+
+**Variante 86** (para Blanco 78)
+
+[v5-86]
+
+De hecho, Blanco puede escapar con las jugadas hasta 35, pero solo a costa de sus piedras marcadas de abajo.
+
+Como Blanco intentaba capturar a Negro, esto puede considerarse un fracaso para Blanco.
+
+Después de Negro 36, el grupo blanco de abajo a la derecha está muy débil y su grupo del centro sigue en apuros.
+
+Mientras tanto, Negro no tiene ninguna debilidad seria y puede esperar ocupar el punto grande en A, tras hostigar primero los grupos débiles de Blanco.
+
+Negro 36 es una libertad importante, así que Negro no debe jugar 34 demasiado pronto, no sea que incite a Blanco a jugar en Negro 36. Por eso Negro hace un canje en esta variante.
+
+**Variante 87** (para Blanco 78)
+
+[v5-87]
+
+Blanco podría intentar resistir y preparar una escalera con 35 (la escalera empieza con Blanco en A).
+
+Negro puede defenderse indirectamente de la escalera con 36 y 38, así que la táctica de Blanco no funciona.
+
+Con las jugadas hasta Negro 40, Blanco sigue quedando capturado.
+
+**Variante 88** (para Blanco 78)
+
+[v5-88]
+
+La jugada diagonal de Blanco 19 tampoco funciona.
+
+Negro 20 golpea el punto vital, y Blanco tiene que salir con 21 para evitar ser capturado por Negro en Blanco 21.
+
+Después de Negro 22, la forma de Blanco es demasiado débil para continuar el ataque.
+
+Las jugadas hasta Negro 28 son una calle de sentido único, y A y B son miai para Negro. Esta variante es buena para Negro.
+
+**Variante 89** (para Blanco 78)
+
+[v5-89]
+
+Si Blanco intenta capturar a Negro con Blanco 29, Negro contraataca con 30 y 32.
+
+Blanco necesita empujar hacia el centro en 31; de lo contrario, Negro captura sus piedras jugando en Blanco 31 (la red en A también funciona). Sin embargo, Blanco no tiene forma de salvar las piedras marcadas.
+
+Con las jugadas hasta Negro 32, es Blanco quien queda capturado.
+
+En lugar de Blanco 29, es imprescindible formar una red en B.
+
+**Variante 90** (para Blanco 78)
+
+[v5-90]
+
+Si Blanco no responde a Negro 16, Negro puede crear un ko abajo con las jugadas hasta 24.
+
+Blanco no puede ganar este ko, porque Negro tiene muchísimas amenazas de ko en esta zona (empezando por A y B, por ejemplo).
+
+**Variante 91** (para Blanco 78)
+
+[v5-91]
+
+Si Blanco juega hane en 15, en lugar de saltar a 17 como en la variante anterior, Negro mete el corte en 16 y alarga en 18.
+
+Negro 18 hace miai Blanco 19 y Negro 20, así que la posición ya es muy sencilla para Negro.
+
+Si Blanco defiende en 19, las jugadas de Negro 20 a 24 capturan las piedras marcadas sin dificultad. Si Blanco se empeña en combatir con las jugadas hasta 27, queda capturado en un snapback después de Negro 28.
+
+**Variante 92** (para Blanco 78)
+
+[v5-92]
+
+Si Blanco se ocupa de su grupo del centro con 13 (después de que Negro alargue con Negro A), Negro puede salir con 14.
+
+Después de Negro 18, Blanco no tiene forma de contener a Negro, y las piedras blancas marcadas están bajo ataque.
+
+**Variante 93** (para Blanco 78)
+
+[v5-93]
+
+Salir caminando por delante con Blanco 15 tampoco funciona.
+
+Con las jugadas hasta Negro 20, las piedras blancas marcadas han quedado capturadas y las piedras de Blanco en el centro siguen muy débiles.
+
+**Variante 94** (para Blanco 78)
+
+[v5-94]
+
+Si Blanco bloquea de inmediato en 7, empujar en Negro 8 llega en el momento justo.
+
+Las piedras blancas quedan capturadas en escalera con las jugadas hasta Negro 12 (si Blanco juega en A, Negro B es una escalera).
+
+**Variante 95** (para Blanco 78)
+
+[v5-95]
+
+Si Blanco alarga en 9, Negro todavía puede atravesar y cortar con 12.
+
+Blanco sigue metido en un buen lío con las jugadas hasta Negro 18, porque A y B son miai.
+
+**Variante 96** (para Blanco 78)
+
+[v5-96]
+
+Si Blanco conecta en 13, Negro puede capturar las piedras blancas marcadas con Negro 14 y 16.
+
+**Variante 97** (para Blanco 78)
+
+[v5-97]
+
+Si Blanco bloquea en 5 después de que Negro empuje en 4, Negro puede intercambiar en sente las jugadas hasta Blanco 11.
+
+Cortar el salto de caballo con Negro 12 es un potente tesuji, y Blanco 13 no funciona porque A y B son miai para Negro después de 14.
+
+**Variante 98** (para Blanco 78)
+
+[v5-98]
+
+Blanco 13 parece un haengma incisivo, pero aun así no funciona.
+
+El peep de Negro 14 es un intercambio oportuno, y Blanco no puede salvar todas sus piedras con las jugadas hasta Negro 26.
+
+El atari en A es sente para Negro en cualquier momento.
+
+**Variante 99** (para Blanco 78)
+
+[v5-99]
+
+Si Blanco conecta en 19, Negro 20 captura una vez más las cuatro piedras blancas.
+
+El orden de las jugadas es bastante distinto, pero este resultado es muy parecido al de la Variante 96.
+
+**Variante 100** (para Blanco 78)
+
+[v5-100]
+
+Si Blanco resiste el peep de Negro con Blanco 15, Negro puede capturar tranquilamente Blanco 5 y vivir.
+
+A continuación A y B son miai para Negro, así que Negro ya tiene dos ojos abajo.
+
+Como se ve por la multitud de variantes anteriores, intentar capturar a Negro con Blanco 1 es una jugada excesiva.
+
+¡Uf!
+
+## Ataca de lejos las piedras compactas
+
+**Diagrama 17** (jugadas 79–80)
+
+[d5-17]
+
+Hasta Blanco 78, los jugadores ocultaron sus puños de hierro en guantes de terciopelo, pero Negro 79 golpeó el tablero con un estruendo metálico. Fue una jugada sin brillo y un poco pesada, muy poco propia de la velocidad y la potencia típicas de Lee.
+
+Fue la primera señal de mal de altura en el juego de Lee, y el ataque de lejos de Blanco en 80 parecía perfecto.
+
+**Variante 101** (para Negro 79)
+
+[v5-101]
+
+En lugar de Negro 79 como en la partida, 1 y 3 forman una bonita combinación que trata con ligereza las piedras marcadas. A continuación Blanco 4 y Negro 5 son miai.
+
+Volar con ligereza a Negro 1 es más flexible que jugar el kosumi en A, y la ganancia de Negro en el centro es suficiente.
+
+Negro debería haber jugado así en la partida.
+
+**Variante 102** (para Negro 79)
+
+[v5-102]
+
+Si Blanco defiende en 4, Negro puede salvar sus piedras de corte con las jugadas 5 a 9.
+
+Llevar a cabo esta táctica y salir volando al ataque con Negro 11 produce una sensación estimulante, porque de repente el grupo blanco del centro está pesado y asediado.
+
+**Variante 103** (para Negro 79)
+
+[v5-103]
+
+Negro debe preparar el terreno antes de salvar sus piedras de corte con 3.
+
+Si no lo hace, Blanco encierra el grupo negro con 8.
+
+Después de la secuencia hasta Blanco 18, las piedras negras marcadas quedan capturadas.
+
+Si, en lugar de Negro 11, Negro salta a A, conectar tranquilamente con Blanco en Negro 11 captura de todos modos las piedras negras.
+
+**Variante 104** (para Blanco 80)
+
+[v5-104]
+
+Encerrar a Negro con Blanco 1 es atacar demasiado de cerca, y Negro puede abrirse paso a duras penas con las jugadas 2 a 8.
+
+Aunque el juego de Negro en este diagrama es de mal estilo (es decir, empuja desde atrás), no hay otra salida.
+
+A veces hay que hacer simplemente lo necesario, así que recuerde no obsesionarse con la forma.
+
+Las dos piedras blancas del centro están en apuros después de Negro 10.
+
+Jugar Negro 2 en 10 parece a primera vista de mejor estilo, pero Blanco bloquea en Negro 4 con buena forma y aspira a pellizcar a continuación en A.
+
+**Variante 105** (para Blanco 80)
+
+[v5-105]
+
+Si Negro intenta cortar y combatir directamente, con 2 y 4, Blanco esquiva el golpe con las jugadas hasta 7.
+
+Puede que Negro sienta un momentáneo júbilo por haber forzado a Blanco a hacer mala forma con 5 y 7, pero pronto se dará cuenta del lío en que está metido y volverá a poner los pies en la tierra.
+
+Saltar a Negro 8 es el haengma que a Negro le gustaría jugar, pero Blanco 9 hace miai A y 11, así que las piedras de corte de Negro quedan capturadas. La única opción es Negro 8 en A, pero de todos modos esta variante es mala para Negro.

@@ -1,0 +1,289 @@
+# Marzo (4): Usa la fuerza para conquistar tierras extranjeras
+
+**Diagrama 16** (jugadas 87–98)
+
+[d3-16]
+
+Negro no encontraba una buena respuesta a Blanco A, así que volvió a la esquina inferior derecha con Negro 87 y 89. Lee debió de pensar que a Negro le resultaba demasiado difícil combatir como es debido en el lado izquierdo mientras el peso del ko siguiera en la esquina inferior derecha.
+
+Como Negro tuvo que volver así a la esquina, podemos concluir que la partida no le iba bien. Como corolario, también podemos inferir que el contacto de Negro en Negro B (37) fue una jugada dudosa.
+
+Blanco 90 demostró una vez más el delicado sentido del juego de Gu. Este salto fue excelente porque reducía la influencia de Negro en el lado derecho a la vez que mantenía el potencial de Blanco para jugar en C más adelante.
+
+Negro seguía teniendo dificultades para responder a Blanco A, y el salto de caballo de Negro 91 fue dudoso. ¡El monte Fuji entró de repente en erupción con Blanco 92 y 94! Este corte cruzado desencadenó un severo contraataque, y a Negro le resultaba difícil responder porque las posiciones marcadas de Blanco en los lados superior e inferior eran muy poderosas.
+
+Después de Blanco 98, podemos ver los resultados de la invasión de Blanco en Blanco A. En lugar de rodear territorio, como en la Variante 67, usó su fuerza para conquistar el monte Fuji y transformarlo en territorio propio.
+
+**Variante 68** (para Blanco 90)
+
+[v3-68]
+
+Si en lugar de Blanco 90 (arriba) Blanco se limita a alargar hasta 1, Negro jugará el tesuji a la nariz en 2.
+
+Si Blanco responde con hane en 3, Negro jugará contra-hane en 4, amenazando con hacer atari en A a continuación.
+
+Como veremos más abajo, todas las piedras blancas del lado derecho corren peligro de ser engullidas en sente.
+
+Impedirlo es lo que hizo tan exquisita la jugada Blanco 90 de la partida.
+
+**Variante 69** (para Blanco 90) – 9 en a
+
+[v3-69]
+
+Incluso después de que Negro intercambie Negro A y B, todavía queda algo de mal aji en la esquina inferior derecha.
+
+Después de Blanco 1 y 3, Negro 4 es necesaria para impedir que Blanco conecte por el borde, y Blanco puede crear un seki en la esquina con 5 y 7.
+
+Si Negro intenta capturar el grupo de Blanco con Negro 8, Blanco podrá más adelante iniciar un ko jugando en a, lo que será una pesada carga para Negro.
+
+**Variante 70** (para Blanco 90)
+
+[v3-70]
+
+Si Negro quiere evitar el seki o el ko en la esquina, puede vivir con 4. Esto permite a Blanco conectar por el borde con 5 y 7.
+
+Si Negro intenta capturar a Blanco con Negro 8 y 10, la secuencia hasta 18 fluye con naturalidad.
+
+A continuación...
+
+**Variante 71** (para Blanco 90)
+
+[v3-71]
+
+Cortar en Blanco 21 es el tesuji decisivo, y a Negro le resulta muy difícil continuar.
+
+Al final Blanco rescata todo el grupo, después de que 33 capture en una red la piedra de corte marcada de Negro y Negro 30.
+
+Si en cambio Negro alarga con 26 en Blanco 27, Blanco empujará en Negro 26 y 28, Blanco 29, Negro en Blanco 21, y cabe esperar que siga el corte en 31. Negro está en serios apuros.
+
+**Variante 72** (para Blanco 90)
+
+[v3-72]
+
+A partir de las variantes anteriores, podemos concluir que si Blanco no juega en A (90 en la partida real), Negro hará inmediatamente atari en 2 y capturará a gran escala el grupo de Blanco abajo a la derecha.
+
+Si Blanco aun así intenta movilizar su grupo de la esquina con 3 y 5, Negro ahora puede jugar tranquilamente en 6.
+
+Con las jugadas hasta Negro 12, el grupo de Blanco está muerto, porque la piedra negra en 2 anula el tesuji decisivo de Blanco de la variante anterior.
+
+Este es un claro ejemplo del valor de la lectura.
+
+Practicar problemas de vida y muerte no solo ayuda a rescatar o capturar piedras. Permite obtener información que está bajo la superficie y que puede servir de base a una estrategia coherente para todo el tablero.
+
+**Variante 73** (para Negro 91)
+
+[v3-73]
+
+Si Negro juega en contacto en 1, con la intención de separar el grupo de Blanco, Blanco jugará de 2 a 8.
+
+Blanco 6 es una jugada relajada, que a continuación hace miai A y 8.
+
+Negro captura por fin las piedras marcadas de Blanco, pero todo el territorio de Negro está en las esquinas superior derecha e inferior derecha, y Blanco tiene ventaja en el lado izquierdo.
+
+Una vez investigado el aji del lado derecho, volvamos a Blanco B y veamos cómo Blanco puede usar su poderosa influencia para conquistar el monte Fuji.
+
+**Variante 74** (para Negro 91)
+
+[v3-74]
+
+Después de Blanco A, Negro normalmente intentaría conectar sus piedras con 1, pero en este caso es difícil encontrar una buena continuación después de que Blanco meta una cuña en 2.
+
+A veces basta con jugar Negro 3 y 5, pero en este caso Blanco dará un cabezazo en 6 en lugar de hacer atari en Negro 7 (si Blanco 6 está en Negro 7, Negro juega en B).
+
+Blanco 6 y 8 son severas, porque la posición de Blanco en el lado superior es extremadamente poderosa.
+
+Las tácticas de Blanco de 2 a 12 tienen mucho éxito.
+
+**Variante 75** (para Negro 91) – 9 en a
+
+[v3-75]
+
+Cabe esperar el atari de Negro 5. A Negro le resulta difícil iniciar un ko con 9 en A, porque Blanco tiene más amenazas de ko cerca de 14 y de B.
+
+Si Negro simplemente conecta con 9 en a, Blanco reducirá en sente el lado izquierdo de Negro con las jugadas de Blanco 10 a Negro 13.
+
+A continuación, Blanco puede volver al lado derecho con 14, y esta variante lo favorece.
+
+**Variante 76** (para Negro 91)
+
+[v3-76]
+
+Si Negro empuja hacia el centro con 5, Blanco todavía puede jugar 6 y 8 porque sus piedras de corte en 2 y 4 no se pueden capturar en escalera.
+
+Esta secuencia es parecida a la Variante 74 y se basa en la misma estrategia: explotar al máximo posible la fuerza de Blanco en el lado superior, en lugar de seguir los patrones típicos de juego.
+
+Con las jugadas hasta Blanco 14, a Negro le resulta muy difícil combatir, porque sus grupos son demasiado débiles y la posición de Blanco en el lado superior es demasiado poderosa.
+
+**Variante 77** (para Negro 91)
+
+[v3-77]
+
+Si Negro empuja hacia el centro con 5, Blanco puede hacer atari en 6.
+
+Cortar en Negro 9 no conduce a un buen resultado porque todas las escaleras favorecen a Blanco.
+
+Después de Blanco 10, A y B son miai.
+
+**Variante 78** (para Negro 91)
+
+[v3-78]
+
+Tampoco es bueno hacer atari en Negro 3.
+
+Blanco puede estabilizarse fácilmente en el lado izquierdo con las jugadas hasta 8, y el punto de corte en A es un serio problema para Negro.
+
+¿Percibe cómo la poderosa influencia de Blanco hace sentir su presencia en estas variantes?
+
+En algunas posiciones, ceder territorio a cambio de influencia con las jugadas de Negro 1 a Negro 7 daría a Negro un resultado razonable, pero aquí la fuerza marcada de Blanco es tan abrumadora que el muro de Negro acaba siendo delgado y pesado.
+
+Esta variante ilustra el principio de *usar la fuerza para conquistar tierras extranjeras* con más claridad aún que la partida.
+
+Invadir y combatir así es una estrategia para convertir en territorio la fuerza almacenada en sus piedras.
+
+**Variante 79** (para Negro 91)
+
+[v3-79]
+
+Bloquear en Negro 5 también es concebible, pero Blanco estará encantado de engullir Negro A junto con el territorio de la esquina, con las jugadas de Blanco 6 a 10.
+
+Como no podemos encontrar una buena continuación para Negro después de que juegue en contacto en 1, comprendemos por qué Lee no jugó 1 en la partida.
+
+**Variante 80** (para Negro 91)
+
+[v3-80]
+
+Levantar un pilar de hierro en Negro 1 habría sido la mejor jugada para Negro en este caso.
+
+Blanco dará una patada en 2, y Negro puede definir la posición y consolidar territorio con 3 y 5.
+
+Con las jugadas hasta Negro 13, la partida sigue siendo ligeramente mejor para Blanco, pero la diferencia se está reduciendo.
+
+**Variante 81** (para Blanco 92)
+
+[v3-81]
+
+Quizá Lee esperaba que Blanco saliera con 1.
+
+En ese caso, Negro puede reforzar su posición con 2 y 4, y este desarrollo es satisfactorio para Negro.
+
+Por supuesto, Gu no siguió en la partida el plan de Negro.
+
+Continuamos...
+
+**Variante 82** (para Blanco 92)
+
+[v3-82]
+
+Saltar con Negro 6 es tranquilo y sólido, y el resultado hasta 8 es aceptable.
+
+¿Pero tal vez le parezca que Negro debería intentar estirar sus piedras para conseguir más? En ese caso...
+
+**Variante 83** (para Blanco 92)
+
+[v3-83]
+
+El contacto de Negro 6 y el contra-hane en 8 aparecieron en la Variante 80, y podría parecer que Negro todavía puede jugar así.
+
+Si Negro pudiera jugar así y consolidar su territorio con las jugadas hasta 16, sería aún mejor que las variantes anteriores. Sin embargo, como veremos, Negro 6 es una jugada excesiva.
+
+Blanco podría conectar en A en lugar de jugar 9, pero Negro haría forma con 12 y quedaría satisfecho.
+
+**Variante 84** (para Blanco 92)
+
+[v3-84]
+
+Blanco no conectará dócilmente en Negro 12. Atravesará y combatirá con Blanco 11.
+
+Cortar en Negro 12 es natural, pero Blanco puede aumentar sus libertades en sente con las jugadas 13 a 19, antes de ganar la carrera de libertades en la esquina con 21 y 23.
+
+Observe que si Negro A estuviera en B, como en la Variante 80, Negro podría jugar 20 en C, y Blanco tendría una libertad menos. En ese caso, Negro ganaría la carrera de libertades.
+
+**Variante 85** (para Blanco 92) – 28 en 23
+
+[v3-85]
+
+Negro todavía puede considerar el hane en 20, pero su posición es demasiado delgada para que funcione como es debido.
+
+Blanco 21 es una jugada interesante, que hace miai Negro 22 y Blanco 29.
+
+Cortar en Blanco 23 y estrujar con las jugadas hasta Negro 28 es una secuencia precisa que prepara la captura en red de las piedras de corte de Negro con Blanco 29 y 31.
+
+Este resultado es muy bueno para Blanco.
+
+**Variante 86** (para Blanco 92)
+
+[v3-86]
+
+Negro puede evitar la red de la variante anterior alargando en 22.
+
+El problema es que, si Blanco 21 es sente, Blanco puede entonces bajar a 23 sin conectar en A.
+
+Esto significa que Negro también tiene una libertad menos que en la Variante 84, así que 20 no ha ganado nada.
+
+Blanco gana la carrera de libertades con 25.
+
+**Variante 87** (para Blanco 92)
+
+[v3-87]
+
+Si Negro permite que la presión afloje, apresando una piedra con 18, Blanco puede relajarse y conectar en 19.
+
+A y B son miai para Blanco.
+
+**Variante 88** (para Blanco 92)
+
+[v3-88]
+
+Intercalar el atari en Negro 18 no cambia nada importante.
+
+Blanco puede aumentar sus libertades en sente con 21 y 23, antes de salvar su piedra del atari con 25.
+
+Una vez más, Blanco gana la carrera de libertades.
+
+**Variante 89** (para Negro 95)
+
+[v3-89]
+
+Volviendo a la partida, si Negro intenta combatir con 1 en lugar de 95 (en Blanco 8), Blanco planea responder con 2 y 4.
+
+Aunque Negro puede capturar Blanco 2 y 4, Blanco puede salir en 12 después de intercambiar 8 y 10 en sente.
+
+Negro A y las piedras marcadas han quedado abandonadas dentro de la esfera de influencia de Blanco.
+
+Observe cómo los intercambios de Blanco B y 6 hacen más difícil que Negro sacrifique Negro A de forma eficaz. Compárelo con la Variante 81.
+
+**Variante 90** (para Negro 95)
+
+[v3-90]
+
+Si en cambio Negro alarga en 1, Blanco se abrirá paso con las jugadas de 2 a 12.
+
+Negro A está aislada y el resultado es bueno para Blanco.
+
+**Variante 91** (para Negro 95) – 29 en 16
+
+[v3-91]
+
+Quizá se pregunte si Negro puede resistir con la táctica extrema de 11 y 13.
+
+Negro 13 parece protegerse a la vez de las escaleras que empiezan en A y en Blanco 14.
+
+Sin embargo, Blanco no se inmuta. Puede manejar sus dos grupos con las jugadas de Blanco 14 a 20, y conectar por el borde con 22, 24 y 26.
+
+Después de que Blanco eluda el peligro inmediato, el dango gigante de Negro se encuentra predigerido dentro del estómago de Blanco. Esto se debe a la fuerza de Blanco en el lado superior.
+
+Todas las piedras negras posteriores a 13 quedan capturadas.
+
+**Variante 92** (para Negro 97)
+
+[v3-92]
+
+Combatir con Negro 1, después de intercambiar Negro A por Blanco B, es una táctica alternativa.
+
+Blanco jugará 2 en sente y saldrá con 4.
+
+Negro 5 y 7 inician un contraataque prometedor. La red de Negro 7 técnicamente no funciona, pero eso no suele importar con esta forma, porque, si Blanco escapa, Negro puede dañar la esquina de Blanco con Negro 21.
+
+El humilde empuje de Blanco 22 es, no obstante, una jugada fuerte.
+
+La esfera de influencia de Blanco, marcada con cuadrados, es enorme, y las piedras negras marcadas con triángulos se encuentran a la deriva y sin esperanza, en medio de un mar blanco.

@@ -1,0 +1,405 @@
+# Julio (2): A los puntos estrella les gusta la pinza firme
+
+**Diagrama 4** (jugada 7)
+
+[d6-4]
+
+Gu eligió la pinza alta a dos puntos con Negro 7. Negro también podía considerar jugar en A, B o C.
+
+Siempre hay muchos caminos, sobre todo en la apertura, así que conviene desarrollar la sensibilidad para saber qué querrían hacer las piedras al desarrollarse con naturalidad.
+
+El factor más importante que hay que considerar es el tablero entero y lo que este le pide. Es un tema profundo, pero lo tocamos muchas veces a lo largo del libro. Los siguientes factores en importancia son los puntos fuertes, las debilidades y las propiedades de las piedras en la posición local.
+
+Las piedras en el punto estrella no están tan arraigadas en la esquina como las de los puntos 3-4 o 3-3. Flotan con algo más de ligereza hacia el centro, y esto es lo que les da su flexibilidad e influencia.
+
+La contrapartida es que no ofrecen una base tan firme para atacar con una pinza. Localmente hablando, el rival siempre tiene la opción de hacer un canje con Blanco D, como vimos en el capítulo 2 (febrero).
+
+A causa de estas debilidades, lo que más le gusta al punto estrella es responder a la aproximación de Blanco E con el cierre de esquina en A. Esto le da al punto estrella una base más fuerte y prepara un ataque algo más adelante (en lugar de atacar de inmediato con una pinza). Es otro ejemplo de cómo se controlan las opciones.
+
+Si decide hacer pinza por razones estratégicas más amplias, el punto estrella prefiere que juegue una pinza firme —a uno o dos puntos de Blanco E— en vez de una pinza holgada a tres puntos. Esto se debe a que el propio punto estrella ya es un poco suelto, y las pinzas a tres puntos suelen dejar al rival más margen táctico.
+
+La preferencia por una pinza más firme cuando se ha jugado el punto estrella es un ejemplo más de cómo se controlan las opciones. Si le da a Blanco demasiado margen, este podrá tomar la iniciativa con tácticas ingeniosas.
+
+Esto no es en absoluto una regla inflexible, y habrá muchas excepciones, pero recordar que a los puntos estrella les gusta el cierre de esquina o la pinza firme le será muy útil.
+
+Estos conceptos a veces son difíciles de captar, así que veamos algunos ejemplos prácticos.
+
+**Variante 12** (para Negro 7)
+
+[v6-12]
+
+Cerrar la esquina con Negro 1 es la jugada más habitual en esta apertura, y es previsible el joseki hasta 11.
+
+Sin embargo, resulta menos deseable cuando la piedra de la esquina superior izquierda de Blanco está en Blanco A (en lugar de B).
+
+Eso se debe a que Blanco puede establecer en esta apertura una formación de estilo chino en el lado izquierdo (con 12).
+
+Esta posición es más eficiente para Blanco que si hubiera empezado con una apertura de dos estrellas (Blanco A en B), porque Blanco acabará con mejor forma si Negro se aproxima en torno a C o D para ampliar su moyo.
+
+Por esta razón, Gu Li hizo pinza en E (Negro 7) en la partida.
+
+Si Blanco A estuviera en B, Negro podría jugar en C (en lugar de 3) una jugada que pregunta al rival.
+
+**Variante 13** (para Negro 7)
+
+[v6-13]
+
+La pinza baja a dos puntos y el joseki que sigue (desde Negro 1 hasta 17) fueron populares entre 2008 y 2009.
+
+Blanco 2, 4 y 6 son tácticas flexibles que apuntan a estropear la forma de Negro y a resistir su pinza en 1.
+
+Empujar con Blanco 16 es la jugada clave, que hace miai Negro 17 y Blanco 20. Si Negro juega 17 en Blanco 20, Blanco puede alargar en Negro 17, y la escalera en A y el corte en B serán miai.
+
+Lee (Negro) y Gu siguieron esta secuencia hasta Blanco 20 en la final de la 13.ª Copa LG, en 2009 (véase el capítulo 25).
+
+La piedra Blanco C estaba en D, pero las jugadas en el lado derecho fueron las mismas.
+
+En aquella partida, Blanco jugó 18 y 20. En su momento, el sondeo de Gu con Blanco 18 era una jugada nueva en esta apertura.
+
+Después de Blanco 20, E y F eran miai, y los profesionales concluyeron que la apertura hasta 18 es mejor para Blanco.
+
+**Variante 14** (para Negro 7)
+
+[v6-14]
+
+Si Negro responde al sondeo de Blanco con Negro 19, Blanco jugará en el lado superior con 20, porque el lado derecho se ha vuelto más pequeño para ambos jugadores.
+
+Negro saldrá con 21 y 23, pero Blanco estará satisfecho de avanzar hacia el centro con las jugadas hasta 24.
+
+Blanco todavía puede volver más tarde y vivir dentro de la esquina con las jugadas A a E. Por eso Blanco juega 18 antes de decidir si hacer tenuki.
+
+Sin embargo, Blanco no debe apresurarse a vivir en la esquina con A, porque la esquina es pequeña en el conjunto de la partida y gastar otra jugada allí es gote para cualquiera de los dos.
+
+Cabe esperar que A llegue mucho más adelante en la partida.
+
+**Variante 15** (para Negro 7)
+
+[v6-15]
+
+Intentar rescatar la piedra de corte con Blanco 16 es una jugada excesiva.
+
+Negro atacará con 19 y 21, después de intercambiar en sente 17 por Blanco 18.
+
+El contacto de Negro en 23 es un tesuji útil, y las cuatro piedras blancas quedan paralizadas, porque A y B son miai.
+
+Por eso Blanco propone un canje con 18 en lugar de jugar 16, como en la Variante 13.
+
+**Variante 16** (para Negro 7)
+
+[v6-16]
+
+Alargar en Negro 7 también es posible.
+
+Blanco apunta a conectar Blanco A y 4 con 8, y cortar con Negro 9 es la continuación correcta para Negro.
+
+El resultado hasta Blanco 14 es igualado.
+
+**Variante 17** (para Negro 7)
+
+[v6-17]
+
+La cuña de Negro 9 no se coordina bien con la pinza baja de Negro en 1.
+
+Como puede ver, Negro no logra encerrar a Blanco, y Blanco 14 ha partido en dos las piedras negras (1 y 13).
+
+Si Negro juega 1 en A, la secuencia hasta 13 es jugable, porque después de Blanco 14 Negro puede bloquear en B y A se convierte en un hane poderoso.
+
+**Variante 18** (para Negro 7)
+
+[v6-18]
+
+La pinza baja a un punto era antes la jugada más habitual de Negro en esta apertura, y todavía es jugable.
+
+Sin embargo, a la mayoría de los profesionales ya no les gusta Negro 1 en esta apertura, porque Blanco puede hacer un canje y quedarse con el territorio de la esquina con las jugadas hasta 10, y más tarde reducir el lado derecho con 14.
+
+Por ejemplo, si Negro amplía su moyo con 11 y 13, es un buen momento para que Blanco reduzca con 14.
+
+Negro empuja con 15 y 17 para impedir que Blanco juegue en esos puntos y aproveche Blanco A.
+
+Después de Blanco 18, Negro 19 es el punto vital y Blanco puede escaparse con ligereza con 20. Al reducir de este modo, Blanco no necesita salvar todas sus piedras. Solo necesita mantener un grupo viable en esta zona.
+
+**Variante 19** (para Negro 7)
+
+[v6-19]
+
+Antes, Blanco a veces resistía la pinza de Negro saltando a Blanco 2 y presionando con 4.
+
+Cuando Blanco hace esto, su plan es impedir que Negro convierta el lado derecho en un gran moyo, pero el canje con A, como en la variante anterior, es mejor para Blanco, y a la mayoría de los jugadores ya no les gusta jugar 2 y 4, salvo en circunstancias especiales.
+
+Negro está desarrollando una gran esquina con las jugadas hasta 7, y puede tomar el sente con 9, así que está muy satisfecho.
+
+**Variante 20** (para Negro 7)
+
+[v6-20]
+
+Cuando se juega una pinza firme como Negro 1, jugar en contacto con 3 y encerrar Blanco A suele ser la mejor respuesta a una contrapinza como 2.
+
+Hay un proverbio del go que aconseja: «Juega en contacto con la piedra más fuerte», lo que en este caso significaría jugar en contacto con Blanco 2 en B —con la idea de acumular fuerza para atacar Blanco A—, pero eso no es lo mejor aquí.
+
+En el fondo, es más importante conectar Negro 1 y C por fuera con 3 y encerrar Blanco A. Rodea al rival y sigue conectado.
+
+**Variante 21** (para Negro 7)
+
+[v6-21]
+
+La pinza baja a tres puntos de Negro 1 parece eficiente para desarrollar el cierre de esquina marcado de Negro.
+
+Sin embargo, como comentamos antes, las pinzas a tres puntos como Negro 1 no ejercen suficiente presión sobre Blanco cuando se combinan con el punto estrella.
+
+Blanco puede hostigar la esquina de Negro con tácticas de fuerza bruta, y 3 no es buena porque Negro no puede conectar con 1, y Blanco se hace más fuerte con las jugadas hasta 10.
+
+Además, Negro no puede capturar fácilmente Blanco 2 y sigue habiendo un punto de corte en B. Blanco también puede jugar así cuando Negro 1 está en A.
+
+En circunstancias especiales, Negro 1 puede seguir siendo lo mejor. Por ejemplo, si la posición en el lado superior ya está definida y es pequeña. Sin embargo, esas situaciones son raras y, por lo general, esta pinza es demasiado holgada.
+
+**Variante 22** (para Negro 7)
+
+[v6-22]
+
+Como Negro 1 está muy lejos, a Negro en realidad no le es posible conectar Negro A y 1 jugando en contacto en B.
+
+Por eso, apuntar a atacar Blanco C con el ataque de apoyo de Negro 3 es mejor estrategia que intentar conectar con B (amaga al este, ataca al oeste).
+
+Entrar en la esquina con Blanco 6 hace miai Negro 7 y Blanco 8, así que es la continuación más fácil para Blanco. Bloquear con Negro 7 funciona bien en las partidas con hándicap, pero en las partidas igualadas es flojo porque Blanco gana demasiado territorio.
+
+Girar con Negro 13 y volar a 15 son dos jugadas importantes que ocupan los puntos pivote de la influencia.
+
+Sin embargo, a Negro le resulta difícil utilizar este muro con eficacia, y Blanco incluso puede jugar en 16 de inmediato.
+
+Si Negro juega 13 o 15 en D, Blanco tomará de inmediato el punto pivote en Negro 13 o en Negro 15, respectivamente.
+
+**Variante 23** (para Negro 7)
+
+[v6-23]
+
+En lugar de bloquear en Blanco 8 (Negro 7 en la variante anterior), es de mejor estilo formar una boca de tigre con 7. Esto hace miai Blanco 8 y Negro 9.
+
+Conectar con Blanco 8 es natural, y Negro puede estabilizar su grupo con 9.
+
+Blanco toma el sente y Negro 1 acaba en el lugar equivocado. Sería mejor que Negro 1 estuviera en A (apuntando después a B).
+
+Esto significa que el resultado hasta Negro 9 es ligeramente mejor para Blanco. Para Blanco 8 hay además una opción más severa...
+
+**Variante 24** (para Negro 7)
+
+[v6-24]
+
+La variante anterior era buena para Blanco, pero conectar en 8 es enérgico y combativo. Blanco apunta a conectar a continuación en Negro 9 o en Blanco 14.
+
+Si Negro bloquea en 9, Blanco hará un canje con las jugadas 10 a 14.
+
+Negro 15 es el punto pivote de la influencia, pero Blanco ha construido en sente un gran territorio en la esquina y ahora puede jugar en el lado inferior.
+
+Este resultado es marginalmente mejor para Blanco.
+
+**Variante 25** (para Negro 7)
+
+[v6-25]
+
+Resistir con Negro 11 es activo.
+
+Conectar con Blanco 12 es una respuesta con estilo, y Negro 13 es una continuación importante.
+
+Si Blanco hace forma con 14, Negro 15 golpea el punto vital, y 17 es un excelente tesuji para estrujar a Blanco.
+
+El grupo de Negro en el centro se vuelve poderoso y no se puede atacar fácilmente. Este resultado es un poco mejor para Negro porque Blanco 14 no era la mejor jugada.
+
+Si Blanco juega 12 en Negro 13, Negro jugará hane en A.
+
+**Variante 26** (para Negro 7)
+
+[v6-26]
+
+Después de Negro 13, el punto vital de Blanco está en realidad en 14, así que Blanco debe jugar allí sin demora.
+
+El hane de Negro 15, de apariencia sencilla, es una jugada sorprendentemente buena, que apunta a hacer pesado a Blanco. Si Blanco conecta en A, Negro se estabilizará en sente con las jugadas B a G.
+
+Blanco no quiere perder el sente en la apertura, así que ahora debe hacer tenuki para jugar en el lado inferior.
+
+Los libros de joseki recomiendan Negro 15 en B, pero entonces Blanco puede sacrificar con ligereza con D, Negro 15 y Blanco C. Negro 15 es más interesante, pero Blanco sigue estando algo mejor.
+
+**Variante 27** (para Negro 7)
+
+[v6-27]
+
+Cuando Negro tiene una pinza en 1, necesita buscar un camino que la haga trabajar con eficiencia.
+
+El peep de Negro 11 es un tesuji interesante, y Negro puede conectar y estabilizarse con 13, aunque parezca delgado.
+
+Si Blanco intenta cortar con las jugadas A a C, Negro D hace miai E y F.
+
+Después de Blanco 16, Negro 1 frena muy bien el grupo de Blanco y el resultado es igualado. De momento, ambos grupos están estables.
+
+Si no hubiera pinza en Negro 1, Blanco jugaría 16 en G y el resultado sería mejor para Blanco.
+
+**Variante 28** (para Negro 7)
+
+[v6-28]
+
+El kosumi de Negro 3 suele considerarse flojo, salvo cuando se usa para tomar el sente después de Blanco 4.
+
+Sin embargo, tomar el sente después de Blanco 4 no tiene sentido cuando Negro ha hecho pinza en 1, porque el plan original de Negro era atacar Blanco A.
+
+La esquina de Blanco ya está viva con las jugadas hasta 8, así que Blanco no necesita jugar en B a menos que el potencial del lado superior sea muy grande.
+
+Blanco puede tomar el sente después de Negro 9, y Blanco 10 es un punto grande en esta apertura. Esta jugada reduce el moyo de Negro en el lado derecho a la vez que desarrolla la parte inferior izquierda.
+
+Después de Blanco 10, si Negro juega en C, Blanco puede jugar hane y conectar con las jugadas D a F. Si Negro juega en D, Blanco puede desarrollarse con B. Estos puntos son miai para Blanco.
+
+**Variante 29** (para Negro 7)
+
+[v6-29]
+
+Negro 7 es un intento más enérgico de presionar a Blanco hacia el borde.
+
+Blanco no debe intercambiar A por B (y así sucesivamente), porque esto le da a Negro la fuerza que quiere desarrollar.
+
+Si la escalera después de Blanco C favorece a Negro, Blanco puede, en cambio, jugar hane y conectar con 10 y 12.
+
+A continuación, Negro tiene que elegir entre D y E. Negro D protege el punto de corte en C (con una red), pero le deja a Blanco una gran jugada de final en F.
+
+Negro E es más compacta en cuanto al territorio, pero deja mal aji en C. A los profesionales no les gusta esta variante para Negro, porque 5 y la piedra marcada quedan inútiles.
+
+**Variante 30** (para Negro 7)
+
+[v6-30]
+
+Cuando la escalera favorece a Blanco, este también puede jugar hane y combatir con 10.
+
+Presionar con Negro 13 y alargar hasta Blanco 14 es natural. Negro juega en 15 para impedir que Blanco presione allí.
+
+El hane de Blanco en 16 parece inocente, pero es una jugada peligrosa que apunta a atrapar a Negro en una carrera de libertades.
+
+Hacer forma con Negro 17 y capturar las piedras de corte con 19 es correcto, pero Blanco queda igualmente satisfecho con 18 y 20.
+
+Negro anda corto de territorio y la esquina de Blanco es bastante grande. Capturar las dos piedras blancas no suele ser suficiente al principio de la apertura, pero es una estrategia plausible en una partida de estilo cósmico o con hándicap.
+
+**Variante 31** (para Negro 7) – 24, 27 en 16; 25 en 20
+
+[v6-31]
+
+A Negro le gustaría bloquear en 17, pero es una jugada excesiva. Blanco controla las opciones con 18 y Negro está en serios apuros.
+
+Bajar con Blanco 20 inicia el estrujamiento de la lápida, y el sacrificio interior en 24 (16) es un detalle importante.
+
+Con las jugadas hasta Blanco 32, Negro queda aplastado y sus piedras de la esquina están muertas.
+
+**Variante 32** (para Negro 7)
+
+[v6-32]
+
+La pinza alta a tres puntos de Negro 1 también es un poco holgada cuando se combina con una esquina de punto estrella. No obstante, puede ser eficaz si reducir el potencial de Blanco en el lado derecho es el factor más importante.
+
+Las variantes son similares a las que hemos repasado para la pinza baja a tres puntos en A, y ya vimos esta pinza en el capítulo 3 (marzo), así que no volveremos sobre ella.
+
+Como habrá podido apreciar en las últimas variantes, Negro no suele hacer tenuki ni jugar una pinza holgada (por ejemplo, 1) cuando Blanco se aproxima al punto estrella en Blanco B, porque la contrapinza en 2 es muy contundente.
+
+## ¿Contacto con la piedra más débil?
+
+**Diagrama 5** (jugadas 8–11)
+
+[d6-5]
+
+Por lo general, «Juega en contacto con la piedra más fuerte» es el principio correcto para atacar, pero en este caso las dos piedras de Blanco eran débiles, y pesaban más las consideraciones tácticas locales (así que Negro 9 era razonable). Si Blanco gasta muchas jugadas en impedir que Negro conecte, Negro obtendrá más ganancia en otra parte.
+
+**Variante 33** (para Blanco 8)
+
+[v6-33]
+
+La contrapinza de Blanco 1 también es posible, y si Blanco se concentra en separar Negro 2 y A, Negro ganará el impulso necesario para presionar con 10.
+
+La variante hasta Blanco 11 es jugable para ambos, pero la continuación es bastante complicada.
+
+Si le parece que esta variante es demasiado inestable para Negro, puede jugar 6 como la cuña en Blanco 7 y seguir, en cambio, las jugadas de la siguiente variante.
+
+**Variante 34** (para Blanco 8)
+
+[v6-34]
+
+La cuña de Negro 6 es un joseki a la antigua que permite a Negro conectar con las jugadas hasta 12.
+
+El atari de Negro 14 es grueso, y si Blanco conecta en Negro 16, Negro saltará a A. El intercambio será favorable a Negro después de que Blanco se vea obligado a cortar en 15.
+
+Negro captura en 16 porque quiere obligar a Blanco a conectar en Negro 18 antes de jugar en Blanco 17 y B, pero Blanco vuelve a resistir conectando en 17.
+
+Localmente el resultado es un poco mejor para Blanco, pero Negro toma el sente y la partida está equilibrada.
+
+**Variante 35** (para Blanco 8)
+
+[v6-35]
+
+No es buena idea intercambiar Blanco 3 por Negro 4 antes de Blanco 5.
+
+La secuencia hasta Negro 8 es un joseki obsoleto y, aunque vimos estas jugadas en la Variante 25 del capítulo 3 (marzo), aquellas eran circunstancias especiales.
+
+Después de Negro 8, Blanco 3 y Negro 4 se convierten en un mal intercambio para Blanco, porque Negro A amenaza con golpear a continuación en B. Si Negro 4 no estuviera en el tablero, Blanco podría responder a B con C, pero como está, C y D son miai después de B.
+
+Blanco normalmente prefiere jugar 3 en 5 para ver cómo responde Negro.
+
+**Variante 36** (para Blanco 8)
+
+[v6-36]
+
+Hacer un canje con Blanco 1 también es posible, y por lo general es jugable siempre que el lado derecho de Negro no se vuelva demasiado abrumador después de 8.
+
+La apertura hasta Negro 12 es activa y animada para Negro, pero a Blanco todavía le queda aji en torno a A más adelante.
+
+Por ejemplo, si Negro responde a Blanco A con B, Blanco puede saltar con ligereza a C. Esto hace miai D y E.
+
+**Variante 37** (para Negro 9)
+
+[v6-37]
+
+Si Negro quiere seguir el proverbio «Juega en contacto con la piedra más fuerte», entonces 1 parecería la jugada indicada.
+
+Sin embargo, Blanco intercambiará 2 por Negro 3 (para dejar algo de aji) antes de entrar en la esquina con Blanco 4.
+
+Construir un muro con las jugadas desde Negro 5 hasta 11 ataca Blanco A sin pensar en otra cosa, pero el resultado ya es mejor para Blanco.
+
+Blanco puede hostigar más tarde en B y, si Negro defiende en torno a C, todavía más adelante puede intercambiar las jugadas D a G. El territorio de Negro acaba siendo más pequeño de lo que esperaba.
+
+**Variante 38** (para Negro 9)
+
+[v6-38]
+
+Cortar con Negro 5 es más fuerte que bloquear en Blanco 6.
+
+Aunque Blanco conecta con Blanco A mediante 6, Negro puede alargar hasta 7 y la posición se vuelve amplia.
+
+Esta variante es igualada, pero a Negro le resulta más difícil manejar la partida. Por eso, la mayoría de los profesionales prefiere no jugar esta secuencia con negras.
+
+**Variante 39** (para Blanco 10)
+
+[v6-39]
+
+En lugar de entrar en la esquina en A (Blanco 10 en la partida), también se puede concebir el hane en 1.
+
+Cuando Blanco alarga hasta 3, que es un punto vital, Negro tiene que conectar con el nudo de bambú en 4. Esto permite a Blanco deslizarse hacia la esquina con 5.
+
+Aun así, la posición de Negro tras girar con 6 es muy sólida y poderosa.
+
+Este resultado es favorable a Negro. Vale la pena compararlo con la Variante 35, donde Blanco B estaba en C.
+
+**Variante 40** (para Blanco 10)
+
+[v6-40]
+
+Cuando Blanco juega la contrapinza alta en Blanco A, Negro debe formar el nudo de bambú en Blanco 7 (como arriba).
+
+Si Negro bloquea en 4, Blanco puede cortar con 5 y 7. Observe que, si Blanco A estuviera en B, Negro podría esquivar Blanco 5 con Negro en Blanco 7, Blanco en Negro 6 y Negro en Blanco A.
+
+Cortar con Negro 8 es pagar con la misma moneda, pero Blanco 9 es una jugada discreta que hace miai Negro 12 y Blanco 13.
+
+Si, en lugar de Negro 12, Negro baja en 14, Blanco en Negro 12 es un tesuji que envuelve la esquina con buen aji (cortar en C también es suficientemente bueno para Blanco).
+
+**Variante 41** (para Negro 11)
+
+[v6-41]
+
+Después de que Blanco juegue en Blanco A, Negro también puede contener Blanco B con Negro 1.
+
+Si Negro piensa gastar a continuación otra jugada en C, su forma quedará sobreconcentrada y su desarrollo será demasiado lento para esta fase de la apertura.
+
+Negro solo debe jugar 1 cuando tenga previsto tomar el sente después de Blanco 2; de lo contrario, no obtendrá un resultado justo.
+
+Es otra partida, pero Blanco podrá intercambiar más tarde las jugadas C a F. A algunos jugadores les disgusta esa perspectiva.
