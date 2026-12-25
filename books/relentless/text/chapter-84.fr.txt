@@ -1,0 +1,283 @@
+# Septembre (5) : Les choses les plus simples sont difficiles
+
+**Diagramme 16** (coups 118–131)
+
+[d8-16]
+
+La pince en Blanc 120 fut un faux pas qui permit à Noir de jouer 125 en sente. Blanc dut jouer encore un coup en 126 pour vivre. La connexion en Noir 131 était grosse, mais jouer en A aurait été un peu meilleur.
+
+Comme le déplore Clausewitz dans *De la guerre* : « Tout est très simple à la guerre, mais la chose la plus simple est difficile. »
+
+**Variante 92** (pour Blanc 120)
+
+[v8-92]
+
+Blanc aurait dû sacrifier une pierre avec 1 à 3, puis faire de la forme avec 5.
+
+Blanc est maintenant tout à fait vivant, car il a déjà un œil en A et peut en faire un autre en B ou C.
+
+Dans cette variante, si Noir coupe en D, Blanc peut jouer tenuki. C’est meilleur pour Blanc que la séquence de la partie.
+
+**Variante 93** (pour Noir 125)
+
+[v8-93]
+
+Au lieu de couper en A (Noir 125 ci-dessus), 1 et 3 forment une combinaison de tesuji pour voler la forme d’œil de Blanc.
+
+Blanc voudrait protéger son œil en répondant à Noir 5 par Blanc 6, mais il ne le peut pas, car Noir ferait atari sur les pierres marquées avec 7.
+
+**Variante 94** (pour Noir 125) – 13, 19 en a ; 16, 22 en 10
+
+[v8-94]
+
+Par conséquent, Blanc devrait échanger 6 contre Noir 7 et créer un ko avec Blanc 8.
+
+Une fois que les joueurs se sont engagés dans cette voie, le combat de ko est inévitable, mais Noir n’a pas assez de menaces de ko pour l’emporter.
+
+Même si Noir capture les pierres marquées de Blanc jusqu’à Noir 23, le résultat est favorable à Blanc, car les pierres marquées de Noir valent davantage.
+
+**Variante 95** (pour Noir 125) – 13, 19 en a ; 16, 22 en 10 ; 24 en b
+
+[v8-95]
+
+Si Noir se replie en 23, Blanc reprend le ko avec 24 (en b) et Noir s’essouffle.
+
+Si Noir joue ailleurs, Blanc capturera les pierres du coin avec A ; et si Noir connecte en B, Blanc peut vivre avec C.
+
+**Variante 96** (pour Noir 125) – 13, 19 en a ; 16 en 10
+
+[v8-96]
+
+Si Noir élimine le ko avec 21, Blanc capturera les pierres du coin avec 22.
+
+Même si Noir capture plus tard les pierres blanches marquées avec A, il n’en tire pas assez de profit pour rattraper son retard.
+
+**Variante 97** (pour Noir 125)
+
+[v8-97]
+
+Le hane en Noir 3 ne marche pas.
+
+Blanc peut vivre sans condition avec 4 et 6.
+
+**Variante 98** (pour Blanc 126)
+
+[v8-98]
+
+Tenter de sauver les pierres de coupe de Blanc avec 1 est trop gourmand.
+
+Noir peut simplement allonger de 2 à 8, et la pierre que Noir a déjà en Noir A encercle parfaitement Blanc.
+
+Blanc ne peut pas s’échapper, et il ne peut pas non plus gagner la course aux libertés entre les groupes marqués.
+
+Noir peut augmenter ses libertés avec des coups comme B et C s’il le faut.
+
+**Variante 99** (pour Noir 131)
+
+[v8-99]
+
+Noir 1 aurait été un peu meilleur que 131 dans la partie. Évaluons la position après les coups de Noir 1 à Blanc 10.
+
+**Noir :**
+
+Côté supérieur : 37, côté gauche : 27, et côté inférieur : 6.
+
+Total : *70 points*.
+
+**Blanc :**
+
+Coin supérieur gauche : 22, coin inférieur droit : 34, coin inférieur gauche : 5, coin supérieur droit : 7, et komi : 7,5.
+
+Total : *75,5 points*.
+
+C’est à Noir de jouer et il a plus de potentiel au centre : la partie est donc plus serrée qu’elle n’en a l’air, mais Blanc garde une très légère avance.
+
+## Éviter les complications coûte cher
+
+**Diagramme 17** (coups 132–156)
+
+[d8-17]
+
+La fin de partie se déroula de Blanc 132 à 144, et la connexion en Noir 145 visait à exploiter la faiblesse de Blanc en Noir 149. Le contact de Blanc en 150 était souple, mais le peep de Noir en 151 et la suite jusqu’à 155 étaient incisifs.
+
+Blanc voulait connecter en A, mais c’était risqué. Le hane en Blanc 156 était la meilleure façon de gérer la situation (en abandonnant A), mais il ne procurait qu’un répit provisoire, au prix d’environ quatre points.
+
+Éviter les complications est rarement gratuit. Comme l’observe Nicolas Machiavel dans *Le Prince* : « Les Romains, prévoyant donc les maux alors qu’ils étaient encore loin, y pourvurent toujours ... car ils savaient que l’on n’évite pas ainsi une guerre, mais qu’on la diffère seulement à l’avantage de l’adversaire. »
+
+**Variante 100** (pour Noir 133)
+
+[v8-100]
+
+Il y a du mauvais aji sur le côté droit.
+
+Si Noir ne défend pas (par exemple en 133 dans la partie), Blanc peut lancer un ko avec 4 à 8.
+
+Si Noir connecte en Blanc 4, Blanc coupera en A et les pierres marquées seront capturées.
+
+**Variante 101** (pour Noir 135)
+
+[v8-101]
+
+Au lieu de Noir 135 (en 5 dans cette variante), Noir aurait dû jouer en sente les échanges de 1 à Blanc 4.
+
+Si Blanc joue hane en Noir 3 au lieu de Blanc 2, Noir peut faire une coupe croisée en Blanc 2 et le combat qui en résulte conviendra très bien à Noir.
+
+Si Blanc joue 2 et 4, comme prévu, Noir peut retourner en bas pour capturer en 5.
+
+**Variante 102** (pour Noir 141)
+
+[v8-102]
+
+Noir pourrait aussi jouer 141 en 1.
+
+Dans ce cas, Blanc 2 et 4 sont sente et Blanc simplifiera la partie jusqu’à 6.
+
+Laisser Blanc simplifier la position est mauvais pour Noir, car il est en retard.
+
+**Variante 103** (pour Noir 145)
+
+[v8-103]
+
+Noir 145 connecta en Blanc 12 dans la partie, mais Noir peut aussi songer à agrandir son territoire au centre avec 1 à 7.
+
+Cependant, couper en Blanc 12 procure à Blanc une compensation suffisante, et le hane de Blanc en A sera sente plus tard.
+
+Au lieu de Noir 5, si Noir revient sur ses pas pour connecter en Blanc 12, Blanc capturera Noir 3 en escalier avec B à D.
+
+Si Noir 3 est plutôt en B, Blanc coupe quand même en 12.
+
+**Variante 104** (pour Noir 149)
+
+[v8-104]
+
+Couper en Noir 1 est également envisageable, mais c’est dangereux.
+
+Même si l’escalier qui commence en Blanc 2 ne marche pas tout à fait pour Blanc, il peut encore gérer la situation jusqu’à 12.
+
+Les pierres marquées de Noir se retrouveront soudain attaquées.
+
+**Variante 105** (pour Blanc 150)
+
+[v8-105]
+
+Si Blanc essaie de sauver toutes ses pierres avec 1 et 3, Noir 4 et 6 déclenchent une attaque sévère.
+
+Tout le groupe de Blanc est en danger après Noir 10 : cette variante est donc trop risquée pour que Blanc l’envisage.
+
+**Variante 106** (pour Noir 155) – 13 en a
+
+[v8-106]
+
+Si Noir pique en 1 au lieu de connecter en 3 (155 dans la partie), Blanc connectera avec 2 et 4.
+
+Noir veut toujours couper avec 9 et 15, mais Blanc peut sacrifier de 6 à 16.
+
+Une fois que Blanc a connecté en 18, les pierres marquées de Noir sont une nouvelle fois en danger.
+
+## Emmener la chèvre en passant
+
+**Diagramme 18** (coups 157–174)
+
+[d8-18]
+
+L’allongement de Noir 157 à 163 était inévitable, et Blanc connecta avec 164 et 166. Noir captura enfin les pierres marquées tout en séparant Blanc avec Noir 173. Cela rendait A et B miai, si bien que Blanc ne pouvait pas connecter.
+
+Blanc 174 fut une défense indirecte exemplaire : empocher un petit profit rapide avant de revenir défendre le centre plus solidement. Il était difficile pour Noir de résister, à cause de sa faiblesse autour de C et D.
+
+Les *Trente-Six Stratagèmes* nous conseillent d’« emmener la chèvre en passant ». La formule peut sonner étrangement à des oreilles d’aujourd’hui, mais elle signifie qu’il faut toujours guetter les occasions de prendre de petits profits tout en conduisant notre stratégie d’ensemble. Blanc 174 en fut un excellent exemple.
+
+**Variante 107** (pour Blanc 174)
+
+[v8-107]
+
+Si Blanc pousse par derrière en 1, Noir jouera au contact en 4 pour agrandir sa zone centrale.
+
+Avant cela, cependant, il peut échanger Noir 2 contre Blanc 3 en sente, et Blanc ne voulait pas voir cela arriver.
+
+C’est pourquoi Blanc glissa dans la partie une rapide piqûre en A (174).
+
+## Qui chevauche le tigre a du mal à en descendre
+
+**Diagramme 19** (coups 175–190)
+
+[d8-19]
+
+Gu Li était alors en byo-yomi : il disposait de cinq périodes d’une minute chacune. Il restait encore environ une demi-heure à la pendule de Lee Sedol. Gu joua en sente les échanges de Noir 175 à 181 pour se donner plus de temps de réflexion. Son coup suivant était important : gagner du temps avec des coups de fin de partie sente était donc judicieux.
+
+Gu lisait attentivement le hane en Noir 183, car s’il jouait ailleurs, il serait très difficile pour Noir de revenir une fois que Blanc aurait renforcé en 184.
+
+L’allongement en Blanc 188 fut un coup aussi saisissant que puissant. Les professionnels coréens qui suivaient la partie furent surpris et inquiets quand Lee joua là, car ils n’avaient pas encore lu aussi loin que Lee.
+
+Comme Blanc avait joué en 188 au lieu de A, Noir devait provoquer quelque chose à l’intérieur de la zone inférieure droite de Blanc. Son plan commença par Noir 189.
+
+Un proverbe chinois nous avertit que lorsqu’on chevauche un tigre, il est difficile d’en descendre. Parfois, une fois engagé dans une action, on ne peut plus se permettre de s’arrêter à mi-chemin. À ce stade de la partie, les deux joueurs s’accrochaient de toutes leurs forces, les jointures blanchies, sur le dos du tigre.
+
+**Variante 108** (pour Blanc 186) – 12 en a
+
+[v8-108]
+
+Jouer au contact en Blanc 1 au lieu de pousser en 3 (186) est une technique grossière.
+
+Noir coupera en 8, et la forme de Blanc est criblée de faiblesses.
+
+Si Blanc renforce avec 11 et 13, Noir jouera au contact en 18 pour capturer les pierres de coupe marquées de Blanc.
+
+**Variante 109** (pour Blanc 186) – 12 en a
+
+[v8-109]
+
+Si Blanc s’occupe de ses pierres du centre avec 13, Noir poussera en 14.
+
+Connecter en Blanc 15 n’a aucun sens, puisque Noir 16 et 18 capturent de toute façon toutes les pierres marquées.
+
+Si Blanc joue en Noir 16 au lieu de Blanc 15, Noir sera satisfait de couper en Blanc 15 et de capturer les quatre pierres de Blanc en bas.
+
+**Variante 110** (pour Blanc 186)
+
+[v8-110]
+
+Même si Blanc n’échange pas A contre Noir en Blanc B, Noir peut encore couper en 14 et capturer les pierres marquées de Blanc.
+
+**Variante 111** (pour Blanc 188)
+
+[v8-111]
+
+Plutôt que de jouer le coup audacieux de Lee en Blanc 3 (188 dans la partie), la plupart des professionnels couperaient en 1 pour simplifier la partie.
+
+L’atari en Noir 2 est le seul coup, et Blanc peut sauver Blanc A avec 3 et 5.
+
+Même si Noir capture les pierres marquées de Blanc, Blanc a une confortable avance d’un demi-point jusqu’à 11.
+
+Les parties de ce match étant jouées avec les règles chinoises, c’est le comptage par surface qui était utilisé. Compter par surface est un peu différent, et à ce stade il paraît probable que Blanc gagnera de 0,5 ou de 2,5.
+
+La différence dépend de celui qui pourra jouer le dernier coup, car chaque pierre jouée vaut un point.
+
+Par conséquent, même si nous estimons que Blanc mène de 1,5 point, il peut encore ne gagner que d’un demi-point, mais c’est plus confortable qu’une simple avance d’un demi-point.
+
+**Variante 112** (pour Blanc 188) – 5 en a
+
+[v8-112]
+
+Faire atari en Blanc 1 est une erreur.
+
+Noir peut se connecter à son groupe principal avec 2 à 6, et la partie sera renversée.
+
+Au lieu de Blanc 3, on pourrait croire que Blanc peut encore couper en jouant en Noir 4, mais il sera pris dans un snap-back après que Noir aura fait atari en 6.
+
+**Variante 113** (pour Noir 189)
+
+[v8-113]
+
+Après Blanc A (188), si Noir joue quand même en 1, Blanc suivra la même séquence que dans la variante 111 ci-dessus.
+
+Blanc économise deux points par rapport à la variante précédente, car il évite d’échanger B contre C.
+
+Blanc gagnerait sûrement la partie si cela se produisait.
+
+**Variante 114** (pour Blanc 190)
+
+[v8-114]
+
+Blanc n’a pas le temps de capturer les pierres marquées avec 1 après Noir A (189), car Noir peut procéder à un échange jusqu’à 4.
+
+Noir est satisfait de ce résultat et la partie est renversée.

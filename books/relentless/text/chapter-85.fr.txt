@@ -1,0 +1,277 @@
+# Septembre (6) : Le coup fantôme de Lee Sedol
+
+**Diagramme 20** (coups 191–198)
+
+[d8-20]
+
+Noir joua son va-tout, et 195 parut un coup brillant. La plupart des observateurs crurent que Lee s’était effondré, mais, quand Noir coupa en 197, pousser sur la première ligne avec Blanc 198 fut un stupéfiant « coup fantôme ». C’est une technique incroyablement rare, que presque personne ne vit avant qu’elle ne soit jouée. Il semble que Lee avait déjà trouvé ce coup quand il joua Blanc 188 (voire plus tôt), ce qui est remarquable.
+
+**Variante 115** (pour Blanc 196)
+
+[v8-115]
+
+Si Blanc connecte en 1, il tombera dans le piège de Noir.
+
+La coupe en Noir 2 est un tesuji, et Noir peut créer, jusqu’à 12, un ko à un coup d’approche favorable.
+
+**Variante 116** (pour Blanc 198)
+
+[v8-116]
+
+Menacer de couper avec Blanc 1 ne marche pas.
+
+Blanc a beau supprimer la forme d’œil de Noir avec Blanc 3 et 5, Noir peut faire un autre œil dans le coin avec 6 à 10.
+
+Si, au lieu de Blanc 1, Blanc joue en A, Noir fera atari en B et la suite est ensuite pratiquement la même.
+
+## Après la victoire, resserrez votre casque
+
+**Diagramme 21** (coups 199–214)
+
+[d8-21]
+
+Blanc 200 fut le coup de grâce. Quand Noir joua hane en 203, Blanc 204 captura les pierres marquées sans avoir à disputer un ko. Le résultat jusqu’à Blanc 212 était excellent pour Blanc et le Jubango était pratiquement terminé.
+
+Noir eut beau faire une petite vie dans le coin, il perdit près de 10 points dans les négociations.
+
+Cependant, après Noir 213, Blanc aurait dû défendre en A. S’il l’avait fait, il aurait gagné sans conteste, et cette partie serait devenue le chef-d’œuvre de Lee Sedol.
+
+Blanc 214 fut une énorme bévue. Ce genre de situation, où une partie importante est pratiquement terminée, est le moment où il est le plus crucial de rester attentif. C’est vrai pour les professionnels comme pour les amateurs.
+
+À l’issue de la bataille de Sekigahara, au Japon, tandis qu’il contemplait ce qui restait du champ de bataille, le futur shogun Tokugawa Ieyasu demanda qu’on lui apporte son casque. La requête semblait étrange, car il ne l’avait pas porté au plus fort du combat, mais Tokugawa aurait alors prononcé une phrase qui allait devenir célèbre dans tout le Japon : « Après la victoire, resserrez les cordons de votre casque. »
+
+**Variante 117** (pour Noir 199)
+
+[v8-117]
+
+Si Noir joue au contact en 1 (pour 199), Blanc allonge en 2.
+
+Après Blanc 10, Noir ne peut pas faire un autre œil dans le coin, car Blanc A fait qu’il n’a qu’un faux œil en B.
+
+**Variante 118** (pour Noir 199)
+
+[v8-118]
+
+Noir peut aussi songer à couper en 1 et 3, mais il ne lui reste plus aucun coup une fois que Blanc 8 l’a écrasé.
+
+**Variante 119** (pour Blanc 202)
+
+[v8-119]
+
+Allonger en Blanc 1 avant de jouer le hane en 7 (202) est maladroit.
+
+Le hane de Noir en 2 est diabolique, et il réussit à arracher un ko avec 4 et 8.
+
+C’est un désastre absolu pour Blanc.
+
+**Variante 120** (pour Blanc 202) – 11 en a
+
+[v8-120]
+
+Si Blanc coupe plutôt en 3, Noir reviendra en 4 pour augmenter ses libertés.
+
+Blanc vole le second œil de Noir avec Blanc 5 et 7, mais Noir peut presser de 8 à Blanc 11, et Blanc sera en grande difficulté après Noir 12.
+
+On peut s’attendre à un ko direct après les coups de A à C, mais Noir a de bonnes menaces de ko autour de D : c’est donc un autre désastre pour Blanc.
+
+**Variante 121** (pour Blanc 204)
+
+[v8-121]
+
+Si Blanc connecte en 1 plutôt que d’allonger en A, Noir peut percer et couper avec 4 et 6 en sente.
+
+Le groupe marqué de Blanc est en sérieuse difficulté après Noir 8, et Blanc devra disputer en B un ko très désavantageux.
+
+**Variante 122** (pour Blanc 204)
+
+[v8-122]
+
+Blanc peut tenter d’augmenter ses libertés avec 7, mais Noir ne s’en émouvra pas.
+
+Noir 8 et 10 forment une combinaison de tesuji sévère, et les pierres marquées de Blanc sont capturées jusqu’à Noir 14 (rappelez-vous que A et B sont miai).
+
+Si, au lieu de Blanc 9, Blanc capture immédiatement en 11, Noir jouera quand même hane avec 12 et la situation est à peu près la même.
+
+**Variante 123** (pour Blanc 206) – 5 en a
+
+[v8-123]
+
+Blanc pourrait envisager d’allonger en 1 pour essayer de tout capturer, mais c’est un coup excessif.
+
+Noir peut presser en sente avec 2 et 4, et les pierres marquées de Blanc sont capturées jusqu’à Noir 8.
+
+Si Blanc joue 7 en A, Noir échangera Noir en Blanc 7 contre Blanc B en sente, puis jouera de C à G comme dans la variante précédente.
+
+**Variante 124** (pour Blanc 214)
+
+[v8-124]
+
+Blanc aurait dû jouer en 1 le coup 214 de la partie.
+
+Comptons ensemble une dernière fois...
+
+**Noir :**
+
+Côté supérieur : 27, côté gauche : 32, côté inférieur : 10, coin inférieur droit : 3, et prisonniers en A, B et C : 3.
+
+Total : *75 points*.
+
+**Blanc :**
+
+Coin supérieur gauche : 16, coin inférieur droit : 50, coin inférieur gauche : 5, coin supérieur droit : 8, et komi : 7,5.
+
+Total : *86,5 points*.
+
+Blanc est nettement en tête sur le goban : la partie aurait donc été terminée.
+
+## En retard, traquez l’aji sur tout le goban
+
+**Diagramme 22** (coups 215–232) – 229 en 223 ; 232 en 224
+
+[d8-22]
+
+Gu Li avait passé le goban au peigne fin à la recherche d’un moyen de revenir, et quand Blanc allongea en Blanc A, il bondit sur l’occasion.
+
+Noir 215 était tranchant comme un rasoir, et 217 une suite serrée. Noir exploita sans pitié le mauvais aji de Blanc, et la partie redevint soudain tendue.
+
+La connexion en Blanc 218 était un bon coup, mais la forme de Blanc était déjà devenue fragile. Noir sépara les pierres marquées de Blanc du côté droit avec Noir 219 et 221, et Blanc 222 devint nécessaire pour connecter.
+
+Un ko improbable commença avec Noir 223, offrant à Noir une résistance jouable. Il est très difficile de trouver ici ce genre de coup, mais comme Blanc n’avait pas beaucoup de libertés en bas, il marcha étonnamment bien.
+
+Noir cherchait à compliquer la partie, et il y réussissait jusque-là. Blanc n’avait pas assez de menaces de ko, aussi connecta-t-il en 230, mais Noir maintint la pression en 231.
+
+**Variante 125** (pour Blanc 218)
+
+[v8-125]
+
+Au lieu de la connexion en Blanc 218 ci-dessus, répondre en 1 est également envisageable.
+
+Si Noir joue en 2, Blanc gérera volontiers le centre jusqu’à 7, mais Noir a un meilleur plan...
+
+**Variante 126** (pour Blanc 218)
+
+[v8-126]
+
+La pince en Noir 2 réduit les libertés de Blanc, et Blanc finit par se trouver en difficulté.
+
+Noir peut revenir en 6 après avoir joué les échanges de 2 à Blanc 5, et Blanc devrait se méfier de son manque de libertés.
+
+Si Blanc fait quand même atari en 7, Noir ranimera son groupe mort avec un snap-back en 18.
+
+**Variante 127** (pour Blanc 218) – 24 en a
+
+[v8-127]
+
+Si Blanc connecte plutôt en 15, Noir sauvera ses pierres de coupe avec 16.
+
+Blanc devrait connecter son groupe du centre avec 17 et 19, mais Noir peut bloquer en 20 pendant que Blanc connecte ses pierres.
+
+Comme vous le voyez, l’énorme dragon de Blanc en bas est en grande difficulté jusqu’à Noir 24 (qui prend le ko en a).
+
+Il n’y a pas de menaces de ko pour Blanc, alors que Noir en a encore en A et B.
+
+**Variante 128** (pour Blanc 218)
+
+[v8-128]
+
+Blanc devrait renforcer sa faiblesse avec 5, mais Noir coupera en 6 et les pierres marquées seront perdues.
+
+Ce serait une grosse perte pour Blanc, mais il peut tout de même jouer ainsi, car il menait auparavant de plus de 10 points.
+
+**Variante 129** (pour Blanc 222)
+
+[v8-129]
+
+Si Blanc coupe avec 1 et 3 au lieu de connecter en A (222), Noir jouera la pince en 4 et menacera de couper.
+
+Même si Blanc connecte en 5, Noir peut encore créer des ennuis avec un snap-back jusqu’à 14.
+
+Au bout du compte, le résultat est le même que dans la variante 126.
+
+**Variante 130** (pour Blanc 222)
+
+[v8-130]
+
+Connecter en Blanc 3 est également envisageable, et il en résultera, jusqu’à 14, un ko à un coup d’approche pour Noir.
+
+Lee estima cependant que les coups de la partie étaient plus sûrs que cette variante, et il avait raison.
+
+**Variante 131** (pour Noir 223)
+
+[v8-131]
+
+Percer et couper avec Noir 1 et 3 est prématuré. Blanc peut connecter en 6 en sente, puis connecter son groupe du centre avec 8.
+
+Dans cette séquence, Blanc 6 règle le problème de libertés de Blanc en bas et rend Noir 7 et Blanc 8 miai.
+
+Après Blanc 8, A et B sont miai.
+
+Si Noir omet 7 pour connecter en B, Blanc en Noir 7 capture les pierres marquées. Si les libertés posent un jour problème, un coude en C les capture plus vite.
+
+**Variante 132** (pour Blanc 232) – 8 en a ; 10 en 5
+
+[v8-132]
+
+Une fois que Noir a poussé en Noir A (231), Blanc a vraiment envie d’allonger en 1, mais cela ne marche pas.
+
+Noir peut isoler le groupe du centre de Blanc avec Noir 2 et 4, et Blanc ne peut pas gagner le ko en 5, car Noir a plus de menaces de ko.
+
+Comme vous le voyez, B et C sont miai pour Noir : les pierres marquées de Blanc meurent donc après Noir 16.
+
+## La force seule ne gagne pas les batailles
+
+**Diagramme 23** (coups 233–270) – 238, 244, 258 en a ; 241, 247 en 235 ; 260 en b ; 261 en c
+
+[d8-23]
+
+La partie était redevenue compliquée, à cause du coup excessif de Blanc en Blanc A (214). L’atari en Blanc 248 était le bon coup, mais Blanc avait déjà perdu beaucoup de points ici.
+
+Lee garda pourtant son calme, même si la partie avait pris une tournure décevante, et l’élimination du ko avec Blanc 252 assura son avance. La force seule ne gagne pas les batailles : votre état d’esprit compte aussi.
+
+**Variante 133** (pour Blanc 248) – 4 en a
+
+[v8-133]
+
+Si Blanc connecte en 1, Noir pourra créer un ko plus sérieux jusqu’à 6.
+
+C’est un ko à un coup d’approche, et il pèse lourd pour Blanc.
+
+Noir a encore de grosses menaces de ko, comme A, B et C, alors que Blanc n’en a qu’une, en D.
+
+## Une fin de partie implacable
+
+**Diagramme 24** (coups 271–314) – 274, 280, 286, 292, 298, 304, 310 en a ; 277, 283, 289, 295, 301, 307, 313 en 271
+
+[d8-24]
+
+Gu Li continua de se battre avec acharnement, alors même que sa flamme vacillait. Vu l’enjeu de la partie, son esprit combatif se comprenait. La culture chinoise accorde une grande valeur à la persévérance.
+
+**Diagramme 25** (coups 315–349) – 320 en a ; 322 en 317 ; 332 en b ; 339 en c ; 341 en 336
+
+[d8-25]
+
+La partie se poursuivit jusqu’au bout, comme dans ce diagramme.
+
+## Lee Sedol remporte le match
+
+**Diagramme 26** (coup 350)
+
+[d8-26]
+
+**350 coups : Blanc l’emporta de 2,5 points.**
+
+Lee Sedol remporta le Jubango MLily Gu contre Lee sur le score de 6–2 ! Lee ayant gagné au bout de huit parties, les deux dernières parties prévues ne furent pas jouées, ce qui fut un peu décevant pour les amateurs de go. Telles étaient les règles convenues au début du match.
+
+Lee Sedol reçut un prix de 5 000 000 RMB, qui valait alors plus de 800 000 dollars américains. C’était à ce jour le plus gros prix jamais offert pour un match de go dans le monde.
+
+Lee commit une petite erreur avec Blanc 120 (A), mais il sut conserver son avance, et son jeu dans cette partie fut presque sans faute jusqu’à 214 (B). S’il avait joué B en Blanc C, la partie se serait terminée bien plus tôt et c’eût été son chef-d’œuvre.
+
+À ce stade, l’ensemble du match dut être très décevant pour Gu Li, mais il garda son esprit combatif jusqu’au tout dernier moment et ne laissa aucun répit à Lee.
+
+L’invité devint l’hôte avec Blanc 30 (D), et Blanc menait jusqu’à 34 (E). Noir 51 (F) fut un excellent coup et Blanc 52 (G) une réponse très habile, qui provoqua un échange compliqué. Blanc ne sacrifia pas à la perfection, mais il conserva son avance avec 66 (H).
+
+Blanc 92 et 94 (I et J) formèrent une combinaison tranchante comme un rasoir, et Blanc se détacha jusqu’à 98 (K). Noir 107 (L) fut un brillant tesuji, et Noir gagna du terrain jusqu’à 125 (M), mais Blanc restait en tête.
+
+Noir 131 (N) fut une petite erreur : il aurait fallu le jouer en Blanc O. Blanc 174 (P) fut une piqûre habile et Blanc établit une nette avance. Noir résista avec 183 et 185 (Q et R), ce qui était approprié puisqu’il était en retard. Toutefois, Blanc 188 (en Noir S) fut puissant et inattendu, et devint le coup gagnant. Le coup fantôme de Blanc en 198 (T) porta le coup de grâce.
+
+La partie aurait dû être terminée après que Blanc eut joué en 212 (en Noir U), mais Blanc fléchit un instant avec 214 (B) et Gu put compliquer de nouveau la partie par son jeu incisif et énergique. Noir gagna ensuite près de 10 points, mais cela ne suffit pas à changer le résultat.

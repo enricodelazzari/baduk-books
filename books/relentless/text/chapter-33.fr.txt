@@ -1,0 +1,289 @@
+# Mars (4) : Servez-vous de votre force pour conquérir des territoires étrangers
+
+**Diagramme 16** (coups 87–98)
+
+[d3-16]
+
+Noir ne trouvait pas de bonne réponse à Blanc A : il revint donc dans le coin inférieur droit avec Noir 87 et 89. Lee dut sentir qu’il lui était trop difficile de combattre correctement sur le côté gauche tant que le fardeau du ko pesait dans le coin inférieur droit.
+
+Puisque Noir fut obligé de revenir ainsi dans le coin, nous pouvons en conclure que la partie ne tournait pas bien pour lui. Par voie de conséquence, on peut aussi en déduire que le contact de Noir en Noir B (37) était un coup discutable.
+
+Blanc 90 montra une fois de plus la finesse de jeu de Gu. Ce saut était excellent, car il réduisait l’influence de Noir sur le côté droit tout en préservant la possibilité pour Blanc de jouer plus tard en C.
+
+Noir peinait toujours à répondre à Blanc A, et le saut de cheval en Noir 91 était discutable. Le mont Fuji entra soudain en éruption avec Blanc 92 et 94 ! Cette coupe croisée déclencha une violente contre-attaque, et il était difficile pour Noir de riposter tant les positions marquées de Blanc, sur les côtés supérieur et inférieur, étaient puissantes.
+
+Après Blanc 98, nous voyons les résultats de l’invasion de Blanc en Blanc A. Au lieu d’entourer du territoire, comme dans la variante 67, il s’est servi de sa force pour conquérir le mont Fuji et le transformer en son propre territoire.
+
+**Variante 68** (pour Blanc 90)
+
+[v3-68]
+
+Si, au lieu du Blanc 90 ci-dessus, Blanc se contente d’allonger en 1, Noir jouera le tesuji sur le nez en 2.
+
+Si Blanc répond par un hane en 3, Noir jouera un contre-hane en 4, menaçant de faire ensuite atari en A.
+
+Comme nous le verrons ci-dessous, toutes les pierres de Blanc sur le côté droit risquent d’être avalées en sente.
+
+C’est parce qu’il empêchait cela que le Blanc 90 de la partie était si exquis.
+
+**Variante 69** (pour Blanc 90) – 9 en a
+
+[v3-69]
+
+Même après que Noir a échangé Noir A et B, il reste du mauvais aji en bas à droite.
+
+Après Blanc 1 et 3, Noir 4 est nécessaire pour empêcher Blanc de se connecter le long du bord, et Blanc peut créer un seki dans le coin avec 5 et 7.
+
+Si Noir essaie de capturer le groupe de Blanc avec Noir 8, Blanc pourra engager un ko en jouant plus tard en a, ce qui sera un lourd fardeau pour Noir.
+
+**Variante 70** (pour Blanc 90)
+
+[v3-70]
+
+Si Noir veut éviter le seki ou le ko dans le coin, il peut vivre avec 4. Cela permet à Blanc de se connecter le long du bord avec 5 et 7.
+
+Si Noir essaie de capturer Blanc avec Noir 8 et 10, la séquence jusqu’à 18 s’enchaîne naturellement.
+
+Ensuite...
+
+**Variante 71** (pour Blanc 90)
+
+[v3-71]
+
+Couper en Blanc 21 est le tesuji décisif, et il est très difficile pour Noir de continuer.
+
+Blanc finit par sauver tout le groupe, après que 33 a capturé en filet la pierre de coupe marquée de Noir et Noir 30.
+
+Si Noir allonge plutôt avec 26 en Blanc 27, Blanc poussera en Noir 26 et 28, puis on peut s’attendre à Blanc 29, Noir en Blanc 21 et la coupe en 31. Noir est en grande difficulté.
+
+**Variante 72** (pour Blanc 90)
+
+[v3-72]
+
+D’après les variantes précédentes, nous pouvons conclure que si Blanc ne joue pas en A (90 dans la partie), Noir fera aussitôt atari en 2 et capturera à grande échelle le groupe inférieur droit de Blanc.
+
+Si Blanc essaie encore de mobiliser son groupe du coin avec 3 et 5, Noir peut maintenant jouer tranquillement en 6.
+
+Jusqu’à Noir 12, le groupe de Blanc est mort, parce que la pierre de Noir en 2 annule le tesuji décisif de Blanc de la variante précédente.
+
+C’est un exemple parlant de la valeur de la lecture.
+
+S’exercer aux problèmes de vie et de mort ne vous aide pas seulement à sauver ou à capturer des pierres. Cela vous permet de glaner des informations sous la surface, qui peuvent servir de base à une stratégie cohérente sur tout le goban.
+
+**Variante 73** (pour Noir 91)
+
+[v3-73]
+
+Si Noir joue au contact en 1 dans le but de couper le groupe de Blanc, Blanc jouera de 2 à 8.
+
+Blanc 6 est un coup détendu, qui rend ensuite A et 8 miai.
+
+Noir capture enfin les pierres marquées de Blanc, mais le territoire de Noir se trouve entièrement dans les coins supérieur droit et inférieur droit, et Blanc a l’avantage sur le côté gauche.
+
+Après avoir étudié l’aji du côté droit, revenons à Blanc B et voyons comment Blanc peut se servir de sa puissante influence pour conquérir le mont Fuji.
+
+**Variante 74** (pour Noir 91)
+
+[v3-74]
+
+Après Blanc A, Noir essaierait d’ordinaire de connecter ses pierres avec 1, mais dans ce cas il est difficile de trouver une bonne suite après que Blanc s’est intercalé en 2.
+
+Jouer Noir 3 et 5 suffit parfois, mais dans ce cas Blanc donnera un coup de tête en 6 au lieu de faire atari en Noir 7 (si Blanc 6 est en Noir 7, Noir joue B).
+
+Blanc 6 et 8 sont sévères, parce que la position de Blanc sur le côté supérieur est extrêmement puissante.
+
+La tactique de Blanc, de 2 à 12, est une grande réussite.
+
+**Variante 75** (pour Noir 91) – 9 en a
+
+[v3-75]
+
+On peut s’attendre à l’atari en Noir 5. Il est difficile pour Noir d’engager un ko avec 9 en A, car Blanc a davantage de menaces de ko autour de 14 et de B.
+
+Si Noir se contente de connecter avec 9 en a, Blanc réduira en sente le côté gauche de Noir avec les coups de Blanc 10 à Noir 13.
+
+Ensuite, Blanc peut revenir sur le côté droit avec 14, et cette variante lui est favorable.
+
+**Variante 76** (pour Noir 91)
+
+[v3-76]
+
+Si Noir pousse vers le centre avec 5, Blanc peut encore jouer 6 et 8, car ses pierres de coupe en 2 et 4 ne peuvent pas être capturées en escalier.
+
+Cette séquence est semblable à la variante 74 et repose sur la même stratégie : exploiter au maximum la puissance de Blanc sur le côté supérieur, au lieu de suivre les schémas de jeu habituels.
+
+Jusqu’à Blanc 14, il est très difficile pour Noir de combattre, car ses groupes sont trop faibles et la position de Blanc sur le côté supérieur trop puissante.
+
+**Variante 77** (pour Noir 91)
+
+[v3-77]
+
+Si Noir pousse vers le centre avec 5, Blanc peut faire atari en 6.
+
+Couper en Noir 9 ne conduit pas à un bon résultat, car tous les escaliers sont favorables à Blanc.
+
+Après Blanc 10, A et B sont miai.
+
+**Variante 78** (pour Noir 91)
+
+[v3-78]
+
+Faire atari en Noir 3 n’est pas bon non plus.
+
+Blanc peut facilement se stabiliser sur le côté gauche jusqu’à 8, et le point de coupe en A est un sérieux problème pour Noir.
+
+Sentez-vous comme la puissante influence de Blanc fait peser sa présence dans ces variantes ?
+
+Dans certaines positions, céder du territoire contre de l’influence avec les coups de Noir 1 à 7 donnerait à Noir un résultat raisonnable, mais ici la puissance marquée de Blanc est si écrasante que le mur de Noir finit mince et lourd.
+
+Cette variante illustre le principe qui consiste à *se servir de sa force pour conquérir des territoires étrangers* encore plus clairement que la partie.
+
+Envahir et combattre ainsi est une stratégie pour convertir en territoire la force emmagasinée dans vos pierres.
+
+**Variante 79** (pour Noir 91)
+
+[v3-79]
+
+Bloquer en Noir 5 est aussi envisageable, mais Blanc sera ravi d’avaler Noir A avec le territoire du coin, grâce aux coups de Blanc 6 à 10.
+
+Comme nous ne trouvons pas de bonne suite pour Noir après son contact en 1, on comprend pourquoi Lee n’a pas joué 1 dans la partie.
+
+**Variante 80** (pour Noir 91)
+
+[v3-80]
+
+Créer un pilier de fer en Noir 1 aurait été le meilleur coup pour Noir dans ce cas.
+
+Blanc donnera un coup de pied en 2, et Noir peut stabiliser la position et consolider son territoire avec 3 et 5.
+
+Jusqu’à Noir 13, la partie est encore un peu meilleure pour Blanc, mais l’écart se resserre.
+
+**Variante 81** (pour Blanc 92)
+
+[v3-81]
+
+Peut-être Lee s’attendait-il à ce que Blanc sorte avec 1.
+
+Dans ce cas, Noir peut renforcer sa position avec 2 et 4, et ce développement est satisfaisant pour Noir.
+
+Bien entendu, Gu ne suivit pas le plan de Noir dans la partie.
+
+Voyons la suite...
+
+**Variante 82** (pour Blanc 92)
+
+[v3-82]
+
+Sauter avec Noir 6 est calme et solide, et le résultat jusqu’à 8 est acceptable.
+
+Vous avez peut-être toutefois le sentiment que Noir devrait essayer d’étirer ses pierres pour obtenir davantage ? Dans ce cas...
+
+**Variante 83** (pour Blanc 92)
+
+[v3-83]
+
+Le contact en Noir 6 et le contre-hane en 8 figuraient dans la variante 80, et il peut sembler que Noir puisse encore jouer ainsi.
+
+Si Noir pouvait jouer ainsi et consolider son territoire jusqu’à 16, ce serait encore mieux que les variantes précédentes. Mais, comme nous allons le voir, Noir 6 est un coup excessif.
+
+Blanc pourrait connecter en A au lieu de jouer 9, mais Noir ferait de la forme avec 12 et serait satisfait.
+
+**Variante 84** (pour Blanc 92)
+
+[v3-84]
+
+Blanc ne va pas connecter docilement en Noir 12. Il percera et combattra avec Blanc 11.
+
+Couper en Noir 12 est naturel, mais Blanc peut augmenter ses libertés en sente avec les coups de 13 à 19, avant de gagner la course aux libertés dans le coin avec 21 et 23.
+
+Notez que si Noir A était en B, comme dans la variante 80, Noir pourrait jouer 20 en C et Blanc aurait une liberté de moins. Dans ce cas, Noir gagnerait la course aux libertés.
+
+**Variante 85** (pour Blanc 92) – 28 en 23
+
+[v3-85]
+
+Noir peut encore envisager le hane en 20, mais sa position est trop mince pour que cela fonctionne correctement.
+
+Blanc 21 est un coup intéressant, qui rend Noir 22 et Blanc 29 miai.
+
+Couper en Blanc 23 et presser jusqu’à Noir 28 forme une séquence serrée, qui prépare la prise au filet des pierres de coupe de Noir avec Blanc 29 et 31.
+
+Ce résultat est très bon pour Blanc.
+
+**Variante 86** (pour Blanc 92)
+
+[v3-86]
+
+Noir peut éviter le filet de la variante précédente en allongeant en 22.
+
+Le problème est que si Blanc 21 est sente, Blanc peut ensuite descendre en 23 sans connecter en A.
+
+Cela signifie que Noir a lui aussi une liberté de moins que dans la variante 84 : 20 n’a donc rien rapporté.
+
+Blanc gagne la course aux libertés avec 25.
+
+**Variante 87** (pour Blanc 92)
+
+[v3-87]
+
+Si Noir laisse la pression se relâcher en saisissant une pierre avec 18, Blanc peut se détendre et connecter en 19.
+
+A et B sont miai pour Blanc.
+
+**Variante 88** (pour Blanc 92)
+
+[v3-88]
+
+Intercaler l’atari en Noir 18 ne change rien d’important.
+
+Blanc peut augmenter ses libertés en sente avec 21 et 23, avant de tirer sa pierre de l’atari avec 25.
+
+Une fois de plus, Blanc gagne la course aux libertés.
+
+**Variante 89** (pour Noir 95)
+
+[v3-89]
+
+Pour revenir à la partie, si Noir essaie de combattre avec 1 au lieu de 95 (en Blanc 8), Blanc compte riposter avec 2 et 4.
+
+Même si Noir peut capturer Blanc 2 et 4, Blanc peut sortir en 12 après avoir échangé 8 et 10 en sente.
+
+Noir A et les pierres marquées se retrouvent abandonnés à l’intérieur de la sphère d’influence de Blanc.
+
+Remarquez comment les échanges de Blanc B et de 6 font qu’il est plus difficile pour Noir de sacrifier efficacement Noir A. Comparez avec la variante 81.
+
+**Variante 90** (pour Noir 95)
+
+[v3-90]
+
+Si Noir allonge en 1 à la place, Blanc percera avec les coups de 2 à 12.
+
+Noir A est isolé et le résultat est bon pour Blanc.
+
+**Variante 91** (pour Noir 95) – 29 en 16
+
+[v3-91]
+
+Vous vous demandez peut-être si Noir peut résister avec la tactique extrême de 11 et 13.
+
+Noir 13 semble parer à la fois les escaliers qui partent de A et de Blanc 14.
+
+Blanc reste pourtant imperturbable. Il peut gérer ses deux groupes avec les coups de Blanc 14 à 20, et se connecter le long du bord avec 22, 24 et 26.
+
+Une fois que Blanc a échappé au danger immédiat, la boulette géante de Noir se retrouve prédigérée dans l’estomac de Blanc. C’est grâce à la puissance de Blanc sur le côté supérieur.
+
+Toutes les pierres de Noir jouées après 13 sont capturées.
+
+**Variante 92** (pour Noir 97)
+
+[v3-92]
+
+Combattre avec Noir 1, après avoir échangé Noir A contre Blanc B, est une autre tactique.
+
+Blanc jouera 2 en sente et sortira avec 4.
+
+Noir 5 et 7 lancent une contre-attaque prometteuse. Le filet en Noir 7 ne fonctionne pas tout à fait d’un point de vue technique, mais cela n’a généralement pas d’importance avec cette forme, car Noir peut abîmer le coin de Blanc avec Noir 21 si Blanc s’échappe.
+
+L’humble poussée en Blanc 22 n’en est pas moins un coup fort.
+
+La sphère d’influence de Blanc, marquée de carrés, est immense, et les pierres de Noir marquées de triangles dérivent sans espoir au milieu d’une mer de blanc.

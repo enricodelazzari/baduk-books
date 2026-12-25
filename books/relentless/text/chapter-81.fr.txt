@@ -1,0 +1,341 @@
+# Septembre (2) : Approchez les positions hautes par en dessous
+
+**Diagramme 5** (coups 17–23)
+
+[d8-5]
+
+Noir 17 était le point vital pour s’approcher de la fermeture haute de Blanc. Ce coup créait ensuite des suites comme A, B ou Blanc 22. À cet égard, Noir 17 ressemble à une approche en saut de cheval du hoshi : Noir peut soit se faire une base avec A, soit proposer un échange avec B, soit glisser en Blanc 22, selon la réponse de Blanc.
+
+En général, approcher les positions hautes (sur la quatrième ligne) en jouant sur la troisième ligne est la technique la plus souple. Si vous approchez sur la quatrième ligne, vos suites seront plus limitées, tandis qu’approcher sur la deuxième ligne rapporte peu et se réserve d’ordinaire aux invasions profondes.
+
+À cause de Noir 17, Blanc ne saute généralement pas en C et préfère la fermeture en saut de cheval en D.
+
+Blanc prit en tenaille en 18 pour maximiser le potentiel de sa fermeture de coin marquée, et aussi parce que cela s’accordait bien avec la suite qu’il prévoyait en 20.
+
+Le hane de Noir en 21 était un coup léger, qui visait à prendre le sente pour jouer ensuite en 23. Sauter en Noir 23 était de meilleur style que de donner un coup de chapeau en E, car ce coup visait plus résolument la faiblesse de Blanc autour de B, tout en créant une meilleure relation avec les pierres marquées de Noir en haut.
+
+**Variante 23** (pour Noir 17)
+
+[v8-23]
+
+Fermer le coin inférieur droit avec Noir 1 serait une façon plus stable d’aborder l’ouverture.
+
+Cette stratégie rend Blanc 2 et Noir 3 miai.
+
+Si Blanc joue en 2 et laisse Noir s’étendre jusqu’en 3, la position de Noir semble un peu meilleure que celle de Blanc.
+
+Pour cette raison, Blanc devrait jouer 2 vers A, mais Noir peut alors s’approcher en 17 (comme dans la partie), et l’échange de 1 contre A est bon pour Noir.
+
+**Variante 24** (pour Blanc 18)
+
+[v8-24]
+
+La tenaille à deux points en Blanc 1 est également concevable, mais Blanc ne joue généralement pas ainsi s’il compte donner ensuite un coup de pied en 3.
+
+C’est que la tenaille à deux points laisse à Noir assez de marge pour jouer le haengma souple en 4.
+
+Ce coup en diagonale crée d’élégantes suites pour Noir, comme la séquence de A à C, ou D (qui vise ensuite E).
+
+Si Blanc 1 était en F, il se trouverait sur le point vital après Noir 4 ; Noir ne choisirait donc pas cette forme.
+
+Dans cette ouverture, Noir jouerait sans doute quand même C et G (comme il l’a fait dans la partie), mais 4 est une forme qui mérite d’être apprise pour vos propres parties.
+
+**Variante 25** (pour Blanc 20)
+
+[v8-25]
+
+Sortir en sautant avec Blanc 1 est également possible, mais c’est un peu lâche pour Blanc dans cette ouverture.
+
+Noir peut renforcer son groupe avec 2 et 4 en sente, puis sortir avec 6.
+
+Jouer serré avec Blanc 5 vise à couper plus tard avec la séquence de A à C, mais le saut en Noir 6 remédie indirectement à la faiblesse. Après Noir 6, Noir peut répondre à Blanc A par la séquence de B à D.
+
+Le coin inférieur gauche n’est toujours pas le territoire de Blanc, car Noir peut l’envahir plus tard en E, F ou G.
+
+Une fois que Noir a établi une position en haut avec les pierres marquées, Blanc 1 n’est pas très intéressant, car les chances qu’a Blanc d’attaquer Noir H paraissent minces.
+
+Blanc 1 convient mieux aux situations où il rend vraiment miai, pour la suite, l’attaque de Noir H et celle de Noir I.
+
+**Variante 26** (pour Noir 21)
+
+[v8-26]
+
+La descente en Noir 1 est un peu lourde dans ce cas.
+
+Blanc sautera avec 2 et Noir devra se soucier du point de coupe en A.
+
+C’est le plan de Blanc quand il joue la tenaille serrée en Blanc B et donne un coup de pied avec Blanc C.
+
+## Inversez les rôles de l’invité et de l’hôte
+
+**Diagramme 6** (coups 24–32)
+
+[d8-6]
+
+L’un des *Trente-Six Stratagèmes* est : « Inversez les rôles de l’invité et de l’hôte. »
+
+Dans la terminologie militaire de la Chine ancienne, une armée qui défendait son propre territoire était appelée l’*hôte*, tandis que l’*invité* désignait la force d’invasion. Pensez, en sport, à l’équipe qui reçoit et à l’équipe en déplacement.
+
+D’ordinaire, l’hôte a l’avantage, car ses forces occupent le meilleur terrain et rencontrent moins de difficultés logistiques, mais il arrive que la nature tactique d’une position vous permette de couper l’herbe sous le pied de l’hôte et d’usurper son rôle. En avoir conscience peut vous aider à repérer de telles occasions.
+
+Envahir en Blanc 24 était à ce moment le plus gros coup sur le goban. Même si Blanc jouait le rôle de l’invité, les pierres marquées de Noir n’étaient pas si fortes ; Blanc visait donc à les attaquer plus tard.
+
+Noir resta bas avec 25 pour tenter d’empêcher Blanc de bâtir de la force afin d’attaquer les pierres marquées, mais 26 et 28 constituaient une technique inhabituelle et néanmoins efficace pour le faire quand même.
+
+Noir ne voulait pas suivre le plan de Blanc ; il ignora donc 28 et prit le point clé pour la force en Noir 29. Cela permit toutefois à Blanc de prendre le contrôle de l’emplacement stratégique dans le coin, et après 32 l’invité était devenu l’hôte. Cette issue aurait pu être évitée si Noir avait joué plus tôt Noir A (17) en B.
+
+**Variante 27** (pour Blanc 24)
+
+[v8-27]
+
+Le contact en Blanc 1 est également concevable, mais Noir fera immédiatement un peep en 2.
+
+Le résultat jusqu’à Noir 10 est bon pour Noir, car le territoire du coin a changé de mains à l’avantage de Noir.
+
+Si, au lieu de Blanc 3, Blanc connecte en Noir 4, il aura du mal à continuer après que Noir aura joué le double peep en A.
+
+**Variante 28** (pour Blanc 24)
+
+[v8-28]
+
+S’approcher en Blanc 1 est possible, mais c’est un peu mou.
+
+Jusqu’à Noir 4, Noir a un grand moyo et a pu fortifier ses pierres marquées.
+
+**Variante 29** (pour Noir 25)
+
+[v8-29]
+
+Jouer au contact en Noir 1 n’est pas une bonne idée dans cette situation, car les pierres marquées deviennent plus faibles après Blanc 2 et 4.
+
+Si, au lieu de Noir 1, Noir joue le saut de cheval en A, Blanc s’appuiera et bâtira de la force par le contact en B.
+
+**Variante 30** (pour Blanc 26)
+
+[v8-30]
+
+La tactique habituelle consiste à esquisser les débuts d’une base avec le contact en Blanc 1 et l’extension en 5.
+
+C’est possible, mais Blanc ne veut pas échanger 5 contre Noir 6 dans le cas présent, car cela aide Noir à s’échapper vers le centre et affaiblit le groupe du dessus.
+
+Dans la partie, le plan de Blanc était de préparer en sente une forme souple avec A, 3 et ainsi de suite, puis de prendre le point clé pour l’espace vital avec B.
+
+**Variante 31** (pour Blanc 26)
+
+[v8-31]
+
+Mettre d’abord le pied dans le coin avec Blanc 1 n’est pas le bon ordre des coups ; c’est une erreur fréquente chez les débutants.
+
+Ce n’est pas la même chose que ce que Blanc a fait dans la partie, car le peep de Blanc en A n’est plus sente.
+
+Blanc est moins bien loti dans cette variante.
+
+**Variante 32** (pour Noir 27)
+
+[v8-32]
+
+Résister avec Noir 1 ne mène pas à un résultat satisfaisant, car Blanc peut développer de la force au centre avec la séquence de 2 à 6.
+
+Ce faisant, Blanc lorgne sur le groupe faible marqué de Noir sur le côté droit.
+
+Il vise aussi à attaquer les pierres marquées de Noir sur le côté gauche (en commençant par exemple par A) à mesure que le combat s’étend.
+
+Faire un coude en B est maintenant une suite profitable pour Blanc, et si Noir saute ensuite en C, la situation d’ensemble deviendra désastreuse après le coup de chapeau de Blanc en D.
+
+**Variante 33** (pour Noir 27)
+
+[v8-33]
+
+Percer et couper avec Noir 3 et 5 est un coup excessif.
+
+Blanc peut riposter calmement avec 4 et 6, et Noir ne peut pas connecter en A.
+
+Si Noir joue une pierre en A, Blanc jouera de B à D pour la capturer.
+
+**Variante 34** (pour Noir 29)
+
+[v8-34]
+
+Si Noir défend le coin en 1, Blanc compte jouer en sente les échanges de 2 à Noir 5, avant de prendre le point clé pour l’espace vital en Blanc 6, dans le cours du jeu.
+
+Même s’ils paraissent souvent petits, les points clés pour l’espace vital sont une catégorie importante de points clés pour la force.
+
+Noir peut sortir avec 7, mais Blanc s’échappe avec son nouvel ami jusqu’à 8.
+
+La forme de Blanc en bas à droite est conçue pour sortir rapidement, plutôt que pour former une base dans le peu de place disponible.
+
+Dans cette variante, les pierres marquées de Blanc deviennent fortes après 6, ce qui signifie que le groupe inférieur droit de Blanc est lui aussi plus fort qu’il n’en a l’air.
+
+Le résultat jusqu’à Blanc 8 est favorable à Blanc.
+
+**Variante 35** (pour Noir 29)
+
+[v8-35]
+
+Si Noir échange 1 contre Blanc 2, puis joue tenuki pour jouer Noir 3, Blanc fera une excellente forme avec 4.
+
+Même si cela peut paraître étrange, cette forme est meilleure pour Blanc que le résultat de la partie.
+
+C’est que Noir devrait tout de même s’étendre en 5, pour empêcher une tenaille en A, et cela donne à Blanc le temps de s’occuper de son groupe supérieur droit avec 6.
+
+Ensuite, B a l’air d’un point vital et Noir aimerait attaquer là, mais C est un élégant contre-tesuji pour Blanc, et l’échange de B contre C joue contre Noir.
+
+Noir n’a aucun coup particulièrement fort contre le groupe marqué de Blanc, qui est donc déjà sauf.
+
+**Variante 36** (pour Noir 29)
+
+[v8-36]
+
+Noir 1 est aussi un point vital, mais Blanc peut improviser une défense de fortune en jouant en sente les échanges de 2 à Noir 5.
+
+Après cela, Blanc 6 est le point clé pour la force, car il touche à l’espace vital commun aux deux groupes.
+
+Le groupe inférieur droit de Blanc n’est pas encore tout à fait stable, mais il est difficile à Noir de l’attaquer, car son propre groupe du côté droit n’est pas stable non plus. Rappelez-vous que fuir est plus amusant avec un ami.
+
+Nous pouvons considérer Noir 1 et Blanc 6 comme miai.
+
+**Variante 37** (pour Blanc 32)
+
+[v8-37]
+
+Si Blanc renforce en 1, au lieu de s’étendre en Noir 4 (Blanc 32) comme dans la partie, Noir frappera le point vital de Blanc avec Noir 2 – se faisant une base tout en attaquant Blanc.
+
+C’est un autre exemple de l’importance d’être le premier à occuper l’espace vital commun.
+
+Par rapport à la variante précédente, Noir a pris les deux points clés pour la force, en Noir A et en 2, et il est devenu fort.
+
+Pendant ce temps, le groupe inférieur droit de Blanc n’est toujours pas complètement stable, et il est plus faible parce qu’il est entouré de groupes noirs forts.
+
+## Empêchez les formes en boîte au centre
+
+**Diagramme 7** (coups 33–37)
+
+[d8-7]
+
+Normalement, après le contact de Noir en 33, Blanc répondrait localement ; 34 était donc extraordinaire.
+
+Noir 35 porta un coup sévère au point vital des pierres marquées de Blanc. Rappelez-vous que lorsque vous voulez faire une base au centre, il vous faut créer une forme de boîte ; Blanc veut donc lui aussi jouer en Noir 35.
+
+En jouant en Noir 35, Noir empêcha Blanc de hisser un drapeau. Ce coup ressemble beaucoup à une tenaille sur le côté. Essayez de sentir comment Noir 35 prend le groupe marqué de Blanc en tenaille contre les pierres marquées de Noir.
+
+Blanc sonda en 36 ; Noir 37 est d’ordinaire la réponse la plus forte, mais il était discutable dans cette partie.
+
+**Variante 38** (pour Blanc 34) – 7 en a
+
+[v8-38]
+
+Si Blanc répond en 1, Noir échangera en sente les coups de 2 à Blanc 7 (en a), et commencera à se stabiliser sur le côté droit.
+
+Le hane en Noir 8 est une bonne suite et le résultat jusqu’à 12 est satisfaisant pour Noir.
+
+L’allongement de Noir en A sera gênant pour Blanc plus tard, mais si Blanc coupe maintenant en B, Noir jouera tenuki.
+
+Si, au lieu de Blanc 9, Blanc coupe en C, Noir échangera 12 contre Blanc B puis enfermera les pierres marquées de Blanc avec D.
+
+**Variante 39** (pour Noir 35)
+
+[v8-39]
+
+Si Noir joue hane en 1, le résultat est très différent de la variante 37.
+
+C’est que Blanc peut faire atari en 6 en sente, et le contact en A sera lui aussi sente plus tard.
+
+Le groupe inférieur droit de Blanc est pratiquement vivant ; Blanc peut donc sonder le coin supérieur droit en 8.
+
+**Variante 40** (pour Noir 37)
+
+[v8-40]
+
+Reculer avec Noir 1 est d’ordinaire une mauvaise tactique dans ce genre de situation.
+
+C’est que Blanc malmènera Noir avec Blanc 2, et Noir ne gagne rien à la transaction. Il ne fait que protéger ce qu’il a déjà, et finit avec moins au passage.
+
+Après Noir 3, Blanc A vise à continuer ensuite en B ; Blanc fera donc pression sur Noir en Blanc 4 avec l’intention de faire plus tard de A une double menace.
+
+Noir résistera avec 5, mais Blanc peut faire une forme étonnamment souple jusqu’à 10.
+
+Si Noir joue 3 en hane en C, Blanc fera atari en Noir 3 et jouera quand même Blanc 4 après Noir B. Blanc pourra jouer ensuite en sente soit A, soit D.
+
+**Variante 41** (pour Noir 37)
+
+[v8-41]
+
+Le triangle vide en Noir 1 est une autre bonne façon de répondre à Blanc A.
+
+D’ordinaire, on choisit entre Noir 1 et B selon la situation. Quand les pierres marquées sont difficiles à attaquer ou que le côté droit est petit (comme dans cette partie), Noir 1 est meilleur.
+
+Blanc sautera maintenant en 2 et il lui reste de l’aji en C pour plus tard. C’est une autre partie.
+
+Cette variante est meilleure pour Noir que la partie.
+
+## La vraie force est légère comme une plume
+
+**Diagramme 8** (coups 38–48)
+
+[d8-8]
+
+Lorsque Blanc sonda en Blanc A, il s’attendait à ce que Noir réponde en B et comptait continuer ensuite en Blanc 46 ; mais quand Noir descendit en Noir C, il modifia son plan et joua d’abord en sente les échanges de Blanc 38 à Noir 45.
+
+Après Noir 45, Blanc pouvait à tout moment vivre dans le coin avec D, mais il sacrifia avec légèreté ses pierres marquées avec 46 et joua de nouveau tenuki pour diviser Noir avec Blanc 48.
+
+Il peut sembler étrange que Blanc ait joué de 38 à 44 puis joué tenuki au lieu de faire vivre son groupe, mais il le fit pour fixer la forme dans le coin avant de sacrifier les pierres marquées – en tirant d’elles le maximum. Les pierres de Blanc étaient à moitié vivantes dans le coin et Noir n’avait pas le temps de les capturer.
+
+Le saut de cheval en Blanc 48 était une contre-attaque qui arrivait au bon moment, et qui changea le cours de la partie.
+
+Les pierres de Blanc dérivaient sur le goban comme des flocons de neige, si légères qu’elles flottaient juste hors de portée. Avec 48, Blanc prit la tête.
+
+**Variante 42** (pour Blanc 38) – 20, 23 en 14 ; 21 en 16
+
+[v8-42]
+
+Si Blanc joue les échanges de 1 à Noir 4 sans fixer la forme dans le coin supérieur droit, Noir pourrait répondre différemment plus tard.
+
+Par exemple, si Blanc joue quand même 5 et 7, Noir 8 frappe le point vital tout en rendant Blanc 9 et Noir 10 miai.
+
+Si Blanc allonge en 11, ses pierres du coin seront capturées par un pressage de la pierre tombale jusqu’à Noir 18.
+
+Noir remporte efficacement la course aux libertés avec 24. Si Blanc joue ensuite hane en A, le sacrifice intérieur en B le capture en snap-back.
+
+**Variante 43** (pour Blanc 38)
+
+[v8-43]
+
+Au lieu d’allonger en Noir 12 (Blanc 11 dans la variante précédente), le kosumi en 11 reste une ressource puissante.
+
+Noir doit faire atari en 12, ce qui donne à Blanc le temps de percer et couper avec 13 et 15.
+
+Cependant, le coude en Noir 16 est fort et le groupe marqué de Blanc est mort après Noir 20.
+
+Ces variantes montrent pourquoi les échanges apparemment inhabituels de Blanc 38 à 44 dans la partie avaient en fait été joués exactement au bon moment.
+
+**Variante 44** (pour Blanc 42)
+
+[v8-44]
+
+Après Noir A (41 dans la partie), connecter en Blanc 1 serait d’ordinaire efficace, mais cela ne marche pas dans ce cas, car la position de Noir à l’extérieur est trop forte (avec Noir B, C et D).
+
+Pousser puis jouer le coup de pince avec Noir 2 et 4 est sévère, et Blanc ne peut pas faire deux yeux dans le coin.
+
+Normalement, Blanc pourrait se battre avec la séquence de 9 à 13, mais Noir peut se connecter le long du bord avec 12, et couper en Blanc 13 ne marche pas non plus ; tout le coin sera donc capturé.
+
+**Variante 45** (pour Noir 43)
+
+[v8-45]
+
+Le kosumi de Blanc en Blanc A (42 dans la partie) était la meilleure façon de faire une forme vivante (malgré le tenuki ultérieur de Blanc).
+
+Attaquer en Noir 1 ne marche pas, à cause de la faiblesse en Blanc 4 et de la suite jusqu’à 8.
+
+Au lieu de capturer Blanc, Noir constatera que c’est lui qui est mort dans le coin.
+
+**Variante 46** (pour Noir 43)
+
+[v8-46]
+
+Il est trop tôt pour que Noir prenne en tenaille en 1, car cela permettra à Blanc de connecter en 2 en sente.
+
+Après Noir 3, Blanc est complètement vivant dans le coin et le moyo de Noir en haut est mince autour de A et de B.
+
+Blanc comptait de toute façon sacrifier les pierres marquées ; donner à Blanc plus de profit dans le coin afin de les attaquer va donc dans le sens de ses plans.
+
+Si Noir ne connecte pas en 3, Blanc coupera avec Blanc en Noir 3, Noir C et Blanc D. Cela rend E et F miai ; les pierres marquées seront donc sauvées.

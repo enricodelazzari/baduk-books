@@ -1,0 +1,313 @@
+# Mai (4) : Exécutez votre plan avec détermination
+
+**Diagramme 15** (coups 67–76)
+
+[d5-15]
+
+Une fois que Gu eut choisi d’abandonner les pierres marquées, pousser jusqu’à Blanc 72 était inévitable et lui assurait de tirer le maximum du sacrifice. Une fois le sort jeté, on ne peut plus changer d’avis.
+
+Blanc voulait couper en 76 : son plan était donc de régler la situation en bas à gauche en sente, puis de couper. Dans ce diagramme, Blanc joua avec détermination, et 76 valait plus de 25 points.
+
+Le jeu de Lee dans le coin inférieur gauche avait été tout à fait exquis, et la partie était de nouveau équilibrée jusqu’à Blanc 76.
+
+**Variante 78** (pour Noir 73)
+
+[v5-78]
+
+Si Noir ne défend pas en A et se tourne vers 1, par exemple, Blanc 2 est un tesuji.
+
+Après Blanc 2, A et B sont miai, et la position de Noir sur le côté gauche s’écroule.
+
+Le pincement avec Noir C peut paraître coriace, mais il n’aboutit à rien, car Blanc D préserve A et E comme miai pour Blanc.
+
+**Variante 79** (pour Blanc 74)
+
+[v5-79]
+
+Les regards de certains lecteurs seront peut-être encore attirés par Blanc 1, mais Noir 2 est une réponse forte, qui rend A et B miai.
+
+Au lieu de perdre des points avec cet échange, Blanc devrait garder cet aji pour plus tard et jouer hane en Noir 2 en fin de partie.
+
+**Variante 80** (pour Blanc 76)
+
+[v5-80]
+
+La position de Blanc en bas devient très épaisse et forte après 1, mais c’est un peu lent.
+
+Noir prend le sente et s’en sert pour défendre en 2, un coup qui, nous le savons, est énorme.
+
+**Variante 81** (pour Blanc 76)
+
+[v5-81]
+
+Blanc peut aussi envisager de capturer les pierres marquées à grande échelle avec 1.
+
+Noir défendra quand même le côté gauche avec 2, et pourra viser à réduire plus tard le côté inférieur de Blanc avec A ou B.
+
+## Jaugez objectivement forces et faiblesses
+
+**Diagramme 16** (coups 77–78)
+
+[d5-16]
+
+*Exagérer les capacités de ses propres forces est tout aussi dangereux que sous-estimer la puissance de l’ennemi.*
+
+—Gueorgui Joukov, *Les Plus Grandes Batailles du maréchal Joukov*
+
+Comme Blanc avait joué Blanc A, Noir mit ses pierres en mouvement avec 77. Défendre en Blanc 78 était inévitable, car Blanc n’était pas assez fort pour attaquer en B. Il est important de ne pas surestimer sa force.
+
+**Variante 82** (pour Blanc 78)
+
+[v5-82]
+
+Si Blanc essaie de capturer Noir avec Blanc 1, Noir jouera les coups de 2 à 12.
+
+Disons d’emblée la conclusion : Blanc est en difficulté, car il est incroyablement difficile de capturer les pierres marquées.
+
+Le prouver demandera de nombreux diagrammes, mais nous allons tâcher de satisfaire la curiosité des lecteurs ci-dessous.
+
+Ce sera une longue digression (mais riche en tesuji) : si vous faites confiance aux auteurs et voulez revenir à la partie, vous pouvez sauter à l’intertitre suivant !
+
+Gu Li réfléchit longuement avant de jouer Blanc 78, et les variantes qui suivent vous donneront un aperçu de ce que les joueurs voient sous la pointe de l’iceberg.
+
+**Variante 83** (pour Blanc 78)
+
+[v5-83]
+
+Le premier coup à envisager est Blanc 13.
+
+Le saut de Noir en 14 presse durement les pierres de coupe marquées de Blanc, et cette technique peut parfois être considérée comme une forme avancée de filet.
+
+Noir a cinq libertés en bas : il doit donc limiter Blanc à quatre.
+
+Après Noir 24, le groupe de Blanc est pris au piège et n’a pas assez de libertés pour gagner une course aux libertés.
+
+Les coups jusqu’à Noir 30 montrent qu’il est vain d’essayer de s’échapper.
+
+**Variante 84** (pour Blanc 78)
+
+[v5-84]
+
+Si Blanc joue hane en 17, Noir peut simplement couper en 18 et les pierres blanches sont capturées.
+
+**Variante 85** (pour Blanc 78)
+
+[v5-85]
+
+Puisque le saut de Blanc en A ne marchait pas, avancer lourdement avec 13 mérite d’être envisagé.
+
+C’est une technique disgracieuse, mais le triangle vide réduit les libertés de Noir et empêche la variante précédente de fonctionner. C’est aussi un angle mort pour beaucoup de joueurs.
+
+Même si Blanc 13 est parfois puissant, il ne marche pas ici.
+
+Noir peut gagner des libertés en sente avec 14 et 16, et 18 est un intéressant coup qui interroge l’adversaire.
+
+Si Blanc coupe en 19, Noir A sera sente : Noir peut donc de nouveau presser en 20, bien que Blanc 13 lui ait réduit ses libertés.
+
+Le groupe de Blanc sera capturé jusqu’à Noir 30. On voit que Blanc perd la course aux libertés après Noir 34.
+
+**Variante 86** (pour Blanc 78)
+
+[v5-86]
+
+Blanc peut en fait s’échapper jusqu’à 35, mais seulement aux dépens de ses pierres marquées en bas.
+
+Comme Blanc cherchait à capturer Noir, on peut considérer que c’est un échec pour Blanc.
+
+Après Noir 36, le groupe blanc en bas à droite est très faible et son groupe du centre est encore en difficulté.
+
+Pendant ce temps, Noir n’a aucune faiblesse sérieuse et peut compter prendre le gros point en A, après avoir d’abord harcelé les groupes faibles de Blanc.
+
+Noir 36 est une liberté importante : Noir ne doit donc pas jouer 34 trop tôt, sous peine de provoquer Blanc en Noir 36. C’est pourquoi Noir procède à l’échange dans cette variante.
+
+**Variante 87** (pour Blanc 78)
+
+[v5-87]
+
+Blanc pourrait essayer de résister et mettre en place un escalier avec 35 (l’escalier commence par Blanc en A).
+
+Noir peut se défendre indirectement contre l’escalier avec 36 et 38 : la tactique de Blanc ne marche donc pas.
+
+Jusqu’à Noir 40, Blanc est toujours capturé.
+
+**Variante 88** (pour Blanc 78)
+
+[v5-88]
+
+Le coup en diagonale de Blanc 19 ne marche pas non plus.
+
+Noir 20 frappe le point vital, et Blanc doit sortir avec 21 pour éviter d’être capturé par Noir en Blanc 21.
+
+Après Noir 22, la forme de Blanc est trop faible pour poursuivre l’attaque.
+
+Les coups jusqu’à Noir 28 sont à sens unique, et A et B sont miai pour Noir. Cette variante est bonne pour Noir.
+
+**Variante 89** (pour Blanc 78)
+
+[v5-89]
+
+Si Blanc essaie de capturer Noir avec Blanc 29, Noir contre-attaquera avec 30 et 32.
+
+Blanc doit pousser vers le centre en 31, sinon Noir capturera ses pierres avec Blanc 31 (le filet en A marche aussi). Il n’y a cependant aucun moyen pour Blanc de sauver les pierres marquées.
+
+Jusqu’à Noir 32, c’est Blanc qui est capturé.
+
+Au lieu de Blanc 29, il est indispensable de former un filet en B.
+
+**Variante 90** (pour Blanc 78)
+
+[v5-90]
+
+Si Blanc ne répond pas à Noir 16, Noir peut créer un ko en bas jusqu’à 24.
+
+Blanc ne peut pas gagner ce ko, car Noir a énormément de menaces de ko dans cette zone (à commencer par A et B, par exemple).
+
+**Variante 91** (pour Blanc 78)
+
+[v5-91]
+
+Si Blanc joue hane en 15, au lieu de sauter en 17 comme dans la variante précédente, Noir glissera la coupe en 16 et allongera en 18.
+
+Noir 18 rend Blanc 19 et Noir 20 miai : la position est donc déjà toute simple pour Noir.
+
+Si Blanc défend en 19, les coups de Noir 20 à 24 capturent sans heurt les pierres marquées. Si Blanc s’obstine à combattre jusqu’à 27, il est capturé par un snap-back après Noir 28.
+
+**Variante 92** (pour Blanc 78)
+
+[v5-92]
+
+Si Blanc prend soin de son groupe du centre avec 13 (après que Noir a allongé avec Noir A), Noir peut sortir avec 14.
+
+Après Noir 18, Blanc n’a aucun moyen de contenir Noir, et les pierres marquées de Blanc subissent une attaque.
+
+**Variante 93** (pour Blanc 78)
+
+[v5-93]
+
+Marcher tout droit en tête avec Blanc 15 n’aboutit à rien non plus.
+
+Jusqu’à Noir 20, les pierres marquées de Blanc ont été capturées et les pierres blanches du centre sont encore très faibles.
+
+**Variante 94** (pour Blanc 78)
+
+[v5-94]
+
+Si Blanc bloque immédiatement en 7, la poussée de Noir 8 vient au bon moment.
+
+Les pierres blanches sont capturées en escalier jusqu’à Noir 12 (si Blanc joue en A, Noir B est un escalier).
+
+**Variante 95** (pour Blanc 78)
+
+[v5-95]
+
+Si Blanc allonge en 9, Noir peut encore percer et couper avec 12.
+
+Blanc est toujours en grande difficulté jusqu’à Noir 18, car A et B sont miai.
+
+**Variante 96** (pour Blanc 78)
+
+[v5-96]
+
+Si Blanc connecte en 13, Noir peut capturer les pierres marquées de Blanc avec Noir 14 et 16.
+
+**Variante 97** (pour Blanc 78)
+
+[v5-97]
+
+Si Blanc bloque en 5 après que Noir a poussé en 4, Noir peut échanger en sente les coups jusqu’à Blanc 11.
+
+Couper à travers le saut de cheval avec Noir 12 est un puissant tesuji, et Blanc 13 ne marche pas parce que A et B sont miai pour Noir après 14.
+
+**Variante 98** (pour Blanc 78)
+
+[v5-98]
+
+Blanc 13 semble être un haengma incisif, mais il ne marche toujours pas.
+
+Le peep de Noir 14 est un échange qui vient au bon moment, et Blanc ne peut pas sauver toutes ses pierres jusqu’à Noir 26.
+
+L’atari en A est sente pour Noir à tout moment.
+
+**Variante 99** (pour Blanc 78)
+
+[v5-99]
+
+Si Blanc connecte en 19, Noir 20 capture une fois de plus les quatre pierres de Blanc.
+
+L’ordre des coups est très différent, mais ce résultat est très semblable à la variante 96.
+
+**Variante 100** (pour Blanc 78)
+
+[v5-100]
+
+Si Blanc résiste au peep de Noir avec Blanc 15, Noir peut tranquillement capturer Blanc 5 et vivre.
+
+A et B sont ensuite miai pour Noir : Noir a donc déjà deux yeux en bas.
+
+Comme le montrent les innombrables variantes ci-dessus, tenter de capturer Noir avec Blanc 1 est un coup excessif.
+
+Ouf !
+
+## Attaquez de loin les pierres compactes
+
+**Diagramme 17** (coups 79–80)
+
+[d5-17]
+
+Jusqu’à Blanc 78, les joueurs avaient caché leur main de fer dans un gant de velours, mais Noir 79 heurta le goban avec fracas. Ce coup était terne et un peu lourd ; il ressemblait bien peu à la vitesse et à la puissance caractéristiques de Lee.
+
+C’était le premier signe du mal des montagnes dans le jeu de Lee, et l’attaque lâche de Blanc en 80 semblait parfaite.
+
+**Variante 101** (pour Noir 79)
+
+[v5-101]
+
+Au lieu du Noir 79 de la partie, 1 et 3 forment une belle combinaison qui traite légèrement les pierres marquées. Blanc 4 et Noir 5 sont ensuite miai.
+
+S’envoler avec légèreté en Noir 1 est plus souple que de jouer le kosumi en A, et le profit de Noir au centre est suffisant.
+
+Noir aurait dû jouer ainsi dans la partie.
+
+**Variante 102** (pour Noir 79)
+
+[v5-102]
+
+Si Blanc défend en 4, Noir peut sauver ses pierres de coupe avec les coups de 5 à 9.
+
+Réussir cette tactique et s’envoler à l’attaque avec Noir 11 est grisant, car le groupe blanc du centre se retrouve soudain lourd et assiégé.
+
+**Variante 103** (pour Noir 79)
+
+[v5-103]
+
+Noir doit préparer le terrain avant de sauver ses pierres de coupe avec 3.
+
+S’il ne le fait pas, Blanc encerclera son groupe avec 8.
+
+Après la suite jusqu’à Blanc 18, les pierres marquées de Noir sont capturées.
+
+Si, au lieu de Noir 11, Noir saute en A, connecter tranquillement avec Blanc en Noir 11 capture de toute façon les pierres noires.
+
+**Variante 104** (pour Blanc 80)
+
+[v5-104]
+
+Encercler Noir avec Blanc 1, c’est attaquer de trop près, et Noir peut se frayer un chemin en avançant lourdement avec les coups de 2 à 8.
+
+Même si le jeu de Noir dans ce diagramme est d’un mauvais style (il pousse par derrière), il n’y a pas d’autre issue.
+
+Parfois, il faut simplement faire le nécessaire : souvenez-vous donc de ne pas faire de la forme une obsession.
+
+Les deux pierres blanches du centre sont en difficulté après Noir 10.
+
+Jouer Noir 2 en 10 paraît à première vue d’un meilleur style, mais Blanc bloquera en Noir 4 avec une bonne forme et visera ensuite un pincement en A.
+
+**Variante 105** (pour Blanc 80)
+
+[v5-105]
+
+Si Noir essaie de couper et de combattre directement, avec 2 et 4, Blanc parera jusqu’à 7.
+
+Noir pourrait ressentir une joie passagère à imposer à Blanc une mauvaise forme avec 5 et 7, mais il se rendra vite compte de l’ampleur de ses ennuis et sera brutalement ramené sur terre.
+
+Sauter en Noir 8 est le haengma que Noir aimerait jouer, mais Blanc 9 rend A et 11 miai, si bien que les pierres de coupe de Noir sont capturées. Noir 8 en A est le seul choix, mais cette variante est de toute façon mauvaise pour Noir.

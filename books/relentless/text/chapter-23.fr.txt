@@ -1,0 +1,287 @@
+# Février (4) : Réparez votre toit pendant que le soleil brille
+
+**Diagramme 21** (coups 75–80)
+
+[d2-21]
+
+*Les sages font tôt ce que les sots font tard. Tous deux font la même chose ; seul le moment diffère. Les premiers agissent au bon moment, les seconds au mauvais.*
+
+—Baltasar Gracián, *L’Homme de cour*
+
+Après 78, A et B étaient miai pour Blanc, et la partie tourna en faveur de Blanc avec les coups jusqu’à 80. Blanc avait réussi à gérer ses deux groupes faibles et à consolider le coin supérieur gauche, sans subir de dégâts sérieux.
+
+Capturer une pierre avec C aurait été trop lent : Noir joua donc 79 dans le but d’engloutir à grande échelle les pierres blanches marquées.
+
+Blanc 80 avait l’air petit, mais il était en réalité très gros. Blanc pouvait désormais jouer au centre sans avoir à se soucier d’aucun autre groupe faible.
+
+**Variante 61** (pour Noir 79)
+
+[v2-61]
+
+Blanc peut se connecter par-dessous en A si nécessaire : Noir pourrait donc songer à des plans faisant intervenir le hane en 1. Si Blanc répond à Noir 1 en 3, Noir peut harceler le groupe blanc en bas à gauche avec B ou C.
+
+Cependant, Blanc renforcerait calmement son groupe en bas à gauche avec 2 et répondrait à Noir 3 par Blanc 4.
+
+Comme il n’est pas facile de continuer l’attaque, Noir a gardé toutes les options ouvertes. Par exemple, il pourrait préférer échanger plus tard Noir en Blanc 4 contre Blanc A.
+
+**Variante 62** (pour Blanc 80)
+
+[v2-62]
+
+Pour voir la valeur de Blanc 80 dans la partie, imaginez que Blanc réduise plutôt en 1. Si la partie continue jusqu’à Blanc 7, le groupe blanc en bas à droite se retrouve isolé.
+
+*Note : ces coups sont hypothétiques et ne sont pas les meilleurs.*
+
+Maintenant, Blanc doit répondre à Noir 8 par Blanc 9 et, même si aucun des groupes blancs ne peut être capturé, malmener Blanc et le forcer à une petite vie avec les coups jusqu’à 15 est déjà satisfaisant pour Noir.
+
+Comme Noir peut désormais capturer à tout moment les pierres de coupe blanches marquées avec A, la pierre de coupe blanche en B devient un poids mort.
+
+De ce fait, les pierres noires marquées sont plus fortes qu’avant, et Noir peut commencer à attaquer le groupe central de Blanc avec Noir 16.
+
+**Variante 63** (pour Blanc 80)
+
+[v2-63]
+
+S’échapper en saut de cheval avec Blanc 1 est également concevable, mais la poussée de Noir en A ou son hane en B pourraient tout de même être gênants pour Blanc plus tard.
+
+Comme aucune des stratégies de ces deux variantes ne semblait prometteuse, Lee choisit de mettre de l’ordre dans ses affaires avec Blanc 80 dans la partie.
+
+**Variante 64** (pour Blanc 80)
+
+[v2-64]
+
+Après le Blanc 80 de la partie (1 dans cette variante), si Noir sépare Blanc avec Noir 2, Blanc capturera en 3 et pourra vivre facilement, car A et B sont miai.
+
+Comme Noir a le droit de jouer Noir 2 en sente à tout moment, il vaut mieux pour lui le tenir en réserve pour l’instant.
+
+En effet, Noir pourrait préférer capturer plus tard une pierre avec B (ce qui forcerait Blanc à jouer en Noir 2), et il pourrait aussi vouloir utiliser 2 comme menace de ko à un moment donné.
+
+Comme nous l’avons vu au chapitre 1 (janvier), au go il vaut d’ordinaire mieux garder toutes les options ouvertes le plus longtemps possible.
+
+## Combattez en position de force
+
+**Diagramme 22** (coups 81–98)
+
+[d2-22]
+
+Noir 81 nous montra la fine intuition de Gu Li pour le jeu au centre. La zone centrale n’était ni forte ni solide : Gu joua donc Noir 81, un coup souple qui visait à prendre le contrôle d’une partie ou de l’autre.
+
+La réduction de Blanc en 82 était une réponse équilibrée, et Noir développa le côté droit avec 83. La réduction se passait bien jusqu’à Blanc 90, qui était lourd. Lee avait un plan précis en tête quand il joua là, mais il avait commis une petite négligence, comme nous le verrons dans un instant.
+
+Comme Noir avait patiemment renforcé ses positions avec 83 et 85, il pouvait maintenant attaquer avec vigueur par 91 et 93. Cela permit à Noir de consolider un grand territoire à droite, tout en attaquant.
+
+**Variante 65** (pour Noir 81)
+
+[v2-65]
+
+Sauter en Noir 1 est également concevable, mais Blanc peut alors réduire le centre avec les coups de 2 à 6, ce qui est pour Blanc une suite plus facile que les coups de la partie.
+
+Il est difficile pour Noir d’attaquer sévèrement ce groupe, car les pierres blanches sont légères et souples.
+
+Blanc 6 rend A et B miai, ce qui permet dans les deux cas de hisser proprement le drapeau blanc au centre.
+
+**Variante 66** (pour Noir 83)
+
+[v2-66]
+
+Si Noir joue 83 en 1, pour isoler les pierres marquées, Blanc réduira le côté droit avec 2 et 4.
+
+Après Blanc 4, les pierres blanches du centre paraissent bien difficiles à attaquer, et Noir a encerclé les pierres marquées à une échelle relativement petite.
+
+**Variante 67** (pour Noir 89) – 18 en a
+
+[v2-67]
+
+Au lieu de Noir 89, combattre avec 1 et 3 est également possible, mais le résultat jusqu’à Blanc 12 est satisfaisant pour Blanc.
+
+Il peut sembler que Noir puisse achever un grand territoire avec 13, mais il a une faiblesse en Blanc 14. Même si Noir coupe en 15, Blanc 16 est une excellente riposte qui exploite sans pitié la minceur de Noir.
+
+Après que Blanc a connecté en 18 (a), A et B sont miai. Si Noir se renforce aux environs de 15 au lieu de jouer 13, Blanc poussera vers le centre en C et le résultat reste meilleur pour Blanc.
+
+**Variante 68** (pour Blanc 90)
+
+[v2-68]
+
+Au lieu du Blanc 90 de la partie, sauter en 1 aurait été plus léger et plus souple.
+
+Si Noir essaie d’attaquer Blanc avec Noir 2 et 4, Blanc peut facilement gérer ses pierres avec les coups jusqu’à 5. Noir doit maintenant s’occuper de sa pierre en Noir A, car le point de coupe en B a été mis à découvert.
+
+Cette variante est un peu meilleure pour Blanc.
+
+**Variante 69** (pour Blanc 98)
+
+[v2-69]
+
+Si Blanc essaie de réduire le côté droit plus agressivement, avec 1 et 3, Noir coupera le groupe blanc en deux avec les coups de Noir 4 à 8.
+
+Le groupe central de Blanc est maintenant en grave danger, ce qui est trop risqué pour Blanc.
+
+## Les joueurs forts aiment le ko
+
+**Diagramme 23** (coups 99–105)
+
+[d2-23]
+
+Un ko en Blanc 102 était inévitable après que Blanc eut joué 100. Lee le préparait depuis qu’il avait joué en Blanc A.
+
+Beaucoup de joueurs de go détestent les combats de ko et semblent les éviter à tout prix, mais les meilleurs joueurs sont tous des maîtres du ko. Si vous vous entraînez aux combats de ko et apprenez à les aimer, vous vous forgerez une arme puissante.
+
+Dans le cas présent, Lee pensait que le ko réglerait vite les choses en sa faveur : il le rechercha donc activement. Il semble toutefois qu’il ait négligé un petit détail en analysant le combat de ko à venir.
+
+**Variante 70** (pour Blanc 100)
+
+[v2-70]
+
+Blanc aurait dû jouer en 1, au lieu du 100 ci-dessus.
+
+Si Noir continue d’attaquer le groupe central de Blanc avec Noir 2 et 4, Blanc peut contre-attaquer avec 5 et 7.
+
+Noir est en grande difficulté après que Blanc a coupé avec 9.
+
+**Variante 71** (pour Blanc 100)
+
+[v2-71]
+
+Bloquer en Noir 6 est une autre possibilité, mais cela mène à un ko énorme en Blanc 7.
+
+Blanc capture le premier et Noir n’a pas assez de menaces de ko : le ko est donc trop lourd pour Noir.
+
+**Variante 72** (pour Blanc 100)
+
+[v2-72]
+
+Si Noir veut jouer hane en 4, l’ordre correct des coups est d’échanger d’abord 2 contre Blanc 3.
+
+Blanc doit sauver ses pierres marquées avec 3 : Noir peut donc revenir au centre et jouer 4.
+
+Noir s’occupe en sente de son groupe du côté gauche avec les coups jusqu’à Blanc 11, mais le résultat d’ensemble reste favorable à Blanc, car ses pierres du centre deviennent fortes après avoir capturé les pierres de coupe noires marquées.
+
+**Variante 73** (pour Blanc 100)
+
+[v2-73]
+
+Se renforcer en Noir 2 est le meilleur coup pour Noir, et Blanc peut calmement gérer son groupe central avec les coups jusqu’à 5.
+
+Noir A a l’air précaire : Noir devrait donc dépenser un coup de plus pour empêcher Blanc de couper ensuite en B. C’est plus souple pour Blanc que son jeu dans la partie.
+
+Si Noir défend ensuite en B, Blanc peut pousser vers le centre en C.
+
+## Toute menace de ko a son prix
+
+**Diagramme 24** (coups 106–118) – 111, 117 en a ; 114 en 108
+
+[d2-24]
+
+Après avoir échangé une menace de ko en Blanc 106, Blanc coupa en 110 pour agrandir le ko. Tout se déroulait toujours selon le plan de Lee.
+
+Noir devait répondre à la menace de ko de Blanc en 112. Pour sa menace de ko suivante, Blanc choisit 118 plutôt que A, qui aurait fait perdre davantage de points sur le côté droit. Les professionnels sont sensibles à la question du territoire.
+
+Toute menace de ko a son prix, et il n’y a guère d’intérêt à gagner un ko s’il vous coûte bien plus que vous n’y gagnez.
+
+**Variante 74** (pour Noir 113) – 15 en 2 ; 17 en a
+
+[v2-74]
+
+Si Noir ignore la menace de ko de Blanc en Blanc A, le coup intercalé en 2 est un tesuji de sacrifice qui gagne du terrain en pressant Noir avec Blanc 4 et 6.
+
+Après que Blanc a connecté en 8, Noir peut se connecter par-dessous avec 9. Les coups forçants de Blanc 12 à 16 sont joués au bon moment, avant la défense en 18.
+
+Le résultat jusqu’à Blanc 20 est bon pour Blanc, qui est toujours en tête.
+
+**Variante 75** (pour Noir 113) – 15 en 2 ; 17 en a
+
+[v2-75]
+
+Connecter en Blanc 18 est également concevable, mais Noir coupera alors en sente avec 19 et renforcera sa position avec 23.
+
+Il en résulte un échange à grande échelle des groupes marqués. Noir capture les pierres du centre et Blanc capture le coin supérieur droit, mais le résultat est meilleur pour Noir.
+
+Cela signifie que la connexion de Blanc en 18 est trop gourmande.
+
+**Variante 76** (pour Blanc 118)
+
+[v2-76]
+
+Si Blanc fait plutôt atari en 1, il peut gagner le combat de ko, mais cette menace de ko fait perdre des points.
+
+Blanc répugnait à jouer ainsi.
+
+Voyons la suite...
+
+**Variante 77** (pour Blanc 118) – 9 en a
+
+[v2-77]
+
+Après Blanc 9 (en a), Noir doit se replier en 10.
+
+Noir ne peut pas faire de menace de ko ailleurs, car tout son groupe en haut à gauche est en danger. Il n’a plus de menaces locales et ses autres menaces sont trop petites.
+
+Même si Blanc gagne le combat de ko avec 11, la partie redevient équilibrée avec les coups jusqu’à Noir 16. En effet, la menace de ko de Blanc en Blanc A fait perdre quatre ou cinq points.
+
+Pour comprendre comment Blanc perd des points dans cette variante, considérez que Blanc pourrait jouer Blanc A comme double atari en Noir B. Dans ce cas, Blanc pourrait capturer Noir C, et le territoire de Noir sur le côté droit serait plus petit qu’il ne l’est après Blanc A.
+
+## Comptez soigneusement vos menaces de ko
+
+**Diagramme 25** (coups 119–122)
+
+[d2-25]
+
+La défense en Blanc 122 était nécessaire, et c’est le coup que Lee avait négligé auparavant.
+
+Quand il joua en Blanc A (90), il pensait pouvoir simplifier la partie et consolider son avantage en gagnant le ko après les coups de Blanc B à C.
+
+Malheureusement pour Lee, il avait mal jugé l’efficacité de la menace de ko de Noir en 121.
+
+**Variante 78** (pour Blanc 122)
+
+[v2-78]
+
+Au départ, Lee pensait que Noir devrait défendre en Blanc 1, plutôt que de jouer en Noir A.
+
+Le plan de Lee était de capturer maintenant en Blanc 1, mais Noir 2 et 4 sont plus puissants que Lee ne l’avait d’abord prévu.
+
+L’échange jusqu’à Noir 8 fait mal à Blanc, car il ne fait pas réellement beaucoup de territoire au centre : il ne fait que renforcer son groupe.
+
+En même temps, perdre les pierres marquées lui coûte très cher.
+
+**Variante 79** (pour Blanc 122) – 11 en a ; 13 en b
+
+[v2-79]
+
+Si Blanc joue en 5, pour couper la pierre noire marquée, le groupe blanc marqué d’un carré sera capturé avec les coups jusqu’à 14.
+
+Voyons la suite...
+
+**Variante 80** (pour Blanc 122)
+
+[v2-80]
+
+Blanc peut bâtir un immense territoire couvrant le haut et le centre du goban avec les coups jusqu’à 23, mais la partie reste meilleure pour Noir.
+
+Laisser Noir capturer les pierres blanches marquées coûte trop cher, et Noir prend une nette avance.
+
+## Quelque chose vaut mieux que rien
+
+**Diagramme 26** (coups 123–134)
+
+[d2-26]
+
+Il ne restait plus à Blanc de menaces de ko appropriées : il joua donc en 124. Ce n’était pas assez bon, mais c’était mieux que rien. Parfois, il faut simplement prendre ce que l’on peut pour rester dans la partie.
+
+Le résultat jusqu’à Noir 129 était une grande réussite pour Noir, et la partie se renversa de nouveau. Les pierres blanches marquées étaient toutes gaspillées, et elles n’avaient fait qu’aider à renforcer la position noire au centre.
+
+Lee joua en Blanc 130 pour soutenir son groupe central, mais ce coup ne faisait aucun point. Il aurait dû plutôt jouer en A, ce qui aurait été un peu meilleur pour Blanc.
+
+Noir 133 était à ce stade un gros coup de fin de partie en sente, et la réponse de Blanc en 134 était forcée.
+
+**Variante 81** (pour Blanc 124)
+
+[v2-81]
+
+Blanc 1 a l’air de pouvoir être une menace de ko, mais Noir l’ignorera et capturera en 2.
+
+Après que Blanc a coupé en 5, Noir 6 rend Blanc 7 et Noir 8 miai.
+
+Noir et Blanc échangent les groupes marqués avec les coups jusqu’à Noir 12, mais le résultat est bon pour Noir.
+
+Les pierres blanches marquées d’un carré valent bien plus que les cinq pierres noires marquées d’un triangle en bas.

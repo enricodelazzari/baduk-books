@@ -1,0 +1,399 @@
+# Avril (2) : Ne sous-estimez jamais l’épaisseur
+
+**Diagramme 7** (coups 26–27)
+
+[d4-7]
+
+Blanc créa avec 26 une forme extrêmement épaisse, et il devint nécessaire de renforcer la position de Noir sur le côté inférieur avec 27. C’était un échange classique de territoire contre de la puissance. Beaucoup de joueurs de go contestèrent ce résultat et le jugèrent meilleur pour Noir, mais la plupart des professionnels qui suivaient la partie (dont l’auteur professionnel) l’estimèrent équilibré, parce que :
+
+1. Noir doit défendre en 27, et Blanc prend donc le sente.
+
+2. Noir avait au départ quatre pierres dans cette zone, contre une seule pour Blanc : on doit donc s’attendre à ce que Noir obtienne plus de profit que Blanc dans cette partie du goban.
+
+3. Même après Noir 27, la position de Noir sur le côté inférieur reste faible, à cause de la puissance du groupe épais de Blanc. Il sera par exemple facile pour Blanc d’envahir plus tard en A.
+
+4. Comme Noir est encore faible sur le côté inférieur, le coin inférieur gauche de Blanc est en réalité bien plus grand qu’il n’en a l’air. Noir ne peut pas espérer envahir en B sans provoquer une contre-attaque sévère, et Blanc peut agrandir le coin en sente en harcelant Noir plus tard (voir la variante 27).
+
+5. Comme le groupe inférieur droit de Blanc a un bon potentiel d’yeux, il est bien plus puissant que ne le serait un simple mur. C’est plus qu’un mur : c’est de l’épaisseur. S’étendre le long du côté inférieur est moins important pour ce genre de groupe, car rien ne presse de se créer une base (entendez : un espace vital).
+
+6. Même si Noir 27 réduit le potentiel de l’épaisseur de Blanc, Noir n’a pas non plus de potentiel digne de ce nom. L’épaisseur de Blanc transforme le côté inférieur en no man’s land, où aucun des deux joueurs ne peut s’attendre à faire beaucoup de points. Pendant ce temps, le coin inférieur droit est stable, le long de la troisième ligne pour l’essentiel. La pierre de Noir en Noir C est légèrement surconcentrée.
+
+7. Blanc a du potentiel sur le côté gauche et sur le côté supérieur, qu’il peut développer avec le sente.
+
+8. Les deux joueurs ont échangé une pierre (Blanc D et Noir E), mais Blanc D conserve un peu d’aji de fin de partie, comme nous le verrons plus tard : le coin inférieur droit de Noir est donc un peu plus petit qu’il n’en a l’air.
+
+## Les eaux tranquilles sont profondes
+
+**Diagramme 8** (coup 28)
+
+[d4-8]
+
+Lee ferma patiemment le coin supérieur gauche avec Blanc 28. Ce coup était un peu lent, mais solide aussi.
+
+Comme tous les groupes de Blanc étaient forts, il pourrait combattre sans réserve plus tard dans la partie. Il faut néanmoins beaucoup d’habileté et une force de combat explosive pour bien jouer ce genre de partie.
+
+**Variante 27** (pour Blanc 28)
+
+[v4-27]
+
+Blanc peut jouer plus tard de 1 à 3 en sente, grâce à la présence de son épaisseur (marquée).
+
+Cela signifie que le coin de Blanc est plus grand qu’il n’en a l’air et que la puissance de Blanc rapporte déjà des dividendes.
+
+**Variante 28** (pour Blanc 28)
+
+[v4-28]
+
+Après la partie, Lee se demanda si Blanc 1 et 3 auraient été meilleurs. C’eût certainement été une façon de jouer plus active, mais on ne peut pas dire que A (Blanc 28 dans la partie) était une erreur.
+
+Noir peut jouer pour le territoire avec 2, parce que sa position à droite est déjà très forte. Un coup de ce genre met Blanc au défi d’envahir et d’offrir ainsi une cible à l’attaque.
+
+Les coups jusqu’à Blanc 3 mèneraient à une autre partie.
+
+## Revendiquez la terre entre deux coins
+
+**Diagramme 9** (coups 29–30)
+
+[d4-9]
+
+La zone autour de A est un point clé pour développer la fermeture de coin marquée de Blanc. De même, le côté supérieur est une zone hautement prioritaire pour Noir B, car le hoshi veut former un moyo des deux côtés. Il y avait évidemment avantage à revendiquer de bonne heure, avec Noir 29, un bien immobilier aussi convoité.
+
+**Variante 29** (pour Blanc 30)
+
+[v4-29]
+
+Sonder avec Blanc 1 avant d’envahir en 3 est un style de jeu à l’ancienne.
+
+La logique de cette combinaison est qu’après l’invasion du coin par Blanc en 3, Noir développera un mur puissant avec A ou avec B, et que dans les deux cas 2 finira par paraître un peu surconcentré.
+
+Si Blanc envahit d’abord le coin puis essaie d’échanger 1 contre Noir 2, Noir résistera probablement par un contact en C. Après C, Noir compte répondre à D par une coupe croisée en E. Un combat compliqué s’ensuivra.
+
+**Variante 30** (pour Blanc 30)
+
+[v4-30]
+
+S’approcher par le côté droit, avec Blanc 1, trahit une attitude envieuse et est une mauvaise idée.
+
+Noir sera ravi de développer sa position sur le côté supérieur et peut encore viser à attaquer davantage le groupe supérieur droit de Blanc par la suite.
+
+Mieux vaut éviter de jouer près des positions fortes quand on n’y est pas obligé.
+
+**Variante 31** (pour Blanc 30)
+
+[v4-31]
+
+Envahir immédiatement le coin en Blanc 1 est aussi envisageable.
+
+Le résultat jusqu’à Noir 12 n’est pas un joseki correct pour Noir, parce que Noir A ne travaille pas efficacement.
+
+Noir A serait mieux en B, car la porte est ouverte sur le côté supérieur autour de C ; de plus, le centre et la zone supérieure gauche sont maintenant plus importants que le côté supérieur.
+
+**Variante 32** (pour Blanc 30)
+
+[v4-32]
+
+Noir 4, 6 et 8 sont des coups avisés.
+
+Noir enferme Blanc et fait un usage efficace de Noir A, ce qui est suffisant pour Noir.
+
+C’est pourquoi Blanc n’envahit pas en 1 dans la partie.
+
+**Variante 33** (pour Blanc 30)
+
+[v4-33]
+
+Au milieu de la variante précédente, si Noir joue hane en 6 sans échanger A contre B, Blanc capturera Noir 6 avec Blanc 11.
+
+Le résultat jusqu’à Blanc 15 est jouable pour Blanc.
+
+Voyons la suite...
+
+**Variante 34** (pour Blanc 30)
+
+[v4-34]
+
+Couper en Noir 18 est un coup excessif, parce que Blanc peut réactiver ses pierres marquées avec 21.
+
+Blanc 23 rend A et B miai, si bien que Noir s’essouffle.
+
+Au lieu de Noir 18, Noir devrait allonger en C, ce qui laisse à Blanc le temps de connecter en Noir 20.
+
+## La défense n’est pas un simple bouclier
+
+**Diagramme 10** (coups 31–43)
+
+[d4-10]
+
+Noir choisit 31 et 33 parce que Noir A étouffait déjà le développement de Blanc et faisait pression sur lui sur le côté supérieur.
+
+Blanc 34 s’approcha de Noir A et établit une petite base pour Blanc, ce qui incita Noir à créer la sienne avec 35. C’est le flux et le reflux de l’attaque et de la défense, et de tels enchaînements sont naturels.
+
+Le coup d’épaule de Blanc en 36 visait à développer de l’influence tout en aidant le groupe supérieur droit de Blanc. Noir sonda habilement de 37 à Blanc 40, et joua de 41 à 43 pour réduire au minimum l’influence de Blanc au centre.
+
+Comme le note Carl von Clausewitz dans *De la guerre*, la défense n’est « ... pas un simple bouclier, mais un bouclier formé de coups adroitement portés ». En pratique, l’attaque et la défense s’équilibrent finement et se combinent souvent.
+
+**Variante 35** (pour Noir 31)
+
+[v4-35]
+
+Voyons comment les joueurs devraient (et ne devraient pas) combiner l’attaque et la défense dans cette position.
+
+« Attaquer » avec Noir 1 est une stratégie discutable.
+
+Blanc 2 file dans le coin avec la vivacité d’une hirondelle, et Noir doit choisir entre 3 et Blanc 4. Il choisit Noir 3 parce que le côté droit est grand.
+
+Blanc vit dans le coin en sente avec les coups jusqu’à Noir 7, et s’envoler en Blanc 8 réduit joliment le territoire de Noir sur le côté droit.
+
+Noir A est devenu un coup mou, et cette variante est confortable pour Blanc.
+
+Noir songe à attaquer, mais il s’y prend d’une manière peu adaptée à la situation sur le goban.
+
+**Variante 36** (pour Noir 31)
+
+[v4-36]
+
+La fermeture haute en Noir 1 met trop l’accent sur la défense.
+
+Blanc peut agrandir son espace vital avec 2, ce qui rend Noir 3 et Blanc 4 miai.
+
+Avec les coups jusqu’à Blanc 4, Blanc se stabilise facilement sur le côté supérieur.
+
+Noir A n’est pas exploité à son plein potentiel dans cette variante et s’affaiblit. Comme aucune de ces deux tactiques n’était prometteuse, Noir choisit sagement B (31) dans la partie, au lieu de 1.
+
+**Variante 37** (pour Blanc 36)
+
+[v4-37]
+
+Après que Noir s’est étendu jusqu’à Noir A, lui voler sa base avec Blanc 1 et 3 met trop l’accent sur l’attaque.
+
+Même si les coups de Blanc 1 à 5 mettent Noir à la dérive et le forcent à trouver la vie au centre, la tactique de Blanc n’équilibre pas convenablement l’attaque et la défense.
+
+Noir a le sente pour contre-attaquer les pierres marquées et peut occuper la position dominante avec les coups jusqu’à 8.
+
+Blanc 1 serait possible si les pierres marquées étaient plus fortes, mais dans ce cas il abandonne l’initiative.
+
+**Variante 38** (pour Blanc 36)
+
+[v4-38]
+
+Le saut de cheval en Blanc 1 occupe ce qui est souvent un point clé entre deux extensions de deux points, mais il est un peu mou dans cette partie.
+
+Noir élargit sa base vers le centre, en commençant par 2, et son groupe est pratiquement stabilisé avec les coups jusqu’à 6.
+
+Noir a une forme confortable et le potentiel de Blanc sur le côté gauche a été réduit.
+
+**Variante 39** (pour Blanc 36)
+
+[v4-39]
+
+Blanc choisit le coup d’épaule en A dans la partie, mais le coup de chapeau en 1 est une forte stratégie de rechange.
+
+Tandis que Noir avance vers le centre avec 2, Blanc peut renforcer son propre groupe tout en attaquant avec 3.
+
+Noir 4 évite un coup de chapeau en ce même point, et les pierres suivent un rythme plaisant jusqu’à Blanc 5.
+
+C’est une autre partie.
+
+**Variante 40** (pour Blanc 36)
+
+[v4-40]
+
+L’autre coup d’épaule, en Blanc 1, va dans la mauvaise direction. Là encore, Blanc ne parvient pas à combiner convenablement les besoins de l’attaque et de la défense.
+
+Quand Noir fait un coude en 4, le groupe marqué de Blanc s’affaiblit.
+
+Après les coups de Blanc 5 à 13, Noir joue en 14 et la valeur des pierres de Blanc de 1 à 7 s’en trouve diminuée.
+
+Blanc 11 dans ce diagramme n’a peut-être pas l’air gros, mais c’est le point clé pour l’attaque et la défense. Voyons ce qui se passe si Blanc omet ce coup...
+
+**Variante 41** (pour Blanc 36)
+
+[v4-41]
+
+Les principes fondamentaux de l’attaque et de la défense sont les suivants :
+
+1. Divisez les forces de votre adversaire,
+
+2. Encerclez votre adversaire, et inversement
+
+3. Restez connecté,
+
+4. Évitez de vous faire encercler, et enfin
+
+5. Connaissez vos prochains coups.
+
+Blanc 11 est gros, mais sauter en A était urgent.
+
+L’encerclement léger de Noir en 12 paraît mince, mais si Blanc se débat pour sa vie comme une pieuvre dans une marmite, les positions de Noir qui l’entourent deviennent dures comme la pierre avec les coups jusqu’à Blanc 19.
+
+Noir consolide un grand territoire de coin, et ses pierres au centre deviennent puissantes, tandis que Blanc est à la peine. Ensuite, connecter avec Noir 20 rend B et 22 miai.
+
+Même si vous pouvez vivre, évitez de vous faire encercler, à moins de savoir vraiment ce que vous faites.
+
+**Variante 42** (pour Noir 37)
+
+[v4-42]
+
+Se contenter de défendre en Noir 1 est naïf. Noir suit le plan de Blanc sans réfléchir à ce que Blanc veut ni chercher un contre.
+
+Blanc pourra renforcer son groupe et accumuler de la puissance en sente, avec les coups de 2 à 8.
+
+Il peut se servir de cette puissance pour envahir le moyo de Noir en haut à droite, avec Blanc 12.
+
+Pendant ce temps, tout fier qu’il est de son œil parfait en Blanc A, le groupe de Noir est surconcentré.
+
+**Variante 43** (pour Blanc 38)
+
+[v4-43]
+
+Noir sonda en Noir A dans la partie, avant de défendre avec Noir en Blanc 1.
+
+Si Blanc résiste avec 1, Noir troquera volontiers Noir B contre le territoire du coin avec les coups jusqu’à 6.
+
+Le profit net de Noir est deux fois plus grand qu’il n’en a l’air, car le territoire de coin de Blanc a disparu et est devenu le territoire de coin de Noir.
+
+Cette variante est meilleure pour Noir.
+
+**Variante 44** (pour Blanc 38)
+
+[v4-44]
+
+Si Blanc essaie de résister avec 1, cela ne fera que renforcer la position de Noir.
+
+Blanc devra finalement défendre en 7, et Noir en profitera pour contre-attaquer les pierres marquées avec 8 et 10.
+
+Les coups sont différents, mais le résultat est semblable à celui de la variante 37.
+
+Noir a l’initiative et peut plus tard faire de la forme au centre avec A.
+
+**Variante 45** (pour Blanc 40)
+
+[v4-45]
+
+Résister avec Blanc 1 est un mauvais coup, car échanger 1 contre Noir 2 rend Noir plus fort, et 4 abîme Blanc A.
+
+Bloquer avec Blanc 3 en Noir 4 ne fonctionne pas bien non plus. Noir sera ravi de couper en Blanc 3 et de capturer Blanc B.
+
+Au lieu de Blanc 3, Blanc C provoque Noir 4, Blanc D, Noir E, et Blanc A est gaspillé. Blanc A a plus de valeur que Noir F, et Noir G sera sente plus tard (car il vise à faire de nouveau atari en Blanc 3) : Noir sera donc satisfait.
+
+## Faites du territoire en attaquant
+
+**Diagramme 11** (coups 44–55)
+
+[d4-11]
+
+Gu regretta Noir 45 et déclara plus tard qu’il aurait dû le jouer plutôt en A. Dans ce cas, Blanc aurait joué 46 en B pour empêcher Noir d’agrandir son espace vital avec C. Blanc 46 était le coup qui convenait après Noir 45.
+
+Le groupe marqué de Noir sur le côté supérieur n’était pas encore stable, et Noir sortit en sautant avec 47 pour parer l’attaque de Blanc en D. À ce stade de la partie, Blanc avait développé une puissance considérable sur le côté supérieur et en bas à droite, mais n’avait pas autant de territoire que Noir.
+
+Quand vous avez beaucoup de puissance et peu de territoire, cherchez un moyen de faire du territoire en attaquant. La plus grande zone de potentiel de Blanc se trouvait sur le côté gauche : son plan était donc désormais de développer du territoire en attaquant Noir sur le côté supérieur, et de maintenir ainsi l’équilibre territorial d’ensemble.
+
+Blanc 48 frappa fermement un point clé de la forme de Noir tout en développant le côté gauche. Si Blanc n’avait pas joué en 48, Noir aurait joué un coup d’épaule en Blanc 48, réduisant le côté gauche et stabilisant pratiquement du même coup son groupe du haut.
+
+Il faut parfois jouer des coups d’apparence lente comme Blanc 48, pour prolonger l’attaque et préparer des suites puissantes. Blanc 48 préparait une puissante attaque en Noir 49, et Noir sauta donc lui-même en 49, prévenant une fois de plus une attaque plus sévère sur son dragon en haut à gauche.
+
+L’invasion en Blanc 50 était une sonde et Noir 51 la bonne réponse. Quand les pierres marquées d’un carré sont déjà relativement fortes, une descente en E n’offre pas autant de possibilités de contre-attaque : Noir 51 est donc meilleur.
+
+Après avoir vu la réponse de Noir en 51, centrée sur le coin, Blanc continua à prendre du territoire tout en attaquant avec 52. Le dragon de Noir s’enfuit vers le ciel ouvert jusqu’à 53, devenant peu à peu plus fort.
+
+Blanc 54 continua d’agrandir la zone de Blanc sur le côté gauche, et Gu Li montra la finesse de son jeu au centre avec Noir 55, qui fit légèrement pression sur les pierres marquées de Blanc sur le côté supérieur.
+
+Le balancier de l’attaque et de la défense avait basculé du côté de Noir, et c’était maintenant à son tour d’attaquer.
+
+**Variante 46** (pour Blanc 46)
+
+[v4-46]
+
+Si Blanc défend plutôt en 1, Noir peut faire un peep en 4 en sente.
+
+Cette perspective ne plaisait pas à Lee, qui préféra allonger avec épaisseur en Blanc 5 dans la partie.
+
+**Variante 47** (pour Noir 51)
+
+[v4-47]
+
+Descendre en Noir 1 n’est pas la bonne stratégie dans cette partie, car les pierres marquées de Blanc sont difficiles à attaquer.
+
+Observez comment Lee sonda en Blanc A avant d’échanger B contre C dans la partie. Si Noir s’obstine malgré tout à vouloir attaquer avec 1 (ce qui n’est pas bon), Blanc pourrait préférer jouer plus tard vers C, au lieu de B.
+
+Au lieu de Noir 1, bloquer en D est presque toujours mauvais, car cela permet à Blanc de malmener le coin avec le hane en Noir 1, pour un bien maigre gain en échange.
+
+**Variante 48** (pour Noir 55)
+
+[v4-48]
+
+Jouer en Noir 1 (au lieu de 55) est aussi envisageable, mais alors Blanc percera avec les coups de 4 à 12 et le dragon marqué de Noir sera menacé.
+
+**Variante 49** (pour Noir 55) – 13 en 5 ; 16 en 4
+
+[v4-49]
+
+Si Noir coupe plutôt Blanc avec Noir 9 et 11, Blanc engagera un ko en coupant en 12.
+
+Blanc a davantage de menaces de ko, à commencer par 14 : il sera donc satisfait de cette évolution.
+
+## La meilleure défense, c’est l’attaque
+
+**Diagramme 12** (coups 56–60)
+
+[d4-12]
+
+Sauter dehors avec Blanc 56 était typique du style de Lee. Il préfère contre-attaquer plutôt que défendre chaque fois que c’est possible. Blanc 56 empêchait le dragon marqué de Noir de se connecter au côté droit.
+
+Comme Blanc contre-attaquait au lieu de se contenter de défendre son groupe en A, Noir riposta avec 57.
+
+Descendre avec Blanc 58 était plus efficace que de simplement bloquer en B. Ce coup lançait une bouée de sauvetage à Blanc C, qui pourrait ainsi se connecter le long du bord ou vivre dans le coin plus tard. Noir coupa en 59 et Blanc 60 était la meilleure réponse.
+
+**Variante 50** (pour Blanc 56)
+
+[v4-50]
+
+Défendre en Blanc 1 est patient, mais passif.
+
+Noir prendra le sente et la partie sera un peu meilleure pour lui après son saut en 2.
+
+La valeur de Noir 2 est qu’il réduit le potentiel de Blanc sur le côté gauche, tout en fortifiant le groupe de Noir sur le côté inférieur.
+
+Rappelez-vous que l’épaisseur marquée de Blanc est toujours tapie en bas à droite, attendant le moment idéal pour frapper.
+
+**Variante 51** (pour Noir 57)
+
+[v4-51]
+
+Si Noir essaie de couper avec 1 et 3, connecter en Blanc 4 et reculer avec 6 est jouable pour Blanc.
+
+Noir A sera abîmé, et Noir ne peut pas espérer séparer Blanc, parce que Blanc a trop de coups sente comme B, C et D.
+
+**Variante 52** (pour Noir 57) – 9 en 1
+
+[v4-52]
+
+Couper en Noir 3 ne fonctionne pas, parce que Blanc 8 est un tesuji astucieux. Blanc fait irruption dans le côté droit avec les coups jusqu’à 12.
+
+Si Noir fait atari en Blanc 12 au lieu de capturer avec Noir 9 (1), Blanc fera double atari en A et Noir sera en difficulté.
+
+Si Noir joue 11 en Blanc 12, il devra faire face à la coupe de Blanc en Noir 11.
+
+**Variante 53** (pour Noir 57)
+
+[v4-53]
+
+Si Noir joue au contact en 1 sans la moindre préparation, Blanc échangera 2 contre Noir 3, puis jouera Blanc 4 et 6 pour connecter.
+
+Noir ne peut pas espérer gagner grand-chose avec une tactique aussi grossière.
+
+Voyons comment la préparation de Noir dans la partie permit de surmonter cet obstacle...
+
+**Variante 54** (pour Blanc 60)
+
+[v4-54]
+
+L’idée derrière l’échange de Noir A contre Blanc B s’éclaire quand on a lu la variante précédente.
+
+Une fois Noir A sur le goban, couper avec Noir C devient bien plus efficace.
+
+Si Blanc essaie encore de connecter ses pierres avec 1, Noir ne le laissera pas faire.
+
+Grâce à la présence de Noir A, Noir peut jouer hane en 4 et défendre en 8 en sente, coupant Blanc en deux avec les coups jusqu’à Noir 10.
+
+Blanc est en difficulté.

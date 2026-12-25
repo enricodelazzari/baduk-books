@@ -1,0 +1,321 @@
+# Mai (1) : Shangri-La
+
+**25 mai 2014, Shangri-La, Yunnan, Chine :** *Lee Sedol 9 dan (Noir) contre Gu Li 9 dan*
+
+**Diagramme 1** (coups 1–223) – 123, 131 en 45 ; 126 en 48 ; 187 en 64 ; 188, 194, 200, 206, 212 en 182 ; 191, 197, 203, 209 en 185
+
+[d5-1]
+
+## Shangri-La
+
+La cinquième partie du Jubango se joua le 25 mai 2014, à Shangri-La, dans le Yunnan, en Chine. Lee Sedol avait les noirs.
+
+Le match changea radicalement de visage lorsque Gu Li battit Lee Sedol dans quatre parties consécutives – dont les troisième et quatrième parties de ce match – et le score était à égalité, 2–2.
+
+Cette partie était très importante pour Lee, car avec une nouvelle défaite il lui serait difficile de surmonter le choc psychologique de cinq revers d’affilée tout en étant mené dans le match.
+
+Il arrive de temps à autre qu’une longue série de victoires s’installe entre deux professionnels de force comparable. Plus la série se prolonge, plus la confiance du perdant est ébranlée, et il faut une immense volonté pour se sortir d’une telle situation.
+
+Ainsi, même si le score était objectivement à égalité, le match était à ce stade plus difficile pour Lee Sedol. Comme le savent les joueurs de go, l’ordre des coups est important, sur le goban comme dans le métajeu d’un long match.
+
+Shangri-La est une ville célèbre des hautes terres chinoises, sur le plateau tibétain. La ville – qui s’appelait auparavant Zhongdian, mais fut rebaptisée en 2001 pour favoriser le tourisme – doit son nom au pays imaginaire de Shangri-La, dans le roman de James Hilton *Les Horizons perdus*. On dit que le livre lui-même s’inspirait d’anciens récits sur les confins tibétains, dont Zhongdian : il y a donc là une certaine logique, par des voies détournées.
+
+Le lieu de la rencontre se trouvait à plus de 3 000 mètres (10 000 pieds) au-dessus du niveau de la mer. Avec le recul, ce n’était pas le meilleur choix.
+
+Les organisateurs avaient sans doute choisi Shangri-La pour son paysage pittoresque de cimes élancées, saupoudrées de neige et nappées d’épais nuages blancs ; et c’était vraiment spectaculaire.
+
+Malheureusement, les deux joueurs souffrirent à des degrés divers du mal des montagnes à mesure que la partie avançait, ce qui fit de cette cinquième partie un défi autant physique que mental. Le go étant ce qu’il est, la seule feuille de partie nous permettra de repérer les moments où la concentration des joueurs commença à s’effilocher.
+
+D’un côté, ce fut décevant pour le monde du go. C’était comme si un passant maladroit avait renversé de la peinture sur un chef-d’œuvre inachevé. Pour les besoins de ce livre, cependant, cela nous offre aussi une occasion, puisque nous pouvons voir comment les joueurs réagirent aux erreurs l’un de l’autre.
+
+Les parties des professionnels sont parfois trop parfaites, ce qui peut rendre certaines compétences plus difficiles à acquérir quand on les étudie. Par exemple, on y voit rarement une attaque à sens unique. Dans cette partie, nous pourrons analyser quelques erreurs plus graves et voir quelles en furent les conséquences. C’est le bon côté de ces nuages blancs, cotonneux et pauvres en oxygène.
+
+## La fermeture du hoshi
+
+**Diagramme 2** (coups 1–8)
+
+[d5-2]
+
+Une fois de plus, Lee Sedol commença la partie par l’ouverture chinoise de Noir 1, 3 et 5 (étudiée au chapitre 3, mars), et Gu Li répondit par la fermeture en Blanc 6, son coup favori dans cette ouverture.
+
+Fermer les coins avec hoshi par un saut de cheval, comme avec Blanc 6, Noir 7 et Blanc 8, peut sembler étrange à certains lecteurs, mais c’est devenu très courant ces dernières années et cela conserve toute la valeur d’un coup.
+
+Autrefois, les fermetures de coin à partir du hoshi ne se jouaient pas très souvent en début d’ouverture, parce que les meilleurs joueurs de l’époque les jugeaient inférieures aux fermetures fondées sur le point 3-4.
+
+Cette conception reposait sur l’idée que la fermeture du point 3-4 (que Noir pourrait former dans cette partie avec Noir 3 et A) s’appropriait « complètement » le territoire du coin. En revanche, la fermeture de Noir en haut à droite (avec 1 et 7) ne contrôle pas entièrement le coin, et Noir devra ajouter plus tard un coup en B s’il veut transformer tout le coin en territoire.
+
+Pour cette raison, les fermetures du hoshi furent considérées comme taboues pendant des siècles, et la plupart des livres, au moment où nous écrivons, disent encore qu’il ne faut pas les jouer. Les joueurs contemporains estiment pourtant que la fermeture du hoshi vaut presque une fermeture du point 3-4, la différence étant microscopique.
+
+Si la fermeture en saut de cheval de Noir en haut à droite ne tient pas aussi fermement le territoire du coin, elle possède un potentiel semblable vers la droite et un peu plus de force vers le haut et le centre. Comparée à la fermeture du point 3-4, la fermeture du hoshi est plus difficile à presser vers le bord pour Blanc ; il est aussi plus délicat de sonder le coin en C puis de jouer tenuki, car cela efface d’autres aji et aide Noir.
+
+Autrement dit, la fermeture du hoshi est plus large et pousse davantage Blanc à faire bientôt quelque chose en haut à droite.
+
+Le go moderne cherche davantage à créer un équilibre sur tout le goban, et moins à bâtir des formations localement idéales. C’est sous cet angle qu’il faut considérer la fermeture du hoshi.
+
+**Variante 1** (pour Noir 7)
+
+[v5-1]
+
+Noir peut aussi envisager de s’approcher en 1, et défendre le coin avec Blanc 2 est la réponse standard.
+
+Noir a ensuite de nombreuses options, et 3 est l’un des choix possibles.
+
+Noir 3 cherche à établir un équilibre entre les positions du haut et du côté droit. Localement, Blanc peut continuer plus tard en A, B ou C.
+
+**Variante 2** (pour Noir 7)
+
+[v5-2]
+
+S’approcher avec Noir 1 puis glisser en 3 est également courant.
+
+Blanc 4 est une sonde particulièrement efficace dans cette ouverture. Comme nous l’avons vu au chapitre 3 (mars), prendre en tenaille en A en réponse à Blanc 4 ne marche pas bien quand on a déployé une formation chinoise à droite (Blanc B mène à un échange).
+
+Blanc peut jouer à la fois en haut et sur le côté gauche jusqu’à 10, mais Noir fera du territoire dans le coin et prendra le sente.
+
+Le résultat jusqu’à Blanc 10 est jouable pour les deux.
+
+**Variante 3** (pour Noir 7)
+
+[v5-3]
+
+Si Noir utilise 7 pour prendre aussitôt le coin (au lieu de sauter en A), Blanc se connectera par l’extérieur avec les coups de 8 à 10.
+
+Le groupe noir est confiné dans le coin et l’ouverture de Blanc prend de l’ampleur.
+
+C’est ce que veut Blanc.
+
+**Variante 4** (pour Noir 7)
+
+[v5-4]
+
+Noir pourrait envisager d’insérer le hane en 9, en laissant derrière lui un peu d’aji dans la pierre de coupe, mais Blanc sera satisfait d’avoir fait l’économie de l’échange de A contre B.
+
+Normalement, dans ce joseki, Blanc joue 8 en A, Noir B, Blanc 8, Noir 9, Blanc 10, Noir 11, et Blanc joue en C ou en 12 (selon que l’escalier fonctionne ou non pour Blanc).
+
+Blanc préfère cependant éviter d’échanger A contre B, car cette variante lui laisse davantage de potentiel de fin de partie dans le coin. Cela ne le gêne pas d’allonger en 12 quand il a déjà un soutien en 4.
+
+**Variante 5** (pour Blanc 8)
+
+[v5-5]
+
+La suite de Blanc 1 à 9 est une stratégie pour développer un grand moyo en bas. Cette ligne de jeu fut très populaire de 2010 à 2012.
+
+Il peut sembler que Blanc 1 soit trop près de la fermeture de coin de Noir après 2, mais comme Noir A est déjà sur le goban, la stratégie de Blanc consiste à forcer avec 3 et 5 avant de s’étendre en 9.
+
+Noir glisse l’échange forçant de 6 contre Blanc 7 avant de défendre en Noir 8. Ce coup plein d’à-propos rappelle le proverbe du go : « Forcez avant de défendre. »
+
+Noir développe les terres fertiles du haut, et c’est une autre partie après 10.
+
+**Variante 6** (pour Blanc 8)
+
+[v5-6]
+
+Si Noir ne renforce pas le côté droit, Blanc peut envahir en 7.
+
+Le résultat jusqu’à Blanc 15 est fâcheux pour Noir, car Blanc 15 rend A et B miai.
+
+Quand vous avez le long du côté une extension en saut de cheval géant – comme la forme composée de Noir 2 et C – méfiez-vous des coups aux alentours de Blanc 5, D, E, etc. C’est un conseil simple mais utile.
+
+**Variante 7** (pour Blanc 8) – 16 en 8 ; 20 en 11 ; 22 en 7
+
+[v5-7]
+
+Certains joueurs aiment jouer le contre-atari en Noir 12 et se connecter le long du bord à la moindre occasion.
+
+Cette technique peut parfois être efficace, mais son usage a des limites.
+
+Blanc ripostera avec 15 et 17, pressera Noir en boulette et capturera le coin jusqu’à Blanc 23.
+
+Si, au lieu de Noir 18, Noir allonge en Blanc 19, Blanc reprendra le ko en 7. On peut s’attendre à voir suivre Noir en Blanc 21 et Blanc A.
+
+**Variante 8** (pour Blanc 8) – 16 en 8 ; 21 en 11
+
+[v5-8]
+
+Répéter le contre-atari avec Noir 20 peut sembler préserver le territoire de Noir, mais sa position a été réduite en sente et Blanc est devenu magnifiquement puissant au centre.
+
+Blanc profite du sente pour jouer 23, et le résultat est excellent pour Blanc.
+
+Il y a une forme de double ko sur le côté droit, et la forme de Blanc est légère et souple. Si Noir capture en 2, Blanc peut reprendre en 7.
+
+**Variante 9** (pour Blanc 8)
+
+[v5-9]
+
+La fermeture de Noir en Noir A rend Blanc 1 et Noir 2 miai.
+
+Si Blanc laboure le côté gauche avec 1, Noir revendiquera le haut avec 2 et 4.
+
+La suite de Blanc 5 à 9 est une tactique courante pour envahir cette formation (nous y reviendrons), mais Noir 10 est un coup qui interroge l’adversaire, et il est ici difficile d’y répondre.
+
+Après cette ouverture jusqu’à Noir 14, c’est une autre partie, mais le résultat est légèrement meilleur pour Noir.
+
+**Variante 10** (pour Blanc 8)
+
+[v5-10]
+
+Localement, Blanc aimerait connecter ses pierres avec 11.
+
+Le problème est que cela permettra à Noir d’échanger 12 contre Blanc 13 en sente, avant d’encercler Blanc avec Noir 14.
+
+Vous souvenez-vous du quatrième principe d’attaque et de défense ? *Évitez de vous faire encercler*.
+
+Noir développe une large position jusqu’à 14, et Blanc n’est pas encore vivant sur le côté droit.
+
+## En divisant, créez des points miai
+
+**Diagramme 3** (coups 9–11)
+
+[d5-3]
+
+Noir divisa le côté gauche avec 9. Il empêcha ainsi Blanc de jouer lui-même en Noir 9, et ce coup avait à peu près la même valeur qu’un coup qui prend le point clé entre des fermetures de coin noire et blanche.
+
+Quand vous jouez un coup de division comme Noir 9, pensez à l’espace des deux côtés avant de poser votre pierre. En général, il faut avoir au moins assez de place pour rendre A et B miai.
+
+S’étendre depuis le coin inférieur gauche avec Blanc 10 suivait la direction de jeu, car le côté inférieur promet à Blanc davantage de potentiel à développer par la suite. Comme vous le voyez, Noir C limite le potentiel de Blanc en haut.
+
+S’approcher avec Noir 11, au lieu de s’étendre en A, était une façon de jouer active.
+
+**Variante 11** (pour Noir 11)
+
+[v5-11]
+
+Noir peut aussi envisager l’extension plus serrée en 1.
+
+Les deux coups ont leurs avantages et leurs inconvénients. Noir 1 est plus solide, mais peut être freiné par Blanc 2, tandis que A est mince, mais plus souple.
+
+Au go comme dans la vie, aucune technique ni aucune stratégie ne marche à tous les coups. Tout dépend du contexte.
+
+Par exemple, les coups serrés sont plus forts et plus fiables, mais mènent parfois à un jeu lourd. À l’inverse, les coups minces laissent derrière eux des faiblesses, mais peuvent aussi être légers et souples.
+
+Park Junghwan 9 dan (Noir) joua l’ouverture jusqu’à 5 contre Gu Li 9 dan dans la deuxième partie de la demi-finale de la Coupe Samsung 2012. Gu Li gagna par abandon.
+
+## D’une pierre deux coups
+
+**Diagramme 4** (coups 12–15)
+
+[d5-4]
+
+Jouer en bas avec Blanc 12 était plus large et plus précieux que s’étendre en A en haut. Les deux joueurs avaient déjà fermé leurs portes avec Noir B et Blanc C, et le côté supérieur en était devenu petit.
+
+Noir 15 faisait d’une pierre deux coups. Il renforçait le groupe noir du côté gauche tout en réduisant indirectement le bas à gauche de Blanc. Si Blanc envahit plus tard en D, Noir contre-attaquera avec E.
+
+Le style caractéristique de Lee est épais et puissant. D’ordinaire, il ne se précipite pas, surtout dans les parties très importantes. Il préfère un jeu à la fois territorial et épais, et le saut de Noir en 15 illustrait ce style.
+
+**Variante 12** (pour Blanc 12)
+
+[v5-12]
+
+Si Blanc envahit en 1, Noir répondra avec les coups de 2 à 8. Au milieu de cette suite, Noir 6 est un coup intéressant qui rend Blanc 7 et Noir 8 miai.
+
+Blanc a bien d’autres voies et l’invasion n’est pas urgente, mais on peut imaginer que les coups jusqu’à 7 fassent partie d’un grand moyo après l’échange de Blanc A, Noir B et Blanc C. Lire jusqu’ici révèle donc une stratégie possible.
+
+La suite jusqu’à Noir 8 ne se joue plus très souvent, car Blanc dispose de tactiques plus incisives et plus intéressantes. Nous les verrons sous peu.
+
+Si, au lieu de Blanc 7, Blanc capture en D, Noir peut forcer avec Noir E, Blanc 7, Noir F et Blanc G, avant de prendre le coin en Noir 8. Le résultat est meilleur pour Noir.
+
+**Variante 13** (pour Blanc 12)
+
+[v5-13]
+
+Blanc peut aussi songer au hane en 3.
+
+Le sacrifice avec Noir 12 rappelle un joseki du point 3-4, et rend ensuite A ou B sente pour Noir. Le problème est que le profit de Blanc est important quand il s’agit d’un coin avec hoshi.
+
+Noir pourrait envisager de jouer ainsi s’il était en nette infériorité numérique et si l’escalier en C était favorable à Blanc, mais cette tactique est d’habitude réservée à l’extension de trois à partir du coin plus petit au point 3-4.
+
+Noir a encore des faiblesses en C et D dont il doit se soucier.
+
+**Variante 14** (pour Blanc 12)
+
+[v5-14]
+
+Comme Blanc a obtenu trop de profit dans la variante précédente, le contact en Noir 12 est une meilleure idée face à un coin avec hoshi.
+
+Ce coup refuse de laisser Blanc prendre le coin si facilement, en rendant 13 et Noir 14 miai.
+
+Connecter en Blanc 13 est la réponse standard, et Noir peut facilement vivre dans le coin jusqu’à 14.
+
+Le résultat après Noir 16 est favorable à Noir.
+
+**Variante 15** (pour Blanc 12)
+
+[v5-15]
+
+Au vu des variantes précédentes, une stratégie intéressante consiste à échanger Blanc 1 contre Noir 2 avant d’envahir en Blanc 3.
+
+Blanc 1 rend 3 et A miai, et Noir 2 est localement une excellente réponse, mais l’intérêt de Blanc 1 est qu’il s’agit d’un brise-escalier.
+
+Si Noir continue aveuglément avec les coups standard jusqu’à 16, la coupe en Blanc 17 (au lieu de B) est sévère. Noir est tombé dans le piège de Blanc et se trouve en grande difficulté.
+
+Noir devra donc trouver un autre stratagème en haut à gauche.
+
+Au lieu de Noir 14, Noir pourrait envisager de laisser à Blanc un grand coin (avec C), comme dans la variante 13, mais le résultat reste meilleur pour Blanc.
+
+Voyons comment Noir pourrait réagir autrement à Blanc 1.
+
+**Variante 16** (pour Blanc 12)
+
+[v5-16]
+
+L’approche de Blanc en 1 est très lâche : Noir peut donc plus facilement jouer tenuki et régler le problème en haut à gauche avec 2.
+
+Continuer avec Blanc 3 est naturel, et Blanc peut stabiliser son groupe dans le coin avec la suite jusqu’à 11.
+
+Si, au lieu de Noir 8, Noir pousse en Blanc 9, Blanc peut tout simplement connecter en B. On peut s’attendre à voir suivre Noir C et Blanc A.
+
+Si, au lieu de Noir 10, Noir fait atari en Blanc 11, Blanc percera en Noir 10, et le résultat est bon pour Blanc.
+
+C’est une bonne stratégie pour les joueurs qui veulent casser l’ouverture chinoise de Noir. Après Noir 12, Blanc A est ensuite très gros, mais Blanc peut aussi jouer tenuki et envahir en D (en considérant A et E comme miai).
+
+**Variante 17** (pour Blanc 12)
+
+[v5-17]
+
+Si Blanc envahit en 3 après Noir 2, Noir sautera en 4, rendant Blanc 5 et Noir 6 miai.
+
+Jusqu’à Blanc 7, c’est une autre partie. Cependant, continuer en bas à droite avec Blanc 3 en A ou en B est plus actif et témoigne d’un esprit combatif.
+
+**Variante 18** (pour Noir 15)
+
+[v5-18]
+
+Si Noir joue ailleurs après le Blanc 14 de la partie (en Noir 1, par exemple), Blanc compte attaquer avec 2 et 4.
+
+Jouer au contact avec Noir 5 est la façon la plus simple de garder les pierres noires connectées, mais cela permet aussi à Blanc de se tailler une base avec les coups de 6 à 10.
+
+Parfois, au lieu de Noir 5, encercler Blanc par le coup en diagonale en 7 peut être une riposte rigoureuse à l’invasion de Blanc 4, mais ici Blanc y répondra par Blanc en Noir 5, Noir B, Blanc C, ce qui laisse D et 8 miai.
+
+**Variante 19** (pour Noir 15)
+
+[v5-19]
+
+Jouer au contact par en dessous avec Noir 5 est une meilleure tactique, et l’on peut s’attendre à la suite jusqu’à Blanc 12.
+
+Le groupe de Noir n’est pas en difficulté (localement), car 15 rend A et 17 miai, mais Blanc 16 est aussi un très bon coup dans cette ouverture.
+
+Blanc développe un moyo profond en bas avec 16, et peut répondre à Noir 17 en Blanc 18. Blanc B est sente, si bien que Blanc préfère faire l’extension de trois en 18 (si Noir ignore B, alors C ensuite).
+
+Comme Blanc a des brise-escalier en bas, il peut aussi choisir de jouer comme dans la variante 15, mais les coups de cette variante-ci sont plus énergiques et plus décisifs.
+
+**Variante 20** (pour Noir 15)
+
+[v5-20]
+
+Si Blanc défend en 16, Noir ripostera avec 17 et 19. La coupe en A ne marche pas pour Blanc, car la pierre de coupe blanche sera capturée par la suite de A à F.
+
+Cette variante révèle le sens de Noir 13 et 15. D’ordinaire, on critiquerait de tels coups comme grossiers, mais ils sont forts ici parce qu’ils lorgnent furtivement dans deux directions à la fois.
+
+Si Noir n’échange pas 13 et 15 en sente et joue immédiatement les coups de 17 à 19, il ne pourra pas faire face à la coupe de Blanc en A.
+
+Le saut de Noir en Blanc 18 (Noir 15 dans la partie) écartait ce danger.
+
+**Variante 21** (pour Noir 15)
+
+[v5-21]
+
+Si Noir descend en 3, Blanc 4 et 6 forment une combinaison intéressante. Après Noir 7, Blanc a de bonnes suites en A et en B.
+
+Dans cette partie, B contribue à créer un grand moyo.
+
+C’est Lee Changho 9 dan qui a inventé Blanc 4 et 6. Il nous a aussi ouvert les yeux sur les avantages tactiques du coup de pied en Blanc 2 quand Blanc a déjà une pierre en Blanc C.

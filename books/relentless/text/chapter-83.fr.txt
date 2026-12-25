@@ -1,0 +1,311 @@
+# Septembre (4) : On peut enfreindre les principes
+
+**Diagramme 13** (coups 79–93)
+
+[d8-13]
+
+L’échange de Noir 81 à 89 fut remarquable. La plupart des joueurs n’envisageraient pas cette séquence, car les principes élémentaires de la forme exigent à grands cris que Noir 87 coupe en Blanc 88. Localement, Blanc 88 fut excellent pour Blanc.
+
+Noir captura néanmoins Blanc 80, 82 et la pierre marquée, et le résultat local fut équilibré, ce qui montre la force de l’intuition et du jugement de Gu.
+
+Tout au long de ce livre, nous avons mis l’accent sur les principes généraux du jeu et sur les concepts stratégiques, afin de vous fournir un large éventail de modèles pratiques que vous pouvez appliquer dans vos propres parties.
+
+Nous tenons pourtant à souligner une fois de plus que ce sont des principes, et non des lois. Comme le remarque Carl von Clausewitz dans *De la guerre* : « ... les principes et les règles sont destinés à fournir à l’homme qui réfléchit un cadre de référence. »
+
+Il ajoute cependant : « ... le talent et le génie agissent en dehors des règles, et la théorie entre en conflit avec la pratique. »
+
+Autrement dit, les principes ne sont qu’un guide, et il ne faut pas les laisser devenir des dogmes. Il y aura toujours des situations qui n’entrent pas dans le moule, où vous devrez vous en remettre à la lecture, à l’intuition et à l’expérience.
+
+Des joueurs comme Gu Li et Lee Sedol peuvent s’aventurer hors des règles plus aisément que la plupart, mais tout joueur doit le faire de temps à autre. Ne vous fiez jamais à quiconque prétend posséder un « système » complet pour le go.
+
+Noir rattrapa encore un peu de son retard avec 89, mais Blanc conserva une légère avance avec 90. Comme Blanc avait joué un gros coup de fin de partie en 90, Noir maintint l’équilibre territorial et affaiblit le coin de Blanc avec Noir 91.
+
+Le contact en Blanc 92 était typique du style de Lee, et Gu résista avec Noir 93. Tandis qu’un combat touchait à sa fin, un autre commençait.
+
+**Variante 68** (pour Noir 81)
+
+[v8-68]
+
+Descendre immédiatement en Noir 1 témoigne d’un mauvais sens du moment.
+
+Blanc peut contre-attaquer avec 2, 4 et 6, et les pierres marquées de Noir sont en danger.
+
+**Variante 69** (pour Noir 81)
+
+[v8-69]
+
+Noir n’a pas le temps de sortir avec 5, car la combinaison de tesuji de Blanc en 6 et 8 est sévère.
+
+Noir 9 et Blanc 10 sont miai : les pierres marquées de Noir sont donc capturées.
+
+**Variante 70** (pour Noir 81)
+
+[v8-70]
+
+Noir peut encore retrouver son équilibre en faisant de la forme en 3, mais Blanc connectera en 4 et le résultat est meilleur pour Blanc que dans la partie.
+
+Dans cette variante, Noir ne capture que deux pierres (marquées) et sa forme est plus mince, parce que Blanc n’a pas échangé A contre B.
+
+Plus tard, Blanc pourrait jouer les échanges de C à E, et la faiblesse de Noir en B sera gênante.
+
+**Variante 71** (pour Blanc 84)
+
+[v8-71]
+
+Quand Noir joue la pince en Noir A (83), couper avec Blanc 1 est en général un peu gourmand.
+
+Le contact en Noir 2 agit de concert avec Noir A, et descendre en Blanc 3 est la meilleure réponse de Blanc.
+
+Cet échange profite à Noir, car il peut continuer plus tard avec des coups comme B, C ou D.
+
+**Variante 72** (pour Blanc 84)
+
+[v8-72]
+
+Le hane par en dessous en Blanc 3 est un coup excessif, et le contact de Noir en 4 est une riposte incisive.
+
+Blanc est en difficulté après Noir 6, car A et B sont miai. Si Blanc joue de A à C, Noir poussera en D.
+
+**Variante 73** (pour Blanc 84)
+
+[v8-73]
+
+Se tasser avec Blanc 5 n’améliore pas les perspectives de Blanc.
+
+Noir continuera jusqu’à 10, après quoi son groupe est devenu très épais.
+
+C’est que Noir peut encore jouer de A à C et presser Blanc par l’extérieur plus tard. Le territoire blanc du coin s’effritera à mesure que Noir le fera.
+
+Au lieu de Blanc 9, si Blanc allonge en C, Noir peut couper en B. Cela rend A et Blanc 9 miai.
+
+**Variante 74** (pour Blanc 86)
+
+[v8-74]
+
+Avant de pousser en Blanc 5 (86 dans la partie), Blanc aurait dû s’intercaler en 1.
+
+Si Noir défend avec 2 et 4, Blanc peut échanger 5 contre Noir 6 en sente, puis prendre un gros point comme Blanc 7.
+
+Après Noir 6, les pierres marquées de Blanc sont sauves, car A et B sont miai. De plus, comme B sera sente pour Blanc plus tard, les pierres marquées de Noir sont en fait capturées.
+
+Si Noir coupe par derrière avec 2 en 3, on peut s’attendre à Blanc en Noir 2 puis Noir C. Après quoi Blanc pourra faire atari en A et se connecter par-dessous en sente.
+
+Si Noir 87, dans la partie, avait été la coupe en 6, Blanc se serait intercalé en 1 et on aurait abouti à la même position.
+
+C’est pourquoi Gu joua Noir 87 en nœud de bambou en Blanc 1.
+
+**Variante 75** (pour Noir 91)
+
+[v8-75]
+
+Si Noir essaie de séparer Blanc avec Noir 1, Blanc pincera en 2 et coupera en 4.
+
+Les pierres marquées de Noir sont capturées : Noir 1 est donc déraisonnable.
+
+**Variante 76** (pour Blanc 92)
+
+[v8-76]
+
+Jouer Blanc 92 en 1 est également envisageable. Comptons ensemble et voyons qui est en tête si Blanc défend ici.
+
+**Noir :**
+
+Côté supérieur : 28, côté gauche : 20, et côté inférieur : 8.
+
+Total : *56 points*.
+
+**Blanc :**
+
+Coin supérieur gauche : 22, coin inférieur droit : 13, coin inférieur gauche : 11, coin supérieur droit : 7, et komi : 7,5.
+
+Total : *60,5 points*.
+
+Blanc a plus de territoire, mais Noir a le sente et davantage de potentiel dans la région centrale. La partie est presque équilibrée après Blanc 1.
+
+On voit donc que Blanc 1 est un peu mou, et aussi que 92 et Noir 93 dans la partie allaient de soi.
+
+**Variante 77** (pour Noir 93)
+
+[v8-77]
+
+Maintenant que vous avez compté, vous voyez que se replier en Noir 1 est trop passif.
+
+Blanc 2 et 4 voguent tranquillement vers la victoire.
+
+C’est pourquoi Noir résista avec 93 dans la partie.
+
+## Les champs de mûriers se changent en mers bleues
+
+**Diagramme 14** (coups 94–106)
+
+[d8-14]
+
+*Des siècles d’existence humaine, prodige et destin mêlés dans les conflits, des champs de mûriers changés en pleine mer : on en a assez vu pour que le cœur se serre.*
+
+—Nguyen Du, *Kim-Vân-Kiêu*
+
+Le contre-hane de Blanc en 94 était très sévère, et il devint difficile pour Noir de gérer la situation. Contre-attaquer avec Noir 95 à 99 était sage : Noir 99 était le point vital de l’espace vital de Blanc.
+
+Blanc traita légèrement son groupe faible avec le hane en 100. Il avait déjà capturé trois pierres noires en bas à droite et n’avait donc pas besoin de sauver toutes ses pierres marquées.
+
+Le cours du jeu, tandis que les groupes marqués changeaient de mains, était à couper le souffle. Les joueurs de go décrivent ce genre de situation en disant que *les champs de mûriers se changent en mers bleues*.
+
+L’expression renvoie à une légende asiatique où un immortel dit à un autre : « J’ai vu trois fois la mer de l’Est se changer en champs de mûriers. ... Je crains qu’elle ne redevienne bientôt des champs de mûriers. » L’histoire évoque le caractère éphémère de la vie et l’inéluctable passage du temps. Les mers se changent en champs de mûriers et les champs de mûriers en mers. Les pierres de go vivent, meurent et revivent. Rien n’est à l’abri ni permanent.
+
+Au go, cette expression sert à décrire un échange à grande échelle, comme celui qui vient de se produire dans la partie. Elle sous-entend d’ordinaire que les deux joueurs peuvent continuer à jouer.
+
+Cette partie (tout comme la septième) contient de nombreux exemples de jeu léger et souple, qui méritent vraiment d’être étudiés. Quand vous vous trouvez à l’intérieur de la sphère d’influence de l’adversaire, l’essentiel est d’établir une position viable, plutôt que d’essayer de sauver toutes vos pierres.
+
+C’est en restant ouverts à toutes sortes d’échanges, même spectaculaires, que les professionnels gardent leur équilibre. Si vous ouvrez votre esprit aux possibilités, il existe plus de chemins que vous ne sauriez l’imaginer.
+
+**Variante 78** (pour Blanc 94) – 6 en a
+
+[v8-78]
+
+Couper en Blanc 1 est normal, mais sans inspiration.
+
+Comme vous le voyez, Blanc gagne peu jusqu’à Noir 8.
+
+**Variante 79** (pour Noir 95) – 7 en 1 ; 10 en A
+
+[v8-79]
+
+Si Noir coupe en 1 après Blanc A, Blanc fera atari en 2.
+
+Noir peut créer un ko avec 3 et 5, mais Blanc 8 est une excellente menace de ko.
+
+Noir doit répondre en 9, mais il n’a pas lui-même de menace suffisante après Blanc 10 (en Blanc A).
+
+**Variante 80** (pour Noir 95)
+
+[v8-80]
+
+Si Noir se contente de prendre la pierre de Blanc avec Noir 3, Blanc capturera volontiers les pierres marquées jusqu’à 6.
+
+Dans cette séquence, Blanc 4 rend A et Noir 5 miai, et après Blanc 6, Blanc répondra à A par B.
+
+Par rapport à la partie, il est difficile pour Noir d’attaquer le groupe marqué de Blanc en bas à gauche.
+
+**Variante 81** (pour Noir 97)
+
+[v8-81]
+
+Il est difficile pour Noir de sortir tout de suite les pierres marquées.
+
+Blanc presse tranquillement avec 2 et 4, et 6 rend Noir 7 et Blanc 8 miai.
+
+Au lieu de Noir 3, si Noir perce et coupe en commençant par A, Blanc peut répondre par B, Noir C, Blanc 6, Noir D et Blanc E, ce qui rend Noir 3 et 7 miai.
+
+**Variante 82** (pour Noir 99)
+
+[v8-82]
+
+Si Noir attaque les pierres marquées de Blanc avec Noir 1, Blanc échangera 2 contre Noir 3, jettera une pierre dedans en Blanc 4 et bloquera en 6.
+
+Le groupe de Blanc est déjà pratiquement vivant, car Blanc peut capturer Noir A et 5 après être descendu en B.
+
+C’est pourquoi Noir poussa en Blanc 6 (Noir 99 dans la partie).
+
+**Variante 83** (pour Noir 99)
+
+[v8-83]
+
+Si Noir tente d’attaquer avec 7, Blanc peut descendre en 10 et Noir ne peut pas empêcher Blanc de capturer quelques pierres.
+
+Si Noir s’obstine jusqu’à 13, le tesuji sur le nez en Blanc 14 capture toutes les pierres marquées.
+
+Notez l’importance d’avoir échangé Blanc A contre Noir B plus tôt dans cette séquence.
+
+**Variante 84** (pour Blanc 100)
+
+[v8-84]
+
+Si Blanc protège servilement son espace vital avec 1, Noir attaquera avec 2 et 4.
+
+Blanc n’a pas assez de place pour faire deux yeux : bloquer en 1 est donc lourd dans ce cas.
+
+**Variante 85** (pour Blanc 106)
+
+[v8-85]
+
+Dans la partie, Blanc utilisa 106 pour allonger en Noir 2.
+
+Allonger en Blanc 1 paraît plus sûr, mais c’est mou et lourd.
+
+Noir 2 et 6 coupent Blanc de tout soutien, et Noir 4 lui vole sa forme d’œil.
+
+Le groupe de Blanc part désespérément à la dérive jusqu’à Noir 8.
+
+## Par des voies détournées, trouvez la bonne voie
+
+**Diagramme 15** (coups 107–117)
+
+[d8-15]
+
+Le coup intercalé en Noir 107 fut une incroyable tactique indirecte, visant les pierres marquées de Blanc. Selon la réponse de Blanc, Noir comptait choisir entre 111 et Blanc 112. En ce sens, c’était un coup qui interroge l’adversaire.
+
+« Par des voies détournées, trouvez la bonne voie. » – William Shakespeare, *Hamlet, acte 2, scène 1*
+
+**Variante 86** (pour Noir 107)
+
+[v8-86]
+
+L’atari et la poussée de Noir 1 et 3 sont trop plats.
+
+Blanc sacrifiera volontiers deux pierres et se connectera jusqu’à 10.
+
+Noir gagne plus de points que dans la partie, mais la position de Blanc devient connectée et puissante.
+
+Si, au lieu de Noir 3, Noir connecte en Blanc 4, Blanc peut se connecter avec élégance en A.
+
+**Variante 87** (pour Noir 107)
+
+[v8-87]
+
+En revanche, si Noir se contente de couper en 1, faire pression sur Noir avec Blanc 4 est sente.
+
+Blanc peut stabiliser son groupe avec 8, car il peut jouer A et B en sente.
+
+**Variante 88** (pour Blanc 108)
+
+[v8-88]
+
+Couper par derrière avec Blanc 1 semble la façon naturelle de punir Noir A, mais 2 est sente et cache un dessein secret.
+
+Noir jouera les échanges de 4 à Blanc 7 avant de couper avec Noir 8 et 10, et Blanc ne peut pas capturer les pierres de coupe !
+
+Sans Noir 2, Blanc pourrait prendre au filet en B ou en escalier en C.
+
+C’est un désastre pour Blanc.
+
+**Variante 89** (pour Noir 117)
+
+[v8-89]
+
+Blanc A (116), dans la partie, fut un coup plein de ressources.
+
+Si Noir répond en 1, Blanc joue en sente les échanges de 2 à Noir 7, et continuer par le kosumi en Blanc 8 est habile.
+
+Noir peut voler la forme d’œil de Blanc avec Noir 9, mais Blanc peut contre-attaquer avec 10 et les pierres marquées de Noir seront en grave danger.
+
+Blanc remportera la course aux libertés après 14, et sera ravi que Noir ait accepté ce marché à sens unique.
+
+**Variante 90** (pour Noir 117)
+
+[v8-90]
+
+Noir devrait considérer ses faiblesses avant d’attaquer, et défendre en 9.
+
+Blanc, toutefois, se contentera volontiers de vivre avec 12.
+
+La partie est désormais sans espoir pour Noir, car Blanc a trop de points.
+
+**Variante 91** (pour Noir 117)
+
+[v8-91]
+
+Jouer au contact en Noir 5 plus tôt dans la séquence est également envisageable, mais Blanc ne défendra pas en Noir 7.
+
+Blanc connectera plutôt en 6 et vivra dans le coin.
+
+Localement parlant, l’échange jusqu’à Noir 9 est équitable, mais Blanc prend le sente et la partie reste à son avantage.

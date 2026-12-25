@@ -1,0 +1,231 @@
+# Mai (6) : Même un bon tireur peut manquer sa cible
+
+**Diagramme 23** (coups 119–123)
+
+[d5-23]
+
+La coupe croisée de Blanc 122 était une menace sévère, mais ce n’était pas le meilleur coup. La concentration de Gu Li commençait à vaciller. Blanc manqua ici une occasion de conclure la partie, et tout devint plus compliqué après Noir 123.
+
+**Variante 131** (pour Blanc 122) – 7 en a
+
+[v5-131]
+
+La suite de Blanc 1 à 7 (en a) est le chemin le plus sûr vers la victoire.
+
+Noir capture les trois pierres blanches, mais se connecter le long du bord en réduisant le territoire de Noir dissout le ko, et cela suffit pour gagner.
+
+Au milieu de cette variante, Blanc 3 est un brillant tesuji qui avait échappé aux deux joueurs.
+
+**Variante 132** (pour Blanc 122) – 7 en a
+
+[v5-132]
+
+Capturer en Noir 6 ne marche pas non plus, car Blanc capture les pierres marquées avec 7 en a.
+
+**Variante 133** (pour Blanc 122) – 7 en a
+
+[v5-133]
+
+Noir n’a pas de menaces de ko suffisamment grosses.
+
+Noir 6 et 8 n’obtiennent pas assez de compensation, et les pierres marquées de Noir deviennent très faibles quand Blanc capture en a (7).
+
+Prendre la pierre blanche en Noir 8 est gote, et Blanc attaque les pierres marquées avec 9.
+
+Si, au lieu de Noir 4, Noir capture en A, Blanc prendra l’autre ko avec a. On peut s’attendre à voir suivre Noir 6, Blanc 5, Noir 8 et Blanc 9, et le résultat sera pratiquement le même que dans cette variante.
+
+Blanc a une position gagnante après 9.
+
+**Variante 134** (pour Blanc 122) – 7 en a
+
+[v5-134]
+
+L’échange avec Noir 6 et 8 n’est pas assez gros non plus.
+
+Blanc peut encore sauver son groupe en jouant plus tard les coups de A à C, et 9 attaque le groupe faible de Noir encore plus sévèrement que dans la variante précédente.
+
+Blanc peut ici jouer 9 de façon plus agressive, car Noir D et E n’ont pas affaibli les pierres blanches du bas dans cette variante.
+
+**Variante 135** (pour Blanc 122) – 7 en a ; 10 en b
+
+[v5-135]
+
+Noir peut songer à aider son groupe marqué avec 6 et 8, mais cela ne suffit toujours pas jusqu’à Blanc 11.
+
+**Variante 136** (pour Noir 123) – 5 en a ; 8 en 2
+
+[v5-136]
+
+Répondre à la coupe croisée de Blanc en Blanc A par Noir 1 permet à Blanc de poursuivre le combat de ko avec 2 et 4.
+
+L’échange jusqu’à Blanc 12 est excellent pour Blanc.
+
+Rappelez-vous que Blanc peut encore vivre plus tard sur le côté droit avec les coups de B à D.
+
+Si les joueurs avaient suivi l’une des variantes de cette section, la partie aurait été finie et Blanc aurait gagné.
+
+## Obligez l’adversaire à dépenser des menaces de ko
+
+**Diagramme 24** (coups 124–128)
+
+[d5-24]
+
+Il était un peu trop tôt pour connecter en Blanc 128. Blanc aurait dû plutôt jouer en A ou en B.
+
+Si Blanc avait pris le ko en A, Noir aurait été forcé de jouer sa menace de ko suivante en C. Reprendre le ko ne fait pas qu’user une menace de ko : bien souvent, cela oblige aussi l’adversaire à gaspiller de l’aji ou à perdre des points.
+
+Ici, C remplit les libertés de Noir d’une façon qui expose plus tard le point de coupe en D.
+
+**Variante 137** (pour Blanc 128) – 4, 10 en a ; 7 en 1
+
+[v5-137]
+
+Comme nous l’avons expliqué ci-dessus, Blanc aurait dû d’abord prendre le ko en 1, obligeant Noir à échanger 2 contre Blanc 3.
+
+Si Noir doit finalement connecter en 8, Blanc peut économiser un coup.
+
+Cela peut être difficile à comprendre, mais si vous comparez cette variante au résultat de la partie réelle, vous verrez que si Noir avait une pierre en 8, elle aurait fini par être un coup gaspillé.
+
+**Variante 138** (pour Blanc 128) – 5 en a ; 8 en 2
+
+[v5-138]
+
+Fermer tout simplement la gueule du tigre en Blanc 1 aurait été jouable aussi.
+
+Dans ce cas, Noir doit à nouveau échanger 6 contre Blanc 7 (comme menace de ko), ce qui expose le point de coupe de Noir en A.
+
+Voyons la suite...
+
+**Variante 139** (pour Blanc 128)
+
+[v5-139]
+
+Une fois que Noir a perdu une liberté en A, la coupe en Blanc 17 est possible.
+
+Par exemple, si Noir défend le coin supérieur droit avec 14, Blanc peut échanger 15 contre Noir 16, avant de couper en Blanc 17.
+
+Essayer de capturer avec les coups de Noir 18 à 22 ne marche plus, car Blanc 23 est un double atari.
+
+Cette variante devrait faire apparaître plus clairement le vrai coût de Noir A.
+
+Si Noir échange ensuite B contre C, Blanc est fort presque partout, tandis que les pierres marquées de Noir sont éparpillées sans but, comme du sable dans la brise.
+
+**Variante 140** (pour Blanc 128)
+
+[v5-140]
+
+Si Noir coupe en 4 au lieu de descendre en 6, Blanc peut simplement capturer Noir A avec Blanc 5 et 7.
+
+**Variante 141** (pour Blanc 128)
+
+[v5-141]
+
+Si Noir ignore Blanc 3 pour éliminer le ko en Noir 4, Blanc peut capturer Noir A en sente jusqu’à 10.
+
+Cela laisse pour plus tard un point de coupe en B.
+
+## La victoire ne se force pas
+
+**Diagramme 25** (coups 129–140)
+
+[d5-25]
+
+*Les habiles généraux d’autrefois commençaient par se rendre invulnérables, puis attendaient que l’ennemi devienne vulnérable. L’invulnérabilité dépend de ses propres efforts, tandis que la victoire sur l’ennemi dépend de la négligence de celui-ci... . C’est pourquoi il est dit que la victoire peut être prévue, mais qu’elle ne peut être forcée.*
+
+—Sun Zi, *L’Art de la guerre*
+
+Quand Noir joua Noir A, Gu manqua une occasion en or de régler la partie. Lee avait découvert son flanc un court instant, mais Gu n’avait pas porté le coup décisif, et désormais tout pouvait arriver.
+
+Le saut de cheval de Blanc 132 était trop doux. Blanc aurait dû plutôt échanger une menace de ko en 134, puis reprendre en Blanc B après Noir 135. Gu pensait peut-être être déjà en tête, et il l’était, mais la position devenait peu à peu chaotique et difficile à démêler.
+
+Le chaos offre des occasions, surtout au joueur qui est en retard. Cependant, comme Sun Zi le dit clairement, on ne peut pas forcer les choses contre un joueur de force égale. On peut seulement s’assurer que ses propres positions sont fortes et attendre son heure. C’est ainsi que les parties se gagnent en réalité, et cela demande une grande patience.
+
+Noir fut soulagé quand il gagna le ko avec 133. Par rapport à la variante 131, où Blanc gagnait le ko, la différence était d’environ 65 points, et les coups de 130 à 136 n’apportèrent pas une compensation suffisante.
+
+En vérité, le coup risqué de Noir en Noir A avait bien mieux marché qu’il ne le méritait, et Noir pouvait désormais se permettre d’attendre une ouverture dans la position de Blanc.
+
+Blanc 138 était un coup de sonde joué au bon moment, mais 140 fut une erreur. Blanc aurait dû continuer immédiatement en C.
+
+Dans l’air raréfié des sommets, une brume d’incertitude enveloppait les deux joueurs et troublait leur jugement.
+
+**Variante 142** (pour Noir 135) – 6 en 1
+
+[v5-142]
+
+Le pressage avec Noir 1 se conçoit aussi, mais Blanc peut finalement frapper au point vital avec 10.
+
+Comme on peut prévoir Blanc 10, mieux vaut pour Noir ne pas remplir ainsi ses propres libertés.
+
+**Variante 143** (pour Blanc 140)
+
+[v5-143]
+
+Au lieu de Blanc 140 (en Noir 2 dans cette variante), Blanc aurait dû jouer au centre avec 1.
+
+Noir 2 et Blanc 3 sont ensuite miai, et la partie reste favorable à Gu.
+
+Rappelez-vous que Blanc peut aussi viser à couper en A après avoir rempli les libertés de Noir avec Blanc 3.
+
+## Même un coup brillant peut mal tourner
+
+**Diagramme 26** (coups 141–146)
+
+[d5-26]
+
+Le kosumi en Noir 141 était un excellent coup à usages multiples, et Blanc 142 fut une riposte sublime. Cependant, Gu ne continua pas correctement, et Blanc 146 gâcha 142. Sans la bonne suite, Blanc 142 n’était qu’un mirage.
+
+**Variante 144** (pour Blanc 142) – 11 en 4
+
+[v5-144]
+
+Noir A lorgne dans les deux directions à la fois.
+
+Si Blanc se renforce en 1, Noir peut presser en sente avec les coups de 2 à 10.
+
+Après cela, Noir peut vivre avec 12 et 14, et Blanc sera abattu.
+
+Les pierres marquées de Noir ont achevé leur tâche après Blanc 11 (en Noir 4) : elles deviennent donc légères et on peut s’en passer.
+
+**Variante 145** (pour Blanc 142) – 17 en 4
+
+[v5-145]
+
+Si Blanc essaie de faire irruption au centre avec 1, les coups de Noir 2 à 6 forment une brillante combinaison.
+
+Noir peut miraculeusement sauver ses deux groupes du haut jusqu’à 18, et Blanc 1 se révèle petit. Si cela arrive, Noir aura un chemin tout tracé vers la victoire.
+
+Au moment où il fut joué, A (Blanc 142) paraissait être une brillante riposte qui empêchait cette suite de fonctionner, mais Gu suivit une autre voie.
+
+**Variante 146** (pour Blanc 146) – 22 en a
+
+[v5-146]
+
+Après avoir joué en Blanc A, Blanc peut faire atari en 1.
+
+Si Noir essaie encore de sauver ses groupes du haut, avec les coups de 2 à 12, tout son groupe mourra jusqu’à Blanc 29.
+
+Il vaut la peine de noter l’importance de Blanc 17 dans cette suite.
+
+Malheureusement, Gu semble ne pas avoir vu cette possibilité dans la partie.
+
+**Variante 147** (pour Blanc 146)
+
+[v5-147]
+
+Connecter en Noir 16 n’aide pas Noir, car Blanc 17 fait un œil et Noir ne peut capturer aucune pierre blanche.
+
+**Variante 148** (pour Blanc 146) – 20 en a
+
+[v5-148]
+
+Noir 14 n’améliore pas non plus la situation.
+
+Jusqu’à Blanc 21, Noir est écrasé.
+
+**Variante 149** (pour Blanc 146)
+
+[v5-149]
+
+Par conséquent, si Blanc fait atari en 1, Noir devra changer de cap.
+
+Dans ce cas, Noir peut bloquer en 2 en sente et se développer avec 6, mais c’est encore bien meilleur pour Blanc que la partie réelle.

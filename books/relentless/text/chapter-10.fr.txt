@@ -1,0 +1,317 @@
+# Janvier (1) : Pékin
+
+**26 janvier 2014, Pékin, Chine :** *Lee Sedol 9 dan (Noir) contre Gu Li 9 dan*
+
+**Diagramme 1** (coups 1–251) – 234 en 225 ; 235 en 110 ; 239 en 130
+
+[d1-1]
+
+## Pékin
+
+La première partie du Jubango MLily Gu contre Lee fut donnée à Pékin, en Chine, au cœur de l’hiver, le 26 janvier 2014.
+
+Pékin est la capitale de la Chine et l’a été pendant la plus grande partie du dernier millénaire. Siège du pouvoir depuis des siècles, la ville est remplie d’anciens palais, de temples et de vastes parcs.
+
+Aujourd’hui, Pékin est une puissance économique, dominée par un important secteur des services. Elle abrite aussi d’innombrables institutions culturelles, dont le siège de l’Association chinoise de go : il était donc tout naturel que les organisateurs choisissent d’y ouvrir les débats.
+
+D’emblée, il fut très difficile de prédire qui remporterait le Jubango, tant les deux joueurs étaient proches l’un de l’autre. Avant cette partie, le bilan des confrontations entre Lee Sedol et Gu Li était de 18–17 en faveur de Lee, après 36 parties. L’une de leurs parties s’était terminée sans résultat, à cause d’un rare quadruple ko (voir le chapitre 37).
+
+Pour beaucoup d’amateurs de go, peu importait le vainqueur. Il leur suffisait de pouvoir regarder les deux maîtres disputer ensemble une série de parties de grande qualité.
+
+Aucune pause déjeuner officielle n’était prévue pour ces parties, mais des repas étaient servis et les joueurs pouvaient se lever pour manger quand ils le souhaitaient.
+
+Les deux joueurs tenaient sans doute à gagner tôt, pour imprimer au match un cours qui leur soit favorable. Lee Sedol tira Noir au nigiri, et les joueurs alternèrent ensuite les couleurs.
+
+## Le hoshi
+
+**Diagramme 2** (coup 1)
+
+[d1-2]
+
+*Le Lapin Blanc mit ses lunettes. « Par où dois-je commencer, s’il plaît à Votre Majesté ? » demanda-t-il. « Commencez au commencement », dit gravement le Roi, « et continuez jusqu’à ce que vous arriviez à la fin : alors, arrêtez-vous. »*
+
+—Lewis Carroll, *Alice au pays des merveilles*
+
+Lee Sedol ouvrit le match avec Noir 1 sur le hoshi.
+
+Le hoshi est aujourd’hui le premier coup le plus fréquent pour Noir, surtout parce qu’il lui laisse une grande souplesse pour choisir ses coups suivants après avoir vu la stratégie d’ouverture de Blanc.
+
+Les forces du hoshi sont sa souplesse, sa rapidité, son influence et sa simplicité. Sa principale faiblesse est qu’il ne tient pas fermement le territoire du coin, ni par conséquent l’espace vital qui s’y trouve.
+
+Si Noir veut contrôler le coin, il est plus efficace de jouer en A ou en B. Après Noir 1, Blanc peut facilement envahir en A et s’approprier le territoire du coin. Cependant, comme Noir développera au passage une puissante influence extérieure, il peut être très difficile de choisir le bon moment pour l’invasion en A.
+
+À ce stade de la partie, il est trop tôt pour que Blanc envahisse en A, et l’intérêt d’une invasion restera sans doute douteux pendant un certain temps. La faiblesse en A n’est donc pas aussi importante qu’on pourrait le croire, surtout si Noir développe une grande structure autour de 1, masquant ainsi sa faiblesse.
+
+Cela, ajouté au fait que la pierre sur le hoshi, symétrique, ne penche d’aucun côté et simplifie pour Noir les calculs tactiques locaux, explique la grande souplesse du hoshi. Après avoir joué Noir 1, le plan de Noir est de se développer rapidement, à grande échelle, et de s’adapter aux circonstances changeantes.
+
+Noir pourra plus tard fermer le coin avec un coup en C ou en D, mais il ne se précipitera pas avant que la direction de jeu idéale se soit révélée. Fermer le coin trop tôt réduit la souplesse de Noir, en orientant le coin dans une direction particulière. Nous parlerons plus en détail de la fermeture du hoshi au chapitre 5 (mai).
+
+## Le point 3-4 et la direction de jeu
+
+**Diagramme 3** (coups 2–4)
+
+[d1-3]
+
+Gu Li joua Blanc 2 sur le hoshi diagonalement opposé, et Noir joua 3 sur le point 3-4, face à Blanc 2.
+
+Le hoshi est aussi le coup le plus fréquent pour Blanc dans l’ouverture, mais il est plus courant de jouer dans un coin adjacent (par exemple en A). Jouer ainsi dans le coin diagonalement opposé réduit le nombre de formations d’ouverture possibles pour les deux joueurs.
+
+Cela peut être une bonne façon de jouer quand Blanc veut éviter une ouverture en diagonale (c’est-à-dire quand Noir pose des pierres en Noir C et en Blanc 2, et que Blanc joue en A et en B). Beaucoup de joueurs aiment jouer en Blanc 2 parce qu’ils n’apprécient pas les ouvertures en diagonale avec Blanc. Blanc n’a cependant aucune raison d’éviter une ouverture en diagonale, et jouer 2 en A offre d’autres avantages stratégiques, dont nous parlerons au chapitre 3 (mars).
+
+De nos jours, Noir préfère en général des formations d’ouverture composées d’un coin avec hoshi et d’un coin avec point 3-4. On a vu par le passé des modes favorisant des styles plus territoriaux ou plus tournés vers le centre, mais le go contemporain trouve un équilibre plus fin entre territoire et influence.
+
+Quand vous jouez sur le point 3-4, la direction de jeu est plus importante, parce que votre pierre ne repose pas sur un axe de symétrie. Dans cette partie, Noir joua en 3 pour se ménager de bonnes suites en D ou en E.
+
+Noir 3 était autrefois moins prisé qu’un coup en B ou en F, parce que certains joueurs pensaient que l’approche suivante en E était bonne pour Blanc. L’avis des professionnels a toutefois changé, et Noir 3 établit ce qui est aujourd’hui la formation la plus courante en réponse à Blanc 2.
+
+En général, Blanc ne s’approche pas en E, car il préfère prendre le dernier coin libre avec 4 ou A.
+
+Contrairement à Noir 3, jouer Blanc 4 en G n’est pas un très bon coup, comme nous le verrons dans les variantes suivantes.
+
+**Variante 1** (pour Blanc 4)
+
+[v1-1]
+
+S’approcher de Noir A avec Blanc 1 est également possible, mais Noir sera ravi de prendre le dernier coin libre avec 2.
+
+Blanc 3 et 5 sont corrects d’un point de vue tactique, mais Noir se défend naturellement avec 4 et 6. Le kosumi en Noir 6 empêche Blanc d’enfermer Noir en jouant lui-même en 6.
+
+Noir 8 rend B et C miai, et cette ouverture paraît un peu meilleure pour Noir. Blanc a consacré beaucoup de coups au côté droit, très tôt dans la partie.
+
+**Variante 2** (pour Blanc 4)
+
+[v1-2]
+
+La situation est différente quand Blanc joue en 1, car il ne reste plus de coin libre.
+
+Noir s’approchera en 2 et, si Blanc prend en tenaille aux environs de 3, le combat qui s’engage de Noir 4 à 6 convient à Noir.
+
+Noir A soutient la tenaille de Noir en 6 ; Blanc préférerait donc que Noir A soit une pierre blanche.
+
+Au lieu de Noir 6, B est aussi possible. En règle générale, il est plus efficace de prendre en tenaille les pierres de la quatrième ligne sur la quatrième ligne (si vous voulez attaquer).
+
+Une tenaille sur la troisième ligne est plus facile à ignorer ou à presser vers le bord, même si une règle aussi simple connaît évidemment des exceptions.
+
+**Variante 3** (pour Blanc 4)
+
+[v1-3]
+
+Quand prendre Noir 2 en tenaille n’est pas efficace, le kosumi en Blanc 3 est un coup patient et consacré par le temps.
+
+Même si Blanc 3 paraît lent, c’est un coup fort, qui accumule tranquillement de la puissance dans le coin de Blanc, et on le joue encore souvent aujourd’hui.
+
+Cependant, dans cette ouverture, les pierres blanches sont toutes du côté gauche, et l’échange de Noir 2 contre Blanc 3 paraît un peu forcé.
+
+Même quand un coup est généralement efficace, il faut adapter sa stratégie à l’ouverture en cours.
+
+## Le go moderne est large
+
+**Diagramme 4** (coup 5)
+
+[d1-4]
+
+L’approche de Noir en 5 vise à créer une grande structure en combinaison avec Noir A et B. Si Blanc défend le coin en C, Noir compte installer une position large avec D ou E.
+
+« Large » signifie que l’on prend en compte et que l’on fait entrer en jeu la plus grande partie possible du goban ; que l’on embrasse et explore les innombrables possibilités du go, et que l’on élargit ses options stratégiques. Par contraste, fermer le coin avec Noir 5 en F serait plus étroit (et serré), mais cela n’en fait pas forcément un mauvais coup.
+
+Il arrive aussi que l’on veuille jouer des coups étroits, pour contrôler les options de l’adversaire, mais la tendance est à des parties de plus en plus larges à mesure que l’art du go évolue.
+
+**Variante 4** (pour Noir 5)
+
+[v1-4]
+
+S’approcher en Noir 1 est aussi envisageable. Mais, contrairement à la variante vue plus haut, Blanc peut maintenant prendre en tenaille en 2 avec le soutien de Blanc A.
+
+Même si Noir poursuit avec les coups 3 à 7, Blanc conserve une position confortable jusqu’à 8. Il est assez difficile pour Noir de contre-attaquer de façon sévère, parce que Blanc 2 est une tenaille lâche et que le coin inférieur gauche est la sphère d’influence de Blanc.
+
+Blanc peut aussi jouer 6 en B, mais il devient alors plus facile pour Noir de jouer au contact en C.
+
+Blanc n’est pas obligé de prendre en tenaille en 2 tout de suite. Jouer Blanc 2 en D est une autre option.
+
+## La fermeture haute privilégie l’épaisseur
+
+**Diagramme 5** (coup 6)
+
+[d1-5]
+
+La fermeture basse en A est plus courante que Blanc 6, mais Gu Li aime jouer la fermeture haute en 6, car son style privilégie l’épaisseur et le combat. Blanc 6 a plus d’effet sur Noir B que n’en aurait A, mais au prix d’une faiblesse en C. C’est l’aversion pour cette faiblesse qui fait que la plupart des professionnels préfèrent la fermeture basse. La partie est plus difficile à conduire après Blanc 6, mais cela n’inquiète pas Gu.
+
+**Variante 5** (pour Blanc 6)
+
+[v1-5]
+
+Si Blanc veut empêcher la grande structure de Noir, il peut prendre en tenaille en Blanc 1.
+
+Noir 2 est une réponse souple, qui ménage de bonnes suites autour de A et de B.
+
+Blanc 3 est une façon solide de défendre le coin sans jouer trop serré.
+
+**Variante 6** (pour Blanc 6)
+
+[v1-6]
+
+Jouer dans le coin inférieur droit avec un coup comme Blanc 1 est une autre stratégie possible si Blanc ne veut pas que Noir développe une grande structure sur le côté inférieur.
+
+Noir a de bonnes suites en A, B et C, et la partie reste jouable pour les deux.
+
+## L’ouverture micro-chinoise
+
+**Diagramme 6** (coups 7–11)
+
+[d1-6]
+
+Lee choisit de jouer l’ouverture micro-chinoise, créant une structure sur le côté inférieur avec Noir A, 7 et B.
+
+La mini-chinoise (avec Noir 7 en C) est aussi populaire, mais 7 a gagné en popularité ces dernières années. Par souci de concision, nous appellerons dans ce livre ce genre de positions *ouvertures* (ou formations) *de style chinois*.
+
+Blanc donna un coup de pied à Noir A avec Blanc 8, parce qu’il voulait alourdir Noir avant d’attaquer. Le coup de pied suivi d’une tenaille, avec Blanc 8 et 10, est typique du style de Gu Li. Si Noir 7 était en C, Blanc 8 pourrait plutôt être en D.
+
+Noir divisa le côté gauche avec 11, au lieu de répondre directement à Blanc 10. Cela rendit E et F miai.
+
+**Variante 7** (pour Blanc 8)
+
+[v1-7]
+
+Le coup de division en Blanc 1 est une parade courante contre les ouvertures de style chinois, et la séquence de Noir 2 à 4 en est une suite naturelle.
+
+Noir joue le coup d’épaule en 4 parce que l’extension de deux de Blanc sur le côté droit est déjà solide.
+
+Noir estime qu’il a plus à gagner sur le côté inférieur que Blanc sur le côté droit (si un combat au contact solidifie les positions des deux joueurs).
+
+Cette stratégie est plus active que de défendre simplement le coin avec Noir 4 en A et, si Blanc devient fort sur le côté droit, garder ses distances avec Noir 2 pourrait se révéler une sage décision.
+
+Au lieu de Noir 2, Noir peut aussi envisager B ou C. L’approche serrée en C met plus de pression sur Blanc, mais Noir risque de se retrouver mince par la suite.
+
+**Variante 8** (pour Blanc 8)
+
+[v1-8]
+
+Les coups jusqu’à Blanc 11 illustrent la variante la plus courante après le diagramme précédent.
+
+Si Blanc A était en B, Noir jouerait plutôt 12 en C. Mais comme Blanc a joué la fermeture haute en Blanc A, Noir préfère dans ce cas défendre de près en 12.
+
+Après s’être renforcé avec Noir 12, Noir peut viser l’approche en D pour plus tard.
+
+**Variante 9** (pour Blanc 8)
+
+[v1-9]
+
+Résister avec Noir 10 témoigne d’un esprit combatif.
+
+Gu Li (Noir) joua ainsi contre Lee Sedol dans la phase de groupes de la Coupe Samsung 2012. La partie est analysée au chapitre 37.
+
+L’ouverture de cette partie-là était légèrement différente, mais la variante jusqu’à Noir 16 reste acceptable pour les deux joueurs dans la partie présente.
+
+Noir 14 est possible (et vaut mieux que de jouer simplement 16), parce que le coin de Blanc n’est pas encore vivant après 13.
+
+**Variante 10** (pour Blanc 8)
+
+[v1-10]
+
+Si Blanc joue en 9 (et non sur le point de Noir 10), 10 est un coup fort pour Noir.
+
+Blanc ne peut pas espérer un bon résultat après avoir coupé en 11, car les coups noirs 14 à 22 sont puissants. Noir A aide Noir à gagner la course aux libertés jusqu’à 36.
+
+Noir a encore d’autres coups possibles dans cette situation, mais cette variante montre une manière assez directe de capturer les pierres de coupe de Blanc.
+
+**Variante 11** (pour Blanc 8)
+
+[v1-11]
+
+Blanc 19 ne marche pas non plus. Noir 20 est une riposte forte et 26 un tesuji très utile.
+
+Blanc perd une fois de plus la course aux libertés.
+
+**Variante 12** (pour Blanc 8)
+
+[v1-12]
+
+Si Blanc répond simplement en 5, Noir sera ravi d’enclore un grand territoire jusqu’à 10.
+
+Si Blanc joue plus tard en A, Noir répondra en B et Blanc n’aura pas assez de place pour vivre à l’intérieur.
+
+**Variante 13** (pour Blanc 8)
+
+[v1-13]
+
+Blanc pourrait songer à échanger 5 contre Noir 6 avant de jouer en Blanc 7.
+
+Cela laisse de l’aji dans le coin, mais l’ennui est que cela renforce aussi la position de Noir. C’est pourquoi Noir jouera tenuki après Blanc 7.
+
+Si Blanc n’avait pas fait l’échange dans le coin, il pourrait ensuite poursuivre en A ou en B, mais à cause de 5 et de Noir 6, ces coups manquent de force.
+
+**Variante 14** (pour Noir 11)
+
+[v1-14]
+
+Après Blanc A, au lieu de Noir 11 de la partie, Noir pourrait envisager de se connecter par-dessous avec 1, mais c’est passif.
+
+Blanc prendra le sente et, comme Noir 1 est très bas, Blanc peut considérer l’échange de Blanc A contre Noir 1 comme forçant.
+
+**Variante 15** (pour Noir 11)
+
+[v1-15]
+
+Noir pourrait sortir vers le centre avec 1, mais alors Blanc 2 fuira aux côtés de Noir et Blanc 4 prendra naturellement du profit sur le côté gauche.
+
+Noir peut continuer en coiffant avec 5, mais il est difficile d’attaquer efficacement les trois pierres blanches après que Blanc a fait de la forme avec 6.
+
+La forme composée par Blanc A, 2 et 6 s’appelle la *tête de cheval*.
+
+## N’oubliez pas de fermer la porte
+
+**Diagramme 7** (coups 12–14)
+
+[d1-7]
+
+S’étendre en Blanc 12 était plus important pour Blanc que de fermer le coin supérieur gauche en Noir 13. En effet, le coup haut de Blanc en Blanc A laissait la porte ouverte dans le coin inférieur gauche (du point de vue du territoire).
+
+Or Blanc 12 ferma la porte, c’est-à-dire qu’il contribua à consolider le territoire de Blanc en bas à gauche.
+
+Le kosumi de Blanc en B suivrait un joseki élémentaire (avec l’intention d’envahir ensuite en C), mais cela paraît mou. Blanc choisit plutôt l’approche dynamique et pleine de vie en 14 !
+
+**Variante 16** (pour Blanc 12)
+
+[v1-16]
+
+Si Blanc ferme le coin supérieur gauche, en 1 (ou en A), les pierres blanches marquées d’un carré seront bien plus faibles après que Noir se sera étendu en 2.
+
+De plus, le territoire potentiel de Blanc dans la zone inférieure gauche sera fortement diminué, parce que la porte est encore ouverte en bas.
+
+Noir 2 vient aussi indirectement en aide aux pierres noires marquées et réduit l’échelle à laquelle Blanc peut les encercler. Il sera ainsi plus facile pour Noir de sacrifier plus tard les pierres marquées d’un triangle, si nécessaire.
+
+**Variante 17** (pour Noir 13)
+
+[v1-17]
+
+S’étendre en Noir 1 est aussi envisageable, mais après que Blanc a freiné le groupe noir avec Blanc 2, les deux pierres de Noir se sentent à l’étroit et ne sont pas encore tout à fait stables.
+
+S’étendre d’une ligne de plus (en A) donne dans ce cas à Noir davantage d’air. Même si cela paraît plus mince, c’est aussi plus souple.
+
+**Variante 18** (pour Blanc 14)
+
+[v1-18]
+
+Si Blanc envahit plus tard en 1, Noir peut jouer de 2 à 4 et il est difficile pour Blanc de faire sortir 1.
+
+Comme vous le voyez, Noir dispose contre le coin de Blanc de coups sente latents (tels que Noir 2 ou A), qui rendent son extension de trois plus forte qu’il n’y paraît.
+
+Il est plus élégant pour Noir de garder ces coups en réserve jusqu’à ce qu’il en ait vraiment besoin, car échanger 2 contre Blanc 3 abandonne du territoire sur le côté supérieur, et Noir pourrait préférer, plus tard, prendre plutôt en tenaille aux environs de B.
+
+**Variante 19** (pour Blanc 14)
+
+[v1-19]
+
+Si Blanc joue en 3, Noir peut enfermer la pierre blanche du coin avec Noir 4.
+
+Le potentiel de Blanc sur le côté supérieur a été effacé et remplacé par celui de Noir. De plus, Blanc A n’est pas encore vivant dans le coin : ce n’est donc pas une bonne idée pour Blanc.
+
+**Variante 20** (pour Blanc 14)
+
+[v1-20]
+
+Au lieu de Noir 2 dans la variante précédente, Noir peut aussi faire pression avec 2 et 4.
+
+Noir peut toujours revenir enfermer Blanc 1 avec Noir 6 : le résultat est donc similaire.
+
+Comme chercher à sauver Blanc 1 ne mène pas à un bon résultat, Blanc le sacrifiera en échangeant 7 contre Noir 8 avant de jouer ailleurs.

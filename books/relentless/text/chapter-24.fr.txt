@@ -1,0 +1,377 @@
+# Février (5) : Comptez en reprenant votre souffle
+
+**Diagramme 27** (coups 135–142)
+
+[d2-27]
+
+Blanc 142 fut une autre erreur. Lee pensait que la partie était toujours équilibrée, mais Blanc était déjà en retard.
+
+Blanc aurait dû jouer 142 en A. La connexion en bas est plus grosse qu’il n’y paraît, et la partie serait restée serrée si Blanc avait joué là.
+
+Quelle aurait été la situation si Blanc avait joué en A ? Regardons cela ensemble et faisons le point sur la partie.
+
+Imaginez que les triangles sont des pierres noires, les carrés des pierres blanches, et que les pierres mortes (qui valent d’ordinaire deux points chacune) sont entourées d’un cercle. Comptons les points à l’intérieur de chaque zone...
+
+**Variante 82** (pour Blanc 142)
+
+[v2-82]
+
+**Noir :**
+
+Côté droit : 32, en bas à gauche : 22, et centre : 8.
+
+Total : *62 points*.
+
+(Pierres blanches A = 4 × 50 % de chances = 2 points.)
+
+**Blanc :**
+
+Bas : 23, en haut à droite : 12, en haut à gauche : 18, côté gauche : 4, centre : 1, et komi 7,5.
+
+Total : *65,5 points*.
+
+La partie est très serrée, mais favorable à Noir, car il a le sente.
+
+Noir peut aussi espérer faire quelques points supplémentaires en fin de partie, car ses pierres sont plus épaisses et plus fortes que celles de Blanc.
+
+## Parfois, impossible de reculer
+
+**Diagramme 28** (coups 143–158) – 149 en a ; 152 en 146
+
+[d2-28]
+
+Noir 143 était très gros, et Blanc 144 entama une séquence de fin de partie délicate. Noir dut engager un ko avec 145, car il ne menait que de deux ou trois points. Parfois, dans une partie serrée, on ne peut tout simplement pas se permettre de reculer. Blanc 158 était la seule réponse à Noir 157. Si Noir continue en A, Blanc vit avec les coups de B à D.
+
+**Variante 83** (pour Blanc 144)
+
+[v2-83]
+
+Blanc aimerait couper en 1 et, si possible, isoler Noir A à l’intérieur de son territoire.
+
+Cependant, Noir peut résister avec les coups de 4 à 8, et le résultat jusqu’à Blanc 11 est un ko.
+
+Malheureusement pour Blanc, Noir a trop de grosses menaces de ko (à commencer par celles en bas à gauche) : Blanc 1 est donc un coup excessif.
+
+**Variante 84** (pour Noir 145)
+
+[v2-84]
+
+C’est pourquoi Blanc avait d’abord fait atari en Blanc B dans la partie.
+
+Si Noir connecte en 1, Blanc peut couper Noir en Blanc 2, et Noir A restera isolé.
+
+Noir n’a plus aucun moyen de capturer la pierre de coupe blanche en 2 ; c’est pourquoi Noir joua plutôt 1 en C.
+
+**Variante 85** (pour Noir 147)
+
+[v2-85]
+
+Si Noir se replie en 1, jouer au contact en Blanc 2 reste un bon coup de fin de partie, et 8 permet de se connecter le long du bord.
+
+**Noir :**
+
+Côté droit : 32 (y compris les pierres blanches A = 2), en bas à gauche : 22, zone centrale : 7, et bas : 2.
+
+Total : *63 points*.
+
+**Blanc :**
+
+Bas (les deux groupes) : 14, haut : 42, côté gauche : 4, centre : 2, et komi : 7,5.
+
+Total : *69,5 points*.
+
+Par rapport à notre décompte précédent, le territoire de Blanc a augmenté, tandis que celui de Noir est à peu près le même.
+
+La partie est toujours serrée, mais elle s’est renversée. En conclusion, Noir ne devrait pas reculer avec 1.
+
+**Variante 86** (pour Blanc 158)
+
+[v2-86]
+
+Si Blanc défend en 1, comme il est d’usage dans le coin, Noir 2 est un tesuji à double menace, et Blanc se trouve en grand danger avec les coups jusqu’à Noir 8.
+
+**Variante 87** (pour Blanc 158)
+
+[v2-87]
+
+Si Blanc défend le groupe en bas à droite avec 3, Noir frappe au point vital de Blanc en Noir 4, et le groupe blanc en bas à gauche meurt.
+
+C’est pourquoi Noir avait échangé Noir A contre Blanc B avant de couper en Noir C.
+
+Après Noir 4, D et E sont miai, tout comme F et G.
+
+## Jouez les double sente le plus tôt possible
+
+**Diagramme 29** (coups 159–170) – 165 en a
+
+[d2-29]
+
+L’atari en Noir 169 était un coup de fin de partie en double sente, et la défense en Blanc 170 était la meilleure réponse. Si c’était Blanc qui jouait en Noir 169, cela mènerait aux coups de A à C. Dans ce cas, Blanc peut toujours choisir de se renforcer en 170 après l’échange en sente, mais il n’y est pas obligé. Jusqu’à Blanc 170, Noir menait de 1,5 à 2,5 points.
+
+**Variante 88** (pour Blanc 170)
+
+[v2-88]
+
+Si Blanc ne défend pas en bas, son groupe meurt avec les coups jusqu’à Noir 5.
+
+**Variante 89** (pour Blanc 170)
+
+[v2-89]
+
+Blanc pourrait songer à créer un ko avec 2, mais il n’a pas assez de menaces de ko pour le gagner.
+
+Se replier sur le point vital en jouant Blanc 2 en A ne marche pas non plus. Noir capturera quand même en 3 et Blanc mourra.
+
+**Variante 90** (pour Blanc 170)
+
+[v2-90]
+
+Connecter en Blanc 1 est une négligence. Noir 2 frappe au point vital, et Blanc n’a pas de bonne réponse.
+
+Le mieux que Blanc puisse faire est de mendier sa vie avec les coups jusqu’à 9, mais il a perdu pratiquement tout son territoire du bas, et Noir peut encore malmener son groupe en bas à droite en A.
+
+C’est pourquoi Blanc peut tout de même jouer 170 dans le diagramme 29, même s’il a la possibilité de jouer en Noir 169 le premier. À strictement parler, Noir 169 n’est double sente qu’au sens local dans cette partie.
+
+**Variante 91** (pour Blanc 170) – 12 en 8
+
+[v2-91]
+
+Si Blanc fait atari en 3, Noir échangera 4 contre Blanc 5 avant de révéler sa merveilleuse double menace en Noir 6.
+
+Les coups jusqu’à Blanc 11 sont forcés, et quand Noir reprend le ko avec 12 (en 8), Blanc devrait abandonner.
+
+Le moment de jouer Noir 6 est important. Noir devrait attendre de voir comment Blanc répond à Noir 2 et 4 avant de jouer 6. Si Noir échange trop tôt 6 contre Blanc 7, il risque d’abandonner inutilement un gros coup de fin de partie en A.
+
+**Variante 92** (pour Blanc 170)
+
+[v2-92]
+
+Blanc peut défendre le groupe en bas à gauche avec 7, mais Noir 12 est un autre tesuji, et Blanc doit encore disputer un ko avec les coups jusqu’à 15.
+
+Si Blanc joue 13 en A, le résultat est toujours un ko après Noir B, Blanc C et Noir 14.
+
+Si Blanc 11 ou 13 est en D, Blanc meurt après Noir C.
+
+**Variante 93** (pour Blanc 170)
+
+[v2-93]
+
+Capturer une pierre en Blanc 5 mène aussi à un ko, car après Noir 6, se connecter par-dessous en A et entamer un ko avec 2 sont miai.
+
+## Le go est un affrontement de volontés
+
+**Diagramme 30** (coups 171–185)
+
+[d2-30]
+
+*La puissance militaire gagne les batailles, mais la force spirituelle gagne les guerres.*
+
+—George Marshall
+
+Noir dut finalement défendre en 173. La partie était serrée, mais Noir conservait une légère avance.
+
+Noir 181 était un autre gros coup de fin de partie. Ce genre de coup vaut normalement sept points, mais il valait encore davantage dans cette partie, parce que Noir comptait continuer à malmener Blanc dans le coin.
+
+Noir voulait que Blanc vive en gote, mais Blanc résista avec 184. Ce contact était caractéristique du style de Lee. Il est difficile de dire si Blanc 184 est correct ou non, mais il est difficile pour Noir d’y répondre.
+
+Les coups féroces de Lee en fin de partie exercent une pression psychologique sur ses adversaires et les poussent parfois à la faute. On peut voir en Blanc 184 une expression de l’esprit combatif de Lee en fin de partie.
+
+Le choix était difficile, mais Gu décida de résister avec Noir 185.
+
+**Variante 94** (pour Noir 185)
+
+[v2-94]
+
+Si Noir essaie de contre-attaquer avec 1 et 3, Blanc peut tout de même vivre avec les coups jusqu’à 8.
+
+En même temps, Noir doit revenir défendre en A en gote.
+
+Si Noir néglige de capturer en 3, Blanc peut lui-même allonger en Noir 3.
+
+## Sacrifiez le prunier pour sauver le pêcher
+
+**Diagramme 31** (coups 186–189)
+
+[d2-31]
+
+Blanc vécut avec 188, ce qui rendait A et B miai, et Noir captura Blanc C (184) avec Noir 189. Blanc put prendre le sente, mais il dut le payer de Blanc C. C’est ce qui rend la fin de partie de Lee peu conventionnelle.
+
+**Variante 95** (pour Noir 189)
+
+[v2-95]
+
+Noir peut jouer tenuki et défendre le côté gauche avec 1, ce qui est gros aussi.
+
+Cependant, Blanc ripostera avec les coups de 2 à 12, en engageant une course aux libertés à l’intérieur du territoire de Noir.
+
+**Variante 96** (pour Noir 189)
+
+[v2-96]
+
+Ici, les libertés comptent, et Noir 13 est le tesuji qui sauve Noir du désastre.
+
+Blanc peut toutefois encore soutirer en sente huit points à Noir avec les coups jusqu’à 27. Par comparaison, Noir A ne vaut que six points : Noir décida donc de ne pas jouer tenuki dans la partie.
+
+Si Noir joue plutôt 13 en Blanc 14, Blanc gagnera la course aux libertés après avoir fait atari en 18.
+
+## L’avidité ne mène pas au succès
+
+**Diagramme 32** (coups 190–194)
+
+[d2-32]
+
+Noir 193 venait au bon moment, et Blanc 194 aidait indirectement le groupe blanc marqué.
+
+La situation dans cette partie du goban était en équilibre délicat : Blanc devait donc garder toute sa tête et résister à la tentation de la précipitation ou de l’avidité.
+
+Dans les longues parties comme celle-ci, il est naturel de se fatiguer, et c’est alors qu’il faut redoubler de prudence.
+
+**Variante 97** (pour Blanc 194)
+
+[v2-97]
+
+Il pourrait sembler que Blanc puisse sauter jusqu’en 1, mais c’est trop gourmand.
+
+Noir contre-attaque avec les coups de 2 à 6, et le groupe blanc marqué meurt brutalement.
+
+## Il y a loin de la coupe aux lèvres
+
+**Diagramme 33** (coups 195–209)
+
+[d2-33]
+
+Noir 195 était un autre tesuji de fin de partie exquis. La fin de partie de Noir avait été excellente jusque-là, et Gu menait toujours d’environ 1,5 point.
+
+Le coup de fin de partie de Blanc en 208 valait huit points. Si Noir peut jouer ici le premier, il coupera en A ; suivront Blanc B, Noir en Blanc 208, Blanc C et Noir D, qui capture les pierres marquées.
+
+Dans ce cas, Noir n’aura pas besoin de se renforcer en E plus tard, ce qui lui rapporte sept points (pierres marquées comprises). Le centre de Blanc est aussi plus petit d’un point, ce qui fait huit points au total.
+
+À ce moment, Noir joua soudain 209. Ce fut le coup perdant.
+
+Le malheur peut frapper les fragiles humains que nous sommes à tout moment. Dans le mythe grec d’Ancée, roi de Samos, un devin avait dit au roi qu’il ne vivrait pas assez pour goûter le vin de sa vigne. Peu après, Ancée partit en quête avec les Argonautes, mais à son retour, sain et sauf, le vin était prêt.
+
+Ancée fit venir le devin et triompha en levant sa coupe, mais l’homme se contenta de répondre : « Il y a loin de la coupe aux lèvres. » Soudain, il y eut un grand tumulte : un sanglier rôdait tout près. Ancée posa son vin pour s’occuper du sanglier, mais celui-ci finit par lui ôter la vie.
+
+**Variante 98** (pour Noir 209)
+
+[v2-98]
+
+Noir aurait dû d’abord échanger 1 contre Blanc 2 ; il aurait alors conservé sa position gagnante avec les coups jusqu’à Noir 5.
+
+Voyons comment la fin de partie se serait poursuivie à partir d’ici, et exerçons-nous une fois de plus à compter...
+
+**Variante 99** (pour Noir 209)
+
+[v2-99]
+
+**Noir :**
+
+Côté droit : 34, en bas à gauche : 25, centre : 3, et un solde de 1 prisonnier.
+
+Total : *63 points*.
+
+**Blanc :**
+
+Bas (les deux groupes) : 12,5, en haut à gauche : 19, en haut à droite : 12,5, centre : 7,5, côté gauche : 2, et komi : 7,5.
+
+Total : *61 points*.
+
+C’est à Blanc de jouer, et A et Blanc B sont miai pour Noir.
+
+Compte tenu de la taille des coups de fin de partie restants, Noir a un demi-point d’avance.
+
+**Variante 100** (pour Noir 209)
+
+[v2-100]
+
+Blanc 2 est également concevable, mais Noir 9 devient alors plus gros.
+
+La coupe en Noir 15 est un joli tesuji, et 19 et 21 sont de bonnes suites. Où que Blanc réponde, Noir peut réduire le territoire de Blanc de deux points supplémentaires avec Noir 23.
+
+Jusqu’à Noir 37, Noir gagne de 1,5 point.
+
+**Variante 101** (pour Noir 209)
+
+[v2-101]
+
+Si Blanc répond avec 8, Noir peut tout de même couper en 9.
+
+Blanc peut sauver quelques points en haut à gauche, mais Noir 11 et 13 sont sente.
+
+Après Noir 19, Noir gagne toujours de 1,5 point.
+
+## Blanc renverse la partie
+
+**Diagramme 34** (coups 210–246) – 215 en a ; 230 en b
+
+[d2-34]
+
+Blanc 212 était un coup en sente inversé de quatre points. La partie restait très serrée, mais Blanc prit l’avantage. Blanc 218 peut paraître étrange, mais il empêchait Noir A. De son côté, Noir 223 empêcha Blanc de couper en B et de harceler le groupe central de Noir. Noir 229 ne valait que deux points, parce que Blanc 236 était sente.
+
+Noir ne pouvait pas gagner le ko en Blanc 230 (b), car le double ko en C et D donnait à Blanc des menaces de ko illimitées : il perdit donc un demi-point avec Noir 235 et Blanc 236. Il perdit encore deux tiers de point après Blanc 238 et 240, et un demi-point à Noir 245. Blanc 246 valait plus de deux points et demi, et la partie était entièrement jouée.
+
+**Variante 102** (pour Blanc 218)
+
+[v2-102]
+
+Bloquer en Blanc 1 est une grosse erreur.
+
+Noir peut entamer un ko avec les coups de 2 à 6, ce qui serait un désastre pour Blanc si tard dans la partie.
+
+Au lieu de Blanc 3, si Blanc capture immédiatement en 5, Noir en Blanc 3, Blanc en Noir 6 et Noir A mènent à un ko encore plus confortable pour Noir.
+
+**Variante 103** (pour Noir 229)
+
+[v2-103]
+
+Au lieu du Noir 229 de la partie, 1 est sente, et échanger ce coup maintenant efface le mauvais aji de la forme de Noir.
+
+Ensuite, Noir devrait connecter en 3, mais il a toujours un demi-point de retard.
+
+Nous pouvons jouer le reste de la fin de partie avec les coups de Blanc 4 à Noir 43, et nous voyons que Noir a sept points d’avance sur le goban. Cela signifie que Blanc gagnera d’un demi-point une fois le komi ajouté.
+
+Notez que Blanc doit encore jouer un coup de plus en A et que Noir doit défendre en B plus tard.
+
+**Variante 104** (pour Noir 245)
+
+[v2-104]
+
+La capture en Noir 1 est un coup de fin de partie de 2,5 points. Comparons cette variante avec la position après que Blanc a joué en 246 dans la partie (diagramme 34).
+
+Le côté inférieur de Blanc est plus petit de 1,5 point, car si Noir joue plus tard de A à C, Blanc devra peut-être finalement dépenser un coup de plus en E (si Noir prend D).
+
+Noir a aussi gagné deux tiers de point en F. Nous comptons ⅔ parce que Blanc peut faire atari en G pour capturer plus tard Noir 1.
+
+Si Noir joue en sente les échanges de G à I, Blanc gagnera davantage de points en bas (ou le sente), parce que 6 sera un atari. Noir n’a aucun intérêt à jouer G.
+
+Dans la partie, Blanc a la possibilité de faire un point de plus en H. Nous le comptons pour un demi-point, car H est gote pour les deux camps : l’un ou l’autre des joueurs peut donc jouer là.
+
+La valeur de Noir 1 est donc en réalité légèrement supérieure à 2,5 points : 1,5 + ⅔ + 0,5 = 2 + ⅔ = 8/3.
+
+## Perdre une partie gagnée
+
+**Diagramme 35** (coups 247–287)
+
+[d2-35]
+
+**287 coups : Blanc l’emporta d’un demi-point.**
+
+Lee Sedol remporta la partie à la suite d’un renversement stupéfiant, à la dernière minute. Il menait désormais le match 2–0.
+
+Gu Li avait de nouveau pris un bon départ dans l’ouverture, mais Lee retourna la situation après avoir stabilisé ses groupes faibles en bas et sur le côté gauche, sans subir de dégâts significatifs.
+
+Blanc 90 (A) était une erreur, et Gu put attaquer le groupe central de Blanc. En outre, Lee avait mal jugé les conséquences du combat de ko, et la partie se renversa de nouveau.
+
+La fin de partie de Gu fut bonne, presque jusqu’au bout, mais il commit plusieurs petites erreurs et perdit une partie gagnée.
+
+Blanc ne gagna que d’un demi-point, mais avec le comptage par territoire Blanc aurait gagné de 1,5 point. Les règles chinoises utilisent le comptage par surface, si bien que Noir gagne un point quand il joue le dernier. C’est en partie pour cela que le komi est de 7,5 points.
+
+L’incertitude quant au dernier coup fait qu’une avance d’un demi-point peut être confortable ou inconfortable. En général, sauf seki inhabituel, avec cette méthode de comptage, Blanc gagne les parties serrées de 0,5 ou 2,5 points, et Noir de 1,5 ou 3,5 points. Cela peut être assez déroutant quand on n’y est pas habitué.
+
+La fin de partie de Lee diffère de celle des autres grands professionnels. Son jeu est féroce et s’appuie sur une lecture profonde. Ses coups non conventionnels et ses sondes incessantes rendent la fin de partie plus difficile qu’à l’ordinaire pour ses adversaires. Cette intense pression psychologique pousse parfois ses adversaires à la faute, de sorte que Lee renverse bien des parties grâce à sa tactique magique en fin de partie.
+
+Perdre la partie de cette façon fut un coup dur pour Gu, car il avait conservé son avance pendant presque toute la fin de partie, avant de commettre plusieurs petites et incroyables erreurs tout à la fin.
+
+Il subissait une énorme pression, non seulement parce qu’il disputait un jubango contre Lee, mais aussi parce que les nombreux supporters et journalistes chinois présents sur place attendaient sa victoire.
+
+En général, les meilleurs professionnels ne commettent pas beaucoup d’erreurs en fin de partie, et cette partie fut une anomalie pour Gu. Son défi était maintenant de surmonter son désespoir et de retrouver son équilibre à temps pour la troisième partie.

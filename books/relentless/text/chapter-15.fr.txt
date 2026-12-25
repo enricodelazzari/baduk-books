@@ -1,0 +1,273 @@
+# Janvier (6) : Le lapin rusé a trois terriers
+
+**Diagramme 28** (coups 140–156)
+
+[d1-28]
+
+Blanc 140 visait à couvrir la faiblesse en A tout en mettant la pression sur Noir en haut, mais il était trop mince.
+
+Noir 141 et 143 formaient une puissante combinaison. Blanc n’eut d’autre choix que de connecter en 142.
+
+Cependant, Blanc 144 était un merveilleux tesuji, et le dragon central de Blanc s’échappa par un tunnel caché. Ce coup illustrait le proverbe chinois : « Le lapin rusé a trois terriers. » Autrement dit, on garde d’ordinaire son équilibre en préparant deux options de valeur comparable (en rendant deux plans miai), mais idéalement il faut aussi se ménager une issue de secours pour se sauver si quelque chose tourne mal.
+
+Si Blanc joue plutôt 144 en 146, Noir allongera en Blanc 144 et le groupe blanc perdra en souplesse.
+
+La connexion en sente de Noir 151 était l’atout que Noir gardait dans sa manche. La défense en Blanc 152 protégeait le point de coupe en B et abîmait le coin de Noir, mais Noir put vivre avec 155 en compensation. En même temps, le dragon central de Blanc était toujours en danger. Blanc ne peut pas faire de filet en C, car Noir D rend E et F miai.
+
+Le hane en Blanc 156 semble avoir été joué pour gagner du temps de réflexion. Gu Li avait dû entrer en byo-yomi vers ce stade, mais de toute façon la partie était pratiquement terminée.
+
+**Variante 127** (pour Blanc 140)
+
+[v1-127]
+
+L’extension en Blanc 3 semble toujours le meilleur coup, mais Blanc doit maintenant d’abord échanger 1 contre Noir 2.
+
+Comme nous l’avons vu, Noir peut faire deux yeux avec les coups jusqu’à 14, et Blanc vit avec 15. En vivant de cette manière, Blanc essaie de préserver de son mieux l’aji de Blanc A.
+
+Noir est toujours en tête, mais cette variante est meilleure pour Blanc que la partie.
+
+**Variante 128** (pour Blanc 140)
+
+[v1-128]
+
+Si Blanc allonge plutôt en 5, Noir peut tout de même vivre jusqu’à 14. Blanc 5 et Noir 12 sont miai pour Noir.
+
+Voyons la suite...
+
+**Variante 129** (pour Blanc 140)
+
+[v1-129]
+
+Blanc 15 et 17 forment une bonne combinaison qui aide Blanc à stabiliser son groupe, et Blanc vit avec les coups jusqu’à 23.
+
+Ce résultat est lui aussi meilleur pour Blanc que la partie, mais Blanc court toujours après son retard.
+
+Blanc regrettera cependant d’avoir aidé Noir à renforcer le coin supérieur gauche et d’avoir de ce fait anéanti Blanc A.
+
+**Variante 130** (pour Blanc 140)
+
+[v1-130]
+
+Si Blanc joue hane par-dessous en 5, Noir jouera tout de même 6 et 8.
+
+A et B sont ensuite miai pour Noir : Blanc 5 n’est donc pas une bonne idée pour Blanc.
+
+**Variante 131** (pour Blanc 140) – 6 en a
+
+[v1-131]
+
+Idéalement, Blanc préférerait se passer de tout autre échange et jouer immédiatement en 1.
+
+Malheureusement, l’atari de Noir en 2 est sévère. Après que Noir a connecté en 6 (a), Blanc 7 et Noir 8 sont miai.
+
+Ensuite, la coupe en Noir 8 rend A et B miai, ce qui signifie que les pierres blanches marquées seront capturées.
+
+**Variante 132** (pour Noir 141)
+
+[v1-132]
+
+Blanc a joué en Blanc A afin de pouvoir répondre à Noir 1 par Blanc 2 et 4. Si Noir choisit cette variante, il peut capturer les pierres marquées avec les coups jusqu’à 7.
+
+Cependant, comme le groupe blanc du haut s’est renforcé, Blanc peut sauver le coin supérieur gauche avec 8 et 10.
+
+De nombreuses variantes sont possibles après cela, mais Blanc peut ensuite viser C ou D et parviendra à créer quelque chose dans le coin.
+
+C’est ce que Blanc souhaite.
+
+**Variante 133** (pour Blanc 142)
+
+[v1-133]
+
+Si Blanc répond au peep en Noir A (141) par Blanc 1, Noir sondera en 2.
+
+Répondre par Blanc 3 et 5 permet à Noir d’augmenter ses libertés de telle sorte qu’il peut percer et couper avec 6 et 8.
+
+Les coups jusqu’à Noir 24 mènent à une course aux libertés entre les groupes marqués, que Noir remportera.
+
+Au lieu de Noir 6, Noir peut aussi jouer de Blanc B à D (comme nous l’avons vu dans la variante 131) s’il n’est pas sûr du résultat de la course aux libertés.
+
+**Variante 134** (pour Blanc 142)
+
+[v1-134]
+
+Si Blanc connecte plutôt en 3, Noir peut jouer les coups de 4 à 10.
+
+La défense en Blanc 11 est nécessaire pour empêcher Noir de jouer lui-même en Blanc 11. Cela donne à Noir le temps de se renforcer en 12.
+
+Blanc 13 paraît à première vue une forte riposte, mais Noir peut couper en 14.
+
+Les pierres de coupe blanches seront capturées avec les coups jusqu’à Noir 22. Si Blanc fait atari en A, la connexion en B rend C et D miai.
+
+## Qui veut trop gagner perd la victoire
+
+**Diagramme 29** (coups 157–174)
+
+[d1-29]
+
+Blanc 162 était un habile tesuji, qui tentait de faire un œil en sente, mais Noir 163 était la bonne réponse.
+
+Noir put achever sa position en haut à gauche avec 167. Les deux joueurs avaient voulu jouer par là depuis que Blanc avait joué au contact en Blanc A, mais le temps avait toujours manqué. Noir trouva enfin une occasion naturelle de jouer 167 en sente, tout en attaquant. Au lieu de tenter de capturer le groupe blanc, Noir consolida un net avantage territorial et laissa à Blanc une petite marge de manœuvre.
+
+La séquence de Blanc 168 à 174 était le seul moyen de sauver le groupe blanc. L’énorme dragon de Blanc était enfin en sécurité (B et C sont miai), mais il n’est pas nécessaire de capturer quoi que ce soit quand on a déjà une nette avance.
+
+**Variante 135** (pour Noir 163)
+
+[v1-135]
+
+Si Noir répond à Blanc A par Noir 1, Blanc peut vivre avec les coups de 2 à 10.
+
+Plus tard, Blanc pourra jouer B en sente, car ce coup menace une suite en C.
+
+En comparant cette variante avec la partie, vous verrez qu’elle est meilleure pour Blanc.
+
+**Variante 136** (pour Noir 165)
+
+[v1-136]
+
+Si Noir se renforce en 1 sans échanger d’abord 5 contre A (165 et Blanc 166 dans la partie), Blanc peut former un filet en 2.
+
+Noir ne peut pas couper en A, car Blanc fera atari en B ; le groupe noir marqué se retrouve donc soudain en grande difficulté et la partie est renversée.
+
+Ensuite...
+
+**Variante 137** (pour Noir 165) – 11 en a
+
+[v1-137]
+
+Si Noir continue en coupant en 7, Blanc jouera les coups de 8 à 12.
+
+Noir peut couper en 13 et combattre, mais les coups de Blanc 14 à 18 sont une excellente suite, et le groupe noir marqué sera capturé après que Blanc aura assuré sa vie avec 18.
+
+Si Noir joue en A au lieu de 15, suivent Blanc en Noir 15, Noir B et Blanc C. Les pierres noires marquées meurent quand même.
+
+**Variante 138** (pour Blanc 174)
+
+[v1-138]
+
+Si Blanc fait atari en 1 (au lieu de défendre en Noir 2), 2 est sévère et le dragon blanc marqué meurt avec les coups jusqu’à Noir 6.
+
+Si, au lieu de Blanc 3, Blanc joue en Noir 6, Noir joue en Blanc 5 et Blanc meurt quand même.
+
+## Battez le fer tant qu’il est chaud
+
+**Diagramme 30** (coups 175–200)
+
+[d1-30]
+
+*Ne perdez pas de temps, les retards ont des suites dangereuses ; entrez, criez aussitôt “Le Dauphin !”, puis passez la garde au fil de l’épée.*
+
+—William Shakespeare, *Henri VI, première partie, acte 3, scène 2*
+
+*Note de cette édition : le livre original n’indique pas de laquelle des trois parties d’Henri VI il s’agit.*
+
+Noir 175 entama une séquence de fin de partie en sente, et Blanc choisit de capturer Noir D au lieu de bloquer en Blanc 188.
+
+Sans perdre de temps, les conspirateurs de Noir se faufilèrent dans la ville de Blanc, en bas, déguisés en paysans. Puis, avec Noir 183, ils portèrent le coup de grâce de l’intérieur. Blanc ne pouvait pas capturer les deux pierres, car A et B étaient miai : il devint donc nécessaire de se renforcer en 184.
+
+Noir 187 était un autre coup de fin de partie en sente. Après que Blanc eut défendu jusqu’à 190, le plus gros coup de Noir était en A, mais il y avait un peu d’aji pour Blanc avec la coupe en C, si bien que Lee se renforça plutôt avec Noir 191.
+
+Blanc était vivant en haut à droite parce qu’il avait des yeux en Noir D et E. Si Noir essaie de capturer Blanc avec F, les coups de Blanc G à I rendent J et K miai.
+
+*Note de cette édition : dans le livre original, le point J de ce diagramme est imprimé comme un second G, et le texte dit « miai de G et K ».*
+
+Après Blanc 192, Noir dut se connecter par-dessous avec 195. Il échangea Noir 193 contre Blanc 194 en sente, car il comptait faire bientôt atari en B et tirer jusqu’à la dernière goutte des pierres marquées. Quand on sacrifie des pierres, il faut chercher à en extraire le plus de valeur possible avant qu’elles ne soient retirées du goban.
+
+Noir avait environ 15 points d’avance sur le goban (sans compter le komi) : jouer la sécurité était donc la meilleure politique à ce stade.
+
+**Variante 139** (pour Blanc 184)
+
+[v1-139]
+
+Si Blanc joue tenuki (par exemple en 1) au lieu de défendre en 3, Noir attaquera avec 2, 4 et 6.
+
+Faire des yeux en bas à droite est plus difficile qu’il n’y paraît : le groupe blanc marqué mourra donc après Noir 8.
+
+**Variante 140** (pour Blanc 184)
+
+[v1-140]
+
+Résister avec Blanc 7 ne change rien, car Noir peut tout de même se connecter par-dessous en 8.
+
+N’oubliez pas que Noir peut jouer en A en sente !
+
+Blanc est toujours en difficulté.
+
+## Rien à capturer ? Pensez à la fin de partie
+
+**Diagramme 31** (coups 201–250) – 234 en 225
+
+[d1-31]
+
+L’échange de Noir 209 contre Blanc 210 était inhabituel à ce stade, mais c’est le style de jeu de Lee Sedol. Même en fin de partie, il pense aux points vitaux.
+
+Blanc 222 était un élégant tesuji de fin de partie. Blanc avait dû analyser auparavant la position en bas à droite et conclure que Noir ne pouvait pas être capturé.
+
+Quand cela arrive, il faut réorienter mentalement son attention de la vie et de la mort vers les possibilités de fin de partie.
+
+Dans le cas présent, Blanc pouvait encore harceler le coin de Noir et réduire son territoire en sente jusqu’à 237. Si vous vous obstinez toujours à vouloir capturer des pierres, vous perdrez souvent des points, mais si vous envisagez aussi la fin de partie, vous découvrirez d’autres options.
+
+Malmener un groupe au point qu’il parvient tout juste à faire deux yeux est presque aussi satisfaisant que de le capturer.
+
+Avant de défendre en Noir 237, Noir échangea 235 contre Blanc 236 en sente. Blanc devait répondre, car Noir 235 menaçait de couper et de capturer une partie du groupe central de Blanc.
+
+Blanc aurait dû se servir de 250 pour se renforcer en A, en bas à gauche. S’il l’avait fait, Noir aurait ensuite joué en B.
+
+Gu ne défendit toutefois pas, parce qu’il était en retard et cherchait le moment d’abandonner.
+
+**Variante 141** (pour Noir 209)
+
+[v1-141]
+
+Le hane en sente de Noir 1 serait le coup de fin de partie habituel, mais dans le cas présent le résultat net est à peu près le même.
+
+**Variante 142** (pour Blanc 250)
+
+[v1-142]
+
+Après Noir 1 (251), la partie est terminée.
+
+Si Blanc joue hane en 2, Noir jouera hane en 3.
+
+On peut s’attendre à un ko après que Blanc a jeté une pierre dedans en A.
+
+**Variante 143** (pour Blanc 250)
+
+[v1-143]
+
+Si Blanc défend en 2, Noir créera un seki avec 3 et 5.
+
+Aucun des deux joueurs ne peut faire atari en A sans mettre ses propres pierres en atari.
+
+**Variante 144** (pour Blanc 250)
+
+[v1-144]
+
+Au lieu de A dans la variante précédente, Blanc dispose aussi d’un tesuji en 4. Il mène à un ko en Noir 5.
+
+Jouer Blanc 2 en B ne change rien de notable à l’une ou l’autre de ces variantes. Blanc doit toujours choisir entre le ko et le seki.
+
+C’est pourquoi Blanc abandonna après Noir 251 dans la partie.
+
+## Lee Sedol signe sa première victoire
+
+**Diagramme 32** (coup 251)
+
+[d1-32]
+
+**251 coups : Noir l’emporta par abandon.**
+
+Après Noir 251, il y aura soit un ko, soit un seki dans le coin inférieur gauche. Dans les deux cas, Blanc devrait abandonner. Voir les détails dans les variantes 142 à 144 (ci-dessus).
+
+Même si Blanc avait défendu le coin, Noir menait à ce stade de 16 points sur le goban.
+
+La partie fut passionnante et agréable à suivre, et elle ouvrit dignement le Jubango.
+
+La position de Blanc semblait un peu meilleure dans l’ouverture, mais Noir rattrapa son retard grâce à la coupe en 31 (A).
+
+Blanc 60 (B) était un coup de sonde joué au mauvais moment, et Lee ne manqua pas l’occasion de changer le cours de la partie avec Noir 61 (C). Ensuite, Noir prit l’initiative avec l’attaque qui commença à 71 (D).
+
+Blanc riposta avec vigueur et chercha à compliquer la partie avec 120 (E), mais il était trop tard. Lee géra très bien la partie après Blanc E, et Blanc ne semblait avoir aucune occasion de se redresser.
+
+Les parties de ce match bénéficiaient de temps de réflexion plus longs que la plupart des tournois professionnels de go de l’époque. Dans les parties lentes, il est très difficile de renverser la situation une fois qu’on est mené, car l’autre joueur a tout le temps de réfléchir avec soin aux moments critiques et de préserver son avance à travers les situations difficiles.
+
+Lee Sedol avait pris un bon départ, et les joueurs avaient maintenant un mois devant eux avant leur prochaine partie, à Pinghu.

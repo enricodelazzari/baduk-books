@@ -1,0 +1,291 @@
+# Janvier (5) : La beauté de l’omission
+
+**Diagramme 22** (coups 97–99)
+
+[d1-22]
+
+La poussée en Noir 97 était encore sente, et la descente en Blanc 98 était nécessaire.
+
+Le coup de chapeau en Noir 99 suivait la direction de jeu, en repoussant le groupe blanc marqué contre le puissant mur noir au centre. La stratégie de Noir consistait à prendre du profit en haut tout en veillant sur son groupe en bas à gauche, et en harcelant Blanc.
+
+Ce genre de haengma (le pas de l’éléphant, formé par le saut en diagonale de Noir A à 99) sert souvent à attaquer, mais il est particulièrement puissant quand Noir peut échanger B contre C en sente. Puisque B est sente, on peut imaginer qu’il est déjà sur le goban et voir dans Noir 99 une abstraction du saut de cheval (de B à 99).
+
+Il est de meilleur style d’omettre l’échange de B contre C et de jouer directement Noir 99, car cela laisse à Noir toutes les options ouvertes et rend sa position plus souple.
+
+**Variante 108** (pour Blanc 98)
+
+[v1-108]
+
+Si Blanc joue ailleurs après Noir A, Noir peut jouer les coups de 1 à 3, et tout le groupe blanc en bas à droite se retrouve en danger.
+
+La coupe en Blanc 4 aurait marché auparavant, mais à cause de Noir A, Blanc manque trop de libertés pour couper en B.
+
+Les pierres marquées sont capturées, et le reste du groupe blanc en bas à droite est lui aussi en difficulté.
+
+Au lieu de Blanc 6, couper en B mène à un ko, mais c’est un ko pique-nique pour Noir.
+
+**Variante 109** (pour Noir 99)
+
+[v1-109]
+
+Le chapeau en Noir 1 attaque dans la mauvaise direction.
+
+Noir peut développer la zone en haut à droite jusqu’à 7, mais il doit se soucier de son dragon marqué après Blanc 8.
+
+Blanc peut encore envahir ou réduire plus tard le moyo noir en haut à droite avec des coups comme A, B et C ; cette variante n’est donc pas prometteuse pour Noir.
+
+La différence entre les coups de chapeau en Noir 1 et en Blanc 2 est que le pas de l’éléphant en 2 (Noir 99 dans la partie) place le dragon noir marqué devant celui de Blanc et s’empare de la position dominante, tandis que Noir 1, dans cette variante, aide Blanc à s’échapper et à attaquer Noir.
+
+Noir 99, dans la partie, tire aussi un meilleur parti du mur noir que 1 dans cette variante, mais l’essentiel est de prêter attention à l’évolution du rapport de force entre les deux groupes faibles.
+
+**Variante 110** (pour Noir 99)
+
+[v1-110]
+
+Le saut de cheval en Noir 1 est d’ordinaire un puissant haengma d’attaque, mais ce n’est pas le meilleur coup dans cette situation.
+
+Blanc peut faire de la forme au centre jusqu’à 8, et le mur noir marqué risque de devenir un fardeau à mesure que sa force s’évapore.
+
+Quand vous avez une source de force qui n’est pas vivante par elle-même (généralement un mur sans yeux), vous devez vous méfier de ce genre de situation.
+
+En général, quand vous vous servez de votre mur pour attaquer, vous cherchez à faire l’une de ces deux choses :
+
+1. Idéalement, encercler le groupe adverse tout en connectant votre mur à d’autres pierres amies. Dans ce cas, vous vous connectez en contournant le groupe encerclé par l’extérieur, mais ce n’est pas toujours possible et cela peut se retourner contre vous si vous n’y prenez pas garde.
+
+2. À défaut, développer votre mur tout en attaquant, de façon qu’il ne puisse pas être encerclé. Le jeu de Noir dans le diagramme 23 (ci-dessous) en est un bon exemple.
+
+## L’homme riche ne doit pas chercher querelle
+
+**Diagramme 23** (coups 100–103)
+
+[d1-23]
+
+Noir continua d’attaquer naturellement avec 101 et 103. Noir 103 était un coup à double usage : il défendait le groupe noir marqué tout en privant Blanc de l’accès au potentiel d’yeux du bord du goban. Si un groupe faible parvient à atteindre le bord, il lui devient généralement plus facile de faire des yeux. Par conséquent, si vous pouvez confiner un groupe au centre, vous pouvez d’ordinaire prendre davantage de profit pendant qu’il assure lentement sa vie.
+
+Noir n’avait nul besoin d’essayer de capturer le dragon blanc, car son attaque mesurée suivait une voie plus sûre et plus fiable. C’est au joueur qui est en retard de prendre des risques, et les parties se renversent souvent quand nous nous obstinons à vouloir capturer un groupe. Comme le dit Lao Zi dans le *Dao De Jing* : « Se réjouir de la victoire, c’est prendre plaisir à tuer ; qui prend plaisir à tuer ne peut s’accomplir. »
+
+**Variante 111** (pour Blanc 100)
+
+[v1-111]
+
+Si Blanc sort en 1, Noir peut continuer d’attaquer avec 2. La suite jusqu’à Noir 4 est tout à fait satisfaisante pour Noir.
+
+Cette stratégie est patiente et souple ; Noir n’a pas besoin de s’intercaler et de couper tout de suite avec A, ce qui alourdirait sa position.
+
+Blanc peut encore jouer B ou C en sente : il y a donc ici du mauvais aji si Noir joue trop agressivement.
+
+L’allongement en D est sente pour Noir, car il vise ensuite à pousser en A, ce qui rend E et F miai.
+
+**Variante 112** (pour Noir 103)
+
+[v1-112]
+
+Noir pourrait aussi envisager d’attaquer avec les coups de 1 à 9.
+
+Bien qu’elle soit un peu mince, la forme constituée par Noir A, 1 et 9 est souvent utile pour attaquer ou encercler un groupe.
+
+Les échanges forçants de Noir 3, 5 et 7 alourdissent le groupe de Blanc, mais ils suppriment aussi de l’aji.
+
+Un joueur comme Lee Sedol répugnerait à dépenser ainsi de l’aji. Il ne le ferait que s’il était sûr de pouvoir capturer le groupe blanc.
+
+**Variante 113** (pour Noir 103) – 19 en 12
+
+[v1-113]
+
+Blanc conserve de l’aji avec la coupe en 10.
+
+Après les échanges de Blanc 10 à 20, Noir joue hane en 21 pour protéger son point de coupe (après 21, Noir peut répondre à Blanc A par les coups de B à H) et Blanc obtient le sente.
+
+Jusqu’à Blanc 32, le dragon central de Blanc est loin d’être capturé et la partie est devenue très compliquée.
+
+**Variante 114** (pour Noir 103) – 19 en 12
+
+[v1-114]
+
+Connecter immédiatement en Noir 25, au lieu de jouer en Blanc 28 comme dans la variante précédente, ne marche pas très bien non plus.
+
+La forme de Noir s’effondrera sous la force des coups de Blanc 26 à 30, et la poussée en 32 deviendra plus puissante qu’avant.
+
+Cette variante est inutilement risquée pour Noir.
+
+**Variante 115** (pour Noir 103)
+
+[v1-115]
+
+La coupe en Noir 11 est un dangereux excès de la part de Noir.
+
+L’atari de Blanc 12 et les coups jusqu’à 18 sont sente, et Blanc peut augmenter ses libertés avec 20 et 22.
+
+A et B sont miai pour Blanc : Noir doit donc choisir de sauver l’un ou l’autre de ses dragons marqués. Il ne peut pas sauver les deux.
+
+Lee envisagea probablement de combattre avec Noir C et D, mais jugea que le coup qu’il joua dans la partie était plus simple et plus clair, à cause du mauvais aji de Blanc 10.
+
+**Variante 116** (pour Noir 103)
+
+[v1-116]
+
+Il n’est pas facile pour Blanc de séparer Noir avec Blanc 10.
+
+Le double hane en Noir 15 est une riposte intéressante, et 19 rend A et B miai : les groupes noirs sont donc connectés.
+
+Blanc ne peut pas entamer un ko à présent, car ses deux pierres sont en atari.
+
+C’est un exemple peu courant, mais Noir 15 suit le principe qui veut qu’on sacrifie d’abord du côté le moins important.
+
+Jouer immédiatement l’atari en 19, au lieu de Noir 15, permet à Blanc d’entamer un énorme ko avec C. Noir peut encore esquiver avec l’atari en 15, mais Blanc D rapporte davantage.
+
+Si Blanc connecte en Noir 19 après que Noir a joué 15, Noir se connecte par-dessous avec Blanc 18 et le gain de Blanc est minime.
+
+## Traquez les faiblesses
+
+**Diagramme 24** (coups 104–110)
+
+[d1-24]
+
+Blanc sortit la tête avec 106, parce qu’il avait jugé que continuer à se débattre sur le côté droit ne ferait que laisser Noir consolider son territoire, comme prévu.
+
+Quand l’un de vos groupes est attaqué, vous devez traquer les faiblesses de la position adverse et chercher à les aggraver ou à les exploiter. Cette attitude vaut mieux que de ne penser qu’à fuir.
+
+La position de Noir était trop mince pour couper avec les coups de A à E (la variante 115 a montré le danger de ce genre de tactique) : Noir changea donc de cap avec 109 pour développer son moyo en haut à droite. Jouer Noir 109 en F restait possible, mais Lee estimait que 109 était plus gros à ce stade.
+
+Blanc 110 était un habile tesuji de sacrifice. Blanc voulait sacrifier cette pierre afin de réparer en sente ses points de coupe potentiels, avant de sortir.
+
+Après la partie, Lee dit regretter d’avoir omis l’échange de A contre B avant de jouer Noir 109, car celui-ci aurait empêché Blanc 110. Quoi qu’il en soit, la position restait favorable à Noir.
+
+**Variante 117** (pour Blanc 110)
+
+[v1-117]
+
+Si Blanc se contente de pousser en 1, il devra revenir défendre avec 3 après Noir 2 (pour empêcher Noir A).
+
+Noir 4 fait peser une puissante attaque en appui sur les pierres marquées, et la partie devient sans espoir pour Blanc.
+
+Le développement de Blanc est ici trop lourd et trop lent.
+
+## Sacrifiez des pierres pour gagner le sente
+
+**Diagramme 25** (coups 111–121)
+
+[d1-25]
+
+Blanc acheva son sacrifice d’une pierre jusqu’à 114 et s’échappa avec 116. Sacrifier Blanc A était une bonne idée, qui valut à Blanc un tempo au centre, mais cela rendit aussi le dragon noir plus fort.
+
+La pression de Noir en 117 était un exemple d’école d’attaque en appui, et Noir se satisfit de prendre du profit avec 119. Blanc n’avait guère d’autre choix que de se renforcer avec 118, ce qui laissait Blanc B à la merci de Noir.
+
+Comme nous l’avons vu dans la variante 92, la poussée de Blanc en Noir 119, suivie de Noir C et ainsi de suite, n’aurait fait que renforcer Noir aux dépens du groupe central de Blanc, déjà aux abois.
+
+Gu dit plus tard qu’à son avis la position jusqu’à Blanc 118 restait jouable, car Blanc pouvait encore avoir l’occasion de compliquer la partie, après avoir renforcé son groupe.
+
+Le dernier espoir de Blanc était de déclencher un combat compliqué en haut à droite, et 120 était une bonne façon de commencer. Noir poussa en 121, apparemment sûr de son fait pour ce combat.
+
+**Variante 118** (pour Noir 121)
+
+[v1-118]
+
+Couper en Noir 1 est également concevable, et Blanc jouera ensuite au contact en 2.
+
+Blanc devra finalement revenir défendre en 6, ce qui donne à Noir le temps de faire atari et de connecter avec 7 et 9.
+
+La partie se resserre toutefois jusqu’à Blanc 16 : ce n’est donc pas une très bonne option pour Noir.
+
+## Trouvez l’équilibre au milieu du chaos
+
+**Diagramme 26** (coups 122–133)
+
+[d1-26]
+
+Au lieu de reculer, Lee coupa avec Noir 123 et 125. La défense en Blanc 124 était efficace, car elle permettait ensuite à Blanc de jouer 128 et 130, et Noir 131 était la bonne technique pour défendre le dragon central de Noir. Certains lecteurs pourraient s’alarmer de cette évolution, mais pour Lee c’était le chemin le plus clair vers le succès. Un tel chaos apparent est l’essence même du go, et il possède son propre point d’équilibre, qu’il vous appartient de découvrir.
+
+Efforcez-vous de comprendre les relations entre les pierres, la manière dont forces et faiblesses se font contrepoids, et l’enchaînement naturel des causes et des effets dans le combat. Même si les vents du chaos peuvent sembler intimidants, vous trouverez la paix dans l’œil du cyclone. Que votre adversaire aille trop loin dans un moment d’avidité, et le plus léger des mouvements suffit à retourner son élan contre lui.
+
+**Variante 119** (pour Blanc 124)
+
+[v1-119]
+
+Si Blanc connecte en 1, Noir coupera avec 2 et la partie deviendra beaucoup plus facile pour Noir.
+
+Blanc veut compliquer la partie et guetter une occasion de la renverser. On peut considérer ceci comme un échec sur ce point.
+
+**Variante 120** (pour Noir 131)
+
+[v1-120]
+
+Si Noir fait atari en 1, Blanc allongera en 2.
+
+A et B sont ensuite miai pour Blanc, et le dragon central de Noir est en danger.
+
+**Variante 121** (pour Noir 133)
+
+[v1-121]
+
+Si Noir utilise 133 pour couper avec 1 et 3, Blanc jouera les coups de 4 à 8 en sente puis connectera en 10.
+
+Noir A est paralysé, et le groupe central de Noir est en difficulté.
+
+Il vaut la peine d’observer comment l’échange forçant de Blanc 6 contre Noir 7 prépare une défense contre Noir B.
+
+Si Noir joue B, Blanc peut répondre par C et opposer à D les coups de E à I. Blanc a ici l’intention de procéder à un échange.
+
+Même si Noir peut capturer trois pierres avec J, l’échange immédiat de K contre L exploite le manque de libertés pour protéger en sente le point de coupe en M.
+
+En conclusion, Noir sauve ses pierres marquées avec les coups de B à L, mais il le fait aux dépens de son groupe du haut et de celui du coin supérieur droit. Cela rend Noir 1 et 3 inutiles.
+
+## Les apparences peuvent être trompeuses
+
+**Diagramme 27** (coups 134–139)
+
+[d1-27]
+
+*La vérité n’est pas toujours belle, et les belles paroles ne sont pas toujours la vérité.*
+
+—Lao Zi, *Dao De Jing*
+
+Blanc 138 avait l’air d’un tesuji tranchant, mais simplifier la partie avec Noir 139 suffisait à Noir.
+
+Même si Blanc pouvait ensuite attaquer les pierres noires marquées, elles étaient plus fortes qu’elles ne le paraissaient.
+
+**Variante 122** (pour Noir 137)
+
+[v1-122]
+
+Si Noir se contente de s’occuper de son groupe du haut, avec 1, Blanc combattra avec les coups de 2 à 8 et entraînera les groupes marqués dans une course aux libertés.
+
+Cette variante est très compliquée, ce qui est exactement ce que veut Blanc.
+
+**Variante 123** (pour Blanc 138)
+
+[v1-123]
+
+Quand Noir fit un peep en Noir A, Blanc aurait dû connecter en 1. Dans ce cas, se renforcer en Noir 2 resterait bon pour Noir.
+
+Noir et Blanc peuvent tous deux vivre en haut avec les coups jusqu’à 15. Le résultat en haut à droite est assez semblable à celui de la partie, mais le résultat d’ensemble est meilleur pour Blanc.
+
+C’eût été la meilleure option pour Blanc.
+
+**Variante 124** (pour Blanc 138)
+
+[v1-124]
+
+Noir pourrait être tenté d’essayer quelque chose comme 2.
+
+Noir 2 déstabilise le groupe blanc marqué tout en préparant une solide résistance contre 3 et 5.
+
+Cependant...
+
+**Variante 125** (pour Blanc 138)
+
+[v1-125]
+
+Blanc peut encore mettre Noir sous pression avec Blanc 3 et sacrifier les pierres de coupe en sente (après les avoir d’abord agrandies avec 13).
+
+Noir doit prendre le temps de capturer les pierres de coupe blanches avec Noir 20, pour éviter une course aux libertés difficile.
+
+Après que Blanc a assuré sa vie avec 23, on voit que l’attaque ratée de Noir lui fait perdre des points.
+
+**Variante 126** (pour Noir 139)
+
+[v1-126]
+
+Si Noir coupe immédiatement en 1, Blanc répondra par 2 et 4.
+
+Les échanges de Noir 1 à Blanc 4 sont mauvais pour Noir.

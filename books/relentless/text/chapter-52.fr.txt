@@ -1,0 +1,315 @@
+# Mai (3) : Feignez à l’est, attaquez à l’ouest
+
+**Diagramme 9** (coups 34–39)
+
+[d5-9]
+
+Blanc feinta à gauche avec 34, mais il lorgnait en fait indirectement Noir A. Noir, bien sûr, connaissait le plan de Blanc et défendit en Noir 37, mais Blanc 38 fut la compensation de Blanc.
+
+Blanc pouvait aussi jouer 38 en B (pour empêcher Noir 39). Dans les deux cas, Blanc était en tête jusqu’à Noir 39.
+
+**Variante 52** (pour Noir 37)
+
+[v5-52]
+
+Si Noir défend le côté gauche avec 1, Blanc pressera Noir A vers le bord avec Blanc 2 et réduira la zone de Noir en haut.
+
+La pression avec Blanc 2 est une souple alternative à une invasion aux alentours de Noir 7. La suite jusqu’à Blanc 10 exploite la force des pierres marquées, tout en évitant de les vider de leur puissance dans une bataille prolongée.
+
+Jusqu’à Blanc 10, le potentiel de Noir en haut a été effacé et Noir B est pratiquement un coup gaspillé. Dans le même temps, les pierres marquées de Blanc sont devenues plus fortes.
+
+**Variante 53** (pour Noir 37)
+
+[v5-53]
+
+Noir ne peut pas facilement couper et combattre avec des coups comme 7, car la position de Blanc est plus forte que celle de Noir dans cette partie du goban.
+
+Jusqu’à Blanc 12, les pierres marquées de Noir sont plus ou moins capturées, et Noir a obtenu peu de chose en compensation.
+
+**Variante 54** (pour Noir 37)
+
+[v5-54]
+
+Pousser vers le centre avec Noir 3 peut sembler intimidant, mais Blanc a toujours un temps d’avance sur Noir de Blanc 4 à 10.
+
+Même si Noir isole le groupe blanc en haut à gauche, il ne peut mettre sa force à profit d’aucune manière concrète, et les coups de Noir 3 à 9 finissent par n’occuper que des points neutres.
+
+Par exemple, Noir 13 n’aboutit à rien, car les coups de Blanc 14 à 20 rendent A et B miai. La variante 49 montre pourquoi Noir B échoue.
+
+Au lieu de Blanc 4, Blanc en Noir 5 est également possible et conduit à une autre partie, avec de nombreuses variantes compliquées.
+
+**Variante 55** (pour Noir 37)
+
+[v5-55]
+
+Sauter vers l’extérieur avec Noir 1 (au lieu du saut de cheval en 37) paraît normal, mais Lee ne joua pas là.
+
+Il semble qu’il s’inquiétait d’une invasion potentielle de Blanc en A plus tard.
+
+Pour l’instant, Blanc répondra en 2, ce qui accroît la force du groupe blanc en haut à gauche et lui donne plus de latitude pour envahir et combattre par la suite.
+
+Après avoir envahi en A, Blanc a par exemple de bonnes suites en B, C et D.
+
+**Variante 56** (pour Noir 39)
+
+[v5-56]
+
+Dans la partie, Noir laissa son groupe en haut à gauche dans une position précaire et envahit en A (39).
+
+Au sens local, Noir 1 est le bon coup, mais Blanc assurera volontiers le coin avec 2 et aura réussi à jouer à la fois Blanc B et 2.
+
+Blanc est largement en tête dans cette variante et solide partout : on voit donc que la stratégie l’emportait sur la tactique – elle exigeait de Noir qu’il envahisse immédiatement en A.
+
+## Faites l’inattendu, attaquez qui n’est pas prêt
+
+**Diagramme 10** (coups 40–48)
+
+[d5-10]
+
+La soudaine invasion de Noir en Noir A (39) et son jeu sévère jusqu’à 47 convenaient bien à la situation.
+
+Surtout quand vous êtes en retard, vous devez chercher sans cesse un moyen de modifier l’état des choses en votre faveur. Mais si vous en faites trop, vous serez écrasé : il vous faut donc attendre votre heure.
+
+Comme nous l’avons déjà vu, le saut de cheval géant (marqué) et l’invasion de Noir en Noir A se rencontrent souvent, et la suite de Blanc 40 à 42 est la meilleure réponse dans la plupart des cas. Barrer le coin avec Blanc 44 était une décision appropriée dans cette partie, car le coin avait de la valeur et Blanc n’avait pas beaucoup de potentiel au centre.
+
+Lee choisit de compliquer la position avec Noir 45 et 47 parce qu’il était en retard. Couper en Blanc 48 était la réponse la plus forte et la meilleure pour Blanc.
+
+Il faut être patient, mais vous ne pouvez pas vous contenter de jouer normalement quand vous êtes en retard. Si vous continuez ainsi trop longtemps, vous perdrez.
+
+« Faites l’inattendu, attaquez qui n’est pas prêt » est un proverbe stratégique de la Chine ancienne. Zhuge Liang l’emploie dans le roman librement historique *Histoire des Trois Royaumes*, mais il lui est probablement antérieur.
+
+**Variante 57** (pour Blanc 42)
+
+[v5-57]
+
+Blanc peut aussi envisager de jouer les coups de 1 à 7, mais Noir malmènera alors Blanc en bas également, en commençant par Noir 8 et 10.
+
+En général, abandonner la pierre en Blanc A n’est pas une bonne idée, car cette suite échange de l’influence au centre contre un petit territoire au bord, et Noir prend le sente.
+
+**Variante 58** (pour Blanc 44)
+
+[v5-58]
+
+L’allongement en Blanc 1 est une erreur dans cette situation.
+
+Noir peut facilement vivre dans le coin jusqu’à 6, et Blanc doit encore jouer un coup de plus pour empêcher Noir de couper en A.
+
+**Variante 59** (pour Noir 45)
+
+[v5-59]
+
+Normalement, Noir est satisfait de 1 et 3, mais ici ces coups permettent à Blanc de fermer le bas et de simplifier la partie avec les coups de 6 à 10. Ce résultat est bon pour Blanc.
+
+Il vaut la peine de noter Blanc 6 – une technique de fin de partie pour achever le territoire de Blanc en bas –, plus raffinée que de jouer simplement en A.
+
+Si Noir ne défend pas en 7, Blanc peut réduire en sente le coin de Noir avec Blanc B, Noir C, Blanc 10, Noir 9 et les coups de D à G.
+
+**Variante 60** (pour Blanc 48)
+
+[v5-60]
+
+Si Blanc connecte en 1, Noir percera en bas avec 2 et 4.
+
+Noir pourra soit presser le coin en A plus tard, soit sauver ses pierres marquées avec les coups de B à D.
+
+**Variante 61** (pour Blanc 48)
+
+[v5-61]
+
+Si Blanc capture simplement la pierre de coupe avec 1, Noir sera content de faire double atari en 2 et de capturer Blanc A avec Noir 4.
+
+Connecter en B sera aussi sente pour Noir plus tard, car il peut viser ensuite la coupe en C.
+
+Cela donne à Noir un meilleur résultat que la variante 59.
+
+## La conservation des pierres
+
+**Diagramme 11** (coups 49–53)
+
+[d5-11]
+
+Allonger en Noir 49 était le seul coup, et connecter en Blanc 52 était raisonnable. Noir 53 fut un nouveau sacrifice. Ne vous inquiétez pas de sacrifier des pierres au go. Avec un jeu correct, leur énergie se conserve généralement, car elles se transforment ailleurs en coups sente ou en menaces de ko (bien que ce ne soit pas une loi physique !).
+
+**Variante 62** (pour Noir 49)
+
+[v5-62]
+
+Si Noir échange l’atari en 1 puis fait double atari avec 3, le résultat est très différent de la variante précédente.
+
+Blanc a joué en A au lieu de B, et cela fait une énorme différence en termes d’efficacité, car Blanc économise un coup.
+
+**Variante 63** (pour Noir 49) – 6 en a
+
+[v5-63]
+
+Descendre en Noir 1 ne marche pas, car Blanc peut enfermer Noir avec Blanc 2.
+
+Une fois que Blanc a connecté en 6 (a), Noir s’effondre.
+
+**Variante 64** (pour Blanc 52)
+
+[v5-64]
+
+Couper en Blanc 1 pour provoquer 3 est souvent une meilleure technique, mais cela ne marche pas ici.
+
+Noir 4 est un habile haengma (très semblable à Blanc 1). Il met en place un double escalier, et Noir 10 piège les pierres de coupe marquées de Blanc.
+
+Noir est ravi du résultat jusqu’à 10.
+
+**Variante 65** (pour Blanc 52)
+
+[v5-65]
+
+Faire un coude en Blanc 7 paraît meilleur, mais le résultat est à peu près le même après que Noir a joué hane en 8.
+
+Noir n’aura aucun problème pour capturer les pierres blanches en escalier, car il peut au besoin presser en sente avec les coups de A à C.
+
+**Variante 66** (pour Blanc 52)
+
+[v5-66]
+
+Blanc 7 est une autre façon de résister à un double escalier.
+
+Noir jouera pour rétablir le double escalier avec 10, mais Blanc 11 est un brillant brise-escalier qui brise les deux à la fois.
+
+Ce tesuji (Blanc 11) s’appelle *zhen shen tou* en chinois, ce qui signifie « presser la tête divine ».
+
+Malgré le brillant tesuji de Blanc, le résultat jusqu’à Noir 24 est bon pour Noir. Les pierres marquées de Blanc sont devenues faibles et isolées, et ses pierres du centre sont lourdes.
+
+La stratégie l’emporte sur la tactique : Blanc ne peut donc pas jouer 11.
+
+**Variante 67** (pour Noir 53)
+
+[v5-67]
+
+Connecter en Noir 1 est mou, car cela laisse à Blanc le temps de capturer avec 2.
+
+Cela annule l’aji de Noir dans le point de coupe en A, tout en capturant les pierres marquées. Blanc répondra désormais à A en B, plutôt qu’en C.
+
+Une fois que Noir a perdu son moyen de pression sur le groupe blanc en bas à gauche, ses pierres du bas deviennent lourdes et rigides.
+
+## Agrandissez le sacrifice
+
+**Diagramme 12** (coups 54–60)
+
+[d5-12]
+
+Noir ajouta une pierre à son sacrifice avec 55. Il savait que les deux pierres seraient capturées, mais il voulait pousser Blanc à se débattre jusqu’à 60, afin de renforcer ses pierres du centre.
+
+La connexion solide de Blanc 60 était un coup important, qui mérite d’être noté.
+
+**Variante 68** (pour Blanc 60)
+
+[v5-68]
+
+Le triangle vide en Blanc 1 est la technique normale, car il réduit plus vite les libertés de Noir et maximise le territoire de Blanc dans le coin.
+
+C’est pourtant une erreur dans cette situation, car il réduit aussi les libertés de Blanc.
+
+Noir peut maintenant bloquer en 2 en sente, et la différence est notable. Noir peut capturer Blanc A avec une bonne forme jusqu’à Noir 6.
+
+**Variante 69** (pour Blanc 60)
+
+[v5-69]
+
+Blanc aimerait ruiner la forme de Noir avec Blanc 3 avant de défendre en bas.
+
+Si Noir fait ensuite atari en A, Blanc pressera en sente avec les coups de B à E, mais Noir 4 est une façon simple de résister. Noir gagne la course aux libertés jusqu’à 6 : Blanc 3 est donc un coup excessif.
+
+Comme nous le verrons sous peu, cela ne serait pas arrivé si Blanc s’était contenté de connecter avec 1 en 5 (comme dans la partie).
+
+## N’arrêtez pas de lire à la première difficulté
+
+**Diagramme 13** (coups 61–62)
+
+[d5-13]
+
+Feindre un filet avec Noir 61 était un haengma délicat, qui occupait le point vital. Même s’il ne semble pas marcher, il était plus efficace que de faire atari en A ou en B. Blanc 62 rendit B et C miai. N’arrêtez pas de lire à la première difficulté. Il faut persévérer pour découvrir la vérité.
+
+**Variante 70** (pour Noir 61) – 7 en a
+
+[v5-70]
+
+Noir n’a pas le temps de bloquer en 1, car Blanc peut presser avec les coups de 2 à Noir 7 (en a).
+
+C’est possible parce que les pierres marquées ont une liberté de plus que dans la variante précédente.
+
+Jusqu’à Blanc 12, le groupe de Noir est lourd et subit une attaque. Même si Noir a transpercé la forme de Blanc avec Noir 9 et 11, il s’est aussi donné au passage une mauvaise forme : c’est un prêté pour un rendu.
+
+**Variante 71** (pour Blanc 62)
+
+[v5-71]
+
+Sortir la pierre marquée avec Blanc 1 et 3 est possible, mais lourd.
+
+Noir a maintenant le temps d’échanger 6 contre Blanc 7 en sente, et peut connecter solidement en Noir 8.
+
+Il est difficile à Blanc de gérer ses trois pierres de coupe au centre et, à la différence de la variante précédente, Blanc a de nouveau deux groupes faibles (comme dans la variante 66).
+
+## Gardez toutes les options ouvertes
+
+**Diagramme 14** (coups 63–66)
+
+[d5-14]
+
+Lee choisit de ne pas jouer pour l’instant en Blanc 66 ni en A, et se connecta le long du bord avec Noir 65. Cela gardait à Noir des options ouvertes pour la suite, et lui permettait de voir comment les choses évoluaient avant de choisir entre Blanc 66 et A.
+
+Du moment que Noir avait joué 65, Blanc 66 devenait un coup raisonnable, pour des raisons subtiles. Nous verrons pourquoi dans un instant.
+
+**Variante 72** (pour Noir 65)
+
+[v5-72]
+
+Si Noir échange 1 contre Blanc 2 avant de jouer Noir 3, Blanc fera de la forme avec 4.
+
+Blanc peut ensuite sortir vers le centre ou lancer un ko avec les coups de A à G.
+
+**Variante 73** (pour Noir 65)
+
+[v5-73]
+
+Capturer la pierre de coupe avec Noir 1 est un peu lourd.
+
+Blanc peut faire atari en 4 puis attaquer avec 6. Cette perspective ne plaisait pas à Lee.
+
+**Variante 74** (pour Blanc 66)
+
+[v5-74]
+
+Si Blanc joue le saut de cheval en 1 (après Noir A), Noir en saura davantage sur la partie après avoir vu Blanc 1 : il choisira donc Noir 2 et 4.
+
+Comme Blanc a déjà dépensé un coup en 1, lui laisser un coup sente en B n’a plus autant d’importance.
+
+Si Blanc 1 est plutôt en B, Noir C rend Blanc 3 et D miai.
+
+Jusqu’à Noir 4, le développement de Blanc est plus lent que dans la variante précédente.
+
+**Variante 75** (pour Blanc 66)
+
+[v5-75]
+
+Si Blanc essaie de combattre avec 1, Noir peut échanger 2 contre Blanc 3 en sente, avant de sortir jusqu’à Noir 6.
+
+Après Noir 6, si Blanc fait atari en A, Noir connecte en B. Si Blanc coupe en B, Noir C capture.
+
+Les pierres marquées de Blanc sont en difficulté : cette variante n’est donc pas bonne pour Blanc.
+
+**Variante 76** (pour Blanc 66)
+
+[v5-76]
+
+Comme Blanc a décidé de sacrifier ses pierres marquées (avec 66 dans la partie), il pourrait envisager de chercher d’abord à créer un peu d’aji de ko avec 1.
+
+Malheureusement pour Blanc, cela ne se passera pas comme prévu.
+
+Noir peut résister en échangeant 2 contre Blanc 3 en sente. Ensuite, Noir prend le point vital avec 6, ce qui rend Blanc 7 et Noir 8 miai. Avec Noir 12, les pierres de coupe de Blanc sont capturées en escalier.
+
+**Variante 77** (pour Blanc 66)
+
+[v5-77]
+
+Si Blanc fait atari en 3, Noir peut percer en sente la forme de Blanc avec Noir 4.
+
+Après que Blanc a défendu en 7, Noir 8 est un coup sévère au point vital, et les pierres marquées de Blanc flottent jusqu’à Noir 10.
+
+Cette variante est favorable à Noir.

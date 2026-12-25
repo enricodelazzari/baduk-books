@@ -1,0 +1,305 @@
+# Avril (4) : Qui sonde trouve
+
+**Diagramme 18** (coups 102–120)
+
+[d4-18]
+
+Lee regretta Blanc 102 et déclara plus tard que c’était une erreur. Blanc aurait dû jouer en A, et Noir 113 n’aurait alors eu rien de spécial.
+
+La combinaison de Blanc 110 et 112 était une autre petite erreur. Sauter au point de Noir 119 aurait été meilleur.
+
+Le tranchant de Noir 113, affûté comme un rasoir, accrocha la lumière au moment où la pierre frappa le goban. Lee ne s’attendait pas à ce coup et dut parer en catastrophe. Blanc 114 était la meilleure réponse, mais elle n’aida pas beaucoup Blanc.
+
+Le coup de maître de Noir 113 obligea Blanc à défendre en 120, si bien que Noir garda le sente. Tout cela découlait du merveilleux coup de sonde en Noir B. Avec un peu de patience, Noir put récolter les fruits de son travail antérieur.
+
+**Variante 84** (pour Blanc 110)
+
+[v4-84]
+
+Blanc devrait sauter en 1 au lieu de jouer le 110 de la partie.
+
+Noir malmènera le groupe blanc en bas à droite avec Noir 2, 4 et 6, mais la partie reste très serrée.
+
+Après Noir 6, Blanc peut jouer tenuki – il aura réussi à défendre en bas à droite en sente une fois de plus.
+
+**Variante 85** (pour Noir 113)
+
+[v4-85]
+
+Si Noir joue au contact en 1 (au lieu du 113 de la partie), Blanc jouera hane en 2.
+
+Si Noir essaie alors de jouer en 7, Blanc peut allonger en 8 et capturer sa pierre.
+
+C’est tout différent du résultat de la partie.
+
+**Variante 86** (pour Noir 113)
+
+[v4-86]
+
+Si Noir coiffe simplement en 1, Blanc réduira la zone centrale de Noir jusqu’à Blanc 8, et la partie sera légèrement meilleure pour Blanc.
+
+**Variante 87** (pour Blanc 114)
+
+[v4-87]
+
+Voyons pourquoi Noir A (113 ci-dessus) était un coup brillant.
+
+Si Blanc répond à Noir A avec Blanc 1 et 3, Noir déclenchera une redoutable combinaison avec les coups de 4 à 10.
+
+Noir 10 rend B et C miai, et Blanc est en difficulté.
+
+Si Blanc joue 7 en Noir 10, Noir en Blanc 7 suffit.
+
+Si, au lieu de Blanc 9, Blanc défend le coin en Noir 10, Noir fait irruption dans le territoire blanc avec 9.
+
+**Variante 88** (pour Blanc 114)
+
+[v4-88]
+
+Si Blanc répond à Noir 4 avec Blanc 5, Noir gagnera énormément de points au centre jusqu’à 10.
+
+**Variante 89** (pour Blanc 114)
+
+[v4-89]
+
+L’allongement en Blanc 1 est la tentative de résistance la plus forte de Blanc, mais Noir percera tout de même jusqu’à 16.
+
+Si, au lieu de Blanc 15, Blanc sauve le côté gauche en jouant en Noir 16, Noir allongera en Blanc 15, rendant A et B miai.
+
+Si Blanc utilise 7 pour reculer en Noir 10, Noir coupe quand même en 8, et Blanc ne peut capturer aucune pierre noire.
+
+Si Blanc 9 connecte en Noir 10, Noir poussera en C et les pierres de coupe de Blanc (la pierre marquée et Blanc 1) seront en danger.
+
+**Variante 90** (pour Blanc 120)
+
+[v4-90]
+
+Après Noir 119 (en Noir A), Blanc défendit dans la partie avec 120 en B.
+
+Si Blanc pousse plutôt en 1, Noir peut de nouveau faire un peep en 2, une pince en 4 et un pincement avec 6.
+
+Si Blanc essaie de résister, Noir capturera les pierres blanches du coin jusqu’à Noir 12.
+
+Le moment et l’emplacement de Noir 4 sont très importants, comme nous le verrons dans un instant.
+
+**Variante 91** (pour Blanc 120)
+
+[v4-91]
+
+Blanc peut gagner des libertés en poussant vers l’extérieur avec des atari, de 11 à 17, puis en connectant en 19.
+
+Cependant, Noir 20 est un point vital et 28 est un tesuji de course aux libertés. Blanc 29 empêche Noir de faire deux yeux, mais Noir gagne des libertés dans l’échange.
+
+Noir finira par gagner cette course aux libertés.
+
+Même si Blanc essaie de lancer un ko avec les coups de A à C, tout ira bien pour Noir tant qu’il se contente de remplir les libertés de Blanc de l’extérieur avec ceux de D à F.
+
+**Variante 92** (pour Blanc 120)
+
+[v4-92]
+
+La pince de Noir en Blanc 9, dans les variantes précédentes, était très importante, car Noir 4 et 8 ne marchent pas.
+
+Si Noir continue avec 10 et 12, Blanc peut capturer les pierres noires du coin avec la suite jusqu’à Blanc 23.
+
+## L’épaisseur paie encore en fin de partie
+
+**Diagramme 19** (coup 121)
+
+[d4-19]
+
+La partie bascula quand Noir bloqua en 121. Comptons pour voir quelle était l’avance de Noir.
+
+**Noir :**
+
+Côté droit : 48, du côté inférieur jusqu’au centre : 25, et le côté supérieur : 4.
+
+Total : *77 points*.
+
+**Blanc :**
+
+Côté gauche : 54, côté supérieur : 6, côté inférieur : 10, et komi 7,5.
+
+Total : *77,5 points*.
+
+La partie paraît encore très serrée, mais Noir a davantage de potentiel au centre et peut s’attendre à gagner plus de points que Blanc en fin de partie. C’est que les pierres noires sont globalement plus fortes, ce qui joue en faveur de Noir et lui accorde des points invisibles.
+
+Autrement dit, Noir peut menacer et harceler Blanc davantage que Blanc ne peut le harceler. Ces points invisibles se concrétiseront donc en points réels en fin de partie.
+
+Si tout cela n’est pas encore parfaitement clair, ne vous inquiétez pas. Nous verrons Noir malmener Blanc pendant tout le reste de la partie, et comment l’épaisseur opère sa magie en fin de partie.
+
+## Prenez le chemin le moins fréquenté, surtout quand vous êtes en retard
+
+**Diagramme 20** (coups 122–144)
+
+[d4-20]
+
+Lee se renforça avec Blanc 124, mais il était déjà en retard.
+
+Noir fit atari en 125, et se diriger vers le centre avec Blanc 126 était la bonne idée pour Blanc.
+
+Il choisit de continuer vers le centre avec Blanc 128 et 130. Cette voie rendait la fin de partie plus compliquée. Quand on est en retard, il est payant de chercher des variantes intéressantes plutôt que des suites faciles à prévoir.
+
+Blanc isola le groupe noir du haut jusqu’à Blanc 142, avec l’intention de gagner quelques points en le malmenant. Ce n’était pourtant pas facile, car Blanc devait aussi se soucier de ses propres faiblesses.
+
+**Variante 93** (pour Blanc 124)
+
+[v4-93]
+
+Au lieu du Blanc 124 de la partie, Blanc pourrait aussi allonger en 1.
+
+La partie reste très serrée, mais elle est légèrement meilleure pour Noir.
+
+**Variante 94** (pour Blanc 126)
+
+[v4-94]
+
+Si Blanc coupe avec 1 et 3, au lieu de pénétrer dans la zone centrale de Noir avec A (Blanc 126), Noir sacrifiera en sente et construira un immense territoire au centre.
+
+Noir 8 est un joli tesuji au milieu de cette suite. Il rend Blanc 9 et Noir 10 miai.
+
+**Variante 95** (pour Blanc 130)
+
+[v4-95]
+
+Si Blanc sauve ses pierres marquées avec 1, Noir défendra la zone centrale avec 4.
+
+C’est encore légèrement meilleur pour Noir. La différence est d’environ 1,5 point.
+
+**Variante 96** (pour Blanc 144)
+
+[v4-96]
+
+Localement, l’espace vital de Noir en haut peut sembler instable, mais il y a dans cette position un aji qui fait que le groupe noir est déjà vivant.
+
+Si Blanc essaie d’attaquer avec 1, la coupe en Noir 2 est un charmant tesuji. Noir 6 devient sente, si bien que Noir peut facilement vivre jusqu’à 8.
+
+**Variante 97** (pour Blanc 144)
+
+[v4-97]
+
+Si Blanc essaie de résister avec 3, Noir peut contre-attaquer et détruire la forme d’œil de Blanc en sente jusqu’à 15.
+
+Noir n’aura toujours aucun problème pour vivre, car 14 fait un demi-œil en sente.
+
+Après Noir 16, A et B sont miai pour Noir et Blanc est en grande difficulté.
+
+## Même les pierres mortes gardent de la valeur
+
+**Diagramme 21** (coups 145–157)
+
+[d4-21]
+
+Blanc 146 rendit caduque la variante précédente, et Noir dut vivre jusqu’à 149. Défendre en Noir 157 était nécessaire aussi, car Blanc A gardait encore un peu de vie. Cela signifiait que Blanc 154 et 156 étaient sente.
+
+**Variante 98** (pour Noir 157) – 14 en 8
+
+[v4-98]
+
+Si Noir ne défend pas le coin inférieur droit et joue plutôt en 1 ou ailleurs, Blanc peut mobiliser Blanc A avec 2, 4 et 6.
+
+La suite jusqu’à Blanc 12 montre une bonne technique pour réduire les libertés de Noir dans le coin, et Blanc 14 (en 8) est un tesuji qui rend 10 et B miai.
+
+Tout le coin de Noir est capturé jusqu’à Blanc 14 : Noir devrait donc transiger après Blanc 2.
+
+## Malmenez les groupes faibles et rackettez leur argent de poche
+
+**Diagramme 22** (coups 158–173)
+
+[d4-22]
+
+Le hane de Blanc 162 était un gros coup de fin de partie en sente inversé, qui valait cinq points. Blanc gagna les quatre points marqués à l’intérieur de son territoire (en empêchant le hane sente de Noir en Blanc 164) et Noir perdit un point en 163.
+
+En règle générale, les coups en sente inversé ont la même valeur que le coup sente qu’ils empêchent.
+
+Noir malmena Blanc avec Noir 167. Lee ne put sauver ses trois pierres et dut plutôt défendre en Blanc 170.
+
+Blanc 172 était lui aussi inévitable, et Noir racketta l’argent de poche de Blanc avec Noir 173 (les pierres marquées d’un carré).
+
+De Noir 167 à 173, on voit clairement la force de l’épaisseur en fin de partie. Observez comme le territoire de Blanc céda inévitablement devant le harcèlement implacable de Noir, soutenu par son épaisseur. La partie était pratiquement terminée.
+
+**Variante 99** (pour Blanc 162)
+
+[v4-99]
+
+Si Blanc joue plutôt en 3, le hane de Noir 4 sera ennuyeux pour Blanc.
+
+Reculer en Blanc 5 est le coup correct, mais Noir a fortement réduit le coin de Blanc en sente.
+
+Jusqu’à Blanc 9, on voit ce qui justifie les points marqués dans le diagramme ci-dessus. Dans cette variante, le territoire de Blanc est plus petit de quatre points et celui de Noir plus grand d’un point.
+
+Noir gagne clairement la partie après 6.
+
+**Variante 100** (pour Blanc 162) – 9 en 4
+
+[v4-100]
+
+Si Blanc joue hane en 5 et ne veut pas disputer un ko, Noir peut vivre dans le coin avec les coups de 6 à 12.
+
+Comme le territoire de Noir en bas n’est pas grand et qu’il est très épais, Blanc est le perdant de cette affaire.
+
+Blanc ne peut espérer qu’échanger A contre B en sente plus tard, et Blanc ne pourra rien capturer avec C.
+
+Si la zone du bas était un grand territoire précieux, et qu’il n’était pas possible de répondre à A en B, un tel échange pourrait alors être acceptable pour Blanc.
+
+Si, au lieu de Blanc 11, Blanc joue en D, alors Noir en Blanc 11, Blanc E, Noir A, Blanc en Noir 8 et Noir F écrasent Blanc.
+
+**Variante 101** (pour Blanc 162) – 10 en 4
+
+[v4-101]
+
+Blanc peut résister en 9 et lancer un ko, mais c’est un ko pique-nique pour Noir.
+
+**Variante 102** (pour Blanc 170)
+
+[v4-102]
+
+Si, au lieu du Blanc 170 de la partie, Blanc sauve les trois pierres avec 1, Noir pressera en sente jusqu’à Blanc 9.
+
+Blanc devra encore capturer plus tard (en A et B) les deux pierres de coupe, la pierre marquée et Noir 2 : son territoire s’effondrera donc comme un sac en papier.
+
+Noir gagne d’environ 2,5 points à ce stade.
+
+**Variante 103** (pour Blanc 172)
+
+[v4-103]
+
+Après Noir A (171), si Blanc essaie de sauver ses trois pierres avec 1, Noir jouera 2 et 4 en sente, avant de couper en 6.
+
+Le groupe marqué de Blanc n’a qu’un œil : la partie est donc finie.
+
+**Variante 104** (pour Blanc 172)
+
+[v4-104]
+
+Même si Blanc connecte en 5, Noir capturera tout simplement une pierre avec 6.
+
+Blanc ne peut pas sauver toutes ses pierres, car A et B sont miai pour Noir.
+
+## Gu Li revient à égalité
+
+**Diagramme 23** (coups 174–179)
+
+[d4-23]
+
+**179 coups : Noir l’emporta par abandon.**
+
+Noir gagnait de 3,5 points à ce stade, et Lee abandonna. Le score du Jubango était désormais de 2–2, et Gu Li était sur une série de victoires.
+
+Cette partie fut bien paisible pour une partie entre Gu Li et Lee Sedol, mais en y regardant de près, on voit qu’il y avait de nombreux conflits subtils sous la surface. Ils ne furent pas joués parce que les deux joueurs lisaient loin, mais vous découvrirez bien des variantes intéressantes en étudiant la partie avec soin.
+
+Les joueurs commencèrent par un nouveau schéma jusqu’à Noir 27 (A), et la partie resta bien équilibrée jusqu’à 75 (B).
+
+Lee joua quelques coups trop prudents avec Blanc 76 (C) et 82 (D), et Gu prit l’initiative avec Noir 83 (E) et 85 (F).
+
+Noir 113 (G) fut le coup gagnant, et Gu ne laissa ensuite à Lee aucune chance de revenir.
+
+Ce fut une partie qui ne ressemblait ni à Lee ni à Gu. Premièrement, il n’y eut aucun combat à outrance. Deuxièmement, l’ouverture était jouable pour les deux, et Lee pensait être en tête en milieu de partie (quand il joua Blanc C et D). Troisièmement, Gu prit l’avantage près de la ligne d’arrivée et sa fin de partie fut excellente.
+
+D’habitude, Lee est en retard à la sortie de l’ouverture et revient sur Gu en fin de partie, mais cette fois Gu ne le permit pas.
+
+C’était la quatrième défaite consécutive de Lee contre Gu (en comptant les parties d’autres compétitions). Jamais auparavant l’un de ces deux joueurs n’avait remporté quatre victoires d’affilée contre l’autre : la partie suivante était donc très importante. Si Lee ne parvenait pas bientôt à renverser le cours du match, la situation deviendrait désespérée.
+
+Après la partie, les deux joueurs l’analysèrent ensemble pendant près d’une heure. Au dîner qui suivit, ils discutèrent et burent aussi beaucoup, redevenant bons amis autour d’une bière.
+
+Les deux joueurs donnaient le meilleur d’eux-mêmes tout au long de chaque partie, mais ils s’entendaient toujours bien une fois le jeu terminé. Ils ont beaucoup de chance d’être de si bons amis en même temps que des rivaux.

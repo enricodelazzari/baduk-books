@@ -1,0 +1,307 @@
+# Mai (7) : Doutez de votre capacité à capturer
+
+**Diagramme 27** (coups 147–154)
+
+[d5-27]
+
+Bloquer en Blanc 148 était le meilleur choix de Blanc pour attaquer le groupe noir du coin, mais il restait du mauvais aji dans le coin.
+
+Ni Blanc 150 ni la connexion solide en A ne pouvaient éliminer complètement l’aji du coin, bien que les deux coups fussent jouables. Comme Noir pouvait vivre petitement après avoir coupé en B, il était en tête à ce stade.
+
+Vous devriez toujours douter de votre capacité à capturer et vérifier trois fois qu’il n’y a pas de faille, surtout dans une négociation compliquée. Si vous acceptez un échange pour découvrir ensuite que vous voilà affligé d’un mauvais aji, il n’y a au go absolument aucun recours.
+
+Vivre avec B aurait été gote, et c’était trop petit pour être joué tout de suite. Noir sortit son groupe marqué avec les coups de 151 à 153, comptant revenir en B plus tard.
+
+Le peep de Blanc 154 fut un autre coup incisif.
+
+**Variante 150** (pour Blanc 148)
+
+[v5-150]
+
+Au lieu de A (Blanc 148), couper en 1 ne marche pas.
+
+Noir peut capturer les pierres de coupe jusqu’à 8. Si Blanc connecte en Noir 6, Noir B est un snap-back.
+
+**Variante 151** (pour Blanc 150) – 11 en 8
+
+[v5-151]
+
+Comme indiqué plus haut, défendre en Blanc 1 se conçoit aussi, mais alors Noir 12 est sente.
+
+De ce fait, Noir peut aussi jouer en sente les coups de 14 à 18, avant de sortir avec 20.
+
+Noir est satisfait de cette évolution.
+
+**Variante 152** (pour Blanc 150) – 11 en 8
+
+[v5-152]
+
+Si Blanc résiste avec 13, Noir peut créer un combat de ko jusqu’à Blanc 17.
+
+C’est un ko pique-nique pour Noir, et il a des menaces de ko aux alentours de A.
+
+**Variante 153** (pour Blanc 150)
+
+[v5-153]
+
+Si Blanc essaie de changer le moment de 3, Noir peut toujours créer un ko pique-nique dans le coin jusqu’à 12.
+
+Blanc 9 et 11 peuvent être intervertis dans cette variante.
+
+**Variante 154** (pour Blanc 150) – 13 en 10
+
+[v5-154]
+
+L’allongement en Blanc 9 ne marche pas non plus, car Noir peut jeter une pierre dedans en 10 et gagner la course aux libertés en 14.
+
+**Variante 155** (pour Blanc 150)
+
+[v5-155]
+
+Couper immédiatement en Noir 2 est imprudent.
+
+Blanc peut capturer tout le groupe noir après avoir coupé en Blanc 3 et attaqué avec 9.
+
+**Variante 156** (pour Blanc 150)
+
+[v5-156]
+
+Si Blanc se contente de connecter en 1, Noir peut capturer les pierres marquées de Blanc par un snap-back jusqu’à Noir 6.
+
+Si Blanc capture Noir 4 en A, Noir rejouera en 4 pour reprendre six pierres.
+
+**Variante 157** (pour Noir 151)
+
+[v5-157]
+
+Après Blanc A (150 dans la partie), Noir peut vivre dans le coin avec la suite jusqu’à 9 quand il le veut.
+
+C’est frustrant pour Blanc, car il a déjà dépensé plusieurs coups à renforcer cette zone.
+
+**Variante 158** (pour Noir 151)
+
+[v5-158]
+
+Même si Blanc omet l’atari en Noir 5, Noir peut toujours vivre jusqu’à 11, car il est nécessaire de défendre en Blanc 8.
+
+Si Blanc joue 8 en Noir 9, les coups de Noir A à E rendent A et F miai, et Blanc finit de toute façon par devoir défendre en 8.
+
+**Variante 159** (pour Noir 151)
+
+[v5-159]
+
+Blanc ne peut pas connecter en 2, car Noir peut capturer les pierres de coupe marquées jusqu’à 7.
+
+**Variante 160** (pour Blanc 154)
+
+[v5-160]
+
+Après que Noir a sauté en Noir A (153 dans la partie), Blanc pourrait jouer pour capturer les pierres marquées avec 1.
+
+Noir sera cependant ravi de les sacrifier en sente, et il peut encore revenir vivre ensuite avec 8.
+
+Au lieu de Noir 8, B et C sont aussi de bonnes suites.
+
+## Jouez les points urgents avant les gros points
+
+**Diagramme 28** (coups 155–158)
+
+[d5-28]
+
+Noir 155 fut une nouvelle erreur. Lee voulait remplir les libertés de Blanc, mais c’en était trop. Gu avait alors une belle chance de revenir, mais il la gâcha.
+
+La coupe de Blanc en 158 était très grosse, car elle capturait complètement les pierres marquées de Noir, mais il était urgent de continuer au centre. Blanc 158 se révéla finalement le coup perdant.
+
+La différence entre points urgents et gros points tient généralement aux possibilités d’attaque et de défense. En haut à droite, il n’est à ce stade question que de territoire, mais au centre, la force et la faiblesse relatives des groupes restent à régler. Il est donc urgent de prendre l’initiative au centre.
+
+**Variante 161** (pour Noir 155)
+
+[v5-161]
+
+Noir devrait tout simplement connecter en 1. Il n’aura alors pas à défendre de nouveau en A plus tard, et pourra jouer Noir 3 et 5.
+
+La partie a déjà été renversée et Noir est en train de gagner. Il n’a pas besoin de faire quoi que ce soit de sophistiqué à ce stade, seulement d’avancer posément.
+
+**Variante 162** (pour Noir 155)
+
+[v5-162]
+
+Si Noir pousse plutôt en 1, Blanc peut faire atari en 2.
+
+A et B sont ensuite miai : cette variante est donc un échec pour Noir.
+
+**Variante 163** (pour Blanc 158)
+
+[v5-163]
+
+Au lieu de capturer le groupe noir en haut à droite, Blanc devrait sauver les pierres de coupe marquées avec 1.
+
+Les pierres de coupe de Blanc sont d’une importance vitale au centre, car elles influent sur la force et la faiblesse relatives des groupes.
+
+Si Noir joue les coups de 2 à 8, Blanc garde le sente et peut revenir en haut à droite avec 9.
+
+La partie est très serrée après cette variante.
+
+**Variante 164** (pour Blanc 158)
+
+[v5-164]
+
+La coupe en Noir 2 ne marche pas, car Blanc peut percer avec les coups de 3 à 7.
+
+Ce résultat est suffisant pour Blanc.
+
+**Variante 165** (pour Blanc 158)
+
+[v5-165]
+
+Bloquer en Noir 4 ne marche pas non plus.
+
+Blanc 7 capture les pierres de coupe de Noir dans un filet.
+
+Même si la position peut paraître mince, vous constaterez qu’il n’y a aucun moyen pour les pierres marquées de Noir d’échapper au filet de Blanc.
+
+**Variante 166** (pour Blanc 158)
+
+[v5-166]
+
+Couper avec Noir 2 et 4 ne vaut pas mieux que les variantes précédentes.
+
+La coupe et le contre-atari de Blanc 5 et 7 ligotent Noir, et Blanc peut vivre à l’intérieur jusqu’à 13.
+
+Cette variante est une grande réussite pour Blanc.
+
+## Jouez épais quand vous gagnez
+
+**Diagramme 29** (coups 159–164)
+
+[d5-29]
+
+Noir se sentit euphorique quand il captura les pierres de coupe avec 161 et 163.
+
+Ensuite, les groupes de Noir étaient tous forts et il n’avait plus de faiblesses dont se soucier. Noir avait enfin tracé une route claire vers la victoire et mis les voiles.
+
+Défendre en gote en Blanc 164 était douloureux, mais nécessaire. C’était une mauvaise nouvelle pour Blanc.
+
+**Variante 167** (pour Blanc 164)
+
+[v5-167]
+
+Blanc ne peut pas connecter ses pierres du centre une fois que Noir est devenu épais et puissant au centre.
+
+Blanc 1 et 3 sont sa meilleure tentative, mais Noir riposte avec force avec les coups de 2 à 8. Après Noir 8, A et B sont miai (notez que A est aussi sente, puisque c’est un atari).
+
+Si, au lieu de Blanc 5, Blanc bloque en Noir 6, Noir peut faire double atari par un sacrifice intérieur en Blanc 5 (Blanc ne peut pas capturer en C, car c’est un snap-back).
+
+## Menacez à distance
+
+**Diagramme 30** (coups 165–182)
+
+[d5-30]
+
+Le kosumi en Noir 165 lançait une bouée au groupe noir du haut, mais son but principal était d’attaquer les pierres marquées de Blanc. Quand un groupe ne peut pas être capturé, il est plus efficace de le menacer à distance. Noir acheva son territoire du centre avec 169, et après Blanc 172, Noir menait de 13–14 points sur le goban. Il était trop tard pour que Blanc renverse la partie, car les positions de Noir étaient épaisses partout.
+
+**Variante 168** (pour Blanc 168)
+
+[v5-168]
+
+Si Blanc essaie de sauver ses pierres du centre avec 1, Noir les capture quand même avec 2 et 4.
+
+C’est pourquoi Blanc défendit en Noir 2 (Blanc 168 dans la partie).
+
+**Variante 169** (pour Blanc 182)
+
+[v5-169]
+
+Si Blanc répond à Noir A (181) en Blanc 1, Noir joue les coups de 2 à 6.
+
+Noir a maintenant environ 15 points d’avance sur le goban.
+
+## Ne vendez pas la peau de l’ours avant de l’avoir tué
+
+**Diagramme 31** (coups 183–196) – 188, 194 en a ; 191 en 185
+
+[d5-31]
+
+Même si Noir gagnait, il ne pouvait pas encore se permettre de se détendre. Ce n’est pas parce que la partie est pratiquement terminée que votre adversaire va se laisser faire. Attention ! Noir devait résister avec 185.
+
+**Variante 170** (pour Noir 185)
+
+[v5-170]
+
+Noir ne peut pas reculer en 1.
+
+Blanc contre-attaquera jusqu’à 6 et les pierres marquées de Noir seront capturées.
+
+Ce serait pour Noir une manière tragique de perdre la partie.
+
+**Variante 171** (pour Blanc 196)
+
+[v5-171]
+
+Si Blanc essaie de terminer le ko avec 1, Noir 4 rend 6 et A miai, et le coin de Blanc est rasé jusqu’à Noir 6.
+
+## À bout de souffle
+
+**Diagramme 32** (coups 197–222) – 200, 206, 212 en a ; 203, 209 en 197
+
+[d5-32]
+
+À ce stade, Gu cherchait un endroit où abandonner. Les pierres blanches n’avaient plus aucune combativité, et Gu non plus.
+
+Il savait déjà que la coupe en Blanc 214 n’était pas une menace de ko, mais il ne pouvait de toute façon pas gagner le ko.
+
+Quand des professionnels vont abandonner, ils aiment souvent attendre un endroit bien net pour le faire. Cet usage met à l’épreuve la lecture de l’adversaire et aide les joueurs à apaiser leur esprit, mais il vise aussi à l’édification des joueurs de go qui rejoueront peut-être la partie plus tard. Imaginez que les joueurs répondent à une question restée en suspens.
+
+**Variante 172** (pour Noir 205)
+
+[v5-172]
+
+Si Noir élimine le ko avec 1, au lieu de connecter en Blanc 2 (Noir 205 dans la partie), Blanc renversera la partie avec 2 et 4, en capturant les pierres marquées.
+
+Ce serait un désastre pour Noir.
+
+**Variante 173** (pour Blanc 222) – 6 en 3 ; 14 en a ; 15 en b
+
+[v5-173]
+
+Même si Blanc jette une pierre dedans et presse jusqu’à 7, cela ne marche toujours pas.
+
+Après Blanc 9, Noir peut couper avec 10 et gagner la course aux libertés : Gu abandonna donc après le coup 223 dans la partie.
+
+Si, au lieu de Blanc 3, Blanc capture simplement en 13, Noir peut défendre en Blanc 5 et Blanc ne peut pas faire deux yeux.
+
+**Variante 174** (pour Blanc 222)
+
+[v5-174]
+
+Si Noir défend en 2 (au lieu de Blanc 3), Blanc peut gagner la course aux libertés après avoir connecté en 3.
+
+Rappelez-vous qu’un œil bat zéro œil (la plupart du temps).
+
+## Lee Sedol met fin à sa série de défaites
+
+**Diagramme 33** (coup 223)
+
+[d5-33]
+
+**223 coups : Noir l’emporta par abandon.**
+
+Ce fut une partie difficile pour les deux joueurs, mais pour Gu elle fut tragique.
+
+L’ouverture jusqu’à Blanc 32 (A) se déroula sans heurt pour les deux joueurs, et Gu prit tôt l’avantage avec 38 (B).
+
+Il conserva un temps son avance par un jeu incisif, mais les tactiques de Noir en bas à gauche furent exquises, et la partie redevint équilibrée jusqu’à 73 (C).
+
+Noir 79 (D) fut terne, et l’on put voir que Lee commençait à être affecté par l’altitude.
+
+L’atari de Noir en 117 (E) fut un coup excessif désespéré, alors que la situation n’était pas assez mauvaise pour justifier un coup à quitte ou double. Gu eut plusieurs occasions en or après Noir E, mais il les laissa filer entre ses doigts.
+
+Il semble que la concentration de Gu Li se soit vraiment évanouie aux alentours de Blanc 140 (F), et il joua plusieurs autres coups discutables. Il souffrit manifestement de la haute altitude à Shangri-La, ce qui fut bien dommage.
+
+Noir 141 (G) était un excellent coup, et le jeu de Lee dans la seconde moitié de la partie fut coriace et puissant, malgré les conditions défavorables.
+
+Lee avait dû aborder cette rencontre sous une grande pression, car il avait déjà perdu quatre parties d’affilée contre Gu le mois précédent. Avec cette victoire, il reprit la tête, sur un score de 3–2 dans le match à ce stade.
+
+Pour Gu, en revanche, le résultat fut très malheureux. Son début de partie avait été incroyable, et il combattit avec vigueur jusqu’au moment où il commença à commettre des erreurs, vers Noir E.
+
+Certains passages de cette partie sont peut-être difficiles à suivre. Les pierres ne coulaient pas avec autant de fluidité et de clarté que d’habitude quand Lee et Gu jouent ensemble. Les deux joueurs furent aux prises avec les difficultés physiques du lieu, mais nous pouvons quand même apprendre beaucoup en analysant leurs erreurs.

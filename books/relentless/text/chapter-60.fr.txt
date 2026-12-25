@@ -1,0 +1,205 @@
+# Juillet (1) : Lu’an
+
+**27 juillet 2014, Lu’an, Anhui, Chine :** *Gu Li 9 dan (Noir) contre Lee Sedol 9 dan*
+
+**Diagramme 1** (coups 1–178)
+
+[d6-1]
+
+## Lu’an
+
+La sixième partie du Jubango se joua à Lu’an, dans l’Anhui, en Chine, le 27 juillet 2014. Gu Li avait les noirs.
+
+La partie eut lieu dans les monts Dabie, parc national et destination de vacances appréciée aux abords de Lu’an. Heureusement pour les deux joueurs, l’altitude était loin d’atteindre celle de Shangri-La !
+
+Deux mois s’écoulèrent entre la cinquième et la sixième partie, à cause de la Coupe du monde de football 2014. Les Chinois aiment le football autant que le go, aussi le sponsor avait-il décidé de ne programmer aucune partie en juin. Gu fut sans doute reconnaissant de pouvoir s’adonner à une autre de ses grandes passions.
+
+Lee Sedol menait le match 3–2, après une partie éprouvante dans les montagnes de Shangri-La.
+
+Comme Gu venait de perdre une partie « gagnée », les médias et les supporters chinois exerçaient sur lui une forte pression.
+
+Nous avons vu plus haut que Lee n’avait pas très bien joué la quatrième partie, disputée chez lui, en Corée. Le poids des attentes coréennes le mit sous une pression considérable, car tout le monde sur place comptait sur sa victoire.
+
+Cette partie-ci était plus importante pour Gu, car en la gagnant il égaliserait à 3–3.
+
+Au début d’un long match, perdre n’est évidemment pas l’idéal, mais on peut se permettre de laisser échapper une ou deux parties. À mesure que la compétition approche de son terme, en revanche, chaque nouvelle défaite rend la situation de plus en plus critique. Psychologiquement, les occasions de se refaire sont moins nombreuses, et l’enjeu monte d’autant.
+
+## L’ouverture parallèle
+
+**Diagramme 2** (coups 1–5)
+
+[d6-2]
+
+Gu choisit d’associer un hoshi avec Noir 1 à une fermeture de coin avec 3 et 5. Cette ouverture équilibrée et très jouée a résisté à l’épreuve du temps, à tel point qu’on l’appelle tout simplement « ouverture parallèle ».
+
+Au chapitre 5 (mai), nous avons parlé de la fermeture du hoshi, mais nous ne nous sommes pas encore beaucoup arrêtés sur cette fermeture standard, qui s’articule autour des points 3-4 et 5-3 (Noir 3 et 5).
+
+Contrairement à la fermeture du hoshi, la fermeture du point 3-4 s’approprie le territoire du coin en deux coups.
+
+Cette fermeture de coin mène généralement à une partie stable et territoriale. Elle est moins active que les ouvertures de style chinois ou le sanrensei, et quand Noir joue cette ouverture, il s’attend à une partie plus longue et plus lente.
+
+Associée au hoshi de Noir 1, la fermeture standard réunit le meilleur des deux formations : la souplesse du hoshi et la stabilité de la fermeture de coin. C’est pourquoi nous disons que l’ouverture parallèle est équilibrée.
+
+La direction principale de développement de la fermeture standard est le côté droit (autour de A ou B) plutôt que le côté inférieur. C’est que la fermeture est « plus haute » sur le côté droit qu’elle ne l’est en bas.
+
+On peut le voir en imaginant une boîte dessinée par Noir 3, 5, A et C. Cette boîte est globalement plus haute que celle que dessineraient Noir 3, 5, D et E. Noir a donc ici plus de potentiel sur le côté droit, mais si 3 et 5 étaient déplacés en F et G, le côté inférieur deviendrait la direction principale.
+
+Même si cette fermeture a plus de potentiel sur le côté droit, elle est plus puissante vers le côté inférieur. En effet, la formation est solide et compacte dans son orientation vers le bas du goban.
+
+Voyez cette fermeture comme une épée. La pointe est tournée, acérée, vers le côté inférieur, tandis que la poignée se trouve en Noir 3. Il est dangereux de s’approcher trop près de la pointe, et plus facile d’entrer en contact avec la poignée, autour de G ou H. Cette analogie vaut aussi pour la fermeture du hoshi.
+
+Il en résulte qu’après Noir 5, le côté inférieur devient moins intéressant pour Blanc que les trois autres côtés, car il n’est pas bon de jouer trop près de la force, et le potentiel en bas est déjà limité par 5.
+
+## Contrôlez les options
+
+**Diagramme 3** (coup 6)
+
+[d6-3]
+
+Jusque vers 2006, beaucoup de joueurs considéraient la division du côté droit en A comme pratiquement le seul coup dans cette formation. Curieusement, cette doctrine avait régné pendant des décennies.
+
+Cependant, depuis 2008 environ, l’approche avec Blanc 6 est devenue plus courante que A.
+
+Quand Blanc joue 6, il cherche à garder l’initiative et à contrôler les options de Noir sur le côté droit. L’ouverture devient alors plus active et plus compliquée pour les deux joueurs (par rapport à Blanc 6 en A).
+
+Noir peut choisir la carte qu’il veut, mais il joue la main que Blanc lui a distribuée.
+
+**Variante 1** (pour Blanc 6)
+
+[v6-1]
+
+Diviser le côté droit avec Blanc 1 reste possible, et rend miai les extensions de part et d’autre.
+
+On obtient une autre partie.
+
+Si Blanc 1 est devenu moins courant, c’est que Noir peut ensuite choisir entre des coups comme A, B et C, selon la tournure que prend la partie.
+
+Dans l’immédiat, Noir s’approchera autour de 2, avec l’intention de revenir plus tard sur le côté droit, après avoir vu comment Blanc répond dans le coin supérieur gauche.
+
+Cette idée s’éclaircira dans les variantes qui suivent.
+
+**Variante 2** (pour Blanc 6)
+
+[v6-2]
+
+Par exemple, une option consiste à prendre le territoire du coin avec Blanc 3. C’est une réponse naturelle en haut à gauche, mais Noir prévoit d’échanger les premiers coups du joseki de l’avalanche, de 4 à Blanc 7, puis de jouer tenuki pour mettre Blanc sous pression avec Noir 8.
+
+L’extension avec Blanc 9 est elle aussi naturelle, mais presser Blanc vers le bord avec Noir 10 et 12 est une technique que Noir a déjà prévu d’employer.
+
+On peut s’attendre à cette séquence jusqu’à Noir 18, et Noir dispose de bonnes suites autour de A, B et C. Blanc aimerait continuer en B, C, D ou E, mais il ne peut choisir qu’un seul coup.
+
+Noir ayant de nombreuses options et un grand potentiel depuis le côté supérieur jusqu’au centre, la position est un cas d’école de ce qu’on appelle *large*.
+
+Plus encore que large, cette variante est tout simplement meilleure pour Noir.
+
+**Variante 3** (pour Blanc 6)
+
+[v6-3]
+
+Le contact de Blanc 9 est une solution improvisée, qui vise à contrer la stratégie de Noir de la variante précédente.
+
+Noir 10 est une bonne façon de résister, mais Blanc parvient encore à gérer la situation jusqu’à 15.
+
+Comme Noir peut encore jouer au contact en A plus tard – et répondre à B par les coups de C à E –, Blanc a ici un meilleur enchaînement.
+
+**Variante 4** (pour Blanc 6)
+
+[v6-4]
+
+Voyons d’abord à quoi sert Blanc 13.
+
+Si Noir allonge solidement en 14, Blanc compte couper en 15. Le résultat jusqu’à Blanc 17 est meilleur pour Blanc, car la pierre marquée et Noir 16 sont capturés.
+
+Autrement dit, Blanc 13 est un tesuji qui rend miai Noir 14 et Blanc 15.
+
+**Variante 5** (pour Blanc 6)
+
+[v6-5]
+
+Le contact de Blanc 13 est plus léger ; c’est une expression plus raffinée des idées qui sous-tendaient 13 dans la variante précédente.
+
+Si Noir descend tout de même en 14, le résultat jusqu’à Blanc 15 est légèrement meilleur pour Blanc, car l’aji que nous avons vu dans la variante 3 n’existe pas ici.
+
+Si Noir continue avec les coups de A à C, Blanc défendra en D, et son groupe sera plus fort qu’auparavant.
+
+Une fois Blanc stabilisé en bas à droite, la minceur de Noir autour de E est mise à nu.
+
+**Variante 6** (pour Blanc 6)
+
+[v6-6]
+
+Si Noir connaît le plan de Blanc, il devrait résister avec Noir 14 et forcer en sente avec 16 avant de défendre le coin avec 18.
+
+Jusqu’à Blanc 19, le résultat local est équilibré. C’est un exemple de l’évolution des joseki.
+
+Si Noir joue les coups de A à C plus tard, Blanc peut faire un contre-atari en D et écraser l’incursion.
+
+Toutefois, la plupart des professionnels préfèrent encore s’approcher en E, comme dans le diagramme 3, pour éviter complètement cette situation.
+
+**Variante 7** (pour Blanc 6)
+
+[v6-7]
+
+Allonger fermement avec Noir 10 est mou dans cette situation.
+
+Blanc sera ravi de faire de la forme avec 11, et il est plus difficile qu’auparavant pour Noir de le presser vers le bord.
+
+Si Noir joue hane en A plus tard, Blanc adoptera la politique de la terre brûlée, de Blanc B à Noir E, après quoi il pourra jouer ailleurs.
+
+Vous pouvez envisager cette tactique quand votre adversaire attaque des pierres légères avec des coups prématurés comme A.
+
+Si Noir fait atari en F (après les coups de Noir A à E et le tenuki de Blanc), l’esprit combatif exige que Blanc brûle encore un peu plus la terre avec G et joue de nouveau tenuki.
+
+Au lieu de F, Noir G est une suite plus forte, mais Blanc est prêt à l’accueillir avec souplesse en jouant H. F et I deviennent alors miai.
+
+**Variante 8** (pour Blanc 6)
+
+[v6-8]
+
+Le hane et la connexion de Noir 10 et 12 sont eux aussi trop tendres avec Blanc.
+
+Jusqu’à Blanc 13, Blanc se stabilise avec une forme idéale sur le côté droit, et il est bien plus épais et puissant que dans les variantes précédentes.
+
+Le groupe de Blanc en bas à droite étant épais, Noir aura plus de mal à gérer la structure qu’il développe en haut.
+
+**Variante 9** (pour Blanc 6)
+
+[v6-9]
+
+Fermer le coin supérieur gauche avec Blanc 1 mène à une autre partie.
+
+Autrefois, il était courant que Noir développe le côté droit autour de Blanc 3 dans cette situation, mais Noir 2 correspond mieux au style de jeu contemporain.
+
+Si Noir joue en Blanc 3 (au lieu de Noir 2), Blanc peut s’approcher par le côté le plus large en Noir 2 ; et s’il s’ensuit Noir A puis Blanc B, Blanc construira en haut une position qui défiera le côté droit de Noir.
+
+C’est un autre exemple de la façon dont le jeu s’est déplacé vers une vision plus globale du goban, au détriment des développements locaux idéaux. Nous en reparlerons plus en détail au chapitre 7 (août).
+
+Voyons la suite...
+
+**Variante 10** (pour Blanc 6)
+
+[v6-10]
+
+Si Noir joue pour développer le quart inférieur droit avec les coups de 4 à 8, Blanc glissera dans le coin avec 9 et se stabilisera confortablement.
+
+Autrefois, il était très courant que Noir s’approche du coup de division de Blanc en A avec Noir 6, depuis le côté de sa fermeture marquée.
+
+Cette façon de penser cherche à développer le potentiel de la fermeture de coin, mais ce n’est pas forcément le mieux, car Blanc A a déjà réduit le potentiel de Noir sur le côté droit.
+
+Blanc parvient à stabiliser ses pierres sur le côté droit tout en prenant du territoire et en affaiblissant un peu le groupe noir en haut à droite avec Blanc 9.
+
+Noir ne peut pas facilement achever son moyo en bas, car Blanc pourra plus tard envahir en B ou en C.
+
+**Variante 11** (pour Blanc 6)
+
+[v6-11]
+
+Les fermetures de coin ne font pas que créer du potentiel : elles emmagasinent aussi de la force en établissant une base compacte et solide.
+
+Quand Noir s’approche avec 4, il songe davantage à utiliser la force emmagasinée dans les pierres marquées qu’à développer leur potentiel sur le côté droit.
+
+Blanc 5 ne menace pas la fermeture de coin de Noir, qui est déjà forte ; Noir développera donc le quart supérieur droit avec 6. Comme Noir vise ensuite à mettre Blanc sous pression avec les coups de A à C, le saut en 7 est naturel.
+
+Comparé à Blanc 9 dans la variante précédente, 7 est ici plus petit et plus à l’étroit. La fermeture standard tient en effet le coin plus fermement que la fermeture du hoshi (ses deux pierres sont sur la troisième ligne), et Blanc a donc du mal à s’installer confortablement sur le côté droit.
+
+Au lieu de Blanc 5, Blanc devrait jouer au contact en D, mais la direction de jeu exige néanmoins que Noir joue Noir 4.

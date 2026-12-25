@@ -1,0 +1,253 @@
+# Mars (3) : La fortune sourit aux audacieux
+
+**Diagramme 9** (coup 38)
+
+[d3-9]
+
+En se tournant vers Noir A, Noir proposait implicitement un échange. Blanc 38 accepta le marché avec vigueur.
+
+**Variante 48** (pour Blanc 38)
+
+[v3-48]
+
+Si Blanc répond en 1, Noir jouera de 2 à 6, et la pierre en A pourrait aider Noir à attaquer le groupe de Blanc sur le côté droit.
+
+C’était le plan de Lee, mais Gu avait d’autres idées.
+
+**Variante 49** (pour Blanc 38)
+
+[v3-49]
+
+Reculer avec Blanc 1 est trop calme dans ce cas. Dès que Noir occupe le point vital avec 2, le groupe de Blanc devient faible. Percer et couper avec Blanc 3 et 5 ne fonctionne pas, car Noir peut maîtriser la situation jusqu’à 8.
+
+Si l’échange de Noir A contre Blanc 1 n’était pas sur le goban, Blanc pourrait maintenant capturer Noir 4 avec B. Ici, Blanc ne le peut pas : il est donc en difficulté.
+
+Si Blanc coupe en B au lieu de jouer 5, Noir connecte en Blanc 5 et rend C et D miai.
+
+## Battez-vous pour le sente
+
+**Diagramme 10** (coups 39–43)
+
+[d3-10]
+
+La coupe de Blanc 40 fut une riposte énergique, et le combat devint soudain complexe et intense.
+
+Noir 43 ressemble à un coup excessif, mais Lee pensait sans doute qu’un tel combat était inévitable. C’était aussi une lutte pour le sente, car les deux joueurs voulaient être les premiers à revenir sur le côté gauche.
+
+**Variante 50** (pour Noir 41)
+
+[v3-50]
+
+Si Noir transige avec 1 et 3, Blanc sera ravi de prendre le sente avec 2 et d’envahir le côté gauche.
+
+C’est trop facile pour Blanc.
+
+**Variante 51** (pour Noir 43)
+
+[v3-51]
+
+Après Blanc A (42), Noir ne peut toujours pas transiger avec 1 et 3, car là encore Blanc prendra le sente et envahira à gauche.
+
+Blanc pourra aussi envahir plus tard en B, parce que son groupe en bas à droite est stable.
+
+## Suivez le courant
+
+**Diagramme 11** (coups 44–57)
+
+[d3-11]
+
+Le combat monta encore d’un cran avec Blanc 44 et 46, et Noir 47 était le seul coup pour Noir.
+
+Noir 47 et 49 agissaient de concert, et les pierres suivirent une voie à sens unique jusqu’à 57. Il y a des moments pour résister ou chercher des variantes inédites, mais il y a aussi des moments où il faut simplement patienter et suivre le courant.
+
+**Variante 52** (pour Noir 47)
+
+[v3-52]
+
+Noir ne peut pas se permettre de sacrifier les deux pierres marquées avec 1 et 3, car il perd tout le territoire du coin et ne gagne pas assez d’influence au centre en compensation.
+
+**Variante 53** (pour Noir 55)
+
+[v3-53]
+
+Si Noir connecte en 1 pour capturer le coin, Blanc jouera de 2 à 10.
+
+Noir peut engager un combat de ko avec les coups A à C, mais c’est un ko pique-nique pour Blanc.
+
+C’est un mauvais résultat pour Noir, et Lee l’évita donc.
+
+**Variante 54** (pour Noir 57)
+
+[v3-54]
+
+Si Noir échange 1 contre Blanc 2 puis connecte en Noir 3, le placement en Blanc 4 est un bon tesuji.
+
+Après Blanc 6, Noir ne peut pas faire atari en A parce qu’il manque de libertés : Noir est donc en difficulté.
+
+## Résistez par le ko
+
+**Diagramme 12** (coups 58–61)
+
+[d3-12]
+
+Quand vous vous trouvez dans une situation difficile, créer une forme de ko peut être un moyen puissant de résister. Comme vous le voyez ci-dessous, la nature exacte du ko a son importance. Noir 61 créa une forme souple et résistante.
+
+**Variante 55** (pour Noir 61)
+
+[v3-55]
+
+Si Noir se précipite pour capturer le coin avec 1 et 3, Blanc peut obtenir un ko un peu différent avec 4.
+
+Il est difficile pour Noir de disputer ce ko en deux étapes, car dans cette variante c’est Blanc qui prend le premier.
+
+Il y a parfois un monde entre un ko où vous prenez le premier et un ko où vous devez trouver la première menace.
+
+## Faites la paix quand vous êtes isolé
+
+**Diagramme 13** (coups 62–68)
+
+[d3-13]
+
+La séquence de Blanc 62 à 68 fut une tactique brillante. Gu sentit dans l’air le goût d’acier du danger et transigea. Blanc pouvait encore engager un ko en A ou en B : il restait donc souple. Comme le recommande avec son esprit mordant Baltasar Gracián dans *L’Homme de cour* : « Ne vous accrochez à rien avec trop de fermeté. Les sots sont entêtés, et les entêtés sont des sots, et plus leur jugement est erroné, plus ils s’y cramponnent. »
+
+**Variante 56** (pour Blanc 62)
+
+[v3-56]
+
+Si Blanc joue 1, Noir peut échanger les coups de 2 à Blanc 7 avant de bloquer en Noir 8.
+
+Cela conduit à une course aux libertés compliquée, risquée pour Blanc.
+
+Si Blanc joue 7 en Noir 8, Noir A capture proprement les pierres marquées.
+
+**Variante 57** (pour Blanc 62)
+
+[v3-57]
+
+Blanc peut engager un ko avec 1, mais il est trop tôt pour le faire maintenant.
+
+Blanc n’a pas assez de menaces de ko et, cette fois, c’est Noir qui prend le ko le premier (contrairement à la variante 55).
+
+De plus, c’est un ko en deux étapes favorable à Noir. Cela signifie que Blanc devra consacrer trois coups à supprimer le ko.
+
+Si Blanc connecte en A, Noir jouera de B à D.
+
+**Variante 58** (pour Noir 63)
+
+[v3-58]
+
+Si Noir se replie avec 1, Blanc peut vivre en sente jusqu’à Noir 5.
+
+Rappelez-vous que Noir ne veut pas donner le sente à Blanc, car celui-ci s’en servira pour envahir le mont Fuji.
+
+**Variante 59** (pour Noir 63)
+
+[v3-59]
+
+Certains lecteurs se demandent peut-être si Noir peut sauver ses pierres marquées avec 1.
+
+Blanc peut contenir Noir avec Blanc 2 et 4, parce que 6 est sente. Après Blanc 6, A et B sont miai.
+
+Si, au lieu de Noir 5, Noir tente de gagner des libertés en descendant en C, Blanc se contente de boucher les libertés de Noir de l’extérieur, en commençant en 5. Blanc gagnera la course aux libertés d’une liberté.
+
+**Variante 60** (pour Noir 65)
+
+[v3-60]
+
+Si Noir fait atari en 1 au lieu de jouer le 65 de la partie, Blanc peut jouer de 2 à 12.
+
+Blanc 6 et 8 forment une combinaison tranchante, et Noir est en grande difficulté après Blanc 12, car A et B sont miai pour Blanc.
+
+**Variante 61** (pour Blanc 66)
+
+[v3-61]
+
+Allonger en Blanc 1 n’est pas possible.
+
+Noir 2 et 8 sont des coups forts, et si Blanc poursuit le combat avec la séquence jusqu’à 19, il se retrouve dans une situation périlleuse.
+
+Les pierres marquées de Blanc sont capturées et son groupe du coin inférieur droit est lui aussi en difficulté.
+
+De plus, il y a un point de coupe en A.
+
+## Gare à l’indigestion quand vous mangez des pierres
+
+**Diagramme 14** (coups 69–73)
+
+[d3-14]
+
+Noir échangea l’atari en 69 contre Blanc 70, afin de stabiliser au mieux la position. Il n’avait cependant aucun moyen de mettre les choses en ordre d’un seul coup, car un mauvais aji subsistait en A et en B.
+
+Noir 71 était le coup qui convenait pour attaquer les pierres marquées et, en apparence, Noir était en tête. En réalité, pourtant, la partie était déjà favorable à Blanc.
+
+Quand vous jouez pour avaler des pierres, il faut vous méfier de ce genre de situation. Si vous ne parvenez pas à les digérer complètement, il vous restera sur l’estomac une sensation de malaise qui vous alourdira.
+
+Blanc 72 était une sonde, et allonger calmement en Noir 73 montrait clairement que le coin était le territoire de Noir.
+
+**Variante 62** (pour Noir 69)
+
+[v3-62]
+
+Si Noir fait atari en 1, Blanc engagera un ko avec 2.
+
+Même si Noir peut gagner le ko avec 5, Blanc obtient une compensation avec 4 et 6, et cela gronde encore dans le coin inférieur droit.
+
+Blanc peut engager plus tard un autre ko en A : cette variante donne donc la nausée à Noir.
+
+**Variante 63** (pour Blanc 72) – 5, 11, 17 en 1 ; 8, 14, 20 en 2
+
+[v3-63]
+
+Après le Noir 71 de la partie, engager un combat de ko avec Blanc 1 reste prématuré.
+
+Blanc manque de menaces de ko et Noir a encore des menaces locales autour de A.
+
+**Variante 64** (pour Blanc 72) – 7 en a ; 10 en 4
+
+[v3-64]
+
+Blanc peut aussi songer à 1 et 3, qui mènent à un autre combat de ko compliqué.
+
+Blanc 11 est un coup astucieux qui crée un double ko, et Noir doit résoudre le premier ko avec 12.
+
+Blanc finira par gagner le ko, mais Noir pourra jouer deux coups de suite en compensation.
+
+Le résultat jusqu’à Noir 16 est jouable pour Noir, qui peut stabiliser le côté droit avec 12 et réduire sa minceur sur le côté gauche.
+
+Cela signifie qu’il est trop tôt pour engager un ko avec Blanc 1.
+
+**Variante 65** (pour Noir 73)
+
+[v3-65]
+
+Si Noir répond à Blanc A par Noir 1, Blanc jouera 2 et 4, et il y aura ensuite du mauvais aji après des coups comme B, C et D.
+
+Se servir de Noir 5 pour couper en E ferait le jeu de Blanc. Blanc engagerait un ko avec D, ce qui serait un sérieux problème pour Noir.
+
+La réponse tranquille de Noir en F (73) dans la partie était meilleure.
+
+## N’utilisez pas la force pour entourer du territoire
+
+**Diagramme 15** (coups 74–86)
+
+[d3-15]
+
+Blanc 78 visait à exploiter l’aji dans le coin et Noir 79 était intéressant. Lee ne voulait pas que Blanc puisse capturer Noir A en sente, mais il n’est pas certain que l’échange de 79 contre Blanc 80 ait été bon pour Noir, car Blanc devenait encore plus puissant. L’invasion de Blanc, longtemps attendue, arriva avec 86. Il se servit de sa considérable influence sur le côté supérieur (marquée) pour envahir et combattre, plutôt que pour entourer un territoire immédiat.
+
+**Variante 66** (pour Blanc 86)
+
+[v3-66]
+
+Si Blanc allonge avec 1, sauter en Noir 2 devient un excellent coup préventif et Blanc manque l’occasion d’envahir.
+
+Noir 2 réduit aussi prudemment l’influence de Blanc sur le côté supérieur.
+
+**Variante 67** (pour Blanc 86)
+
+[v3-67]
+
+La plupart des joueurs passent par un stade de leur apprentissage où ils s’attachent à entourer directement du territoire. Ces joueurs seront peut-être satisfaits du territoire de Blanc sur le côté supérieur, après les coups de 1 à 5, mais c’est une stratégie inefficace.
+
+Blanc ne tire pas un rendement suffisant des nombreuses pierres qu’il a investies sur le côté supérieur, et provoquer le renfort de Noir en 2 est une prime bien lourde à payer pour Blanc 1.
+
+Si vous en doutez, comparez cette variante avec le résultat obtenu plus loin dans la partie. Voyez par exemple le diagramme 17.

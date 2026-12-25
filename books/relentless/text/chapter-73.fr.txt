@@ -1,0 +1,345 @@
+# Août (4) : Protéger oblige à protéger encore
+
+**Diagramme 14** (coups 97–106)
+
+[d7-14]
+
+Le blocage en Noir 97 était très gros. Ce n’était pas seulement un coup de fin de partie : il renforçait aussi le groupe de Noir en haut et préservait l’épaisseur de Noir.
+
+Blanc 98 était une réduction appropriée, et Noir ne pouvait se résoudre à protéger son territoire en A.
+
+Comme en avertit Thucydide dans l’*Histoire de la guerre du Péloponnèse* : « ... les concessions faites aux adversaires ne finissent que dans les reproches qu’on s’adresse à soi-même, et plus on les évite strictement, plus on a de chances d’être en sécurité. »
+
+En termes de go, si vous reculez et protégez votre territoire une fois, l’adversaire pourra le réduire et jouer des coups de fin de partie de tous les côtés en sente. C’est que plus vous engagez de pierres dans une zone, moins vous pouvez vous permettre de l’abandonner. Ainsi, protéger oblige à protéger encore.
+
+Voyez cela comme votre territoire qui s’alourdit. Quand vous n’avez joué que quelques pierres dans une zone, vous pouvez vous permettre de troquer et de jouer avec souplesse, mais une fois que vous en avez joué beaucoup, il est difficile de les laisser perdre toute valeur, et tout votre corps se raidit. À cet égard, les groupes et les territoires se ressemblent.
+
+Résister avec Noir 99 était naturel, et même si le territoire central de Noir pouvait désormais être détruit, sa stratégie consistait à l’échanger contre une compensation ailleurs en attaquant.
+
+Blanc sortit lentement mais sûrement avec 100, et la séquence de Noir 101 à 103 prépara une attaque en appui, en combinaison avec 105.
+
+S’éloigner de la force de Noir en bas avec Blanc 106, tout en réduisant la zone centrale de Noir, était une stratégie judicieuse.
+
+**Variante 76** (pour Noir 97)
+
+[v7-76]
+
+Si Noir essaie de développer le centre jusqu’à 7, au lieu de défendre en A (97), Blanc peut jouer au contact en 8 pour détruire la région supérieure gauche de Noir et déstabiliser son groupe.
+
+La partie réelle restait légèrement meilleure pour Blanc : Blanc avait plus de territoire, mais Noir avait plus de force. Dans ce genre de partie, il faut préserver sa force et empêcher que des fissures ne se forment à la surface.
+
+Si Blanc peut attaquer Noir avec Blanc 8, il pourra prendre l’initiative et la partie deviendra trop facile pour lui. Il sera ensuite encore plus difficile à Noir de revenir.
+
+**Variante 77** (pour Noir 99)
+
+[v7-77]
+
+Protéger le territoire de Noir avec 1 permet à Blanc de malmener Noir avec Blanc 2 et 4. Noir 1 oblige Noir à protéger son territoire encore et encore avec 3 et 5.
+
+Après Noir 5, Blanc peut couper avec 6 et 8, et après Blanc 12 le groupe marqué de Noir se retrouve abandonné à son sort.
+
+Au lieu de Noir 5, reculer en 9 est souvent plus coriace, mais Noir sera tout de même en difficulté après Blanc en Noir 5, Noir A, Blanc 6, Noir 7 et Blanc 8. Pour satisfaire les lecteurs curieux...
+
+Après ce qui précède, Noir peut se battre avec Noir B, Blanc 10 et la séquence de C à I ; mais Blanc riposte avec la séquence de J à N, en capturant les pierres de coupe dans un escalier lâche. Même si cela paraît précaire, vous constaterez qu’il n’y a aucun moyen de capturer le groupe de Blanc marqué d’un carré, grâce à L.
+
+Aucune des deux séquences ne marche pour Noir ; Noir ne doit donc pas protéger passivement son territoire avec 1.
+
+**Variante 78** (pour Blanc 106)
+
+[v7-78]
+
+Si Blanc essaie de s’échapper avec 1, Noir échangera 2 contre Blanc 3, avant de percer la forme de Blanc jusqu’à Noir 8.
+
+Noir peut jouer D en sente à tout moment, et il peut même jouer de A à E pour capturer les pierres marquées, s’il est prêt à livrer un ko.
+
+Si Blanc bloque en D, Noir peut couper en F en sente et revenir attaquer Blanc au centre avec G.
+
+## Attendez le moment opportun
+
+**Diagramme 15** (coups 107–117) – 113 en a
+
+[d7-15]
+
+Une réponse directe à Blanc A (106) ne paraissait pas prometteuse ; Noir 107 déplaça donc le champ de bataille vers le haut du goban, dans l’attente d’une meilleure occasion. *L’Art de la guerre* de Sun Zi vous enjoint ceci : « N’agissez que si c’est à votre avantage. Sinon, abstenez-vous. Car un homme en colère peut retrouver son calme et un homme plein de ressentiment sa joie, mais un État qui a péri ne peut être restauré, et les morts ne peuvent être ramenés à la vie. »
+
+La séquence de Blanc 110 à 114 était une technique d’esquive, qui aida Blanc à éviter le gros de l’attaque. Quand Noir coupa en 115, le triangle vide en Blanc 116 protégea simultanément toutes les faiblesses de Blanc.
+
+**Variante 79** (pour Blanc 110)
+
+[v7-79]
+
+Répondre en Blanc 1 semble normal, mais c’est ce que veut Noir.
+
+Après Noir 4, les pierres marquées de Blanc seront isolées.
+
+Si Blanc sort avec 5, Noir peut échanger 6 et 8 en sente, avant de revenir couper avec 10.
+
+Le dragon de Blanc en bas à droite sera harcelé, et Blanc perdra son territoire en bas avec la séquence jusqu’à Noir 14.
+
+Dans cette variante, Noir prend la tête.
+
+**Variante 80** (pour Blanc 116)
+
+[v7-80]
+
+Au lieu du Blanc 116 de la partie (5 ici), Blanc peut aussi envisager de sauver sa pierre de coupe avec 1.
+
+Si Noir riposte avec la séquence de 2 à 8, Blanc 9 est un tesuji mortel et les pierres marquées de Noir sont soudain capturées.
+
+Si, au lieu de Noir 8, Noir allonge en A, Blanc échangera B contre Noir en Blanc 9, puis connectera en C.
+
+Après la connexion de Blanc en C, Noir ne peut pas couper en D, car la séquence de E à G forme un filet. Blanc vise aussi un filet en H ; cette variante est donc désespérée pour Noir.
+
+**Variante 81** (pour Blanc 116)
+
+[v7-81]
+
+Par conséquent, après que Blanc a allongé en 1, Noir doit immédiatement faire atari en 2.
+
+Blanc ne peut pas se permettre de connecter en Noir 4, car laisser Noir capturer Blanc A ôterait toute valeur à 1.
+
+L’échange jusqu’à Noir 12 est légèrement meilleur pour Noir ; la partie redeviendrait donc équilibrée si cela se produisait.
+
+Il est difficile à Blanc de capturer les pierres marquées et Noir a de l’aji utile autour de B et C ; Gu n’a donc pas choisi cette variante.
+
+**Variante 82** (pour Blanc 116)
+
+[v7-82]
+
+Connecter en Blanc 1 est mou.
+
+Noir deviendra fort avec la séquence de 2 à 4 en sente, et peut prendre un gros point en 6.
+
+La partie serait renversée si cela se produisait.
+
+## Efforcez-vous de défendre efficacement
+
+**Diagramme 16** (coups 118–128)
+
+[d7-16]
+
+L’allongement de Blanc en 118 était nécessaire, et la poussée en Noir 119 comblait des libertés de Blanc avant de sauter en Noir 121.
+
+Quand vous défendez, efforcez-vous de le faire efficacement. Par exemple, le saut en Blanc 122 isolait les pierres marquées de Noir tout en défendant, et la partie continuait de bien se passer pour Blanc.
+
+Le renfort en Noir 123 était intéressant et efficace, et il rendit nécessaire, pour garder le sente, le mauvais échange de Blanc 126 contre Noir 127. Si Blanc avait ignoré Noir 123, Noir aurait sauvé sa pierre de coupe avec A.
+
+Le contact en Blanc 128 était lui aussi efficace : il visait à vivre en haut, au lieu de simplement vivre petitement avec B.
+
+**Variante 83** (pour Blanc 122)
+
+[v7-83]
+
+Il est un peu trop tard pour sauver la pierre de coupe avec Blanc 1, car les contacts en Noir 2 et 6 sont de puissantes ripostes.
+
+Noir peut facilement gérer son groupe central avec la séquence jusqu’à 10, et A et B sont miai.
+
+**Variante 84** (pour Noir 125) – 10 en 4
+
+[v7-84]
+
+Après que Blanc a sauté en Blanc A, Noir pourrait songer à capturer le groupe de Blanc en haut avec Noir 1. C’est un coup puissant, mais il est trop tôt pour jouer ainsi.
+
+Les contacts de Blanc en 2 et 4 forment une combinaison de tesuji incisive, et Noir sera en difficulté après Blanc 10.
+
+C’est un ko, mais Noir n’a pas assez de menaces de ko suffisamment grosses et Blanc prend le ko le premier avec 10.
+
+Noir peut encore capturer les pierres marquées de Blanc avec la séquence de B à D, mais Blanc deviendra au passage incroyablement puissant et les pierres marquées de Noir mourront.
+
+Si vous comptez le nombre de pierres échangées, vous voyez que Blanc a clairement la meilleure part dans le troc des groupes marqués.
+
+**Variante 85** (pour Noir 125)
+
+[v7-85]
+
+Allonger en Noir 3 est également concevable, mais la séquence de Blanc 2 à 8 coule naturellement et le groupe marqué de Noir mourra une fois encore.
+
+Noir n’a aucun moyen de s’échapper ni de faire deux yeux après Blanc 8.
+
+**Variante 86** (pour Blanc 128)
+
+[v7-86]
+
+Si Blanc se contente de faire deux yeux avec 1, au lieu de jouer au contact en A (128), Noir forcera avec 2 avant de prendre le sente pour jouer le saut de cheval en B.
+
+Blanc vit tout de même dans cette variante, mais c’est trop passif et lent.
+
+Noir reviendrait de nouveau dans la partie si cela se produisait ; Blanc doit donc viser plus que la simple survie.
+
+## Alliez vitesse et secret
+
+**Diagramme 17** (coups 129–131)
+
+[d7-17]
+
+Le saut de cheval en Noir 129 était une bonne réduction. Il avait l’air bien innocent, mais il recelait la possibilité d’une attaque tranchante comme un rasoir.
+
+Le hane de Blanc en 130 semblait lui aussi naturel, et il fut peut-être dicté par l’esprit combatif après que Noir avait ignoré Blanc A (128) ; mais ce fut une erreur décisive, qui fit brusquement changer le cours du jeu.
+
+Noir frappa comme la foudre en 131, et la partie fut renversée d’un seul coup. Blanc fut pris au dépourvu et tout devint difficile pour lui à partir de là. Des attaques surprises comme Noir 131 peuvent être d’une puissance écrasante, mais les occasions d’exécuter de telles manœuvres sont rares et fugitives.
+
+Carl von Clausewitz avance que « les deux facteurs qui produisent la surprise sont le secret et la vitesse », et il souligne l’efficacité des tactiques de surprise. Cela implique que les ingrédients essentiels sont un adversaire qui ignore votre plan et une réaction prompte, pour tirer parti de son inattention.
+
+Cependant, Clausewitz prend aussi grand soin, dans *De la guerre*, d’expliquer que si « ... la surprise est à la base de toutes les opérations sans exception... il est tout aussi vrai que, par sa nature même, la surprise ne peut que rarement réussir de façon *éclatante* ». Vous ne pouvez donc pas compter sur l’effet de surprise comme élément fondamental de votre stratégie. C’est une force omniprésente dans toutes les batailles, mais on ne peut pas l’apprivoiser.
+
+Autrement dit, une surprise dévastatrice n’est généralement pas préméditée : on la saisit plutôt dans un moment de chance. Vos plans ne doivent pas dépendre d’une erreur de votre adversaire. C’est peu fiable et dangereux.
+
+Dans cette partie, Lee savait que Noir 131 était une suite puissante quand il joua 129, mais il joua 129 parce que c’était un bon coup, non parce qu’il comptait couper en 131. En fait, Lee s’attendait à ce que Gu défende en B, et il prévoyait alors de revenir en haut pour jouer en Blanc 130.
+
+Gu savait évidemment que Noir pouvait couper en 131. Son erreur ne fut pas de négliger cette possibilité, mais d’en sous-estimer l’efficacité.
+
+Quand une occasion fugitive de ce genre se présente dans vos parties, vous devez la préparer avec soin puis agir vite pour saisir l’avantage. S’il vous faut échanger quelques coups forçants pour la préparer, faites-le, mais ne retardez pas votre attaque plus que nécessaire.
+
+Si vous retardez votre attaque, l’adversaire risque de jouer des coups qui réparent la faiblesse – parfois par mégarde, sans même se rendre compte de la nature du problème.
+
+Par exemple, si Noir avait protégé le territoire de son coin en C, Blanc aurait renforcé en B et l’unique chance de Noir se serait évanouie.
+
+Blanc 130 devint le coup perdant.
+
+**Variante 87** (pour Blanc 130)
+
+[v7-87]
+
+Défendre en Blanc 1 est essentiel, et Noir doit lui aussi revenir défendre en 2 ensuite.
+
+Après cela, Blanc peut s’occuper de son groupe faible avec 3 et 5. Cette variante est la meilleure pour Blanc, et il conserve une petite avance après 5.
+
+Cependant, l’échange de Noir A contre Blanc 1 reste profitable à Noir ; Noir revient donc peu à peu.
+
+**Variante 88** (pour Noir 131) – 6 en a ; 16 en 10
+
+[v7-88]
+
+Si Noir presse avec la séquence de 1 à Blanc 6, avant de couper en Noir 7, il lui sera ensuite difficile de se battre au centre.
+
+Blanc contrera Noir 7 et 9 avec la séquence de Blanc 10 à 14.
+
+Après Blanc 26, les pierres de coupe marquées de Noir sont capturées.
+
+Voilà pourquoi Noir coupa immédiatement avec 131 dans la partie (7 dans cette variante).
+
+## Diviser pour régner
+
+**Diagramme 18** (coups 132–146)
+
+[d7-18]
+
+Quand vous attaquez directement un seul groupe, il devient relativement facile à l’adversaire de le défendre, car il peut y consacrer toute son énergie. Défendre est en général bien plus facile qu’attaquer.
+
+Le véritable art de l’attaque consiste à jouer des coups qui portent plusieurs menaces à la fois. Ces coups sont très efficaces, car l’adversaire ne peut défendre qu’à un seul endroit à la fois.
+
+Nous avons parlé plus haut des attaques indirectes, mais quand une attaque directe peut être menée contre plusieurs groupes simultanément, on parle d’attaque qui divise. En pareil cas, il peut être possible de capturer un groupe.
+
+La séquence de Noir 135 à 143 attaquait les deux groupes marqués. La partie était pratiquement terminée quand Noir frappa en 145.
+
+**Variante 89** (pour Blanc 132)
+
+[v7-89]
+
+Allonger en Blanc 1 ne marche pas non plus.
+
+Noir peut tout de même couper avec 2 et 4, et il est impossible à Blanc de gérer ses deux groupes marqués.
+
+Si Blanc joue ensuite en A, Noir peut poursuivre son attaque qui divise avec la séquence de B à F, et le résultat sera très semblable à la partie réelle.
+
+Le groupe central de Noir est sauf, car connecter par G ou par H est miai.
+
+Si Blanc joue ensuite en I, le pincement en H convient à Noir.
+
+En général, il faut essayer d’éviter d’avoir deux groupes faibles en même temps sur le goban, à cause de la puissance redoutable des attaques qui divisent.
+
+**Variante 90** (pour Blanc 134)
+
+[v7-90]
+
+Le meilleur espoir de survie de Blanc est 1, car ce coup empêche Noir de couper par derrière en Blanc 5.
+
+Noir 2 et Blanc 3 sont naturels, et forcer en Noir 4 avant de défendre en 6 est d’ordinaire une bonne technique. C’est le bon ordre des coups dans cette position.
+
+Blanc peut compliquer la partie avec 7 et 9, mais Noir 10 est un coup robuste qui cherche à la simplifier de nouveau.
+
+S’intercaler en Noir 12 rend A et 14 miai, et Blanc est en difficulté sur le côté droit après Noir 16.
+
+Blanc tente de riposter avec la séquence de 17 à 21, mais les pierres marquées de Blanc sont toutes capturées après Noir 24, car B et C sont miai pour Noir.
+
+Si Blanc fait ensuite atari en D, Noir capture quand même tout avec la séquence de E à I.
+
+Si, au lieu de Blanc 11, Blanc connecte en 13, Noir coupe en Blanc 11 et a environ 15 points d’avance sur le goban.
+
+**Variante 91** (pour Blanc 134)
+
+[v7-91]
+
+Si Blanc connecte en 17, Noir percera avec 18 et 20.
+
+Noir 22 coupe le souffle à Blanc ; ensuite, A et B sont miai, et C et D sont miai ; les pierres marquées sont donc toujours capturées.
+
+Au lieu de Blanc 21, Blanc peut aussi envisager de jouer en Noir 22, mais Blanc n’aura qu’un faux œil après Noir en Blanc 21, Blanc E, Noir F et Blanc B.
+
+Si Blanc fait atari en G à un moment quelconque, Noir sacrifiera avec la séquence de H à J et les pierres marquées seront quand même capturées.
+
+**Variante 92** (pour Blanc 134)
+
+[v7-92]
+
+Bloquer en Blanc 21 est un coup intéressant, mais Noir poussera en 22 et Blanc ne peut pas connecter.
+
+Si Blanc fait ensuite un œil avec 23, Noir 24 arrive au bon moment et A et 26 sont miai. Le groupe marqué de Blanc est une fois encore capturé dans cette variante.
+
+Si Blanc joue 25 en Noir 26, il peut sauver les pierres marquées, mais Noir fera atari en A et les pierres blanches en bas seront capturées. Dans ce cas, le territoire de Blanc deviendra le territoire de Noir ; c’est donc une option désespérée pour Blanc.
+
+Si, au lieu de Blanc 25, Blanc fait atari en B, Noir capturera tout de même les pierres marquées avec 26 et pourra faire double atari en C à tout moment.
+
+**Variante 93** (pour Blanc 134)
+
+[v7-93]
+
+Comme nous l’avons vu dans les variantes précédentes, faire atari en A n’est pas prometteur ; Blanc devrait donc plutôt envisager 13.
+
+Cependant, Noir 14 est assez gros et la forme de Noir en haut devient solide après 16.
+
+Le sacrifice intérieur en Blanc 17 est un tesuji astucieux, mais Noir 18 est une réponse calme et résolue.
+
+Si Noir joue 18 en B, Blanc lancera un ko en Noir 18 et ses groupes faibles deviendront plus résistants.
+
+Jusqu’à Noir 20, Noir a gagné en haut à droite assez de profit pour remporter la partie. Noir a environ 15 points d’avance sur le goban.
+
+Blanc peut encore sauver son dragon central avec C, mais cela n’a aucun sens.
+
+Si, au lieu de Blanc 17, Blanc capture en Noir 18, Noir doit connecter en Blanc 17, ce qui rend une fois encore D et E miai.
+
+**Variante 94** (pour Blanc 134) – 17 en a
+
+[v7-94]
+
+Blanc peut sauver ses pierres centrales en coupant en 9, mais cela laisse son groupe marqué à la merci de Noir.
+
+Le pressage avec la séquence de Noir 10 à 16 est serré, et la séquence de 18 à Blanc 21 ne laisse à Blanc qu’un œil et demi.
+
+Le contact en Noir 22 est un tesuji saisissant qui rend A et B miai. Il y a d’autres façons de capturer ici, mais Noir 22 est la technique la plus nette.
+
+Même si Blanc 23 était menaçant (ce n’est pas le cas ici), Noir n’a qu’à bloquer en 24 et A et B restent miai.
+
+Comparez Noir 22 à un coup en B. Les deux coups capturent Blanc dans ce cas, mais Noir devra répondre à Blanc 23 en C s’il choisit la seconde tactique.
+
+**Variante 95** (pour Blanc 134)
+
+[v7-95]
+
+Si Blanc fait atari en 1 et sort jusqu’à 5, Noir 6 et 8 forment une puissante combinaison.
+
+Noir peut presser Blanc jusqu’à 17 et l’enfermer avec Noir 18.
+
+Blanc peut sauver le groupe du côté droit avec 19 et 21, mais ses pierres marquées mourront après Noir 22.
+
+A et B sont miai au centre, et C est sente ; Blanc n’a donc aucun moyen de continuer.
+
+**Variante 96** (pour Noir 135)
+
+[v7-96]
+
+Couper par derrière avec le Noir 135 de la partie était le meilleur coup (9 dans cette variante).
+
+Noir ne doit pas sauver sa pierre de coupe avec 1, car Blanc allongera en 6 après avoir joué en sente les échanges de 2 à Noir 5.
+
+Noir peut connecter en 7 et capturer les pierres marquées avec 9, mais Blanc finira par bloquer en 10. Les groupes de Blanc sont déjà vivants des deux côtés, parce qu’il a pu jouer 6 et 8 en sente.

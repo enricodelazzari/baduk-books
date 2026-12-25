@@ -1,0 +1,361 @@
+# Septembre (1) : Chongqing
+
+**28 septembre 2014, Chongqing, Chine :** *Gu Li 9 dan (Noir) contre Lee Sedol 9 dan*
+
+**Diagramme 1** (coups 1–350) – 226 en 174 ; 227 en 188 ; 229, 235, 241, 247 en 223 ; 232, 238, 244, 258, 320 en 224 ; 250 en 92 ; 253, 332 en 1 ; 260 en 138 ; 261 en 212 ; 271, 277, 283, 289, 295, 301, 307, 313, 339 en 137 ; 274, 280, 286, 292, 298, 304, 310, 336, 341 en 252 ; 306 en 21 ; 314 en 135 ; 316 en 134 ; 317, 322 en 219 ; 329 en 12 ; 331 en 40 ; 334 en 239 ; 335 en 78 ; 337 en 230 ; 338 en 249 ; 340 en 299 ; 343 en 296
+
+[d8-1]
+
+## Chongqing
+
+La huitième partie du Jubango MLily Gu contre Lee fut jouée le 28 septembre 2014 à Chongqing, en Chine. Gu Li avait les noirs.
+
+Chongqing, la ville natale de Gu, était l’un des deux lieux choisis par les organisateurs pour son lien personnel avec les joueurs. L’autre était Jeung-do (chapitre 4, avril).
+
+En enfant du pays, Gu joue dans l’équipe de Chongqing, en Ligue A chinoise, depuis les débuts de la formule actuelle en 1999. L’équipe de Chongqing a dominé la ligue, qu’elle a remportée neuf fois jusqu’à présent. Aucune autre équipe n’a terminé en tête du classement plus de trois fois.
+
+Chongqing est un grand pôle économique proche du centre de la Chine. La région est fortement industrialisée et dotée d’une vaste base manufacturière. Elle connaît une croissance et une urbanisation rapides depuis sa désignation, à la fin des années 1990, comme l’une des quatre « municipalités sous administration centrale » de la Chine (une ville qui a le rang d’une province).
+
+Avant cette partie, le score était de 5–2 en faveur de Lee Sedol : c’était donc un kadoban, et Gu devait gagner pour rester dans le match.
+
+Dans la septième partie, Gu avait joué une ouverture magnifique et mené le jeu sans heurt jusqu’au milieu de partie. Malheureusement, il commit une seule négligence, et Lee renversa la partie d’un seul coup.
+
+Après la défaite de Gu dans la septième partie, l’atmosphère du match changea sensiblement et, hélas, beaucoup de journalistes et d’amateurs de go chinois se désintéressèrent du Jubango. C’est que, même si Gu gagnait les trois parties restantes, le mieux qu’il pouvait obtenir était l’égalité.
+
+Gu Li, cependant, n’avait pas l’intention d’abandonner si facilement.
+
+## L’ouverture chinoise haute
+
+**Diagramme 2** (coups 1–6)
+
+[d8-2]
+
+Gu Li commença par l’ouverture chinoise haute avec Noir 1, 3 et 5 (« haute » parce que 5 est sur la quatrième ligne).
+
+Lee Sedol répondit à l’ouverture de Noir par une formation souple à deux hoshi avec Blanc 2 et 4, puis joua « à la Gu Li » avec la fermeture de coin en 6. Nous avons étudié ce coup ensemble au chapitre 5 (mai).
+
+Si Blanc 6 était plutôt dans la région de D, Noir pourrait ensuite agrandir la formation chinoise autour de E, F ou G. Il pourrait aussi réduire le moyo de Blanc vers H. Nous avons exploré l’ouverture chinoise (basse) au chapitre 3 (mars), et certaines suites sont semblables. Nous examinerons ci-dessous quelques variantes qui n’ont pas été traitées auparavant.
+
+Aujourd’hui, l’ouverture chinoise haute se voit rarement dans les parties des meilleurs professionnels, car ce schéma est moins souple et plus difficile à gérer que la formation chinoise standard (où Noir 5 est en A).
+
+Placer trois pierres sur la quatrième ligne, par rapport au centre, rend la chinoise haute semblable à l’ouverture à trois hoshi (sanrensei), mais la première est plus finement équilibrée entre territoire et influence. Par rapport à l’ouverture chinoise standard, elle met davantage l’accent sur le centre.
+
+Si la formation haute est plus difficile à gérer, c’est que placer Noir 5 sur la quatrième ligne rend plus difficile, par la suite, la conversion du moyo de Noir en territoire.
+
+Par exemple, si Blanc envahit à un moment donné vers B ou C (pas forcément de bons coups pour l’instant), Noir regrettera que 5 ne soit pas en A.
+
+Cependant, le plan de jeu de Noir est de créer un moyo profond en s’étendant autour de D ou de E, pour finir par pousser Blanc à envahir. Quand cela arrivera, Noir attaquera.
+
+En attaquant Blanc, Noir espère garder l’initiative et créer naturellement du territoire, pendant que Blanc peine à stabiliser ses pierres d’invasion.
+
+Cette stratégie exploite les points forts de l’ouverture de Noir, et il s’efforcera de masquer les faiblesses de la chinoise haute en jouant une partie large et en mettant Blanc sous la plus forte pression possible.
+
+**Variante 1** (pour Blanc 6)
+
+[v8-1]
+
+Nous avons parlé de Blanc 1 et 3 au chapitre 3 (mars), et suggéré que Noir pourrait jouer tenuki pour jouer 4 et 6.
+
+Une fois que Noir a développé une grande structure des deux côtés, avec Noir A et 6, le moment est mûr pour que Blanc s’approche en 7. Cela empêche Noir de donner du corps à son moyo en jouant lui-même en Blanc 7.
+
+Le saut de cheval en Noir 8 est une suite typique dans l’ouverture chinoise standard, mais il est un peu mou quand il se combine à la chinoise haute.
+
+C’est que Blanc 13 rend B et C miai, et Noir n’a ensuite aucune suite particulièrement efficace.
+
+Blanc peut envahir plus tard en D ; cette variante n’est donc pas aussi bonne pour Noir que lorsqu’il joue Noir A en B.
+
+**Variante 2** (pour Blanc 6)
+
+[v8-2]
+
+Quand Noir a une pierre haute en Noir A, le kosumi en 8 est plus efficace.
+
+Si Blanc bloque en B, Noir attaquera en Blanc 9 et Blanc sera trop lourd. Nous avons vu une variante semblable au chapitre 3 (mars).
+
+C’est pourquoi Blanc 9 est un coup astucieux, qui vise à réduire légèrement le moyo de Noir et à éviter une attaque sévère.
+
+La séquence de Noir 10 à 16 est naturelle et montre une suite possible. Le résultat est équilibré.
+
+Défendre le point de coupe au moyen d’un escalier, avec Blanc 13, est léger et souple.
+
+Si Blanc connecte en C au lieu de 13, Noir échangera 14 contre Blanc 15 et fera un peep avec D et E avant de sauter en F. Blanc deviendra lourd dans ce cas.
+
+**Variante 3** (pour Blanc 6)
+
+[v8-3]
+
+S’étendre jusqu’au point clé en Blanc 1 est la façon la plus simple de traiter les ouvertures chinoises.
+
+S’approcher en Noir 2 pour brider le moyo naissant de Blanc est naturel, mais prendre en tenaille en 3 n’est pas une bonne idée.
+
+Blanc perd le sente après 9 et Noir réduira le potentiel de Blanc en Noir 10 ; Noir est donc satisfait.
+
+Nous avons parlé de A au lieu de Noir 8 au chapitre 7 (août), mais comme Noir peut réduire avec 10 dans le cas présent, il ne veut pas épaissir la position de Blanc en poussant en A.
+
+**Variante 4** (pour Blanc 6)
+
+[v8-4]
+
+Si Blanc veut vraiment prendre en tenaille en 9, il devrait d’abord jouer les échanges de 3 à Noir 8.
+
+Noir joue au contact en 4 au lieu de fermer le coin en A, car Blanc a déjà une pierre en 1 et cette séquence le rend légèrement surconcentré.
+
+Noir B ne marche pas aussi bien que C pour achever le territoire de Noir en bas à droite (Blanc D sera gênant plus tard), mais il aide davantage à réduire le potentiel du moyo central de Blanc.
+
+C’est une ouverture bien équilibrée pour les deux joueurs.
+
+**Variante 5** (pour Blanc 6)
+
+[v8-5]
+
+Le saut de cheval en Blanc 3 est plus calme et plus souple.
+
+Glisser en Noir 4 est généralement bon, et s’étendre vers A ou s’approcher du coin supérieur gauche est également concevable.
+
+Dans ce cas, Blanc a déjà une extension en 1 ; il peut donc jouer tenuki s’il le souhaite, mais Noir 4 reste bon.
+
+Blanc peut ensuite choisir entre des suites comme B, C et D, mais il préférera peut-être différer son choix.
+
+Si Noir joue en B après le tenuki de Blanc, Blanc s’approchera en E et visera à reprendre le sente.
+
+**Variante 6** (pour Blanc 6)
+
+[v8-6]
+
+Prendre en tenaille en Blanc 5 est une bonne suite pour Blanc.
+
+Noir entrera dans le coin avec 6, mais Blanc peut l’enfermer avec 7 et 9.
+
+Le double hane en Noir 10 est un tesuji qui laisse une faiblesse à exploiter, mais Blanc allongera simplement en 13.
+
+Comme Blanc a une extension en Blanc A, son groupe en bas est déjà fort. Il n’a donc pas besoin de capturer Noir 10 en escalier avec B : cela ne ferait que permettre à Noir de jouer plus tard un brise-escalier.
+
+**Variante 7** (pour Blanc 6)
+
+[v8-7]
+
+Résister avec Noir 8 à l’encerclement tenté par Blanc est également concevable, mais cette tactique ne porte généralement pas ses fruits.
+
+Blanc devrait riposter avec 9 et 11, et si Noir capture Blanc A en filet avec Noir 14, la séquence de Blanc 15 à 19 forme une splendide combinaison pour enfermer Noir et se connecter.
+
+L’ordre de Blanc 15 et 17 est important. Si Blanc 15 est en 17, Noir jouera la bosse en Blanc 15, et 19 ne marchera plus.
+
+Jouer Noir 14 en Blanc 15 est ici déconseillé, car Blanc allongera en Noir 14 et Blanc B l’aidera à se battre.
+
+**Variante 8** (pour Blanc 6)
+
+[v8-8]
+
+Après Noir 8, connecter en Blanc 11 tombe dans le piège de Noir.
+
+Noir se connectera le long du bord avec 12, et il devient nécessaire de faire un coude en Blanc 13. Ensuite, le coup de butoir en Noir 14 vise à allonger en A ; il est donc judicieux de couper en Blanc 15.
+
+Cependant, la séquence de Noir 16 à 20 est puissante, et Blanc doit se soucier de Noir A ainsi que d’une tenaille sur le côté gauche.
+
+Si, au lieu de Blanc 13, Blanc fait atari en B, Noir C est dévastateur.
+
+**Variante 9** (pour Blanc 6)
+
+[v8-9]
+
+Blanc n’a pas à s’inquiéter d’un saut de Noir en 6, car défendre le coin avec Blanc 7 suffit.
+
+Faire pression en Noir 8 est naturel après le saut en 6, mais Blanc se développe sans heurt avec la séquence de 9 à 15.
+
+D’ordinaire, Noir peut prendre le sente après Blanc 15 (par exemple avec Noir 16), mais le problème ici est qu’il a de fait échangé Noir A contre Blanc 7, ce qui rend son groupe rigide et lourd.
+
+La coupe avec la séquence de Blanc 17 à 21 est puissante, et Noir est en difficulté. En l’absence de Blanc B, 21 peut couper en C à la place.
+
+Si Noir n’avait pas échangé Noir A contre Blanc 7, il pourrait maintenant procéder à un échange avec Noir en Blanc 7, mais en l’occurrence le groupe marqué de Noir est pratiquement mort.
+
+Noir devrait utiliser 16 pour renforcer en Blanc 17, mais fermer le coin en D donne à Blanc une partie confortable.
+
+**Variante 10** (pour Blanc 6)
+
+[v8-10]
+
+Sauter en Noir 6 (après avoir échangé Noir A contre Blanc 7) ne mérite d’être envisagé que lorsque la tenaille en Noir 8 est un coup puissant, ce qui n’est généralement pas le cas.
+
+Dans cette partie, Noir 6 et 8 tournent particulièrement mal pour Noir, car Blanc B contrôle le coin supérieur gauche.
+
+Après Noir 8, Blanc 9 est un haengma patient qui sort lentement tout en empêchant Noir de connecter en C.
+
+Noir a deux groupes faibles, tandis que Blanc n’en a qu’un ; ce combat sera donc difficile pour Noir. Attaquer en D ou en E sera ensuite miai pour Blanc.
+
+Si Noir avait une position forte en haut à gauche, vers Blanc B, cette variante pourrait se concevoir, car Noir 8 ne serait alors pas particulièrement faible.
+
+Cependant, Noir 6 et 8 sont des coups excessifs dans cette position.
+
+**Variante 11** (pour Blanc 6)
+
+[v8-11]
+
+Le contact en Blanc 5 est une façon de jouer tranchante, mais il est passé de mode vers 2012.
+
+Autrefois, Noir 8 se jouait rarement, car il était admis que Blanc A deviendrait un tesuji voleur d’œil après 9 et 11.
+
+Cependant, Noir 12 et 14 constituent une riposte brillante !
+
+Après Noir 16, Blanc 17 et Noir 18 sont miai. Ensuite, Noir 20 rend Blanc 21 et Noir 22 miai. Tant que l’escalier en B est favorable à Noir, 8 est étonnamment puissant. Si Blanc joue C, D suffit.
+
+**Variante 12** (pour Blanc 6)
+
+[v8-12]
+
+À cause des coups de la variante précédente, Blanc défend plutôt le coin en 9.
+
+Pousser simplement en Noir 10 est une façon vigoureuse de profiter du tenuki de Blanc sur le côté gauche, et si Blanc saute légèrement en 11, Noir peut se stabiliser avec la séquence de 12 à 20.
+
+Si, au lieu de Blanc 15, Blanc se tasse avec 19, Noir s’envolera en A et contrôlera le centre. La position de Blanc est très basse dans ce cas.
+
+Si Blanc 19 est en B : Noir C, Blanc D, et Noir en Blanc 19 capture.
+
+**Variante 13** (pour Blanc 6)
+
+[v8-13]
+
+Se replier avec le hane en Blanc 15 est concevable, mais Noir 16 laisse Blanc dans une impasse.
+
+L’échange avec Blanc 17 et 19 est le mieux, mais Noir est tout de même satisfait de capturer Blanc 11 en escalier.
+
+Capturer l’escalier le plus tôt possible avec Noir 20 est de bon style quand vous êtes en tête.
+
+Cette variante est meilleure pour Noir, car la force de Noir au centre est magnifique.
+
+**Variante 14** (pour Blanc 6)
+
+[v8-14]
+
+Si Blanc veut ruiner la forme d’œil de Noir avec Blanc 11, le meilleur moment pour le faire est après Noir 10.
+
+Noir, toutefois, ne se laissera pas troubler et procédera à un échange avec le hane en 12.
+
+Par rapport à la variante précédente, celle-ci est moins mauvaise pour Blanc. On la considère encore comme un peu meilleure pour Noir, mais dans la partie qui s’y prête, ces coups pourraient être jouables pour Blanc.
+
+Jouer Blanc 11 en Noir 12 est lourd ; Noir fera pression en A.
+
+## L’intérieur peut quand même être le côté le plus large
+
+**Diagramme 3** (coups 7–10)
+
+[d8-3]
+
+Après que Blanc A eut réduit le potentiel en bas, Noir 7 développa en haut la formation chinoise haute de Noir.
+
+Blanc répondit par la fermeture haute en 8, car il était conscient de l’influence des pierres marquées de Noir et voulait disputer le centre.
+
+L’extension de trois en Noir 9 était inhabituelle (B et C sont plus courants). Ce coup était l’un des favoris de Kobayashi Koichi 9 dan à sa grande époque au Japon, mais on l’a rarement revu depuis.
+
+Blanc 10 s’approcha par « l’intérieur », mais comme Noir avait déjà des extensions des deux côtés, Blanc 10 était aussi le côté le plus large. D serait encore plus à l’étroit et, après Noir 9, il était temps de jouer Blanc 10.
+
+**Variante 15** (pour Blanc 10)
+
+[v8-15]
+
+Noir n’a pas à s’inquiéter de l’invasion de Blanc en 1, car il est trop tôt pour jouer d’aussi petits coups.
+
+Renforcer le moyo de Noir par la fermeture haute en 2 a plus de valeur, et c’est pourquoi il était temps, dans la partie, que Blanc s’approche en A. Noir joue 2 (et non B) en partie parce qu’il compte s’agrandir plus tard en C.
+
+Au chapitre 3 (mars), nous avons dit que s’approcher par l’intérieur en A était mauvais pour Blanc, mais la situation est différente une fois que Noir a développé le haut.
+
+Si Blanc consolide son profit en 3, Noir 4 rend ensuite D et E miai, et le moyo de Noir devient grand et ferme.
+
+Il est déjà difficile à Blanc d’envahir vers F, car après Noir 4, Noir répondra sévèrement avec G.
+
+## Comprimez les pierres qui approchent par l’intérieur
+
+**Diagramme 4** (coups 11–16)
+
+[d8-4]
+
+Comme Noir avait une tenaille (très) lâche en Noir A, nous pouvons considérer Blanc B comme une approche par l’intérieur.
+
+Pour utiliser efficacement Noir A, donner un coup de pied avec 11 puis sauter en 13 était la bonne façon d’attaquer.
+
+Après que Blanc eut formé une petite base avec 14, le balayage en Noir 15 fut un coup fort. La séquence de Noir 11 à 15 est une combinaison d’attaque digne d’un manuel pour le cas où Blanc entre dans la formation chinoise haute de Noir en Blanc B.
+
+Quand des pierres approchent par l’intérieur, il faut les comprimer ainsi des deux côtés.
+
+Le grand saut de cheval en Blanc 16 était léger et souple. En omettant des coups comme C, Blanc évitait d’aider Noir à consolider son moyo en bas à droite.
+
+**Variante 16** (pour Noir 11)
+
+[v8-16]
+
+Prendre en tenaille en Noir 1 met trop l’accent sur le fait de priver Blanc de base et n’utilise pas efficacement Noir A.
+
+Comme nous l’avons déjà vu plusieurs fois, Blanc peut imposer avec Blanc 2 un échange que Noir ne veut pas accepter, et il vivra dans le coin en sente jusqu’à Noir 7.
+
+Blanc peut alors réduire immédiatement le potentiel de Noir en haut avec Blanc 8, et le résultat jusqu’à 10 est satisfaisant pour Blanc.
+
+Noir A semble déplacé dans cette variante, et Noir préférerait qu’il ait été joué du côté de B.
+
+Si Noir néglige de connecter avec 7, pousser en C sera un coup puissant pour Blanc.
+
+**Variante 17** (pour Noir 11)
+
+[v8-17]
+
+Comme vous le savez depuis les chapitres précédents, bloquer en Noir 3 n’améliore pas le résultat pour Noir.
+
+Noir A est mal placé après Blanc 10.
+
+Si Noir avait déjà engagé beaucoup de pierres en bas à droite et que 1 achevait son territoire, ou si Blanc avait déjà une position aplatie en haut, cette variante pourrait être jouable pour Noir.
+
+Cependant, de telles situations sont assez inhabituelles.
+
+**Variante 18** (pour Noir 15)
+
+[v8-18]
+
+Il est trop tôt pour donner un coup de chapeau en Noir 1, car Blanc peut glisser en 2 et établir une base confortable jusqu’à 8.
+
+L’attaque de Noir s’essouffle trop vite une fois que Blanc a stabilisé son groupe.
+
+Noir n’a donc plus aucune possibilité d’attaque à espérer, et on ne sait pas encore si 1, 3 et 5 seront utilisés efficacement.
+
+Quand vous attaquez, il faut le faire lentement et fermement, pour maintenir les pierres adverses instables le plus longtemps possible.
+
+Ce faisant, vous vous créerez davantage de possibilités pour la suite de la partie. Vous limiterez aussi les choix ultérieurs de l’adversaire, qui devra vivre dans la crainte permanente d’une attaque qui divise.
+
+**Variante 19** (pour Noir 15)
+
+[v8-19]
+
+Le pilier de fer en Noir 1 est également concevable, mais attaquer avec 1 et 3 exerce moins de pression sur Blanc que le balayage en A.
+
+Blanc 2 et 4 sont de bons haengma, et Blanc est déjà presque vivant.
+
+**Variante 20** (pour Noir 15)
+
+[v8-20]
+
+Le coup de pied en Noir 1 n’est pas non plus aussi bon que le balayage en A, mais il reste jouable.
+
+On peut s’attendre à la progression jusqu’à Blanc 4, et Noir peut renforcer son moyo avec 5.
+
+Si Blanc joue plus tard en B, ce sera quelque peu irritant pour Noir ; c’est pourquoi la plupart des joueurs préfèrent jouer 1 en A.
+
+**Variante 21** (pour Blanc 16)
+
+[v8-21]
+
+Après Noir A (15 dans la partie), bloquer en Blanc 1 est un peu lent.
+
+Noir peut échanger 2 et 4 en sente, et peut développer son coin inférieur droit jusqu’à 6.
+
+Noir sera satisfait de ce résultat.
+
+Le moyo en bas à droite n’est pas encore achevé, mais par rapport à la variante précédente, il n’y a pas de faiblesse autour de B ; il est donc beaucoup plus ferme.
+
+**Variante 22** (pour Blanc 16)
+
+[v8-22]
+
+Si Blanc ignore Noir 4, Noir peut l’encercler avec 6, en créant de bonnes relations entre 4, 6 et A.
+
+Si Blanc ne se dégage pas, Noir B sera sente.
+
+Le haengma rapide de Blanc en C s’échappe, et Noir ne peut pas couper avec D, car la séquence de E à K rend L et M miai.
+
+Cependant, après Blanc C, Noir B reste sente, car il vise ensuite à couper avec I. Ainsi, Noir 6 rend comme par magie le coin de Noir grand et sûr dans les deux cas.

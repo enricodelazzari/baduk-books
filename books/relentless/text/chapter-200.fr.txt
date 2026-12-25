@@ -1,0 +1,301 @@
+# Glossaire
+
+**Avant de commencer,** au go les pièces s’appellent des « pierres », et les mots en *italique* dans les définitions figurent eux aussi dans ce glossaire.
+
+Il est utile de savoir que l’on se représente d’ordinaire le centre du goban comme le ciel, et les côtés comme la terre ou le sol. Cette idée est implicite dans de nombreux termes de go, et la connaître peut aider à les comprendre.
+
+**Aji :** le potentiel latent qui subsiste dans une position et pourrait permettre à des variantes de surgir à un moment ou à un autre. D’ordinaire, l’aji désigne les possibilités que recèlent des positions qui semblent (en apparence) déjà fixées. En japonais, aji signifie littéralement « goût ».
+
+**Allongement solide / s’allonger :** une technique élémentaire qui forme une *chaîne* de deux pierres, ou prolonge en ligne droite une chaîne existante, en plaçant une pierre directement adjacente à une autre pierre amie. Voir de Blanc 4 à 10 dans la variante 54 de mai (3).
+
+**Approche :** s’avancer près d’un *groupe* adverse sans entrer au *contact*, généralement dans le coin ou sur le côté.
+
+**Approche sous-marine :** un coup d’*approche* sur la deuxième *ligne*, souvent contre des formations avec *hoshi*. Voir le diagramme 5 de mai (2).
+
+**Argent comptant :** du *territoire* solide, « à la banque », par opposition à la promesse d’un retour sur investissement, qui se réalisera ou non selon le déroulement de la partie. Le *moyo* et la *puissance* sont ici des exemples d’investissements.
+
+**Atari :** situation dans laquelle une pierre, ou une *chaîne* de pierres, n’a plus qu’une *liberté*. Si ces pierres ne sont pas défendues, on peut les *capturer* en jouant un coup qui réduit leurs libertés à zéro. Signifie littéralement « frapper » en japonais.
+
+**Attaque en appui :** une tactique qui prend de l’élan en *faisant pression* sur un *groupe* voisin ou en jouant *au contact* de lui, généralement pour attaquer un autre groupe.
+
+**Attaque qui divise :** la stratégie qui consiste à attaquer en même temps deux groupes ou davantage, en les *séparant* à courte distance.
+
+**Avalanche :** terme poétique forgé par le célèbre auteur de go japonais Mihori Sho. Il désigne une famille de *joseki* qui commencent par les coups 2 à 6 de la variante 8 de février (1). Comme on l’a mentionné en août (1), la première fois que Blanc le joua, la forme ressemblait à de la neige blanche dévalant le flanc d’une montagne noire, d’où son nom.
+
+**Balayage :** un *saut de cheval* vers le bord du goban, qui vise à saper la *base* de l’adversaire.
+
+**Bas :** se dit des pierres placées sur la troisième *ligne* ou en dessous. Rappelez-vous que le bord du goban est le sol.
+
+**Base :** un petit *territoire* (ou territoire potentiel) qui stabilise un *groupe* en lui fournissant un *espace vital*.
+
+**Bosse :** un *hane* qui transforme un *saut* d’un point en une *gueule du tigre*. Ces coups sont d’ordinaire très bons, ce qui fait du point où l’on peut jouer la bosse un *point vital* pour les deux joueurs. Blanc B dans la variante 64 d’août (3) en est un exemple.
+
+**Boulette :** un amas de pierres amies très inefficace. Un carré formé par une *chaîne* de quatre pierres en est un exemple.
+
+**Brise-escalier :** un coup qui cherche à contrarier un *escalier* en plaçant une pierre sur son chemin, ce qui mène souvent à un *échange*.
+
+**Byo-yomi :** dans les tournois de go, les parties sont généralement chronométrées, pour que les deux joueurs disposent du même temps de réflexion. Le temps accordé se divise en temps principal et en byo-yomi. La pendule d’un joueur tourne quand c’est son tour. Quand il joue un coup, sa pendule s’arrête et celle de l’adversaire démarre.
+
+Une fois qu’un joueur a épuisé tout son temps principal, il entre en byo-yomi, une sorte de temps supplémentaire. Il n’est pas rare d’avoir cinq périodes de byo-yomi d’une minute chacune, comme dans le Jubango. Cela signifie que les joueurs qui sont en byo-yomi doivent essayer de jouer chaque coup en moins d’une minute.
+
+On peut se représenter cinq périodes de byo-yomi comme étant, en gros, l’équivalent de cinq vies dans un jeu vidéo. Chaque fois qu’un joueur en byo-yomi met plus d’une minute à jouer son coup, il perd une vie. S’il perd toutes ses vies, il perd la partie. Byo-yomi est un terme japonais qui signifie littéralement « lire les secondes ». Une traduction plus libre serait « compte à rebours ».
+
+**Capture :** le fait de retirer des pierres du goban après leur avoir ôté leurs *libertés*, ou d’encercler un *groupe* de telle façon qu’il soit *mort*.
+
+**C’est une autre partie :** formule qu’emploient les commentateurs de go pour indiquer que les coups d’une variante sont jouables pour les deux camps, tout en évitant des discussions trop longues et trop nombreuses qui s’écarteraient du sujet. C’est la manière qu’a le joueur de go de dire : « Mais ceci est une autre histoire, qui sera contée une autre fois. » (avec nos excuses à Michael Ende)
+
+**Chaîne :** deux pierres amies ou davantage, littéralement *connectées* le long des lignes du goban, qui partagent leurs *libertés*.
+
+**Chapeau / coiffer :** un coup joué à un ou deux points d’une pierre adverse, à l’endroit où l’adversaire pourrait *sauter*. Ces coups sont d’ordinaire plus proches du centre du goban que la pierre qu’ils coiffent, ce qui donne l’impression qu’ils lui barrent la route du centre. Dans la variante 32 d’août (2), les coups en 3 ou en A sont tous deux des exemples où l’on coiffe Blanc B.
+
+**Combat :** une négociation finement équilibrée (et généralement compliquée) dans une position qui n’est pas encore *stable*.
+
+**Connecter / connexion :** un coup qui relie deux pierres ou davantage de telle façon qu’on ne puisse pas les *couper*. Le terme s’emploie aussi plus largement pour l’union lâche de pierres d’une manière qui permet techniquement de les couper (ou de les *séparer*), mais jamais d’une façon particulièrement avantageuse pour l’adversaire à ce moment-là.
+
+**Connexion pendante :** une technique de *connexion* qui utilise une *gueule du tigre* pour protéger un *point de coupe*.
+
+**Contact :** quand une pierre est adjacente à une pierre adverse de telle façon qu’elle occupe l’une de ses *libertés*, on dit qu’elle est à son contact. Le terme ne s’applique d’ordinaire qu’aux pierres voisines à angle droit (et non en diagonale).
+
+**Coude :** comme un *hane*, mais solidement *connecté*, de sorte qu’on ne peut ni le *couper* ni faire un *peep*. Un coude est très *épais* et fort : il crée du potentiel tout en limitant celui de l’adversaire. La *forme* est composée par Noir 14, 16 et 18 dans la variante 96 de janvier (4).
+
+**Coude à mille dollars :** un *coude* d’une grande valeur stratégique. Dans la culture asiatique, les préfixes mille et dix mille servent souvent à décrire ce qui excelle dans sa catégorie. Voir *coude* pour plus de détails.
+
+**Coup de butoir :** un *allongement solide* qui entre en *contact* avec une pierre adverse. Le coup 14 du diagramme 6 de juillet (3) est un bon exemple de coup de butoir.
+
+**Coup de division :** un coup destiné à diviser un grand *moyo* adverse, généralement en rendant *miai* deux *extensions*.
+
+**Coup de pied :** un *coup en diagonale* qui vient *au contact* d’une pierre adverse isolée, éventuellement pour la rendre *lourde* ou *surconcentrée*.
+
+**Coup de pince :** quand une pierre adverse est déjà au *contact* d’une pierre amie, la pince est un coup au contact de l’autre côté de cette pierre adverse, qui se trouve ainsi prise en sandwich entre deux pierres amies. La pierre adverse se retrouve au centre d’un *saut* d’un point. Noir 2 dans la variante 47 de juillet (3) en est un exemple. Quand un tel coup marche, c’est un *tesuji*.
+
+**Coup de tête :** un synonyme plus imagé de *coup de butoir*.
+
+**Coup d’épaule :** une pierre jouée sur un point en diagonale d’une pierre adverse, là où l’adversaire pourrait faire un *coup en diagonale*. D’ordinaire, les coups d’épaule se jouent depuis le côté du centre et *font pression* sur l’adversaire en direction du bord.
+
+**Coup en diagonale :** un coup placé en diagonale à côté d’une pierre amie. Blanc 3 dans la variante 3 de janvier (1) est un exemple de coup en diagonale par rapport à Blanc 1. Le terme japonais *kosumi* désigne aussi le coup en diagonale.
+
+**Coup forçant :** un *échange de coups* fait au passage en *sente*, plus profitable au joueur qui en prend l’initiative.
+
+**Coup intercalé / s’intercaler :** une tactique qui fait irruption entre des pierres adverses, au sein d’une séquence qui coupe (ou menace de couper). Jouer au point central d’un *saut* d’un point adverse en est un exemple, comme le montre Noir 107, diagramme 15, en septembre (4).
+
+**Coup qui interroge l’adversaire :** un coup joué pour voir comment l’adversaire y répondra, ce qui vous donne davantage d’informations. Voir *sonde*.
+
+**Coupe :** un coup qui empêche deux *groupes* de se connecter, à si courte distance qu’il entre du même coup en *contact* avec ces deux groupes. Dans le diagramme 5 d’avril (1), Noir 19 coupe Blanc en deux groupes (dont l’un se réduit à une seule pierre).
+
+**Coupe croisée :** la forme de *coupe* la plus primitive, dans laquelle deux coups adverses en diagonale se coupent l’un l’autre. Blanc A et 122 dans le diagramme 23 de mai (6) montrent un exemple dépouillé de coupe croisée. Dans les bonnes circonstances, la coupe croisée est un *tesuji*.
+
+**Dame / point neutre :** un point neutre entre des pierres adverses, dont on ne peut pas faire du *territoire*. En japonais, le mot signifie « inutile ».
+
+**Descendre :** faire un *allongement solide* vers le bord du goban.
+
+**Développer :** ajouter des pierres à un *groupe* dans un but tactique. Par exemple *fuir*, s’*étendre* pour se faire une *base*, agrandir un *moyo* ou accumuler de la *puissance*.
+
+**Dragon :** un grand *groupe*. D’ordinaire, un dragon doit obtenir la *vie* dans la zone centrale, éventuellement en *capturant* d’autres pierres.
+
+**Échange / troquer :** céder quelque chose et recevoir quelque chose en retour. On peut par exemple troquer des *groupes*, des *moyo* et le *sente*.
+
+**Échange de coups :** pour chaque coup que vous jouez, l’adversaire peut lui aussi en jouer un. Toute paire de coups successifs peut donc être vue comme un échange de coups (au sens courant du mot). En général, on veut gagner autant (ou un peu plus) que l’adversaire dans la majorité des échanges que l’on fait : un échange peut donc être bon ou mauvais.
+
+Le mot échange peut aussi s’employer au sens qu’il a dans d’autres jeux, comme les échecs, où l’on laisse *capturer* un *groupe* en échange de la capture d’un autre. Autrement dit, on les *troque*.
+
+**Emprunt :** quand vous jouez *tenuki* en laissant une position *instable* pour aller *combattre*, mais que vous devez finir par revenir défendre la position d’origine, cela s’appelle « contracter un emprunt ». Une telle stratégie peut être valable, mais elle est souvent difficile à mener, car revenir défendre (rembourser l’emprunt) peut finir par obliger à abandonner le combat et à laisser l’adversaire y jouer deux coups d’affilée.
+
+**Enfermer :** entourer un groupe de sorte qu’il est pris au piège (généralement) contre le bord du goban et doit lutter pour *vivre*.
+
+**Épais / épaisseur :** épais qualifie une position forte, difficile (voire impossible) à attaquer, qui offre peu de faiblesses à exploiter. On ne peut ni couper ni menacer facilement des *groupes* épais. On ne peut pas *envahir* avec succès des territoires épais (sauf peut-être grâce au *ko*). L’épaisseur est la qualité de ce qui est épais, et c’est un autre mot pour la *puissance*.
+
+**Escalier :** une technique élémentaire pour *capturer* des pierres, qui consiste à faire atari de façon répétée, en suivant un tracé en marches d’escalier, jusqu’à ce que le groupe adverse atteigne le bord du goban et n’ait plus de *libertés*. Les joueurs expérimentés jouent rarement un escalier jusqu’au bout.
+
+**Escalier en spirale :** une tactique qui roule un *groupe* adverse en *boulette* et finit par le dévorer (en le *capturant*).
+
+**Espace vital :** une petite zone de *territoire* (généralement de trois points ou plus) où un *groupe* peut idéalement former deux *yeux*.
+
+**Faire de la forme :** mettre de l’ordre dans la *forme* d’un *groupe*, afin de mieux le gérer.
+
+**Faux œil :** un point qui paraît à première vue être un *œil*, mais qu’il faudra finir par remplir pour échapper à la *capture*.
+
+**Fermeture / encerclement :** une formation qui vise à contrôler l’espace dans le coin (fermeture), ou le fait d’encercler un groupe (encerclement).
+
+**Filet :** une technique pour capturer un *groupe* de pierres en sautant devant lui et en coupant toutes les voies de fuite. On dirait qu’un filet a été jeté autour des pierres et les a prises au piège. Blanc 31 dans la variante 85 de mars (4) en est un exemple.
+
+**Fin de partie :** la dernière phase de la partie, où les positions sont en grande partie fixées et où la plupart des coups restants consistent à repousser un peu les frontières de votre territoire ou à réduire celui de l’adversaire. On les appelle des coups de fin de partie.
+
+**Fleur :** la *forme* obtenue en capturant une pierre avec quatre pierres. Aussi appelées ponnuki, les fleurs peuvent être très *puissantes*.
+
+**Forme :** la disposition des pierres d’un *groupe*, considérée à la fois dans les relations entre pierres amies (à l’intérieur du groupe) et dans la manière dont les pierres adverses voisines peuvent l’affecter. La notion de forme recoupe celle de *haengma*, mais voit le go selon un modèle plus statique. Une « bonne forme » protège efficacement ses propres *points vitaux*, possède généralement un potentiel d’*yeux* et est soit *connectée*, soit souple. Une mauvaise forme est (ou peut être forcée à devenir) inefficace, *lourde* ou cassante.
+
+**Forme d’œil :** propriété d’un *groupe* qui tient à sa capacité de former des *yeux*. Les groupes qui ont une bonne forme d’œil sont riches en yeux potentiels, peuvent facilement *vivre* et sont forts. Les groupes qui ont une mauvaise forme d’œil sont souvent faibles et attaquables.
+
+**Freiner :** empêcher de force un *groupe* de s’*étendre* davantage et limiter sa *base*, en s’en *approchant*. À comparer avec la *tenaille*.
+
+**Fuir :** faire sortir un *groupe* instable pour éviter qu’il soit encerclé. Comme *sortir*, mais en plus palpitant.
+
+**Fuseki :** le nom japonais de l’*ouverture*. Voir ouverture.
+
+**Gote :** un coup qui laisse l’adversaire prendre le *sente*. Le gote n’est pas forcément mauvais et peut conduire à reprendre le sente plus tard.
+
+**Groupe :** un ensemble d’une ou plusieurs pierres de même couleur, reliées (parfois de façon lâche). On appelle parfois une *chaîne* un groupe, surtout quand on enseigne aux débutants, mais « groupe » s’emploie le plus souvent au sens large défini ici.
+
+**Gueule du tigre :** la *forme* que composent trois pierres qui mettent une pierre en *atari*, mais dans le cas où, à la place de la pierre en atari, il y a un point libre. Si l’adversaire joue dans la gueule du tigre, celle-ci peut manger la pierre. S’il fait un *peep* sur la gueule du tigre, on peut la fermer en jouant une pierre amie dans la gueule. Blanc 1, 3 et 5 dans la variante 22 de mars (1) montrent la forme de base.
+
+**Haengma :** une technique locale pour *développer* un *groupe*. Haengma est un terme coréen qui signifie littéralement « cheval en marche » (le cheval est un groupe). Cette façon dynamique de penser le jeu imagine que les groupes se déplacent à mesure qu’on leur ajoute des pierres. Le *saut*, le *saut de cheval* et le *hane* sont des exemples élémentaires de haengma. Un haengma peut être bon ou mauvais. Un bon haengma équilibre efficacement, dans le contexte local, la vitesse du déplacement et la solidité de la connexion.
+
+**Handicap :** quand les joueurs ne sont pas de force égale, le fait de permettre au plus faible de placer plusieurs pierres avant que le plus fort ne joue (ou d’ajuster le *komi*) s’appelle un handicap. Certaines règles imposent de placer les pierres de handicap sur les *hoshi*.
+
+**Hane :** quand un *groupe* adverse est déjà au *contact* d’une pierre amie, le hane est un *coup en diagonale* qui retire une liberté de plus à ce groupe adverse. Ces coups semblent souvent s’incurver devant l’adversaire et l’empêchent de *marcher* tout droit. Exemples : Noir 47 dans le diagramme 16 de janvier (3) et Blanc 74 dans le diagramme 20 de février (3).
+
+**Haut :** se dit des pierres plus proches du centre. En particulier, dans l’ouverture, on dit souvent des pierres de la quatrième *ligne* qu’elles sont hautes.
+
+**Hisser un drapeau :** le procédé qui consiste à *développer* une *base* au centre, expliqué à partir du diagramme 15 de février (3).
+
+**Honte :** un coup terre à terre qui simplifie une position en supprimant les faiblesses avant qu’elles ne posent problème.
+
+**Hoshi :** les points du goban marqués d’un gros point. Si le centre est le ciel, ces points en sont les étoiles.
+
+**Influence :** la capacité des pierres à peser sur le jeu ailleurs. La portée dépend de la force de l’influence. Vous pouvez vous représenter l’influence comme un champ que des pierres *puissantes* rayonnent sur le goban et dont l’intensité diminue peu à peu.
+
+**Instable :** le contraire de *stable*. En parlant d’un *groupe*, cela signifie qu’il n’est pas encore *vivant* et qu’on peut donc l’attaquer.
+
+**Interversion :** quand une séquence de coups aboutit exactement à la même position qu’une autre, on dit qu’on passe de l’une à l’autre par interversion. L’interversion peut aussi servir de technique d’analyse : on imagine un autre ordre des coups qui mènerait à la même position. Cela peut aider à repérer et à comprendre les causes de coups inefficaces. Cette démarche s’appelle aussi analyse de l’ordre des coups ou analyse tewari (bien que le tewari fasse appel à d’autres techniques encore).
+
+**Invasion :** un coup qui s’aventure profondément dans le *moyo* adverse avec l’intention d’y *vivre* ou de s’*échapper* vers le centre.
+
+**Joseki :** une séquence locale dont on considère qu’elle donne un résultat équilibré aux deux joueurs. Les joseki sont mis au point par des joueurs forts au fil du temps et évoluent souvent à mesure que de meilleurs coups sont découverts. La plupart des joseki, mais pas tous, concernent le coin.
+
+**Jouer au contact / coup au contact :** un coup qui entre en *contact* avec une pierre adverse, en étant joué juste à côté d’elle.
+
+**Jouer en diagonale :** verbe qui désigne le fait de jouer un *coup en diagonale*.
+
+**Kadoban :** une partie qui décide d’un match, ou une partie dans laquelle un joueur risque d’être rétrogradé (ce qui entraîne un changement de handicap).
+
+**Ko :** une situation dans laquelle deux *gueules du tigre* opposées (ou des formes semblables) permettent de *capturer* à tour de rôle, encore et encore, une seule pierre. Pour empêcher que la partie ne se poursuive indéfiniment, il est interdit de reprendre immédiatement un ko (d’une façon qui répéterait exactement la position antérieure du goban).
+
+Cela signifie que, quand votre adversaire prend le ko, vous devez jouer ailleurs pendant un tour, en le plaçant devant un choix : terminer le ko ou répondre à votre coup ailleurs. Quand un ko met en jeu un point important, il mène souvent à un *échange* à grande échelle, après qu’une *menace de ko* a été ignorée. On peut voir un exemple de ko dans la variante 71 de février (4).
+
+**Ko d’approche :** un *ko* dans lequel un joueur doit ignorer des *menaces de ko* pour retirer des *libertés*, avant qu’il ne devienne un ko direct.
+
+**Ko en deux étapes :** un *ko* qui mène à un autre ko une fois le premier remporté par l’un des joueurs. À comparer avec le *ko d’approche*.
+
+**Ko pique-nique :** un *ko* dans lequel l’un des joueurs n’a pratiquement rien à perdre et peut donc le disputer avec la même joyeuse insouciance que l’on goûte lors d’un pique-nique. Le terme japonais d’origine, hanami ko, signifie littéralement « ko de la contemplation des fleurs ». Il renvoie à la coutume de profiter de la floraison éphémère des cerisiers, souvent en pique-niquant en famille et entre amis.
+
+**Komi :** un nombre fixe de points accordés (généralement) à Blanc, pour compenser le fait que Noir joue le premier.
+
+**Kosumi :** voir *coup en diagonale*.
+
+**Large :** se dit du fait de faire entrer en jeu tout le goban et d’accroître les possibilités. La question est traitée avec le diagramme 4 de janvier (1).
+
+**Léger :** le contraire de *lourd*. Des pierres ou des positions légères sont souples et faciles à abandonner, soit en les *sacrifiant* activement, soit en choisissant simplement de jouer *tenuki*. Les pierres légères ne sont pas trop engagées et il est difficile de les attaquer avec profit.
+
+**Liberté :** un point inoccupé directement adjacent à une pierre ou à une *chaîne* de pierres. Les pierres complètement *connectées* (c’est-à-dire impossibles à couper) partagent leurs libertés. Les pierres qui n’ont plus de libertés sont *capturées* et retirées du goban.
+
+**Ligne :** une ligne, évidemment. Ce qui est moins évident, c’est que les lignes se comptent à partir du bord du goban. La « première ligne » désigne la ligne qui longe l’un des quatre bords du quadrillage. La ligne suivante (d’une ligne plus proche du centre) s’appelle la deuxième ligne, et ainsi de suite.
+
+**Lourd :** se dit de pierres peu souples et difficiles à gérer (par exemple en les *stabilisant*, en les *sacrifiant* ou en les *sortant*). Ces pierres sont généralement faibles et deviennent un fardeau. Plus on ajoute de pierres à une position, plus il devient difficile de les abandonner. On peut aussi qualifier de lourdes d’autres situations qui constituent un fardeau, comme un *ko* important difficile à gérer, ou un *haengma* trop lent.
+
+**Marcher :** verbe qui désigne le fait de faire un *allongement solide*.
+
+**Menace de ko :** un coup *sente* destiné à détourner l’adversaire pendant un coup, pour pouvoir reprendre un *ko*.
+
+**Métajeu :** la bataille psychologique que se livrent les joueurs hors du goban, surtout dans un long match.
+
+**Miai :** une paire de coups pratiquement équivalents, ou de coups de valeur similaire, tels que, si l’adversaire prend l’un, vous pouvez prendre l’autre et conserver votre équilibre. Plus simplement, « rendre miai » veut dire que vous avez préparé un plan A et un plan B.
+
+**Mince :** le contraire d’*épais*. Les *groupes* minces sont faciles à séparer et à exploiter. La minceur est la qualité de ce qui est mince.
+
+**Mort :** l’état d’un *groupe* qui ne peut pas obtenir la *vie*.
+
+**Moyo :** un champ de *territoire* potentiel créé par des pierres de même couleur. Il n’est pas encore acquis et l’adversaire peut le perturber, mais on peut, par un jeu habile, le *troquer* contre une compensation ailleurs. Mot japonais, moyo sert souvent à désigner une grande *structure*, mais un moyo peut aussi être plus petit. La lecture coréenne, « moyang », signifie *forme*.
+
+**Nez :** le point où l’on pourrait faire un *allongement solide*, pour prolonger en ligne droite une *chaîne* de pierres. Quand une pierre adverse vient *au contact* en ce point, on parle de contact sur le nez ou de *tesuji* sur le nez. Voir Blanc 14, variante 83, en septembre (4).
+
+**Nœud de bambou :** une forme composée de deux *allongements solides* parallèles séparés par une ligne. On en voit un exemple très clair dans la variante 50 de janvier (3). D’ordinaire, on ne peut pas couper le nœud de bambou, parce que *connecter* d’un côté ou de l’autre est *miai*.
+
+**Œil :** un petit *territoire* complètement entouré par un groupe de pierres parfaitement *connecté*. Ces territoires fournissent des *libertés* difficiles à retirer. Quand un *groupe* a deux yeux indépendants (ou peut les former au besoin), il ne peut jamais être capturé, car il aura toujours au moins deux *libertés* impossibles à retirer là où sont ses yeux. On dit que ces groupes sont *vivants*. Dans la variante 42 d’avril (2), Noir forme un œil complet après avoir capturé la pierre blanche en A.
+
+**Ouverture :** les premières phases de la partie, où les joueurs revendiquent généralement des zones de grand potentiel.
+
+**Ouverture chinoise / style chinois :** une famille d’ouvertures caractérisées par un coin avec point 3-4 combiné à une *extension* de quatre ou cinq points le long du côté. Voir par exemple le diagramme 6 de janvier (1) et le diagramme 3 de mars (1).
+
+**Pas de l’éléphant :** un double *coup en diagonale*, semblable à un *saut* d’un point dans le sens de la diagonale. Aux échecs occidentaux, il y a le fou, qui se déplace en diagonale. Aux échecs chinois (xiangqi), la pièce équivalente de Noir s’appelle « xiang », ce qui signifie éléphant. Cette pièce ne peut se déplacer qu’en diagonale, de deux cases à la fois. Au go, quand on *développe* un groupe par une *forme* qui ressemble au déplacement de l’éléphant aux échecs chinois, on parle de pas de l’éléphant. Vous trouverez en janvier (5), avec le diagramme 22, une explication du pas de l’éléphant.
+
+**Peep :** un coup qui menace de *couper*, en jouant près d’un point faible de l’adversaire et en regardant à travers, de l’autre côté.
+
+**Pilier de fer :** un *allongement solide* sur les troisième et quatrième *lignes*, qui vise généralement à protéger un *moyo* ou à attaquer un *envahisseur*, ou les deux.
+
+**Pincement :** le fait de *s’intercaler* d’un côté ou de l’autre d’un *coup en diagonale*, en menaçant de couper. Aussi appelé « *coup intercalé* en angle ».
+
+**Point vital :** dans une position quelconque, un point clé qui confère un avantage notable à celui qui y joue le premier.
+
+**Pousser :** un *allongement solide* qui entre en *contact* avec des pierres adverses, en mettant généralement au jour une faiblesse. « Pousser par derrière » signifie pousser contre un autre groupe d’une façon qui lui permet de continuer à *marcher* devant vous.
+
+**Pressage :** une tactique de *sacrifice* qui comprime un *groupe* adverse en *boulette*, ou qui remplit en sente les *libertés* extérieures de l’adversaire en exploitant une course à la *capture*. Cette seconde variante de la tactique permet de tirer une compensation de pierres *mortes*.
+
+**Pressage de la pierre tombale :** une puissante tactique de *pressage*, qui ne peut s’employer que tout au bord du goban, ainsi nommée parce que la forme obtenue ressemble à une pierre tombale de style japonais. Elle consiste à sacrifier d’abord deux pierres puis une autre, ce qui fait s’effondrer la *forme* adverse. La variante 31 de juillet (2) en montre un exemple.
+
+**Pression :** une technique qui tente de pousser de force un *groupe* adverse dans une direction précise, généralement vers le bord du goban. La pression a généralement pour but de réduire un *moyo*, d’aider un groupe faible, d’accumuler de la *puissance* à employer ailleurs (*attaque en appui*) ou de *capturer*. L’exemple le plus courant est le *coup d’épaule*, comme le montre Noir 2 dans la variante 20 de janvier (1).
+
+**Prophylaxie :** un coup ou une stratégie destinés à contrecarrer le plan de l’adversaire, ce qui mène souvent à une partie plus paisible.
+
+**Puissance :** la capacité des pierres à exercer une *influence* sur les pierres qui les entourent, et éventuellement sur d’autres parties du goban. On peut aussi voir la puissance comme une accumulation d’énergie dans les pierres. Cette énergie peut être libérée en attaquant, en envahissant et en combattant, et elle se transforme au passage en *territoire*. Nous considérons que des pierres sont puissantes quand elles sont bien connectées, ont peu de faiblesses et sont riches en *yeux* potentiels. Autrement dit, quand elles sont fortes.
+
+**Réduire / réduction :** réduire, c’est jouer pour restreindre le potentiel de l’adversaire. Plus précisément, on emploie souvent *réduction* pour désigner les techniques qui effacent un potentiel en surface (par exemple avec un *coup d’épaule*), par opposition aux *invasions* plus profondes. Quand un *moyo* est réduit, cela aide souvent ce qui en reste à devenir du *territoire*. La variante 62 de février (4) en est un exemple.
+
+**Sabaki :** l’art de se tirer des positions difficiles, qui met l’accent sur un jeu *léger* et souple et sur un jugement clair de l’ensemble du goban.
+
+**Sacrifice :** la stratégie qui consiste à laisser délibérément capturer un *groupe*, généralement en *échange* d’un avantage ailleurs.
+
+**Sacrifice intérieur / jeter une pierre dedans :** le *sacrifice* d’une seule pierre, jouée sur le *point vital* de l’adversaire pour déformer sa *forme* et attaquer (souvent de façon sévère).
+
+**Sanrensei :** une *ouverture* qui place des pierres sur trois *hoshi* formant une ligne. Signifie littéralement « trois étoiles liées » en japonais.
+
+**Saut :** un coup qui *développe* en jouant à un ou deux points d’une autre pierre amie, horizontalement ou verticalement, en ligne droite. Blanc 1 et 3 dans la variante 60 d’août (3) forment un saut d’un point (de même que Noir 2 et 4 dans la même variante). Dans la variante 2 de janvier (1), on voit un exemple de saut de deux points de Noir 2 à Noir 4.
+
+**Saut de cheval :** un coup qui *développe* en forme de L, à la manière dont se déplace le « cavalier » aux échecs occidentaux. Noir 3 et 5 dans le diagramme 2 de juillet (1) sont un exemple du saut de cheval ordinaire, qui saute un point dans une direction et se décale d’une ligne dans l’autre. Le grand saut de cheval saute deux points et le saut de cheval géant trois.
+
+**Saut du singe :** un grand *saut de cheval* de la deuxième *ligne* à la première. Généralement réservé à la *fin de partie*.
+
+**Se connecter par-dessous :** se *connecter* le long du bord du goban.
+
+**S’échapper :** se soustraire à la *capture* en *fuyant* vers le centre, éventuellement après s’être dégagé d’une tentative d’*encerclement*.
+
+**Seki :** vie mutuelle. Une situation dans laquelle des *groupes* adverses partagent des libertés et où aucun des deux ne peut jouer sur ces libertés communes sans être lui-même capturé. La variante 143 de janvier (6) en donne un exemple, et la variante 69 d’avril (3) un autre.
+
+**Sente :** un joueur a le sente si c’est son tour de jouer et qu’il n’a à répondre à aucune menace immédiate, ce qui veut dire qu’il détient pour le moment l’initiative. Un coup est sente si l’adversaire a intérêt à y répondre, faute de quoi il subira une perte trop lourde à supporter. Le terme vient du japonais, où il signifie littéralement « jouer le premier ».
+
+**S’envoler :** verbe qui désigne le fait de jouer un *saut de cheval*. Il vient du terme chinois « fei », qui signifie voler.
+
+**Séparer :** empêcher des *groupes* de se *connecter*, sans nécessairement entrer au *contact*. Une *coupe* sépare à très courte distance.
+
+**S’étendre / extension :** un coup près du bord du goban, en relation avec un autre *groupe* ami situé à proximité, le long du côté ou dans le coin. Les extensions se jouent surtout sur la troisième ou la quatrième *ligne* et servent à assurer une *base* ou à agrandir un *moyo*. D’ordinaire, les extensions s’étirent entre un et cinq points à partir du groupe auquel elles se rattachent. Celles qui vont au-delà de cinq points sont difficiles à maintenir, parce que l’adversaire peut souvent envahir et former sa propre extension à l’intérieur de la vôtre. Certains joueurs ne considèrent pas comme des extensions celles qui dépassent cinq points.
+
+**Snap-back :** une tactique pour *capturer* une *chaîne* de pierres : si l’adversaire capture votre pierre isolée, vous reprenez en réponse deux pierres ou davantage. Le mécanisme du snap-back est expliqué dans la variante 156 de mai (7).
+
+**Sonde :** un coup joué avant tout pour voir comment l’adversaire répondra à un moment donné. Une fois que l’adversaire a répondu à votre sonde, vous en savez plus sur la manière dont la forme pourra être *fixée*, ce qui vous aide à choisir une stratégie. Souvent, si la sonde était jouée plus tard, l’adversaire pourrait répondre autrement. Voir Noir 4 dans la variante 4 de février (1).
+
+**Sortir :** *développer* un *groupe* vers le centre pour éviter d’être encerclé ou pour *séparer* des groupes adverses, ou les deux.
+
+**Sphère d’influence :** l’espace sur lequel agit l’*influence* d’un joueur et dans lequel il peut exercer sa *puissance*.
+
+**Stabiliser / fixer :** dénouer délibérément une position, au détriment de l’*aji*, de la souplesse et de la nuance, pour clarifier la situation locale. Fixer une *forme*, c’est faire des *échanges de coups* qui rapprochent la position de sa forme définitive. Stabiliser un *groupe*, c’est lui donner la *vie*.
+
+**Structure :** une vaste zone de potentiel, esquissée dans l’ouverture par des pierres (le plus souvent isolées) de même couleur. Beaucoup de joueurs de go la désignent par le terme japonais *moyo*, bien que moyo ait aussi d’autres sens.
+
+**Surconcentré :** se dit d’une position inefficace, qui comprend des pierres superflues. Il faut un nombre idéal de pierres pour maintenir une connexion donnée, assurer un territoire, etc. Le dépasser mène à la surconcentration.
+
+**Taisha :** une famille de *joseki* qui commencent par une *pression* exercée en *grand saut de cheval*, depuis une pierre de coin sur le point 5-3, contre une pierre adverse sur le point 3-4. Noir 2 et 4 dans la variante 3 de février (1) en illustrent la *forme* de base.
+
+**Tempo :** une unité de temps mesurée en coups, ou en tours de jeu. Si un joueur « gagne un tempo », cela veut dire qu’il gagne de fait un coup. L’adversaire joue un coup pour chaque coup que vous jouez, mais une tactique de sacrifice peut l’obliger à passer plusieurs coups sans importance stratégique à capturer pendant que vous jouez des coups importants. En pratique, c’est comme si vous aviez gagné un coup. Exploiter un *ko* est une autre façon de gagner un tempo et de bouleverser des positions autrement imprenables.
+
+**Tenaille :** un coup qui empêche ou gêne un *groupe* adverse de s’*étendre* et d’établir une *base*. À la différence de *freiner*, prendre en tenaille consiste à s’*approcher* d’un groupe qui a moins de chances de se faire une base et peut être attaqué.
+
+**Tenuki :** ignorer le dernier coup de l’adversaire pour jouer ailleurs sur le goban. En japonais, le mot évoque le fait de sauter des étapes.
+
+**Territoire :** les points libres entièrement contrôlés par un joueur, après qu’il les a entourés de pierres. Contrairement au *moyo*, qui n’est qu’un territoire potentiel, le territoire véritable ne peut d’ordinaire pas être perturbé (sauf par des tactiques surnaturelles comme le *ko*).
+
+**Tesuji :** une tactique à courte distance très efficace, que l’on peut repérer en reconnaissant des motifs précis et des *points vitaux* dans les *formes*. Si l’on imagine le go comme un art martial de l’esprit, les tesuji sont les techniques clés du corps à corps. Parmi les tesuji courants, on trouve des tactiques efficaces pour *capturer*, *vivre*, *s’échapper*, *connecter*, *couper*, *sacrifier*, *troquer*, etc.
+
+**Tête de cheval :** un triangle formé par deux *grands sauts de cheval*, dont la base est un *saut* d’un point. Voir la variante 15 de janvier (1).
+
+**Vie :** la propriété d’un *groupe* qui a deux *yeux*, ou la capacité de les former au besoin, de sorte qu’il ne peut pas être *capturé*.
+
+**Vivant :** voir *vie*.

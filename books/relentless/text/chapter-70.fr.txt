@@ -1,0 +1,279 @@
+# Août (1) : Lhassa
+
+**31 août 2014, Lhassa, Tibet :** *Lee Sedol 9 dan (Noir) contre Gu Li 9 dan*
+
+**Diagramme 1** (coups 1–237) – 113 en 96 ; 219 en 170
+
+[d7-1]
+
+## Lhassa
+
+La septième partie du Jubango MLily Gu contre Lee se joua à Lhassa, au Tibet, le 31 août 2014. Lee Sedol avait les noirs.
+
+Lee Sedol menait 4–2 avant cette partie : il était donc très important pour Gu Li de la gagner. S’il perdait, Lee porterait son avance à 5–2, et Gu ne pourrait alors espérer au mieux que le match nul.
+
+Dans la sixième partie, Gu avait eu une bonne occasion tout à la fin, après que Lee lui eut permis de compliquer le jeu. Malheureusement, il ne sut pas en tirer pleinement parti, et ses perspectives se dégradèrent : au lieu d’un possible 3–3, il se retrouvait avec deux parties de retard.
+
+Comme Shangri-La, Lhassa se trouve à plus de 3 000 mètres au-dessus du niveau de la mer : les joueurs furent donc de nouveau soumis à des conditions extrêmes. Lors d’un entretien après la partie précédente, on demanda à Lee comment il se préparerait à la haute altitude. Porté par sa victoire, Lee répondit sur le ton de la plaisanterie qu’il fumerait moins à l’approche de la partie.
+
+Certains journalistes et amateurs de go craignaient que les joueurs ne souffrent de nouveau du mal des montagnes et contestaient le choix du lieu, mais les deux joueurs avaient tiré les leçons de la cinquième partie et se rendirent sur place plusieurs jours à l’avance pour s’acclimater.
+
+## La fermeture haute
+
+**Diagramme 2** (coups 1–7)
+
+[d7-2]
+
+Noir échangea 5 contre Blanc 6 et forma une fermeture de coin haute avec Noir 3 et 7. Comparée à la fermeture standard, où Noir 7 est en A, la fermeture haute est plus épaisse et davantage tournée vers le centre.
+
+Quand Noir ferme avec A à la place, Blanc peut presser le coin vers le bord par le coup d’épaule en B, mais faire pression sur Noir 7 en C donne à Noir plus de territoire (après Noir B) et est généralement mauvais pour Blanc.
+
+Cette fermeture concentre davantage de force vers le côté droit, car la forme y est plus compacte, et moins vers le côté inférieur, car le coin est ouvert et Blanc peut s’approcher en D. Le potentiel de Noir sur le côté droit est comparable, mais son potentiel sur le côté inférieur est plus grand après 7.
+
+**Variante 1** (pour Noir 5)
+
+[v7-1]
+
+Lee Sedol joua les coups jusqu’à Blanc 14 en finale de la 26e Coupe TV d’Asie, contre Kono Rin 9 dan. Cette partie eut lieu environ deux semaines avant celle-ci, le 19 août 2014.
+
+C’est une autre partie, mais comme Lee avait joué ainsi avec Blanc, Gu ne voulait probablement pas suivre cette voie. Il devait s’attendre à ce que Lee ait étudié cette ouverture après la partie et préparé de nouveaux coups.
+
+Il semble que Lee estimait qu’échanger A contre B avant de jouer les coups en haut à droite était bon pour Noir. Il craignait sans doute que, s’il s’approchait en A plus tard, Blanc ne prenne en tenaille en C ou en D.
+
+Au chapitre 6 (juillet), nous avons critiqué la tenaille en D quand elle est associée au hoshi, mais la situation est ici différente, car Blanc veut avant tout diviser le côté inférieur et réduire le potentiel du coin de Noir.
+
+## Les tenailles lâches découragent le sacrifice
+
+**Diagramme 3** (coups 8–9)
+
+[d7-3]
+
+Blanc réduisit aussitôt le potentiel de Noir sur le côté inférieur avec Blanc 8. Une fois le poing serré avec Blanc A, la tenaille lâche en 8 mettait en fait Noir davantage sous pression que ne l’aurait fait C, car elle rendait plus difficile le sacrifice de Noir B et réduisait le potentiel de la fermeture marquée de Noir. Si Blanc 8 était en C, Noir jouerait une contre-tenaille en Blanc 8 et développerait le potentiel de sa fermeture haute à plus grande échelle.
+
+**Variante 2** (pour Blanc 8)
+
+[v7-2]
+
+La tenaille haute à trois points de Blanc 1 fait elle aussi bonne impression dans cette position.
+
+Comparé à la tenaille basse en A (Blanc 8 dans la partie), 1 est plus léger et gagne plus vite le centre.
+
+Cependant, il n’attaque pas Noir B aussi sévèrement, et il est plus difficile pour Blanc de viser plus tard des coups comme C ou D.
+
+La séquence jusqu’à Noir 10 est naturelle, et E et F sont deux bonnes suites pour Blanc.
+
+**Variante 3** (pour Blanc 8)
+
+[v7-3]
+
+Après Blanc 1, la glissade en Noir 2 est naturelle, et cette variante montre la suite la plus courante.
+
+Si Blanc défend docilement le coin en A, Noir prévoit d’achever sa base avec B. Ce serait bon pour Noir, car cela rend Blanc 1 faible et mal placé.
+
+Blanc 3 et 5 sont des tesuji qui permettent à Blanc de relier ses pierres tout en pressant Noir vers le bord. Le résultat jusqu’à Blanc 9 est acceptable pour les deux joueurs.
+
+**Variante 4** (pour Blanc 8)
+
+[v7-4]
+
+Comme le tesuji de la coupe croisée (Blanc 5) de la variante précédente aide Noir à faire une forme d’œil, les professionnels commencèrent en 2012 à expérimenter Blanc 5.
+
+Ce coup n’avait pratiquement jamais été joué auparavant, car, en termes de forme élémentaire, l’échange de Blanc 3 contre Noir 4 devient mauvais pour Blanc après que Noir a allongé en 6.
+
+Cependant, les coups de Blanc 7 à 13 constituent une suite forte, et le résultat est raisonnable pour les deux joueurs.
+
+Blanc pourra plus tard jouer A (ou, dans de rares cas, B) en sente.
+
+**Variante 5** (pour Blanc 8)
+
+[v7-5]
+
+Jiang Weijie 9 dan joua Blanc 5 contre Lee Sedol lors de la 1re Coupe Bailing, en 2012.
+
+À l’époque, Lee essaya de résister en poussant vers le centre avec Noir 6, mais Blanc 7 et 9 étaient forts.
+
+Noir 12 avait l’air d’un coup créatif et souple, mais il se révéla trop mince après la coupe de Blanc en 13.
+
+Quand Jiang essaya de nouveau Blanc 5 contre Lee en juin 2014, Lee joua plutôt comme dans la variante précédente.
+
+**Variante 6** (pour Blanc 8)
+
+[v7-6]
+
+Au lieu de la tenaille de Blanc 8 dans la partie, le coup de division en 1 est également possible. En réponse, Noir jouera très probablement 2 avec l’idée de s’approcher en A plus tard.
+
+Cette stratégie d’ouverture a été examinée en détail au chapitre 6 (juillet) ; nous n’y reviendrons donc pas ici.
+
+**Variante 7** (pour Noir 9)
+
+[v7-7]
+
+Si Noir joue une contre-tenaille en 1, Blanc peut donner un coup de pied en 2 pour alourdir Noir, et les coups jusqu’à Blanc 6 s’enchaînent naturellement. On obtient une autre partie.
+
+Au lieu de Blanc 2, le pilier de fer en A évite d’aider Noir à gagner le centre et est également possible, mais il donne à Noir le temps de jouer le coup d’épaule en B.
+
+Employer Blanc 2 pour faire pression en C est un peu mou, surtout quand il n’est pas facile d’envahir plus tard le coin inférieur droit.
+
+## Développez-vous vers le côté le plus large
+
+**Diagramme 4** (coups 10–15)
+
+[d7-4]
+
+Blanc joua au contact en 10 pour agrandir son territoire dans le coin, et entamer le joseki de l’avalanche avec Noir 11 et 13 respectait la direction de jeu. Cette forme s’appelle « avalanche » parce que les couleurs étaient inversées la première fois qu’elle fut jouée, et que Noir 11 et 13 (alors des pierres blanches) ressemblent à de la neige qui dévale la montagne.
+
+Le côté supérieur vaut plus que le côté gauche dans cette ouverture, car Noir a déjà échangé Noir A contre la fermeture basse en Blanc B à gauche, tandis que le côté supérieur est complètement ouvert et vierge. Autrement dit, le potentiel est plus grand en haut que sur le côté gauche.
+
+Le tenuki et la fermeture de Noir 15 étaient typiques du style de jeu moderne. Noir considérait ses coups en haut à gauche comme des échanges forçants et les traitait légèrement (pour l’instant), tout en rendant D et E miai.
+
+Nous avons examiné les mérites de la fermeture de coin du hoshi (Noir 15 et C) au chapitre 5 (mai).
+
+En ce qui concerne le côté droit, Noir D (au lieu de 15) formerait une forme idéale avec les pierres marquées. Cependant, comme nous l’avons déjà dit, le go moderne s’attache davantage à créer un équilibre sur l’ensemble du goban.
+
+Nous étudierons plus loin ce qui se passe si Noir joue 15 en D.
+
+**Variante 8** (pour Blanc 10)
+
+[v7-8]
+
+La tenaille en Blanc 1 (ou A) semble bien fonctionner avec le coin inférieur gauche de Blanc, mais elle n’est pas particulièrement intéressante pour Blanc.
+
+La pression en grand saut de cheval de Noir 2 est élastique, et l’on peut s’attendre aux coups de Blanc 3 à 5.
+
+Le contact de Noir 6 est une technique souple, qui vise à vivre dans le coin et à prendre le sente.
+
+Même si le résultat est équilibré, Noir a le pied léger jusqu’à 16, et sa position paraît plus active.
+
+**Variante 9** (pour Blanc 10)
+
+[v7-9]
+
+Le contre-hane de Blanc 9 est aussi envisageable, mais on considère généralement que la coupe en 9 de la variante précédente est meilleure.
+
+En dernière analyse, Blanc a échangé 9 contre Noir 12, ce qui est légèrement meilleur pour Noir.
+
+Noir conserve de nouveau le sente et prend le gros point en 16 : cette ouverture favorise donc Noir.
+
+**Variante 10** (pour Noir 11)
+
+[v7-10]
+
+Le hane de Noir 1 n’est pas idéal dans cette ouverture.
+
+Blanc a déjà fermé le côté gauche avec Blanc H : le potentiel du côté gauche est donc petit.
+
+Cependant, les coups de Noir 1 à 5 sont raisonnables sur le plan local, et les principaux problèmes sont que Noir ne développe pas son potentiel sur le côté droit et ne fait pas travailler efficacement son insolite fermeture en Noir J.
+
+Blanc peut donner un coup de pied en 6 et s’étendre en 8, ce qui est un excellent coup. Blanc s’installe sur le côté inférieur et se développe rapidement, tout en réduisant le potentiel de Noir dans le coin et sur la droite.
+
+C’est comme si l’ouverture s’était jouée ainsi : Noir A, Blanc B, Noir C, Blanc D, Noir E, Blanc F, Noir 1, Blanc 2, Noir G, Blanc H, Noir 3, Blanc 4, Noir 5, Blanc I et Noir J. Tous les coups de cette séquence sont bons, sauf Noir J, qui devient mauvais après les coups de Blanc 6 à 8.
+
+**Variante 11** (pour Noir 15)
+
+[v7-11]
+
+Le point clé en Noir 1 est également jouable, et Blanc 2 suit.
+
+Même si la position de Noir sur le côté droit est idéale, on a la vague impression qu’il n’a aucun moyen particulièrement efficace de faire peser sa force sur Blanc 2.
+
+La tenaille de Noir 3 et l’esquive dans le coin avec Blanc 4 sont des tactiques qui nous sont désormais bien familières. Quand Noir a déjà une pierre en 1, il peut se développer vers le côté le plus large avec 5, mais on peut s’attendre à Blanc 8.
+
+Nous avons examiné cette forme pour la première fois au chapitre 3 (mars), et vous vous rappelez peut-être que Blanc prend le coin en sente, tout en laissant des défauts dans le moyo de Noir autour de A et B.
+
+L’extension jusqu’à Blanc 20 est importante, car elle limite le moyo de Noir sur le côté droit. Blanc peut attendre plus tard dans la partie pour envahir en A ou en B.
+
+**Variante 12** (pour Noir 15) – 32 en 26
+
+[v7-12]
+
+Étudions l’aji de Blanc sur le côté droit.
+
+Blanc 22 frappe au point vital et rend 24 et A miai. Après Noir 23, Blanc déchaîne une féroce combinaison de tesuji de 24 à 28.
+
+Blanc ne jouera pas ces coups à ce stade de la partie, parce qu’ils rendent Noir très épais, mais cette tactique restera disponible plus tard.
+
+Si Noir joue 27 en B, Blanc écrasera sa résistance avec C, Noir D, Blanc en Noir 27, Noir en Blanc 24, et 28.
+
+Si, au lieu de Noir 29, Noir descend en Blanc 30, Blanc entamera un ko en Noir 33. Dans la plupart des cas, le ko est trop lourd à disputer pour Noir : Blanc peut donc réduire le côté droit en sente avec les coups de cette variante.
+
+**Variante 13** (pour Noir 15)
+
+[v7-13]
+
+Si Noir empêche Blanc de se connecter par-dessous en jouant le kosumi en Noir 23, Blanc peut sacrifier et s’installer sur le côté droit avec les coups de 24 à 28.
+
+Allonger en Blanc 26 dans cette variante rend miai Noir 27 et Blanc 28 : les pierres de Blanc sont donc souples.
+
+**Variante 14** (pour Noir 15)
+
+[v7-14]
+
+Si la position de Noir en bas à droite est trop épaisse, Blanc peut aussi jouer une coupe croisée en 26 et se propulser vers le centre en sacrifiant 24.
+
+Le moyo de Noir sur le côté droit a été considérablement réduit jusqu’à Blanc 32, et il reste encore un peu d’aji en 24.
+
+Le tesuji de Blanc en 22 est très efficace et, comme vous le voyez, ces tactiques sont souples et agaçantes pour Noir.
+
+C’est pourquoi beaucoup de professionnels, dont Lee Sedol, y regardent à deux fois avant de mettre en place ce genre de formation avec Noir A et B (à l’heure où nous écrivons).
+
+**Variante 15** (pour Noir 15)
+
+[v7-15]
+
+Répondre à Blanc 2 en Noir 3 est également possible, mais Blanc sera heureux d’occuper le point clé en 4.
+
+Noir bricole une position de fortune en haut à gauche avec les coups de 5 à 7, mais Blanc 8 est un coup calme qui ferme à Noir la porte de l’espace vital de Blanc et vise ensuite un contact en A.
+
+Se renforcer avec Noir 9 prépare à résister à Blanc A avec les coups de B à D. Après Noir 9, Blanc peut faire un peep en E, mais Noir fera de la forme avec Noir B, Blanc F et Noir A. Si, au lieu de Noir 9, Noir joue C, un point vital reste exposé en E.
+
+Blanc prend le sente et occupe le gros point en 10. Si vous regardez l’ensemble du goban, Blanc a du potentiel en plusieurs endroits, tandis que Noir est concentré sur le côté droit et que Blanc pourra encore envahir en G ou en H plus tard.
+
+**Variante 16** (pour Noir 15)
+
+[v7-16]
+
+Si Noir essaie de faire de la forme avec les coups de 5 à 7, Blanc 8 frappe au point vital, et le groupe de Noir est un peu lourd.
+
+Si vous revoyez les variantes données en exemple du joseki de la grande avalanche (ci-dessous), vous verrez que Blanc 4 finira par être une tenaille utile si Noir essaie de continuer avec ces schémas.
+
+Par conséquent, continuer avec Noir 5 en A, après que Blanc a joué autour de 4, n’est pas non plus une bonne idée.
+
+**Variante 17** (pour Noir 15)
+
+[v7-17]
+
+Au lieu de A, poursuivre le joseki de la grande avalanche avec Noir 1 n’est pas intéressant dans cette ouverture.
+
+Le résultat jusqu’à Blanc 26 est légèrement meilleur pour Blanc, car il peut facilement détruire la forme d’œil de Noir à gauche avec les coups de B à D.
+
+Pour cette raison, Noir n’aime pas jouer l’avalanche quand Blanc a une pierre autour de E.
+
+C’est un autre exemple montrant pourquoi vous devriez prendre en compte toutes vos pierres et vous efforcer de les faire travailler ensemble efficacement, au lieu de dérouler un joseki comme un somnambule.
+
+Dans cette séquence, Noir commence par se développer vers le côté le plus large, mais il se laisse absorber par la tactique et finit par jouer sur le côté étroit avec 17, 19 et 23.
+
+**Variante 18** (pour Noir 15)
+
+[v7-18]
+
+La variante jusqu’à Blanc 24 est elle aussi légèrement meilleure pour Blanc.
+
+Comme Blanc A est déjà sur le goban, Blanc peut provoquer 24 en échangeant 22 contre Noir 23, et Noir se retrouve avec deux groupes faibles.
+
+Le joseki de la grande avalanche fut très en vogue à la fin des années 1990 et au début des années 2000, mais sa popularité a décliné depuis.
+
+Ces joseki à grande échelle couvrent une trop grande partie du goban. C’est comme si deux éléphants étaient venus tout piétiner sur le côté gauche, écrasant les bourgeons de l’ouverture avant qu’ils aient eu la moindre chance de fleurir.
+
+Les joueurs contemporains préfèrent des ouvertures plus larges et plus souples, et n’aiment pas ce genre de grande forme figée.
+
+**Variante 19** (pour Noir 15)
+
+[v7-19]
+
+Faire de la forme avec Noir 1 et 3 est également possible, et c’est une bonne façon de simplifier la position en haut à gauche.
+
+Si Blanc s’approche en 4, la tenaille de Noir 5 est un coup bien équilibré, et procéder à un échange avec Blanc 6 est naturel. C’est une autre partie jusqu’à Blanc 14.
+
+Si Blanc joue 4 en Noir 5, la suite Noir A, Blanc 4, Noir 13, Blanc B et Noir C constitue une autre voie. Si Blanc 4 prend plutôt en tenaille autour de A, Noir joue une contre-tenaille autour de 5 et combat.
+
+Noir 15 dans la partie visait à jouer ensuite 1 et 3.

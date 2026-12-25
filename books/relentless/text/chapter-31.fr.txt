@@ -1,0 +1,323 @@
+# Mars (2) : Une approche tactique
+
+**Diagramme 5** (coups 9–12)
+
+[d3-5]
+
+S’approcher sur le côté inférieur avec Noir 9 en Blanc 12 est plus courant, mais Lee choisit de réduire Blanc avec Noir 9.
+
+Noir 11 était une approche tactique de l’ouverture. Noir pouvait aussi continuer avec 11 en A ou en B, ce qui aurait été plus simple. Jouer Noir 11 en Blanc 12, suivi de Blanc en Noir 11 et de Noir C, est une autre tactique possible.
+
+**Variante 23** (pour Blanc 10)
+
+[v3-23]
+
+Prendre en tenaille avec Blanc 1 est une autre stratégie.
+
+C’est un joseki bien connu et le résultat est satisfaisant pour les deux joueurs, mais on peut s’attendre à ce que Lee pousse plutôt vers le centre avec Noir 6 en A.
+
+Par rapport à la forme de la variante suivante, la position de Noir dans le coin est plus mince, avec un peu moins de territoire, et des coups vers B constituent une menace potentielle pour Noir.
+
+Cependant, la position extérieure de Blanc est elle aussi plus mince : chaque joseki a donc ses avantages et ses inconvénients.
+
+Plus tard, si Noir est en difficulté dans le coin ou si la zone de gauche se rétrécit, Noir peut jouer au contact en C pour agrandir son espace vital. Blanc répond en général à C en D, car s’il joue hane en E, la coupe croisée de Noir en D est difficile à gérer.
+
+**Variante 24** (pour Blanc 10)
+
+[v3-24]
+
+Après les coups de Blanc 1 à 5, on peut s’attendre à ce que Noir pousse vers le centre avec 6. Ce coup est plus approprié dans cette situation.
+
+Les coups de Blanc 1 à 17 forment un autre joseki, mais le résultat est un peu meilleur pour Noir que dans la variante précédente.
+
+C’est parce que Noir pourra plus tard envahir le côté supérieur en A ou en B. Nous examinerons A au chapitre 7 (août).
+
+Après Blanc 17, Noir peut prendre le sente et développer son moyo sur le côté inférieur.
+
+**Variante 25** (pour Blanc 12)
+
+[v3-25]
+
+Blanc pourrait aussi envisager de prendre en tenaille Noir A (11 dans la partie) avec Blanc 1.
+
+Toutefois, après les coups jusqu’à Noir 8, Noir a de bonnes suites en B et en 10, et les coups jusqu’à 12 sont jouables pour Noir.
+
+La séquence de Noir 2 à 8 fait partie d’un joseki tombé en désuétude, et Blanc achèverait d’ordinaire le joseki en jouant 9 comme l’atari en C.
+
+Le résultat local après C est considéré comme un peu meilleur pour Blanc, parce que Blanc est épais et que s’approcher plus tard avec Blanc D sera puissant.
+
+N’oubliez pas, cependant, que le goban est vaste, et que si Blanc achève le joseki en C, Noir sera ravi de glisser en B. Blanc 9 dans cette variante l’en empêche, mais Noir est néanmoins satisfait.
+
+**Variante 26** (pour Blanc 12)
+
+[v3-26]
+
+Blanc 1 se joue souvent dans les parties à handicap, car il prend A et B en tenaille à la fois et empêche Noir d’établir une formation idéale sur le côté gauche.
+
+Cela paraît d’abord une excellente tactique, mais l’expérience montre qu’elle manque de sévérité.
+
+Noir répondra avec les coups de 2 à 14 et, après que Blanc a encerclé Noir avec Blanc 15, Noir peut se développer rapidement avec 16.
+
+La pierre de Noir en A est encore légère et ce résultat est bon pour Noir.
+
+Si vous étudiez en détail les tactiques propres aux coins avec hoshi, vous constaterez que *les hoshi aiment les tenailles serrées*, à un ou deux points (dans la plupart des cas). Nous en reparlerons au chapitre 6 (juillet).
+
+**Variante 27** (pour Blanc 12)
+
+[v3-27]
+
+Blanc pourrait envisager de prendre en tenaille en 13 pour éviter la variante précédente, mais Noir 14 est un point clé pour la puissance et Noir peut contre-attaquer avec 18.
+
+Dans la variante précédente, Blanc occupait le point clé pour la puissance en Noir 14 et reliait Blanc 1 au reste de son groupe. Il encerclait aussi Noir, ce qui promet d’habitude un profit futur, même si le groupe ne peut pas être capturé.
+
+Dans cette variante, Blanc 1 est isolé et attaqué, et Blanc n’a pas de compensation suffisante.
+
+**Variante 28** (pour Blanc 12)
+
+[v3-28]
+
+Comme nous l’avons vu au chapitre 2 (février), répondre à la tenaille de Blanc en 1 en proposant un échange avec Noir 2 est souvent une stratégie simple et efficace.
+
+Mais dans ce cas elle est trop simple, et elle donne l’initiative à Blanc. C’est donc une mauvaise stratégie dans cette situation.
+
+Les coups de Blanc 1 à Noir 10 suivent le joseki de base, mais les pierres noires en A et en B restent abandonnées à elles-mêmes.
+
+Au lieu de jouer le honte en C, Blanc donnera un coup de pied à Noir A avec Blanc 11 et, si Noir allonge en 12, occupera le point vital avec Blanc 13. Ce résultat est bon pour Blanc.
+
+Pensez à chercher des moyens de faire travailler vos pierres ensemble, comme Noir le faisait dans la variante précédente.
+
+**Variante 29** (pour Blanc 12)
+
+[v3-29]
+
+La tenaille basse en Blanc 1 est aussi envisageable. Elle tente un peu plus vigoureusement de priver Noir d’espace vital, mais il est également plus difficile ensuite de sortir vers le centre.
+
+On peut s’attendre aux coups jusqu’à Noir 10, après quoi il est difficile de dire qui attaque qui. Ce résultat est acceptable pour Noir.
+
+Si Noir pousse plus tard en A, Blanc jouera les coups de B à F et troquera 3 et 5 contre Noir 2 et un peu de territoire.
+
+## Le mont Fuji est un volcan
+
+**Diagramme 6** (coups 13–18)
+
+[d3-6]
+
+Noir 13 et les pierres marquées complétaient une formation idéale connue sous le nom de mont Fuji. Blanc était néanmoins ravi de jouer sur les côtés supérieur et inférieur, et l’ouverture jusqu’à 16 était bien équilibrée.
+
+Même si la formation du mont Fuji a belle allure, elle est en réalité encore assez faible. Blanc pourra facilement en perturber la forme plus tard avec des coups comme A, B, C ou D. Techniquement, le mont Fuji est toujours un volcan actif.
+
+Jouer Blanc 14 sur le côté inférieur fonctionnait bien dans cette ouverture. Blanc pouvait aussi jouer en E à la place, mais le 14 de la partie était plus pratique et permettait plus facilement à Blanc de revendiquer le territoire du côté inférieur.
+
+Les côtés gauche et droit étaient occupés par Noir, tandis que Blanc prenait les côtés supérieur et inférieur. Ce genre d’ouverture, où les joueurs se contentent de prendre tous les gros points, est assez ennuyeux. Il est rare d’en voir de semblables dans les parties des meilleurs professionnels, car ils cherchent d’habitude à contrarier les plans de l’autre et à jouer plus activement.
+
+Noir 17 fut le premier coup au contact de la partie. Lee Sedol était prêt à combattre et Gu Li avait alors plusieurs options. Allonger tranquillement avec Blanc 18 était la meilleure réponse.
+
+**Variante 30** (pour Blanc 18)
+
+[v3-30]
+
+Comme la forme de Blanc sur le côté supérieur ressemble elle aussi au mont Fuji, les variantes suivantes vous donneront quelques idées sur la façon de perturber une telle formation. Nous reviendrons sur ce sujet plus loin dans la partie.
+
+Si Blanc joue hane en 1, on peut s’attendre aux coups jusqu’à Noir 8. Cette variante est envisageable pour les deux joueurs.
+
+Ensuite, Blanc peut envisager de connecter en Noir 2, ou de faire atari en A...
+
+**Variante 31** (pour Blanc 18)
+
+[v3-31]
+
+Connecter en Blanc 9 est un peu passif.
+
+Noir sera ravi de capturer Blanc A en escalier.
+
+**Variante 32** (pour Blanc 18)
+
+[v3-32]
+
+L’atari en Blanc 9 est le coup qui convient à Blanc dans ce cas, et le résultat jusqu’à 13 est jouable pour les deux.
+
+Cependant...
+
+**Variante 33** (pour Blanc 18) – 13 en a
+
+[v3-33]
+
+Dans cette partie, répondre en Noir 12 est meilleur pour Noir.
+
+En jouant ainsi, Noir peut jouer deux coups de suite sur le côté inférieur pendant que Blanc résout le ko.
+
+Cette variante est favorable à Noir.
+
+**Variante 34** (pour Blanc 18)
+
+[v3-34]
+
+Pousser vers le centre avec Blanc 5 est également envisageable pour Blanc.
+
+En général, la bonne technique est de pousser du côté où se trouve votre pierre de coupe, plutôt qu’en A. Ce n’est toutefois pas une règle absolue.
+
+Noir peut construire un mur au centre avec 10 et 12, qui s’accorde bien avec son moyo existant.
+
+Ce n’est pas une bonne stratégie pour Blanc dans cette ouverture.
+
+**Variante 35** (pour Blanc 18) – 19 en 12
+
+[v3-35]
+
+Faire atari en Blanc 9 est une erreur, car Noir 12 est un habile tesuji de sacrifice.
+
+Le résultat après Blanc 19 (en Noir 12) est terrible pour Blanc, parce que Noir devient fort et puissant au centre, en sente.
+
+Si, au lieu de Blanc 15, Blanc tente de résister avec le triangle vide en Noir 16, Noir en Blanc 15, 17 et Noir A laisseront Blanc en mauvaise posture.
+
+**Variante 36** (pour Blanc 18)
+
+[v3-36]
+
+Connecter en Blanc 5 n’est pas un bon choix dans ce cas.
+
+Jusqu’à Blanc 9, Noir a de fait barré le côté supérieur en sente, et il peut développer un moyo profond sur le côté droit avec 10.
+
+Si Blanc omet 9 et prend le sente pour réduire préventivement le côté droit, Noir peut à tout moment engager un ko avec Noir A, Blanc 9 et Noir B.
+
+C’est un ko pique-nique pour Noir. Perdre le ko n’abîmera pas gravement la position de Noir, tandis que Blanc souffrira beaucoup s’il le perd : une très mauvaise nouvelle pour Blanc.
+
+Après Noir 10, Noir peut viser à jouer en C plus tard.
+
+## Servez-vous de votre force pour envahir
+
+**Diagramme 7** (coups 19–35)
+
+[d3-7]
+
+Noir 21 était le bon haengma après 19 et Blanc 20. Si Noir se contente d’allonger en Blanc 28, Blanc jouera hane en A et l’échange de 20 contre Noir en Blanc 28 sera bon pour Blanc.
+
+Le tesuji de poursuite de Noir en 23 est d’ordinaire une bonne technique, mais jouer simplement en 25 aurait été meilleur dans cette partie. Noir 31 assura le territoire du coin tout en réduisant l’épaisseur de Blanc face au centre.
+
+Le grand territoire de coin de Noir a beau paraître bon, le résultat d’ensemble était favorable à Blanc. Blanc devint très épais et puissant sur le côté supérieur, ce qui rendit minces les pierres marquées de Noir.
+
+Blanc se servit de sa force toute neuve pour envahir en 32. Après Noir 33, Blanc 34 fut adroit et Noir 35 naturel.
+
+Envahir le côté gauche n’était pas urgent, car il y avait des faiblesses aussi bien en B qu’en C, et Noir ne pouvait pas les réparer efficacement d’un seul coup.
+
+En revanche, la zone inférieure droite de Noir était presque achevée et, comme nous le savons déjà, le meilleur moment pour envahir est juste avant que le territoire ne soit complété.
+
+**Variante 37** (pour Noir 19)
+
+[v3-37]
+
+Le hane de Noir en A (19 dans la partie) était subtil.
+
+Le coup d’épaule en Noir 1 est trop banal, et Blanc 2 et 4 forment une puissante combinaison.
+
+B et C sont ensuite miai pour Blanc. Noir ne peut pas obtenir un résultat correct après Blanc 4.
+
+**Variante 38** (pour Blanc 20)
+
+[v3-38]
+
+Si Blanc coupe en 1, on peut s’attendre à la variante jusqu’à Noir 16 et le résultat est équilibré. Gu trouva cependant peut-être trop grand le territoire de Noir dans le coin.
+
+Si Blanc fait un coude en A au lieu de jouer 11, Noir jouera un double hane en B et le résultat sera semblable à la variante 35 (qui était bonne pour Noir).
+
+Si, au lieu de Blanc 1, Blanc joue hane en 15, on peut s’attendre à Noir en Blanc 1, Blanc C, Noir 6 et Blanc en Noir 14, après quoi Noir donnera volontiers un coup de pied en D pour attaquer Blanc E.
+
+**Variante 39** (pour Noir 23)
+
+[v3-39]
+
+Si Noir se contente de pousser vers le bord en 1, Blanc allongera en 2 et Noir pourra assurer le coin avec le hane en 3.
+
+Ce résultat est meilleur pour Noir que celui de la partie, car Blanc ne devient pas aussi épais sur le côté supérieur.
+
+À la place de Noir 1, connecter en A est *trop* simple, car Blanc peut se connecter le long du bord avec un élégant kosumi en B.
+
+**Variante 40** (pour Noir 35)
+
+[v3-40]
+
+Passons à l’invasion de Blanc : si Noir connecte en 1 (au lieu de 35 dans la partie), Blanc peut jouer la séquence de 2 à 10 pour obtenir un résultat satisfaisant.
+
+Il importe de remarquer comment le coin de Noir devient faible après que le kosumi de Blanc en 8 lui a enlevé sa base.
+
+C’est assez inconfortable pour Noir, car il y a des points de coupe en A et en B.
+
+**Variante 41** (pour Noir 35)
+
+[v3-41]
+
+Si Noir bloque en 1, Blanc créera des faiblesses avec 2, avant de vivre avec les coups de 4 à 10.
+
+Le point de coupe en A sera gênant pour Noir : Lee ne choisit donc pas cette variante.
+
+À la place de Blanc 10, Blanc peut aussi faire d’abord atari en B, mais Noir C rendrait Noir plus fort sur le côté inférieur et laisserait Blanc plus mince autour de D.
+
+## Il n’y a pas de coup forçant dans un combat
+
+**Diagramme 8** (coups 36–37)
+
+[d3-8]
+
+Blanc 36 était un coup inhabituel et intéressant. Il semble que Noir voulait échanger 37 contre A en sente avant de jouer en B. Noir 37 avait quelque chose d’un coup forçant, ou d’un coup qui interroge l’adversaire.
+
+Cependant, une fois qu’un combat s’engage pour de bon, vous ne pouvez plus compter sur les coups forçants ; vous pouvez seulement proposer des échanges.
+
+**Variante 42** (pour Blanc 36)
+
+[v3-42]
+
+Si Blanc se contente de connecter en 1, ce qui est normal, Noir peut prendre le sente jusqu’à Blanc 9 et renforcer sa position du côté gauche avec Noir 10.
+
+Si Blanc joue plus tard hane en A, bloquer en B vise à jouer C. Cela signifie que le coin de Noir est plus fort, avec plus d’espace vital que dans la variante 40.
+
+Cette variante ne sembla pas plaire à Gu, qui joua donc plutôt en D (Blanc 36 dans la partie).
+
+**Variante 43** (pour Noir 37)
+
+[v3-43]
+
+Si Noir répond à Blanc A par la connexion en Noir 1, les coups jusqu’à Blanc 8 aboutissent par interversion à la forme que nous avons vue dans la variante 40.
+
+Cette variante est meilleure pour Blanc que de jouer Blanc A en B (comme ci-dessus), parce que la base de Noir a été rongée.
+
+Maintenant, si Noir joue hane en C, Blanc peut répondre en D, ce qui est plus sévère que dans la variante précédente.
+
+C’est ce que Blanc espère.
+
+**Variante 44** (pour Noir 37)
+
+[v3-44]
+
+Plutôt qu’en A (Noir 37), Lee aurait dû jouer en 1.
+
+Si Blanc joue les échanges jusqu’à Noir 7, puis joue au contact en Blanc 8, Noir peut résister avec 9 et 11.
+
+De cette façon, Noir peut capturer les pierres marquées de Blanc avec l’aide de sa pierre en Noir 1.
+
+**Variante 45** (pour Noir 37)
+
+[v3-45]
+
+Pousser d’abord vers le centre en Blanc 2 est le bon ordre des coups pour Blanc.
+
+Si Noir joue hane en 3, le contact en Blanc 4 fonctionne de nouveau.
+
+Blanc sera satisfait de ce résultat, semblable à ceux des variantes 40 et 43.
+
+**Variante 46** (pour Noir 37)
+
+[v3-46]
+
+Si Noir résiste encore avec le hane en 5, Blanc sacrifiera ses pierres avec les coups jusqu’à 10.
+
+Ce résultat est jouable pour Blanc, car Blanc a évité les mauvais échanges des coups A à D que nous avons vus dans la variante précédente.
+
+**Variante 47** (pour Noir 37)
+
+[v3-47]
+
+Procéder à un échange avec Noir 3 est la bonne stratégie pour Noir.
+
+Blanc avancera vers le centre avec 4 et 6, mais le résultat d’ensemble n’est pas mauvais pour Noir.
+
+Noir aura le sente pour renforcer le côté gauche en A.

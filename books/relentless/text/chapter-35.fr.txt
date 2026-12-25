@@ -1,0 +1,233 @@
+# Mars (6) : Tentez toujours votre chance une dernière fois
+
+**Diagramme 23** (coups 154–162)
+
+[d3-23]
+
+Blanc 154 et 156 furent joués au bon moment, et Noir joua 157 pour capturer les pierres de Blanc en bas à droite sans combat de ko ni seki.
+
+Noir 159 et 161 étaient des coups forts et insistants, qui montraient que Noir jouait de toutes ses forces.
+
+Si Noir ne parvenait pas à capturer le groupe de Blanc, la partie serait sans espoir pour lui : il devait donc jouer des coups sévères. Même quand une partie semble perdue, il faut toujours tenter sa chance une dernière fois avant de céder.
+
+Gu ne continua pas à jouer sur le côté droit. Il revint en Blanc 162 pour attaquer en sente les pierres marquées de Noir, et comptait retourner plus tard sur le côté droit. C’était une excellente idée, et Lee était en difficulté.
+
+**Variante 114** (pour Blanc 162)
+
+[v3-114]
+
+Blanc voudrait déformer en sente la forme de Noir avant de jouer un coup de pince en A, mais c’est trop optimiste.
+
+Noir résistera avec 2. Après cela, Blanc B est capturé et le groupe de Noir est fort.
+
+Noir C n’a plus beaucoup d’importance, car Blanc a capturé les pierres qui se trouvaient sur les points marqués.
+
+Blanc ne peut pas troquer ainsi Blanc B contre Noir C, et devrait jouer sans tarder le coup de pince en A.
+
+## Servez-vous du miai pour conserver votre avance
+
+**Diagramme 24** (coups 163–174)
+
+[d3-24]
+
+Blanc 166 était un coup doux mais efficace, qui rendait A et B miai. Blanc n’avait besoin ni de sauver ni de capturer quoi que ce soit : il lui suffisait de conserver son avance.
+
+Noir 167 fut joué non seulement pour sauver le groupe de Noir sur le côté gauche, mais aussi pour maintenir vivante la possibilité de D. Blanc 168 et 172 étaient les bonnes réponses, et B et C étaient désormais miai.
+
+Noir 173 était un coup diabolique, typique de Lee Sedol. Jouer au contact en Blanc 174 était la réponse appropriée, et B et C restaient miai pour Blanc.
+
+**Variante 115** (pour Blanc 166)
+
+[v3-115]
+
+Si Blanc essaie de sauver ses pierres du côté droit avec 1, Noir peut jouer pour les capturer avec 2 et 4.
+
+Voyons la suite...
+
+**Variante 116** (pour Blanc 166)
+
+[v3-116]
+
+La séquence est longue, mais Noir parvient à tout tenir ensemble jusqu’à 26.
+
+Toutes les pierres marquées de Blanc sont capturées.
+
+**Variante 117** (pour Noir 173)
+
+[v3-117]
+
+Si Noir renforce son groupe de gauche avec 1, Blanc peut sauver ses pierres du côté droit avec 2.
+
+Noir 3 ne fonctionne plus et la partie s’arrêtera là.
+
+Cette variante permet de mieux comprendre l’effet du doux saut de cheval de Blanc en Blanc A, puisqu’il bloque maintenant la voie de fuite de Noir.
+
+**Variante 118** (pour Blanc 174)
+
+[v3-118]
+
+Si Blanc ne défend pas le centre avec 174 et essaie de capturer le groupe de Noir avec Blanc 1, Noir peut couper en 2, et les pierres marquées de Blanc au centre seront capturées.
+
+## Il n’y a pas de chemin facile vers le succès
+
+**Diagramme 25** (coups 175–178)
+
+[d3-25]
+
+Blanc A (174) et 176 formaient une combinaison serrée, et la partie approchait de sa fin.
+
+Cependant, couper en Blanc 178 fut une grave erreur. Il semble que Gu voulait s’assurer que tout était en ordre avant de capturer le groupe de Noir avec B, mais cette coupe devint un mauvais échange.
+
+Quand la victoire approche, on est terriblement tenté d’essayer de conclure au plus vite. À ce moment-là, tous les joueurs affrontent une lutte cruciale contre les vicissitudes de la nature humaine. Il n’y a cependant pas de raccourci, et il faut continuer à lire et à jouer avec la même intensité que celle qui vous a mené jusque-là, jusqu’à ce que la dernière pierre touche le goban et s’immobilise.
+
+**Variante 119** (pour Noir 177)
+
+[v3-119]
+
+Si Noir coupe d’abord en 1, Blanc 4 est un bon coup, et Noir 7 et Blanc 8 restent miai pour Blanc.
+
+Après Blanc 20, Blanc a assez de libertés pour gagner une course aux libertés contre les pierres marquées, et Noir s’effondre.
+
+**Variante 120** (pour Noir 177)
+
+[v3-120]
+
+Si Noir renforce maintenant en 1, Blanc peut encore connecter en 2.
+
+Comme vous le voyez dans ces variantes, Noir n’a aucun moyen de gagner la course aux libertés.
+
+**Variante 121** (pour Blanc 178)
+
+[v3-121]
+
+Au lieu de couper en A (Blanc 178), Gu aurait facilement gagné la partie en attaquant en 1.
+
+Noir ne peut pas faire deux yeux, et couper en 6 ne fonctionne pas non plus.
+
+Si Noir joue 10 en B, Blanc peut faire un coude en C. Blanc répondra à la bosse de Noir en D par la coupe en A.
+
+## Soyez lent à la colère
+
+**Diagramme 26** (coups 179–185)
+
+[d3-26]
+
+*Un bon guerrier n’est pas violent. Un bon combattant ne se met pas en colère. Un bon vainqueur n’est pas vindicatif.*
+
+—Lao Zi, *Dao De Jing*
+
+Bien qu’il eût trébuché en Blanc A, Gu resta calme et conserva son équilibre avec 182. Il ne faut ni s’affoler ni se fâcher quand on se trompe, sans quoi on empile les erreurs les unes sur les autres. Même si Noir vécut avec 183, 185 était discutable. Noir n’eut plus aucune chance par la suite.
+
+**Variante 122** (pour Blanc 182)
+
+[v3-122]
+
+Si, au lieu de Blanc 182, Blanc attaque en 1 pour capturer le groupe de Noir, couper en 2 est le début d’une riposte élaborée.
+
+Jusqu’à Blanc 9, Noir est parvenu à capturer en sente les pierres marquées de Blanc.
+
+Après cela, Noir peut revenir sur le côté gauche et créer un ko avec les coups de 10 à 14. Blanc est peut-être toujours en train de gagner, mais la partie est devenue très compliquée.
+
+*Note : dans une partie réelle, Blanc prendrait le ko en A avant de continuer avec chacun des coups 5, 7 et 9. Cela oblige Noir à dépenser des menaces de ko. Ces coups ne sont omis ici que pour rendre plus claire la stratégie d’ensemble.*
+
+**Variante 123** (pour Noir 185) – 8 en a
+
+[v3-123]
+
+Noir aurait dû vivre avec 1, au lieu de A (185).
+
+Renforcer en Blanc 2 est nécessaire pour effacer le mauvais aji en B, et Noir peut créer un ko sur le côté gauche avec les coups de 3 à 9.
+
+Il est encore très difficile pour Noir de rattraper son retard à ce stade, mais il aurait peut-être eu une chance avec cette variante. Quelque chose vaut mieux que rien.
+
+Si Noir 5 est plutôt le hane en Blanc 6, Blanc frappe le point vital en Noir 5 et l’on obtient une course aux libertés du type « Un œil bat zéro œil ». Noir perd une telle course aux libertés.
+
+**Variante 124** (pour Noir 185)
+
+[v3-124]
+
+Si Noir se contente de jouer immédiatement en 7, Blanc peut jouer en 8 pour éviter le ko.
+
+Les pierres de Noir sont capturées, là encore, dans une course aux libertés du type « Un œil bat zéro œil ».
+
+La raison pour laquelle un groupe avec un œil bat d’habitude un groupe sans œil dans une course aux libertés est que le groupe qui a un œil compte toutes les libertés communes comme les siennes.
+
+Cela signifie que, pour gagner, le groupe sans œil doit avoir plus de libertés extérieures que le total des libertés extérieures et intérieures (communes) du groupe à un œil.
+
+C’est pourquoi un œil bat presque toujours zéro œil (d’où le proverbe), mais ce n’est pas une règle absolue.
+
+## Une fin de partie sans faute
+
+**Diagramme 27** (coups 186–219) – 195, 203 en a ; 198 en 192
+
+[d3-27]
+
+Blanc 186 et 188 dissipèrent la possibilité d’un ko sur le côté gauche et mirent le coin en ordre. La fin de partie se déroulait sans heurt pour Blanc, et 204 était la bonne manière de régler le ko au centre.
+
+Le saut en Noir 207 et le saut de cheval en Blanc 208 étaient miai. Le hane de Blanc en 210 était un joli tesuji, qui assurait la connexion de la pierre en 208.
+
+Noir ne pouvait pas capturer Blanc 208 : il retourna donc sur le côté inférieur avec Noir 211. Blanc 218 fut un autre habile tesuji de fin de partie, et Noir 219 était la meilleure réponse. La fin de partie de Gu Li fut sans faute.
+
+**Variante 125** (pour Blanc 204)
+
+[v3-125]
+
+Si Blanc coupe plutôt en 1, Noir peut bloquer en sente avec 2 et 6.
+
+Noir sautera ensuite en A, et la partie redeviendra très serrée.
+
+**Variante 126** (pour Blanc 210)
+
+[v3-126]
+
+Blanc devrait se garder de pousser d’abord en 1.
+
+Blanc ne peut plus sauver la pierre en Blanc A, car s’il fait atari en B, Noir menacera un snap-back avec C.
+
+**Variante 127** (pour Noir 211)
+
+[v3-127]
+
+Si Noir joue de toutes ses forces pour capturer Blanc A, Blanc peut répondre avec les coups de 2 à 8.
+
+Noir ne peut pas connecter avec 9 en Blanc 10, parce qu’il manque de libertés.
+
+Après le double atari de Blanc en 10, ses pierres marquées sont sauvées et la partie est terminée (B et Blanc C sont miai).
+
+**Variante 128** (pour Noir 219)
+
+[v3-128]
+
+Si Noir fait atari en 1 après Blanc A (218), 2 et 4 sont sente.
+
+La séquence jusqu’à Blanc 10 serait un désastre pour Noir.
+
+## Gu Li décroche sa première victoire
+
+**Diagramme 28** (coups 220–222)
+
+[d3-28]
+
+**222 coups : Blanc l’emporta par abandon.**
+
+Blanc gagna quelques points jusqu’à 222, et menait d’environ cinq points sur le goban quand Noir abandonna.
+
+Ce fut une partie passionnante, du tout début jusqu’à la fin. La première bataille commença quand Noir joua en 17 (A), et le résultat jusqu’à 31 (B) était légèrement favorable à Blanc.
+
+Le contact de Noir en 37 (C) était très intéressant, mais il aurait dû être en Noir D. Dans la séquence qui suivit Noir C, le sacrifice avec Blanc 62 (E) fut une idée brillante, et Blanc prit nettement l’avantage.
+
+Noir 91 (F) était discutable, et Blanc avait une position gagnante après 102 (G). Lee essaya de toutes ses forces de réduire le coin inférieur gauche de Blanc, et Gu joua trop prudemment. Cela donna à Lee une chance de rattraper son retard.
+
+Cependant, Noir 135 (H) fut une erreur décisive et la partie redevint bientôt difficile pour Noir. Noir 147 (I) fut une nouvelle erreur d’inattention, et ce fut le coup perdant. Noir n’eut pas d’autre chance.
+
+Il n’était toujours pas facile pour Blanc de conclure la partie, mais Gu sut conserver son avance jusqu’au bout.
+
+Avec cette première victoire en poche, Gu avait fait un pas important pour combler son retard. Le score était désormais de 2–1 en faveur de Lee.
+
+Le match serait devenu très difficile pour Gu s’il avait aussi perdu cette partie, mais cette victoire lui rendit confiance dans sa fin de partie face à Lee et le soulagea d’une partie de la pression.
+
+Le moral de Lee, en revanche, en prenait un coup : trois parties perdues de suite, en l’espace d’une semaine. Heureusement, la partie suivante n’était que dans un mois, et Lee avait donc le temps de se remettre de cette déroute.
+
+Au début de 2014, Lee avait déclaré que le calendrier des tournois était trop chargé. Gu pensait sans doute de même. Les nouveaux tournois se sont multipliés ces dernières années, et le circuit professionnel est fatigant pour les meilleurs joueurs. Nous avons vu dans cette partie quelques coups d’inattention, ce qui est inhabituel de la part de Lee et de Gu.
+
+La partie suivante devait avoir lieu en Corée, et l’atmosphère serait bien différente...

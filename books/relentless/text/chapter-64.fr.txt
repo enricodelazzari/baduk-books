@@ -1,0 +1,333 @@
+# Juillet (5) : Parfois, le triangle vide est puissant
+
+**Diagramme 17** (coups 103–112)
+
+[d6-17]
+
+Il était trop tôt pour sauver les trois pierres de Blanc par l’atari en 104. Blanc aurait simplement dû connecter en 108 à la place. Le saut en Noir 107 fut très incisif, et il punit les erreurs de Blanc en 104 et 106.
+
+La connexion en Blanc 108 est généralement une bonne idée, car elle sauve deux pierres tout en menaçant de couper en Noir 109, et donne une bonne forme jusqu’à 111. Cependant, après avoir échangé Blanc 104 contre Noir 107, Blanc 108 aurait dû être en 110. Noir eut l’occasion de revenir en jouant 109 en A. Malheureusement, il gaspilla sa chance avec Noir 109.
+
+Le triangle vide de Blanc 112 fut un coup brillant, qui se répercuta sur tout le goban et laissa les groupes marqués de Noir ballottés dans son sillage. Blanc 112 empêchait l’escalier qui commence en B, tout en rendant C et D miai.
+
+Dans l’ouverture, faire une bonne forme est généralement ce qui compte le plus pour l’efficacité, mais en milieu de partie la question la plus importante est de savoir si un coup fonctionne ou non. Si une lecture attentive révèle un point clé où différentes séquences se recoupent, c’est là qu’il faut jouer, en dépit de toute sensibilité esthétique.
+
+**Variante 103** (pour Blanc 104)
+
+[v6-103]
+
+Au lieu de Blanc 104 dans la partie (en 3 dans cette variante), Blanc aurait simplement dû connecter en 1.
+
+Noir n’a rien de mieux que 2, car son groupe a perdu toute souplesse.
+
+Si Blanc continue avec 3 et 5, il n’est pas particulièrement difficile pour Noir de sauver son groupe marqué d’un triangle avec A, mais le groupe central de Noir (marqué d’un carré) restera tout de même faible ensuite.
+
+Voyons la suite...
+
+**Variante 104** (pour Blanc 104)
+
+[v6-104]
+
+La poussée de Blanc 7 est sévère, et si Noir bloque en 8, il aura fort à faire avec les coups de Blanc 11 à Noir 18.
+
+Le coup de pince de Blanc en 19 capture les pierres marquées de Noir, ce qui donne à Blanc une solide avance.
+
+Si Noir coupe en A, Blanc fera un contre-atari avec B.
+
+**Variante 105** (pour Blanc 104)
+
+[v6-105]
+
+Se replier en Noir 8 est une réponse plus équilibrée. Les deux joueurs veulent prendre le sente pour jouer autour de A, mais Noir n’est pas complètement vivant après Blanc 11.
+
+Noir peut vivre en jouant 12 en 20, ce qui rend B et C miai, mais Blanc prendra le sente et fera pression en A.
+
+La combinaison de Noir de 12 à 16 comporte un tesuji de sacrifice pour prendre le sente. Blanc devrait couper avec 13 et 15, mais Noir finit par réussir à coiffer en 18.
+
+Blanc prend une compensation avec 19, et Noir doit vivre avec 20. Jusqu’à Blanc 21, le résultat est légèrement meilleur pour Blanc.
+
+Si Blanc coupe en B, Noir peut vivre avec les coups de C à E. Toutefois, si Noir néglige de défendre avec 20, Blanc frappera en F et capturera le groupe de Noir.
+
+**Variante 106** (pour Noir 107)
+
+[v6-106]
+
+Au lieu de Noir 107 dans la partie, la coupe en 1 est aussi envisageable, mais Blanc peut résister par le hane en 2.
+
+Si Noir continue avec 3 et 5, il se retrouvera en très grande difficulté après Blanc 6.
+
+**Variante 107** (pour Noir 107) – 9 en a ; 16 en 8
+
+[v6-107]
+
+Résister avec les coups de Noir 3 à 7 est aussi envisageable, mais entamer un ko avec Blanc 12 est une défense rigoureuse.
+
+Noir doit répondre en 15, mais le ko reste un lourd fardeau pour lui.
+
+Blanc a une fabrique de menaces de ko dans le coin inférieur droit, car il peut menacer de capturer les pierres marquées de Noir. Noir est toujours en grande difficulté.
+
+Si, au lieu de Noir 15, Noir met fin au ko en connectant en Blanc 8, Blanc allongera en 15 et capturera le groupe de Noir en bas à gauche.
+
+**Variante 108** (pour Blanc 108)
+
+[v6-108]
+
+Blanc devrait connecter en 1 au lieu de 3 (108 dans la partie), et Noir coupera en 2.
+
+En revanche, la connexion en Blanc 3 est un coup excessif, car Noir 4 rend A et B miai, et les choses se compliquent.
+
+Si Blanc saute ensuite en C, Noir prendra une liberté avec D, ce qui aide indirectement ses pierres marquées.
+
+**Variante 109** (pour Blanc 108)
+
+[v6-109]
+
+Au lieu de secourir les pierres marquées, comme dans la variante précédente, Blanc devrait simplifier la partie avec 3 et 5.
+
+Noir peut capturer en 4, mais la partie reste globalement bonne pour Blanc, car Noir n’a rien gagné après avoir coupé en A.
+
+**Variante 110** (pour Noir 109)
+
+[v6-110]
+
+Plutôt que de connecter solidement en A (Noir 109 dans la partie), allonger vers l’extérieur avec 1 est plus souple.
+
+Si Blanc tente de résister avec 2 et 4, Noir peut contre-attaquer avec 5.
+
+Comme vous le voyez, Blanc perdra la course aux libertés jusqu’à Noir 15. Blanc 2 et 4 sont donc des coups excessifs.
+
+**Variante 111** (pour Noir 109)
+
+[v6-111]
+
+Si Blanc perce et coupe avec 6 et 8, se renforcer en Noir 11 est le bon coup, et Noir sort gagnant de l’échange des pierres marquées.
+
+Si, au lieu de Noir 11, Noir connecte en Blanc 12, Blanc coupera en A. Cela rend Noir 11 et B miai, et tout le groupe de Noir mourra donc.
+
+**Variante 112** (pour Noir 109)
+
+[v6-112]
+
+Le saut de cheval de Blanc 6 est aussi envisageable. Si Noir se contente de pousser en 7, Blanc peut couper avec 10 et 12.
+
+Pousser en Noir 13 vaut mieux que de couper en Blanc 14, mais le résultat jusqu’à 14 favorise Blanc. Noir peut faire mieux que cela.
+
+Noir peut envisager de faire un coude en A au lieu de 7, mais Blanc coupera tout de même avec les coups de 10 à 12, et le résultat sera semblable.
+
+**Variante 113** (pour Noir 109)
+
+[v6-113]
+
+Le contact de Noir 7 est un tesuji astucieux, qui aide Noir à se tirer d’affaire.
+
+Noir sera heureux d’essuyer la tempête et de vivre confortablement jusqu’à 13.
+
+**Variante 114** (pour Noir 109)
+
+[v6-114]
+
+Si Blanc fait atari en 10, le hane de Noir 11 est la bonne réponse.
+
+Blanc peut encore capturer les six pierres de Noir jusqu’à Blanc 18, mais il a déjà perdu sept pierres au centre.
+
+De plus, Noir a le sente pour jouer en 19 : le résultat est donc très décevant pour Blanc.
+
+**Variante 115** (pour Noir 109)
+
+[v6-115]
+
+Connecter calmement en Blanc 4 est également possible.
+
+Cependant, Noir peut capturer les pierres de coupe marquées de Blanc avec Noir 5 et 7, et l’attaque de Blanc s’essouffle sans rien obtenir.
+
+**Variante 116** (pour Noir 109)
+
+[v6-116]
+
+Si Blanc joue au contact en 2, Noir peut isoler les pierres marquées de Blanc avec Noir 3 et 5.
+
+Cette variante est elle aussi bonne pour Noir.
+
+**Variante 117** (pour Noir 109)
+
+[v6-117]
+
+La meilleure réponse de Blanc est de connecter d’abord en 2, avant de connecter en 4.
+
+La coupe avec Blanc 8 et 10 prépare un échange des groupes marqués, et Noir 11 est nécessaire pour éviter d’être pris en escalier.
+
+Blanc peut presser Noir en sente par les coups de Blanc 12 à 20, puis prendre un gros point avec 22.
+
+La partie est légèrement meilleure pour Blanc jusqu’à 22, mais Noir est satisfait des négociations.
+
+Après avoir capturé les pierres marquées de Blanc, Noir devient très épais et puissant au centre, ce qui veut dire qu’il pourra bientôt attaquer Blanc en A.
+
+Blanc supportera l’attaque, car il peut encore jouer au contact en B dans le coin, mais Noir en profitera.
+
+Si Blanc veut renforcer son groupe du côté droit après Noir 21, il peut jouer en sente les échanges de C à F, puis jouer A. Cependant, Blanc A n’est pas tout à fait sente : Noir jouera donc en Blanc 22. Sauter en Blanc 22 vaut mieux que C.
+
+**Variante 118** (pour Blanc 112)
+
+[v6-118]
+
+Le saut en Blanc 1 donne une forme plus plaisante que le triangle vide en A (112 dans la partie).
+
+Si Noir connecte en 2, Blanc pourra quand même couper et capturer avec les coups de 3 à 9, et la partie sera pratiquement terminée.
+
+Cependant, Noir 2 est une erreur, et Noir peut faire mieux...
+
+**Variante 119** (pour Blanc 112)
+
+[v6-119]
+
+Noir 2 et 4 constituent une puissante riposte, et les pierres centrales marquées de Blanc sont capturées jusqu’à Noir 10.
+
+Après Noir 10, A et B sont miai.
+
+Cette variante montre pourquoi Blanc ne fit pas de la forme avec 1 dans la partie.
+
+## Le vainqueur peut se montrer généreux
+
+**Diagramme 18** (coups 113–124)
+
+[d6-18]
+
+Le contact de Noir 113 fut une sonde jouée au bon moment. Gu Li réfléchit longuement à ce stade et parvint finalement à limiter les dégâts avec ce coup, mais il n’y avait aucun moyen de résoudre complètement la crise.
+
+L’échange avec Blanc 114 fut une excellente réponse, et les coups de Noir 115 à Blanc 120 suivirent une voie à sens unique. Après Blanc 120, Noir 121 et Blanc 122 étaient miai : Noir restait donc en difficulté.
+
+Les joueurs échangèrent les pierres marquées avec Noir 121 et Blanc 122, mais Blanc y gagna beaucoup plus que Noir. Blanc ne se contenta pas de prendre du profit avec 122, il rendit aussi puissant son groupe du côté droit. Il lui devenait plus facile de malmener le coin inférieur droit de Noir avec A. Rappelez-vous que l’épaisseur paie encore en fin de partie.
+
+L’invasion de Noir 123 était plus agressive qu’un coup de chapeau en B, mais elle était appropriée vu les circonstances. Noir était en retard et devait donc compliquer la partie.
+
+Le peep de Blanc 124 était typique du style de Lee Sedol. D’ordinaire, il ne recule pas et n’évite pas le combat, à moins que la situation ne soit désespérée.
+
+Dans ce cas, pourtant, il aurait dû évaluer la situation plus calmement. Blanc menait de quelques points sur le goban (sans compter le komi) avant Noir 123 ; il pouvait donc se permettre d’être généreux.
+
+Lorsque Lee Changho 9 dan était au sommet de son art, il excellait à conclure ce genre de partie « gagnée ». Il se servait de son remarquable jugement positionnel et de sa technique pour simplifier ses parties et conserver l’avantage quand il était en tête. Il cédait volontiers des points pour s’assurer une victoire certaine.
+
+De ce fait, il ne perdait presque jamais une partie quand il menait ainsi, et beaucoup de ses adversaires renonçaient assez facilement, même s’ils n’étaient que légèrement en retard.
+
+La réputation de Lee Changho était telle que les autres joueurs perdaient leur esprit combatif quand ils étaient en retard.
+
+Au lieu de Blanc 124, Blanc aurait dû sacrifier Blanc C en jouant au contact en D, en échange d’une partie plus claire.
+
+**Variante 120** (pour Noir 113)
+
+[v6-120]
+
+Le hane de Noir 1 ne fonctionne pas aussi bien que le contact en A (113 dans la partie).
+
+Blanc percera avec 2 et 4, et Noir ne peut pas se permettre de former un nœud de bambou avec 5.
+
+Le pincement de Blanc 6 est un tesuji décisif, et Noir ne peut pas sauver ses pierres marquées à droite après Blanc 10.
+
+**Variante 121** (pour Noir 113)
+
+[v6-121]
+
+Si Noir tente de sauver les pierres marquées avec 9, Blanc 10 rend miai Noir 11 et Blanc 12.
+
+Blanc peut sortir avec 12 et 14, et les pierres centrales de Noir sont en très grande difficulté.
+
+**Variante 122** (pour Noir 113)
+
+[v6-122]
+
+Apparemment, Gu se trompa en lisant la suite quand il joua en Noir A (109 dans la partie).
+
+Sur le moment, il pensait que Blanc sortirait avec 6 et 8, et que le combat serait jouable pour Noir jusqu’à 13.
+
+Cependant, comme nous l’avons vu dans la variante précédente, Blanc peut jouer un pincement en B au lieu de pousser en 6. Quand Gu trouva ce coup (après Blanc C), il était déjà trop tard.
+
+**Variante 123** (pour Noir 113)
+
+[v6-123]
+
+L’échange de Blanc 6 contre Noir 7 bouche des libertés de Blanc, si bien qu’il ne peut plus jouer de pincement en 8 après Noir 7.
+
+Quand les libertés sont peu nombreuses, il faut se garder de les boucher sans bonne raison.
+
+Noir gagne la course aux libertés avec 11.
+
+**Variante 124** (pour Noir 113)
+
+[v6-124]
+
+Noir peut envisager de connecter en 5.
+
+Le résultat jusqu’à Blanc 8 sera un échange très semblable à la partie réelle.
+
+La séquence de la partie était cependant légèrement meilleure pour Noir, car l’échange de A contre B profitait à Noir.
+
+**Variante 125** (pour Noir 113)
+
+[v6-125]
+
+Si Noir se contente de faire de la forme avec 1 (ou A, ou B), Blanc peut relier ses pierres avec 2.
+
+Le groupe marqué de Noir est en danger après Blanc 4.
+
+**Variante 126** (pour Blanc 114)
+
+[v6-126]
+
+Quand Noir sonde en Noir A, pousser en Blanc 1 paraît être un coup fort, mais c’est un coup excessif.
+
+Noir peut renforcer son point de coupe tout en attaquant avec 2, et il peut contre-attaquer avec les coups de 4 à 8.
+
+Les pierres centrales marquées de Blanc sont lourdes et isolées.
+
+**Variante 127** (pour Blanc 114)
+
+[v6-127]
+
+Si Blanc allonge en 5, Noir peut connecter en 6, et la partie se compliquera.
+
+Noir pourra sortir Noir A plus tard, et il peut aussi tenter de connecter les pierres marquées sur le côté gauche.
+
+Surtout, le territoire de Blanc sur le côté gauche sera probablement abîmé ou détruit : c’est donc une façon de jouer extrêmement risquée.
+
+**Variante 128** (pour Blanc 120) – 11 en a
+
+[v6-128]
+
+Ce serait de l’avidité que de sauver les pierres marquées avec Blanc 1 au lieu d’allonger en Noir 2 (Blanc 120 dans la partie).
+
+Noir 2 et 4 sont des coups vaillants qui bouchent des libertés de Blanc, et Noir peut renverser la partie jusqu’à 12.
+
+Blanc peut encore sauver son groupe central en jouant en A, mais sa perte au centre est déjà importante.
+
+**Variante 129** (pour Blanc 124)
+
+[v6-129]
+
+Vu son avance dans la partie, Blanc aurait dû sacrifier Blanc A en jouant au contact en 1.
+
+Le résultat net de l’échange jusqu’à Blanc 9 est une perte d’environ 4–5 points pour Blanc, mais Blanc peut se la permettre et conserve une avance confortable avec le komi.
+
+C’est une façon de gagner plus sûre et meilleure que de s’empêtrer dans une dangereuse bagarre à coups de poing avec Noir.
+
+Au lieu de Blanc 1, un coup de chapeau en B laisse Blanc un peu mince. Même en sacrifiant, il faut jouer avec fermeté.
+
+**Variante 130** (pour Blanc 124)
+
+[v6-130]
+
+Évaluons la position après que Blanc a sacrifié Blanc A.
+
+**Noir :**
+
+En haut à droite : 55, en bas : 24, et au centre : 16.
+
+Total : *95 points*.
+
+**Blanc :**
+
+Côté gauche : 59, côté droit : 33, et komi : 7,5.
+
+Total : *99,5 points*.
+
+C’est à Blanc de jouer : Blanc gagne donc assez confortablement, même après avoir sacrifié.
+
+Si vous parcourez le goban du regard après Blanc B (9 dans la variante précédente), vous verrez que les groupes de Blanc sont tous forts, et que Noir n’a nulle part où semer le trouble ou revenir. L’avance de Blanc est solide.

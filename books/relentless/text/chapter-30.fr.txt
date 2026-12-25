@@ -1,0 +1,333 @@
+# Mars (1) : Chengdu
+
+**30 mars 2014, Chengdu, Chine :** *Lee Sedol 9 dan (Noir) contre Gu Li 9 dan*
+
+**Diagramme 1** (coups 1–222) – 142 en 109 ; 195, 203 en 173 ; 198 en 192
+
+[d3-1]
+
+## Chengdu
+
+La troisième partie du match fut jouée à Chengdu, dans la province chinoise du Sichuan, le 30 mars 2014. Lee Sedol avait Noir.
+
+Chengdu est une grande ville de l’ouest de la Chine, capitale régionale depuis plus de 2 000 ans. Marco Polo la visita au XIIIe siècle ; on y trouve aujourd’hui des gratte-ciel vertigineux, une cuisine incendiaire et l’irrésistible panda.
+
+Ayant remporté les deux premières parties, Lee Sedol aurait dû aborder la troisième avec un avantage psychologique, mais l’ambiance de la série changea brusquement juste avant cette rencontre.
+
+Une semaine plus tôt, Gu Li et Lee Sedol s’étaient affrontés dans la 4e Coupe Zhaoshang (voir le chapitre 45). Le jeu de Lee dans cette partie montrait qu’il n’était pas en forme, et Gu gagna.
+
+Quand Lee n’est pas en forme, il a tendance à se précipiter et à jouer des coups minces et trop territoriaux, au lieu de coups solides qui mettent en valeur la puissance. Si vous regardez cette partie, vous sentirez que Lee n’y jouait pas comme dans le présent match. La Coupe Zhaoshang est un tournoi par équipes, et aucun des deux joueurs ne devait se soucier du résultat autant que d’habitude. Cependant, peu après, une autre partie bouleversa le cours du Jubango de façon encore plus spectaculaire.
+
+Le huitième de finale de la 10e Coupe Chunlan eut lieu deux jours seulement avant cette partie, et le tirage au sort opposa une nouvelle fois Gu à Lee. Ce fut une tout autre affaire. Les deux joueurs donnèrent le meilleur d’eux-mêmes, et l’on sentait l’intensité de leur esprit combatif du début à la toute fin (voir le chapitre 46).
+
+Dans la Coupe Chunlan, Gu Li prit l’avantage après un échange à grande échelle sur le côté droit, et le conserva pendant la plus grande partie de la rencontre. Comme à son habitude, Lee Sedol revint vers la fin, avec les coups féroces et puissants qui le caractérisent, et faillit renverser la situation. Gu parvint pourtant à conserver la plus mince des avances au milieu du chaos. Lee savait qu’il perdait d’un demi-point et qu’il n’avait aucun moyen de rattraper son retard : il abandonna.
+
+Ces deux victoires semblèrent rendre à Gu Li sa confiance et le soulager de la pression qu’il ressentait à l’idée d’affronter Lee Sedol dans ce match. Lee Sedol, au contraire, subit un rude coup au moral, et il n’eut qu’une journée pour retrouver son calme avant la reprise du Jubango.
+
+Nous, les humains, sommes des êtres d’émotions. Même pour des professionnels, il peut être difficile de chasser de son esprit une défaite récente et d’être entièrement dans l’instant présent, surtout quand les parties se succèdent de près. Pourtant, si vous n’y parvenez pas, vous continuerez à jouer la partie précédente dans un coin de votre tête, ce qui vous prendra de l’énergie et vous détournera de la partie en cours. Être un joueur de go fort, et surtout un professionnel, c’est en partie acquérir la force mentale nécessaire pour cela, mais nous sommes tous humains.
+
+Après ses deux défaites récentes, certains commentateurs affirmèrent que Lee réservait son énergie et son endurance pour le Jubango et que, s’il gagnait, la douleur de ses échecs récents s’évanouirait tout simplement...
+
+## Ce qui plie n’est pas toujours faible
+
+**Diagramme 2** (coups 1–4)
+
+[d3-2]
+
+*Cédez et vous vaincrez ; pliez et vous resterez droit ; videz-vous et vous serez rempli.*
+
+—Lao Zi, *Dao De Jing*
+
+Au chapitre 2 (février), Noir jouait 3 en A et nous avons examiné la réponse possible de Blanc en B. Dans cette partie, Noir joua 3 face à sa pierre sur le hoshi en 1, et Blanc adapta sa position en conséquence avec 4. Établir une formation à deux hoshi avec Blanc 4 est le choix le plus populaire dans cette ouverture.
+
+Après Noir 3, Blanc ne se soucie plus autant de l’approche de Noir en C, et son attention se porte plutôt sur le potentiel du moyo que Noir compte construire (par exemple si Noir joue l’ouverture chinoise en D).
+
+Nous avons évoqué les avantages stratégiques de Blanc 2 aux chapitres 1 (janvier) et 2 (février), et si vous avez exploré les variantes de ces chapitres, la souplesse de 2 vous est peut-être déjà apparue.
+
+Ce qu’il importe de saisir, c’est la manière dont Blanc garde toutes les options ouvertes avec 2. Si Noir joue 3, Blanc 4 convient fort bien à la position. Si Noir 3 est plutôt en A, Blanc 4 en B est une réponse harmonieuse. D’autres coups sont bien sûr possibles aussi. Le go n’est pas si simple.
+
+Influer sur la forme de l’ouverture est un privilège du premier joueur, mais certains lecteurs verront peut-être d’un mauvais œil que Blanc danse au rythme de Noir. Vous préféreriez peut-être un Blanc 4 en approche immédiate, vers E ?
+
+L’ouverture offre une grande liberté : vous pouvez donc choisir tous les coups qui vous plaisent. Comprenez simplement que s’adapter avec aisance aux choix de Noir n’est pas une faiblesse. Une telle stratégie possède une force subtile, comme l’eau qui use lentement la pierre.
+
+Noir joue rarement la formation à deux hoshi dans les ouvertures contemporaines, car les professionnels la trouvent trop simple. C’est néanmoins pour Blanc une formation agile, qui lui laisse les deux mains libres pour faire face à tout ce qui peut arriver. Comme Noir joue le premier coup et que Blanc a le komi, la tendance est pour Blanc de privilégier l’équilibre et la souplesse plutôt que le territoire immédiat.
+
+## L’ouverture chinoise
+
+**Diagramme 3** (coups 5–6)
+
+[d3-3]
+
+Lee Sedol commença la partie par la forme classique de l’ouverture chinoise, en Noir A, B et 5.
+
+Ce n’est pas l’ouverture favorite de Lee, mais il semble qu’il ait cherché à se vider l’esprit en jouant quelque chose de différent. En matière d’ouvertures, la chinoise est relativement simple et fiable.
+
+**Variante 1** (pour Blanc 6)
+
+[v3-1]
+
+De son côté, Gu Li aime jouer la formation à deux hoshi contre l’ouverture chinoise, et il poursuit d’ordinaire avec la fermeture de coin en Blanc 1.
+
+C’est une façon ferme de réduire le potentiel de Noir sur le côté inférieur du goban.
+
+À partir de 2005, Gu joua souvent Blanc 1, et ce coup devint très populaire parmi les professionnels. Nous parlerons de cette ouverture « à la Gu Li » au chapitre 5 (mai).
+
+**Variante 2** (pour Blanc 6)
+
+[v3-2]
+
+S’approcher par le côté le plus large avec Blanc 1 est une autre stratégie répandue pour réduire le potentiel de l’ouverture chinoise de Noir.
+
+Si Noir ferme le coin avec 2, l’extension jusqu’à Blanc 3 est naturelle, et c’est alors au tour de Noir de réduire le moyo de Blanc avec Noir 4.
+
+Blanc peut continuer en A ou en B, et vise à envahir en C plus tard. À la place de Blanc 1, Blanc D procède d’une idée semblable et conduit à une autre partie.
+
+**Variante 3** (pour Blanc 6)
+
+[v3-3]
+
+S’étendre tout de suite en Blanc 1 est une stratégie plus souple, car Blanc évite d’échanger A contre B. Il conserve ainsi la possibilité d’entrer plus tard dans la formation chinoise de Noir en B.
+
+Selon l’évolution de la partie, Blanc pourra encore s’approcher en A, mais pour l’instant sa stratégie est d’attendre et de voir. Bien entendu, cela donne aussi à Noir l’option de s’approcher en C à un moment donné pour agrandir son moyo.
+
+Nous reviendrons sur ce coup au chapitre 8 (septembre).
+
+**Variante 4** (pour Blanc 6)
+
+[v3-4]
+
+S’approcher de l’intérieur avec Blanc 1 va à l’encontre de la direction de jeu.
+
+Il vaut mieux que Blanc s’approche par le côté le plus large avec A (comme dans la partie). En effet, le potentiel de Blanc sur le côté droit est déjà limité par Noir B.
+
+Après la pression exercée par Noir avec les coups 2 à 6, Blanc se sent à l’étroit et Noir développe du potentiel des deux côtés. Le groupe de Blanc n’est toujours pas stable et il devrait ensuite le défendre en C ou en D. Noir compte bientôt agrandir son moyo en E.
+
+En conclusion, il est trop tôt pour jouer en Blanc 1. Blanc devrait attendre que les zones autour des côtés supérieur et inférieur du goban soient mieux établies ; 1 pourrait alors devenir jouable.
+
+**Variante 5** (pour Blanc 6)
+
+[v3-5]
+
+L’approche basse en Blanc 1 est la pire option que nous examinerons ici.
+
+Noir peut alourdir Blanc avec le coup de pied en Noir 2, et Blanc ne peut pas se ménager une base confortable, car Noir A le prend déjà en tenaille.
+
+Noir développera ses positions des deux côtés pendant que Blanc s’enfuira vers le centre. La plupart des pierres que Blanc jouera dans cette zone finiront par occuper des points neutres.
+
+Vous vous souvenez peut-être que les *Dix règles d’or du go* nous conseillent : « Ne soyez pas pressé d’envahir. »
+
+C’est exactement le genre de situation contre lequel le proverbe met en garde. Veillez toujours à ne pas entrer à la légère, ou trop profondément, dans la sphère d’influence de votre adversaire.
+
+**Variante 6** (pour Blanc 6)
+
+[v3-6]
+
+Blanc 5 et 7 forment une technique plus raffinée pour gérer avec souplesse le groupe faible de Blanc, mais Noir peut encore se développer des deux côtés tout en attaquant.
+
+L’invasion initiale de Blanc en 1 trahissait une attitude envieuse, et aucune virtuosité tactique ne peut compenser une erreur stratégique aussi fondamentale.
+
+**Variante 7** (pour Blanc 6)
+
+[v3-7]
+
+S’approcher en Blanc 1 est un autre exemple de jeu du côté étroit. Noir A agit déjà comme une tenaille, si bien que le potentiel de Blanc est ici très réduit.
+
+Noir 2 est la réponse la plus courante quand Noir a une pierre en Noir A, et 6 maintient la pression.
+
+Blanc peut se ménager une petite base avec 7, et les coups de Noir 8 à Blanc 17 forment un joseki de milieu de partie. Le résultat est toutefois favorable à Noir, car, là encore, il est trop tôt pour entrer dans sa sphère d’influence.
+
+Noir 18 est une façon sûre de développer la zone de Noir en haut à droite, et le résultat lui est favorable. À la place de Noir 18, Noir aimerait aussi s’étendre en B, mais son avantage sera moins assuré s’il laisse Blanc s’approcher en Noir 18.
+
+**Variante 8** (pour Blanc 6)
+
+[v3-8]
+
+Noir 2 est une autre bonne idée, car après Blanc 7, Noir a déjà fermé la porte de son territoire en bas à droite.
+
+Cela laisse à Noir les mains libres pour développer un moyo en haut à droite.
+
+Si Blanc ne sort pas avec 9, Noir peut l’enfermer en A.
+
+Remarquez comment A relierait de façon lâche Noir 2 et 8 par un saut de deux points et un grand saut de cheval. C’est ce qu’il faut rechercher quand on vise, ou menace, d’enfermer un groupe.
+
+Des livres entiers sont consacrés à l’ouverture chinoise : nous n’entrerons donc pas ici davantage dans le détail.
+
+## Bien des chemins mènent au succès
+
+**Diagramme 4** (coups 7–8)
+
+[d3-4]
+
+Noir défendit en 7, ce qui est courant dans cette ouverture, et Blanc s’étendit simplement jusqu’à 8 sur le côté supérieur.
+
+La plupart des professionnels ont cessé de jouer Blanc 8 parce qu’il permet à Noir d’envahir facilement en A par la suite. Cela ne signifie pas pour autant que Blanc 8 est un mauvais coup : les professionnels ont simplement tendance à attacher beaucoup de prix à l’argent à la banque.
+
+Si Noir a plus tard une pierre vers B, il peut aussi échanger C contre D dans le cadre d’une stratégie de grand moyo. En revanche, si les joueurs suivent le joseki en vogue avec Blanc 8 en E, Noir F et Blanc D, Noir ne peut pas envahir et ne peut que développer le centre plus tard (par exemple en faisant pression en G). Cela limite les options de Noir.
+
+Il y a bien des manières efficaces de jouer au go, et tant de voies inexplorées. Même en milieu de partie, la diversité kaléidoscopique des stratégies possibles est à couper le souffle : ne vous laissez donc jamais convaincre qu’il n’y a qu’un seul coup possible.
+
+Peut-être que nous, les joueurs de go, raffolons un peu trop de l’expression « le seul coup ». Dans la pratique, les situations où il n’existe réellement qu’un seul coup viable sont bien moins nombreuses que celles où l’on a le choix.
+
+Bien des chemins mènent au succès, et ils ne cessent de se ramifier. Voyons quelques exemples concrets...
+
+**Variante 9** (pour Noir 7)
+
+[v3-9]
+
+...mais parlons d’abord de Noir 1, qui ne s’harmonise pas avec l’ouverture chinoise classique. Il est difficile de trouver une bonne réponse après l’invasion de Blanc en 2.
+
+Bloquer en Noir 3 semble aider Noir à développer le côté droit, mais Blanc pourra réduire avec A, B ou C, si bien que le moyo de Noir sur le côté droit paraît bancal.
+
+Ce joseki se joue généralement quand Noir a une pierre haute sur le côté droit, vers C. Il fonctionne moins bien quand la pierre de Noir est basse (en D ou en E).
+
+**Variante 10** (pour Noir 7)
+
+[v3-10]
+
+Bloquer de l’autre côté avec Noir 3 n’est pas bon non plus, et c’est pourquoi Noir préfère jouer 1 en A.
+
+Le joseki jusqu’à Blanc 10 est naturel, mais Noir B se retrouve dans une position inconfortable. Noir préférerait à présent que cette pierre B soit en C.
+
+Même si l’on dit que les joseki donnent un résultat équilibré, cela n’est vrai que localement.
+
+Votre stratégie doit être souple et tenir compte de toutes les pierres déjà présentes sur le goban.
+
+Une approche rigide, par exemple avec un joseki favori, n’est pas bonne : il risque de ne pas convenir à la position, et vos pierres deviendront facilement inefficaces.
+
+Si vous gardez l’esprit ouvert à l’existence de nombreux chemins, vous aurez la liberté d’essayer des choses nouvelles. C’est à la fois un défi et un plaisir.
+
+**Variante 11** (pour Blanc 8)
+
+[v3-11]
+
+La glissade en Blanc 1 fut longtemps le coup le plus fréquent dans cette ouverture. Noir peut choisir plus tard entre des réponses locales comme A, B et C, selon la situation d’ensemble.
+
+On ne voit pas encore clairement quelle est la meilleure réponse en haut à droite : Noir pourrait donc jouer tenuki maintenant et jouer vers D ou E. L’idée est de voir comment Blanc répond.
+
+C’est un point important et subtil : puisqu’il y a de nombreux chemins, il vaut parfois mieux ne s’engager dans aucun en particulier, et ne pas fixer la forme, tant qu’on n’a pas vu comment le reste du goban évolue.
+
+Comme ignorer Blanc 1 s’est révélé efficace pour Noir, certains joueurs ont commencé à essayer Blanc 1 en A...
+
+**Variante 12** (pour Blanc 8)
+
+[v3-12]
+
+L’invasion de Blanc en 1 est très sévère, ce qui rend difficile de l’ignorer. Séparer les pierres de Blanc avec Noir 2 est une réponse de bon sens.
+
+Si Noir joue 2 en A, Blanc se contentera de connecter en Noir 2. Le jeu de Noir serait alors jugé mou, et Noir B se retrouverait surconcentré.
+
+La variante jusqu’à Noir 10 est un fragment d’un joseki bien connu.
+
+**Variante 13** (pour Blanc 8)
+
+[v3-13]
+
+Blanc 11 est le fruit de recherches récentes et peut être considéré comme une sorte de joseki à l’état de prototype.
+
+Les livres de joseki nous disent que Blanc doit maintenant vivre dans le coin avec A, mais le goban ne se réduit pas au coin, et l’on peut aussi concevoir un développement rapide avec 11 et 13.
+
+Après Noir 14, Blanc peut jouer tenuki et le résultat est équilibré.
+
+Comme Blanc a pour l’essentiel fixé en sente la forme du coin supérieur droit, il dispose maintenant de plus d’informations pour décider comment jouer ailleurs sur le goban...
+
+**Variante 14** (pour Blanc 8)
+
+[v3-14]
+
+Par exemple, Blanc peut se servir de son sente pour limiter le grand moyo de Noir et se développer rapidement avec Blanc 15 et 17.
+
+Le groupe marqué de Blanc est plus résistant qu’il n’en a l’air, car descendre en A est sente ; mais que se passe-t-il si Noir veut capturer le coin, pour « punir » Blanc ?
+
+Un proverbe de go nous dit : « La mort est dans le hane. » Noir 18 semble donc être le point vital pour la vie et la mort, mais Blanc n’est pas encore tout à fait capturé.
+
+Blanc peut ignorer Noir 18 en échange d’un autre gros point en Blanc 19, et il garde une chance de vivre plus tard dans le coin (voir la variante ci-dessous).
+
+Noir 20 capture le coin, mais Blanc reprend le sente et a la meilleure position. On peut même abandonner cinq pierres et un coin si l’on obtient une compensation suffisante ! Bien des chemins mènent au succès.
+
+**Variante 15** (pour Blanc 8)
+
+[v3-15]
+
+Il est trop tôt pour jouer dans le coin maintenant, mais plus tard Blanc peut encore obtenir un ko avec les coups 19 à 23.
+
+Le ko est lourd pour Noir : si Blanc joue bel et bien 19 maintenant, Noir ne devrait pas non plus se hâter d’engager le ko.
+
+Même si Noir gagne le ko, le résultat ne sera pas si impressionnant, car Blanc pourra jouer deux coups ailleurs.
+
+En revanche, si Blanc gagne le ko (en A), ses groupes faibles marqués se retrouveront reliés et forts.
+
+Blanc a aussi des menaces de ko locales, à commencer par B.
+
+**Variante 16** (pour Blanc 8)
+
+[v3-16]
+
+Si Noir ne veut pas disputer le ko, il peut jouer les coups 20 à 26 en fin de partie, mais il n’est pas bon de le faire trop tôt, car les pierres marquées de Blanc deviennent fortes.
+
+Si, au lieu de Blanc 25, Blanc connecte en Noir 26, Noir prendra une liberté en A. Blanc aura alors trop peu de libertés pour couper en 25, et ses pierres du coin seront capturées.
+
+**Variante 17** (pour Blanc 8)
+
+[v3-17]
+
+Comme jouer en A pour capturer le coin ne fonctionne pas bien à ce stade, il vaut mieux pour Noir envahir vers 18.
+
+La position de Noir en haut à droite est très solide et puissante, et Noir veut donc s’en servir pour attaquer.
+
+Après que Noir a joué en 18, on voit que les pierres marquées de Blanc sont relativement minces et faibles. Noir compte attaquer les pierres marquées, ou bien (si Blanc les défend) utiliser Noir 18 pour prendre du profit en haut à gauche.
+
+Nous avons qualifié Noir 18 d’invasion, mais quand une invasion est ainsi soutenue par une force voisine, on peut peu à peu renverser la situation et prendre l’initiative à son adversaire. Quand vous le pouvez, il faut passer de la défense à l’attaque.
+
+**Variante 18** (pour Blanc 8)
+
+[v3-18]
+
+Si Noir descend en 12, au lieu de jouer le hane en A, les variantes que nous venons d’explorer ne fonctionnent plus. C’est parce que B n’est pas sente pour Blanc.
+
+Dans ce cas, Blanc devrait renforcer le coin avec 13.
+
+Il y a maintenant de nombreux choix possibles. Par exemple, Noir peut prendre en tenaille avec 14 et s’armer de courage pour combattre après la coupe de Blanc en 17.
+
+Les coups jusqu’à Noir 22 sont jouables pour les deux.
+
+**Variante 19** (pour Blanc 8)
+
+[v3-19]
+
+Défendre le point de coupe avec Noir 14 est également possible.
+
+Blanc s’étendra volontiers le long du côté supérieur avec 15, mais Noir aura le sente pour agrandir son moyo sur le côté inférieur.
+
+Cette variante est jouable aussi.
+
+**Variante 20** (pour Blanc 8)
+
+[v3-20]
+
+Si Noir joue immédiatement en 8, au lieu de jouer au contact en A, Blanc peut donner un coup de pied en 9 en sente avant de s’approcher en 11.
+
+Cette variante reste jouable pour Noir, mais comme le côté droit est laissé ouvert, la plupart des joueurs n’en seraient pas aussi satisfaits que de la variante 12.
+
+À la place de Noir 8, on peut aussi concevoir une approche en B.
+
+**Variante 21** (pour Blanc 8)
+
+[v3-21]
+
+Pousser par-dessous avec Noir 6 est également possible.
+
+L’idée de Noir 6 est qu’il empêche Blanc de bloquer en ce même point.
+
+Blanc jouera tout de même de 7 à 9, et allonger en 13 est un coup intéressant qui met au jour des points de coupe dans la position de Noir.
+
+Blanc prend le sente après Noir 16, et c’est une autre partie.
+
+**Variante 22** (pour Blanc 8)
+
+[v3-22]
+
+La gueule du tigre en Blanc 5 paraît un peu déplacée dans cette ouverture, car Noir peut échanger en sente les coups de 6 à Blanc 13 avant de s’étendre jusqu’à Noir 14.
+
+Remarquez comment l’échange de Noir 6 contre Blanc 7 fait que A n’est plus sente pour Blanc. De plus, si Blanc B sera gros plus tard, il est trop lent pour être joué tout de suite.
+
+L’analyse qui précède n’a fait qu’effleurer le sujet, mais nous espérons que cette illustration pratique des nombreux chemins vous aidera à élargir votre perception des innombrables possibilités du go.
