@@ -42,7 +42,7 @@ En revanche, si Noir A est placé en E, Noir peut choisir cette variante. Dans c
 
 Bloquer avec Noir 1 n’est pas non plus une bonne idée quand Noir a joué la tenaille haute à deux points avec Noir A.
 
-Si Noir A était en B, Noir pourrait se connecter par-dessous avec C, mais cela lui est impossible dans cette position.
+Si Noir A était en B, Noir pourrait se connecter le long du bord avec C, mais cela lui est impossible dans cette position.
 
 **Variante 46** (pour Blanc 14)
 
@@ -72,7 +72,7 @@ Blanc peut continuer en B ou en C, et cette variante est elle aussi un peu meill
 
 [d6-7]
 
-Noir 17 était un point vital et Blanc 18 le point pivot de l’influence, mais Noir était heureux de se connecter par-dessous avec 19. Ces coups peuvent sembler petits, mais relier ses groupes avec Noir 17 et 19 permettait d’emmagasiner de la force.
+Noir 17 était un point vital et Blanc 18 le point pivot de l’influence, mais Noir était heureux de se connecter le long du bord avec 19. Ces coups peuvent sembler petits, mais relier ses groupes avec Noir 17 et 19 permettait d’emmagasiner de la force.
 
 Fermer le coin avec Blanc 20 était discutable, car Noir 21 préparait une frappe vigoureuse contre les pierres marquées.
 

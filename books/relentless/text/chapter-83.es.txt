@@ -88,7 +88,7 @@ Si Negro defiende con 2 y 4, Blanco puede intercambiar 5 por Negro 6 en sente y 
 
 Después de Negro 6, las piedras marcadas de Blanco están a salvo porque A y B son miai. Además, como B es sente para Blanco más adelante, las piedras marcadas de Negro están prácticamente capturadas.
 
-Si Negro corta por detrás con 2 en 3, cabe esperar Blanco en Negro 2 y Negro C. Después, Blanco podrá hacer atari en A y conectar por debajo en sente.
+Si Negro corta por detrás con 2 en 3, cabe esperar Blanco en Negro 2 y Negro C. Después, Blanco podrá hacer atari en A y conectar por el borde en sente.
 
 Si Negro 87 en la partida hubiera sido el corte en 6, Blanco habría metido una cuña en 1 y se habría llegado a la misma posición.
 

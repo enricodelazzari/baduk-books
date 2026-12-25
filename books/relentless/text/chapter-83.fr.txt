@@ -88,7 +88,7 @@ Si Noir défend avec 2 et 4, Blanc peut échanger 5 contre Noir 6 en sente, puis
 
 Après Noir 6, les pierres marquées de Blanc sont sauves, car A et B sont miai. De plus, comme B sera sente pour Blanc plus tard, les pierres marquées de Noir sont en fait capturées.
 
-Si Noir coupe par derrière avec 2 en 3, on peut s’attendre à Blanc en Noir 2 puis Noir C. Après quoi Blanc pourra faire atari en A et se connecter par-dessous en sente.
+Si Noir coupe par derrière avec 2 en 3, on peut s’attendre à Blanc en Noir 2 puis Noir C. Après quoi Blanc pourra faire atari en A et se connecter le long du bord en sente.
 
 Si Noir 87, dans la partie, avait été la coupe en 6, Blanc se serait intercalé en 1 et on aurait abouti à la même position.
 
