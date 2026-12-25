@@ -328,7 +328,7 @@ Blanc veut percer jusqu’au centre de Noir, mais Blanc 1 et 3 sont trop gourman
 
 Noir 4 et 6 forment une belle combinaison, qui prend Blanc dans un escalier en spirale.
 
-Si, au lieu de Blanc 9, Blanc continue vers le bord en Noir 10, Noir lui barrera la route avec la séquence de A à C et, après avoir capturé en Blanc 9, pressera avec Noir D.
+Si, au lieu de Blanc 9, Blanc continue vers le bord en Noir 10, Noir lui barrera la route avec la séquence de A à C et, après la prise de Blanc en Blanc 9, pressera avec Noir D.
 
 Si, au lieu de Blanc 1, Blanc pousse en 3, c’est toujours un escalier après Noir 4.
 

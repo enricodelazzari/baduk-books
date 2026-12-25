@@ -328,7 +328,7 @@ Bianco vuole sfondare nel centro di Nero, ma Bianco 1 e 3 sono troppo avidi.
 
 Nero 4 e 6 formano una splendida combinazione, che intrappola Bianco in una scala a spirale.
 
-Se, invece di giocare 9, Bianco continua verso il bordo con una mossa in Nero 10, Nero gli bloccherà la strada con le mosse da A a C e, dopo aver catturato in Bianco 9, strizzerà con Nero D.
+Se, invece di giocare 9, Bianco continua verso il bordo con una mossa in Nero 10, Nero gli bloccherà la strada con le mosse da A a C e, dopo che Bianco avrà catturato in Bianco 9, strizzerà con Nero D.
 
 Se, invece di giocare 1, Bianco spinge in 3, dopo Nero 4 è comunque scala.
 

@@ -328,7 +328,7 @@ Blanco quiere abrirse paso hacia el centro de Negro, pero Blanco 1 y 3 son demas
 
 Negro 4 y 6 forman una hermosa combinación que atrapa a Blanco en una escalera en espiral.
 
-En lugar de Blanco 9, si Blanco continúa hacia el borde jugando en Negro 10, Negro le cortará el camino con las jugadas A a C y, después de capturar en Blanco 9, estrujará con Negro D.
+En lugar de Blanco 9, si Blanco continúa hacia el borde jugando en Negro 10, Negro le cortará el camino con las jugadas A a C y, después de que Blanco capture en Blanco 9, estrujará con Negro D.
 
 En lugar de Blanco 1, si Blanco empuja en 3, sigue siendo una escalera después de Negro 4.
 
