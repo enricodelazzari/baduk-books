@@ -4,45 +4,45 @@
 
 Conviene saber que el centro del tablero suele imaginarse como el cielo, mientras que el lado del tablero se considera la tierra o el suelo. Esta idea está implícita en muchos términos del go, y conocerla puede ayudar a entenderlos.
 
-**Abrazadera** (*clamp*): Cuando una piedra rival ya está en *contacto* con una piedra propia, la abrazadera es una jugada de contacto por el otro lado de esa piedra rival, de modo que queda emparedada entre dos piedras propias. La piedra rival acaba en el centro de un *salto* de uno. Negro 2 en la Variante 47, en Julio (3), es un ejemplo. Cuando una jugada así funciona, es un *tesuji*.
+**Abrazadera (clamp):** Cuando una piedra rival ya está en *contacto* con una piedra propia, la abrazadera es una jugada de contacto por el otro lado de esa piedra rival, de modo que queda emparedada entre dos piedras propias. La piedra rival acaba en el centro de un *salto* de uno. Negro 2 en la Variante 47, en Julio (3), es un ejemplo. Cuando una jugada así funciona, es un *tesuji*.
 
 **Aji:** El potencial latente que queda en una posición y que en algún momento puede permitir que surjan variantes. Por lo general, aji se refiere a las posibilidades que hay en posiciones que (superficialmente) parecen ya estabilizadas. En japonés, aji significa literalmente «sabor».
 
-**Alargar/Alargamiento sólido** (*solid extension*): Una técnica básica que forma una *cadena* de dos piedras, o prolonga en línea recta una cadena ya existente, colocando una piedra directamente contigua a otra piedra propia. Vea las jugadas Blanco 4 a 10 en la Variante 54, en Mayo (3).
+**Alargar/Alargamiento sólido (solid extension):** Una técnica básica que forma una *cadena* de dos piedras, o prolonga en línea recta una cadena ya existente, colocando una piedra directamente contigua a otra piedra propia. Vea las jugadas Blanco 4 a 10 en la Variante 54, en Mayo (3).
 
-**Alto** (*high*): Se dice de las piedras que están más cerca del centro. En particular, en la apertura se suelen llamar altas las piedras de la cuarta *línea*.
+**Alto (high):** Se dice de las piedras que están más cerca del centro. En particular, en la apertura se suelen llamar altas las piedras de la cuarta *línea*.
 
-**Amenaza de ko** (*ko threat*): Una jugada *sente* que busca distraer al rival durante una jugada, para poder recapturar un *ko*.
+**Amenaza de ko (ko threat):** Una jugada *sente* que busca distraer al rival durante una jugada, para poder recapturar un *ko*.
 
-**Amplio** (*wide*): Se refiere a meter en juego todo el tablero y aumentar las posibilidades. Se comenta con el Diagrama 4, en Enero (1).
+**Amplio (wide):** Se refiere a meter en juego todo el tablero y aumentar las posibilidades. Se comenta con el Diagrama 4, en Enero (1).
 
-**Apertura** (*opening*): Las primeras fases de la partida, en las que los jugadores suelen reclamar zonas de gran potencial.
+**Apertura (opening):** Las primeras fases de la partida, en las que los jugadores suelen reclamar zonas de gran potencial.
 
-**Apertura china/Estilo chino** (*Chinese opening/Chinese style*): Una clase de aperturas que se caracterizan por una esquina en el punto 3-4 combinada con una *extensión* de cuatro o cinco espacios a lo largo del lado. Vea como ejemplos el Diagrama 6, en Enero (1), y el Diagrama 3, en Marzo (1).
+**Apertura china/Estilo chino (Chinese opening/Chinese style):** Una clase de aperturas que se caracterizan por una esquina en el punto 3-4 combinada con una *extensión* de cuatro o cinco espacios a lo largo del lado. Vea como ejemplos el Diagrama 6, en Enero (1), y el Diagrama 3, en Marzo (1).
 
-**Apoyarse/Ataque de apoyo** (*lean*): Una táctica que toma impulso *presionando* un *grupo* cercano o jugando en *contacto* con él, normalmente para atacar otro grupo.
+**Apoyarse/Ataque de apoyo (lean):** Una táctica que toma impulso *presionando* un *grupo* cercano o jugando en *contacto* con él, normalmente para atacar otro grupo.
 
-**Aproximación** (*approach*): Acercarse a un *grupo* rival sin entrar en *contacto*, normalmente en la esquina o en el lado.
+**Aproximación (approach):** Acercarse a un *grupo* rival sin entrar en *contacto*, normalmente en la esquina o en el lado.
 
-**Aproximación submarino** (*submarine approach*): Una jugada de *aproximación* en la segunda *línea*, a menudo contra formaciones de *punto estrella*. Vea el Diagrama 5, en Mayo (2).
+**Aproximación submarino (submarine approach):** Una jugada de *aproximación* en la segunda *línea*, a menudo contra formaciones de *punto estrella*. Vea el Diagrama 5, en Mayo (2).
 
-**Ataque que divide** (*splitting attack*): La estrategia de atacar dos o más grupos a la vez, *separándolos* a corta distancia.
+**Ataque que divide (splitting attack):** La estrategia de atacar dos o más grupos a la vez, *separándolos* a corta distancia.
 
 **Atari:** La situación en la que a una piedra, o a una *cadena* de piedras, le queda una sola *libertad*. Si esas piedras no se defienden, se pueden *capturar* haciendo una jugada que reduzca sus libertades a cero. En japonés significa literalmente «golpear».
 
-**Avalancha** (*avalanche*): Término poético acuñado por el famoso escritor japonés de go Mihori Sho. Designa una clase de *joseki* que comienzan con las jugadas 2 a 6 de la Variante 8, en Febrero (1). Como se menciona en Agosto (1), cuando Blanco lo jugó por primera vez la forma parecía nieve blanca cayendo en cascada por la negra ladera de una montaña, y de ahí el nombre.
+**Avalancha (avalanche):** Término poético acuñado por el famoso escritor japonés de go Mihori Sho. Designa una clase de *joseki* que comienzan con las jugadas 2 a 6 de la Variante 8, en Febrero (1). Como se menciona en Agosto (1), cuando Blanco lo jugó por primera vez la forma parecía nieve blanca cayendo en cascada por la negra ladera de una montaña, y de ahí el nombre.
 
-**Bajar** (*descend*): Hacer un *alargamiento sólido* hacia el borde del tablero.
+**Bajar (descend):** Hacer un *alargamiento sólido* hacia el borde del tablero.
 
-**Bajo** (*low*): Se dice de las piedras colocadas en la tercera *línea* o por debajo. Recuerde que el borde del tablero es el suelo.
+**Bajo (low):** Se dice de las piedras colocadas en la tercera *línea* o por debajo. Recuerde que el borde del tablero es el suelo.
 
-**Barrido** (*foot-sweep*): Un *salto de caballo* hacia el borde del tablero, que busca socavar la *base* del rival.
+**Barrido (foot-sweep):** Un *salto de caballo* hacia el borde del tablero, que busca socavar la *base* del rival.
 
 **Base:** Un pequeño *territorio* (o territorio potencial) que estabiliza un *grupo* al proporcionarle *espacio para ojos*.
 
-**Boca de tigre** (*tiger’s mouth*): La *forma* de tres piedras que hacen *atari* a una piedra, pero cuando en el lugar de la piedra en atari hay un punto libre. Si el rival juega en la boca de tigre, esta puede comerse la piedra. Si hace un *peep* a la boca de tigre, se puede cerrar jugando una piedra propia en la boca. Blanco 1, 3 y 5 en la Variante 22, en Marzo (1), muestran la forma básica.
+**Boca de tigre (tiger’s mouth):** La *forma* de tres piedras que hacen *atari* a una piedra, pero cuando en el lugar de la piedra en atari hay un punto libre. Si el rival juega en la boca de tigre, esta puede comerse la piedra. Si hace un *peep* a la boca de tigre, se puede cerrar jugando una piedra propia en la boca. Blanco 1, 3 y 5 en la Variante 22, en Marzo (1), muestran la forma básica.
 
-**Bulto** (*bulge*): Un *hane* que convierte un *salto* de uno en una *boca de tigre*. Por lo general estas jugadas son muy buenas, lo que hace del lugar donde se puede hacer el bulto un *punto vital* para ambos jugadores. Un ejemplo es Blanco B en la Variante 64, en Agosto (3).
+**Bulto (bulge):** Un *hane* que convierte un *salto* de uno en una *boca de tigre*. Por lo general estas jugadas son muy buenas, lo que hace del lugar donde se puede hacer el bulto un *punto vital* para ambos jugadores. Un ejemplo es Blanco B en la Variante 64, en Agosto (3).
 
 **Byo-yomi:** En los torneos de go las partidas suelen jugarse con reloj, para garantizar que ambos jugadores dispongan del mismo tiempo para pensar. El tiempo asignado se divide en tiempo principal y byo-yomi. El reloj de un jugador corre siempre que es su turno. Cuando hace una jugada, su reloj se detiene y se pone en marcha el del rival.
 
@@ -50,129 +50,129 @@ Cuando un jugador agota todo su tiempo principal, entra en byo-yomi, una especie
 
 Los cinco períodos de byo-yomi se pueden comparar, a grandes rasgos, con tener cinco vidas en un videojuego. Cada vez que un jugador en byo-yomi tarda más de un minuto en hacer su jugada, pierde una vida. Si pierde todas sus vidas, pierde la partida. Byo-yomi es un término japonés que significa literalmente «lectura de segundos». Una traducción más libre es «cuenta atrás».
 
-**Cabeza de caballo** (*horse’s head*): Un triángulo formado por dos grandes *saltos de caballo*, cuya base es un *salto* de uno. Vea la Variante 15, en Enero (1).
+**Cabeza de caballo (horse’s head):** Un triángulo formado por dos grandes *saltos de caballo*, cuya base es un *salto* de uno. Vea la Variante 15, en Enero (1).
 
-**Cabezazo** (*headbutt*): Un sinónimo más gráfico de *tope*.
+**Cabezazo (headbutt):** Un sinónimo más gráfico de *tope*.
 
-**Cadena** (*string*): Dos o más piedras propias que están literalmente *conectadas* a lo largo de las líneas del tablero y comparten sus *libertades*.
+**Cadena (string):** Dos o más piedras propias que están literalmente *conectadas* a lo largo de las líneas del tablero y comparten sus *libertades*.
 
-**Caminar** (*walk*): Verbo que se usa para describir el acto de hacer un *alargamiento sólido*.
+**Caminar (walk):** Verbo que se usa para describir el acto de hacer un *alargamiento sólido*.
 
-**Canje** (*trade*): Entregar algo y recibir algo a cambio. Por ejemplo, se pueden canjear *grupos*, *moyos* y el *sente*.
+**Canje (trade):** Entregar algo y recibir algo a cambio. Por ejemplo, se pueden canjear *grupos*, *moyos* y el *sente*.
 
-**Captura** (*capture*): Retirar piedras del tablero después de quitarles sus *libertades*, o rodear un *grupo* de tal manera que quede *muerto*.
+**Captura (capture):** Retirar piedras del tablero después de quitarles sus *libertades*, o rodear un *grupo* de tal manera que quede *muerto*.
 
-**Cierre** (*enclosure*): Una formación que busca controlar el espacio de la esquina, o el acto de rodear un grupo.
+**Cierre (enclosure):** Una formación que busca controlar el espacio de la esquina, o el acto de rodear un grupo.
 
-**Combate** (*fight*): Una negociación en delicado equilibrio (y normalmente complicada) en una posición que todavía no está *estabilizada*.
+**Combate (fight):** Una negociación en delicado equilibrio (y normalmente complicada) en una posición que todavía no está *estabilizada*.
 
-**Conectar** (*connect*): Una jugada que une dos o más piedras de tal manera que no se puedan *cortar*. El término también se usa en un sentido más amplio para describir la unión holgada de piedras de una manera que técnicamente se puede cortar (o *separar*), pero no de un modo que resulte especialmente ventajoso para el rival en ese momento.
+**Conectar (connect):** Una jugada que une dos o más piedras de tal manera que no se puedan *cortar*. El término también se usa en un sentido más amplio para describir la unión holgada de piedras de una manera que técnicamente se puede cortar (o *separar*), pero no de un modo que resulte especialmente ventajoso para el rival en ese momento.
 
-**Conectar por debajo/Conectar por el borde** (*connect under*): *Conectar* a lo largo del borde del tablero.
+**Conectar por debajo/Conectar por el borde (connect under):** *Conectar* a lo largo del borde del tablero.
 
-**Conexión colgante** (*hanging connection*): Una técnica para *conectar* que utiliza una *boca de tigre* para proteger un *punto de corte*.
+**Conexión colgante (hanging connection):** Una técnica para *conectar* que utiliza una *boca de tigre* para proteger un *punto de corte*.
 
-**Contacto** (*contact*): Cuando una piedra está junto a una piedra rival de modo que ocupa una de sus *libertades*, se dice que está en contacto con ella. Por lo general el término solo se aplica a piedras contiguas en sentido ortogonal (no en diagonal).
+**Contacto (contact):** Cuando una piedra está junto a una piedra rival de modo que ocupa una de sus *libertades*, se dice que está en contacto con ella. Por lo general el término solo se aplica a piedras contiguas en sentido ortogonal (no en diagonal).
 
-**Corte** (*cut*): Una jugada que impide que dos *grupos* se conecten y que se hace a tan corta distancia que entra en *contacto* con ambos. En el Diagrama 5, en Abril (1), Negro 19 corta a Blanco en dos grupos (uno de los dos es una sola piedra).
+**Corte (cut):** Una jugada que impide que dos *grupos* se conecten y que se hace a tan corta distancia que entra en *contacto* con ambos. En el Diagrama 5, en Abril (1), Negro 19 corta a Blanco en dos grupos (uno de los dos es una sola piedra).
 
-**Corte cruzado** (*crosscut*): La forma más primitiva de *corte*, en la que dos jugadas rivales en diagonal se cortan una a otra. Blanco A y 122 en el Diagrama 23, en Mayo (6), muestran un ejemplo limpio de corte cruzado. En las circunstancias adecuadas, el corte cruzado es un *tesuji*.
+**Corte cruzado (crosscut):** La forma más primitiva de *corte*, en la que dos jugadas rivales en diagonal se cortan una a otra. Blanco A y 122 en el Diagrama 23, en Mayo (6), muestran un ejemplo limpio de corte cruzado. En las circunstancias adecuadas, el corte cruzado es un *tesuji*.
 
-**Cuña** (*wedge*): Una táctica que irrumpe entre piedras rivales como parte de una secuencia que corta (o amenaza con cortar). Jugar en el punto central de un *salto* de uno del rival es un ejemplo, como muestra Negro 107, en el Diagrama 15, en Septiembre (4).
+**Cuña (wedge):** Una táctica que irrumpe entre piedras rivales como parte de una secuencia que corta (o amenaza con cortar). Jugar en el punto central de un *salto* de uno del rival es un ejemplo, como muestra Negro 107, en el Diagrama 15, en Septiembre (4).
 
 **Dame:** Un punto neutral entre piedras rivales que no se puede convertir en *territorio*. En japonés significa «inútil».
 
-**Dango** (*dumpling*): Un amasijo de piedras propias muy ineficiente. Un cuadrado formado por una *cadena* de cuatro piedras es un ejemplo.
+**Dango (dumpling):** Un amasijo de piedras propias muy ineficiente. Un cuadrado formado por una *cadena* de cuatro piedras es un ejemplo.
 
-**Dar un paso** (*step*): Expresión que describe el acto de hacer una *jugada diagonal*.
+**Dar un paso (step):** Expresión que describe el acto de hacer una *jugada diagonal*.
 
-**Delgado** (*thin*): Lo contrario de *grueso*. Los *grupos* delgados se separan y se explotan con facilidad. La delgadez es la cualidad de ser delgado.
+**Delgado (thin):** Lo contrario de *grueso*. Los *grupos* delgados se separan y se explotan con facilidad. La delgadez es la cualidad de ser delgado.
 
-**Desarrollar** (*develop*): Añadir piedras a un *grupo* de una manera que cumpla algún propósito táctico. Por ejemplo, *huir*, *extenderse* para formar una *base*, ampliar un *moyo* o acumular *fuerza*.
+**Desarrollar (develop):** Añadir piedras a un *grupo* de una manera que cumpla algún propósito táctico. Por ejemplo, *huir*, *extenderse* para formar una *base*, ampliar un *moyo* o acumular *fuerza*.
 
-**Dinero contante** (*cash*): *Territorio* sólido que está «en el banco», en contraste con la promesa de rendimiento de una inversión, que puede materializarse o no según cómo se desarrolle la partida. El *moyo* y la *fuerza* son aquí ejemplos de inversiones.
+**Dinero contante (cash):** *Territorio* sólido que está «en el banco», en contraste con la promesa de rendimiento de una inversión, que puede materializarse o no según cómo se desarrolle la partida. El *moyo* y la *fuerza* son aquí ejemplos de inversiones.
 
-**Dragón** (*dragon*): Un *grupo* grande. Normalmente, un dragón tiene que conseguir la *vida* en la zona central, a veces *capturando* otras piedras.
+**Dragón (dragon):** Un *grupo* grande. Normalmente, un dragón tiene que conseguir la *vida* en la zona central, a veces *capturando* otras piedras.
 
-**Empujar** (*push*): Un *alargamiento sólido* que entra en *contacto* con piedras rivales y suele dejar al descubierto alguna debilidad. «Empujar desde atrás» significa empujar contra otro grupo de un modo que le permite seguir *caminando* por delante de usted.
+**Empujar (push):** Un *alargamiento sólido* que entra en *contacto* con piedras rivales y suele dejar al descubierto alguna debilidad. «Empujar desde atrás» significa empujar contra otro grupo de un modo que le permite seguir *caminando* por delante de usted.
 
-**Encerrar** (*seal in*): Rodear un grupo de modo que quede atrapado (por lo general) contra el borde del tablero y tenga que luchar por *vivir*.
+**Encerrar (seal in):** Rodear un grupo de modo que quede atrapado (por lo general) contra el borde del tablero y tenga que luchar por *vivir*.
 
-**Escalera** (*ladder*): Una técnica básica para *capturar* piedras, que consiste en hacer atari repetidamente siguiendo un patrón de peldaños, hasta que el grupo rival llega al borde del tablero y se queda sin *libertades*. Los jugadores experimentados rara vez llegan a jugar las escaleras hasta el final.
+**Escalera (ladder):** Una técnica básica para *capturar* piedras, que consiste en hacer atari repetidamente siguiendo un patrón de peldaños, hasta que el grupo rival llega al borde del tablero y se queda sin *libertades*. Los jugadores experimentados rara vez llegan a jugar las escaleras hasta el final.
 
-**Escalera en espiral** (*spiral ladder*): Una táctica que enrolla un *grupo* del rival hasta convertirlo en un *dango* y al final se lo come (*capturando* el grupo).
+**Escalera en espiral (spiral ladder):** Una táctica que enrolla un *grupo* del rival hasta convertirlo en un *dango* y al final se lo come (*capturando* el grupo).
 
-**Escapar** (*escape*): Eludir la *captura* *huyendo* hacia el centro, a veces después de librarse de un intento de *cierre*.
+**Escapar (escape):** Eludir la *captura* *huyendo* hacia el centro, a veces después de librarse de un intento de *cierre*.
 
-**Esfera de influencia** (*sphere of influence*): El espacio sobre el que actúa la *influencia* de un jugador y dentro del cual puede ejercer su *fuerza*.
+**Esfera de influencia (sphere of influence):** El espacio sobre el que actúa la *influencia* de un jugador y dentro del cual puede ejercer su *fuerza*.
 
-**Espacio para ojos** (*eyespace*): Una pequeña zona de *territorio* (normalmente de tres o más espacios) donde lo ideal es que un *grupo* pueda formar dos *ojos*.
+**Espacio para ojos (eyespace):** Una pequeña zona de *territorio* (normalmente de tres o más espacios) donde lo ideal es que un *grupo* pueda formar dos *ojos*.
 
-**Estabilizar/Definir la forma** (*settle*): Resolver deliberadamente una posición —a costa del *aji*, de la flexibilidad y de los matices— para dejar clara la situación local. Definir una *forma* significa *intercambiar* jugadas para acercar la posición a su forma final. Estabilizar un *grupo* es conseguirle la *vida*.
+**Estabilizar/Definir la forma (settle):** Resolver deliberadamente una posición —a costa del *aji*, de la flexibilidad y de los matices— para dejar clara la situación local. Definir una *forma* significa *intercambiar* jugadas para acercar la posición a su forma final. Estabilizar un *grupo* es conseguirle la *vida*.
 
-**Estrujamiento** (*squeeze*): Una táctica de *sacrificio* que comprime un *grupo* del rival hasta convertirlo en un *dango*, o que rellena en sente las *libertades* exteriores del rival aprovechando una carrera por *capturar*. Esta última variante de la táctica saca compensación de piedras *muertas*.
+**Estrujamiento (squeeze):** Una táctica de *sacrificio* que comprime un *grupo* del rival hasta convertirlo en un *dango*, o que rellena en sente las *libertades* exteriores del rival aprovechando una carrera por *capturar*. Esta última variante de la táctica saca compensación de piedras *muertas*.
 
-**Estrujamiento de la lápida** (*tombstone squeeze*): Una potente táctica de *estrujamiento* que solo se puede usar en el mismo borde del tablero, llamada así porque la forma resultante parece una lápida de estilo japonés. Consiste en sacrificar primero dos piedras y luego otra, lo que hace derrumbarse la *forma* del rival. La Variante 31 en Julio (2) muestra un ejemplo.
+**Estrujamiento de la lápida (tombstone squeeze):** Una potente táctica de *estrujamiento* que solo se puede usar en el mismo borde del tablero, llamada así porque la forma resultante parece una lápida de estilo japonés. Consiste en sacrificar primero dos piedras y luego otra, lo que hace derrumbarse la *forma* del rival. La Variante 31 en Julio (2) muestra un ejemplo.
 
-**Extender/Extensión** (*extend/extension*): Una jugada cerca del borde del tablero que guarda relación con otro *grupo* propio situado en las proximidades, a lo largo del lado o en la esquina. Las extensiones se juegan sobre todo en la tercera o la cuarta *línea*, y sirven para asegurar una *base* o ampliar un *moyo*. Por lo general, las extensiones se sitúan entre uno y cinco espacios del grupo con el que se relacionan. Las extensiones de más de cinco espacios son difíciles de mantener, porque a menudo el rival puede invadir y formar su propia extensión dentro de la de usted. Algunos jugadores no consideran extensiones las que miden más de cinco espacios.
+**Extender/Extensión (extend/extension):** Una jugada cerca del borde del tablero que guarda relación con otro *grupo* propio situado en las proximidades, a lo largo del lado o en la esquina. Las extensiones se juegan sobre todo en la tercera o la cuarta *línea*, y sirven para asegurar una *base* o ampliar un *moyo*. Por lo general, las extensiones se sitúan entre uno y cinco espacios del grupo con el que se relacionan. Las extensiones de más de cinco espacios son difíciles de mantener, porque a menudo el rival puede invadir y formar su propia extensión dentro de la de usted. Algunos jugadores no consideran extensiones las que miden más de cinco espacios.
 
-**Final de partida** (*endgame*): La última fase de la partida, en la que las posiciones están en gran parte estabilizadas y la mayoría de las jugadas que quedan consisten en ampliar un poco las fronteras del territorio propio o en reducir el del rival. Estas jugadas se llaman jugadas de final.
+**Final de partida (endgame):** La última fase de la partida, en la que las posiciones están en gran parte estabilizadas y la mayoría de las jugadas que quedan consisten en ampliar un poco las fronteras del territorio propio o en reducir el del rival. Estas jugadas se llaman jugadas de final.
 
-**Flor** (*flower*): La *forma* que resulta de capturar una piedra con cuatro piedras. También llamadas ponnuki, las flores pueden ser muy *poderosas*.
+**Flor (flower):** La *forma* que resulta de capturar una piedra con cuatro piedras. También llamadas ponnuki, las flores pueden ser muy *poderosas*.
 
-**Forma** (*shape*): La disposición de las piedras de un *grupo*, atendiendo tanto a las relaciones entre las piedras propias (dentro del grupo) como al modo en que pueden afectarla las piedras rivales cercanas. El concepto de forma se solapa con el de *haengma*, pero mira el go desde un paradigma más estático. La «buena forma» protege con eficiencia sus propios *puntos vitales*, suele tener potencial de *ojos* y está *conectada* o es flexible. La mala forma es (o se la puede obligar a ser) ineficiente, *pesada* o quebradiza.
+**Forma (shape):** La disposición de las piedras de un *grupo*, atendiendo tanto a las relaciones entre las piedras propias (dentro del grupo) como al modo en que pueden afectarla las piedras rivales cercanas. El concepto de forma se solapa con el de *haengma*, pero mira el go desde un paradigma más estático. La «buena forma» protege con eficiencia sus propios *puntos vitales*, suele tener potencial de *ojos* y está *conectada* o es flexible. La mala forma es (o se la puede obligar a ser) ineficiente, *pesada* o quebradiza.
 
-**Forma de ojo** (*eye shape*): Propiedad de un *grupo* relacionada con su capacidad de formar *ojos*. Los grupos con buena forma de ojo son ricos en ojos potenciales, pueden *vivir* con facilidad y son fuertes. Los grupos con mala forma de ojo suelen ser débiles y se pueden atacar.
+**Forma de ojo (eye shape):** Propiedad de un *grupo* relacionada con su capacidad de formar *ojos*. Los grupos con buena forma de ojo son ricos en ojos potenciales, pueden *vivir* con facilidad y son fuertes. Los grupos con mala forma de ojo suelen ser débiles y se pueden atacar.
 
-**Frenar** (*check*): Impedir por la fuerza que un *grupo* siga *extendiéndose*, y limitar su *base*, mediante una *aproximación*. Compárese con *pinza*.
+**Frenar (check):** Impedir por la fuerza que un *grupo* siga *extendiéndose*, y limitar su *base*, mediante una *aproximación*. Compárese con *pinza*.
 
-**Fuerza** (*power*): La capacidad de las piedras de *influir* en las piedras que las rodean y, potencialmente, en otras partes del tablero. Otra manera de verlo es que la fuerza es la acumulación de energía dentro de las piedras. Esa energía se puede liberar atacando, invadiendo y combatiendo, y transformarse así en *territorio*. Consideramos que las piedras son poderosas cuando están bien conectadas, tienen pocas debilidades y son ricas en potencial de *ojos*. Dicho de otro modo, cuando son fuertes.
+**Fuerza (power):** La capacidad de las piedras de *influir* en las piedras que las rodean y, potencialmente, en otras partes del tablero. Otra manera de verlo es que la fuerza es la acumulación de energía dentro de las piedras. Esa energía se puede liberar atacando, invadiendo y combatiendo, y transformarse así en *territorio*. Consideramos que las piedras son poderosas cuando están bien conectadas, tienen pocas debilidades y son ricas en potencial de *ojos*. Dicho de otro modo, cuando son fuertes.
 
 **Fuseki:** El nombre japonés de la *apertura*. Vea apertura.
 
-**Giro** (*turn*): Como un *hane*, pero *conectado* sólidamente, de modo que no es posible *cortar* ni hacer *peep*. Un giro es muy *grueso* y fuerte, y crea potencial a la vez que limita el del rival. La *forma* la componen Negro 14, 16 y 18 en la Variante 96, en Enero (4).
+**Giro (turn):** Como un *hane*, pero *conectado* sólidamente, de modo que no es posible *cortar* ni hacer *peep*. Un giro es muy *grueso* y fuerte, y crea potencial a la vez que limita el del rival. La *forma* la componen Negro 14, 16 y 18 en la Variante 96, en Enero (4).
 
-**Giro de los mil dólares** (*one thousand dollar turn*): Un *giro* de gran valor estratégico. En la cultura asiática, los prefijos mil y diez mil se usan a menudo para describir cosas que sobresalen en su categoría. Vea *giro* para más información.
+**Giro de los mil dólares (one thousand dollar turn):** Un *giro* de gran valor estratégico. En la cultura asiática, los prefijos mil y diez mil se usan a menudo para describir cosas que sobresalen en su categoría. Vea *giro* para más información.
 
-**Golpe de hombro** (*shoulder hit*): Una piedra que se juega en un punto diagonal junto a una piedra rival, allí donde el rival podría hacer una *jugada diagonal*. Normalmente los golpes de hombro se juegan desde la dirección del centro y *presionan* al rival hacia el borde.
+**Golpe de hombro (shoulder hit):** Una piedra que se juega en un punto diagonal junto a una piedra rival, allí donde el rival podría hacer una *jugada diagonal*. Normalmente los golpes de hombro se juegan desde la dirección del centro y *presionan* al rival hacia el borde.
 
 **Gote:** Una jugada que deja que el rival tome el *sente*. El gote no es necesariamente malo, y puede llevar a recuperar el sente más adelante.
 
-**Grueso/Grosor** (*thick/thickness*): Grueso describe una posición fuerte y difícil (o imposible) de atacar, una posición con pocas debilidades que explotar. Los *grupos* gruesos no se pueden cortar ni amenazar con facilidad. Los territorios gruesos no se pueden *invadir* con éxito (salvo quizá recurriendo al *ko*). El grosor es la cualidad de ser grueso, y es otra palabra para la *fuerza*.
+**Grueso/Grosor (thick/thickness):** Grueso describe una posición fuerte y difícil (o imposible) de atacar, una posición con pocas debilidades que explotar. Los *grupos* gruesos no se pueden cortar ni amenazar con facilidad. Los territorios gruesos no se pueden *invadir* con éxito (salvo quizá recurriendo al *ko*). El grosor es la cualidad de ser grueso, y es otra palabra para la *fuerza*.
 
-**Grupo** (*group*): Un conjunto de una o más piedras del mismo color conectadas (quizá de forma holgada). A veces se llama grupo a una *cadena*, sobre todo al enseñar a principiantes, pero «grupo» se usa normalmente en un sentido más amplio, el que se define aquí.
+**Grupo (group):** Un conjunto de una o más piedras del mismo color conectadas (quizá de forma holgada). A veces se llama grupo a una *cadena*, sobre todo al enseñar a principiantes, pero «grupo» se usa normalmente en un sentido más amplio, el que se define aquí.
 
-**Hacer forma** (*make shape*): El acto de poner en orden la *forma* de un *grupo*, como parte del manejo de ese grupo.
+**Hacer forma (make shape):** El acto de poner en orden la *forma* de un *grupo*, como parte del manejo de ese grupo.
 
 **Haengma:** Una técnica local para *desarrollar* un *grupo*. Haengma es un término coreano que significa literalmente «caballo en movimiento» (un caballo es un grupo). Esta manera dinámica de concebir el juego imagina que los grupos se mueven a medida que se les añaden piedras. Ejemplos básicos de haengma son el *salto*, el *salto de caballo* y el *hane*. El haengma puede ser bueno o malo. El buen haengma equilibra con eficiencia la velocidad del movimiento y la solidez de la conexión en el contexto local.
 
-**Hándicap** (*handicap*): Cuando los jugadores no están igualados, se llama hándicap a permitir que el más débil coloque varias piedras antes de que juegue el más fuerte (o a ajustar el *komi*). Algunas reglas exigen que las piedras de hándicap se coloquen en los *puntos estrella*.
+**Hándicap (handicap):** Cuando los jugadores no están igualados, se llama hándicap a permitir que el más débil coloque varias piedras antes de que juegue el más fuerte (o a ajustar el *komi*). Algunas reglas exigen que las piedras de hándicap se coloquen en los *puntos estrella*.
 
 **Hane:** Cuando un *grupo* rival ya está en *contacto* con una piedra propia, el hane es una *jugada diagonal* que le quita otra libertad a ese grupo rival. A menudo estas jugadas parecen curvarse delante del rival y le impiden *caminar* en línea recta. Ejemplos: Negro 47 en el Diagrama 16, en Enero (3), y Blanco 74 en el Diagrama 20, en Febrero (3).
 
 **Honte:** Una jugada con los pies en la tierra que simplifica una posición al eliminar debilidades antes de que lleguen a ser un problema.
 
-**Huir** (*run*): Sacar un *grupo* sin estabilizar para evitar que lo rodeen. Parecido a *salir*, pero más emocionante.
+**Huir (run):** Sacar un *grupo* sin estabilizar para evitar que lo rodeen. Parecido a *salir*, pero más emocionante.
 
-**Influencia** (*influence*): La capacidad de las piedras de afectar al juego en otros lugares. Hasta qué distancia depende de la intensidad de la influencia. Puede imaginar la influencia como un campo que irradian por el tablero las piedras *poderosas* y que disminuye poco a poco de intensidad.
+**Influencia (influence):** La capacidad de las piedras de afectar al juego en otros lugares. Hasta qué distancia depende de la intensidad de la influencia. Puede imaginar la influencia como un campo que irradian por el tablero las piedras *poderosas* y que disminuye poco a poco de intensidad.
 
-**Intercambio** (*exchange*): Por cada jugada que usted hace, el rival también puede hacer una. Esto significa que cualquier par de jugadas consecutivas puede considerarse un intercambio de jugadas (en el sentido corriente de la palabra). En general, conviene ganar tanto como el rival (o un poco más) en la mayoría de los intercambios que se hacen, de modo que los intercambios pueden ser buenos o malos.
+**Intercambio (exchange):** Por cada jugada que usted hace, el rival también puede hacer una. Esto significa que cualquier par de jugadas consecutivas puede considerarse un intercambio de jugadas (en el sentido corriente de la palabra). En general, conviene ganar tanto como el rival (o un poco más) en la mayoría de los intercambios que se hacen, de modo que los intercambios pueden ser buenos o malos.
 
 La palabra intercambio también puede usarse en el sentido que tiene en otros juegos, como el ajedrez, donde se permite que un *grupo* sea *capturado* a cambio de la captura de otro grupo. En otras palabras, un *canje*.
 
-**Invasión** (*invasion*): Una jugada que se adentra en el *moyo* del rival con la intención de *vivir* o de *escapar* hacia el centro.
+**Invasión (invasion):** Una jugada que se adentra en el *moyo* del rival con la intención de *vivir* o de *escapar* hacia el centro.
 
-**Izar una bandera** (*raising a flag*): El proceso de *desarrollar* una *base* en el centro, tal como se explica a partir del Diagrama 15, en Febrero (3).
+**Izar una bandera (raising a flag):** El proceso de *desarrollar* una *base* en el centro, tal como se explica a partir del Diagrama 15, en Febrero (3).
 
 **Joseki:** Un patrón local de juego que se considera que ofrece un resultado igualado a ambos jugadores. Las secuencias de joseki las elaboran jugadores fuertes a lo largo del tiempo, y a menudo evolucionan a medida que se descubren jugadas mejores. La mayoría de los joseki, aunque no todos, tienen lugar en la esquina.
 
-**Jugada diagonal** (*diagonal move*): Una jugada que se coloca en diagonal junto a una piedra propia. Blanco 3 en la Variante 3, en Enero (1), es un ejemplo de jugada diagonal respecto a Blanco 1. Para referirse a la jugada diagonal se usa también el término japonés *kosumi*.
+**Jugada diagonal (diagonal move):** Una jugada que se coloca en diagonal junto a una piedra propia. Blanco 3 en la Variante 3, en Enero (1), es un ejemplo de jugada diagonal respecto a Blanco 1. Para referirse a la jugada diagonal se usa también el término japonés *kosumi*.
 
-**Jugada forzante** (*forcing move*): Un *intercambio* incidental hecho en *sente*, que beneficia más al jugador que lo inicia.
+**Jugada forzante (forcing move):** Un *intercambio* incidental hecho en *sente*, que beneficia más al jugador que lo inicia.
 
-**Jugada que divide** (*splitting play*): Una jugada que se hace para dividir un gran *moyo* rival, por lo general haciendo *miai* una *extensión* y otra.
+**Jugada que divide (splitting play):** Una jugada que se hace para dividir un gran *moyo* rival, por lo general haciendo *miai* una *extensión* y otra.
 
-**Jugar en contacto/Jugada de contacto** (*attach/attachment*): Una jugada que entra en *contacto* con una piedra rival al jugarse justo a su lado.
+**Jugar en contacto/Jugada de contacto (attach/attachment):** Una jugada que entra en *contacto* con una piedra rival al jugarse justo a su lado.
 
 **Kadoban:** Una partida que decide un encuentro, o una partida en la que un jugador se arriesga a descender de categoría (lo que supone un cambio de hándicap).
 
@@ -180,87 +180,87 @@ La palabra intercambio también puede usarse en el sentido que tiene en otros ju
 
 Esto significa que, cuando el rival captura el ko, usted tiene que jugar en otra parte durante un turno, con lo que le plantea la elección entre terminar el ko y responder a su jugada en otro lugar. Cuando un ko disputa un punto importante, a menudo lleva a un *canje* a gran escala después de que se ignore una *amenaza de ko*. Se puede ver un ejemplo de ko en la Variante 71, en Febrero (4).
 
-**Ko de aproximación/Ko con una jugada de aproximación** (*approach ko*): Un *ko* en el que un jugador tiene que ignorar *amenazas de ko* para quitar *libertades* antes de que se convierta en un ko directo.
+**Ko de aproximación/Ko con una jugada de aproximación (approach ko):** Un *ko* en el que un jugador tiene que ignorar *amenazas de ko* para quitar *libertades* antes de que se convierta en un ko directo.
 
-**Ko de dos etapas** (*two stage ko*): Un *ko* que conduce a otro ko después de que un jugador gane el primero. Compárese con *ko de aproximación*.
+**Ko de dos etapas (two stage ko):** Un *ko* que conduce a otro ko después de que un jugador gane el primero. Compárese con *ko de aproximación*.
 
-**Ko de pícnic** (*picnic ko*): Un *ko* en el que uno de los jugadores no tiene prácticamente nada que perder, y por eso puede disputarlo con la misma alegre despreocupación con la que se disfruta de un pícnic. El término japonés original, hanami ko, significa literalmente «ko de ir a ver las flores». Alude a la costumbre de disfrutar de la fugaz floración del cerezo, que a menudo incluye una comida campestre con la familia y los amigos.
+**Ko de pícnic (picnic ko):** Un *ko* en el que uno de los jugadores no tiene prácticamente nada que perder, y por eso puede disputarlo con la misma alegre despreocupación con la que se disfruta de un pícnic. El término japonés original, hanami ko, significa literalmente «ko de ir a ver las flores». Alude a la costumbre de disfrutar de la fugaz floración del cerezo, que a menudo incluye una comida campestre con la familia y los amigos.
 
 **Komi:** Un número fijo de puntos que (normalmente) se le conceden a Blanco como compensación por que Negro juegue primero.
 
 **Kosumi:** Vea *jugada diagonal*.
 
-**Libertad** (*liberty*): Un punto desocupado directamente contiguo a una piedra o a una *cadena* de piedras. Las piedras que están completamente *conectadas* (es decir, que no se pueden cortar) comparten sus libertades. Las piedras que se quedan sin libertades son *capturadas* y retiradas del tablero.
+**Libertad (liberty):** Un punto desocupado directamente contiguo a una piedra o a una *cadena* de piedras. Las piedras que están completamente *conectadas* (es decir, que no se pueden cortar) comparten sus libertades. Las piedras que se quedan sin libertades son *capturadas* y retiradas del tablero.
 
-**Ligero** (*light*): Lo contrario de *pesado*. Las piedras o posiciones ligeras son flexibles y fáciles de abandonar, ya sea *sacrificándolas* activamente o simplemente optando por hacer *tenuki*. Las piedras ligeras no están demasiado comprometidas y es difícil atacarlas con provecho.
+**Ligero (light):** Lo contrario de *pesado*. Las piedras o posiciones ligeras son flexibles y fáciles de abandonar, ya sea *sacrificándolas* activamente o simplemente optando por hacer *tenuki*. Las piedras ligeras no están demasiado comprometidas y es difícil atacarlas con provecho.
 
-**Línea** (*line*): Como es evidente, una línea. Lo que es menos evidente es que las líneas se cuentan empezando por el borde del tablero. «Primera línea» designa la línea que recorre cualquiera de los cuatro bordes de la cuadrícula de juego. La siguiente línea (una línea más cerca del centro) se llama segunda línea, etc.
+**Línea (line):** Como es evidente, una línea. Lo que es menos evidente es que las líneas se cuentan empezando por el borde del tablero. «Primera línea» designa la línea que recorre cualquiera de los cuatro bordes de la cuadrícula de juego. La siguiente línea (una línea más cerca del centro) se llama segunda línea, etc.
 
-**Marco** (*framework*): Una gran zona de potencial, esbozada en la apertura por piedras (en su mayoría aisladas) del mismo color. Muchos jugadores de go de habla inglesa lo describen con el término japonés *moyo*, aunque moyo tiene también otros significados.
+**Marco (framework):** Una gran zona de potencial, esbozada en la apertura por piedras (en su mayoría aisladas) del mismo color. Muchos jugadores de go de habla inglesa lo describen con el término japonés *moyo*, aunque moyo tiene también otros significados.
 
-**Metajuego** (*metagame*): La batalla psicológica que los jugadores libran más allá del tablero de go, sobre todo en un encuentro largo.
+**Metajuego (metagame):** La batalla psicológica que los jugadores libran más allá del tablero de go, sobre todo en un encuentro largo.
 
 **Miai:** Un par de jugadas prácticamente equivalentes, o de valor parecido, de modo que si el rival se queda con una, usted puede quedarse con la otra y mantener el equilibrio. Dicho de forma más sencilla, «hacer miai» significa que usted ha preparado un plan A y un plan B.
 
 **Moyo:** Un campo de *territorio* potencial creado por piedras del mismo color. Todavía no es seguro y el rival puede desbaratarlo, pero con un juego hábil se puede *canjear* por una compensación en otra parte. Moyo, palabra japonesa, se usa a menudo en inglés para describir un gran *marco*, pero un moyo también puede ser más pequeño. La lectura coreana, «moyang», significa *forma*.
 
-**Muerto** (*dead*): El estado de un *grupo* que no puede conseguir la *vida*.
+**Muerto (dead):** El estado de un *grupo* que no puede conseguir la *vida*.
 
-**Nariz** (*nose*): El punto donde se podría hacer un *alargamiento sólido* para prolongar en línea recta una *cadena* de piedras. Cuando una piedra rival entra en *contacto* en ese punto, se habla de contacto a la nariz o de *tesuji* a la nariz. Vea Blanco 14 en la Variante 83, en Septiembre (4).
+**Nariz (nose):** El punto donde se podría hacer un *alargamiento sólido* para prolongar en línea recta una *cadena* de piedras. Cuando una piedra rival entra en *contacto* en ese punto, se habla de contacto a la nariz o de *tesuji* a la nariz. Vea Blanco 14 en la Variante 83, en Septiembre (4).
 
-**Nudo de bambú** (*bamboo joint*): Una forma compuesta por dos *alargamientos sólidos* paralelos con una línea de separación entre ellos. Se puede ver un ejemplo claro en la Variante 50, en Enero (3). Por lo general el nudo de bambú no se puede cortar, porque *conectar* por un lado o por el otro es *miai*.
+**Nudo de bambú (bamboo joint):** Una forma compuesta por dos *alargamientos sólidos* paralelos con una línea de separación entre ellos. Se puede ver un ejemplo claro en la Variante 50, en Enero (3). Por lo general el nudo de bambú no se puede cortar, porque *conectar* por un lado o por el otro es *miai*.
 
-**Ojo** (*eye*): Un pequeño *territorio*, completamente rodeado por un grupo de piedras perfectamente *conectado*. Estos territorios proporcionan *libertades* que son difíciles de quitar. Cuando un *grupo* tiene dos ojos independientes (o puede formarlos si hace falta), nunca se puede capturar, porque siempre tendrá al menos dos *libertades* imposibles de quitar allí donde están sus ojos. Se dice que esos grupos están *vivos*. En la Variante 42, en Abril (2), Negro forma un ojo completo después de capturar la piedra de Blanco en A.
+**Ojo (eye):** Un pequeño *territorio*, completamente rodeado por un grupo de piedras perfectamente *conectado*. Estos territorios proporcionan *libertades* que son difíciles de quitar. Cuando un *grupo* tiene dos ojos independientes (o puede formarlos si hace falta), nunca se puede capturar, porque siempre tendrá al menos dos *libertades* imposibles de quitar allí donde están sus ojos. Se dice que esos grupos están *vivos*. En la Variante 42, en Abril (2), Negro forma un ojo completo después de capturar la piedra de Blanco en A.
 
-**Ojo falso** (*false eye*): Un punto que superficialmente parece un *ojo*, pero que al final habrá que rellenar para evitar la *captura*.
+**Ojo falso (false eye):** Un punto que superficialmente parece un *ojo*, pero que al final habrá que rellenar para evitar la *captura*.
 
-**Otra partida** (*another game*): Expresión que usan los comentaristas de go para indicar que las jugadas de una variante son jugables para ambos bandos, sin entrar en discusiones demasiado largas y tangenciales. Es la manera que tiene el jugador de go de decir: «Pero esa es otra historia y debe ser contada en otra ocasión» (con perdón de Michael Ende).
+**Otra partida (another game):** Expresión que usan los comentaristas de go para indicar que las jugadas de una variante son jugables para ambos bandos, sin entrar en discusiones demasiado largas y tangenciales. Es la manera que tiene el jugador de go de decir: «Pero esa es otra historia y debe ser contada en otra ocasión» (con perdón de Michael Ende).
 
-**Paso del elefante** (*elephant’s step*): Una doble *jugada diagonal*, parecida a un *salto* de uno en dirección diagonal. En el ajedrez occidental hay un alfil, que se mueve en diagonal. En el ajedrez chino (xiangqi), la pieza equivalente de Negro se llama «xiang», que significa elefante. Esta pieza solo puede moverse en diagonal, dos casillas cada vez. Cuando un grupo se *desarrolla* con una *forma* que recuerda la manera de moverse del elefante en el ajedrez chino, en go se le llama paso del elefante. En Enero (5) encontrará una explicación del paso del elefante que acompaña al Diagrama 22.
+**Paso del elefante (elephant’s step):** Una doble *jugada diagonal*, parecida a un *salto* de uno en dirección diagonal. En el ajedrez occidental hay un alfil, que se mueve en diagonal. En el ajedrez chino (xiangqi), la pieza equivalente de Negro se llama «xiang», que significa elefante. Esta pieza solo puede moverse en diagonal, dos casillas cada vez. Cuando un grupo se *desarrolla* con una *forma* que recuerda la manera de moverse del elefante en el ajedrez chino, en go se le llama paso del elefante. En Enero (5) encontrará una explicación del paso del elefante que acompaña al Diagrama 22.
 
-**Patada** (*kick*): Una *jugada diagonal* que entra en *contacto* con una sola piedra rival, quizá para volverla *pesada* o dejarla *sobreconcentrada*.
+**Patada (kick):** Una *jugada diagonal* que entra en *contacto* con una sola piedra rival, quizá para volverla *pesada* o dejarla *sobreconcentrada*.
 
 **Peep:** Una jugada que amenaza con *cortar* al jugarse cerca de un punto débil del rival y asomarse al otro lado.
 
-**Pellizco** (*pinch*): La acción de meter una *cuña* por un lado o por el otro de una *jugada diagonal*, con la amenaza de cortar. También se llama «*cuña* angular».
+**Pellizco (pinch):** La acción de meter una *cuña* por un lado o por el otro de una *jugada diagonal*, con la amenaza de cortar. También se llama «*cuña* angular».
 
-**Pesado** (*heavy*): Se dice de piedras poco flexibles y difíciles de manejar (por ejemplo, *estabilizándolas*, *sacrificándolas* o *saliendo* con ellas). Estas piedras suelen ser débiles y se convierten en una carga. A medida que se añaden más y más piedras a una posición, se hace cada vez más difícil renunciar a ellas. También se pueden llamar pesadas otras situaciones que suponen una carga, como un *ko* importante que resulta difícil de manejar, o un *haengma* demasiado lento.
+**Pesado (heavy):** Se dice de piedras poco flexibles y difíciles de manejar (por ejemplo, *estabilizándolas*, *sacrificándolas* o *saliendo* con ellas). Estas piedras suelen ser débiles y se convierten en una carga. A medida que se añaden más y más piedras a una posición, se hace cada vez más difícil renunciar a ellas. También se pueden llamar pesadas otras situaciones que suponen una carga, como un *ko* importante que resulta difícil de manejar, o un *haengma* demasiado lento.
 
-**Pilar de hierro** (*iron pillar*): Un *alargamiento sólido* en la tercera y la cuarta *línea*, que normalmente busca proteger un *moyo*, atacar a un *invasor* o ambas cosas.
+**Pilar de hierro (iron pillar):** Un *alargamiento sólido* en la tercera y la cuarta *línea*, que normalmente busca proteger un *moyo*, atacar a un *invasor* o ambas cosas.
 
-**Pinza** (*pincer*): Una jugada que impide o dificulta que un *grupo* rival se *extienda* y establezca una *base*. A diferencia de *frenar* un grupo, hacer pinza se refiere a *aproximarse* a un grupo que tiene menos posibilidades de formar una base y que se puede atacar.
+**Pinza (pincer):** Una jugada que impide o dificulta que un *grupo* rival se *extienda* y establezca una *base*. A diferencia de *frenar* un grupo, hacer pinza se refiere a *aproximarse* a un grupo que tiene menos posibilidades de formar una base y que se puede atacar.
 
-**Preguntar** (*ask*): «Preguntar» significa hacer una jugada para ver cómo responde el rival, lo que aporta más información. Vea *sondeo*.
+**Preguntar (ask):** «Preguntar» significa hacer una jugada para ver cómo responde el rival, lo que aporta más información. Vea *sondeo*.
 
-**Presión** (*press*): Una técnica que intenta empujar a un *grupo* rival en una dirección concreta, normalmente hacia el borde del tablero. Por lo general, con la presión se busca reducir un *moyo*, ayudar a un grupo débil, acumular *fuerza* para usarla en otra parte (*ataque de apoyo*) o *capturar*. El ejemplo más habitual es el *golpe de hombro*, como muestra Negro 2 en la Variante 20, en Enero (1).
+**Presión (press):** Una técnica que intenta empujar a un *grupo* rival en una dirección concreta, normalmente hacia el borde del tablero. Por lo general, con la presión se busca reducir un *moyo*, ayudar a un grupo débil, acumular *fuerza* para usarla en otra parte (*ataque de apoyo*) o *capturar*. El ejemplo más habitual es el *golpe de hombro*, como muestra Negro 2 en la Variante 20, en Enero (1).
 
-**Préstamo** (*loan*): Cuando se hace *tenuki* en una posición *sin estabilizar* para *combatir*, pero al final hay que volver para defender la posición original, se le llama «pedir un préstamo». Es una estrategia que puede ser válida, pero a menudo difícil de manejar, porque volver a defender (devolver el préstamo) puede exigir a la larga abandonar el combate y permitir que el rival haga allí dos jugadas seguidas.
+**Préstamo (loan):** Cuando se hace *tenuki* en una posición *sin estabilizar* para *combatir*, pero al final hay que volver para defender la posición original, se le llama «pedir un préstamo». Es una estrategia que puede ser válida, pero a menudo difícil de manejar, porque volver a defender (devolver el préstamo) puede exigir a la larga abandonar el combate y permitir que el rival haga allí dos jugadas seguidas.
 
-**Profilaxis** (*prophylaxis*): Una jugada o una estrategia pensada para frustrar el plan del rival, que a menudo lleva a una partida más pausada.
+**Profilaxis (prophylaxis):** Una jugada o una estrategia pensada para frustrar el plan del rival, que a menudo lleva a una partida más pausada.
 
-**Punto estrella** (*star point*): Los puntos del tablero que están marcados con un punto grueso. Si el centro es el cielo, estos puntos son las estrellas.
+**Punto estrella (star point):** Los puntos del tablero que están marcados con un punto grueso. Si el centro es el cielo, estos puntos son las estrellas.
 
-**Punto vital** (*vital point*): Un punto clave de cualquier posición, que confiere una ventaja importante a quien juega allí primero.
+**Punto vital (vital point):** Un punto clave de cualquier posición, que confiere una ventaja importante a quien juega allí primero.
 
-**Red** (*net*): Una técnica para capturar un *grupo* de piedras saltando por delante de ellas y cortándoles todas las vías de escape. Parece que se ha lanzado una red alrededor de las piedras para atraparlas. Un ejemplo es Blanco 31 en la Variante 85, en Marzo (4).
+**Red (net):** Una técnica para capturar un *grupo* de piedras saltando por delante de ellas y cortándoles todas las vías de escape. Parece que se ha lanzado una red alrededor de las piedras para atraparlas. Un ejemplo es Blanco 31 en la Variante 85, en Marzo (4).
 
-**Reducir/Reducción** (*reduce/reduction*): Reducir significa jugar para recortar el potencial del rival. Más concretamente, *reducción* se usa a menudo para describir las técnicas que borran el potencial de forma superficial (por ejemplo, con un *golpe de hombro*), por oposición a las *invasiones*, más profundas. Cuando se reduce un *moyo*, a menudo se ayuda a que el resto se convierta en *territorio*. La Variante 62 en Febrero (4) es un ejemplo.
+**Reducir/Reducción (reduce/reduction):** Reducir significa jugar para recortar el potencial del rival. Más concretamente, *reducción* se usa a menudo para describir las técnicas que borran el potencial de forma superficial (por ejemplo, con un *golpe de hombro*), por oposición a las *invasiones*, más profundas. Cuando se reduce un *moyo*, a menudo se ayuda a que el resto se convierta en *territorio*. La Variante 62 en Febrero (4) es un ejemplo.
 
-**Rompeescaleras** (*ladder breaker*): Una jugada que busca interferir en una *escalera* colocando una piedra en su camino, lo que a menudo conduce a un *canje*.
+**Rompeescaleras (ladder breaker):** Una jugada que busca interferir en una *escalera* colocando una piedra en su camino, lo que a menudo conduce a un *canje*.
 
 **Sabaki:** La habilidad de manejar posiciones difíciles, con especial atención al juego *ligero* y flexible y a una clara visión de todo el tablero.
 
-**Sacrificio** (*sacrifice*): La estrategia de permitir deliberadamente que capturen un *grupo*, por lo general en un *intercambio* que da algún beneficio en otra parte.
+**Sacrificio (sacrifice):** La estrategia de permitir deliberadamente que capturen un *grupo*, por lo general en un *intercambio* que da algún beneficio en otra parte.
 
-**Sacrificio interior/Meter una piedra** (*throw-in*): El *sacrificio* de una sola piedra jugada en el *punto vital* del rival para estropear su *forma* y atacar (a menudo con severidad).
+**Sacrificio interior/Meter una piedra (throw-in):** El *sacrificio* de una sola piedra jugada en el *punto vital* del rival para estropear su *forma* y atacar (a menudo con severidad).
 
-**Salir** (*move out*): *Desarrollar* un *grupo* hacia el centro para evitar que lo rodeen, para *separar* grupos rivales o ambas cosas.
+**Salir (move out):** *Desarrollar* un *grupo* hacia el centro para evitar que lo rodeen, para *separar* grupos rivales o ambas cosas.
 
-**Salto** (*jump*): Una jugada que *desarrolla* al jugar a uno o dos espacios de otra piedra propia, en horizontal o en vertical, en línea recta. Blanco 1 y 3 en la Variante 60, en Agosto (3), forman un salto de uno (igual que Negro 2 y 4 en la misma variante). En la Variante 2, en Enero (1), puede ver un ejemplo de salto de dos, de Negro 2 a Negro 4.
+**Salto (jump):** Una jugada que *desarrolla* al jugar a uno o dos espacios de otra piedra propia, en horizontal o en vertical, en línea recta. Blanco 1 y 3 en la Variante 60, en Agosto (3), forman un salto de uno (igual que Negro 2 y 4 en la misma variante). En la Variante 2, en Enero (1), puede ver un ejemplo de salto de dos, de Negro 2 a Negro 4.
 
-**Salto de caballo** (*knight’s move*): Una jugada que *desarrolla* en forma de L, igual que se mueve el caballo en el ajedrez occidental. Negro 3 y 5 en el Diagrama 2, en Julio (1), son un ejemplo del salto de caballo corriente, que salta un espacio en una dirección y se desplaza una línea en la otra. El gran salto de caballo salta dos espacios, y el salto de caballo gigante, tres.
+**Salto de caballo (knight’s move):** Una jugada que *desarrolla* en forma de L, igual que se mueve el caballo en el ajedrez occidental. Negro 3 y 5 en el Diagrama 2, en Julio (1), son un ejemplo del salto de caballo corriente, que salta un espacio en una dirección y se desplaza una línea en la otra. El gran salto de caballo salta dos espacios, y el salto de caballo gigante, tres.
 
-**Salto del mono** (*monkey jump*): Un gran *salto de caballo* desde la segunda *línea* hasta la primera. Normalmente se reserva para el *final de partida*.
+**Salto del mono (monkey jump):** Un gran *salto de caballo* desde la segunda *línea* hasta la primera. Normalmente se reserva para el *final de partida*.
 
 **Sanrensei:** Una *apertura* que coloca piedras en tres *puntos estrella* formando una línea. En japonés significa literalmente «tres estrellas enlazadas».
 
@@ -268,34 +268,34 @@ Esto significa que, cuando el rival captura el ko, usted tiene que jugar en otra
 
 **Sente:** Un jugador tiene el sente si es su turno y no necesita responder a ninguna amenaza inmediata, es decir, que por el momento tiene la iniciativa. Una jugada es sente si el rival debe responderla, porque no hacerlo le supondrá una pérdida demasiado grande para soportarla. El término procede del japonés, donde significa literalmente «jugar primero».
 
-**Separar** (*separate*): Impedir que los *grupos* se *conecten*, sin entrar necesariamente en *contacto*. Un *corte* separa a muy corta distancia.
+**Separar (separate):** Impedir que los *grupos* se *conecten*, sin entrar necesariamente en *contacto*. Un *corte* separa a muy corta distancia.
 
-**Sin estabilizar** (*unsettled*): Lo contrario de *estabilizado*. Referido a un *grupo*, significa que todavía no está *vivo* y que, por tanto, se puede atacar.
+**Sin estabilizar (unsettled):** Lo contrario de *estabilizado*. Referido a un *grupo*, significa que todavía no está *vivo* y que, por tanto, se puede atacar.
 
 **Snapback:** Una táctica para *capturar* una *cadena* de piedras, por la cual, si el rival le captura una sola piedra, usted recaptura en respuesta dos o más piedras. El mecanismo del snapback se explica en la Variante 156, en Mayo (7).
 
-**Sobreconcentrado** (*over-concentrated*): Se dice de una posición ineficiente en la que algunas piedras sobran. Existe un número ideal de piedras necesarias para mantener una conexión determinada, asegurar un territorio, etc. Superarlo lleva a la sobreconcentración.
+**Sobreconcentrado (over-concentrated):** Se dice de una posición ineficiente en la que algunas piedras sobran. Existe un número ideal de piedras necesarias para mantener una conexión determinada, asegurar un territorio, etc. Superarlo lleva a la sobreconcentración.
 
-**Sombrero** (*cap*): Una jugada que se hace a uno o dos espacios de una piedra rival, en el punto al que el rival podría *saltar*. Estas jugadas suelen estar más cerca del centro del tablero que la piedra a la que ponen el sombrero, lo que da la sensación de que le bloquean el camino hacia el centro. En la Variante 32, en Agosto (2), las jugadas en 3 o en A son ejemplos de poner el sombrero a Blanco B.
+**Sombrero (cap):** Una jugada que se hace a uno o dos espacios de una piedra rival, en el punto al que el rival podría *saltar*. Estas jugadas suelen estar más cerca del centro del tablero que la piedra a la que ponen el sombrero, lo que da la sensación de que le bloquean el camino hacia el centro. En la Variante 32, en Agosto (2), las jugadas en 3 o en A son ejemplos de poner el sombrero a Blanco B.
 
-**Sondeo** (*probe*): Una jugada que se hace principalmente para ver cómo responde el rival en un momento determinado. Una vez que el rival responde al sondeo, se tiene más información sobre cómo se puede *definir la forma*, lo que ayuda a elegir una estrategia. A menudo, si el sondeo se hiciera más tarde, el rival quizá respondería de otro modo. Vea Negro 4 en la Variante 4, en Febrero (1).
+**Sondeo (probe):** Una jugada que se hace principalmente para ver cómo responde el rival en un momento determinado. Una vez que el rival responde al sondeo, se tiene más información sobre cómo se puede *definir la forma*, lo que ayuda a elegir una estrategia. A menudo, si el sondeo se hiciera más tarde, el rival quizá respondería de otro modo. Vea Negro 4 en la Variante 4, en Febrero (1).
 
 **Taisha:** Una clase de *joseki* que empiezan *presionando* con un gran *salto de caballo*, desde una piedra de esquina en el punto 5-3, contra una piedra rival en el punto 3-4. Negro 2 y 4 en la Variante 3, en Febrero (1), ilustran la *forma* básica.
 
 **Tenuki:** Ignorar la última jugada del rival para jugar en otra parte del tablero. En japonés tiene que ver con omitir pasos.
 
-**Territorio** (*territory*): Los puntos libres que un jugador controla por completo después de rodearlos con piedras. A diferencia del *moyo*, que es solo territorio potencial, el territorio real normalmente no se puede desbaratar (salvo con tácticas sobrenaturales como el *ko*).
+**Territorio (territory):** Los puntos libres que un jugador controla por completo después de rodearlos con piedras. A diferencia del *moyo*, que es solo territorio potencial, el territorio real normalmente no se puede desbaratar (salvo con tácticas sobrenaturales como el *ko*).
 
 **Tesuji:** Una táctica a corta distancia muy eficaz, que se puede identificar reconociendo determinados patrones y *puntos vitales* en las *formas*. Si imaginamos el go como un arte marcial de la mente, los tesuji son las técnicas clave del combate cuerpo a cuerpo. Entre los tesuji comunes hay tácticas para *capturar*, *vivir*, *escapar*, *conectar*, *cortar*, *sacrificar*, *canjear*, etc., con eficiencia.
 
-**Tiempo** (*tempo*): Una unidad de tiempo que se mide en jugadas o turnos. Si un jugador «gana un tiempo», significa que en la práctica gana una jugada. El rival hace una jugada por cada una de las suyas, pero una táctica de sacrificio puede obligarlo a gastar en capturar varias jugadas sin importancia estratégica mientras usted hace jugadas importantes. El efecto práctico es como si hubiera ganado una jugada. Aprovechar el *ko* es otra manera de ganar un tiempo y desbaratar posiciones que de otro modo serían inexpugnables.
+**Tiempo (tempo):** Una unidad de tiempo que se mide en jugadas o turnos. Si un jugador «gana un tiempo», significa que en la práctica gana una jugada. El rival hace una jugada por cada una de las suyas, pero una táctica de sacrificio puede obligarlo a gastar en capturar varias jugadas sin importancia estratégica mientras usted hace jugadas importantes. El efecto práctico es como si hubiera ganado una jugada. Aprovechar el *ko* es otra manera de ganar un tiempo y desbaratar posiciones que de otro modo serían inexpugnables.
 
-**Topar/Tope** (*bump*): Un *alargamiento sólido* que entra en *contacto* con una piedra rival. La jugada 14 del Diagrama 6, en Julio (3), es un buen ejemplo de tope.
+**Topar/Tope (bump):** Un *alargamiento sólido* que entra en *contacto* con una piedra rival. La jugada 14 del Diagrama 6, en Julio (3), es un buen ejemplo de tope.
 
-**Transposición** (*transposition*): Cuando una secuencia de jugadas llega exactamente a la misma posición que otra secuencia, se puede decir que las dos se transponen. La transposición también se puede usar como técnica de análisis, imaginando otro orden de las jugadas que conduciría a la misma posición. Esto puede ayudar a identificar y comprender las causas de las jugadas ineficientes. Este método se conoce también como análisis del orden de las jugadas o análisis tewari (aunque el tewari incluye otras técnicas).
+**Transposición (transposition):** Cuando una secuencia de jugadas llega exactamente a la misma posición que otra secuencia, se puede decir que las dos se transponen. La transposición también se puede usar como técnica de análisis, imaginando otro orden de las jugadas que conduciría a la misma posición. Esto puede ayudar a identificar y comprender las causas de las jugadas ineficientes. Este método se conoce también como análisis del orden de las jugadas o análisis tewari (aunque el tewari incluye otras técnicas).
 
-**Vida** (*life*): La propiedad de un *grupo* con dos *ojos*, o con la capacidad de formarlos cuando haga falta, de modo que no puede ser *capturado*.
+**Vida (life):** La propiedad de un *grupo* con dos *ojos*, o con la capacidad de formarlos cuando haga falta, de modo que no puede ser *capturado*.
 
-**Vivo** (*alive*): Vea *vida*.
+**Vivo (alive):** Vea *vida*.
 
-**Volar** (*fly*): El verbo que se usa para describir un *salto de caballo*. Procede del término chino «fei», que significa volar.
+**Volar (fly):** El verbo que se usa para describir un *salto de caballo*. Procede del término chino «fei», que significa volar.
