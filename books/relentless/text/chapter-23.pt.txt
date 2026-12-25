@@ -1,0 +1,287 @@
+# Fevereiro (4): Conserte o telhado enquanto faz sol
+
+**Diagrama 21** (jogadas 75–80)
+
+[d2-21]
+
+*O sábio faz primeiro o que o tolo faz depois. Ambos fazem o mesmo; a única diferença é o quando. Um age no momento certo, o outro no errado.*
+
+—Baltasar Gracián, *A arte da prudência*
+
+A e B ficaram miai para Branco depois de 78, e, com as jogadas até 80, a partida se tornou favorável a Branco. Branco tinha cuidado com êxito dos seus dois grupos fracos e consolidado o canto superior esquerdo, sem sofrer nenhum dano sério.
+
+Capturar uma pedra com C teria sido lento demais, de modo que Preto jogou 79 com o objetivo de engolir em grande escala as pedras marcadas de Branco.
+
+Branco 80 parecia pequeno, mas na verdade era muito grande. Agora Branco podia jogar no centro sem precisar se preocupar com nenhum outro grupo fraco.
+
+**Variante 61** (para Preto 79)
+
+[v2-61]
+
+Branco pode se conectar por baixo em A se necessário, de modo que Preto poderia pensar em planos que envolvam o hane em 1. Se Branco responder a Preto 1 em 3, Preto pode acossar o grupo inferior esquerdo de Branco com B ou C.
+
+No entanto, Branco reforçaria calmamente o seu grupo inferior esquerdo com 2 e responderia a Preto 3 com Branco 4.
+
+Como não é fácil continuar atacando, Preto vinha mantendo suas opções em aberto. Por exemplo, talvez prefira trocar Preto em Branco 4 por Branco A mais tarde.
+
+**Variante 62** (para Branco 80)
+
+[v2-62]
+
+Para ver o valor de Branco 80 na partida, imagine que Branco, em vez disso, reduza em 1. Se o jogo continuar até Branco 7, o grupo inferior direito de Branco terá ficado isolado.
+
+*Observação: estas jogadas são hipotéticas e não são as ideais.*
+
+Agora Branco precisa responder a Preto 8 com Branco 9 e, embora nenhum dos grupos de Branco possa ser capturado, para Preto é bom o bastante acossar Branco e forçá-lo a viver pequeno com as jogadas até 15.
+
+Como agora Preto pode capturar com A, a qualquer momento, as pedras de corte marcadas de Branco, a pedra de corte de Branco em B se torna um peso morto.
+
+Por causa disso, as pedras marcadas de Preto estão mais fortes do que antes, e Preto pode começar a atacar o grupo central de Branco com Preto 16.
+
+**Variante 63** (para Branco 80)
+
+[v2-63]
+
+Voar para fora com Branco 1 também é concebível, mas o empurrão de Preto em A ou o hane em B ainda poderiam ser incômodos para Branco mais tarde.
+
+Como nenhuma das estratégias destas duas variantes parecia promissora, Lee preferiu pôr a casa em ordem com Branco 80 na partida.
+
+**Variante 64** (para Branco 80)
+
+[v2-64]
+
+Depois de Branco 80 na partida (1 nesta variante), se Preto separar Branco com Preto 2, Branco vai capturar em 3 e pode viver facilmente, porque A e B são miai.
+
+Como jogar Preto 2 em sente é um direito de Preto a qualquer momento, é melhor para ele mantê-lo em suspenso por enquanto.
+
+Isso porque Preto talvez prefira capturar uma pedra com B mais tarde (forçando Branco a jogar em Preto 2) e também pode querer usar 2 como ameaça de ko em algum momento.
+
+Como discutimos no capítulo 1 (janeiro), no go em geral é melhor manter as opções em aberto pelo maior tempo possível.
+
+## Lute a partir de uma posição de força
+
+**Diagrama 22** (jogadas 81–98)
+
+[d2-22]
+
+Preto 81 nos mostrou a aguçada intuição de Gu Li para o jogo no centro. A área central não estava nem forte nem sólida, de modo que Gu jogou Preto 81 — uma jogada flexível que visava assumir o controle de uma parte ou da outra.
+
+A redução de Branco em 82 foi uma resposta equilibrada, e Preto desenvolveu o lado direito com 83. A redução ia bem até Branco 90, que foi pesado. Lee tinha um plano específico em mente quando jogou ali, mas tinha cometido um pequeno descuido, como veremos daqui a pouco.
+
+Como Preto tinha pacientemente fortalecido suas posições, com 83 e 85, agora podia atacar com força com 91 e 93. Isso permitiu que Preto consolidasse um grande território à direita, enquanto atacava.
+
+**Variante 65** (para Preto 81)
+
+[v2-65]
+
+Saltar para Preto 1 também é concebível, mas então Branco pode reduzir o centro com as jogadas de 2 a 6, o que é uma continuação mais fácil para Branco do que as jogadas da partida.
+
+É difícil para Preto atacar severamente este grupo, porque as pedras de Branco são leves e flexíveis.
+
+Branco 6 faz miai de A e B, hasteando habilmente a bandeira de Branco no centro de um jeito ou de outro.
+
+**Variante 66** (para Preto 83)
+
+[v2-66]
+
+Se Preto jogar 83 em 1, para isolar as pedras marcadas, Branco vai reduzir o lado direito com 2 e 4.
+
+Depois de Branco 4, as pedras de Branco no centro parecem bem difíceis de atacar, e Preto cercou as pedras marcadas numa escala relativamente pequena.
+
+**Variante 67** (para Preto 89) – 18 em a
+
+[v2-67]
+
+Em vez de Preto 89, lutar com 1 e 3 também é possível, mas o resultado das jogadas até Branco 12 é satisfatório para Branco.
+
+Pode parecer que Preto consegue completar um grande território com 13, mas ele tem uma fraqueza em Branco 14. Mesmo que Preto corte em 15, Branco 16 é uma excelente resposta, que explora sem piedade a finura de Preto.
+
+Depois que Branco conecta em 18 (a), A e B são miai. Se Preto reforçar por volta de 15, em vez de jogar 13, Branco vai empurrar para o centro em C, e o resultado continua sendo melhor para Branco.
+
+**Variante 68** (para Branco 90)
+
+[v2-68]
+
+Em vez de Branco 90 da partida, saltar em 1 teria sido mais leve e flexível.
+
+Se Preto tentar atacar Branco com Preto 2 e 4, Branco pode cuidar facilmente das suas pedras com as jogadas até 5. Agora Preto precisa cuidar da sua pedra em Preto A, porque o ponto de corte em B ficou exposto.
+
+Esta variante é ligeiramente melhor para Branco.
+
+**Variante 69** (para Branco 98)
+
+[v2-69]
+
+Se Branco tentar reduzir o lado direito de forma mais agressiva, com 1 e 3, Preto vai cortar o grupo de Branco em dois com as jogadas de Preto 4 a 8.
+
+O grupo central de Branco agora está em sério perigo, e isso é arriscado demais para Branco.
+
+## Os jogadores fortes adoram o ko
+
+**Diagrama 23** (jogadas 99–105)
+
+[d2-23]
+
+Um ko em Branco 102 era inevitável depois que Branco jogou 100. Lee vinha planejando isso desde que jogou em Branco A.
+
+Muitos jogadores de go detestam disputar um ko e parecem evitá-lo a todo custo, mas todos os melhores jogadores são mestres do ko. Se você praticar a luta de ko e aprender a amá-la, vai conquistar uma arma poderosa.
+
+Neste caso, Lee achou que o ko resolveria rapidamente as coisas a seu favor, por isso o procurou ativamente. No entanto, parece que deixou passar um pequeno detalhe ao analisar a luta de ko que viria.
+
+**Variante 70** (para Branco 100)
+
+[v2-70]
+
+Branco deveria ter jogado em 1, em vez de 100 acima.
+
+Se Preto continuar atacando o grupo central de Branco com Preto 2 e 4, Branco pode contra-atacar com 5 e 7.
+
+Preto fica em sérios apuros depois que Branco corta com 9.
+
+**Variante 71** (para Branco 100)
+
+[v2-71]
+
+Bloquear em Preto 6 é outra possibilidade, mas leva a um ko enorme em Branco 7.
+
+Branco captura primeiro, e Preto não tem ameaças de ko suficientes, de modo que o ko é pesado demais para Preto.
+
+**Variante 72** (para Branco 100)
+
+[v2-72]
+
+Se Preto quiser jogar hane em 4, trocar primeiro 2 por Branco 3 é a ordem correta das jogadas.
+
+Branco precisa salvar suas pedras marcadas com 3, de modo que Preto pode voltar ao centro e jogar 4.
+
+Preto cuida em sente do seu grupo do lado esquerdo com as jogadas até Branco 11, mas o resultado geral ainda favorece Branco, porque suas pedras centrais ficam fortes depois de capturar as pedras de corte marcadas de Preto.
+
+**Variante 73** (para Branco 100)
+
+[v2-73]
+
+Reforçar em Preto 2 é a melhor jogada para Preto, e Branco pode cuidar calmamente do seu grupo central com as jogadas até 5.
+
+Preto A parece precário, de modo que Preto deve gastar mais uma jogada para impedir que Branco corte em B em seguida. Isso é mais flexível para Branco do que o seu jogo na partida.
+
+Se Preto defender em B em seguida, Branco pode empurrar para o centro em C.
+
+## Toda ameaça de ko tem um custo
+
+**Diagrama 24** (jogadas 106–118) – 111, 117 em a; 114 em 108
+
+[d2-24]
+
+Depois de trocar uma ameaça de ko em Branco 106, Branco cortou em 110 para aumentar o ko. Tudo ainda corria conforme o plano de Lee.
+
+Preto precisou responder à ameaça de ko de Branco em 112. Para a sua próxima ameaça de ko, Branco escolheu 118 em vez de A, porque esta última perderia mais pontos no lado direito. Os profissionais são muito sensíveis quanto ao território.
+
+Toda ameaça de ko tem o seu preço, e há pouco valor em vencer um ko se isso lhe custa muito mais do que você ganha.
+
+**Variante 74** (para Preto 113) – 15 em 2; 17 em a
+
+[v2-74]
+
+Se Preto ignorar a ameaça de ko de Branco em Branco A, a cunha em 2 é um tesuji de sacrifício, que ganha terreno ao espremer Preto com Branco 4 e 6.
+
+Depois que Branco conecta em 8, Preto pode se conectar pela borda com 9. As jogadas de Branco 12 a 16 são forçantes e feitas no momento certo, antes de defender em 18.
+
+O resultado das jogadas até Branco 20 é bom para Branco, que continua à frente.
+
+**Variante 75** (para Preto 113) – 15 em 2; 17 em a
+
+[v2-75]
+
+Conectar em Branco 18 também é concebível, mas então Preto vai cortar em sente com 19 e reforçar sua posição com 23.
+
+O resultado é uma troca em grande escala dos grupos marcados. Preto captura as pedras do centro e Branco captura a parte superior direita, mas o resultado é melhor para Preto.
+
+Isso significa que a conexão de Branco em 18 é gananciosa demais.
+
+**Variante 76** (para Branco 118)
+
+[v2-76]
+
+Se, em vez disso, Branco fizer atari em 1, pode vencer a luta de ko, mas essa ameaça de ko perde pontos.
+
+Branco relutava em jogar assim.
+
+Continuando...
+
+**Variante 77** (para Branco 118) – 9 em a
+
+[v2-77]
+
+Depois de Branco 9 (em a), Preto precisa recuar para 10.
+
+Preto não pode fazer uma ameaça de ko em outro lugar, porque todo o seu grupo superior esquerdo está em risco. Não lhe restam mais ameaças locais, e suas outras ameaças são pequenas demais.
+
+Embora Branco vença a luta de ko com 11, a partida volta a ficar igual com as jogadas até Preto 16. Isso porque a ameaça de ko de Branco em Branco A perde quatro ou cinco pontos.
+
+Para entender como Branco perde pontos nesta variante, considere o fato de que Branco poderia, em vez disso, jogar Branco A como o duplo atari em Preto B. Nesse caso, Branco poderia capturar Preto C, e o território de Preto no lado direito seria menor do que é depois de Branco A.
+
+## Conte com cuidado suas ameaças de ko
+
+**Diagrama 25** (jogadas 119–122)
+
+[d2-25]
+
+Defender em Branco 122 era necessário, e esta é a jogada que Lee não tinha visto antes.
+
+Quando jogou em Branco A (90), ele pensou que poderia simplificar a partida e consolidar sua vantagem vencendo o ko depois das jogadas de Branco B a C.
+
+Infelizmente para Lee, ele avaliou mal a eficácia da ameaça de ko de Preto em 121.
+
+**Variante 78** (para Branco 122)
+
+[v2-78]
+
+Originalmente, Lee pensou que Preto teria de defender em Branco 1, em vez de jogar em Preto A.
+
+O plano de Lee era capturar agora em Branco 1, mas Preto 2 e 4 são mais poderosos do que Lee esperava de início.
+
+A troca até Preto 8 prejudica Branco, porque ele na verdade não faz muito território no centro, apenas deixa o seu grupo forte.
+
+Enquanto isso, perder as pedras marcadas é uma grande perda.
+
+**Variante 79** (para Branco 122) – 11 em a; 13 em b
+
+[v2-79]
+
+Se Branco jogar em 5, para isolar a pedra marcada de Preto, o seu grupo marcado com quadrados será capturado com as jogadas até 14.
+
+Continuando...
+
+**Variante 80** (para Branco 122)
+
+[v2-80]
+
+Com as jogadas até 23, Branco pode construir um enorme território que abrange a parte superior e o centro do tabuleiro, mas a partida continua melhor para Preto.
+
+Deixar que Preto capture as pedras marcadas de Branco é uma perda grande demais, e Preto estabelece uma nítida vantagem.
+
+## Algo é melhor que nada
+
+**Diagrama 26** (jogadas 123–134)
+
+[d2-26]
+
+Não restavam a Branco ameaças de ko adequadas, por isso ele jogou em 124. Não era bom o bastante, mas era melhor do que nada. Às vezes é preciso simplesmente tomar o que se pode, para continuar no jogo.
+
+O resultado das jogadas até Preto 129 foi um grande sucesso para Preto, e a partida virou de novo. As pedras marcadas de Branco foram todas desperdiçadas e só tinham ajudado a fortalecer a posição de Preto no centro.
+
+Lee jogou em Branco 130 para apoiar o seu grupo central, mas a jogada não fez nenhum ponto. Deveria ter jogado em A, o que teria sido um pouco melhor para Branco.
+
+Preto 133 era uma grande jogada de final em sente nesta altura, e a resposta de Branco em 134 foi forçada.
+
+**Variante 81** (para Branco 124)
+
+[v2-81]
+
+Branco 1 parece que poderia ser uma ameaça de ko, mas Preto vai ignorá-la e capturar em 2.
+
+Depois que Branco corta em 5, Preto 6 faz miai de Branco 7 e Preto 8.
+
+Preto e Branco trocam os grupos marcados com a sequência até Preto 12, mas o resultado é bom para Preto.
+
+As pedras de Branco marcadas com quadrados valem muito mais do que as cinco pedras de Preto marcadas com triângulos no lado inferior.

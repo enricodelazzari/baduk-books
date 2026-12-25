@@ -1,0 +1,311 @@
+# Setembro (4): Os princípios podem ser quebrados
+
+**Diagrama 13** (jogadas 79–93)
+
+[d8-13]
+
+A troca feita com as jogadas de Preto 81 a 89 foi notável. A maioria dos jogadores nem consideraria essa sequência, porque os princípios básicos da forma gritam para que Preto 87 corte em Branco 88. Localmente, Branco 88 era excelente para Branco.
+
+Apesar disso, Preto capturou Branco 80, 82 e a pedra marcada, e o resultado local foi igual, o que mostra a força da intuição e do julgamento de Gu.
+
+Ao longo deste livro, temos insistido nos princípios gerais de jogo e nos conceitos estratégicos para lhe oferecer uma gama variada de modelos práticos, que você pode aplicar nas suas próprias partidas.
+
+No entanto, queremos frisar mais uma vez que eles são princípios, não leis. Como observa Carl von Clausewitz em *Da guerra*, “... os princípios e as regras destinam-se a fornecer ao homem que pensa um quadro de referência”.
+
+Contudo, ele acrescenta: “... o talento e o gênio atuam fora das regras, e a teoria entra em conflito com a prática”.
+
+Em outras palavras, os princípios são apenas um guia e não se pode permitir que virem dogma. Sempre haverá situações que não se encaixam no molde, em que você terá de recorrer à leitura, à intuição e à experiência.
+
+Jogadores como Gu Li e Lee Sedol conseguem andar fora das regras com mais facilidade que a maioria, mas todo jogador precisa fazer isso de vez em quando. Nunca confie em quem afirma ter um “sistema” completo para o go.
+
+Preto recuperou um pouco mais de terreno com 89, mas Branco manteve uma ligeira vantagem com 90. Como Branco tinha feito uma grande jogada de final em 90, Preto manteve o equilíbrio de território e enfraqueceu o canto de Branco com Preto 91.
+
+O contato em Branco 92 era típico do estilo de Lee, e Gu resistiu com Preto 93. Quando uma batalha se encerrava, outra começava.
+
+**Variante 68** (para Preto 81)
+
+[v8-68]
+
+Descer imediatamente em Preto 1 mostra um mau senso do momento.
+
+Branco pode contra-atacar com 2, 4 e 6, e as pedras marcadas de Preto ficam em perigo.
+
+**Variante 69** (para Preto 81)
+
+[v8-69]
+
+Preto não tem tempo de sair com 5, porque a combinação de tesuji de Branco em 6 e 8 é severa.
+
+Preto 9 e Branco 10 são miai, portanto as pedras marcadas de Preto são capturadas.
+
+**Variante 70** (para Preto 81)
+
+[v8-70]
+
+Preto ainda pode recuperar o equilíbrio fazendo forma em 3, mas Branco conectará em 4 e o resultado será melhor para Branco do que o da partida real.
+
+Nesta variante, Preto captura apenas duas pedras (marcadas), e a sua forma é mais fina porque Branco não trocou A por B.
+
+Mais tarde, Branco pode jogar as trocas de C a E, e a fraqueza de Preto em B será incômoda.
+
+**Variante 71** (para Branco 84)
+
+[v8-71]
+
+Quando Preto joga o grampo em Preto A (83), cortar com Branco 1 é, em geral, um pouco ganancioso.
+
+O contato em Preto 2 funciona em conjunto com Preto A, e descer em Branco 3 é a melhor resposta de Branco.
+
+Essa troca é lucrativa para Preto, porque ele pode continuar mais tarde com jogadas como B, C ou D.
+
+**Variante 72** (para Branco 84)
+
+[v8-72]
+
+O hane por baixo em Branco 3 é uma jogada excessiva, e o contato de Preto em 4 é uma resposta incisiva.
+
+Branco fica em apuros depois de Preto 6, porque A e B são miai. Se Branco jogar de A a C, Preto empurrará em D.
+
+**Variante 73** (para Branco 84)
+
+[v8-73]
+
+Agachar-se com Branco 5 não melhora as perspectivas de Branco.
+
+Preto continuará até 10, e depois disso o seu grupo fica muito espesso.
+
+Isso porque Preto ainda pode jogar de A a C e, mais tarde, espremer Branco por fora. O território de canto de Branco vai desmoronar quando Preto fizer isso.
+
+Em vez de Branco 9, se Branco alongar em C, Preto pode cortar em B. Isso faz miai de A e Branco 9.
+
+**Variante 74** (para Branco 86)
+
+[v8-74]
+
+Antes de empurrar em Branco 5 (86 na partida), Branco deveria ter metido uma cunha em 1.
+
+Se Preto defender com 2 e 4, Branco pode trocar 5 por Preto 6 em sente e depois tomar um ponto grande como Branco 7.
+
+Depois de Preto 6, as pedras marcadas de Branco estão a salvo, porque A e B são miai. Além disso, como B é sente para Branco mais tarde, as pedras marcadas de Preto estão, na prática, capturadas.
+
+Se Preto cortar por trás com 2 em 3, podemos esperar Branco em Preto 2 e Preto C. Depois disso, Branco poderá fazer atari em A e conectar pela borda em sente.
+
+Se Preto 87 na partida tivesse sido o corte em 6, Branco teria metido uma cunha em 1 e se chegaria à mesma posição.
+
+Foi por isso que Gu jogou Preto 87 como a junta de bambu em Branco 1.
+
+**Variante 75** (para Preto 91)
+
+[v8-75]
+
+Se Preto tentar separar Branco com Preto 1, Branco fará o beliscão em 2 e cortará em 4.
+
+As pedras marcadas de Preto são capturadas, portanto Preto 1 é descabido.
+
+**Variante 76** (para Branco 92)
+
+[v8-76]
+
+Também se pode pensar em jogar Branco 92 em 1. Vamos contar juntos e ver quem está na frente se Branco defender aqui.
+
+**Preto:**
+
+Lado superior: 28; lado esquerdo: 20; e lado inferior: 8.
+
+Total: *56 pontos*.
+
+**Branco:**
+
+Canto superior esquerdo: 22; parte inferior direita: 13; parte inferior esquerda: 11; canto superior direito: 7; e komi: 7,5.
+
+Total: *60,5 pontos*.
+
+Branco tem mais território, mas Preto tem o sente e mais potencial na área central. A partida está quase igual depois de Branco 1.
+
+Portanto, vemos que Branco 1 é um pouco frouxo, e também que 92 e Preto 93 na partida eram o esperado.
+
+**Variante 77** (para Preto 93)
+
+[v8-77]
+
+Agora que você contou, pode ver que recuar para Preto 1 é passivo demais.
+
+Branco 2 e 4 navegam sem percalços rumo à vitória.
+
+Foi por isso que Preto resistiu com 93 na partida.
+
+## Os campos de amoreiras viram mar azul
+
+**Diagrama 14** (jogadas 94–106)
+
+[d8-14]
+
+*Séculos de existência humana, prodígio e destino entrelaçados em conflitos, campos de amoreiras transformados em mar aberto: já se viu o bastante para derreter o coração.*
+
+—Nguyen Du, *A história de Kieu*
+
+O contra-hane de Branco em 94 foi muito severo, e ficou difícil para Preto cuidar da situação. Contra-atacar com as jogadas de Preto 95 a 99 foi sábio — Preto 99 era o ponto vital para o espaço para olhos de Branco.
+
+Branco cuidou do seu grupo fraco com leveza, por meio do hane em 100. Ele já tinha capturado três pedras pretas na parte inferior direita, portanto não precisava salvar todas as suas pedras marcadas.
+
+O fluxo do jogo, enquanto os grupos marcados mudavam de mãos, foi de tirar o fôlego. Os jogadores de go descrevem esse tipo de situação como *campos de amoreiras que viram mar azul*.
+
+A expressão remete a uma lenda asiática em que um imortal comenta com outro: “Já vi três vezes o Mar do Leste transformar-se em campos de amoreiras... . Receio que em breve volte a ser campos de amoreiras”. A história alude à efemeridade da vida e à inevitável passagem do tempo. Os mares viram campos de amoreiras, e os campos de amoreiras, mares. As pedras de go vivem e morrem, e vivem de novo. Nada está a salvo, nem é permanente.
+
+No go, essa expressão é usada para descrever uma troca em grande escala, como a que acaba de ocorrer na partida. Em geral, ela subentende que os dois jogadores podem continuar jogando.
+
+Esta partida (assim como a sétima) contém muitos exemplos de jogo leve e flexível, que vale muito a pena estudar. Quando você se encontra dentro da esfera de influência do adversário, o mais importante é estabelecer uma posição viável, em vez de tentar salvar todas as suas pedras.
+
+Estar aberto a todo tipo de troca — até a trocas dramáticas — é o modo como os profissionais mantêm o equilíbrio. Se você abrir a mente às possibilidades, há mais caminhos do que jamais poderia imaginar.
+
+**Variante 78** (para Branco 94) – 6 em a
+
+[v8-78]
+
+Cortar em Branco 1 é normal, mas sem inspiração.
+
+Como você pode ver, Branco ganha pouco com as jogadas até Preto 8.
+
+**Variante 79** (para Preto 95) – 7 em 1; 10 em A
+
+[v8-79]
+
+Se Preto cortar em 1 depois de Branco A, Branco fará atari em 2.
+
+Preto pode criar um ko com 3 e 5, mas Branco 8 é uma excelente ameaça de ko.
+
+Preto precisa responder em 9, mas não tem uma ameaça própria suficiente depois de Branco 10 (em Branco A).
+
+**Variante 80** (para Preto 95)
+
+[v8-80]
+
+Se Preto simplesmente tomar a pedra de Branco com Preto 3, Branco ficará contente em capturar as pedras marcadas com as jogadas até 6.
+
+Nesta sequência, Branco 4 faz miai de A e Preto 5, e depois de Branco 6, Branco responderá a A com B.
+
+Em comparação com a partida, é difícil para Preto atacar o grupo marcado de Branco na parte inferior esquerda.
+
+**Variante 81** (para Preto 97)
+
+[v8-81]
+
+É difícil para Preto sair de imediato com as pedras marcadas.
+
+Branco pressiona com fluidez com 2 e 4, e 6 faz miai de Preto 7 e Branco 8.
+
+Em vez de Preto 3, se Preto empurrar e cortar começando em A, Branco pode responder com B, Preto C, Branco 6, Preto D e Branco E, fazendo miai de Preto 3 e 7.
+
+**Variante 82** (para Preto 99)
+
+[v8-82]
+
+Se Preto atacar as pedras marcadas de Branco com Preto 1, Branco trocará 2 por Preto 3, fará um sacrifício interno em Branco 4 e bloqueará em 6.
+
+O grupo de Branco já está praticamente vivo, porque Branco pode capturar Preto A e 5 depois de descer em B.
+
+Foi por isso que Preto empurrou em Branco 6 (Preto 99 na partida).
+
+**Variante 83** (para Preto 99)
+
+[v8-83]
+
+Se Preto tentar atacar com 7, Branco pode descer até 10, e Preto não consegue impedir Branco de capturar algumas pedras.
+
+Se Preto teimar e insistir até 13, o tesuji no nariz em Branco 14 captura todas as pedras marcadas.
+
+Repare na importância de ter trocado antes Branco A por Preto B nesta sequência.
+
+**Variante 84** (para Branco 100)
+
+[v8-84]
+
+Se Branco proteger servilmente o seu espaço para olhos com 1, Preto atacará com 2 e 4.
+
+Branco não tem espaço suficiente para fazer dois olhos, portanto, neste caso, bloquear em 1 é pesado.
+
+**Variante 85** (para Branco 106)
+
+[v8-85]
+
+Na partida, Branco usou 106 para alongar até Preto 2.
+
+Alongar em Branco 1 parece mais seguro, mas é frouxo e pesado.
+
+Preto 2 e 6 cortam o apoio a Branco, e Preto 4 rouba a sua forma de olho.
+
+Com as jogadas até Preto 8, o grupo de Branco fica desesperadamente à deriva.
+
+## Por vias indiretas se encontra o caminho
+
+**Diagrama 15** (jogadas 107–117)
+
+[d8-15]
+
+A cunha em Preto 107 foi uma tática indireta incrível, que mirava as pedras marcadas de Branco. Dependendo de como Branco respondesse, Preto planejava escolher entre 111 e Branco 112. Nesse sentido, era uma jogada que pergunta ao adversário.
+
+“Por vias indiretas se encontra o caminho.” —William Shakespeare, *Hamlet, ato 2, cena 1*
+
+**Variante 86** (para Preto 107)
+
+[v8-86]
+
+O atari e o empurrão de Preto 1 e 3 são banais demais.
+
+Branco terá prazer em sacrificar duas pedras e conectar com as jogadas até 10.
+
+Preto ganha mais pontos do que na partida, mas a posição de Branco fica conectada e poderosa.
+
+Se, em vez de Preto 3, Preto conectar em Branco 4, Branco pode conectar com elegância com A.
+
+**Variante 87** (para Preto 107)
+
+[v8-87]
+
+Por outro lado, se Preto simplesmente cortar em 1, pressionar Preto com Branco 4 é sente.
+
+Branco pode estabilizar o seu grupo com 8, porque pode jogar A e B em sente.
+
+**Variante 88** (para Branco 108)
+
+[v8-88]
+
+Cortar por trás com Branco 1 parece o modo natural de punir Preto A, mas 2 é sente e esconde um objetivo secreto.
+
+Preto jogará as trocas de 4 a Branco 7 antes de cortar com Preto 8 e 10, e Branco não consegue capturar as pedras de corte!
+
+Não fosse por Preto 2, Branco poderia prendê-las numa rede em B ou numa escada em C.
+
+Isso é um desastre para Branco.
+
+**Variante 89** (para Preto 117)
+
+[v8-89]
+
+Branco A (116) na partida foi uma jogada engenhosa.
+
+Se Preto responder em 1, Branco joga em sente as trocas de 2 a Preto 7, e continuar com o kosumi em Branco 8 é astuto.
+
+Preto pode roubar a forma de olho de Branco com Preto 9, mas Branco pode contra-atacar com 10, e as pedras marcadas de Preto ficarão em grave perigo.
+
+Branco vencerá a corrida de liberdades depois de 14 e ficará encantado por Preto ter aceitado esse negócio de mão única.
+
+**Variante 90** (para Preto 117)
+
+[v8-90]
+
+Preto deveria pensar nas suas fraquezas antes de atacar, e defender em 9.
+
+Branco, porém, ficará contente em viver com 12.
+
+A partida agora está perdida para Preto, porque Branco tem pontos demais.
+
+**Variante 91** (para Preto 117)
+
+[v8-91]
+
+Também se pode pensar em jogar em contato em Preto 5 mais cedo na sequência, mas Branco não defenderá em Preto 7.
+
+Em vez disso, Branco conectará em 6 e viverá no canto.
+
+Localmente, a troca que vai até Preto 9 é justa, mas Branco toma o sente e a partida ainda lhe é favorável.

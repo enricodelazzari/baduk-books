@@ -1,0 +1,273 @@
+# Janeiro (6): O coelho astuto tem três tocas
+
+**Diagrama 28** (jogadas 140–156)
+
+[d1-28]
+
+Branco 140 visava cobrir a fraqueza em A e, ao mesmo tempo, pressionar Preto no lado superior, mas era fino demais.
+
+Preto 141 e 143 formaram uma combinação poderosa. Branco não teve escolha senão conectar em 142.
+
+Contudo, Branco 144 foi um tesuji maravilhoso, e o dragão central de Branco escapou por um túnel escondido. Essa jogada ilustrou o provérbio chinês “O coelho astuto tem três tocas”. Em outras palavras, em geral você mantém o equilíbrio preparando duas opções de valor semelhante (fazendo miai de dois planos), mas o ideal é preparar também uma saída de emergência para se salvar caso algo dê errado.
+
+Se, em vez disso, Branco jogar 144 em 146, Preto vai alongar para Branco 144, e o grupo de Branco fica menos flexível.
+
+A conexão em sente de Preto 151 era a carta que Preto tinha na manga. A defesa em Branco 152 protegeu o ponto de corte em B e danificou o canto de Preto, mas, em compensação, Preto conseguiu viver com 155. Enquanto isso, o dragão central de Branco ainda corria perigo. Branco não pode fazer a rede em C porque Preto D torna E e F miai.
+
+O hane em Branco 156 parece ter sido jogado para ganhar mais tempo de reflexão. Gu Li devia ter entrado no byo-yomi mais ou menos nesta altura, mas, de qualquer forma, a partida estava praticamente terminada.
+
+**Variante 127** (para Branco 140)
+
+[v1-127]
+
+Estender até Branco 3 ainda parece ser o melhor, mas agora Branco precisa primeiro trocar 1 por Preto 2.
+
+Como vimos, Preto pode fazer dois olhos com a sequência até 14, e Branco vive com 15. Vivendo dessa maneira, Branco está tentando preservar o melhor possível o aji de Branco A.
+
+Preto ainda lidera, mas esta variante é melhor para Branco do que a partida.
+
+**Variante 128** (para Branco 140)
+
+[v1-128]
+
+Se, em vez disso, Branco alongar em 5, Preto ainda pode viver com as jogadas até 14. Branco 5 e Preto 12 são miai para Preto.
+
+Continuando...
+
+**Variante 129** (para Branco 140)
+
+[v1-129]
+
+Branco 15 e 17 formam uma boa combinação para ajudar Branco a estabilizar o seu grupo, e Branco vive com as jogadas até 23.
+
+Este resultado também é melhor para Branco do que a partida, e Branco ainda está correndo atrás.
+
+Contudo, Branco vai se arrepender de ter ajudado Preto a reforçar o canto superior esquerdo e de ter, com isso, eliminado o potencial de Branco A.
+
+**Variante 130** (para Branco 140)
+
+[v1-130]
+
+Se Branco jogar hane por baixo em 5, Preto ainda vai jogar as trocas de 6 e 8.
+
+Em seguida, A e B são miai para Preto, de modo que Branco 5 não é uma boa ideia para Branco.
+
+**Variante 131** (para Branco 140) – 6 em a
+
+[v1-131]
+
+Idealmente, Branco preferiria dispensar quaisquer outras trocas e jogar imediatamente em 1.
+
+Infelizmente, o atari de Preto em 2 é severo. Depois que Preto conecta em 6 (a), Branco 7 e Preto 8 são miai.
+
+Em seguida, cortar com Preto 8 faz miai de A e B, o que significa que as pedras marcadas de Branco serão capturadas.
+
+**Variante 132** (para Preto 141)
+
+[v1-132]
+
+Branco jogou em Branco A para poder responder a Preto 1 com Branco 2 e 4. Se Preto escolher esta variante, pode capturar as pedras marcadas com as jogadas até 7.
+
+No entanto, como o grupo de Branco no lado superior ficou mais forte, Branco pode salvar o canto superior esquerdo com 8 e 10.
+
+Há muitas variantes possíveis depois disso, mas Branco pode mirar C ou D em seguida e vai conseguir criar algo no canto.
+
+É isso que Branco quer.
+
+**Variante 133** (para Branco 142)
+
+[v1-133]
+
+Se Branco responder ao peep em Preto A (141) com Branco 1, Preto vai sondar em 2.
+
+Responder com Branco 3 e 5 permite que Preto aumente suas liberdades a ponto de poder empurrar e cortar com 6 e 8.
+
+As jogadas até Preto 24 levam a uma corrida de liberdades entre os grupos marcados, que Preto vai vencer.
+
+Em vez de Preto 6, Preto também pode jogar em Branco B, com a sequência até D (como vimos na Variante 131), caso não tenha certeza do resultado da corrida de liberdades.
+
+**Variante 134** (para Branco 142)
+
+[v1-134]
+
+Se, em vez disso, Branco conectar em 3, Preto pode jogar de 4 a 10.
+
+Defender em Branco 11 é necessário, para impedir que Preto jogue ele mesmo em Branco 11. Isso significa que Preto tem tempo de reforçar em 12.
+
+Branco 13 parece à primeira vista uma resposta forte, mas Preto pode cortar em 14.
+
+As pedras de corte de Branco serão capturadas com a sequência até Preto 22. Se Branco fizer atari em A, conectar em B faz miai de C e D.
+
+## A gana de vencer afasta a vitória
+
+**Diagrama 29** (jogadas 157–174)
+
+[d1-29]
+
+Branco 162 foi um tesuji engenhoso, uma tentativa de fazer um olho em sente, mas Preto 163 foi a resposta correta.
+
+Preto conseguiu completar sua posição na parte superior esquerda com 167. Os dois jogadores queriam jogar por aqui desde que Branco jogou em contato em Branco A, mas nunca houve tempo suficiente. Finalmente, Preto encontrou uma oportunidade natural de jogar 167 em sente, enquanto atacava. Em vez de tentar capturar o grupo de Branco, Preto consolidou uma nítida vantagem territorial e concedeu a Branco uma pequena margem de manobra.
+
+A sequência de Branco 168 a 174 era a única maneira de salvar o grupo de Branco. O enorme dragão de Branco estava finalmente a salvo (B e C são miai), mas você não precisa capturar nada se já está claramente à frente.
+
+**Variante 135** (para Preto 163)
+
+[v1-135]
+
+Se Preto responder a Branco A com Preto 1, Branco pode viver com as jogadas de 2 a 10.
+
+Mais tarde, Branco poderá jogar em B em sente, porque isso ameaça continuar com C.
+
+Se você comparar esta variante com a partida, verá que ela é melhor para Branco.
+
+**Variante 136** (para Preto 165)
+
+[v1-136]
+
+Se Preto reforçar em 1 sem antes trocar 5 por A (165 e Branco 166 na partida), Branco pode formar uma rede em 2.
+
+Preto não pode cortar em A, porque Branco vai fazer atari em B, de modo que o grupo marcado de Preto de repente se vê em sérios apuros e a partida vira.
+
+Em seguida...
+
+**Variante 137** (para Preto 165) – 11 em a
+
+[v1-137]
+
+Se Preto continuar cortando em 7, Branco vai jogar de 8 a 12.
+
+Preto pode cortar em 13 e lutar, mas Branco 14 a 18 é uma excelente continuação, e o grupo marcado de Preto será capturado depois que Branco viver com 18.
+
+Se Preto jogar A em vez de 15, seguem-se Branco em Preto 15, Preto B e Branco C. As pedras marcadas de Preto morrem do mesmo jeito.
+
+**Variante 138** (para Branco 174)
+
+[v1-138]
+
+Se Branco fizer atari em 1 (em vez de defender em Preto 2), 2 é severo, e o dragão marcado de Branco morre com a sequência até Preto 6.
+
+Em vez de Branco 3, se Branco jogar em Preto 6, Preto joga em Branco 5, e Branco morre do mesmo jeito.
+
+## Malhe o ferro enquanto está quente
+
+**Diagrama 30** (jogadas 175–200)
+
+[d1-30]
+
+*Não percamos tempo, que as demoras têm fins perigosos; entrem, gritem logo “O Delfim!” e passem a guarda ao fio da espada.*
+
+—William Shakespeare, *Henrique VI, parte 1, ato 3, cena 2*
+
+*Nota desta edição: o livro original não diz de qual das três partes de Henrique VI se trata.*
+
+Preto 175 iniciou uma sequência de final em sente, e Branco preferiu capturar Preto D em vez de bloquear em Branco 188.
+
+Sem perder tempo, os conspiradores de Preto se infiltraram na cidade de Branco, embaixo, disfarçados de camponeses. Então, com Preto 183, deram o golpe de misericórdia por dentro. Branco não podia capturar as duas pedras porque A e B eram miai, de modo que reforçar em 184 se tornou necessário.
+
+Preto 187 foi outra jogada de final em sente. Depois que Branco se defendeu com as jogadas até 190, a maior jogada de Preto era em A, mas havia algum aji para Branco no corte em C, por isso Lee preferiu reforçar com Preto 191.
+
+Branco estava vivo na parte superior direita porque tinha olhos em Preto D e em E. Se Preto tentar capturar Branco com F, Branco G a I faz miai de J e K.
+
+*Nota desta edição: no livro original, o ponto J deste diagrama está impresso como um segundo G, e o texto diz “miai de G e K”.*
+
+Depois de Branco 192, Preto precisava se conectar por baixo com 195. Trocou Preto 193 por Branco 194 em sente porque planejava fazer atari em B e logo espremer as últimas gotas das pedras marcadas. Ao sacrificar pedras, você deve tentar extrair delas o máximo de valor possível, antes que sejam retiradas do tabuleiro.
+
+Preto estava ganhando por cerca de 15 pontos no tabuleiro (sem contar o komi), de modo que jogar com segurança era a melhor política nesta altura.
+
+**Variante 139** (para Branco 184)
+
+[v1-139]
+
+Se Branco fizer tenuki (por exemplo, em 1), em vez de defender em 3, Preto vai atacar com 2, 4 e 6.
+
+Fazer olhos na parte inferior direita é mais difícil do que parece, de modo que o grupo marcado de Branco morrerá depois de Preto 8.
+
+**Variante 140** (para Branco 184)
+
+[v1-140]
+
+Resistir com Branco 7 não muda nada, porque Preto ainda pode se conectar por baixo em 8.
+
+Lembre-se de que Preto pode jogar em A em sente!
+
+Branco continua em apuros.
+
+## Não dá para capturar? Pense no final
+
+**Diagrama 31** (jogadas 201–250) – 234 em 225
+
+[d1-31]
+
+Trocar Preto 209 por Branco 210 era incomum nesta altura, mas esse é o estilo de jogo de Lee Sedol. Até no final de jogo ele pensa em pontos vitais.
+
+Branco 222 foi um tesuji de final cheio de estilo. Branco devia ter analisado antes a posição na parte inferior direita e concluído que Preto não podia ser capturado.
+
+Quando isso acontece, você deve mudar mentalmente o seu foco da vida e morte para as possibilidades de final.
+
+Neste caso, Branco ainda podia incomodar o canto de Preto e reduzir o território de Preto em sente com as jogadas até 237. Se você sempre insistir em tentar capturar pedras, muitas vezes vai perder pontos, mas, se considerar também o final, vai descobrir outras opções.
+
+Acossar um grupo a ponto de ele mal conseguir fazer olhos é quase tão gratificante quanto capturá-lo.
+
+Antes de defender em Preto 237, Preto trocou 235 por Branco 236 em sente. Branco precisava responder, porque Preto 235 ameaçava cortar e capturar parte do grupo central de Branco.
+
+Branco deveria ter usado 250 para reforçar em A, na parte inferior esquerda. Se tivesse feito isso, Preto teria jogado em B em seguida.
+
+No entanto, Gu não se defendeu porque estava atrás e procurava um lugar para desistir.
+
+**Variante 141** (para Preto 209)
+
+[v1-141]
+
+O hane em sente de Preto 1 seria a jogada de final habitual, mas neste caso o resultado líquido é mais ou menos o mesmo.
+
+**Variante 142** (para Branco 250)
+
+[v1-142]
+
+Depois de Preto 1 (251), a partida está terminada.
+
+Se Branco jogar hane em 2, Preto vai jogar hane em 3.
+
+Podemos esperar um ko depois que Branco jogar uma pedra dentro em A.
+
+**Variante 143** (para Branco 250)
+
+[v1-143]
+
+Se Branco defender em 2, Preto vai criar um seki com 3 e 5.
+
+Nenhum dos jogadores pode fazer atari em A sem deixar em atari as próprias pedras.
+
+**Variante 144** (para Branco 250)
+
+[v1-144]
+
+Em vez de A na variante anterior, Branco também tem um tesuji em 4, que leva a um ko em Preto 5.
+
+Jogar Branco 2 em B não altera de modo significativo nenhuma das duas variantes. Branco ainda tem de escolher entre ko e seki.
+
+É por isso que, na partida, Branco desistiu depois de Preto 251.
+
+## Lee Sedol registra a primeira vitória
+
+**Diagrama 32** (jogada 251)
+
+[d1-32]
+
+**251 jogadas: Preto venceu por desistência.**
+
+Depois de Preto 251, haverá ou um ko ou um seki no canto inferior esquerdo. Em qualquer dos casos, Branco deve desistir. Veja os detalhes nas variantes 142 a 144 (acima).
+
+Mesmo que Branco tivesse defendido o canto, Preto estava à frente por 16 pontos no tabuleiro nesta altura.
+
+A partida foi fascinante e agradável de acompanhar, e um começo à altura do Jubango.
+
+A posição de Branco parecia um pouco melhor na abertura, mas Preto o alcançou de novo com o corte em 31 (A).
+
+Branco 60 (B) foi uma sondagem feita em mau momento, e Lee não perdeu a oportunidade de mudar o rumo da partida com Preto 61 (C). Depois disso, Preto tomou a iniciativa com o ataque que começou em 71 (D).
+
+Branco reagiu com força e procurou complicar a partida com 120 (E), mas era tarde demais. Lee conduziu muito bem a partida depois de Branco E, e não parece ter havido nenhuma oportunidade para Branco se recuperar.
+
+As partidas deste confronto tinham controles de tempo mais longos do que a maioria dos torneios profissionais de go da época. Em partidas mais lentas, é bastante difícil virar o jogo depois de ficar para trás, porque o outro jogador tem tempo de sobra para pensar com cuidado nos momentos críticos e levar a vantagem adiante através das situações difíceis.
+
+Lee Sedol começou bem, e agora os jogadores tinham um mês até a próxima partida, em Pinghu.

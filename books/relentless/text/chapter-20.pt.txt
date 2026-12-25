@@ -1,0 +1,289 @@
+# Fevereiro (1): Pinghu
+
+**23 de fevereiro de 2014, Pinghu, China:** *Gu Li 9 dan (Preto) contra Lee Sedol 9 dan*
+
+**Diagrama 1** (jogadas 1–287) – 108, 114, 120, 146, 152 em 102; 111, 117, 123, 165 em 105; 149, 166 em 91; 160 em 103; 162, 281 em 100; 215, 274 em 145; 228 em 113; 230 em 168; 271 em 52; 277 em 56; 280 em 179
+
+[d2-1]
+
+## Pinghu
+
+A segunda partida foi disputada em Pinghu, na província de Zhejiang, na China, no dia 23 de fevereiro de 2014. Gu Li jogou com as pretas.
+
+Pinghu é um próspero centro agrícola e industrial nos arredores de Xangai. Os organizadores escolheram esse local um tanto obscuro por sua importância histórica como palco das famosas Partidas de Danghu.
+
+As Partidas de Danghu foram uma série disputada entre dois mestres chineses de go proeminentes da dinastia Qing, Fan Xiping e Shi Xiangxia (mais conhecido pelos jogadores de go ocidentais como Shi Ding’an). O registro oficial é de cinco vitórias para cada um (após 10 partidas), mas acredita-se que os dois jogaram pelo menos 11 partidas em Danghu (há quem diga 13). Os historiadores datam esse acontecimento do ano de 1739.
+
+Fan e Shi nasceram com um ano de diferença, em famílias apaixonadas por go, na mesma cidade. Fan foi um prodígio do go e se tornou Guoshou (título reservado aos melhores jogadores da época) ainda adolescente.
+
+Shi era uma criança doentia e foi considerado delicado demais para dominar o go. Seu pai fez com que estudasse as Quatro Artes e os clássicos, mas, depois de muita insistência de Shi, permitiu que se dedicasse ao go.
+
+Com o tempo, Shi também alcançou o nível de Guoshou, vários anos depois do amigo Fan. Fan e Shi, junto com Cheng Lanru e Liang Weijin, ficaram conhecidos como os “Quatro Mestres de Go da dinastia Qing”.
+
+Wu Songsheng 9 dan observou certa vez que Fan e Shi estavam à altura dos profissionais modernos em capacidade de leitura e de luta, e os historiadores contemporâneos do go os consideram entre os maiores jogadores vivos do mundo naquela época.
+
+Como Lee venceu o primeiro encontro deste confronto, tornou-se importante para Gu restabelecer o equilíbrio vencendo esta partida.
+
+Antes do início do Jubango, muitos esperavam que Gu Li tivesse certa vantagem, porque a maioria das partidas seria disputada na China. No entanto, já estava ficando evidente que as viagens, a comida diferente e o ambiente desconhecido não perturbavam Lee Sedol.
+
+## Uma abertura ampla favorece Preto
+
+**Diagrama 2** (jogadas 1–3)
+
+[d2-2]
+
+Mais uma vez, Preto fez suas duas primeiras jogadas em cantos adjacentes, com 1 e 3.
+
+As aberturas diagonais são relativamente raras hoje em dia, porque, se Preto jogar 3 em A, Branco vai tomar o último canto livre com B, e a escala da partida vai diminuir (ou seja, a partida vai ficar mais estreita).
+
+Costuma-se dizer que uma abertura diagonal leva a uma partida voltada para a luta. Isso é verdade até certo ponto, mas outra maneira de pensar é que uma abertura diagonal leva a uma partida com batalhas menores, grupos menores e territórios menores. Isso diminui a vantagem que Preto ganha por jogar primeiro.
+
+Em contrapartida, quando Preto joga em cantos adjacentes, é muito mais fácil desenvolver uma grande estrutura que abranja cerca de metade do tabuleiro. Isso permite que Preto maximize a vantagem da primeira jogada e mantenha a pressão sobre Branco.
+
+No Japão do período Edo, muito antes de o go com komi se tornar comum entre os profissionais, as aberturas diagonais eram tão frequentes que a variante mais comum ficou conhecida simplesmente como “fuseki regulamentar”. Essas aberturas faziam sentido na época porque Preto, que não dava komi e começava em vantagem, queria estreitar a partida (reduzir as possibilidades) e preservar sua vantagem. Branco, por sua vez, queria tornar a partida mais ampla, para criar oportunidades de recuperação.
+
+Talvez por causa dessa influência inicial, a popularidade das aberturas diagonais continuou por muitos anos, mas, quando o komi foi introduzido no go de torneio moderno (inicialmente de 4,5 pontos, no Japão), Preto precisou adotar uma estratégia de abertura mais ampla para compensá-lo. Nas décadas seguintes, o tamanho do komi aumentou, e vimos Preto favorecer cada vez mais formações mais amplas e rápidas baseadas em cantos adjacentes — como a abertura das três estrelas (Sanrensei), a abertura Kobayashi e as aberturas de estilo chinês.
+
+O resultado de tudo isso é que Branco não precisa se preocupar com uma abertura diagonal depois de jogar 2. Na verdade, ele pode até recebê-la de bom grado. Do lado de Preto, a lição é que em geral é uma boa estratégia criar grandes estruturas e tornar a partida o mais ampla possível. Assim, você pode atrair o adversário para dentro da sua esfera de influência e tomar a iniciativa atacando!
+
+## A aproximação imediata
+
+**Diagrama 3** (jogada 4)
+
+[d2-3]
+
+A aproximação imediata em Branco 4 foi uma jogada incomum, que nos últimos tempos tem sido relativamente rara nas partidas dos melhores profissionais.
+
+É muito mais comum que Branco ocupe o último canto vazio, em A ou B. No entanto, Branco 4 não é de modo algum uma novidade, nem é ruim. Lee escolheu Branco 4 de propósito, porque provavelmente Gu não o esperaria.
+
+Como Gu gosta de jogar aberturas de estilo chinês, Lee decidiu seguir outro caminho. Estudar as partidas do adversário, frustrar suas aberturas e seu estilo preferidos e tornar inúteis quaisquer aberturas específicas que ele possa ter preparado fazem parte do metajogo psicológico nas partidas importantes.
+
+**Variante 1** (para Branco 4)
+
+[v2-1]
+
+Branco 1 é a jogada mais comum nesta abertura, embora outras jogadas também sejam possíveis, é claro.
+
+Branco gosta de jogar em 1 por causa da sua relação com Preto A e Branco B. Se Preto se aproximar pelo lado direito, por volta de C, Branco vai fechar o canto com D, e (localmente) a troca é melhor para Branco.
+
+Por isso, em geral é melhor aproximar-se por volta de D, o que significa que Branco pode, até certo ponto, ditar a direção de jogo.
+
+Você pode pensar nisto como uma espécie de abertura de estilo antichinês para Branco.
+
+**Variante 2** (para Branco 4)
+
+[v2-2]
+
+Se em seguida Preto se aproximar por volta de 2, Branco 3 é uma resposta calma. Essas aproximações também poderiam ser em A e B.
+
+Os dois cantos com o ponto 3-4 podem ser considerados miai nesta abertura, e, como os jogadores estão dividindo os dois cantos, esta abertura é bem equilibrada.
+
+Se você não quiser que Preto desenvolva uma grande estrutura, esta abertura pode lhe convir como Branco. Preto 2 em Branco 3 é outra opção, que estudaremos no capítulo 6 (julho).
+
+**Variante 3** (para Branco 4)
+
+[v2-3]
+
+Como Branco tem o apoio de Branco A, pode preferir fazer pinça com 3, como discutimos no capítulo 1 (janeiro).
+
+Propor um joseki taisha com Preto 4 costumava ser a continuação mais popular para Preto, mas recentemente saiu de moda.
+
+Branco normalmente continua com as jogadas de 5 a 11 — ganhando liberdades antes de saltar para fora em 13 —, e o plano de Preto é desenvolver força antes de fazer pinça em 14.
+
+Branco 15 e Preto 16 são ambos naturais, e Branco 17 é um ponto-chave para o ataque e a defesa.
+
+O grupo central de Branco é mais forte do que parece, porque Branco tem um tesuji em B mais tarde. Isso contribuiu para a queda do interesse em jogar Preto 4 nesta abertura.
+
+**Variante 4** (para Branco 4)
+
+[v2-4]
+
+Sondar com Preto 4 é uma estratégia mais interessante e ativa. Preto vai decidir como cuidar da sua pedra em 2 com base em como Branco lidar com Preto 4.
+
+Se Branco fizer pinça com 5, Preto pode considerar abrir mão de 2 para jogar 6 e 8 em sente.
+
+Isso porque Branco forma uma estável extensão de dois com 3 e 5, o que significa que há pouco potencial futuro para atacar 3 depois de tirar Preto 2 dali.
+
+Branco consolida o canto com as jogadas até 9, mas até agora suas pedras estão todas no lado esquerdo. Enquanto isso, Preto está se desenvolvendo rapidamente com 6, 8 e 10.
+
+Preto 6 também pode ser em A, e 8 pode ser em B, mas 6 em C é pior para Preto depois de Branco 9, Preto 8 e Branco D. Depois de Preto 6, se Branco jogar em 9, Preto resiste com D.
+
+**Variante 5** (para Branco 4)
+
+[v2-5]
+
+Se Branco responder a Preto 4 com Branco 5 e 7, Preto não vai sacrificar 2 como fez na variante anterior.
+
+Em vez disso, Preto planeja pressionar com 8 e 10, antes de fazer pinça com 12.
+
+Branco 5 ou 7 também poderia ser em A, mas isso não afeta substancialmente a estratégia de Preto.
+
+Tanto esta variante como a anterior são aceitáveis para os dois jogadores, mas há a sensação de que aqui as coisas estão correndo conforme o plano de Preto, de modo que muitos jogadores prefeririam resistir a este desenvolvimento.
+
+**Variante 6** (para Branco 4)
+
+[v2-6]
+
+Se Branco fizer uma pinça firme em 3, Preto ainda pode fazer uma troca com a contrapinça em 4 e a extensão para 6. Branco deve reforçar o canto com 7, e Preto terá o sente para tomar um ponto grande como 8.
+
+A troca de Preto 2 por Branco 7 é boa para Branco, mas, no conjunto, é como se a ordem das jogadas fosse Preto 6, Branco 5, Preto 4, Branco 3, Preto 2, Branco 7, Preto 8. Branco está muito espesso, mas um pouco lento.
+
+**Variante 7** (para Branco 4)
+
+[v2-7]
+
+Se Branco fizer tenuki para tomar um ponto grande, como 7, Preto pode mobilizar suas pedras e viver no canto imediatamente, com as jogadas de 8 a 14.
+
+Quando a poeira assenta, Branco fica com um muro de aspecto maltratado diante da estável extensão de dois de Preto no lado inferior. Como a escada favorece Preto, o ponto de corte em B também é motivo de preocupação.
+
+Se, em vez de Branco 9, Branco fizer atari em Preto 10, podemos esperar Preto em Branco 9, Branco em Preto 12, Preto em Branco 11, Branco A, Preto B, Branco C e Preto por volta de D.
+
+Preto ficará satisfeito com qualquer dos dois resultados.
+
+Pinças mais soltas, como E ou F, resultam em mais lucro para Branco quando Preto faz a troca com 4 e 6, e é em parte por isso que Branco 3 raramente é jogado no go contemporâneo.
+
+**Variante 8** (para Branco 4)
+
+[v2-8]
+
+A aproximação alta em Preto 2 é outra boa jogada nesta abertura, e pode ser mais fácil de administrar do que a aproximação baixa a um ponto em Branco 3.
+
+Tomar território com Branco 3 é natural, e começar o joseki da avalanche, com as jogadas de Preto 4 a Branco 7, é uma continuação comum para os dois jogadores.
+
+Continuar com leveza em A (com o objetivo de montar em seguida uma formação de estilo chinês com B) leva a uma abertura flexível e rápida para Preto.
+
+Preto também pode seguir o joseki da grande avalanche com C, o que provavelmente resultará num padrão em grande escala que domina o quadrante inferior esquerdo do tabuleiro.
+
+Para Preto, jogar 4 em Branco 7 também seria natural, e a decisão se resume a uma questão de gosto.
+
+**Variante 9** (para Branco 4)
+
+[v2-9]
+
+Mais uma vez, se você não gosta da ideia de Preto desenvolver uma grande estrutura, não há nenhum problema em se aproximar, em vez disso, do canto inferior direito.
+
+Isso tem o efeito (potencialmente) de dividir o tabuleiro em territórios menores, o que pode ser um plano de jogo eficaz para Branco quando há komi.
+
+As jogadas de Branco 3 a Preto 6 levam a uma troca, e Branco pode continuar com qualquer um dos pontos de A a D em seguida. É outra partida.
+
+**Variante 10** (para Branco 4)
+
+[v2-10]
+
+Fazer pinça em Branco 3 (ou 11) é outra possibilidade, que faz uso eficiente de Branco A. Branco 3 visa se conectar pela borda jogando em contato em B, mas Preto 4 frustra esse plano.
+
+Branco 5 é interessante, e Branco se desenvolve rapidamente com as jogadas até 13. Branco 5 foi jogado pela primeira vez por Sonoda Yuichi 9 dan em 2005. Desde então, tornou-se muito popular.
+
+Responder a Branco 5 com Preto em Branco 7 parece natural, mas o contra-hane de Branco em C é surpreendentemente difícil de enfrentar depois. Da mesma forma, Preto 12 permite que Branco atinja o ponto vital em D, de modo que Preto 6 é uma escolha robusta.
+
+Descer para Branco 7 é mais eficiente do que alongar em E, e há muitos caminhos para Preto considerar em seguida. Por exemplo, Preto 8, D e 10 são todos possíveis.
+
+Jogar Branco 5 em Preto 12 também é bom, mas Branco 5 em C não combina com a abertura e leva a um joseki obsoleto.
+
+## Cantos livres são grandes
+
+**Diagrama 4** (jogada 5)
+
+[d2-4]
+
+Como Branco se aproximou em Branco A em vez de reivindicar o canto inferior esquerdo, Preto o reivindicou para si com 5. Na abertura, os cantos livres costumam ser os maiores pontos do tabuleiro.
+
+A colocação de Preto 5 no ponto 5-3, voltado para Branco A, é significativa. Preto visa fazer pinça em Branco A em breve, especialmente se Branco jogar em B em seguida, e Preto 5 está bem posicionado para apoiar essa tática.
+
+**Variante 11** (para Preto 5)
+
+[v2-11]
+
+Jogar em contato por baixo, para garantir o território do canto, também é possível.
+
+O hane em Branco 2 é natural, e conectar solidamente em 4 costuma ser bom neste tipo de situação. Embora Branco ainda não tenha feito uma base para o seu grupo inferior direito, tomar o canto com 6 é muito grande.
+
+Se em seguida Preto fizer pinça no grupo inferior direito de Branco com Preto 7, Branco pode fazer uma contrapinça em 8.
+
+Como agora os dois jogadores têm um grupo não estabilizado, pode-se esperar uma luta em fuga no centro. Nessa luta, nenhum dos jogadores está em desvantagem particular. Lembre-se: *fugir é mais divertido com um amigo*.
+
+Esta seria outra partida.
+
+**Variante 12** (para Preto 5)
+
+[v2-12]
+
+Branco 6 segue o provérbio básico do go: “De um muro de duas pedras, estenda três”.
+
+Isso faz uma base para Branco no lado inferior (completando um joseki), mas Preto poderá tomar o último canto livre com 7.
+
+Preto jogou primeiro em três cantos, de modo que é difícil negar que a abertura de Branco é lenta.
+
+Preto 7 também poderia ser em A ou B, se Preto preferir. Quando Preto joga em 7, está dizendo que o lado esquerdo é mais importante para ele do que o inferior.
+
+**Variante 13** (para Preto 5)
+
+[v2-13]
+
+Se Branco entrar no canto com 8, o plano de Preto é comprimir Branco contra a borda com Preto 9 e deixar a posição de Branco no lado inferior achatada e superconcentrada. Preto também pode jogar as trocas de B a E mais tarde e depois fazer atari em F ou jogar em contato em G.
+
+Se Branco não gostar deste resultado, não vai impedir Preto de fechar o canto com Branco 8. Isso faria de Preto A uma tática eficiente para, na prática, reivindicar o canto numa só jogada.
+
+**Variante 14** (para Preto 5)
+
+[v2-14]
+
+A conexão suspensa em Branco 4 também é possível. É um pouco mais fina do que a conexão sólida, mas também alcança mais longe em direção ao canto inferior esquerdo.
+
+Esta variante foi jogada na segunda partida da 16ª disputa do título Tengen China-Coreia, por Choi Cheolhan 9 dan e Chen Yaoye 9 dan. Choi jogou Branco 4 naquela partida, e seguiu-se a sequência até Preto 11.
+
+Preto 5 foi uma jogada estratégica e flexível (A também é possível). Depois de Branco 6, a extensão de dois em 10 e o contato em Preto 11 eram miai para Preto.
+
+Esta abertura é aceitável para os dois jogadores.
+
+## Não troque de cavalo no meio do rio
+
+**Diagrama 5** (jogadas 6–8)
+
+[d2-5]
+
+Como Preto não respondeu (localmente) a Branco A, era natural tirar uma mordida do canto com a jogada de contato em 6. Preto completou o fechamento de canto em 7, e Branco tomou um ponto grande com 8, mas esta última foi uma jogada duvidosa. Em vez de jogar no lado esquerdo, Branco deveria ter continuado o que havia começado na parte inferior direita. Depois de Branco 8, a abertura ficou ligeiramente melhor para Preto.
+
+**Variante 15** (para Branco 6)
+
+[v2-15]
+
+Se Branco entrar no canto inferior esquerdo com 1, Preto vai trocar território por força com as jogadas de Preto 2 a Branco 5. Essas trocas dão apoio ao ataque de pinça de Preto em 6.
+
+Preto não deve se preocupar demais por dar dinheiro vivo a Branco no canto inferior esquerdo, porque Branco A está dentro da esfera de influência de Preto, de modo que Preto pode esperar um retorno sobre o seu investimento nesta parte do tabuleiro.
+
+**Variante 16** (para Branco 8)
+
+[v2-16]
+
+Continuar no canto inferior direito seria melhor para Branco.
+
+Quando Preto faz tenuki, como na parte inferior direita, Branco pode continuar em 1 ou em A.
+
+Depois de Branco 3, Branco pode considerar B e C como miai, e a abertura está igual.
+
+## A estratégia sempre prevalece sobre a tática
+
+**Diagrama 6** (jogadas 9–11)
+
+[d2-6]
+
+Gu voltou ao canto inferior direito com as jogadas de Preto 9 a 11, e a abertura já favorecia ligeiramente Preto. Preto 11 é uma jogada relativamente moderna, que deixa os dois grupos da parte inferior direita numa situação estável por enquanto.
+
+Do ponto de vista de Branco, suas três pedras estão seguras, porque A e B são miai. Do ponto de vista de Preto, jogar 11 em C provoca Branco B, e Preto ainda ficará em gote se completar sua forma em D.
+
+Essa jogada flexível e de ritmo rápido ilustra o princípio de que a estratégia do tabuleiro inteiro deve sempre preceder a tática local. Táticas que não servem a uma estratégia mais ampla são vazias e podem ser desastrosas.
+
+**Variante 17** (para Preto 11)
+
+[v2-17]
+
+Se Preto jogar em 1, Branco vai estender com prazer até 2, como parte do fluxo natural do jogo.
+
+Branco 2 limita o potencial do fechamento de canto de Preto na parte inferior esquerda (marcado), de modo que Preto não quer dar a Branco o impulso para jogar ali, se puder evitar.
+
+Preto gostaria de tomar em seguida o ponto grande em 3, mas então Branco pode desenvolver o lado direito enquanto ataca com as jogadas de 4 a 8.
+
+Depois de Branco 16, o resultado é ligeiramente melhor para Branco.
+
+Preto também poderia fazer forma com A, em vez de 3, mas então Branco usaria o sente para se aproximar em B. Os dois resultados são satisfatórios para Branco.

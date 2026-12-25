@@ -1,0 +1,333 @@
+# Julho (5): Às vezes o triângulo vazio é poderoso
+
+**Diagrama 17** (jogadas 103–112)
+
+[d6-17]
+
+Era cedo demais para salvar as três pedras de Branco com o atari em 104. Branco deveria ter simplesmente conectado em 108. Saltar para Preto 107 foi muito incisivo e puniu os erros de Branco em 104 e 106.
+
+Conectar em Branco 108 costuma ser uma boa ideia, porque salva duas pedras ao mesmo tempo que ameaça cortar em Preto 109, e faz boa forma com as jogadas até 111. No entanto, depois das trocas de Branco 104 a Preto 107, Branco 108 deveria ter sido em 110. Preto ganhou uma oportunidade de se recuperar jogando 109 em A. Infelizmente, desperdiçou a chance com Preto 109.
+
+O triângulo vazio em Branco 112 foi uma jogada brilhante, que reverberou por todo o tabuleiro, e os grupos marcados de Preto ficaram boiando na sua esteira. Branco 112 impediu a escada que começa em B e, ao mesmo tempo, tornou C e D miai.
+
+Na abertura, fazer boa forma costuma ser mais importante em termos de eficiência, mas no meio de jogo a questão mais importante é se uma jogada funciona ou não. Se uma leitura cuidadosa revelar um ponto-chave em que diferentes sequências se sobrepõem, você deve jogar ali, a despeito de quaisquer sensibilidades estéticas.
+
+**Variante 103** (para Branco 104)
+
+[v6-103]
+
+Em vez de Branco 104 na partida (em 3 nesta variante), Branco deveria ter simplesmente conectado em 1.
+
+Preto não tem nada melhor que 2, porque o seu grupo ficou inflexível.
+
+Se Branco continuar com 3 e 5, não é especialmente difícil para Preto salvar o seu grupo marcado com triângulos com A, mas o grupo central de Preto (marcado com quadrados) ainda ficará fraco depois.
+
+Continuando...
+
+**Variante 104** (para Branco 104)
+
+[v6-104]
+
+Empurrar em Branco 7 é severo e, se Preto bloquear em 8, vai ter muito trabalho com as jogadas de Branco 11 a Preto 18.
+
+O grampo de Branco em 19 captura as pedras marcadas de Preto, o que dá a Branco uma vantagem firme.
+
+Se Preto cortar em A, Branco vai fazer um contra-atari com B.
+
+**Variante 105** (para Branco 104)
+
+[v6-105]
+
+Bater em retirada para Preto 8 é uma resposta mais equilibrada. Os dois jogadores querem tomar o sente para jogar perto de A, mas Preto não está completamente vivo depois de Branco 11.
+
+Preto pode viver jogando 12 no ponto de 20, o que torna B e C miai, mas Branco vai tomar o sente e pressionar em A.
+
+A combinação de Preto de 12 a 16 envolve um tesuji de sacrifício para tomar o sente. Branco deve cortar com 13 e 15, mas Preto acaba conseguindo pôr o chapéu em 18.
+
+Branco obtém compensação com 19, e Preto precisa viver com 20. Depois de Branco 21, o resultado é um pouco melhor para Branco.
+
+Se Branco cortar em B, Preto pode viver com as jogadas de C a E. No entanto, se Preto deixar de se defender com 20, Branco vai golpear em F e capturar o grupo de Preto.
+
+**Variante 106** (para Preto 107)
+
+[v6-106]
+
+Em vez de Preto 107 na partida, também é concebível cortar em 1, mas Branco pode resistir com o hane em 2.
+
+Se Preto continuar com 3 e 5, vai se ver em sérios apuros depois de Branco 6.
+
+**Variante 107** (para Preto 107) – 9 em a; 16 em 8
+
+[v6-107]
+
+Resistir com Preto 3 a 7 também é concebível, mas começar um ko com Branco 12 é uma defesa dura.
+
+Preto precisa responder em 15, mas o ko ainda é um grande fardo para Preto.
+
+Branco tem uma fábrica de ameaças de ko no canto inferior direito, porque pode ameaçar capturar as pedras marcadas de Preto. Preto continua em sérios apuros.
+
+Se, em vez de Preto 15, Preto terminar o ko conectando no ponto de Branco 8, Branco vai alongar em 15 e capturar o grupo inferior esquerdo de Preto.
+
+**Variante 108** (para Branco 108)
+
+[v6-108]
+
+Branco deveria conectar em 1 em vez de 3 (108 na partida), e Preto vai cortar em 2.
+
+No entanto, conectar em Branco 3 é uma jogada excessiva, porque Preto 4 faz miai de A e B, e as coisas ficam difíceis.
+
+Se Branco saltar para C em seguida, Preto vai tirar uma liberdade com D, ajudando indiretamente as suas pedras marcadas.
+
+**Variante 109** (para Branco 108)
+
+[v6-109]
+
+Em vez de salvar as pedras marcadas, como na variante anterior, Branco deveria simplificar a partida com 3 e 5.
+
+Preto pode capturar em 4, mas a partida como um todo continua boa para Branco, porque Preto não ganhou nada depois de cortar em A.
+
+**Variante 110** (para Preto 109)
+
+[v6-110]
+
+Em vez de conectar solidamente em A (Preto 109 na partida), alongar para fora com 1 é mais flexível.
+
+Se Branco tentar resistir em 2 e 4, Preto pode contra-atacar com 5.
+
+Como você pode ver, Branco vai perder a corrida de liberdades com as jogadas até Preto 15. Portanto, Branco 2 e 4 são jogadas excessivas.
+
+**Variante 111** (para Preto 109)
+
+[v6-111]
+
+Se Branco empurrar e cortar com 6 e 8, reforçar em Preto 11 é a jogada certa, e Preto sai ganhando na troca das pedras marcadas.
+
+Se, em vez de Preto 11, Preto conectar no ponto de Branco 12, Branco vai cortar em A. Isso faz miai de Preto 11 e B, de modo que o grupo inteiro de Preto vai morrer.
+
+**Variante 112** (para Preto 109)
+
+[v6-112]
+
+O salto de cavalo em Branco 6 também é concebível. Se Preto apenas empurrar em 7, Branco pode cortar com 10 e 12.
+
+Empurrar em Preto 13 é melhor do que cortar no ponto de Branco 14, mas o resultado depois de 14 favorece Branco. Preto pode fazer melhor que isso.
+
+Preto pode considerar curvar em A em vez de 7, mas Branco ainda vai cortar com as jogadas de 10 a 12, e o resultado será parecido.
+
+**Variante 113** (para Preto 109)
+
+[v6-113]
+
+Jogar em contato em Preto 7 é um tesuji astuto, que ajuda Preto a passar pelo aperto.
+
+Preto vai ficar contente em atravessar a tempestade e viver confortavelmente com as jogadas até 13.
+
+**Variante 114** (para Preto 109)
+
+[v6-114]
+
+Se Branco fizer atari em 10, o hane em Preto 11 é a resposta certa.
+
+Branco ainda consegue capturar as seis pedras de Preto com as jogadas até Branco 18, mas já perdeu sete pedras no centro.
+
+Além disso, Preto tem o sente para jogar em 19, de modo que o resultado é muito decepcionante para Branco.
+
+**Variante 115** (para Preto 109)
+
+[v6-115]
+
+Conectar com calma em Branco 4 também é possível.
+
+No entanto, Preto pode capturar as pedras de corte marcadas de Branco com Preto 5 e 7, e o ataque de Branco perde o fôlego sem ganhar nada.
+
+**Variante 116** (para Preto 109)
+
+[v6-116]
+
+Se Branco jogar em contato em 2, Preto pode isolar as pedras marcadas de Branco com Preto 3 e 5.
+
+Esta variante também é boa para Preto.
+
+**Variante 117** (para Preto 109)
+
+[v6-117]
+
+A melhor resposta de Branco é conectar primeiro em 2, antes de conectar em 4.
+
+Cortar com Branco 8 e 10 prepara uma troca dos grupos marcados, e Preto 11 é necessário para evitar ser apanhado numa escada.
+
+Branco pode espremer Preto em sente com as jogadas de Branco 12 a 20, e depois tomar um ponto grande com 22.
+
+A partida fica um pouco melhor para Branco depois de 22, mas Preto está satisfeito com as negociações.
+
+Depois que Preto captura as pedras marcadas de Branco, fica bem espesso e poderoso no centro, o que significa que vai poder atacar Branco em A em breve.
+
+Branco vai aguentar o ataque, porque ainda pode jogar em contato em B no canto, mas Preto vai tirar lucro.
+
+Se Branco quiser fortalecer seu grupo do lado direito depois de Preto 21, pode jogar em sente as trocas de C a F e depois jogar A. No entanto, Branco A não é bem sente, por isso Preto vai jogar no ponto de Branco 22. Saltar para o ponto de Branco 22 é melhor do que C.
+
+**Variante 118** (para Branco 112)
+
+[v6-118]
+
+Saltar para Branco 1 cria uma forma mais agradável do que o triângulo vazio em A (112 na partida).
+
+Se Preto conectar em 2, Branco ainda vai conseguir cortar e capturar com as jogadas de 3 a 9, e a partida estará praticamente encerrada.
+
+No entanto, Preto 2 é um erro, e Preto pode fazer melhor...
+
+**Variante 119** (para Branco 112)
+
+[v6-119]
+
+Preto 2 e 4 constituem uma resposta poderosa, e as pedras marcadas de Branco no centro são capturadas com as jogadas até Preto 10.
+
+Depois de Preto 10, A e B são miai.
+
+Esta variante mostra por que Branco não fez forma com 1 na partida.
+
+## Quem vence pode ser generoso
+
+**Diagrama 18** (jogadas 113–124)
+
+[d6-18]
+
+O contato em Preto 113 foi uma sondagem no momento certo. Gu Li passou muito tempo pensando nesta fase e acabou conseguindo minimizar os danos com essa jogada, mas não havia como resolver completamente a crise.
+
+Fazer a troca com Branco 114 foi uma excelente resposta, e de Preto 115 a Branco 120 a sequência foi de mão única. Depois de Branco 120, Preto 121 e Branco 122 eram miai, de modo que Preto continuava em apuros.
+
+Os jogadores trocaram as pedras marcadas com Preto 121 e Branco 122, mas Branco ganhou muito mais que Preto. Branco não apenas tirou lucro com 122: também tornou poderoso o seu grupo do lado direito. Ficou mais fácil para ele acossar o canto inferior direito de Preto com A. Lembre-se de que a espessura ainda rende no final.
+
+Invadir em Preto 123 foi mais agressivo do que pôr o chapéu em B, mas era apropriado nas circunstâncias. Preto estava atrás, por isso precisava complicar a partida.
+
+Fazer um peep em Branco 124 foi típico do estilo de jogo de Lee Sedol. Ele não costuma recuar nem evitar a luta, a menos que as circunstâncias sejam desesperadoras.
+
+Neste caso, porém, ele deveria ter avaliado a situação com mais calma. Branco estava vencendo por alguns pontos no tabuleiro (sem contar o komi) antes de Preto 123, de modo que podia se dar ao luxo de ser generoso.
+
+Quando Lee Changho, 9 dan, estava no auge, era muito bom em liquidar esse tipo de partida “ganha”. Ele usava seu grande julgamento posicional e sua técnica para simplificar as partidas e manter a vantagem quando estava à frente. Cedia pontos de bom grado para garantir uma vitória certa.
+
+Por isso, quase nunca perdia uma partida quando estava à frente desse jeito, e muitos dos seus adversários desistiam das partidas com bastante facilidade, mesmo estando apenas um pouco atrás.
+
+A reputação de Lee Changho era tal que os outros jogadores perdiam o espírito de luta quando estavam atrás.
+
+Em vez de Branco 124, Branco deveria ter sacrificado Branco C jogando em contato em D, em troca de uma partida mais clara.
+
+**Variante 120** (para Preto 113)
+
+[v6-120]
+
+O hane em Preto 1 não funciona tão bem quanto o contato em A (113 na partida).
+
+Branco vai atravessar com 2 e 4, e Preto não pode se dar ao luxo de formar uma junta de bambu com 5.
+
+O beliscão em Branco 6 é um tesuji decisivo, e Preto não consegue salvar suas pedras marcadas à direita depois de Branco 10.
+
+**Variante 121** (para Preto 113)
+
+[v6-121]
+
+Se Preto tentar salvar as pedras marcadas com 9, Branco 10 faz miai de Preto 11 e Branco 12.
+
+Branco consegue sair com 12 e 14, e as pedras de Preto no centro ficam em sérios apuros.
+
+**Variante 122** (para Preto 113)
+
+[v6-122]
+
+Ao que parece, Gu errou na leitura da continuação quando jogou em Preto A (109 na partida).
+
+Antes, ele pensou que Branco sairia com 6 e 8, e que a luta seria jogável para Preto com as jogadas até 13.
+
+No entanto, como vimos na variante anterior, Branco pode beliscar em B em vez de empurrar em 6. Quando Gu encontrou essa jogada (depois de Branco C), já era tarde demais.
+
+**Variante 123** (para Preto 113)
+
+[v6-123]
+
+A troca de Branco 6 por Preto 7 preenche liberdades de Branco, de modo que ele já não pode beliscar em 8 depois de Preto 7.
+
+Quando as liberdades são poucas, é preciso muito cuidado para não preenchê-las sem um bom motivo.
+
+Preto vence a corrida de liberdades com 11.
+
+**Variante 124** (para Preto 113)
+
+[v6-124]
+
+Preto pode considerar conectar em 5.
+
+O resultado depois de Branco 8 será uma troca bem parecida com a da partida real.
+
+No entanto, a sequência da partida foi um pouco melhor para Preto, porque a troca de A por B beneficiou Preto.
+
+**Variante 125** (para Preto 113)
+
+[v6-125]
+
+Se Preto apenas fizer forma com 1 (ou A, ou B), Branco pode conectar suas pedras com 2.
+
+O grupo marcado de Preto está em perigo depois de Branco 4.
+
+**Variante 126** (para Branco 114)
+
+[v6-126]
+
+Quando Preto sonda em Preto A, empurrar em Branco 1 parece uma jogada forte, mas é excessiva.
+
+Preto pode reforçar o seu ponto de corte enquanto ataca com 2, e pode contra-atacar com as jogadas de 4 a 8.
+
+As pedras marcadas de Branco no centro ficam pesadas e isoladas.
+
+**Variante 127** (para Branco 114)
+
+[v6-127]
+
+Se Branco alongar em 5, Preto pode conectar em 6, e a partida fica complicada.
+
+Preto pode sair com Preto A mais tarde, e também pode tentar conectar as pedras marcadas no lado esquerdo.
+
+Acima de tudo, o território de Branco no lado esquerdo provavelmente vai ser danificado ou destruído, de modo que esta é uma maneira extremamente arriscada de jogar.
+
+**Variante 128** (para Branco 120) – 11 em a
+
+[v6-128]
+
+Seria gula salvar as pedras marcadas com Branco 1 em vez de alongar até o ponto de Preto 2 (Branco 120 na partida).
+
+Preto 2 e 4 são jogadas robustas, que preenchem as liberdades de Branco, e Preto consegue virar a partida com as jogadas até 12.
+
+Branco ainda pode salvar o seu grupo do centro jogando em A, mas a perda no centro já é considerável.
+
+**Variante 129** (para Branco 124)
+
+[v6-129]
+
+Considerando a sua vantagem na partida, Branco deveria ter sacrificado Branco A jogando em contato em 1.
+
+O resultado líquido da troca com as jogadas até Branco 9 é uma perda de aproximadamente 4 a 5 pontos para Branco, mas Branco pode suportar essa perda e ainda tem uma vantagem confortável com o komi.
+
+É uma maneira mais segura e melhor de vencer do que se meter numa perigosa troca de socos com Preto.
+
+Em vez de Branco 1, pôr o chapéu em B deixa Branco um pouco fino. Mesmo quando se sacrifica, é preciso jogar com firmeza.
+
+**Variante 130** (para Branco 124)
+
+[v6-130]
+
+Vamos avaliar a posição depois que Branco sacrifica Branco A.
+
+**Preto:**
+
+Parte superior direita: 55, lado inferior: 24 e centro: 16.
+
+Total: *95 pontos*.
+
+**Branco:**
+
+Lado esquerdo: 59, lado direito: 33 e komi: 7,5.
+
+Total: *99,5 pontos*.
+
+É a vez de Branco, de modo que Branco está vencendo com bastante folga, mesmo depois do sacrifício.
+
+Se você percorrer o tabuleiro com os olhos depois de Branco B (9 na variante anterior), vai ver que todos os grupos de Branco são fortes e não há onde Preto possa criar problemas ou se recuperar. A vantagem de Branco é sólida.

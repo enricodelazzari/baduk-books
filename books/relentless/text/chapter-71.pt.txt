@@ -1,0 +1,393 @@
+# Agosto (2): Divida e faça tenuki para tomar um ponto enorme
+
+**Diagrama 5** (jogadas 16–19)
+
+[d7-5]
+
+Como vimos na seção anterior, Preto A visava jogar em seguida em B ou em Branco 18.
+
+Nesta abertura, dividir o lado direito com Branco 16 era mais importante do que jogar em 18, mas 18 também era grande. Branco trocou 16 por Preto 17 antes de voltar ao canto superior esquerdo para tomar o ponto enorme em Branco 18.
+
+Depois de Branco 18, era como se Branco tivesse jogado 16 em 18 e a partida tivesse prosseguido com Preto 17 e Branco 16. Nessa transposição, Preto 17 e Branco 16 são ambos jogadas ruins, mas Preto não conseguiu estabelecer um moyo ideal em B. Essa estratégia avançada só deve ser usada com parcimônia, como um meio de tomar um ponto enorme como Branco 18.
+
+Em seguida, Lee optou por deslizar até Preto 19, mas essa jogada foi um tanto duvidosa.
+
+**Variante 20** (para Branco 16)
+
+[v7-20]
+
+Descer em Branco 1 é muito grande e importante, mas Preto ficará felicíssimo em formar um moyo ideal no lado direito com 2.
+
+Preto 2 une os dois fechamentos marcados e faz com que a força deles ressoe por todo o lado direito. Em vez de Preto 2, A também é uma excelente jogada.
+
+Criar uma formação ideal só ajuda se você souber usá-la com eficácia.
+
+Quando Preto monta um grande moyo com 2, seu plano é provocar Branco a invadir e então tomar a iniciativa atacando — convertendo o moyo ainda difuso em território e colhendo benefícios em outros lugares.
+
+Se Branco não invadir, Preto acabará assegurando um enorme território à direita.
+
+Vamos examinar algumas continuações práticas...
+
+**Variante 21** (para Branco 16)
+
+[v7-21]
+
+Branco 3 é o lugar mais fácil para invadir e visa formar uma base no lado direito (com A ou B) ou entrar no canto (com C ou D).
+
+Dar um chute com Preto 4 e apertar o cerco com 6 é uma combinação pragmática, que frustra os dois objetivos de Branco. Os livros de go costumam dizer que não se deve dar o chute em Preto 4, a não ser que você vá jogar em seguida em E ou em Branco 9.
+
+O motivo pelo qual Preto 4 é desaconselhado é que o contato em Branco 7 costuma ajudar Branco a fazer forma enquanto pressiona Preto contra a borda. Essa tática pode ser eficaz quando a posição de Preto no lado direito já é bastante apertada e pequena, ou quando encerra Preto no canto.
+
+Nesta variação, porém, ela ajuda Preto a consolidar território no lado direito e o deixa com o sente para tomar o ponto grande em 14.
+
+**Variante 22** (para Branco 16)
+
+[v7-22]
+
+Voar para fora com Branco 7 é mais refinado do que o contato em Preto 8 (variação anterior).
+
+Essa jogada preserva a possibilidade de invadir em A mais tarde e mantém o sente (ajudando a impedir o Preto 14 da variação acima).
+
+Preto 8 é o ponto vital — você pode perceber isso notando que Branco pode trocar B por C a qualquer momento.
+
+Depois de Preto 10, D e E são miai para Branco, e ele também pode desenvolver o seu grupo fazendo pressão em F. Branco tem bastante mobilidade e tempo para tomar um ponto grande como G.
+
+**Variante 23** (para Branco 16)
+
+[v7-23]
+
+O salto de cavalo em Preto 6 ainda é um bom ponto, mas Branco terá liberdade para se estabilizar no canto com 7 e 9.
+
+Preto pode cortar com as jogadas de 12 a 18, mas Branco viverá no canto em sente com as jogadas até Preto 22.
+
+À primeira vista, o resultado parece razoável para os dois jogadores, mas o problema para Preto é que Branco pode jogar de A a C mais adiante. Essa possibilidade é extremamente irritante.
+
+**Variante 24** (para Branco 16)
+
+[v7-24]
+
+O pilar de ferro em Preto 4 é uma maneira consagrada de atacar e é outro caminho para Preto.
+
+Branco pode deslizar até 5, e Preto 6 é a melhor resposta quando Branco já tem uma pedra em 3. Se Preto jogar em contato em A, Branco meterá uma cunha em Preto 6 e será difícil para Preto cortar em B, dada a presença de Branco 3.
+
+Sair com Branco 7 é natural, e é outra partida.
+
+Em vez de Branco 5, Branco também pode jogar em contato em Preto 6 e empregar as táticas que vimos na variação anterior.
+
+**Variante 25** (para Branco 16)
+
+[v7-25]
+
+Se Preto fizer pinça em 4, deslizar até Branco 5 é uma boa maneira de cuidar do grupo de Branco nesta partida, porque o lado direito de Preto é bem aberto e amplo, e o centro não é particularmente interessante.
+
+Se Preto jogar no lado direito, Branco ainda pode saltar para fora com A mais tarde. Por outro lado, se Preto selar o centro em A ou B, Branco pode avançar mais para dentro do lado direito.
+
+Jogar Branco 5 em A é possível se o centro for importante.
+
+**Variante 26** (para Branco 16) – 24 em 13
+
+[v7-26]
+
+Branco ainda pode considerar a aproximação submarino em 3, mas a pedra de Preto em Preto A torna a posição de Preto mais forte e mais compacta do que quando analisamos essa tática no capítulo 5 (maio) (naquela partida, Preto A estava em B).
+
+Se Branco cortar em 7, Preto pode lutar de modo severo com 12 e 14. Branco tem de trocar 25 por Preto 26 para impedir a escada de Preto em Branco 25.
+
+Depois da ameaça de ko de Branco em 31, Preto pode jogar 32 e 34. O grupo de Branco está pesado, com apenas meio olho.
+
+**Variante 27** (para Branco 16)
+
+[v7-27]
+
+Sendo assim, Branco deve fazer as pazes com o tesuji em 7.
+
+A troca até Preto 16 é razoável para os dois jogadores. Branco pode pensar em A ou B (ou em tenuki) a seguir.
+
+A posição de Preto à direita está se solidificando, por isso ele ficará satisfeito com esse resultado.
+
+Você já assimilou esse padrão quando analisamos a aproximação submarino no capítulo 5 (maio).
+
+**Variante 28** (para Branco 18)
+
+[v7-28]
+
+Na partida, Branco desceu até Preto 2 (jogada Branco 18).
+
+Se, em vez disso, Branco estender até 1, o que é normal, Preto desenvolverá o lado superior com 2 e 4.
+
+É outra partida, mas parece que Gu achou que a partida como foi jogada era melhor para Branco.
+
+Se Branco não reforçar em A em seguida, Preto planeja continuar com as jogadas de B a D. Estudamos essa tática em detalhe no capítulo 6 (julho).
+
+Da perspectiva de Preto, fazer pressão com as jogadas de B a D e a contrapinça em E são miai.
+
+**Variante 29** (para Preto 19)
+
+[v7-29]
+
+Em vez de deslizar até A, Preto deveria ter usado o lance 19 da partida para fazer pinça em 1. Branco dará um chute em 2 a seguir.
+
+Na Variante 7, dissemos que Branco responderia a Preto 3 jogando no ponto de Branco 6.
+
+A diferença agora é que Branco quer atacar com mais severidade e estabilizar o seu grupo no lado inferior, em vez de começar uma luta em fuga na qual Branco B poderia acabar envolvido mais tarde.
+
+Preto 5 funciona bem com 1 para manter a pressão, mas Preto fica um pouco pesado, e Lee não gostou disso.
+
+**Variante 30** (para Preto 19)
+
+[v7-30]
+
+No entanto, Preto também pode pensar em ignorar Branco 2 e jogar no lado superior com Preto 3.
+
+Se Branco estender até 4, Preto pode desenvolver a área superior direita com 5 e 7.
+
+É outra partida, e Preto ainda pode ter em vista voltar mais tarde e se erguer em A.
+
+**Variante 31** (para Preto 19)
+
+[v7-31]
+
+Sufocar Preto A com Branco 4 também é muito grande, mas é um pouco lento demais.
+
+Preto fará pinça em 5, e a sequência até 9 é ativa para Preto.
+
+Branco está sob ataque, e a grande estrutura de Preto no lado superior se converterá em território sólido, enquanto Branco se debate no centro.
+
+**Variante 32** (para Preto 19)
+
+[v7-32]
+
+Se Preto tentar punir o tenuki de Branco fazendo pinça imediatamente em Preto 1, Branco fará tenuki outra vez e tomará outro ponto grande com 2.
+
+A jogada de chapéu solto em Preto 3 é uma boa continuação e torna mais difícil para Branco sacrificar Branco B com eficiência. Em comparação com o chapéu justo em A, a ideia é bem parecida com *a pinça solta desestimula o sacrifício*, que discutimos um pouco antes.
+
+Porém, Branco 4 também é grande, porque reduz o moyo de Preto e, ao mesmo tempo, deixa pendurada uma corda salva-vidas que Branco pode usar em 6.
+
+Como Branco ainda tem aji em torno de 6 (por exemplo, C e D são miai), este resultado é ligeiramente melhor para Branco.
+
+Se, em vez de Preto 5, Preto reforçar o canto em E, Branco reduzirá o lado direito de Preto com F. As pedras de Preto ficam superconcentradas, por isso ele não ficará satisfeito.
+
+## Conheça o inimigo e conheça a si mesmo
+
+**Diagrama 6** (jogadas 20–23)
+
+[d7-6]
+
+Quando deslizou em Preto A, Preto fortaleceu o seu grupo inferior esquerdo, de modo que estender até Branco 20 foi natural. Branco 20 também enfraqueceu o fechamento de canto de Preto e preparou uma continuação brilhante em Branco 22.
+
+Se Branco tivesse usado o lance 22 para estender até B, Preto ainda teria em vista pressionar Branco contra a borda mais tarde, com as jogadas de C a E. Ao jogar em contato em Branco 22, Branco pôs o plano de Preto em curto-circuito.
+
+Em *A arte da guerra*, Sun Zi diz: “Conheça o inimigo e conheça a si mesmo, e você poderá travar cem batalhas sem perigo.” A palavra *inimigo* é um pouco exagerada quando se trata de go, mas a ideia continua válida.
+
+No go, é muito importante considerar o que o adversário quer, além do que você quer. Ter esse tipo de empatia ajudará você a antecipar os planos do adversário e a jogar uma partida mais sensata e equilibrada. Também ajudará você a vencer mais partidas.
+
+Depois de saber o que o adversário quer, você pode pensar se deve permiti-lo ou se deve resistir. O melhor não é resistir sempre, nem ceder sempre. Uma estratégia adequada só pode ser definida a partir da compreensão da posição atual. Isso faz parte de conhecer a si mesmo.
+
+O hane por baixo em Preto 23 foi muito incomum, mas Lee não esperava um bom resultado depois de 23 em F.
+
+**Variante 33** (para Branco 20)
+
+[v7-33]
+
+Trocar Branco 1 por Preto 2 ajuda Preto e enfraquece o grupo marcado de Branco.
+
+Branco ainda não sabe ao certo se será melhor jogar em 1 ou em A, por isso deve adiar essa decisão para mais tarde, se possível.
+
+**Variante 34** (para Preto 21)
+
+[v7-34]
+
+Se Preto estender no lado direito até 1, em vez de estender até 21, como na partida, Branco jogará no lado superior com 2.
+
+As pedras marcadas de Preto eram leves, mas começam a ficar pesadas quando Branco as cerca em grande escala, porque a área é grande demais para que Preto simplesmente as descarte.
+
+Até pedras leves podem ficar pesadas se você as cercar dentro de uma esfera de influência grande o suficiente.
+
+O corolário disso é que cuidar de pedras fracas com leveza não é apenas questão de jogar tesuji engenhosos, mas também de julgamento sobre o tabuleiro inteiro e de estratégia.
+
+**Variante 35** (para Branco 22)
+
+[v7-35]
+
+Em vez do Branco 22 da partida, estender até 1 é o normal, mas é prosaico demais.
+
+Preto ficará contente em assegurar o território do canto com 2 e continua tendo em vista encerrar Branco mais tarde com as jogadas de A a C.
+
+**Variante 36** (para Branco 22)
+
+[v7-36]
+
+Deslizar até Branco 1 vai na direção errada, porque provoca Preto a fazer pinça em 2 ao mesmo tempo que forma uma base.
+
+A direção de jogo exige que Branco jogue agora no lado direito, em vez de reforçar um grupo que já está forte.
+
+**Variante 37** (para Preto 23)
+
+[v7-37]
+
+Depois do hane em Preto 1, descer até 3 permite a Branco curvar com força em 4.
+
+Se Preto empurrar de volta com as jogadas de 5 a 9, Branco escavará o território do canto com 10 e 12.
+
+Este resultado é desesperador para Preto, por isso ele deveria jogar 5 em A; mas isso permite a Branco barrar o centro com B.
+
+**Variante 38** (para Preto 23)
+
+[v7-38]
+
+Como alternativa à variação anterior, Branco também pode deslizar com 4.
+
+Se Preto invadir em 5, Branco revidará com 6.
+
+Esta variação também é jogável para Branco.
+
+Se Preto continuar com o hane em A, Branco jogará em contato em B e responderá a Preto C fazendo a protuberância em D. Isso faz miai de E e F.
+
+**Variante 39** (para Preto 23)
+
+[v7-39]
+
+Depois de trocar Preto 1 por Branco 2, tentar defender o canto com Preto 3 é de uma descoordenação patética.
+
+Branco pode trocar 4 por Preto 5 em sente e então curvar em Branco 6.
+
+O canto de Preto está se dobrando sobre si mesmo até virar um monte amarrotado.
+
+**Variante 40** (para Preto 23)
+
+[v7-40]
+
+Adotar uma postura mais defensiva com Preto 3 também é possível.
+
+Essa forma defende o território do canto com eficácia, mas Branco pode estabilizar o seu grupo à direita em sente com as jogadas até Preto 9.
+
+Como Preto fica muito espesso e poderoso na parte inferior direita, Branco usará o sente para jogar em contato em 10 e ajudar as suas pedras marcadas.
+
+A sequência de Branco de 2 a 10 flui sem falhas, e ele ficará satisfeito com esse desenvolvimento.
+
+## Seja como a água
+
+**Diagrama 7** (jogadas 24–35)
+
+[d7-7]
+
+*Esvazie a mente, seja amorfo, sem forma — como a água. Se você põe água numa xícara, ela se torna a xícara; se põe água numa garrafa, ela se torna a garrafa; se a põe num bule, ela se torna o bule. A água pode fluir — ou pode golpear. Seja água, meu amigo.*
+
+—Bruce Lee, *A jornada de um guerreiro*
+
+A forma era muito incomum, mas Branco 24 se adequava bem à situação e fazia miai de Preto 25 e Branco 26. O alongamento de Preto em 25 foi inesperado, e a variação até 35 nunca tinha sido vista no go profissional.
+
+Bloquear em Preto 27 foi natural, porque garantia que as pedras de Branco ficassem cortadas junto com as de Preto. Isso ajudou Preto a extrair de Preto A o máximo valor possível.
+
+Alongar até Preto 35 parecia pequeno, mas era importante, porque era o ponto vital para a forma de olho e era também sente reverso. As pedras fluíram numa sequência natural composta pelas melhores jogadas.
+
+A causa e o efeito (e as implicações) dos princípios e táticas fundamentais do go dão às pedras uma tendência natural a fluir. Quando você tem um domínio razoável dos princípios e técnicas básicos, o seu foco se estreita para o possível, e não para o impossível, e padrões semelhantes se repetem várias e várias vezes.
+
+Praticamente toda situação local tem uma ou mais boas continuações, e quando uma série de boas jogadas se encadeia, formando uma sequência, chamamos isso de fluxo natural. O primeiro passo para encontrar o seu fluxo é prestar atenção à progressão das pedras enquanto você joga ou reproduz partidas. O segundo é esforçar-se para harmonizar o fluxo com o tabuleiro inteiro, escolhendo de forma adequada entre os muitos caminhos.
+
+As situações complicadas, que a maioria dos jogadores chama de “luta”, têm o seu próprio fluxo, senso de equilíbrio e beleza. Fluir com naturalidade não significa ser sempre gentil e pacífico, porque às vezes o natural é cortar, resistir ou capturar. Lembre-se sempre de que a água pode fluir — ou pode golpear.
+
+**Variante 41** (para Branco 24)
+
+[v7-41]
+
+O hane em Branco 1 não funciona, porque Preto pode trocar 2 por Branco 3 antes de conectar em Preto 4, e a escada que começa em A favorece Preto.
+
+Depois que Branco joga 1 no ponto de 3 (24 na partida), conectar em B parece natural, mas permite a Branco se estabilizar confortavelmente com 1, Preto 4 e Branco A. A porta está aberta no canto inferior direito e Branco pode deslizar até C a qualquer momento, de modo que o território do canto é pequeno.
+
+**Variante 42** (para Preto 27)
+
+[v7-42]
+
+Bater em retirada com Preto 1 é brando demais. Branco pode estabelecer uma excelente posição no lado inferior com 2.
+
+Em termos dos fundamentos da forma, Preto A está desperdiçado, porque Branco 2 e as pedras marcadas perfuram em cheio a conexão de Preto A com 1 e B.
+
+Ao bloquear com Preto 1 no ponto de Branco 2 (Preto 27 na partida), Preto consegue cortar o grupo de Branco em pedaços e garantir que Preto A trabalhe duro, mesmo que acabe sendo capturado.
+
+No nível mais fundamental, o go consiste em conectar as suas pedras e separar as do adversário.
+
+**Variante 43** (para Branco 32)
+
+[v7-43]
+
+Bloquear em Branco 1 não é tão bom quanto o atari em A (32), porque Branco 3 terá de voltar para capturar Preto B numa rede.
+
+Isso permite a Preto tomar o sente e jogar em 4.
+
+Esta variação também ajuda a ilustrar o valor de bloquear em Preto C e de garantir que Preto B ainda desempenhe um papel na partida (em contraste com a variação acima).
+
+**Variante 44** (para Preto 33) – 8 em a
+
+[v7-44]
+
+Depois de Branco 32 na partida (Branco A), Preto não deve fazer tenuki para jogar em 1.
+
+Se o fizer, bloquear em Branco 2 e espremer com as jogadas até 8 é uma combinação primorosa que cria uma espessura perfeita em sente.
+
+O canto inferior direito de Preto fica muito baixo e achatado, e a espessura de Branco é magnífica. Preto deve evitar esse tipo de resultado a todo custo.
+
+## Aproveite a onda enquanto ela durar
+
+**Diagrama 8** (jogadas 36–41)
+
+[d7-8]
+
+A influência de Branco na parte inferior direita era difícil de usar com eficácia depois de Preto A, mas o território de Preto no canto tinha sido muito reduzido e Branco tomou o sente, de modo que a partida ficou melhor para Branco.
+
+Surfando na crista da onda, Branco jogou em contato em 36. Esse tesuji enérgico visava aproveitar a espessura de Branco no lado inferior e era mais ativo do que tomar posse do canto em B.
+
+Preto 37 foi jogado para não se deixar pressionar contra a borda. Assim se evitava dar a Branco mais controle sobre o centro. O contra-hane em Branco 38 raramente é visto, mas é natural depois de Preto 37, quando Branco tem uma pedra em Branco C.
+
+Cortar em Preto 39 foi a resposta correta, porque alongar até D era justamente o que Branco queria, e a boca de tigre de Preto em 41 foi um haengma interessante, com a intenção de trocar o canto por influência.
+
+Quando o impulso está do seu lado, você deve procurar ganhar o máximo possível ricocheteando de um ataque para outro. Aproveite as oportunidades sucessivas — mantendo o adversário desequilibrado o maior tempo que puder — e depois consolide os seus ganhos. Aproveite a onda enquanto ela durar, mas não até ela quebrar.
+
+**Variante 45** (para Branco 36)
+
+[v7-45]
+
+Se você avaliar que a influência marcada de Branco é bastante forte, pode pensar em 1 para empurrar Preto em direção à força de Branco.
+
+O problema é que a influência de Branco não é tão poderosa quanto parece depois de Preto A, de modo que Preto 2 enfraquece as pedras marcadas e Branco carece de uma continuação eficaz.
+
+Em contraste, o Branco 36 visto acima (em B) visava potencializar a influência de Branco no centro. Como Preto resistiu, Branco obteve em troca um lucro no canto.
+
+**Variante 46** (para Preto 37)
+
+[v7-46]
+
+Se Preto jogar hane por baixo em 1, Branco alongará em 2, como vimos antes.
+
+Neste caso, jogar Preto 3 em A é arriscado por causa da presença de Branco B, por isso Preto entrará no canto com 3.
+
+Branco pode jogar em sente as trocas de 4 até Preto 7 e então tomar um ponto grande (para expandir o moyo de Branco, por exemplo).
+
+O centro está ficando muito branco, e é isso que Branco quer.
+
+**Variante 47** (para Branco 38)
+
+[v7-47]
+
+Alongar em Branco 1 parece natural, mas é frouxo nesta situação.
+
+Preto ficará contente em se estabilizar no canto com as jogadas até 6.
+
+Branco não está explorando ao máximo o potencial das suas pedras marcadas.
+
+**Variante 48** (para Branco 38)
+
+[v7-48]
+
+Cortar em Branco 3 pode ser bom quando Branco quer criar espessura, mas, como Branco perde o sente, Preto tem tempo de reduzir o potencial de Branco na parte superior esquerda.
+
+Além disso, o potencial de Branco no lado inferior já é bastante limitado, de modo que cortar é um pouco lento nesta partida.
+
+Em comparação com a Variante 46 acima, a diferença fundamental é que Branco perde o sente nesta variação.
+
+**Variante 49** (para Preto 39)
+
+[v7-49]
+
+Se Preto alongar até 1 (em vez do 39 da partida), Branco conectará com a boca de tigre em 2.
+
+Branco 2 está protegendo Branco A, e o grupo de Preto no canto ainda não está completamente vivo, de modo que isto é bem diferente da Variante 47.

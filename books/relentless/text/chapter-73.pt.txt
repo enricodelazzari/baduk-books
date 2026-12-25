@@ -1,0 +1,345 @@
+# Agosto (4): Proteger leva a proteger ainda mais
+
+**Diagrama 14** (jogadas 97–106)
+
+[d7-14]
+
+Bloquear em Preto 97 foi muito grande. Não era apenas uma jogada de final: também fortalecia o grupo de Preto no lado superior e mantinha a espessura de Preto.
+
+Branco 98 foi uma redução apropriada, e Preto não se conformou em proteger o seu território em A.
+
+Como Tucídides adverte na *História da guerra do Peloponeso*, “... as concessões aos adversários só terminam em autorrecriminação, e quanto mais rigorosamente forem evitadas, maior será a chance de segurança.”
+
+Em termos de go, se você recuar e proteger o seu território uma vez, o adversário poderá reduzi-lo e fazer jogadas de final em todos os lados em sente. Isso porque, quanto mais pedras você compromete numa área, menos pode se dar ao luxo de abrir mão dela. Assim, proteger leva a proteger ainda mais.
+
+Pense nisso como o seu território ficando pesado. Quando você jogou apenas algumas pedras numa área, pode se permitir fazer trocas e jogar com flexibilidade, mas, depois de jogar muitas pedras, é difícil deixar que elas se tornem inúteis — e o seu corpo inteiro se enrijece. Nesse aspecto, grupos e territórios são parecidos.
+
+Resistir com Preto 99 foi natural e, embora o território central de Preto agora pudesse ser destruído, a sua estratégia era trocá-lo por uma compensação em outro lugar, atacando.
+
+Branco saiu devagar, mas com segurança, com 100, e Preto 101 a 103 prepararam um ataque de apoio em combinação com 105.
+
+Afastar-se da força de Preto no lado inferior com Branco 106, reduzindo ao mesmo tempo a área central de Preto, foi uma estratégia sensata.
+
+**Variante 76** (para Preto 97)
+
+[v7-76]
+
+Se Preto tentar desenvolver o centro com as jogadas até 7, em vez de se defender em A (97), Branco pode jogar em contato em 8 para destruir a área superior esquerda de Preto e desestabilizar o seu grupo.
+
+A partida como foi jogada ainda era ligeiramente melhor para Branco — Branco tinha mais território, mas Preto tinha mais força. Nesse tipo de partida, você precisa preservar a sua força e impedir que rachaduras se formem na superfície.
+
+Se Branco puder atacar Preto com Branco 8, poderá tomar a iniciativa e a partida ficará fácil demais para ele. Depois disso, será ainda mais difícil para Preto alcançá-lo.
+
+**Variante 77** (para Preto 99)
+
+[v7-77]
+
+Proteger o território de Preto com 1 permite a Branco acossar Preto com Branco 2 e 4. Preto 1 obriga Preto a proteger repetidamente o seu território com 3 e 5.
+
+Depois de Preto 5, Branco pode cortar com 6 e 8, e o grupo marcado de Preto se sente abandonado à própria sorte depois de Branco 12.
+
+Em vez de Preto 5, recuar até 9 costuma ser mais resistente, mas Preto ainda estará em apuros depois de Branco em Preto 5, Preto A, Branco 6, Preto 7 e Branco 8. Para satisfazer os leitores curiosos...
+
+Depois do que foi mostrado acima, Preto pode lutar com Preto B, Branco 10 e as jogadas de C a I; mas Branco contra-ataca com as jogadas de J a N, capturando as pedras de corte numa escada frouxa. Embora a situação pareça precária, você verá que não há como capturar o grupo de Branco marcado com um quadrado, graças a L.
+
+Nenhuma das duas sequências funciona para Preto, por isso Preto não deve proteger passivamente o seu território com 1.
+
+**Variante 78** (para Branco 106)
+
+[v7-78]
+
+Se Branco tentar escapar com 1, Preto trocará 2 por Branco 3 antes de abrir passagem através da forma de Branco com as jogadas até Preto 8.
+
+Preto pode jogar D em sente a qualquer momento, e pode até jogar de A a E para capturar as pedras marcadas, se estiver disposto a disputar um ko.
+
+Se Branco bloquear em D, Preto pode cortar em F em sente e voltar a atacar Branco no centro com G.
+
+## Espere o momento oportuno
+
+**Diagrama 15** (jogadas 107–117) – 113 em a
+
+[d7-15]
+
+Uma resposta direta a Branco A (106) não parecia promissora, por isso Preto 107 deslocou o campo de batalha para o lado superior, à espera de uma oportunidade melhor. *A arte da guerra*, de Sun Zi, instrui: “Aja somente se for vantajoso para você. Caso contrário, não aja. Pois um homem enfurecido pode recobrar a calma e uma pessoa ressentida, a alegria, mas um Estado que pereceu não pode ser restaurado, nem os mortos podem ser trazidos de volta à vida.”
+
+Branco 110 a 114 foi uma técnica evasiva, que ajudou Branco a evitar o impacto principal do ataque. Quando Preto cortou em 115, o triângulo vazio em Branco 116 protegeu simultaneamente todas as fraquezas de Branco.
+
+**Variante 79** (para Branco 110)
+
+[v7-79]
+
+Responder em Branco 1 parece normal, mas é isso que Preto quer.
+
+As pedras marcadas de Branco ficarão isoladas com as jogadas até Preto 4.
+
+Se Branco caminhar para fora com 5, Preto pode trocar 6 e 8 em sente antes de voltar para cortar com 10.
+
+O dragão de Branco na parte inferior direita será acossado, e ele perderá o seu território no lado inferior com as jogadas até Preto 14.
+
+Nesta variação, Preto assume a dianteira.
+
+**Variante 80** (para Branco 116)
+
+[v7-80]
+
+Em vez do Branco 116 da partida (5 aqui), Branco também pode considerar salvar a sua pedra de corte com 1.
+
+Se Preto revidar com as jogadas de 2 a 8, Branco 9 é um tesuji mortal e as pedras marcadas de Preto são capturadas de repente.
+
+Se, em vez de Preto 8, Preto alongar até A, Branco trocará B por Preto em Branco 9 e depois conectará em C.
+
+Depois que Branco conecta em C, Preto não pode cortar em D, porque as jogadas de E a G criam uma rede. Branco também tem em vista fazer uma rede em H, por isso esta variação é desesperadora para Preto.
+
+**Variante 81** (para Branco 116)
+
+[v7-81]
+
+Portanto, depois que Branco alonga até 1, Preto deve fazer atari imediatamente em 2.
+
+Branco não pode se dar ao luxo de conectar em Preto 4, porque permitir que Preto capture Branco A tornaria 1 inútil.
+
+A troca até Preto 12 é ligeiramente melhor para Preto, de modo que a partida voltaria a ficar igual se isso acontecesse.
+
+É difícil para Branco capturar as pedras marcadas, e Preto tem um aji útil em torno de B e C, por isso Gu não escolheu esta variação.
+
+**Variante 82** (para Branco 116)
+
+[v7-82]
+
+Conectar em Branco 1 é frouxo.
+
+Preto ficará forte com as jogadas de 2 a 4 em sente e poderá tomar um ponto grande em 6.
+
+A partida viraria se isso acontecesse.
+
+## Procure defender com eficiência
+
+**Diagrama 16** (jogadas 118–128)
+
+[d7-16]
+
+O alongamento de Branco em 118 era necessário, e o empurrão em Preto 119 preencheu as liberdades de Branco antes do salto até Preto 121.
+
+Quando você se defende, deve procurar fazê-lo com eficiência. Por exemplo, saltar em Branco 122 isolou as pedras marcadas de Preto ao mesmo tempo que defendia, e a partida continuava correndo sem sobressaltos para Branco.
+
+Reforçar em Preto 123 foi interessante e eficiente, e tornou necessária a má troca de Branco 126 por Preto 127 para manter o sente. Se Branco tivesse ignorado Preto 123, Preto teria salvado a sua pedra de corte com A.
+
+Jogar em contato em Branco 128 também foi eficiente, visando fazer vida no lado superior em vez de apenas viver pequeno com B.
+
+**Variante 83** (para Branco 122)
+
+[v7-83]
+
+É um pouco tarde para salvar a pedra de corte com Branco 1, porque os contatos em Preto 2 e 6 são respostas fortes.
+
+Preto pode facilmente cuidar do seu grupo central com as jogadas até 10, e A e B são miai.
+
+**Variante 84** (para Preto 125) – 10 em 4
+
+[v7-84]
+
+Depois que Branco salta até Branco A, Preto pode pensar em capturar o grupo de Branco no lado superior com Preto 1. É uma jogada poderosa, mas é cedo demais para jogar assim.
+
+Os contatos de Branco em 2 e 4 formam uma combinação de tesuji incisiva, e Preto estará em apuros depois de Branco 10.
+
+É um ko, mas Preto não tem ameaças de ko grandes o bastante em número suficiente, e Branco toma o ko primeiro com 10.
+
+Preto ainda pode capturar as pedras marcadas de Branco com as jogadas de B a D, mas no processo Branco ficará incrivelmente poderoso e as pedras marcadas de Preto morrerão.
+
+Se você contar o número de pedras trocadas, verá que Branco claramente sai ganhando na troca dos grupos marcados.
+
+**Variante 85** (para Preto 125)
+
+[v7-85]
+
+Alongar em Preto 3 também é concebível, mas Branco 2 a 8 fluem com naturalidade, e o grupo marcado de Preto morrerá mais uma vez.
+
+Não há como Preto escapar ou fazer dois olhos depois de Branco 8.
+
+**Variante 86** (para Branco 128)
+
+[v7-86]
+
+Se Branco simplesmente fizer dois olhos com 1, em vez de jogar em contato em A (128), Preto fará uma jogada forçante com 2 antes de tomar o sente para jogar o salto de cavalo em B.
+
+Branco ainda vive nesta variação, mas ela é passiva e lenta demais.
+
+Preto voltaria a alcançar Branco se isso acontecesse, por isso Branco deve buscar mais do que apenas viver.
+
+## Una rapidez e segredo
+
+**Diagrama 17** (jogadas 129–131)
+
+[d7-17]
+
+O salto de cavalo em Preto 129 foi uma boa redução. Parecia bastante inocente, mas escondia a possibilidade de um ataque afiado como uma navalha.
+
+O hane de Branco em 130 também parecia natural, e talvez tenha sido motivado por espírito de luta depois que Preto ignorou Branco A (128), mas foi um erro crítico, que fez o fluxo do jogo mudar bruscamente de rumo.
+
+Preto atacou como um raio em 131, e a partida virou com um só golpe. Branco foi pego desprevenido, e desse ponto em diante tudo ficou difícil para ele. Ataques surpresa como Preto 131 podem ter um poder avassalador, mas as oportunidades de executar manobras assim aparecem raramente e são fugazes.
+
+Carl von Clausewitz sugere que “os dois fatores que produzem a surpresa são o segredo e a rapidez”, e enfatiza a eficácia das táticas de surpresa. Isso implica que os ingredientes essenciais são um adversário que não está ciente do seu plano e uma reação rápida, para tirar proveito do descuido dele.
+
+No entanto, Clausewitz também se esforça muito, em *Da guerra*, para explicar que, embora “... a surpresa esteja na raiz de todas as operações sem exceção ... é igualmente verdade que, por sua própria natureza, a surpresa raramente pode ser *extraordinariamente* bem-sucedida.” Portanto, você não pode contar com o elemento surpresa como parte fundamental da sua estratégia. É uma força onipresente em todas as batalhas, mas não pode ser domada.
+
+Em outras palavras, uma surpresa devastadora em geral não é planejada, mas sim aproveitada num momento de sorte. Os seus planos não devem depender de o adversário cometer um erro. Isso é pouco confiável e perigoso.
+
+Nesta partida, Lee sabia que Preto 131 era uma continuação poderosa quando jogou 129, mas jogou 129 porque era uma boa jogada, não porque esperasse cortar em 131. Na verdade, Lee esperava que Gu se defendesse em B, e planejava então voltar ao lado superior para jogar em Branco 130.
+
+Gu, é claro, sabia que Preto podia cortar em 131. O seu erro não foi deixar de ver essa possibilidade, mas subestimar a sua eficácia.
+
+Quando uma oportunidade fugaz desse tipo surgir nas suas partidas, você deve planejar com cuidado e então agir depressa para aproveitar a vantagem. Se precisar trocar algumas jogadas forçantes como preparação, faça isso, mas não adie o ataque mais do que o necessário.
+
+Se você adiar o ataque, o adversário pode fazer jogadas que consertam a fraqueza — às vezes sem querer, sem sequer perceber a natureza do problema.
+
+Por exemplo, se Preto tivesse protegido o seu território do canto em C, Branco teria reforçado em B e a única chance de Preto teria evaporado.
+
+Branco 130 tornou-se a jogada que perdeu a partida.
+
+**Variante 87** (para Branco 130)
+
+[v7-87]
+
+Defender em Branco 1 é essencial, e Preto também precisa voltar e se defender em 2 em seguida.
+
+Depois disso, Branco pode cuidar do seu grupo fraco com 3 e 5. Esta variação é a melhor para Branco, e ele mantém uma pequena vantagem com as jogadas até 5.
+
+No entanto, a troca de Preto A por Branco 1 continua sendo lucrativa para Preto, de modo que Preto vai alcançando Branco pouco a pouco.
+
+**Variante 88** (para Preto 131) – 6 em a; 16 em 10
+
+[v7-88]
+
+Se Preto espremer com as jogadas de 1 até Branco 6 antes de cortar em Preto 7, será difícil para ele lutar no centro depois.
+
+Branco responderá a Preto 7 e 9 com as jogadas de Branco 10 a 14.
+
+Com as jogadas até Branco 26, as pedras de corte marcadas de Preto são capturadas.
+
+É por isso que Preto cortou imediatamente com 131 na partida (7 nesta variação).
+
+## Dividir para conquistar
+
+**Diagrama 18** (jogadas 132–146)
+
+[d7-18]
+
+Quando você ataca um único grupo diretamente, fica relativamente fácil para o adversário defendê-lo, porque ele pode concentrar toda a sua energia nisso. Defender é em geral muito mais fácil do que atacar.
+
+A verdadeira arte de atacar é fazer jogadas que criam várias ameaças simultâneas. Jogadas desse tipo são altamente eficientes, porque o adversário só pode se defender num lugar de cada vez.
+
+Falamos antes de ataques indiretos, mas, quando se pode fazer um ataque direto contra vários grupos ao mesmo tempo, ele se chama ataque que divide. Nesses casos, pode ser possível capturar um grupo.
+
+Preto 135 a 143 atacaram os dois grupos marcados. A partida estava praticamente encerrada quando Preto golpeou em 145.
+
+**Variante 89** (para Branco 132)
+
+[v7-89]
+
+Alongar em Branco 1 também não funciona.
+
+Preto ainda pode cortar com 2 e 4, e é impossível para Branco cuidar dos seus dois grupos marcados.
+
+Se Branco jogar em A em seguida, Preto pode continuar o seu ataque que divide com as jogadas de B a F, e o resultado será bem parecido com o da partida.
+
+O grupo central de Preto está seguro, porque conectar com G ou H é miai.
+
+Se Branco jogar em I em seguida, beliscar em H é bom para Preto.
+
+Em geral, você deve tentar evitar ter dois grupos fracos no tabuleiro ao mesmo tempo, por causa do poder temível dos ataques que dividem.
+
+**Variante 90** (para Branco 134)
+
+[v7-90]
+
+A melhor esperança de sobrevivência de Branco é 1, porque impede Preto de cortar por trás em Branco 5.
+
+Preto 2 e Branco 3 são naturais, e fazer a jogada forçante em Preto 4 antes de se defender em 6 costuma ser boa técnica. Esta é a ordem correta das jogadas para esta posição.
+
+Branco pode complicar a partida com 7 e 9, mas Preto 10 é uma jogada robusta, que procura simplificá-la de novo.
+
+Meter uma cunha em Preto 12 faz miai de A e 14, e Branco fica em apuros no lado direito com as jogadas até Preto 16.
+
+Branco tenta revidar com as jogadas de 17 a 21, mas todas as pedras marcadas de Branco são capturadas com as jogadas até Preto 24, porque B e C são miai para Preto.
+
+Se Branco fizer atari em D em seguida, Preto ainda captura tudo com as jogadas de E a I.
+
+Se, em vez de Branco 11, Branco conectar em 13, Preto corta em Branco 11 e fica à frente por cerca de 15 pontos no tabuleiro.
+
+**Variante 91** (para Branco 134)
+
+[v7-91]
+
+Se Branco conectar em 17, Preto atravessará com 18 e 20.
+
+Preto 22 tira o fôlego de Branco; depois disso, A e B são miai, e C e D são miai, de modo que as pedras marcadas continuam sendo capturadas.
+
+Em vez de Branco 21, Branco também pode considerar jogar em Preto 22, mas Branco terá apenas um olho falso depois de Preto em Branco 21, Branco E, Preto F e Branco B.
+
+Se Branco fizer atari em G a qualquer momento, Preto sacrificará com as jogadas de H a J e as pedras marcadas continuarão sendo capturadas.
+
+**Variante 92** (para Branco 134)
+
+[v7-92]
+
+Bloquear em Branco 21 é uma jogada interessante, mas Preto empurrará em 22 e Branco não consegue conectar.
+
+Se Branco fizer um olho com 23 em seguida, Preto 24 vem no momento certo, e A e 26 são miai. O grupo marcado de Branco é capturado mais uma vez nesta variação.
+
+Se Branco jogar 25 em Preto 26, pode salvar as pedras marcadas, mas Preto fará atari em A e as pedras de Branco no lado inferior serão capturadas. Quando isso acontecer, o território de Branco se tornará território de Preto, de modo que esta é uma alternativa desesperadora para Branco.
+
+Se, em vez de Branco 25, Branco fizer atari em B, Preto ainda capturará as pedras marcadas com 26 e poderá fazer duplo atari em C a qualquer momento.
+
+**Variante 93** (para Branco 134)
+
+[v7-93]
+
+Como vimos nas variações acima, fazer atari em A não é promissor, por isso Branco deve considerar 13 em vez disso.
+
+Porém, Preto 14 é bem grande, e a forma de Preto no lado superior se torna sólida depois de 16.
+
+O sacrifício interno em Branco 17 é um tesuji engenhoso, mas Preto 18 é uma resposta calma e decidida.
+
+Se Preto jogar 18 em B, Branco começará um ko em Preto 18 e os seus grupos fracos ficarão mais resistentes.
+
+Com as jogadas até Preto 20, Preto obteve na parte superior direita lucro suficiente para vencer a partida. Preto está cerca de 15 pontos à frente no tabuleiro.
+
+Branco ainda pode salvar o seu dragão central com C, mas isso não faz diferença.
+
+Se, em vez de Branco 17, Branco capturar em Preto 18, Preto deve conectar em Branco 17, fazendo mais uma vez miai de D e E.
+
+**Variante 94** (para Branco 134) – 17 em a
+
+[v7-94]
+
+Branco pode salvar as suas pedras centrais cortando em 9, mas isso deixa o seu grupo marcado à mercê de Preto.
+
+Espremer com as jogadas de Preto 10 a 16 não dá folga a Branco, e as jogadas de 18 a Branco 21 deixam Branco com apenas um olho e meio.
+
+Jogar em contato em Preto 22 é um tesuji impressionante, que faz miai de A e B. Há outras maneiras de capturar neste caso, mas Preto 22 é a técnica mais limpa.
+
+Mesmo que Branco 23 seja uma ameaça (neste caso não é), Preto pode simplesmente bloquear em 24, e A e B continuam sendo miai.
+
+Compare Preto 22 com jogar em B. As duas jogadas capturam Branco neste caso, mas Preto terá de responder a Branco 23 em C se escolher a segunda tática.
+
+**Variante 95** (para Branco 134)
+
+[v7-95]
+
+Se Branco fizer atari em 1 e sair com as jogadas até 5, Preto 6 e 8 formam uma combinação poderosa.
+
+Preto pode espremer Branco com as jogadas até 17 e encerrá-lo com Preto 18.
+
+Branco pode salvar o grupo do lado direito com 19 e 21, mas as suas pedras marcadas morrerão depois de Preto 22.
+
+A e B são miai no centro, e C é sente, de modo que Branco não tem como continuar.
+
+**Variante 96** (para Preto 135)
+
+[v7-96]
+
+Cortar por trás com Preto 135 na partida foi a melhor jogada (9 nesta variação).
+
+Preto não deve salvar a sua pedra de corte com 1, porque Branco alongará até 6 depois de jogar as trocas de 2 a Preto 5 em sente.
+
+Preto pode conectar em 7 e capturar as pedras marcadas com 9, mas no fim Branco bloqueará em 10. Os grupos de Branco já estão vivos dos dois lados, porque ele pôde jogar 6 e 8 em sente.

@@ -1,0 +1,313 @@
+# Maio (4): Execute seu plano com decisão
+
+**Diagrama 15** (jogadas 67–76)
+
+[d5-15]
+
+Depois que Gu escolheu abrir mão das pedras marcadas, empurrar até Branco 72 era inevitável e garantiu que ele extraísse o máximo possível do sacrifício. Não se pode mudar de ideia depois que a sorte está lançada.
+
+Branco queria cortar em 76, por isso seu plano era resolver a situação na parte inferior esquerda em sente e depois cortar. O jogo de Branco neste diagrama foi decidido, e 76 valia mais de 25 pontos.
+
+O jogo de Lee no canto inferior esquerdo tinha sido bastante primoroso, e a partida estava de novo igual depois de Branco 76.
+
+**Variante 78** (para Preto 73)
+
+[v5-78]
+
+Se Preto não se defender em A e se voltar para 1, por exemplo, Branco 2 é um tesuji.
+
+Depois de Branco 2, A e B são miai, de modo que a posição de Preto no lado esquerdo desmorona.
+
+Beliscar com Preto C pode parecer duro, mas não consegue nada, porque Branco D mantém A e E como miai para Branco.
+
+**Variante 79** (para Branco 74)
+
+[v5-79]
+
+Os olhos de alguns leitores talvez ainda sejam atraídos por Branco 1, mas Preto 2 é uma resposta forte, que faz miai de A e B.
+
+Em vez de perder pontos com essa troca, Branco deveria guardar este aji para mais tarde e jogar hane em Preto 2 no final.
+
+**Variante 80** (para Branco 76)
+
+[v5-80]
+
+A posição de Branco no lado inferior fica muito espessa e forte depois de 1, mas isso é um tanto lento.
+
+Preto toma o sente e o usa para se defender em 2, o que, como sabemos, é enorme.
+
+**Variante 81** (para Branco 76)
+
+[v5-81]
+
+Branco também pode considerar jogar 1 para capturar em grande escala as pedras marcadas.
+
+Preto ainda vai defender o lado esquerdo com 2 e pode visar a redução do lado inferior de Branco com A ou B mais tarde.
+
+## Avalie forças e fraquezas com objetividade
+
+**Diagrama 16** (jogadas 77–78)
+
+[d5-16]
+
+*Exagerar a capacidade das próprias forças é tão perigoso quanto subestimar a força do inimigo.*
+
+—Gueorgui Jukov, *As maiores batalhas do marechal Jukov*
+
+Como Branco jogou em Branco A, Preto pôs suas pedras para andar com 77. Defender em Branco 78 era inevitável, porque Branco não era forte o bastante para atacar em B. É importante não superestimar a própria força.
+
+**Variante 82** (para Branco 78)
+
+[v5-82]
+
+Se Branco tentar capturar Preto com Branco 1, Preto jogará 2 a 12.
+
+Para começar pela conclusão, Branco está em apuros, porque é incrivelmente difícil capturar as pedras marcadas.
+
+Provar isso exigirá muitos diagramas, mas tentaremos satisfazer abaixo a curiosidade dos leitores.
+
+Esta será uma longa digressão (mas rica em tesuji), portanto você pode pular para o próximo título se confiar nos autores e quiser voltar à partida!
+
+Gu Li passou muito tempo lendo antes de jogar Branco 78, e as variantes a seguir vão lhe dar uma ideia do que os jogadores veem abaixo da ponta do iceberg.
+
+**Variante 83** (para Branco 78)
+
+[v5-83]
+
+A primeira jogada a considerar é Branco 13.
+
+O salto de Preto em 14 aperta com força as pedras de corte marcadas de Branco, e essa técnica às vezes pode ser considerada uma forma avançada de rede.
+
+Preto tem cinco liberdades no lado inferior, portanto precisa limitar Branco a quatro.
+
+Depois de Preto 24, o grupo de Branco está preso e não tem liberdades suficientes para vencer uma corrida de liberdades.
+
+As jogadas até Preto 30 mostram que tentar escapar é inútil.
+
+**Variante 84** (para Branco 78)
+
+[v5-84]
+
+Se Branco jogar hane em 17, Preto pode simplesmente cortar em 18, e as pedras brancas são capturadas.
+
+**Variante 85** (para Branco 78)
+
+[v5-85]
+
+Como o salto de Branco em A não funcionou, vale a pena considerar forçar a passagem a duras penas com 13.
+
+É uma técnica feia, mas o triângulo vazio reduz as liberdades de Preto e impede que a variante anterior funcione. É também um ponto cego para muitos jogadores.
+
+Embora Branco 13 às vezes seja poderoso, aqui não funciona.
+
+Preto pode aumentar suas liberdades em sente com 14 e 16, e 18 é uma interessante jogada que pergunta ao adversário.
+
+Se Branco cortar em 19, Preto A será sente, de modo que Preto pode pressionar de novo em 20, apesar de Branco 13 reduzir suas liberdades.
+
+O grupo de Branco será capturado com as jogadas até Preto 30. Você pode ver que Branco perde a corrida de liberdades depois de Preto 34.
+
+**Variante 86** (para Branco 78)
+
+[v5-86]
+
+Branco pode na verdade escapar com as jogadas até 35, mas só à custa de suas pedras marcadas no lado inferior.
+
+Como Branco estava tentando capturar Preto, isto pode ser considerado um fracasso para Branco.
+
+Depois de Preto 36, o grupo de Branco na parte inferior direita está muito fraco, e seu grupo do centro continua em apuros.
+
+Enquanto isso, Preto não tem nenhuma fraqueza séria e pode esperar tomar o ponto grande em A, depois de primeiro acossar os grupos fracos de Branco.
+
+Preto 36 é uma liberdade importante, portanto Preto não deve jogar 34 cedo demais, para não provocar Branco a jogar em Preto 36. É por isso que Preto faz a troca nesta variante.
+
+**Variante 87** (para Branco 78)
+
+[v5-87]
+
+Branco pode tentar resistir e armar uma escada com 35 (a escada começa com Branco em A).
+
+Preto pode se defender indiretamente contra a escada com 36 e 38, de modo que a tática de Branco não funciona.
+
+Com as jogadas até Preto 40, Branco continua capturado.
+
+**Variante 88** (para Branco 78)
+
+[v5-88]
+
+A jogada diagonal em Branco 19 também não funciona.
+
+Preto 20 acerta o ponto vital, e Branco precisa sair com 21 para não ser capturado por Preto em Branco 21.
+
+Depois de Preto 22, a forma de Branco está fraca demais para continuar o ataque.
+
+As jogadas até Preto 28 são uma rua de mão única, e A e B são miai para Preto. Esta variante é boa para Preto.
+
+**Variante 89** (para Branco 78)
+
+[v5-89]
+
+Se Branco tentar capturar Preto com Branco 29, Preto vai contra-atacar com 30 e 32.
+
+Branco precisa empurrar para o centro em 31; caso contrário, Preto capturará as pedras dele jogando em Branco 31 (a rede em A também funciona). No entanto, não há como Branco salvar as pedras marcadas.
+
+Com as jogadas até Preto 32, quem é capturado é Branco.
+
+Em vez de Branco 29, é essencial formar uma rede em B.
+
+**Variante 90** (para Branco 78)
+
+[v5-90]
+
+Se Branco não responder a Preto 16, Preto pode criar um ko no lado inferior com as jogadas até 24.
+
+Branco não consegue vencer este ko, porque Preto tem muitíssimas ameaças de ko nesta área (começando com A e B, por exemplo).
+
+**Variante 91** (para Branco 78)
+
+[v5-91]
+
+Se Branco jogar hane em 15, em vez de saltar para 17 como na variante anterior, Preto intercalará o corte em 16 e alongará em 18.
+
+Preto 18 faz miai de Branco 19 e Preto 20, de modo que a posição já é bem simples para Preto.
+
+Se Branco se defender em 19, Preto 20 a 24 capturam as pedras marcadas sem dificuldade. Se Branco insistir em lutar até 27, ele é capturado num snapback depois de Preto 28.
+
+**Variante 92** (para Branco 78)
+
+[v5-92]
+
+Se Branco cuidar do seu grupo do centro com 13 (depois que Preto alongar com Preto A), Preto pode sair com 14.
+
+Depois de Preto 18, não há como Branco conter Preto, e as pedras marcadas de Branco estão sob ataque.
+
+**Variante 93** (para Branco 78)
+
+[v5-93]
+
+Caminhar na frente com Branco 15 também não funciona.
+
+Com as jogadas até Preto 20, as pedras marcadas de Branco foram capturadas, e as pedras brancas do centro continuam muito fracas.
+
+**Variante 94** (para Branco 78)
+
+[v5-94]
+
+Se Branco bloquear imediatamente em 7, empurrar em Preto 8 vem no momento certo.
+
+As pedras de Branco são capturadas em escada com as jogadas até Preto 12 (se Branco jogar em A, Preto B é uma escada).
+
+**Variante 95** (para Branco 78)
+
+[v5-95]
+
+Se Branco alongar em 9, Preto ainda pode atravessar e cortar com 12.
+
+Branco continua em sérios apuros depois de Preto 18, porque A e B são miai.
+
+**Variante 96** (para Branco 78)
+
+[v5-96]
+
+Se Branco conectar em 13, Preto pode capturar as pedras marcadas de Branco com Preto 14 e 16.
+
+**Variante 97** (para Branco 78)
+
+[v5-97]
+
+Se Branco bloquear em 5 depois que Preto empurrar em 4, Preto pode trocar em sente as jogadas até Branco 11.
+
+Cortar através do salto de cavalo com Preto 12 é um tesuji poderoso, e Branco 13 não funciona, porque A e B são miai para Preto depois de 14.
+
+**Variante 98** (para Branco 78)
+
+[v5-98]
+
+Branco 13 parece ser um haengma incisivo, mas ainda assim não funciona.
+
+Fazer um peep em Preto 14 é uma troca oportuna, e, depois das jogadas até Preto 26, Branco não consegue salvar todas as suas pedras.
+
+O atari em A é sente para Preto a qualquer momento.
+
+**Variante 99** (para Branco 78)
+
+[v5-99]
+
+Se Branco conectar em 19, Preto 20 captura mais uma vez as quatro pedras de Branco.
+
+A ordem das jogadas é bem diferente, mas este resultado é muito parecido com o da Variante 96.
+
+**Variante 100** (para Branco 78)
+
+[v5-100]
+
+Se Branco resistir ao peep de Preto com Branco 15, Preto pode capturar calmamente Branco 5 e viver.
+
+A e B são miai para Preto em seguida, portanto Preto já tem dois olhos no lado inferior.
+
+Como podemos ver pela miríade de variantes acima, tentar capturar Preto com Branco 1 é uma jogada excessiva.
+
+Ufa!
+
+## Ataque de longe as pedras compactas
+
+**Diagrama 17** (jogadas 79–80)
+
+[d5-17]
+
+Até Branco 78, os jogadores esconderam seus punhos de ferro em luvas de veludo, mas Preto 79 bateu no tabuleiro com estrépito. Foi uma jogada sem brilho e um pouco pesada, bem pouco característica da velocidade e da força típicas de Lee.
+
+Este foi o primeiro sinal do mal da altitude no jogo de Lee, e o ataque de longe de Branco em 80 pareceu perfeito.
+
+**Variante 101** (para Preto 79)
+
+[v5-101]
+
+Em vez de Preto 79 como na partida, 1 e 3 formam uma bela combinação, que trata as pedras marcadas com leveza. Branco 4 e Preto 5 são miai em seguida.
+
+Voar com leveza para Preto 1 é mais flexível que jogar o kosumi em A, e o lucro de Preto no centro é suficiente.
+
+Preto deveria ter jogado assim na partida.
+
+**Variante 102** (para Preto 79)
+
+[v5-102]
+
+Se Branco se defender em 4, Preto pode salvar suas pedras de corte com 5 a 9.
+
+Executar essa tática e voar para fora e atacar com Preto 11 é empolgante, porque o grupo de Branco no centro de repente está pesado e sitiado.
+
+**Variante 103** (para Preto 79)
+
+[v5-103]
+
+Preto precisa preparar o terreno antes de salvar suas pedras de corte com 3.
+
+Se não o fizer, Branco cercará o grupo dele com 8.
+
+Depois da sequência até Branco 18, as pedras marcadas de Preto são capturadas.
+
+Se, em vez de jogar Preto 11, Preto saltar para A, Branco conecta calmamente em Preto 11 e captura as pedras de Preto do mesmo jeito.
+
+**Variante 104** (para Branco 80)
+
+[v5-104]
+
+Cercar Preto com Branco 1 é atacar de perto demais, e Preto pode abrir caminho para fora à força com 2 a 8.
+
+Embora o jogo de Preto neste diagrama seja de mau estilo (isto é, empurrar por trás), não há outra saída.
+
+Às vezes você simplesmente tem de fazer o que é necessário, portanto lembre-se de não ficar obcecado com a forma.
+
+As duas pedras brancas do centro estão em apuros depois de Preto 10.
+
+Jogar Preto 2 em 10 parece, superficialmente, ser de melhor estilo, mas Branco bloqueará em Preto 4 com boa forma e visará beliscar em A em seguida.
+
+**Variante 105** (para Branco 80)
+
+[v5-105]
+
+Se Preto tentar cortar e lutar diretamente, com 2 e 4, Branco vai aparar os golpes com as jogadas até 7.
+
+Preto talvez sinta uma euforia momentânea por forçar Branco a fazer má forma com 5 e 7, mas logo vai perceber o tamanho do apuro em que está e será arrastado de volta à realidade.
+
+Saltar para Preto 8 é o haengma que Preto gostaria de jogar, mas Branco 9 faz miai de A e 11, de modo que as pedras de corte de Preto são capturadas. Preto 8 em A é a única escolha, mas, de todo modo, esta variante é ruim para Preto.

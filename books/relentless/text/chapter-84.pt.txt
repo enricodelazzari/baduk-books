@@ -1,0 +1,283 @@
+# Setembro (5): As coisas mais simples são difíceis
+
+**Diagrama 16** (jogadas 118–131)
+
+[d8-16]
+
+O grampo em Branco 120 foi um passo em falso, que permitiu a Preto jogar 125 em sente. Branco teve de jogar mais uma vez em 126 para viver. Conectar em Preto 131 era grande, mas jogar em A teria sido um pouco melhor.
+
+Como lamenta Clausewitz em *Da guerra*: “Na guerra tudo é muito simples, mas a coisa mais simples é difícil”.
+
+**Variante 92** (para Branco 120)
+
+[v8-92]
+
+Branco deveria ter sacrificado uma pedra com 1 a 3 e depois feito forma com 5.
+
+Agora Branco está completamente vivo, porque já tem um olho em A e pode fazer outro em B ou C.
+
+Nesta variante, se Preto cortar em D, Branco pode fazer tenuki. Isso é melhor para Branco do que a sequência da partida.
+
+**Variante 93** (para Preto 125)
+
+[v8-93]
+
+Em vez de cortar em A (Preto 125 acima), 1 e 3 é uma combinação de tesuji para roubar a forma de olho de Branco.
+
+Branco gostaria de proteger o olho respondendo a Preto 5 com Branco 6, mas não pode, porque Preto fará atari nas pedras marcadas com 7.
+
+**Variante 94** (para Preto 125) – 13, 19 em a; 16, 22 em 10
+
+[v8-94]
+
+Consequentemente, Branco deveria trocar 6 por Preto 7 e criar um ko com Branco 8.
+
+Uma vez que os jogadores entram por esse caminho, a luta de ko é inevitável, mas Preto não tem ameaças de ko suficientes para vencer.
+
+Mesmo que Preto capture as pedras marcadas de Branco com as jogadas até Preto 23, o resultado favorece Branco, porque as pedras marcadas de Preto valem mais.
+
+**Variante 95** (para Preto 125) – 13, 19 em a; 16, 22 em 10; 24 em b
+
+[v8-95]
+
+Se Preto recuar para 23, Branco recaptura o ko com 24 (em b), e Preto fica sem fôlego.
+
+Se Preto jogar em outro lugar, Branco capturará as pedras do canto com A; e, se Preto conectar em B, Branco pode viver com C.
+
+**Variante 96** (para Preto 125) – 13, 19 em a; 16 em 10
+
+[v8-96]
+
+Se Preto eliminar o ko com 21, Branco capturará as pedras do canto com 22.
+
+Mesmo que Preto capture mais tarde as pedras brancas marcadas com A, não obtém lucro suficiente para alcançar o adversário.
+
+**Variante 97** (para Preto 125)
+
+[v8-97]
+
+O hane em Preto 3 não funciona.
+
+Branco pode viver sem discussão com 4 e 6.
+
+**Variante 98** (para Branco 126)
+
+[v8-98]
+
+Tentar salvar as pedras de corte de Branco com 1 é ganancioso demais.
+
+Preto pode simplesmente alongar com as jogadas de 2 a 8, e a pedra preta que já está em Preto A encerra Branco perfeitamente.
+
+Branco não consegue escapar, e tampouco consegue vencer a corrida de liberdades entre os grupos marcados.
+
+Preto pode aumentar suas liberdades com jogadas como B e C, se for preciso.
+
+**Variante 99** (para Preto 131)
+
+[v8-99]
+
+Preto 1 teria sido um pouco melhor do que 131 na partida. Vamos avaliar a posição depois das jogadas de Preto 1 a Branco 10.
+
+**Preto:**
+
+Lado superior: 37; lado esquerdo: 27; e lado inferior: 6.
+
+Total: *70 pontos*.
+
+**Branco:**
+
+Canto superior esquerdo: 22; parte inferior direita: 34; parte inferior esquerda: 5; canto superior direito: 7; e komi: 7,5.
+
+Total: *75,5 pontos*.
+
+É a vez de Preto, e ele tem mais potencial no centro, portanto a partida está mais apertada do que parece, mas Branco ainda tem uma vantagem muito pequena.
+
+## Evitar complicações custa caro
+
+**Diagrama 17** (jogadas 132–156)
+
+[d8-17]
+
+O final de jogo prosseguiu de Branco 132 a 144, e conectar em Preto 145 visava explorar a fraqueza de Branco em Preto 149. O contato de Branco em 150 foi flexível, mas o peep de Preto em 151 e a continuação até 155 foram incisivos.
+
+Branco queria conectar em A, mas fazer isso era arriscado. O hane em Branco 156 era a melhor maneira de cuidar da situação (abrindo mão de A), mas só lhe deu um alívio temporário, ao custo de cerca de quatro pontos.
+
+Evitar complicações raramente sai de graça. Como observa Nicolau Maquiavel em *O príncipe*: “Os romanos, portanto, prevendo os males ainda de longe, sempre os remediaram ... pois sabiam que não se evita assim a guerra, mas apenas se adia, com vantagem para o outro lado”.
+
+**Variante 100** (para Preto 133)
+
+[v8-100]
+
+Há mau aji no lado direito.
+
+Se Preto não defender (por exemplo, em 133 na partida), Branco pode começar um ko com 4 a 8.
+
+Se Preto conectar em Branco 4, Branco cortará em A, e as pedras marcadas serão capturadas.
+
+**Variante 101** (para Preto 135)
+
+[v8-101]
+
+Em vez de Preto 135 (em 5 nesta variante), Preto deveria ter jogado em sente as trocas de 1 a Branco 4.
+
+Se Branco jogar hane em Preto 3, em vez de Branco 2, Preto pode fazer um corte cruzado em Branco 2, e a luta resultante será muito conveniente para Preto.
+
+Se Branco jogar 2 e 4, como se espera, Preto pode voltar ao lado inferior para capturar em 5.
+
+**Variante 102** (para Preto 141)
+
+[v8-102]
+
+Preto também poderia jogar 141 em 1.
+
+Nesse caso, Branco 2 e 4 são sente, e Branco simplificará a partida com as jogadas até 6.
+
+Permitir que Branco simplifique a posição é ruim para Preto, porque ele está atrás.
+
+**Variante 103** (para Preto 145)
+
+[v8-103]
+
+Preto 145 conectou em Branco 12 na partida, mas Preto também pode pensar em ampliar o seu território no centro com 1 a 7.
+
+Contudo, cortar em Branco 12 rende a Branco uma compensação suficiente, e o hane de Branco em A será sente mais tarde.
+
+Em vez de Preto 5, se Preto voltar atrás para conectar em Branco 12, Branco capturará Preto 3 numa escada com B a D.
+
+Se, em vez disso, Preto 3 estiver em B, Branco ainda corta em 12.
+
+**Variante 104** (para Preto 149)
+
+[v8-104]
+
+Também se pode pensar em cortar em Preto 1, mas é perigoso.
+
+Embora a escada que começa em Branco 2 não funcione totalmente para Branco, ele ainda consegue cuidar da situação com as jogadas até 12.
+
+As pedras marcadas de Preto se verão de repente sob ataque.
+
+**Variante 105** (para Branco 150)
+
+[v8-105]
+
+Se Branco tentar salvar todas as suas pedras com 1 e 3, Preto 4 e 6 desencadeiam um ataque severo.
+
+O grupo inteiro de Branco fica em perigo depois de Preto 10, portanto esta variante é arriscada demais para Branco cogitar.
+
+**Variante 106** (para Preto 155) – 13 em a
+
+[v8-106]
+
+Se Preto cutucar em 1, em vez de conectar em 3 (155 na partida), Branco conectará com 2 e 4.
+
+Preto ainda quer cortar com 9 e 15, mas Branco pode sacrificar pedras com as jogadas de 6 a 16.
+
+Depois que Branco conecta em 18, as pedras marcadas de Preto ficam mais uma vez em perigo.
+
+## Leve a cabra ao passar
+
+**Diagrama 18** (jogadas 157–174)
+
+[d8-18]
+
+Alongar com as jogadas de Preto 157 a 163 era inevitável, e Branco conectou com 164 e 166. Preto finalmente capturou as pedras marcadas, ao mesmo tempo que separava Branco com Preto 173. Isso fez miai de A e B, de modo que Branco não podia conectar.
+
+Branco 174 foi um exemplo de defesa indireta: agarrar um lucro rápido antes de voltar para defender o centro com mais firmeza. Era difícil para Preto resistir, por causa da sua fraqueza em torno de C e D.
+
+Os *Trinta e seis estratagemas* nos aconselham: “Leve a cabra ao passar”. Embora isso possa soar estranho a ouvidos contemporâneos, significa que devemos estar sempre atentos a oportunidades de obter pequenos lucros enquanto conduzimos a nossa estratégia geral. Branco 174 foi um excelente exemplo disso.
+
+**Variante 107** (para Branco 174)
+
+[v8-107]
+
+Se Branco empurrar por trás em 1, Preto jogará em contato em 4 para ampliar a sua área central.
+
+Antes disso, porém, ele pode trocar Preto 2 por Branco 3 em sente, e Branco não queria que isso acontecesse.
+
+Foi por isso que Branco intercalou uma rápida estocada em A (174) na partida.
+
+## Quem monta no tigre dificilmente consegue descer
+
+**Diagrama 19** (jogadas 175–190)
+
+[d8-19]
+
+Gu Li estava no byo-yomi nesta altura, de modo que tinha cinco períodos de byo-yomi de um minuto cada. Lee Sedol ainda tinha cerca de meia hora no relógio. Gu jogou em sente as trocas de Preto 175 a 181 para ganhar mais tempo para pensar. A sua próxima jogada era importante, por isso era sensato ganhar tempo com jogadas de final em sente.
+
+Gu estava lendo com cuidado o hane em Preto 183, porque, se jogasse em outro lugar, seria muito difícil para Preto alcançar o adversário depois que Branco reforçasse em 184.
+
+Alongar até Branco 188 foi uma jogada surpreendente, mas poderosa. Os profissionais coreanos que acompanhavam a partida ficaram surpresos e preocupados quando Lee jogou aqui, porque ainda não tinham lido tão fundo quanto Lee.
+
+Como Branco jogou em 188 em vez de A, Preto precisava fazer acontecer alguma coisa dentro da área de Branco na parte inferior direita. O seu plano começou com Preto 189.
+
+Há um provérbio chinês que nos avisa que, quando cavalgamos nas costas de um tigre, é difícil descer. Às vezes, uma vez que você se compromete com uma ação, não pode se dar ao luxo de parar no meio do caminho. Neste ponto da partida, os dois jogadores estavam agarrados com todas as forças, lutando pela vida, nas costas do tigre.
+
+**Variante 108** (para Branco 186) – 12 em a
+
+[v8-108]
+
+Jogar em contato em Branco 1, em vez de empurrar em 3 (186), é uma técnica grosseira.
+
+Preto cortará em 8, e a forma de Branco fica cheia de fraquezas.
+
+Se Branco reforçar com 11 e 13, Preto jogará em contato em 18 para capturar as pedras de corte marcadas de Branco.
+
+**Variante 109** (para Branco 186) – 12 em a
+
+[v8-109]
+
+Se Branco cuidar das suas pedras centrais com 13, Preto empurrará em 14.
+
+Conectar em Branco 15 não tem sentido, porque Preto 16 e 18 capturam todas as pedras marcadas de qualquer maneira.
+
+Se Branco jogar em Preto 16, em vez de Branco 15, Preto ficará satisfeito em cortar em Branco 15 e capturar as quatro pedras de Branco no lado inferior.
+
+**Variante 110** (para Branco 186)
+
+[v8-110]
+
+Mesmo que Branco não troque A por Preto em Branco B, Preto ainda pode cortar em 14 e capturar as pedras marcadas de Branco.
+
+**Variante 111** (para Branco 188)
+
+[v8-111]
+
+Em vez de fazer a ousada jogada de Lee em Branco 3 (188 na partida), a maioria dos profissionais cortaria em 1 para simplificar a partida.
+
+O atari em Preto 2 é a única jogada, e Branco pode salvar Branco A com 3 e 5.
+
+Mesmo que Preto capture as pedras marcadas de Branco, Branco tem uma confortável vantagem de meio ponto com as jogadas até 11.
+
+Como as partidas deste confronto foram disputadas com as regras chinesas, usou-se a contagem por área. Contar pela contagem por área é um pouco diferente, e nesta altura parece provável que Branco vença por 0,5 ou 2,5.
+
+A diferença depende de quem consegue jogar a última jogada, porque cada pedra jogada vale um ponto.
+
+Portanto, mesmo que contemos Branco na frente por 1,5 ponto, ele ainda pode vencer por apenas meio ponto, mas isso é mais confortável do que uma vantagem de mero meio ponto.
+
+**Variante 112** (para Branco 188) – 5 em a
+
+[v8-112]
+
+Fazer atari em Branco 1 é um erro.
+
+Preto pode se conectar ao seu grupo principal com 2 a 6, e a partida terá virado.
+
+Em vez de Branco 3, pode parecer que Branco ainda consegue cortar jogando em Preto 4, mas ele será capturado num snapback depois que Preto fizer atari em 6.
+
+**Variante 113** (para Preto 189)
+
+[v8-113]
+
+Depois de Branco A (188), se Preto ainda jogar em 1, Branco seguirá a mesma sequência da Variante 111 acima.
+
+Branco economiza dois pontos em comparação com a variante anterior, porque evita trocar B por C.
+
+Branco certamente venceria a partida se isso acontecesse.
+
+**Variante 114** (para Branco 190)
+
+[v8-114]
+
+Branco não tem tempo de capturar as pedras marcadas com 1 depois de Preto A (189), porque Preto pode fazer uma troca com as jogadas até 4.
+
+Preto fica satisfeito com este resultado, e a partida vira.

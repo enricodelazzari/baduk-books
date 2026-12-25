@@ -1,0 +1,321 @@
+# Maio (1): Shangri-La
+
+**25 de maio de 2014, Shangri-La, Yunnan, China:** *Lee Sedol 9 dan (Preto) contra Gu Li 9 dan*
+
+**Diagrama 1** (jogadas 1–223) – 123, 131 em 45; 126 em 48; 187 em 64; 188, 194, 200, 206, 212 em 182; 191, 197, 203, 209 em 185
+
+[d5-1]
+
+## Shangri-La
+
+A quinta partida do Jubango foi disputada em 25 de maio de 2014, em Shangri-La, Yunnan, China. Lee Sedol jogou com Preto.
+
+O caráter do confronto mudou drasticamente quando Gu Li derrotou Lee Sedol em quatro partidas consecutivas — entre elas a terceira e a quarta deste confronto —, e o placar geral ficou empatado em 2–2.
+
+Esta partida era muito importante para Lee, porque mais uma derrota tornaria difícil superar o dano psicológico de perder cinco partidas seguidas e, ao mesmo tempo, estar atrás no confronto.
+
+De tempos em tempos, vemos uma longa sequência de vitórias entre dois profissionais de força parecida. Quanto mais a sequência se prolonga, mais a confiança do jogador que está perdendo é esmagada, e é preciso uma imensa força de vontade para se libertar de uma situação dessas.
+
+Assim, embora o placar estivesse objetivamente empatado, neste ponto o confronto estava mais difícil para Lee Sedol. Como os jogadores de go sabem, a ordem das jogadas é importante, no tabuleiro e também no metajogo de um longo confronto.
+
+Shangri-La é uma cidade famosa das terras altas chinesas, no planalto tibetano. A cidade — antes chamada Zhongdian, mas rebatizada em 2001 para promover o turismo — recebeu o nome da terra fictícia de Shangri-La do romance de James Hilton, *Horizonte perdido*. Diz-se que o próprio livro foi inspirado em antigos relatos sobre a fronteira tibetana, Zhongdian inclusive, de modo que há nisso certa lógica, ainda que indireta.
+
+O local da partida ficava a mais de 3.000 metros (10.000 pés) acima do nível do mar. Em retrospecto, não foi a melhor escolha.
+
+Os organizadores presumivelmente escolheram Shangri-La por sua paisagem pitoresca de picos altíssimos, polvilhados de neve e cobertos por uma grossa camada de nuvens brancas; e o cenário era mesmo espetacular.
+
+Infelizmente, os dois jogadores sofreram em graus variados do mal da altitude à medida que a partida avançava, o que fez da quinta partida um desafio tanto físico quanto mental. Sendo o go o que é, poderemos identificar os momentos em que a concentração dos jogadores começou a se desgastar só olhando o registro da partida.
+
+Em certo sentido, isso foi decepcionante para a comunidade do go. Era como se um transeunte tivesse derramado tinta, desajeitado, sobre uma obra-prima inacabada. No entanto, para os fins deste livro, isso também nos dá uma oportunidade, porque podemos ver como os jogadores lidaram com os erros um do outro.
+
+As partidas dos profissionais às vezes são perfeitas demais, o que pode tornar mais difícil aprender certas habilidades ao estudá-las. Por exemplo, raramente vemos um ataque de mão única. Nesta partida, poderemos analisar alguns erros mais graves e ver quais foram as consequências. Esse é o lado bom daquelas nuvens brancas, fofas e pobres em oxigênio.
+
+## O fechamento a partir do ponto estrela
+
+**Diagrama 2** (jogadas 1–8)
+
+[d5-2]
+
+Mais uma vez, Lee Sedol começou a partida com a abertura chinesa de Preto 1, 3 e 5 (explorada no capítulo 3, março), e Gu Li respondeu com o fechamento em Branco 6, que é sua jogada preferida nesta abertura.
+
+Fechar os cantos do ponto estrela com um salto de cavalo em Branco 6, Preto 7 e Branco 8 pode parecer estranho a alguns leitores, mas fazer isso se tornou bastante comum nos últimos anos e conserva o valor integral de uma jogada.
+
+Em tempos passados, os fechamentos de canto a partir do ponto estrela não eram jogados com muita frequência no começo da abertura, porque os melhores jogadores da época os consideravam inferiores aos fechamentos construídos a partir do ponto 3-4.
+
+Essa concepção se baseava na ideia de que o fechamento de canto a partir do ponto 3-4 (que nesta partida poderia ser formado por Preto 3 e A) reivindicava “completamente” o território do canto. Já o fechamento de Preto no canto superior direito (com 1 e 7) não controla o canto por inteiro, e Preto terá de acrescentar outra jogada em B mais tarde se quiser transformar o canto inteiro em território.
+
+Por isso, os fechamentos a partir do ponto estrela foram considerados tabu por centenas de anos, e a maioria dos livros, no momento em que este é escrito, ainda diz que não devem ser jogados. No entanto, os jogadores contemporâneos consideram o fechamento a partir do ponto estrela quase tão bom quanto um fechamento 3-4, sendo a diferença microscópica.
+
+Embora o fechamento de Preto em salto de cavalo no canto superior direito não agarre o território do canto com tanta firmeza, ele tem um potencial semelhante em direção à direita e um pouco mais de força em direção ao lado superior e ao centro. Em comparação com o fechamento 3-4, é mais difícil para Branco pressionar o fechamento a partir do ponto estrela contra a borda, e também é mais difícil sondar o canto e fazer tenuki em C, porque isso apaga outro aji e ajuda Preto.
+
+Isso significa que o fechamento a partir do ponto estrela é mais amplo e pressiona mais Branco a fazer logo alguma coisa no canto superior direito.
+
+O go moderno se concentra mais em criar equilíbrio no tabuleiro inteiro e menos em criar formações localmente ideais. É dessa perspectiva que você deve ver o fechamento a partir do ponto estrela.
+
+**Variante 1** (para Preto 7)
+
+[v5-1]
+
+Preto também pode considerar aproximar-se em 1, e defender o canto com Branco 2 é o padrão.
+
+Preto tem muitas opções em seguida, e 3 é uma escolha possível.
+
+Preto 3 procura estabelecer equilíbrio entre as posições no lado superior e no lado direito. Localmente, Branco pode continuar com A, B ou C mais tarde.
+
+**Variante 2** (para Preto 7)
+
+[v5-2]
+
+Aproximar-se em Preto 1 e deslizar até 3 também é comum.
+
+Branco 4 é uma sondagem particularmente eficaz nesta abertura. Como vimos no capítulo 3 (março), fazer pinça em A em resposta a Branco 4 não funciona bem depois de montar uma formação chinesa à direita (Branco faz a troca com B).
+
+Branco pode jogar tanto no lado superior quanto no lado esquerdo com as jogadas até 10, mas Preto fará território no canto e tomará o sente.
+
+O resultado até Branco 10 é jogável para os dois.
+
+**Variante 3** (para Preto 7)
+
+[v5-3]
+
+Se Preto usar 7 para tomar o canto imediatamente (em vez de saltar para A), Branco conectará pelo lado de fora com 8 a 10.
+
+O grupo de Preto fica confinado ao canto, e a abertura de Branco está se tornando ampla.
+
+É isso que Branco quer.
+
+**Variante 4** (para Preto 7)
+
+[v5-4]
+
+Preto poderia considerar intercalar o hane em 9, deixando algum aji na pedra de corte, mas Branco ficará contente por ter omitido a troca de A por B.
+
+Normalmente, no joseki, Branco joga 8 em A, Preto B, Branco 8, Preto 9, Branco 10, Preto 11, e Branco joga C ou 12 (conforme a escada funcione ou não para Branco).
+
+No entanto, Branco prefere evitar trocar A por B, porque esta variante lhe deixa mais potencial de final no canto. Branco não se importa de alongar até 12 quando já tem apoio em 4.
+
+**Variante 5** (para Branco 8)
+
+[v5-5]
+
+Branco 1 a 9 é uma estratégia para desenvolver um grande moyo no lado inferior. Essa linha de jogo foi bastante popular de 2010 a 2012.
+
+Pode parecer que Branco 1 está perto demais do fechamento de canto de Preto depois de 2, mas, como Preto A já está no tabuleiro, a estratégia de Branco é forçar com 3 e 5 antes de estender até 9.
+
+Preto intercala a troca forçante de 6 por Branco 7 antes de se defender em Preto 8. Essa jogada esperta lembra o provérbio do go “Force antes de defender”.
+
+Preto desenvolve a terra fértil no lado superior, e depois de 10 é outra partida.
+
+**Variante 6** (para Branco 8)
+
+[v5-6]
+
+Se Preto não reforçar o lado direito, Branco pode invadir em 7.
+
+O resultado até Branco 15 é incômodo para Preto, porque Branco 15 faz miai de A e B.
+
+Quando você tem uma extensão em salto de cavalo gigante ao longo do lado — como a forma composta por Preto 2 e C —, deve ficar atento às jogadas nas vizinhanças de Branco 5, D, E e assim por diante. É uma dica simples, mas útil.
+
+**Variante 7** (para Branco 8) – 16 em 8; 20 em 11; 22 em 7
+
+[v5-7]
+
+Há jogadores que gostam de jogar o contra-atari em Preto 12 e conectar pela borda a cada oportunidade.
+
+Essa técnica pode ser eficaz às vezes, mas há limites para a sua aplicação.
+
+Branco vai responder com 15 e 17, espremendo Preto até virar um dango, e capturar o canto com as jogadas até Branco 23.
+
+Se, em vez de jogar Preto 18, Preto alongar até o ponto de Branco 19, Branco retomará o ko em 7. Podemos esperar em seguida Preto em Branco 21 e Branco A.
+
+**Variante 8** (para Branco 8) – 16 em 8; 21 em 11
+
+[v5-8]
+
+Repetir o contra-atari em Preto 20 pode parecer que preserva o território de Preto, mas a posição de Preto foi reduzida em sente, e Branco ficou magnificamente forte no centro.
+
+Branco usa o sente para jogar 23, e o resultado é excelente para Branco.
+
+Há uma forma de duplo ko no lado direito, e a forma de Branco é leve e flexível. Se Preto capturar em 2, Branco pode retomar em 7.
+
+**Variante 9** (para Branco 8)
+
+[v5-9]
+
+O fechamento de Preto em Preto A faz miai de Branco 1 e Preto 2.
+
+Se Branco lavrar o lado esquerdo com 1, Preto reivindicará o lado superior com 2 e 4.
+
+Branco 5 a 9 é uma tática comum ao invadir esta formação (voltaremos a isso), mas Preto 10 é uma jogada que pergunta ao adversário e à qual é difícil responder neste caso.
+
+A abertura até Preto 14 é outra partida, mas o resultado é um pouco melhor para Preto.
+
+**Variante 10** (para Branco 8)
+
+[v5-10]
+
+Localmente falando, Branco gostaria de conectar suas pedras com 11.
+
+O problema é que isso permitirá a Preto trocar 12 por Branco 13 em sente antes de cercar Branco com Preto 14.
+
+Você se lembra de qual é o quarto princípio de ataque e defesa? *Evite ser cercado*.
+
+Preto desenvolve uma posição ampla com as jogadas até 14, e Branco ainda não está vivo no lado direito.
+
+## Faça miai ao dividir
+
+**Diagrama 3** (jogadas 9–11)
+
+[d5-3]
+
+Preto dividiu o lado esquerdo com 9. Isso impediu Branco de jogar ele próprio em Preto 9, e o valor da jogada foi semelhante ao de uma jogada que toma o ponto-chave entre um fechamento de canto preto e um branco.
+
+Quando você fizer uma jogada que divide, como Preto 9, pense no espaço de ambos os lados antes de colocar a pedra. Em geral, convém ter pelo menos espaço suficiente para fazer miai de A e B.
+
+Estender a partir do canto inferior esquerdo com Branco 10 seguiu a direção de jogo, porque o lado inferior promete a Branco mais potencial de desenvolvimento mais tarde. Como se vê, Preto C limita o potencial de Branco no lado superior.
+
+Aproximar-se com Preto 11, em vez de estender até A, foi uma maneira ativa de jogar.
+
+**Variante 11** (para Preto 11)
+
+[v5-11]
+
+Preto também pode considerar a extensão mais compacta em 1.
+
+As duas jogadas têm vantagens e desvantagens. Preto 1 é mais sólido, mas pode ser freado por Branco 2, ao passo que A é fino, porém mais flexível.
+
+No go, como na vida, não há técnica ou estratégia que funcione sempre. Tudo depende do contexto.
+
+Por exemplo, jogadas compactas são mais fortes e mais confiáveis, mas às vezes levam a um jogo pesado. Por outro lado, jogadas finas deixam fraquezas, mas também podem ser leves e flexíveis.
+
+Park Junghwan, 9 dan (Preto), jogou a abertura até 5 contra Gu Li, 9 dan, na segunda partida da semifinal da Copa Samsung 2012. Gu Li venceu por desistência.
+
+## Mate dois coelhos com uma cajadada só
+
+**Diagrama 4** (jogadas 12–15)
+
+[d5-4]
+
+Jogar no lado inferior com Branco 12 foi mais amplo e mais valioso que estender até A no lado superior. Os dois jogadores já tinham fechado suas portas com Preto B e Branco C, e com isso o lado superior ficou pequeno.
+
+Preto 15 matou dois coelhos com uma cajadada só. Reforçou o grupo preto do lado esquerdo e, ao mesmo tempo, reduziu indiretamente a parte inferior esquerda de Branco. Se Branco invadir em D mais tarde, Preto vai revidar com E.
+
+O estilo típico de Lee é espesso e poderoso. Ele geralmente não se precipita, sobretudo em confrontos muito importantes. Prefere uma partida territorial, mas espessa, e o salto de Preto em 15 foi um exemplo desse estilo de jogo.
+
+**Variante 12** (para Branco 12)
+
+[v5-12]
+
+Se Branco invadir em 1, Preto responderá com as jogadas 2 a 8. No meio dessa sequência, Preto 6 é uma jogada interessante que faz miai de Branco 7 e Preto 8.
+
+Há muitos outros caminhos para Branco, e invadir não é urgente, mas podemos imaginar que as jogadas até 7 poderiam fazer parte de um grande moyo depois de trocar Branco A, Preto B e Branco C. Assim, ler até aqui revela uma estratégia possível.
+
+A sequência até Preto 8 já não é jogada com muita frequência, porque Branco dispõe de algumas táticas mais incisivas e interessantes. Vamos vê-las daqui a pouco.
+
+Se, em vez de jogar Branco 7, Branco capturar em D, Preto pode forçar com Preto E, Branco 7, Preto F e Branco G, antes de tomar o canto em Preto 8. O resultado é melhor para Preto.
+
+**Variante 13** (para Branco 12)
+
+[v5-13]
+
+Branco também pode pensar no hane em 3.
+
+Sacrificar com Preto 12 lembra um joseki do ponto 3-4 e faz de A ou B sente para Preto mais tarde. O problema é que o lucro de Branco com um canto de ponto estrela é grande.
+
+Preto poderia considerar jogar assim se estivesse em grande inferioridade numérica e a escada em C favorecesse Branco, mas essa tática costuma ser reservada para a extensão de três a partir do canto menor, do ponto 3-4.
+
+Preto ainda tem de se preocupar com as fraquezas em C e D.
+
+**Variante 14** (para Branco 12)
+
+[v5-14]
+
+Como Branco ganhou lucro demais na variante anterior, o contato em Preto 12 é uma ideia melhor quando se lida com um canto de ponto estrela.
+
+Essa jogada se recusa a deixar Branco tomar o canto tão facilmente, fazendo miai de 13 e Preto 14.
+
+Conectar em Branco 13 é o padrão, e Preto pode viver facilmente no canto com as jogadas até 14.
+
+O resultado depois de Preto 16 favorece Preto.
+
+**Variante 15** (para Branco 12)
+
+[v5-15]
+
+Diante das variantes anteriores, uma estratégia interessante é trocar Branco 1 por Preto 2 antes de invadir em Branco 3.
+
+Branco 1 faz miai de 3 e A, e Preto 2 é uma ótima resposta local, mas o sentido de Branco 1 é que ele é um quebra-escada.
+
+Se Preto continuar às cegas com as jogadas padrão até 16, cortar em Branco 17 (em vez de B) é severo. Preto caiu na armadilha de Branco e está em sérios apuros.
+
+Por isso, Preto precisará inventar outro artifício no canto superior esquerdo.
+
+Em vez de Preto 14, Preto poderia considerar dar a Branco um canto grande (com C), como na Variante 13, mas o resultado ainda é melhor para Branco.
+
+Vamos considerar de que outra maneira Preto poderia lidar com Branco 1.
+
+**Variante 16** (para Branco 12)
+
+[v5-16]
+
+A aproximação de Branco em 1 é muito solta, portanto é mais fácil para Preto fazer tenuki e resolver o problema no canto superior esquerdo com 2.
+
+Continuar com Branco 3 é natural, e Branco pode estabilizar seu grupo no canto com a sequência até 11.
+
+Se, em vez de jogar Preto 8, Preto empurrar em Branco 9, Branco pode simplesmente conectar em B. Podemos esperar em seguida Preto C e Branco A.
+
+Se, em vez de jogar Preto 10, Preto fizer atari em Branco 11, Branco abrirá passagem em Preto 10, e o resultado é bom para Branco.
+
+Esta é uma boa estratégia para jogadores que querem desmontar a abertura chinesa de Preto. Depois de Preto 12, Branco A é bastante grande em seguida, mas também é possível para Branco fazer tenuki e invadir em D (considerando A e E como miai).
+
+**Variante 17** (para Branco 12)
+
+[v5-17]
+
+Se Branco invadir em 3 depois de Preto 2, Preto saltará para 4, fazendo miai de Branco 5 e Preto 6.
+
+Com as jogadas até Branco 7, é outra partida. No entanto, continuar na parte inferior direita com Branco 3 em A ou B é mais ativo e mostra espírito de luta.
+
+**Variante 18** (para Preto 15)
+
+[v5-18]
+
+Se Preto jogar em outro lugar depois de Branco 14 na partida (em Preto 1, por exemplo), Branco planeja atacar com 2 e 4.
+
+O contato em Preto 5 é a maneira mais simples de manter as pedras pretas conectadas, mas também permite a Branco escavar uma base com 6 a 10.
+
+Às vezes, cercar Branco fazendo de Preto 5 a jogada diagonal em 7 pode ser uma resposta rigorosa à invasão de Branco em 4, mas neste caso a resposta será Branco em Preto 5, Preto B, Branco C, ficando D e 8 como miai.
+
+**Variante 19** (para Preto 15)
+
+[v5-19]
+
+O contato por baixo em Preto 5 é uma tática melhor, e pode-se esperar a continuação até Branco 12.
+
+O grupo de Preto não está em apuros (localmente), porque 15 faz miai de A e 17, mas Branco 16 também é uma jogada muito boa nesta abertura.
+
+Branco desenvolve um moyo profundo no lado inferior com 16 e pode responder a Preto 17 com Branco 18. Branco B é sente, portanto Branco prefere fazer a extensão de três até 18 (se Preto ignorar B, em seguida vem C).
+
+Como Branco tem quebra-escadas no lado inferior, também pode optar por jogar como na Variante 15, mas as jogadas desta variante são mais enérgicas e decididas.
+
+**Variante 20** (para Preto 15)
+
+[v5-20]
+
+Se Branco defender em 16, Preto vai responder com 17 e 19. Cortar em A não funciona para Branco, porque a pedra de corte branca será capturada na sequência de A a F.
+
+Esta variante revela o significado oculto de Preto 13 e 15. Em geral, jogadas assim seriam criticadas como grosseiras, mas neste caso são fortes porque lançam olhares furtivos em duas direções ao mesmo tempo.
+
+Se Preto não trocar 13 e 15 em sente e jogar 17 a 19 imediatamente, não conseguirá lidar com o corte de Branco em A.
+
+O salto de Preto para o ponto de Branco 18 (Preto 15 na partida) afastou essa situação.
+
+**Variante 21** (para Preto 15)
+
+[v5-21]
+
+Se Preto descer para 3, Branco 4 e 6 formam uma combinação interessante. Depois de Preto 7, Branco tem boas continuações em A e B.
+
+Nesta partida, B ajuda a criar um grande moyo.
+
+Lee Changho, 9 dan, inventou Branco 4 e 6. Ele também nos abriu os olhos para as vantagens táticas do chute em Branco 2 quando Branco já tem uma pedra em Branco C.

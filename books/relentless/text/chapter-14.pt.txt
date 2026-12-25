@@ -1,0 +1,291 @@
+# Janeiro (5): A beleza da omissão
+
+**Diagrama 22** (jogadas 97–99)
+
+[d1-22]
+
+O empurrão com Preto 97 ainda era sente, e descer para Branco 98 era necessário.
+
+A jogada de chapéu de Preto 99 seguiu a direção de jogo, ao acuar o grupo marcado de Branco contra o poderoso muro de Preto no centro. A estratégia de Preto era lucrar no lado superior e, ao mesmo tempo, cuidar do seu grupo inferior esquerdo, enquanto acossava Branco.
+
+Esse tipo de haengma (o passo do elefante, formado pelo salto em diagonal de Preto A para 99) é muito usado para atacar, mas é especialmente poderoso quando Preto pode trocar B por C em sente. Como B é sente, você pode imaginar que ele já está no tabuleiro e ver Preto 99 como uma abstração do salto de cavalo (de B para 99).
+
+É de melhor estilo omitir a troca de B por C e jogar Preto 99 diretamente, porque assim Preto mantém suas opções em aberto e torna sua posição mais flexível.
+
+**Variante 108** (para Branco 98)
+
+[v1-108]
+
+Se Branco jogar em outro lugar depois de Preto A, Preto pode jogar de 1 a 3, e todo o grupo inferior direito de Branco fica em perigo.
+
+Cortar em Branco 4 teria funcionado antes, mas, por causa de Preto A, Branco tem falta de liberdades e não pode cortar em B.
+
+As pedras marcadas estão capturadas, e o resto do grupo inferior direito de Branco também está em apuros.
+
+Em vez de Branco 6, cortar em B leva a um ko, mas para Preto este é um ko de piquenique.
+
+**Variante 109** (para Preto 99)
+
+[v1-109]
+
+O chapéu de Preto 1 ataca da direção errada.
+
+Preto pode desenvolver a área superior direita com as jogadas até 7, mas tem de se preocupar com o seu dragão marcado depois de Branco 8.
+
+Branco ainda pode invadir ou reduzir o moyo superior direito de Preto mais tarde, com jogadas como A, B e C, de modo que esta variante não é promissora para Preto.
+
+A diferença entre as jogadas de chapéu em Preto 1 e em Branco 2 é que o passo do elefante para 2 (Preto 99 na partida) coloca o dragão marcado de Preto à frente do de Branco e conquista a posição dominante, ao passo que Preto 1 nesta variante ajuda Branco a escapar e atacar Preto.
+
+Preto 99 na partida também aproveita melhor o muro de Preto do que 1 nesta variante, mas o mais importante em que se concentrar é a mudança na correlação de forças entre os dois grupos fracos.
+
+**Variante 110** (para Preto 99)
+
+[v1-110]
+
+O salto de cavalo de Preto 1 costuma ser um forte haengma de ataque, mas não é a melhor jogada nesta situação.
+
+Branco pode fazer forma no centro com as jogadas até 8, e o muro marcado de Preto corre o risco de se tornar um peso à medida que sua força se evapora aos poucos.
+
+Quando você tem uma fonte de força que não está viva por si só (em geral um muro sem olhos), precisa ficar atento a esse tipo de situação.
+
+Em geral, ao usar o seu muro para atacar, você quer fazer uma destas duas coisas:
+
+1. Idealmente, cercar o grupo do adversário e ao mesmo tempo conectar o seu muro a outras pedras amigas. Nesse cenário, você se conecta por fora do grupo cercado, mas isso nem sempre é possível, e o tiro pode sair pela culatra se você não tomar cuidado.
+
+2. Se isso não der certo, desenvolva o seu muro enquanto ataca, para que ele não possa ser cercado. O jogo de Preto no Diagrama 23 (abaixo) é um bom exemplo disso.
+
+## Um homem rico não deve procurar briga
+
+**Diagrama 23** (jogadas 100–103)
+
+[d1-23]
+
+Preto continuou a atacar com naturalidade com 101 e 103. Preto 103 tinha um duplo propósito: defendia o grupo marcado de Preto e negava a Branco o acesso ao potencial de olhos na borda do tabuleiro. Se um grupo fraco consegue chegar à borda, em geral fica mais fácil para ele fazer olhos. Portanto, se você puder confinar um grupo no centro, normalmente conseguirá lucrar mais enquanto ele, lentamente, faz vida.
+
+Preto não tinha nenhuma necessidade de tentar capturar o dragão de Branco, porque seu ataque comedido seguia um caminho mais seguro e confiável. É o jogador que está atrás que precisa correr riscos, e as partidas muitas vezes viram quando nos fixamos obsessivamente na captura de um grupo. Como diz Lao Zi no *Dao De Jing*, “Se você se regozija com a vitória, então se deleita em matar; se se deleita em matar, não pode realizar a si mesmo.”
+
+**Variante 111** (para Branco 100)
+
+[v1-111]
+
+Se Branco sair em 1, Preto pode continuar atacando com 2. A sequência até Preto 4 é boa o bastante para Preto.
+
+Esta estratégia é paciente e flexível; Preto não precisa meter a cunha e cortar imediatamente com A, e fazer isso tornaria a posição de Preto mais pesada.
+
+Branco ainda pode jogar B ou C em sente, de modo que há algum mau aji aqui se Preto jogar de forma agressiva demais.
+
+Alongar para D é sente para Preto, porque visa empurrar para dentro em A em seguida, fazendo miai de E e F.
+
+**Variante 112** (para Preto 103)
+
+[v1-112]
+
+Preto também poderia considerar atacar com as jogadas de 1 a 9.
+
+Apesar de ser um tanto fina, a forma composta por Preto A, 1 e 9 costuma ser útil para atacar ou cercar um grupo.
+
+As trocas forçantes de Preto 3, 5 e 7 tornam o grupo de Branco mais pesado, mas também eliminam aji.
+
+Um jogador como Lee Sedol relutaria em gastar aji desse jeito. Só o faria se tivesse certeza de que poderia capturar o grupo de Branco.
+
+**Variante 113** (para Preto 103) – 19 em 12
+
+[v1-113]
+
+Branco ainda tem algum aji no corte em 10.
+
+Depois das trocas de Branco 10 a 20, Preto joga hane em 21 para proteger seu ponto de corte (depois de 21, Preto pode responder a Branco A com as jogadas de B a H) e Branco obtém o sente.
+
+Depois de Branco 32, o dragão central de Branco está longe de ser capturado, e a partida se tornou muito complicada.
+
+**Variante 114** (para Preto 103) – 19 em 12
+
+[v1-114]
+
+Conectar imediatamente em Preto 25, em vez de jogar em Branco 28 como na variante anterior, também não funciona muito bem.
+
+A forma de Preto vai desmoronar sob a força de Branco 26 a 30, e o empurrão em 32 se tornará mais poderoso do que antes.
+
+Esta variante é desnecessariamente arriscada para Preto.
+
+**Variante 115** (para Preto 103)
+
+[v1-115]
+
+Cortar em Preto 11 é uma jogada excessiva e perigosa de Preto.
+
+O atari de Branco 12 e as jogadas até 18 são sente, e Branco pode aumentar suas liberdades com 20 e 22.
+
+A e B são miai para Branco, de modo que Preto tem de escolher entre salvar um dragão marcado ou o outro. Não pode salvar os dois.
+
+Lee provavelmente considerou lutar com Preto C e D, mas decidiu que a jogada que fez na partida era mais simples e mais clara, por causa do mau aji de Branco 10.
+
+**Variante 116** (para Preto 103)
+
+[v1-116]
+
+Não é fácil para Branco separar Preto com Branco 10.
+
+O duplo hane em Preto 15 é uma resposta interessante, e 19 faz miai de A e B, de modo que os grupos de Preto estão conectados.
+
+Agora Branco não pode começar um ko, porque suas duas pedras estão em atari.
+
+Este é um exemplo incomum, mas Preto 15 segue o princípio de sacrificar primeiro no lado menos importante.
+
+Em vez de Preto 15, fazer o atari imediato em 19 permite que Branco comece um ko enorme com C. Preto ainda pode se esquivar com o atari em 15, mas Branco D ganha mais.
+
+Se Branco conectar em Preto 19 depois que Preto jogar 15, Preto se conecta pela borda em Branco 18, e o ganho de Branco é mínimo.
+
+## Procure as fraquezas
+
+**Diagrama 24** (jogadas 104–110)
+
+[d1-24]
+
+Branco pôs a cabeça para fora com 106 porque decidiu que continuar se debatendo no lado direito só deixaria Preto consolidar seu território, conforme planejado.
+
+Quando um dos seus grupos está sob ataque, você deve procurar fraquezas na posição do adversário e tentar ampliá-las ou explorá-las. Essa atitude é melhor do que pensar apenas em fugir.
+
+A posição de Preto era fina demais para cortar com as jogadas de A a E (a Variante 115 mostrou o perigo de táticas assim), de modo que Preto passou, com 109, a desenvolver o seu moyo na parte superior direita. Ainda era possível jogar Preto 109 em F, mas Lee achou que 109 era maior neste estágio.
+
+Branco 110 foi um engenhoso tesuji de sacrifício. Branco queria sacrificar essa pedra para consertar em sente os seus potenciais pontos de corte, antes de sair.
+
+Depois da partida, Lee disse que se arrependia de ter omitido a troca de A por B antes de jogar Preto 109, porque isso teria impedido Branco 110. De um jeito ou de outro, a posição ainda era favorável a Preto.
+
+**Variante 117** (para Branco 110)
+
+[v1-117]
+
+Se Branco simplesmente empurrar em 1, vai precisar voltar para defender com 3 depois de Preto 2 (para impedir Preto A).
+
+Preto 4 faz pesar um poderoso ataque de apoio contra as pedras marcadas, e a partida se torna sem esperança para Branco.
+
+O desenvolvimento de Branco aqui é pesado e lento demais.
+
+## Sacrifique pedras para ganhar o sente
+
+**Diagrama 25** (jogadas 111–121)
+
+[d1-25]
+
+Branco completou o sacrifício de uma pedra com as jogadas até 114 e escapou com 116. Sacrificar Branco A foi uma boa ideia, que rendeu a Branco um tempo no centro, mas também deixou o dragão de Preto mais forte.
+
+A pressão de Preto em 117 foi um exemplo didático de ataque de apoio, e Preto se deu por satisfeito em lucrar com 119. Branco não tinha muita escolha senão se fortalecer com 118, deixando Branco B à mercê de Preto.
+
+Como vimos na Variante 92, empurrar com Branco em Preto 119, Preto C e assim por diante só fortaleceria Preto à custa do desesperado grupo central de Branco.
+
+Mais tarde, Gu disse que achava que a posição até Branco 118 ainda era jogável, porque Branco ainda poderia ter uma oportunidade de complicar a partida, depois de fortalecer o seu grupo.
+
+A última esperança de Branco era começar uma luta complicada na parte superior direita, e 120 era uma boa maneira de iniciá-la. Preto empurrou em 121, aparentemente confiante quanto a lutar aqui.
+
+**Variante 118** (para Preto 121)
+
+[v1-118]
+
+Cortar em Preto 1 também é concebível, e em seguida Branco vai jogar em contato em 2.
+
+Branco acaba precisando voltar para defender em 6, o que dá a Preto tempo para fazer atari e conectar com 7 e 9.
+
+No entanto, com as jogadas até Branco 16 a partida fica mais parelha, de modo que esta não é uma opção muito boa para Preto.
+
+## Encontre o equilíbrio em meio ao caos
+
+**Diagrama 26** (jogadas 122–133)
+
+[d1-26]
+
+Em vez de recuar, Lee cortou com Preto 123 e 125. Defender em Branco 124 foi eficiente, porque permitia a Branco jogar 128 e 130 em seguida, e Preto 131 foi a técnica correta para defender o dragão central de Preto. Alguns leitores talvez se alarmem com este desdobramento, mas para Lee era o caminho mais claro para o sucesso. Esse caos aparente é essencial ao go e possui seu próprio ponto de equilíbrio, que cabe a você descobrir.
+
+Esforce-se para compreender as relações entre as pedras, a maneira como forças e fraquezas se contrabalançam e a causa e efeito naturais da luta. Embora os ventos do caos possam parecer intimidadores, você encontrará a paz no olho da tempestade. Se o seu adversário exagerar num momento de ganância, basta o mais leve dos movimentos para voltar o impulso dele contra ele mesmo.
+
+**Variante 119** (para Branco 124)
+
+[v1-119]
+
+Se Branco conectar em 1, Preto vai cortar com 2, e a partida ficará muito mais fácil para Preto.
+
+Branco quer complicar a partida e procurar uma oportunidade de virá-la. Isto pode ser considerado um fracasso nesse intento.
+
+**Variante 120** (para Preto 131)
+
+[v1-120]
+
+Se Preto fizer atari em 1, Branco vai alongar para 2.
+
+Em seguida, A e B são miai para Branco, e o dragão central de Preto está em perigo.
+
+**Variante 121** (para Preto 133)
+
+[v1-121]
+
+Se Preto usar 133 para cortar com 1 e 3, Branco vai jogar de 4 a 8 em sente e depois conectar em 10.
+
+Preto A está paralisado, e o grupo central de Preto está em apuros.
+
+Vale a pena observar como a troca forçante de Branco 6 por Preto 7 prepara uma defesa contra Preto B.
+
+Se Preto jogar B, Branco pode responder com C e enfrentar D com as jogadas de E a I. Branco pretende fazer uma troca aqui.
+
+Embora Preto possa capturar três pedras com J, trocar imediatamente K por L explora a falta de liberdades para proteger em sente o ponto de corte em M.
+
+Em conclusão, Preto salva suas pedras marcadas com as jogadas de B a L, mas o faz à custa dos seus grupos no lado superior e na parte superior direita. Isso torna Preto 1 e 3 inúteis.
+
+## As aparências enganam
+
+**Diagrama 27** (jogadas 134–139)
+
+[d1-27]
+
+*A verdade nem sempre é bela, nem as palavras belas são sempre a verdade.*
+
+—Lao Zi, *Dao De Jing*
+
+Branco 138 parecia um tesuji afiado, mas simplificar a partida com Preto 139 era suficiente para Preto.
+
+Embora Branco pudesse atacar em seguida as pedras marcadas de Preto, elas eram mais fortes do que pareciam.
+
+**Variante 122** (para Preto 137)
+
+[v1-122]
+
+Se Preto simplesmente cuidar do seu grupo de cima, com 1, Branco vai lutar com as jogadas de 2 a 8 e enredar os grupos marcados numa corrida de liberdades.
+
+Esta variante é muito complicada, e é isso que Branco quer.
+
+**Variante 123** (para Branco 138)
+
+[v1-123]
+
+Quando Preto fez um peep em Preto A, Branco deveria ter conectado em 1. Nesse caso, reforçar em Preto 2 ainda seria bom para Preto.
+
+Tanto Preto quanto Branco podem viver no lado superior com as jogadas até 15. O resultado na parte superior direita é bastante parecido com o da partida, mas o resultado geral é uma melhora para Branco.
+
+Esta teria sido a melhor opção para Branco.
+
+**Variante 124** (para Branco 138)
+
+[v1-124]
+
+Preto poderia se sentir tentado a experimentar algo como 2.
+
+Preto 2 desestabiliza o grupo marcado de Branco e ao mesmo tempo prepara uma forte resistência contra 3 e 5.
+
+No entanto...
+
+**Variante 125** (para Branco 138)
+
+[v1-125]
+
+Branco ainda pode pressionar Preto com Branco 3 e sacrificar as pedras de corte em sente (depois de primeiro aumentá-las com 13).
+
+Preto precisa gastar um tempo capturando as pedras de corte de Branco com Preto 20, para evitar uma corrida de liberdades difícil.
+
+Depois que Branco vive com 23, podemos ver que o ataque fracassado de Preto perde pontos.
+
+**Variante 126** (para Preto 139)
+
+[v1-126]
+
+Se Preto cortar imediatamente em 1, Branco vai responder com 2 e 4.
+
+As trocas de Preto 1 a Branco 4 são ruins para Preto.

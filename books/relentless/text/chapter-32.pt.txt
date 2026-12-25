@@ -1,0 +1,253 @@
+# Março (3): A sorte favorece os audazes
+
+**Diagrama 9** (jogada 38)
+
+[d3-9]
+
+Quando curvou em Preto A, Preto estava implicitamente oferecendo uma troca. Branco 38 aceitou o negócio com vigor.
+
+**Variante 48** (para Branco 38)
+
+[v3-48]
+
+Se Branco responder em 1, Preto vai jogar de 2 a 6, e a pedra em A talvez ajude Preto a atacar o grupo de Branco no lado direito.
+
+Esse era o plano de Lee, mas Gu tinha outras ideias.
+
+**Variante 49** (para Branco 38)
+
+[v3-49]
+
+Recuar em Branco 1 é calmo demais neste caso. Assim que Preto toma o ponto vital em 2, o grupo de Branco fica fraco. Empurrar e cortar com Branco 3 e 5 não funciona, porque Preto consegue cuidar da situação até 8.
+
+Se a troca de Preto A por Branco 1 não estivesse no tabuleiro, Branco poderia agora capturar Preto 4 com B. Neste caso, Branco não pode fazer isso, e por isso está em apuros.
+
+Se Branco cortar em B, em vez de 5, então Preto conecta em Branco 5 e faz miai de C e D.
+
+## Lute pelo sente
+
+**Diagrama 10** (jogadas 39–43)
+
+[d3-10]
+
+O corte de Branco em 40 foi uma resposta forte, e a batalha de repente se tornou complicada e intensa.
+
+Preto 43 parece uma jogada excessiva, mas Lee provavelmente achou que lutar assim era inevitável. Era também uma luta pelo sente, porque ambos os jogadores queriam ser os primeiros a voltar ao lado esquerdo.
+
+**Variante 50** (para Preto 41)
+
+[v3-50]
+
+Se Preto aceitar um meio-termo com 1 e 3, Branco ficará contente em tomar o sente com 2 e invadir o lado esquerdo.
+
+Isso é fácil demais para Branco.
+
+**Variante 51** (para Preto 43)
+
+[v3-51]
+
+Depois de Branco A (42), Preto continua não podendo aceitar um meio-termo com 1 e 3, porque, mais uma vez, Branco vai tomar o sente e invadir à esquerda.
+
+Branco também poderá invadir em B mais tarde, porque o seu grupo inferior direito está estabilizado.
+
+## Siga a corrente
+
+**Diagrama 11** (jogadas 44–57)
+
+[d3-11]
+
+A luta se acirrou ainda mais com Branco 44 e 46, e Preto 47 era a única jogada para Preto.
+
+Preto 47 e 49 trabalharam em conjunto, e as pedras seguiram uma rua de mão única até 57. Há momentos de resistir ou de procurar variantes novas, mas há também momentos de simplesmente esperar e seguir a corrente.
+
+**Variante 52** (para Preto 47)
+
+[v3-52]
+
+Preto não pode se dar ao luxo de sacrificar as duas pedras marcadas com 1 e 3, porque perde todo o território do canto e não ganha em compensação influência central suficiente.
+
+**Variante 53** (para Preto 55)
+
+[v3-53]
+
+Se Preto conectar em 1 para capturar o canto, Branco vai jogar de 2 a 10.
+
+Preto pode começar uma luta de ko com as jogadas de A a C, mas é um ko de piquenique para Branco.
+
+Este é um mau resultado para Preto, por isso Lee o evitou.
+
+**Variante 54** (para Preto 57)
+
+[v3-54]
+
+Se Preto trocar 1 por Branco 2 e depois conectar em Preto 3, o posicionamento em Branco 4 é um bom tesuji.
+
+Depois de Branco 6, Preto não pode fazer atari em A porque está com falta de liberdades, de modo que Preto está em apuros.
+
+## Use o ko para resistir
+
+**Diagrama 12** (jogadas 58–61)
+
+[d3-12]
+
+Quando você se vir numa situação difícil, criar uma forma de ko pode ser uma maneira poderosa de resistir. Como você pode ver abaixo, a natureza exata do ko importa. Preto 61 criou uma forma flexível e resistente.
+
+**Variante 55** (para Preto 61)
+
+[v3-55]
+
+Se Preto se apressar a capturar o canto com 1 e 3, Branco pode fazer um ko um pouco diferente com 4.
+
+É difícil para Preto disputar este ko de duas etapas, porque nesta variante é Branco quem captura primeiro.
+
+Às vezes pode haver um mundo de diferença entre um ko em que você captura primeiro e um ko em que precisa encontrar a primeira ameaça.
+
+## Faça as pazes quando estiver isolado
+
+**Diagrama 13** (jogadas 62–68)
+
+[d3-13]
+
+As jogadas de Branco 62 a 68 foram uma tática brilhante. Gu sentiu no ar o gosto metálico do perigo e aceitou um meio-termo. Branco ainda podia começar um ko em A ou em B, de modo que estava flexível. Como recomenda o humor seco de Baltasar Gracián em *A arte da prudência*: “Não se aferre demais a nada. Os tolos são teimosos, e os teimosos são tolos, e quanto mais errado é o seu juízo, mais se agarram a ele.”
+
+**Variante 56** (para Branco 62)
+
+[v3-56]
+
+Se Branco jogar 1, Preto pode jogar as trocas de 2 a Branco 7 antes de bloquear em Preto 8.
+
+Isso leva a uma complicada corrida de liberdades, que é arriscada para Branco.
+
+Se Branco jogar 7 em Preto 8, Preto A captura limpamente as pedras marcadas.
+
+**Variante 57** (para Branco 62)
+
+[v3-57]
+
+Branco pode começar um ko com 1, mas é cedo demais para fazer isso agora.
+
+Branco não tem ameaças de ko suficientes, e desta vez é Preto que toma o ko primeiro (ao contrário da Variante 55).
+
+Além disso, é um ko de duas etapas que favorece Preto. Isso significa que Branco precisará gastar três jogadas para eliminar o ko.
+
+Se Branco conectar em A, Preto vai jogar de B a D.
+
+**Variante 58** (para Preto 63)
+
+[v3-58]
+
+Se Preto bater em retirada com 1, Branco pode viver em sente com as jogadas até Preto 5.
+
+Lembre-se de que Preto não quer dar o sente a Branco, porque ele o usará para invadir o monte Fuji.
+
+**Variante 59** (para Preto 63)
+
+[v3-59]
+
+Alguns leitores talvez estejam se perguntando se Preto pode salvar as suas pedras marcadas com 1.
+
+Branco pode conter Preto com Branco 2 e 4, porque 6 é sente. Depois de Branco 6, A e B são miai.
+
+Se, em vez de Preto 5, Preto tentar ganhar mais liberdades descendo até C, Branco simplesmente preenche as liberdades de Preto por fora, começando em 5. Branco vencerá a corrida de liberdades por uma liberdade.
+
+**Variante 60** (para Preto 65)
+
+[v3-60]
+
+Se Preto fizer atari em 1, em vez de jogar 65, como na partida, Branco pode jogar de 2 a 12.
+
+Branco 6 e 8 são uma combinação incisiva, e Preto está em sérios apuros depois de Branco 12, porque A e B são miai para Branco.
+
+**Variante 61** (para Branco 66)
+
+[v3-61]
+
+Alongar em Branco 1 não é possível.
+
+Preto 2 e 8 são jogadas fortes, e, se Branco continuar lutando com a sequência até 19, ele se vê numa situação perigosa.
+
+As pedras marcadas de Branco são capturadas, e o seu grupo do canto inferior direito também está em apuros.
+
+Além disso, há um ponto de corte em A.
+
+## Cuidado com a indigestão ao comer pedras
+
+**Diagrama 14** (jogadas 69–73)
+
+[d3-14]
+
+Preto trocou o atari em 69 por Branco 70, para definir a posição da melhor maneira que podia. No entanto, não havia como arrumar as coisas com uma só jogada, porque restava mau aji em A e B.
+
+Preto 71 foi a jogada correta para atacar as pedras marcadas e, à primeira vista, parecia que Preto levava vantagem. Na realidade, porém, a partida já era favorável a Branco.
+
+Quando você joga para engolir pedras, precisa ter cuidado com esse tipo de situação. Se não conseguir digeri-las por completo, vai ficar com um mal-estar no estômago que pesará sobre você.
+
+Branco 72 foi uma sondagem, e o alongamento calmo em Preto 73 deixou claro que o canto era território de Preto.
+
+**Variante 62** (para Preto 69)
+
+[v3-62]
+
+Se Preto fizer atari em 1, Branco vai começar um ko com 2.
+
+Embora Preto possa vencer o ko com 5, Branco obtém compensação com 4 e 6, e o canto inferior direito continua roncando.
+
+Branco pode começar outro ko em A mais tarde, de modo que esta variante deixa Preto de estômago embrulhado.
+
+**Variante 63** (para Branco 72) – 5, 11, 17 em 1; 8, 14, 20 em 2
+
+[v3-63]
+
+Depois de Preto 71 na partida, começar uma luta de ko com Branco 1 ainda é prematuro.
+
+Branco tem poucas ameaças de ko, e Preto ainda tem ameaças locais em torno de A.
+
+**Variante 64** (para Branco 72) – 7 em a; 10 em 4
+
+[v3-64]
+
+Branco também pode pensar em 1 e 3, que levam a outra complicada luta de ko.
+
+Branco 11 é uma jogada engenhosa que cria um duplo ko, e Preto precisa resolver o primeiro ko com 12.
+
+No fim, Branco vencerá o ko, mas Preto poderá fazer duas jogadas seguidas como compensação.
+
+O resultado até Preto 16 é jogável para Preto, que pode definir o lado direito com 12 e reduzir a sua finura no lado esquerdo.
+
+Isso significa que é cedo demais para começar um ko com Branco 1.
+
+**Variante 65** (para Preto 73)
+
+[v3-65]
+
+Se Preto responder a Branco A com Preto 1, Branco vai jogar 2 e 4, e haverá algum mau aji depois de jogadas como B, C e D mais tarde.
+
+Usar Preto 5 para cortar em E faria o jogo de Branco. Branco começaria um ko com D, o que seria um sério problema para Preto.
+
+A resposta serena de Preto em F (73) na partida foi melhor.
+
+## Não use a força para cercar território
+
+**Diagrama 15** (jogadas 74–86)
+
+[d3-15]
+
+Branco 78 pretendia explorar o aji no canto, e Preto 79 foi interessante. Lee não queria que Branco pudesse capturar Preto A em sente, mas não está claro se trocar 79 por Branco 80 foi bom para Preto, porque Branco ficou ainda mais poderoso. A tão esperada invasão de Branco veio com 86. Ele usou a sua considerável influência no lado superior (marcada) para invadir e lutar, em vez de cercar território imediato.
+
+**Variante 66** (para Branco 86)
+
+[v3-66]
+
+Se Branco alongar com 1, saltar para Preto 2 se torna uma excelente jogada preventiva, e Branco perde a chance de invadir.
+
+Preto 2 também reduz com cautela a influência de Branco no lado superior.
+
+**Variante 67** (para Branco 86)
+
+[v3-67]
+
+A maioria dos jogadores passa por uma etapa do aprendizado em que se concentra em cercar território diretamente. Esses jogadores talvez fiquem satisfeitos com o território de Branco no lado superior, depois das jogadas de 1 a 5, mas essa é uma estratégia ineficiente.
+
+Branco não obtém um retorno adequado pelas muitas pedras que investiu no lado superior, e provocar o reforço de Preto em 2 é um preço muito alto a pagar por Branco 1.
+
+Se você duvida disso, compare esta variante com o resultado mais adiante na partida. Veja, por exemplo, o Diagrama 17.

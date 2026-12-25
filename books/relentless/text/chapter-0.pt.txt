@@ -1,0 +1,323 @@
+# Apresentação e prefácio
+
+*Nota desta edição: esta é uma adaptação do livro “Relentless: Lee Sedol vs Gu Li”, de Younggil An, David Ormerod e Josh Hoak (Go Game Guru, 2016), https://gogameguru.com/relentless/, para um aplicativo em que as jogadas dos diagramas podem ser acompanhadas no tabuleiro. O original é distribuído sob a licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), e esta edição também: ela pode ser compartilhada e adaptada com a mesma licença e os nomes dos autores, mas não vendida.*
+
+*Os diagramas vêm um abaixo do outro, cada um antes do texto que trata dele. As pedras impressas dentro do texto viraram palavras, como “Preto 1”, e as referências a páginas viraram referências a diagramas e capítulos. As partidas do confronto estão divididas em partes, que levam o nome do seu mês; os capítulos 1 a 8 são Janeiro, Fevereiro, Março, Abril, Maio, Julho, Agosto e Setembro. O sumário e o Índice de princípios estão apenas no original.*
+
+*Os autores do livro não participaram desta edição e não a aprovaram.*
+
+## Apresentação
+
+Na Antiguidade, havia quatro artes que as pessoas instruídas procuravam dominar.
+
+Eram elas: a música (a cítara), o baduk (go), a caligrafia e a pintura.
+
+Entre essas quatro artes, o baduk é singular por ser a única que exige um parceiro. Por mais habilidoso que seja um mestre, ele não pode criar uma obra de arte se não tiver um adversário à altura.
+
+Isso dá ao baduk um caráter especial, porque, embora os melhores jogadores ao longo da história sempre tenham competido ferozmente para ser o número um, eles também se respeitavam e muitas vezes se tornavam amigos.
+
+Lee Sedol e Gu Li são um exemplo perfeito desse fenômeno. Ambos os jogadores são dotados de um espírito de luta indomável e de um forte desejo de chegar ao topo do mundo do baduk. Ainda assim, apesar da intensa rivalidade que se desenrola sobre o tabuleiro, tornaram-se bons amigos por meio do baduk.
+
+As partidas entre Lee Sedol e Gu Li são sempre dramáticas, imprevisíveis e cheias de fogos de artifício, e os dois têm muitos fãs. O confronto de dez partidas que disputaram em 2014 foi muito aguardado e empolgante de assistir, e os jogadores criaram uma coleção de obras de arte para as gerações futuras apreciarem.
+
+A análise apresentada em *Relentless* entra em grandes detalhes para explicar as estratégias e técnicas empregadas pelos jogadores ao longo deste confronto, e deve ser de grande ajuda para os jogadores de go ambiciosos do Ocidente.
+
+Ao estudar as partidas deste livro, recomendo que você primeiro reproduza sozinho o registro da partida e pense nas melhores jogadas para Preto e para Branco com a sua própria cabeça e as suas próprias ideias. Depois de reproduzir a partida, você pode ler a análise deste livro e comparar as ideias dos autores com as suas.
+
+Espero ver o nível dos jogadores de baduk no Ocidente crescer continuamente nas próximas décadas, e que o mundo do baduk se torne, com isso, mais competitivo internacionalmente e mais rico.
+
+—**Lee Changho 9 dan, Seul, outubro de 2015**
+
+## Prefácio
+
+Este livro contém a análise de 48 partidas entre dois dos maiores jogadores de go do início do século XXI, mas não é apenas mais um livro de partidas comentadas. É a história da rivalidade e da amizade entre Lee Sedol e Gu Li, da sua luta implacável para se tornarem os melhores, e uma explicação dos segredos do go escondidos nas suas partidas.
+
+*Relentless* tem duas partes. A Primeira parte é o núcleo do livro e examina, com um nível de detalhe sem precedentes, o confronto de dez partidas (jubango) disputado por Lee Sedol e Gu Li ao longo de 2014. A Segunda parte passa em revista todas as outras partidas oficiais entre os dois mestres (até o fim de 2015), oferecendo ao leitor farto material para rever e apreciar, enquanto reflete sobre o que aprendeu na Primeira parte.
+
+Em vez de apenas contar o que aconteceu, usamos o confronto como base para um amplo estudo das técnicas, estratégias e princípios fundamentais do go — todos aplicados no contexto de partidas reais, para que o leitor veja como as ideias e técnicas são empregadas na prática.
+
+O go é uma forma de arte e, como em outras artes, estudar as obras dos mestres contribui muito para que se aprecie, se desfrute e, aos poucos, se domine o ofício. Quando você estuda uma peça musical, o objetivo raramente (se é que alguma vez) é apenas ser capaz de tocá-la. O estudo aprofundado de uma peça pretende, isso sim, transmitir uma compreensão visceral da técnica e da teoria que ela encarna, de um modo que um livro de teoria jamais conseguiria.
+
+*Relentless* se esforça para oferecer essa mesma experiência aos jogadores de go. Ao longo de dois anos, destilamos o nosso conhecimento e a nossa paixão pelo jogo em 625 páginas de puro go, até que nada mais coubesse.
+
+Onde outros livros talvez passem por cima dos detalhes, nós procuramos expor a riqueza de considerações táticas que há sob a superfície, para que possam ser estudadas, aplicadas nas partidas do leitor e, por fim, dominadas. Extraímos uma lição prática de cada trecho de jogo e condensamos tudo numa série de provérbios memoráveis (antigos e novos) para o leitor interiorizar.
+
+*Relentless* também se apoia no conhecimento de grandes pensadores do passado — como Sun Zi (Sun Tzu), Lao Zi, Tucídides, Carl von Clausewitz e muitos outros —, mostrando como as ideias deles se aplicam ao go.
+
+Por fim, os comentários são honestos. No passado, alguns livros retratavam os jogadores profissionais de go como deuses e, por delicadeza, faziam vista grossa aos pequenos erros. Não pedimos desculpas por abandonar essa convenção.
+
+Este não pretende ser o tipo de livro que você vai ler uma única vez. O conteúdo é denso em alguns trechos e pode exigir reflexão. Nossa esperança é que ele sirva aos leitores por muitos anos, por mais surrado que fique, como fonte de conhecimento e inspiração em sua jornada pelo caminho do go.
+
+## Lee Sedol e Gu Li
+
+Não é segredo que nós, os autores, somos grandes fãs tanto de Lee Sedol quanto de Gu Li. Qualquer um que tenha frequentado o site Go Game Guru nos últimos anos já sabe muito bem disso.
+
+Ao olhar a lista de títulos que esses dois têm no currículo (apresentada logo adiante, na introdução), é difícil contestar que estiveram entre os melhores jogadores do mundo na última década. Além disso, são também dois dos jogadores mais populares, mesmo fora dos seus países de origem.
+
+Claro que vencer torneios ajuda a conquistar fãs, mas não é o único fator. Acreditamos que o atrativo das partidas de Lee e de Gu está na originalidade, no gosto pela aventura e no implacável espírito de luta de ambos. Numa época em que a maioria dos jogadores profissionais de go é treinada desde cedo em escolas especializadas, o nível de jogo está mais alto do que nunca, mas isso tem como preço a individualidade.
+
+As dezenas de jogadores tecnicamente magistrais e assustadoramente fortes que vemos hoje de certa forma empalidecem diante das personalidades coloridas e maravilhosamente idiossincráticas do século passado. Figuras como Sakata Eio (a navalha), Kato Masao (o matador) ou Takemiya Masaki, com o seu estilo cósmico, foram desaparecendo aos poucos de cena. Será que a intensa competição atual ainda deixa espaço para personagens assim?
+
+O estilo de Lee Sedol é prático, dinâmico, territorial e afiado como uma navalha. Como outros grandes jogadores antes dele, destaca-se no meio de jogo e é um mestre do ataque e da defesa, do sabaki e da luta de ko. Também não fica atrás dos melhores no final. Guiado por uma leitura profunda e precisa, Lee muitas vezes faz trocas ousadas que o levam a capturar grupos ou a trocar em grande escala. Isso torna o seu jogo ao mesmo tempo flexível e decidido, e exige uma grande confiança na precisão das próprias análises.
+
+Já o estilo de Gu Li é espesso e poderoso e (como o de Lee) afiado como uma navalha. O seu jogo na abertura é flexível, criativo e inspirador. Às vezes pode parecer lento, mas ele raramente fica atrás nas fases iniciais da partida. Sua explosiva força de luta o ajuda a converter posições espessas em lucro no meio de jogo, e é muito difícil de imitar. Um dos grandes prazeres de rever as partidas de Gu é vê-lo dirigir essa força para desmontar um moyo, como se fosse feito de papel de seda.
+
+No entanto, a verdadeira mágica acontece quando os dois jogam um contra o outro. Quando os gumes finamente amolados das suas vontades de aço se chocam pelo tabuleiro, faíscas voam em todas as direções e levam a variantes inesperadas e deliciosamente originais.
+
+Como muitos jogadores de go, nós dois guardamos boas lembranças da maioria das partidas deste livro — de assistir a elas ao vivo, ou de correr do trabalho para casa para baixar o registro da partida mais recente — e de revê-las com amigos. O culto em torno desta famosa rivalidade pode parecer estranho a alguns leitores, mas a melhor maneira de entendê-lo é reproduzir juntos os confrontos de Lee e Gu. Os registros das partidas falam por si.
+
+## Por que estamos lutando?
+
+“O go usa os materiais e conceitos mais elementares — linha e círculo, madeira e pedra, preto e branco —, combinando-os com regras simples para gerar estratégias sutis e táticas complexas que assombram a imaginação.” —Iwamoto Kaoru 9 dan
+
+No fundo, uma partida de go é só um punhado de pedrinhas sobre um pedaço de madeira quadriculado, ou uma coleção de linhas e círculos numa tela de computador. Todo o resto que acontece é produto da sua imaginação.
+
+Muitas vezes se usa a metáfora da guerra para descrever o go, e seguimos essa convenção neste livro porque ela já é bem aceita e se liga às percepções estratégicas dos grandes pensadores militares. Mas é apenas um de muitos modelos possíveis. Entre outras coisas, uma partida de go poderia ser vista como: uma conversa, um debate ou uma negociação, cozinha ou construção, o viver de uma vida inteira, a administração de uma empresa ou de uma economia, uma dança elaborada ou a interação entre forças físicas primordiais.
+
+Você pode escolher ou inventar qualquer modelo que lhe agrade, mas às vezes encontramos jogadores muito gentis e bondosos que se incomodam com a noção de “luta”. Essas pessoas veem a luta como algo negativo e imoral e, por isso, podem ficar chateadas quando alguém é “agressivo demais”.
+
+É claro que, num sentido mais amplo, elas têm razão em quase tudo. Todos nos beneficiamos de uma sociedade pacífica e produtiva o bastante para que possamos desfrutar do go e de outras atividades. A maioria das pessoas entende que é necessário respeitar certas estruturas éticas e legais para manter essa estabilidade para todos.
+
+O erro de se preocupar com a luta é simplesmente esticar demais o modelo e aplicá-lo a coisas muito além do seu alcance. Quando as pessoas falam em luta a propósito do go, o que realmente querem dizer é algo como “uma série de jogadas em delicado equilíbrio”.
+
+As forças que atuam no tabuleiro de go são de natureza elementar e se parecem mais com as leis da física do que com uma sociedade humana. Não existe moralmente certo ou errado, bom ou mau. Existe apenas o possível e o impossível.
+
+Portanto, não evite a luta nem se prive de conhecimento só por causa de conotações emocionais sem relação com o assunto. Fazer isso apenas atrofia o seu desenvolvimento como jogador de go e diminui o seu prazer no jogo. Se você é uma dessas almas bondosas e gentis, a melhor resposta é mudar completamente o seu modelo mental para o go. Por exemplo, quando as pessoas falam em “luta”, o que estão de fato discutindo é uma respeitosa negociação comercial ou, quem sabe, o preparo da massa de um bolo. Você é quem escolhe.
+
+Neste livro, falamos do adversário e de você, de ataque e defesa, de caos e harmonia, de guerra e paz. Não fazemos julgamentos morais sobre jogadas ou situações de jogo, porque isso não ajuda em nada. O que nos interessa é o que funciona: técnicas e estratégias práticas que você pode aplicar nas suas partidas.
+
+“Use apenas aquilo que funciona, e tome-o de onde quer que o encontre.” —Bruce Lee
+
+## Como *Relentless* foi criado
+
+Somos gratos porque o destino e a comunidade do go nos deram a oportunidade de escrever este livro.
+
+Quanto à maneira como *Relentless* foi criado, a maior parte da análise é de Younggil, com conselhos e comentários de membros da comunidade profissional coreana e sugestões de David.
+
+O texto do livro foi escrito por David, em estreita colaboração com Younggil, a partir dos rascunhos de comentários do nosso site.
+
+Josh ajudou nos bastidores, automatizando partes do processo de composição gráfica, e figura como autor em reconhecimento a essa contribuição.
+
+## A arte da capa
+
+A caligrafia chinesa da capa representa a palavra *hen*, que significa *implacável* em mandarim. Como a palavra inglesa “relentless”, ela pode ter conotações tanto positivas quanto negativas.
+
+## Essa história de direitos autorais
+
+Como você talvez tenha notado, se presta atenção a avisos de direitos autorais, temos algumas opiniões um tanto não convencionais sobre o assunto. Em resumo, gostamos de ser pagos pelo nosso trabalho por quem tem condições de pagar (para podermos escrever mais livros) e não gostamos que outras pessoas vendam o nosso trabalho sem nos incluir.
+
+Dito isso, se alguém quiser “emprestar” a um amigo o seu exemplar digital de *Relentless*, não achamos razoável esperar que peça uma licença para isso. As pessoas emprestam livros desde antes de existirem editoras, e as bibliotecas há muito tempo são instituições estimadas na maioria das sociedades. Nós dois temos uma coleção vergonhosamente grande de livros de go impressos e os emprestamos a amigos o tempo todo.
+
+Se um professor, em algum lugar, quiser usar o conteúdo do nosso livro para ensinar go aos alunos, ficaremos felizes. Na verdade, ficaremos radiantes. Fazemos o que fazemos para promover o go, então por que iríamos querer impedir alguém de ensinar os outros? Só pedimos que nos deem o crédito pelo nosso trabalho, para que quem tiver interesse e meios possa comprar os nossos livros. Assim, poderemos escrever mais para você.
+
+A verdade é que, de qualquer forma, o conhecimento contido neste livro não nos pertence. As partidas são criações dos jogadores, e quase todo o resto foi transmitido de uma geração de jogadores de go à seguinte ao longo de milhares de anos. Nossa contribuição é apenas apresentar o conhecimento de uma maneira nova.
+
+Além disso, estamos quase no ponto em que o acesso universal ao conhecimento humano se torna possível, pela primeira vez na história. É claro que certos modelos de negócio talvez precisem ser atualizados, mas, numa perspectiva mais ampla, é difícil ver esse acesso ao conhecimento como outra coisa que não algo bom.
+
+Você encontra mais informações sobre os detalhes de tudo isso na página de direitos autorais, no começo do livro impresso. Se tiver interesse em trabalhar numa tradução comercial de *Relentless*, entre em contato conosco.
+
+## Sobre a importante questão dos potes de conserva...
+
+Ao rever as partidas dos mestres do passado, duas coisas nos impressionam. Em primeiro lugar, o nível de jogo, mesmo há centenas de anos, era notável, sobretudo considerando que os jogadores não tinham acesso aos recursos que hoje nos parecem óbvios. Em segundo lugar, o ritmo com que a teoria do go avança é espantoso, particularmente na abertura.
+
+A Segunda parte deste livro examina as partidas entre Lee Sedol e Gu Li, que abrangem um tantinho mais de uma década. É um mero lampejo no longo arco da história do go. Ainda assim, mesmo nesse curto período, a rápida evolução da teoria da abertura pode ser vista claramente se você prestar atenção do começo ao fim.
+
+Tentamos captar a essência da teoria de abertura de ponta e tornar o pensamento dos profissionais contemporâneos acessível a leitores do mundo inteiro, porque sentíamos que havia uma lacuna considerável nesta área da literatura ocidental sobre go. Mesmo assim, acreditamos que a teoria do go continuará a se desenvolver dia após dia, e essa lacuna voltará a se abrir.
+
+Há quase exatamente 250 anos, o mestre de go Fan Xiping escreveu o prefácio do seu livro, o *Manual de go da Fonte das Flores de Pessegueiro*. O que ele sentia continua igualmente atual, e por isso gostaríamos de fazer eco às suas palavras:
+
+Somos produtos do nosso tempo. Jogamos o go moderno. Quanto aos que virão depois de nós, não podemos saber o que irão inventar. Será que o nosso trabalho vai acabar como o dos que vieram antes de nós, servindo apenas para tampar potes de conserva? Não temos dúvida disso.
+
+—**Younggil An 8 dan e David Ormerod, Sydney, dezembro de 2015**
+
+## Agradecimentos
+
+O livro que você tem nas mãos se tornou possível graças à ajuda de muitas pessoas gentis e generosas. Faremos o possível para reconhecer todas aqui, e pedimos perdão por qualquer esquecimento.
+
+Para começar, gostaríamos de agradecer a Gu Li 9 dan e Lee Sedol 9 dan pela sua arte, que enriqueceu a nossa vida durante muitos anos e sem a qual *Relentless* não teria sido possível.
+
+Em seguida, somos gratos a Ni Zhanggen, CEO da MLily, por patrocinar o Jubango MLily Gu contra Lee e transformar em realidade o sonho de muitos jogadores de go. As associações chinesa e coreana de go também estiveram muito envolvidas na organização do confronto e merecem reconhecimento por isso.
+
+Sentimo-nos honrados quando Lee Changho 9 dan avaliou o nosso manuscrito preliminar e aceitou escrever a apresentação, e agradecemos muito o tempo que tirou da sua agenda cheia para isso.
+
+A arte e o design da capa são de Jingning Xue, que para a ocasião tirou a poeira dos seus pincéis de caligrafia. Jingning também ajudou a traduzir e interpretar textos chineses e a revisar a versão final. Além de tudo isso, teve a paciência de nos aturar enquanto alternávamos entre o computador e o tabuleiro de go, por dias a fio, e trabalhávamos neste livro, com interrupções, ao longo de dois anos — e ainda nos lembrava de comer e dormir.
+
+Nossa incansável editora, Carol Barnard, leu *Relentless* de capa a capa e fez muitas melhorias no texto. Foi um esforço hercúleo, especialmente considerando que ela só conhece o básico do go.
+
+Lee Hajin 3 dan, como revisora técnica, apanhou muitas pequenas imperfeições e trabalhou com afinco para garantir a exatidão dos comentários. Foi também uma bem-vinda fonte de otimismo e incentivo.
+
+Recebemos comentários e conselhos generosos dos nossos amigos Han Jongjin 9 dan, Kim Jiseok 9 dan, Kim Juho 9 dan, Lee Jungwoo 9 dan, Mok Jinseok 9 dan, Park Jungsang 9 dan, Song Taegon 9 dan, Park Seungchul 7 dan, Choi Moonyong 6 dan e Na Hyun 4 dan, que ajudaram todos com a análise das partidas e com informações sobre o contexto.
+
+Também tivemos a grande sorte de que os amigos que revisaram o manuscrito pareciam acreditar no que estávamos fazendo, e dedicaram muito mais tempo do que esperávamos a melhorar significativamente este longuíssimo livro. Foram eles: Huw Barnard, David Mitchell, Tony Purcell, Neville Smythe e Gareth White.
+
+Muitos membros da comunidade do go comentaram os primeiros rascunhos e fizeram perguntas úteis no nosso site. Também nos incentivaram e nos cutucaram quando parecíamos perder o fôlego.
+
+John Fairbairn e T. Mark Hall criaram o banco de dados de partidas profissionais GoGoD, que foi de valor inestimável para garantir que as nossas observações sobre teoria e tendências de abertura fossem sustentadas por dados.
+
+## Como usar este livro
+
+Rever partidas de alta qualidade é um aspecto importante para se tornar um jogador de go melhor. A questão de quão importante isso é depende em grande parte do seu nível atual e, em menor medida, dos seus interesses.
+
+## Sugestões gerais para jogadores de nível kyu
+
+Como já escrevemos em outros lugares, a coisa mais importante que você pode fazer para melhorar no go é simplesmente jogar partidas. Depois de aprender o básico, você deve passar a maior parte do tempo jogando. Quando chegar por volta de 15 kyu, os livros serão úteis se você gostar de lê-los, mas isso depende da sua personalidade. Experimente alguns livros sobre haengma básico, tesuji e meio de jogo, se tiver vontade.
+
+Quando você chegar ao nível kyu de um só dígito (de 9 kyu a 1 kyu), os livros se tornam cada vez mais importantes. Você ainda pode melhorar apenas jogando, se tiver a oportunidade de jogar regularmente com jogadores mais fortes, mas talvez descubra que melhora mais depressa se conseguir absorver as técnicas e os princípios de jogo que os jogadores de go elaboraram ao longo de gerações. Quem quer reinventar a roda?
+
+## Como ler *Relentless*
+
+Escrevemos *Relentless* pensando num público que vai de jogadores kyu de um dígito a amadores de alto nível dan. O livro contém muitas variantes detalhadas, especialmente nos pontos em que as partidas se complicam. Para alguns jogadores, as variantes podem às vezes ser intensas e cansativas demais de acompanhar, e podem desviar a atenção da história geral das partidas. Por isso, recomendamos ler o livro, a princípio, principalmente por prazer, e mergulhar nas variantes quando sentir curiosidade sobre alguma coisa.
+
+Ao escrever o livro, nossa intenção era que os leitores que o lessem sobretudo por entretenimento pudessem começar pela introdução, para conhecer os jogadores e o contexto do jubango, e depois seguir a história de capítulo em capítulo.
+
+Se você optar por ler o livro dessa maneira, pode pular de seção em seção (as seções começam com títulos e diagramas centralizados) e tratar as variantes como opcionais. Acompanhar a história assim vai ajudar você a continuar envolvido, e ainda aprenderá bastante. Não é preciso ter um tabuleiro de go à sua frente durante a leitura, mas em geral ajuda e pode aumentar o seu prazer com o livro.
+
+Passamos muito tempo destilando todo o conhecimento que pudemos nos comentários e variantes deste livro. A intenção não é que os leitores se lembrem de tudo (nem sequer olhem tudo) na primeira leitura; a informação é oferecida, antes, como uma fonte que os jogadores entusiastas possam explorar durante anos. Esperamos que você fique mais forte e descubra coisas novas a cada leitura.
+
+## Sugestões gerais para jogadores de nível dan
+
+Quando você chega ao nível de kyu baixo ou de dan baixo, talvez já tenha estabelecido a sua própria rotina para melhorar no go. Se for esse o caso, continue fazendo o que parece estar funcionando para você. A seguir damos algumas sugestões que você pode experimentar se tiver interesse, ou quando empacar.
+
+Se você está se esforçando para melhorar no go, é importante se divertir, para manter a paixão pelo jogo e a motivação para progredir. É um tanto contraintuitivo, mas muitas vezes o jeito mais rápido de melhorar em alguma coisa é concentrar-se nos seus pontos fortes e nas áreas de interesse. Pouquíssimas pessoas conseguem se destacar em todos os aspectos do go, por isso você deve procurar dominar primeiro as coisas que lhe vêm com mais naturalidade.
+
+Você pode melhorar com essa abordagem por algum tempo e depois estacionar. Depois de vários meses sem progresso, pode considerar estudar outros aspectos do jogo e remendar os pontos fracos, mas não precisa fazer isso se já estiver satisfeito.
+
+Jogar partidas continua sendo muito importante, para experimentar o que você está aprendendo e consolidar o conhecimento na prática. Não é preciso jogar partidas demais neste nível. É muito mais útil jogar menos partidas com mais tempo, para que possa se concentrar e levar a sua capacidade ao limite. Isso vai ajudar você a ficar mais forte. Você precisa de tempo para ler com cuidado e formar uma estratégia coerente, que aplique o seu conhecimento atual do jogo.
+
+Se o seu objetivo é ficar mais forte, não jogue partidas rápidas. Se não tiver tempo suficiente para pensar, você vai cometer erros, reforçar maus hábitos pela repetição e se condicionar a pensar no jogo de maneira superficial. Depois, dará mais trabalho desaprender esses maus hábitos. Pouquíssimos jogadores conseguem melhorar jogando partidas rápidas, por isso você só deve jogá-las por diversão.
+
+É verdade que os profissionais às vezes jogam partidas rápidas, mas eles já passaram pelo processo de aprendizado descrito acima e precisam de menos tempo para pensar, por causa da leitura mais veloz e da maior experiência. Jogar apenas partidas rápidas também faz os profissionais enfraquecerem.
+
+O ideal é ter um bom professor, se possível. Um professor — mesmo consultado só de vez em quando — pode ajudar você apontando erros e fraquezas no seu jogo e corrigindo eventuais concepções equivocadas. Algumas delas podem ser difíceis de descobrir e resolver quando se estuda sozinho.
+
+## Questões de vida e morte
+
+Se você sente que lhe falta confiança na luta, ou se muitas vezes desmorona no meio de jogo, o jeito mais rápido de melhorar é praticar resolvendo problemas de vida e morte. Isso vai aguçar a sua leitura e melhorar o seu senso de jogo muito além das próprias situações de vida e morte.
+
+Alguns jogadores veem os problemas de vida e morte como uma obrigação chata, mas, se você perseverar um pouco, eles podem se tornar bem divertidos. Cada problema é um quebra-cabeça independente, como palavras cruzadas ou sudoku, e resolver problemas pode se tornar em si um jogo agradável.
+
+Você vai melhorar mais depressa e se divertir mais com problemas que consiga resolver sem esforço excessivo. Se não conseguir resolver um problema em dois minutos, ele é difícil demais e não ajuda neste momento.
+
+## Aprendendo a amar a luta
+
+Depois de algum tempo praticando vida e morte e aprendendo sobre a estratégia do meio de jogo (há muito sobre estratégia em *Relentless*), você talvez sinta que o seu jogo ficou mais agressivo e voltado para a luta. Em geral, isso é um bom sinal. É muito difícil se tornar um jogador forte sem antes ficar bom em lutar.
+
+Com o tempo, quando tiver afiado a sua capacidade de luta e ficado mais forte, talvez queira consultar um professor outra vez. Nesta fase, um professor pode ajudar você a se concentrar nos aspectos mais sutis do jogo e a entender quando lutar e quando não. Também pode ajudar você a ampliar a sua percepção do tabuleiro inteiro, o que é muito importante para amadores de nível dan médio a alto. Procuramos colocar em *Relentless* o máximo possível de conhecimento sobre a estratégia de tabuleiro inteiro.
+
+## Como estudar partidas profissionais
+
+Quanto a reproduzir partidas profissionais e estudar partidas comentadas, vamos descrever o método usado pelos jogadores que estudam para se tornar profissionais. Você pode experimentar essa abordagem se leva a sério o progresso e tem bastante tempo. Exige algum esforço, mas dá resultados.
+
+O primeiro passo é dedicar algum tempo a reproduzir o registro da partida uma vez (ou algumas vezes), antes de olhar qualquer comentário. *Relentless* foi concebido com esse uso em mente, e os registros das partidas são apresentados no começo de cada capítulo. Há valor em reproduzir fisicamente uma partida num tabuleiro, a partir de um registro impresso. O processo é mais deliberado e envolvente, porque é preciso pensar onde deve estar a jogada seguinte para encontrá-la. A experiência pode ser difícil no começo, talvez até frustrante, mas superar essa dificuldade vai tornar você mais forte.
+
+Se a experiência for frustrante demais, talvez você queira parar e tentar as partidas da Segunda parte de *Relentless*, porque lá os registros foram divididos em três diagramas. Se ainda se sentir frustrado depois de reproduzir de três a cinco registros, não se preocupe. O mais provável é que ainda não esteja pronto para estudar partidas dessa maneira. Pode tentar de novo quando tiver ficado um pouco mais forte. Enquanto isso, você pode baixar todos os registros das partidas em: https://gogameguru.com/relentless/ e reproduzi-los enquanto lê cada capítulo.
+
+Ao reproduzir o registro de uma partida, você não é um observador passivo. A cada jogada, tente entender por que ela foi feita e justifique para si mesmo o seu propósito. Pense na posição como se você estivesse jogando e tente prever a jogada seguinte. Depois disso, pode consultar o registro para ver se acertou. À medida que você ficar mais forte, a sua capacidade de prever a jogada seguinte ficará cada vez mais precisa, de modo que em geral conseguirá achá-la depressa, mesmo numa página abarrotada.
+
+Tente sentir o fluxo do jogo e perceber quando ele chega a uma pausa natural. Nesses pontos, pode esperar que o jogo se desloque para outra parte do tabuleiro. Pare um momento para alargar a perspectiva e observar o tabuleiro inteiro. Quem está ganhando? Quais são os fatores mais importantes da partida e onde deve ser a próxima jogada? Consulte o registro para ver se os jogadores concordam com você. Se não, por quê?
+
+Mesmo que você não entenda tudo o que está acontecendo, reproduzir partidas dessa maneira continua valendo a pena. Depois de percorrer a partida inteira pelo menos uma vez, reproduza-a de novo com os comentários. Compare as suas ideias com os nossos comentários e estude as variantes. Agora você pode tentar entender mais a fundo o significado de cada jogada. Se algumas jogadas ainda não fizerem sentido, não se preocupe. Você pode voltar a esta partida e revê-la mais tarde.
+
+## Memorizando partidas profissionais
+
+Se você ainda se sentir motivado a estudar uma partida mais a fundo, tente memorizá-la reproduzindo-a várias vezes. O jeito mais fácil de memorizar uma partida é procurar entender o significado de cada jogada e pôr-se no lugar dos dois jogadores.
+
+Você também pode tentar reproduzi-la de cabeça para baixo, como um desafio a mais. Agora você está olhando a partida da perspectiva de Branco e talvez perceba coisas que não tinha visto antes. O cérebro humano é estranho nesse sentido.
+
+Esperamos que estas sugestões ajudem você a aprender o máximo possível com as partidas comentadas.
+
+## Algumas notas técnicas sobre os registros impressos de partidas
+
+Ao reproduzir uma partida a partir de um registro impresso, como os de *Relentless*, as jogadas são numeradas começando em 1 e seguem a ordem em que foram feitas. Muitas vezes as partidas são divididas em vários diagramas; nesse caso, as pedras que já estavam no tabuleiro no diagrama anterior aparecem sem números, e só as novas jogadas são numeradas.
+
+É comum recomeçar a contagem em 1 a cada cem jogadas, de modo que as jogadas 101, 102 e 103 são representadas simplesmente como 1, 2 e 3 (o mesmo vale para 201, 202 e 203). [Nesta edição, os diagramas das partidas e o texto sempre trazem o número completo da jogada.] Essa convenção torna os registros mais fáceis de acompanhar e evita cansar os olhos do leitor com letras miúdas. Se você precisar saber o número completo da jogada, encontrará mais informações na legenda de cada diagrama.
+
+Às vezes, pedras são jogadas na mesma interseção mais de uma vez dentro de um único diagrama, como quando há uma luta de ko. Quando isso acontece, as jogadas são listadas abaixo do diagrama na forma: 7 em 1, 10 em 4 etc. Isso significa que a jogada 7 foi feita no mesmo lugar que 1, e 10 foi jogada em 4. Se alguma vez tiver dificuldade em achar uma jogada, veja abaixo do diagrama se ela está listada ali.
+
+## Não se esqueça do material final
+
+Se você topar com um termo ou uma expressão que nunca viu, não se esqueça de que há um glossário detalhado no final deste livro.
+
+Também compilamos um “Índice de princípios” bem no final do livro, para ajudar nas consultas e auxiliar quem aprende melhor revisando um resumo das ideias principais. [O índice está apenas no livro original.]
+
+## Divirta-se!
+
+Por fim, lembre-se de que o mais importante é se divertir. Se alguma coisa não funcionar para você, tente outra. Cada pessoa é diferente, e estes conselhos são, por necessidade, gerais. Divirta-se!
+
+## Notas
+
+**A grafia dos nomes**
+
+O costume na Ásia é escrever o nome de família antes do nome próprio. Isso significa que Lee e Gu são os nomes de família dos jogadores, e Sedol e Li são os respectivos nomes próprios.
+
+Ao longo deste livro, seguimos a convenção de escrever primeiro o nome de família das pessoas cujos nomes normalmente seriam grafados assim. Nos nomes ocidentais, escrevemos primeiro o nome próprio, como é padrão no Ocidente.
+
+As únicas exceções a essa convenção são os nomes do autor profissional (An Younggil 8 dan) e da autora da capa (Xue Jingning). Os nomes deles estão escritos à maneira ocidental (Younggil An e Jingning Xue) nas páginas iniciais do livro.
+
+Em parte, isso serve para evitar confusão quando pessoas que não conhecem o go nem a cultura asiática copiam os nomes dos autores para usá-los em outro lugar (por exemplo, no banco de dados de uma biblioteca). Além disso, Younggil e Jingning moram na Austrália e preferem escrever primeiro o nome próprio. Obviamente, de um jeito ou de outro, sempre haverá algum grau de confusão.
+
+**A romanização dos nomes**
+
+Todos os nomes deste livro foram romanizados usando a forma preferida pela própria pessoa (quando conhecida) ou pela cultura de que faz parte. A transliteração de nomes e textos (de uma língua e escrita para outra) nem sempre é perfeita e às vezes é controversa.
+
+Por exemplo, ao nos referirmos aos antigos generais chineses Sun Zi e Zhuge Liang, usamos o sistema de romanização pinyin. No caso de Sun Zi em particular, as primeiras traduções inglesas de *A arte da guerra* grafavam o seu nome como Sun Tzu (nome que muitos ainda usam hoje), mas os chineses preferem Sun Zi. O mesmo se aplica a Lao Zi.
+
+Os nomes coreanos, em particular, podem ser romanizados de várias maneiras. Mais uma vez, os autores se ativeram, tanto quanto possível, às formas preferidas pelas próprias pessoas, ou pelo povo coreano.
+
+**Sun Zi, Sun Bin e A arte da guerra**
+
+*A arte da guerra* é um antigo texto militar chinês, escrito em algum momento dos séculos V ou VI a.C. A maioria das pessoas já ouviu falar do texto e do seu suposto autor, Sun Zi, que se acredita ter sido um grande general e estrategista militar daquele período. Infelizmente, as brumas do tempo tornaram incertos os detalhes da vida de Sun Zi.
+
+Na cultura chinesa, *Zi* é um título honorífico dado aos grandes pensadores e mestres do passado. O nome original de Sun Zi era, na verdade, Sun Wu, mas Zi lhe foi concedido mais tarde em sinal de respeito. Como observado acima, Zi também foi transcrito em inglês como Tzu, e às vezes como Tse ou Tsu.
+
+Mais de 160 anos depois da época de Sun Wu, outro general, chamado Sun Bin, também escreveu um texto intitulado *A arte da guerra*. Por isso, existem na verdade dois textos, hoje conhecidos como *Sun Zi: A arte da guerra* e *Sun Bin: A arte da guerra*.
+
+Alguns acreditam que Sun Bin era descendente de Sun Wu, mas as provas históricas disso não são claras. Sabe-se que ele existiu e que foi um comandante no estado de Qi durante o período dos Reinos Combatentes. Naquela época, o conhecimento muitas vezes passava de geração em geração nas famílias oralmente, além de ser escrito em tiras de bambu, de modo que é possível que fossem parentes. Alguns historiadores chegam a afirmar que Sun Wu foi uma criação fictícia de Sun Bin (ou de outra pessoa)...
+
+Infelizmente, nos anos caóticos que se seguiram ao colapso da dinastia Han Oriental, *A arte da guerra* de Sun Bin se perdeu. Devido à tendência de chamar os dois grandes mestres de “Sun Zi” e à perda dos escritos de Sun Bin, muitos estudiosos acabaram acreditando que os dois eram a mesma pessoa.
+
+Histórias sobre Sun Bin sobreviveram em outros textos históricos, embora os seus feitos nem sempre fossem atribuídos a ele. Por exemplo, os *Trinta e seis estratagemas* (outro texto militar chinês, de autor anônimo) incluíam o estratagema “Sitiar Wei para salvar Zhao”, baseado na vitória do estado de Qi sobre o estado de Wei e na vingança de Sun Bin contra Pang Juan.
+
+Foi somente em 1972, quando arqueólogos que escavavam um túmulo Han em Shandong descobriram duas cópias diferentes de *A arte da guerra* — uma de Sun Zi de Wu e a outra de Sun Zi de Qi —, que *A arte da guerra* de Sun Bin foi redescoberta.
+
+**A palavra “go”**
+
+O nome do jogo de tabuleiro *Go* não é um substantivo próprio em inglês e, portanto, a rigor não precisa ser escrito com maiúscula. Algumas pessoas, entre elas os autores, preferem usar a maiúscula mesmo assim, para que seja mais fácil distingui-lo do verbo inglês *go* (ir). Isso evita confusão e torna o texto mais legível.
+
+Seria menos confuso para todos se os primeiros tradutores tivessem escolhido chamar o jogo de *igo*, ou de outra coisa, em inglês, mas agora não há remédio.
+
+**Leituras complementares**
+
+Um grande número de textos foi consultado na preparação de *Relentless*. Recorremos principalmente a traduções inglesas de livros importantes, mas às vezes consultamos também textos chineses e coreanos, e nos apoiamos nos conhecimentos que já tínhamos.
+
+Diante desse fator complicador, somado ao fato de que este é um livro de go e não uma obra acadêmica, e de que o tempo e o espaço são limitados, optamos por não incluir, por ora, uma lista exaustiva de referências. Tivemos, no entanto, muito cuidado em verificar a autenticidade das citações ao longo do texto e em dar crédito aos livros em que apareceram originalmente. Fique à vontade para nos contatar se precisar de mais detalhes sobre a fonte de determinada citação.
+
+Incluímos abaixo, para proveito dos leitores entusiastas, uma lista incompleta dos textos em inglês que usamos:
+
+• Sun Zi e Sun Bin, *The Art of War*, trad. Lin Wusun (Foreign Languages Press, 2007).
+
+• Sun Tzu, *The Art of War*, trad. Thomas Cleary (Shambhala, 2003).
+
+• Lao Tzu, *Tao Te Ching*, trad. Gia-Fu Feng e Jane English (Vintage, 1989).
+
+• Wang Xuanming, *Thirty-six Stratagems: Secret Art of War*, trad. Koh Kok Kiang e Liu Yi (Asiapac, 2003).
+
+• Ma Xiaochun 9 dan, *The Thirty-six Stratagems Applied to Go*, trad. Roy C. Schmidt (Yutopian, 1996).
+
+• Thucydides, *The History of the Peloponnesian War*, trad. Richard Crawley (Barnes and Noble Classics, 2006).
+
+• Carl von Clausewitz, *On War*, trad. Michael Howard e Peter Paret (Princeton University Press, 1976).
+
+• Niccolò Machiavelli, *The Prince*, trad. N. H. Thomson (Dover Publications, 1992).
+
+• Baltasar Gracián, *The Art of Worldly Wisdom*, trad. Christopher Maurer (Doubleday, 1992).
+
+• B. H. Liddell Hart, *The Strategy of Indirect Approach* (Faber and Faber, 1942).
+
+• Georgi K. Zhukov, *Marshal Zhukov’s Greatest Battles*, trad. Theodore Shabad (Cooper Square Press, 2002).
+
+• Helmuth von Moltke, *Moltke on the Art of War: Selected Writings*, org. Daniel Hughes (Random House, 2009).
+
+• John Fairbairn e T. Mark Hall, *The Go Companion: Go in History and Culture* (Slate and Shell, 2009).
+
+Quem ainda não estiver satisfeito encontra uma riqueza de informações sobre go no nosso site: https://gogameguru.com

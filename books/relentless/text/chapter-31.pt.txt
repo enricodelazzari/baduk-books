@@ -1,0 +1,323 @@
+# Março (2): Uma aproximação tática
+
+**Diagrama 5** (jogadas 9–12)
+
+[d3-5]
+
+Aproximar-se no lado inferior com Preto 9 em Branco 12 é mais comum, mas Lee optou por reduzir Branco com Preto 9.
+
+Preto 11 foi uma forma tática de abordar a abertura. Preto também poderia continuar com 11 em A ou B, o que seria mais simples. Jogar Preto 11 em Branco 12, seguido de Branco em Preto 11 e Preto C, é outra tática possível.
+
+**Variante 23** (para Branco 10)
+
+[v3-23]
+
+Fazer pinça em Branco 1 é outra estratégia.
+
+Este é um joseki bem conhecido, e o resultado é satisfatório para os dois jogadores, mas é de esperar que Lee, em vez disso, empurrasse para o centro com Preto 6 em A.
+
+Em comparação com a forma da próxima variante, a posição de Preto no canto é mais fina, com um pouco menos de território, e jogadas em torno de B são uma ameaça potencial para Preto.
+
+No entanto, a posição externa de Branco também é mais fina, de modo que cada joseki tem prós e contras.
+
+Mais tarde, se Preto estiver em apuros no canto ou se a área à esquerda ficar pequena, Preto pode jogar em contato em C para ampliar o seu espaço para olhos. Branco geralmente responde a C em D, porque, se ele jogar hane em E, o corte cruzado de Preto em D é difícil de enfrentar.
+
+**Variante 24** (para Branco 10)
+
+[v3-24]
+
+Depois das jogadas de Branco 1 a 5, é de esperar que Preto empurre para o centro com 6. Esta jogada é mais apropriada nesta situação.
+
+As jogadas de Branco 1 a 17 formam outro joseki, mas o resultado é um pouco melhor para Preto do que na variante anterior.
+
+Isso porque Preto pode invadir o lado superior mais tarde, seja com A, seja com B. Vamos examinar A no capítulo 7 (agosto).
+
+Depois de Branco 17, Preto pode tomar o sente e desenvolver o seu moyo no lado inferior.
+
+**Variante 25** (para Branco 12)
+
+[v3-25]
+
+Branco também poderia considerar fazer pinça em Preto A (11 na partida) com Branco 1.
+
+No entanto, depois das jogadas até Preto 8, Preto tem boas continuações em B e 10, e as jogadas até 12 são jogáveis para Preto.
+
+A sequência de Preto 2 a 8 faz parte de um joseki obsoleto, e Branco normalmente completaria o joseki jogando 9 como o atari em C.
+
+O resultado local depois de C é considerado um pouco melhor para Branco, porque Branco fica espesso, e aproximar-se mais tarde com Branco D será poderoso.
+
+Lembre-se, porém, de que o tabuleiro é amplo, e, se Branco completar o joseki em C, Preto ficará contente em deslizar até B. Branco 9, nesta variante, impede isso, mas mesmo assim Preto está satisfeito.
+
+**Variante 26** (para Branco 12)
+
+[v3-26]
+
+Branco 1 é jogado com frequência em partidas com handicap, porque faz pinça em A e B ao mesmo tempo e impede Preto de estabelecer uma formação ideal no lado esquerdo.
+
+À primeira vista parece ser uma tática excelente, mas a experiência prática mostra que lhe falta severidade.
+
+Preto vai responder com as jogadas de 2 a 14 e, depois que Branco cerca Preto com Branco 15, Preto pode desenvolver-se depressa com 16.
+
+A pedra de Preto em A continua leve, e este resultado é bom para Preto.
+
+Se você estudar em detalhe as táticas relativas aos cantos com ponto estrela, vai descobrir que *os pontos estrela gostam da pinça firme*, com uma pinça a um ou a dois pontos (na maioria dos casos). Vamos discutir isso mais a fundo no capítulo 6 (julho).
+
+**Variante 27** (para Branco 12)
+
+[v3-27]
+
+Branco poderia considerar fazer pinça em 13 para evitar a variante anterior, mas Preto 14 é um ponto-chave para a força, e Preto pode contra-atacar com 18.
+
+Na variante anterior, Branco ocupou o ponto-chave para a força em Preto 14 e conectou Branco 1 ao resto do seu grupo. Ele também cercou Preto, o que geralmente promete lucro futuro, mesmo que um grupo não possa ser capturado.
+
+Nesta variante, Branco 1 está isolado e sob ataque, e Branco não tem compensação suficiente.
+
+**Variante 28** (para Branco 12)
+
+[v3-28]
+
+Como vimos no capítulo 2 (fevereiro), responder à pinça de Branco em 1 oferecendo uma troca com Preto 2 costuma ser uma estratégia simples e eficaz.
+
+Neste caso, porém, ela é simples demais e entrega a iniciativa a Branco. Isso quer dizer que é uma má estratégia nesta situação.
+
+As jogadas de Branco 1 até Preto 10 seguem o joseki básico, mas as pedras de Preto em A e B ficam abandonadas à própria sorte.
+
+Em vez de fazer a jogada honte em C, Branco vai dar um chute em Preto A com Branco 11 e, se Preto alongar em 12, tomar o ponto vital em Branco 13. Este resultado é bom para Branco.
+
+Lembre-se de procurar maneiras de fazer as suas pedras trabalharem juntas, como Preto fez na variante anterior.
+
+**Variante 29** (para Branco 12)
+
+[v3-29]
+
+A pinça baixa em Branco 1 também é concebível. Ela é uma tentativa um pouco mais forte de tirar o espaço para olhos de Preto, mas também torna mais difícil ir para o centro mais tarde.
+
+São de esperar as jogadas até Preto 10, depois das quais é difícil dizer quem está atacando quem. Este resultado é aceitável para Preto.
+
+Se Preto empurrar em A mais tarde, Branco vai jogar de B a F e trocar 3 e 5 por Preto 2 e algum território.
+
+## O monte Fuji é um vulcão
+
+**Diagrama 6** (jogadas 13–18)
+
+[d3-6]
+
+Preto 13 e as pedras marcadas completaram uma formação ideal conhecida como monte Fuji. Mesmo assim, Branco ficou contente em jogar no lado superior e no inferior, e a abertura até 16 ficou equilibrada.
+
+Embora a formação do monte Fuji tenha uma bela aparência, na verdade ela ainda é bastante fraca. Branco pode facilmente perturbar a forma com jogadas como A, B, C ou D mais tarde. Tecnicamente, o monte Fuji ainda é um vulcão ativo.
+
+Jogar Branco 14 no lado inferior funcionou bem nesta abertura. Branco também poderia jogar em E, mas o 14 da partida foi mais prático e tornou mais fácil para Branco reivindicar o território no lado inferior.
+
+Os lados esquerdo e direito foram ocupados por Preto, enquanto Branco tomou o superior e o inferior. Esse tipo de abertura, em que os jogadores simplesmente tomam todos os pontos grandes, é bastante monótono. É raro ver aberturas assim nas partidas dos grandes profissionais, porque eles costumam tentar contrariar os planos um do outro e jogar de modo mais ativo.
+
+Preto 17 foi a primeira jogada de contato da partida. Lee Sedol estava pronto para lutar, e Gu Li tinha agora várias opções. Alongar calmamente em Branco 18 era a melhor resposta.
+
+**Variante 30** (para Branco 18)
+
+[v3-30]
+
+Como a forma de Branco no lado superior também lembra o monte Fuji, as variantes a seguir vão lhe dar algumas ideias sobre como uma formação dessas pode ser perturbada. Voltaremos a esse assunto mais adiante na partida.
+
+Se Branco jogar hane em 1, são de esperar as jogadas até Preto 8. Esta variante é concebível para os dois jogadores.
+
+Em seguida, Branco pode considerar conectar em Preto 2 ou fazer atari em A...
+
+**Variante 31** (para Branco 18)
+
+[v3-31]
+
+Conectar em Branco 9 é um pouco passivo.
+
+Preto ficará contente em capturar Branco A numa escada.
+
+**Variante 32** (para Branco 18)
+
+[v3-32]
+
+O atari em Branco 9 é a jogada correta para Branco neste caso, e o resultado até 13 é jogável para os dois lados.
+
+No entanto...
+
+**Variante 33** (para Branco 18) – 13 em a
+
+[v3-33]
+
+Responder em Preto 12 é melhor para Preto nesta partida.
+
+Jogando assim, Preto consegue fazer duas jogadas seguidas no lado inferior enquanto Branco resolve o ko.
+
+Esta variante favorece Preto.
+
+**Variante 34** (para Branco 18)
+
+[v3-34]
+
+Empurrar para o centro com Branco 5 também é concebível para Branco.
+
+Em geral, é boa técnica empurrar do lado em que está a sua pedra de corte, e não em A. Mas isso não é uma regra de ferro.
+
+Preto pode construir um muro no centro com 10 e 12, e isso combina bem com o moyo que ele já tem.
+
+Esta não é uma boa estratégia para Branco nesta abertura.
+
+**Variante 35** (para Branco 18) – 19 em 12
+
+[v3-35]
+
+Fazer atari em Branco 9 é um erro, porque Preto 12 é um hábil tesuji de sacrifício.
+
+O resultado depois de Branco 19 (em Preto 12) é péssimo para Branco, porque Preto fica forte e poderoso no centro, em sente.
+
+Se, em vez de Branco 15, Branco tentar resistir com o triângulo vazio em Preto 16, Preto em Branco 15, 17 e Preto A vão deixar Branco numa situação difícil.
+
+**Variante 36** (para Branco 18)
+
+[v3-36]
+
+Conectar em Branco 5 não é uma boa escolha neste caso.
+
+Com as jogadas até Branco 9, Preto na prática murou o lado superior em sente e pode desenvolver um moyo profundo no lado direito com 10.
+
+Se Branco omitir 9 e tomar o sente para reduzir preventivamente o lado direito, Preto pode começar um ko com Preto A, Branco 9 e Preto B a qualquer momento.
+
+Este é um ko de piquenique para Preto. Perder o ko não vai prejudicar gravemente a posição de Preto, ao passo que Branco sofrerá muito se o perder — uma péssima notícia para Branco.
+
+Depois de Preto 10, Preto pode ter em vista jogar em C mais tarde.
+
+## Use a força para invadir
+
+**Diagrama 7** (jogadas 19–35)
+
+[d3-7]
+
+Preto 21 foi o haengma correto depois de 19 e Branco 20. Se Preto simplesmente alongar em Branco 28, Branco vai jogar hane em A, e a troca de 20 por Preto em Branco 28 será boa para Branco.
+
+O tesuji de perseguição de Preto em 23 costuma ser boa técnica, mas nesta partida teria sido melhor simplesmente jogar em 25. Preto 31 assegurou o território do canto e, ao mesmo tempo, reduziu a espessura de Branco sobre o centro.
+
+O grande território de canto de Preto pode parecer bom, mas o resultado geral favoreceu Branco. Branco ficou muito espesso e poderoso no lado superior, e isso tornou finas as pedras marcadas de Preto.
+
+Branco usou a sua força recém-adquirida para invadir em 32. Depois de Preto 33, Branco 34 foi habilidoso, e Preto 35 foi natural.
+
+Invadir o lado esquerdo não era urgente, porque havia fraquezas tanto em B quanto em C, e Preto não conseguiria repará-las com eficiência com uma única jogada.
+
+Por outro lado, a área inferior direita de Preto estava quase completa, e, como já sabemos, o melhor momento para invadir é logo antes de o território ser completado.
+
+**Variante 37** (para Preto 19)
+
+[v3-37]
+
+O hane de Preto em A (19 na partida) foi hábil.
+
+O toque de ombro em Preto 1 é banal demais, e Branco 2 e 4 formam uma combinação poderosa.
+
+B e C são miai para Branco em seguida. Preto não consegue um resultado decente depois de Branco 4.
+
+**Variante 38** (para Branco 20)
+
+[v3-38]
+
+Se Branco cortar em 1, é de esperar a variante até Preto 16, e o resultado é igual. Mas Gu talvez tenha pensado que o território de canto de Preto era grande demais.
+
+Se Branco curvar em A, em vez de jogar 11, Preto vai jogar o duplo hane em B, e o resultado será parecido com o da Variante 35 (que era bom para Preto).
+
+Se, em vez de Branco 1, Branco jogar hane em 15, é de esperar Preto em Branco 1, Branco C, Preto 6 e Branco em Preto 14, depois do que Preto vai dar um chute em D, com satisfação, para atacar Branco E.
+
+**Variante 39** (para Preto 23)
+
+[v3-39]
+
+Se Preto simplesmente empurrar para a borda em 1, Branco vai alongar até 2, e Preto pode assegurar o canto com o hane em 3.
+
+Este resultado é melhor para Preto do que a partida, porque Branco não fica tão espesso no lado superior.
+
+Em vez de Preto 1, conectar em A é simples *demais*, porque Branco pode conectar pela borda com um elegante kosumi em B.
+
+**Variante 40** (para Preto 35)
+
+[v3-40]
+
+Passando à invasão de Branco: se Preto conectar em 1 (em vez de 35 na partida), Branco pode jogar a sequência de 2 a 10 para obter um resultado satisfatório.
+
+É importante notar como o canto de Preto fica fraco depois que o kosumi de Branco em 8 tira a base de Preto.
+
+Isso é um tanto incômodo para Preto, porque há pontos de corte em A e B.
+
+**Variante 41** (para Preto 35)
+
+[v3-41]
+
+Se Preto bloquear em 1, Branco vai criar fraquezas com 2 antes de viver com as jogadas de 4 a 10.
+
+O ponto de corte em A será irritante para Preto, por isso Lee não escolheu esta variante.
+
+Em vez de Branco 10, Branco também pode primeiro fazer atari em B, mas Preto C deixaria Preto mais forte no lado inferior e Branco mais fino em torno de D.
+
+## Numa luta não há jogadas forçantes
+
+**Diagrama 8** (jogadas 36–37)
+
+[d3-8]
+
+Branco 36 foi uma jogada incomum e interessante. Parece que Preto queria trocar 37 por A em sente, antes de jogar em B. Havia em Preto 37 um quê de jogada forçante, ou de jogada que pergunta ao adversário.
+
+No entanto, uma vez que a luta começa para valer, você não pode contar com jogadas forçantes; só pode oferecer trocas.
+
+**Variante 42** (para Branco 36)
+
+[v3-42]
+
+Se Branco apenas conectar em 1, o que é normal, Preto pode tomar o sente com as jogadas até Branco 9 e reforçar a sua posição no lado esquerdo com Preto 10.
+
+Se Branco jogar hane em A mais tarde, bloquear em B tem em vista jogar C. Isso significa que o canto de Preto está mais forte, com mais espaço para olhos do que tinha na Variante 40.
+
+Gu não pareceu gostar desta variante, por isso jogou em D (Branco 36 na partida).
+
+**Variante 43** (para Preto 37)
+
+[v3-43]
+
+Se Preto responder a Branco A com a conexão em Preto 1, as jogadas até Branco 8 transpõem para a forma que vimos na Variante 40.
+
+Esta variante é melhor para Branco do que jogar Branco A em B (como acima), porque a base de Preto foi corroída.
+
+Agora, se Preto jogar hane em C, Branco pode responder com D, que é mais severo do que na variante anterior.
+
+É isso que Branco espera.
+
+**Variante 44** (para Preto 37)
+
+[v3-44]
+
+Em vez de A (Preto 37), Lee deveria ter jogado em 1.
+
+Se Branco trocar as jogadas até Preto 7 e depois jogar em contato em Branco 8, Preto pode resistir com 9 e 11.
+
+Dessa maneira, Preto consegue capturar as pedras marcadas de Branco com a ajuda da sua pedra em Preto 1.
+
+**Variante 45** (para Preto 37)
+
+[v3-45]
+
+Empurrar primeiro para o centro com Branco 2 é a ordem das jogadas correta para Branco.
+
+Se Preto jogar hane em 3, a jogada de contato em Branco 4 volta a funcionar.
+
+Branco ficará contente com este resultado, que é parecido com as Variantes 40 e 43.
+
+**Variante 46** (para Preto 37)
+
+[v3-46]
+
+Se Preto ainda assim resistir com o hane em 5, Branco vai sacrificar as suas pedras com as jogadas até 10.
+
+Este resultado é jogável para Branco, porque Branco evitou as trocas ruins de A a D que vimos na variante anterior.
+
+**Variante 47** (para Preto 37)
+
+[v3-47]
+
+Fazer uma troca com Preto 3 é a estratégia certa para Preto.
+
+Branco vai avançar para o centro com 4 e 6, mas o resultado geral não é ruim para Preto.
+
+Preto terá o sente para reforçar o lado esquerdo em A.

@@ -1,0 +1,233 @@
+# Março (6): Tente sempre uma última vez
+
+**Diagrama 23** (jogadas 154–162)
+
+[d3-23]
+
+Branco 154 e 156 foram jogadas feitas no momento certo, e Preto jogou 157 para capturar as pedras de Branco na parte inferior direita sem luta de ko nem seki.
+
+Preto 159 e 161 foram jogadas fortes e insistentes, que mostraram que Preto estava dando tudo.
+
+Se Preto não conseguisse capturar o grupo de Branco, a partida estaria perdida para ele, por isso precisava jogar com severidade. Mesmo quando uma partida parece perdida, você deve sempre tentar uma última vez antes de se render.
+
+Gu não continuou jogando no lado direito. Ele voltou a Branco 162 para atacar as pedras marcadas de Preto em sente e planejava retornar ao lado direito mais tarde. Foi uma ótima ideia, e Lee estava em apuros.
+
+**Variante 114** (para Branco 162)
+
+[v3-114]
+
+Branco gostaria de estragar a forma de Preto em sente antes de jogar o grampo em A, mas isso é otimista demais.
+
+Preto vai resistir com 2. Depois disso, Branco B é capturado e o grupo de Preto fica forte.
+
+Preto C já não é muito importante, porque Branco capturou as pedras que estavam nos pontos marcados.
+
+Branco não pode trocar Branco B por Preto C dessa maneira, e deve jogar o grampo em A sem demora.
+
+## Use o miai para manter a vantagem
+
+**Diagrama 24** (jogadas 163–174)
+
+[d3-24]
+
+Branco 166 foi uma jogada suave, mas eficaz, que fez miai de A e B. Branco não precisava salvar nem capturar nada, só precisava manter a vantagem.
+
+Preto 167 foi jogado não só para salvar o grupo de Preto no lado esquerdo, mas para manter viva a possibilidade de D. Branco 168 e 172 foram as respostas corretas, e agora B e C eram miai.
+
+Preto 173 foi uma jogada diabólica, típica de Lee Sedol. O contato em Branco 174 foi a resposta correta, e B e C continuavam sendo miai para Branco.
+
+**Variante 115** (para Branco 166)
+
+[v3-115]
+
+Se Branco tentar salvar as suas pedras do lado direito com 1, Preto pode jogar para capturá-las com 2 e 4.
+
+Continuando...
+
+**Variante 116** (para Branco 166)
+
+[v3-116]
+
+É uma sequência longa, mas Preto consegue manter tudo unido até 26.
+
+Todas as pedras marcadas de Branco são capturadas.
+
+**Variante 117** (para Preto 173)
+
+[v3-117]
+
+Se Preto reforçar o seu grupo à esquerda com 1, Branco pode salvar as suas pedras do lado direito com 2.
+
+Preto 3 já não funciona, e a partida vai acabar aqui.
+
+Esta variante torna mais fácil entender o efeito do suave salto de cavalo de Branco em Branco A, pois ele agora bloqueia a rota de fuga de Preto.
+
+**Variante 118** (para Branco 174)
+
+[v3-118]
+
+Se Branco não defender o centro com 174 e tentar capturar o grupo de Preto com Branco 1, Preto pode cortar em 2, e as pedras marcadas de Branco no centro serão capturadas.
+
+## Não há caminho fácil para o sucesso
+
+**Diagrama 25** (jogadas 175–178)
+
+[d3-25]
+
+Branco A (174) e 176 formaram uma combinação justa, e a partida se aproximava do fim.
+
+No entanto, cortar em Branco 178 foi um erro grave. Parece que Gu quis garantir que tudo estivesse arrumado antes de capturar o grupo de Preto com B, mas esse corte virou uma troca ruim.
+
+Quando a vitória se aproxima, é incrivelmente tentador querer liquidar as coisas o mais depressa possível. Nesse momento, todos os jogadores enfrentam uma luta decisiva contra as vicissitudes da natureza humana. Não há atalhos, porém, e você precisa continuar lendo e jogando com a mesma intensidade que o trouxe até aqui, até o instante em que a última pedra toca o tabuleiro e se aquieta.
+
+**Variante 119** (para Preto 177)
+
+[v3-119]
+
+Se Preto cortar primeiro em 1, Branco 4 é uma boa jogada, e Preto 7 e Branco 8 continuam sendo miai para Branco.
+
+Depois de Branco 20, Branco tem liberdades suficientes para vencer uma corrida de liberdades com as pedras marcadas, e por isso Preto desmorona.
+
+**Variante 120** (para Preto 177)
+
+[v3-120]
+
+Se Preto reforçar em 1 agora, Branco ainda pode conectar em 2.
+
+Como você pode ver nestas variantes, não há como Preto vencer a corrida de liberdades.
+
+**Variante 121** (para Branco 178)
+
+[v3-121]
+
+Se, em vez de cortar em A (Branco 178), Gu tivesse atacado em 1, teria vencido a partida facilmente.
+
+Preto não consegue fazer dois olhos, e cortar em 6 também não funciona.
+
+Se Preto jogar 10 em B, Branco pode curvar em C. Branco vai responder à protuberância de Preto em D com o corte em A.
+
+## Demore a se irar
+
+**Diagrama 26** (jogadas 179–185)
+
+[d3-26]
+
+*Um bom soldado não é violento. Um bom guerreiro não se enfurece. Um bom vencedor não é vingativo.*
+
+—Lao Zi, *Dao De Jing*
+
+Apesar de ter tropeçado em Branco A, Gu manteve a calma e conservou o equilíbrio com 182. Você não deve se atrapalhar nem se irritar quando erra, ou vai amontoar erro sobre erro. Embora Preto tenha vivido com 183, 185 foi duvidoso. Depois disso, não houve mais chances para Preto.
+
+**Variante 122** (para Branco 182)
+
+[v3-122]
+
+Se, em vez de Branco 182, Branco atacar em 1 para capturar o grupo de Preto, cortar em 2 é o começo de uma resposta elaborada.
+
+Com as jogadas até Branco 9, Preto conseguiu capturar as pedras marcadas de Branco em sente.
+
+Depois disso, Preto pode voltar ao lado esquerdo e criar um ko com as jogadas de 10 a 14. Branco talvez ainda esteja ganhando, mas a partida ficou bastante complicada.
+
+*Nota: Numa partida real, Branco tomaria o ko em A antes de prosseguir com cada uma das jogadas 5, 7 e 9. Isso faz Preto gastar ameaças de ko. Essas jogadas só foram omitidas aqui para deixar mais clara a estratégia geral.*
+
+**Variante 123** (para Preto 185) – 8 em a
+
+[v3-123]
+
+Preto deveria ter vivido com 1, em vez de A (185).
+
+Reforçar em Branco 2 é necessário para apagar o mau aji em B, e Preto pode criar um ko no lado esquerdo com as jogadas de 3 a 9.
+
+Ainda é muito difícil para Preto alcançar o adversário nesta fase, mas ele talvez tivesse uma chance com esta variante. Algo é melhor que nada.
+
+Se, em vez disso, Preto 5 for o hane em Branco 6, Branco acerta o ponto vital em Preto 5, e surge uma corrida de liberdades do tipo “um olho vence nenhum olho”. Preto perde essa corrida de liberdades.
+
+**Variante 124** (para Preto 185)
+
+[v3-124]
+
+Se Preto simplesmente jogar em 7 de imediato, Branco pode jogar em 8 para evitar o ko.
+
+As pedras de Preto são capturadas, mais uma vez, numa corrida de liberdades do tipo “um olho vence nenhum olho”.
+
+A razão pela qual um grupo com um olho costuma vencer um grupo sem olhos numa corrida de liberdades é que o grupo com o olho conta todas as liberdades compartilhadas como suas.
+
+Isso significa que, para vencer, o grupo sem olhos precisa ter mais liberdades externas do que o total das liberdades externas e internas (compartilhadas) do grupo com um olho.
+
+Por causa disso, um olho quase sempre vence nenhum olho (daí o provérbio), mas não é uma regra de ferro.
+
+## Um final de jogo impecável
+
+**Diagrama 27** (jogadas 186–219) – 195, 203 em a; 198 em 192
+
+[d3-27]
+
+Branco 186 e 188 eliminaram a possibilidade de um ko no lado esquerdo e arrumaram o canto. O final de jogo transcorria sem tropeços para Branco, e 204 foi a maneira certa de lidar com o ko no centro.
+
+O salto em Preto 207 e o salto de cavalo em Branco 208 eram miai. O hane de Branco em 210 foi um tesuji elegante, que garantiu a conexão da pedra em 208.
+
+Preto não podia capturar Branco 208, por isso voltou ao lado inferior com Preto 211. Branco 218 foi outro hábil tesuji de final, e Preto 219 foi a melhor resposta. O final de jogo de Gu Li foi impecável.
+
+**Variante 125** (para Branco 204)
+
+[v3-125]
+
+Se, em vez disso, Branco cortar em 1, Preto pode bloquear com 2 e 6 em sente.
+
+Preto vai saltar em A em seguida, e a partida ficará bastante apertada outra vez.
+
+**Variante 126** (para Branco 210)
+
+[v3-126]
+
+Branco deve tomar cuidado para não empurrar primeiro em 1.
+
+Agora Branco não pode salvar a pedra em Branco A, porque, se ele fizer atari em B, Preto vai ameaçar um snapback com C.
+
+**Variante 127** (para Preto 211)
+
+[v3-127]
+
+Se Preto der tudo para capturar Branco A, Branco pode responder com as jogadas de 2 a 8.
+
+Preto não pode conectar com 9 em Branco 10, porque está com falta de liberdades.
+
+Depois que Branco faz duplo atari em 10, as suas pedras marcadas estão resgatadas e a partida acabou (B e Branco C são miai).
+
+**Variante 128** (para Preto 219)
+
+[v3-128]
+
+Se Preto fizer atari em 1 depois de Branco A (218), 2 e 4 são sente.
+
+A sequência até Branco 10 seria um desastre para Preto.
+
+## Gu Li agarra a primeira vitória
+
+**Diagrama 28** (jogadas 220–222)
+
+[d3-28]
+
+**222 jogadas: Branco venceu por desistência.**
+
+Branco ganhou alguns pontos com as jogadas até 222 e estava cerca de cinco pontos à frente no tabuleiro quando Preto desistiu.
+
+Esta foi uma partida fascinante, do começo ao fim. A primeira batalha começou quando Preto jogou em 17 (A), e o resultado até 31 (B) favoreceu ligeiramente Branco.
+
+A jogada de contato de Preto em 37 (C) foi muito interessante, mas deveria ter sido em Preto D. Na sequência que se seguiu a Preto C, o sacrifício com Branco 62 (E) foi uma ideia brilhante, e Branco estabeleceu uma clara vantagem.
+
+Preto 91 (F) foi duvidoso, e Branco tinha uma posição ganha depois de 102 (G). Lee se esforçou muito para reduzir o canto inferior esquerdo de Branco, e Gu jogou com cautela demais. Isso deu a Lee uma chance de alcançar o adversário.
+
+No entanto, Preto 135 (H) foi um erro decisivo, e a partida logo voltou a ficar difícil para Preto. Preto 147 (I) foi outro erro por descuido e se tornou a jogada que perdeu a partida. Preto não teve outra chance.
+
+Ainda não foi fácil para Branco liquidar a partida, mas Gu conseguiu levar a sua vantagem até o fim.
+
+Com a primeira vitória no bolso, Gu tinha dado um passo importante para alcançar o adversário. O placar agora era de 2 a 1 a favor de Lee.
+
+O confronto teria se tornado muito difícil para Gu se ele tivesse perdido também esta partida, mas a vitória restaurou a sua confiança no próprio final de jogo contra Lee e aliviou um pouco a pressão mental.
+
+Por outro lado, a psique de Lee estava levando uma surra — três derrotas seguidas no espaço de uma semana. Felizmente, a partida seguinte era dali a um mês, de modo que Lee tinha tempo para se recuperar desse desastre.
+
+No começo de 2014, Lee disse que o calendário de torneios estava apertado demais. Gu provavelmente sentia o mesmo. Tem havido cada vez mais torneios novos nos últimos anos, e o circuito profissional é cansativo para os jogadores de elite. Vimos nesta partida algumas jogadas descuidadas, o que é raro em Lee e Gu.
+
+A partida seguinte seria na Coreia, e o clima seria muito diferente...

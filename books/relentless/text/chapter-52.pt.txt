@@ -1,0 +1,315 @@
+# Maio (3): Finja a leste, ataque a oeste
+
+**Diagrama 9** (jogadas 34–39)
+
+[d5-9]
+
+Branco fez uma finta à esquerda com 34, mas na verdade estava de olho, indiretamente, em Preto A. Preto, é claro, sabia qual era o plano de Branco e se defendeu em Preto 37, mas Branco 38 foi a compensação de Branco.
+
+Branco também poderia jogar 38 em B (impedindo Preto 39). De um modo ou de outro, Branco estava à frente depois de Preto 39.
+
+**Variante 52** (para Preto 37)
+
+[v5-52]
+
+Se Preto defender o lado esquerdo com 1, Branco pressionará Preto A contra a borda com Branco 2 e reduzirá a área de Preto no lado superior.
+
+Pressionar com Branco 2 é uma alternativa flexível a invadir nas imediações de Preto 7. A sequência até Branco 10 aproveita a força das pedras marcadas, evitando ao mesmo tempo esgotar o poder delas numa batalha prolongada.
+
+Com as jogadas até Branco 10, o potencial de Preto no lado superior foi apagado, e Preto B é praticamente uma jogada desperdiçada. Ao mesmo tempo, as pedras marcadas de Branco ficaram mais fortes.
+
+**Variante 53** (para Preto 37)
+
+[v5-53]
+
+Preto não pode facilmente cortar e lutar com jogadas como 7, porque a posição de Branco é mais forte que a de Preto nesta parte do tabuleiro.
+
+Com as jogadas até Branco 12, as pedras marcadas de Preto estão mais ou menos capturadas, e Preto ganhou pouco em compensação.
+
+**Variante 54** (para Preto 37)
+
+[v5-54]
+
+Empurrar para o centro com Preto 3 pode parecer intimidador, mas Branco está sempre um passo à frente de Preto, de Branco 4 a 10.
+
+Embora Preto isole o grupo branco no canto superior esquerdo, não consegue fazer valer sua força de nenhuma maneira prática, e Preto 3 a 9 acabam ocupando dame.
+
+Por exemplo, Preto 13 não dá em nada depois que as jogadas Branco 14 a 20 fazem miai de A e B. A Variante 49 mostra por que Preto B falha.
+
+Em vez de Branco 4, Branco em Preto 5 também é possível e leva a outra partida, com muitas variantes complicadas.
+
+**Variante 55** (para Preto 37)
+
+[v5-55]
+
+Saltar para fora em Preto 1 (em vez do salto de cavalo em 37) parece normal, mas Lee não jogou ali.
+
+Parece que ele estava preocupado com a possível invasão de Branco em A mais tarde.
+
+Branco responderá em 2 por enquanto, o que aumenta a força do grupo branco no canto superior esquerdo e lhe dá mais margem para invadir e lutar mais tarde.
+
+Depois de invadir em A, Branco tem boas continuações em B, C e D, por exemplo.
+
+**Variante 56** (para Preto 39)
+
+[v5-56]
+
+Na partida, Preto deixou seu grupo do canto superior esquerdo numa posição precária e invadiu em A (39).
+
+No sentido local, Preto 1 é a jogada, mas Branco vai assegurar o canto com 2 de bom grado, tendo conseguido jogar tanto Branco B quanto 2.
+
+Branco está bem à frente nesta variante e sólido por toda parte, portanto podemos ver que a estratégia prevaleceu sobre a tática — exigindo a invasão imediata de Preto em A.
+
+## Faça o inesperado, ataque o desprevenido
+
+**Diagrama 10** (jogadas 40–48)
+
+[d5-10]
+
+A invasão repentina de Preto em Preto A (39) e seu jogo severo até 47 eram bem adequados à situação.
+
+Quando você está atrás, em especial, deve procurar constantemente um modo de mudar o estado das coisas a seu favor. Se cometer excessos, porém, será esmagado, por isso precisa saber esperar a sua hora.
+
+Como já vimos, o salto de cavalo gigante (marcado) e a invasão de Preto em Preto A ocorrem com frequência, e Branco 40 a 42 é a melhor resposta na maioria dos casos. Barrar o canto com Branco 44 foi uma decisão apropriada nesta partida, porque o canto era valioso e não havia muito potencial para Branco no centro.
+
+Lee escolheu complicar a posição com Preto 45 e 47 porque estava atrás. Cortar em Branco 48 foi a resposta mais forte e melhor de Branco.
+
+Você precisa ter paciência, mas não pode simplesmente jogar de maneira normal quando está atrás. Se continuar assim por muito tempo, vai perder.
+
+“Faça o inesperado, ataque o desprevenido” é um provérbio estratégico da China antiga. Ele é usado por Zhuge Liang no romance vagamente histórico *Romance dos Três Reinos*, mas provavelmente é anterior a ele.
+
+**Variante 57** (para Branco 42)
+
+[v5-57]
+
+Branco também pode considerar jogar 1 a 7, mas então Preto vai acossar Branco também no lado inferior, começando com Preto 8 e 10.
+
+Em geral, abrir mão da pedra em Branco A não é uma boa ideia, porque esta sequência troca influência no centro por um pequeno território na borda, e Preto toma o sente.
+
+**Variante 58** (para Branco 44)
+
+[v5-58]
+
+Alongar com Branco 1 é errado nesta situação.
+
+Preto pode viver facilmente no canto com as jogadas até 6, e Branco ainda precisa fazer outra jogada para impedir que Preto corte em A.
+
+**Variante 59** (para Preto 45)
+
+[v5-59]
+
+Normalmente, Preto fica satisfeito com 1 e 3, mas aqui essas jogadas permitem que Branco feche o lado inferior e simplifique a partida com 6 a 10. Este resultado é bom para Branco.
+
+Vale a pena notar Branco 6 — uma técnica de final para completar o território de Branco no lado inferior —, que é mais avançada do que simplesmente jogar em A.
+
+Se Preto não se defender em 7, Branco pode reduzir o canto de Preto em sente com Branco B, Preto C, Branco 10, Preto 9 e de D a G.
+
+**Variante 60** (para Branco 48)
+
+[v5-60]
+
+Se Branco conectar em 1, Preto abrirá passagem no lado inferior com 2 e 4.
+
+Preto pode espremer o canto em A mais tarde ou salvar suas pedras marcadas com as jogadas de B a D.
+
+**Variante 61** (para Branco 48)
+
+[v5-61]
+
+Se Branco simplesmente capturar a pedra de corte com 1, Preto ficará satisfeito em fazer duplo atari em 2 e capturar Branco A com Preto 4.
+
+Conectar em B também será sente para Preto mais tarde, porque em seguida ele pode visar o corte em C.
+
+Isso dá a Preto um resultado melhor que o da Variante 59.
+
+## A conservação das pedras
+
+**Diagrama 11** (jogadas 49–53)
+
+[d5-11]
+
+Alongar até Preto 49 era a única jogada, e conectar em Branco 52 foi sensato. Preto 53 foi outro sacrifício. Não se preocupe em sacrificar pedras no go. Quando se joga corretamente, a energia delas em geral se conserva, porque elas se transformam em jogadas em sente ou ameaças de ko em outro lugar (embora isso não seja uma lei da física!).
+
+**Variante 62** (para Preto 49)
+
+[v5-62]
+
+Se Preto intercalar a troca do atari em 1 e fizer duplo atari com 3, o resultado é muito diferente do da variante anterior.
+
+Branco jogou em A em vez de B, e isso faz uma enorme diferença em termos de eficiência, porque Branco poupa uma jogada.
+
+**Variante 63** (para Preto 49) – 6 em a
+
+[v5-63]
+
+Descer para Preto 1 não funciona, porque Branco pode encerrar Preto com Branco 2.
+
+Depois que Branco conecta em 6 (a), Preto desmorona.
+
+**Variante 64** (para Branco 52)
+
+[v5-64]
+
+Cortar em Branco 1 e induzir 3 costuma ser uma técnica melhor, mas não funciona neste caso.
+
+Preto 4 é um haengma inteligente (muito semelhante a Branco 1). Ele arma uma dupla escada, e Preto 10 prende as pedras de corte marcadas de Branco.
+
+Preto fica exultante com o resultado até 10.
+
+**Variante 65** (para Branco 52)
+
+[v5-65]
+
+Curvar em Branco 7 parece melhor, mas o resultado é mais ou menos o mesmo depois que Preto joga hane em 8.
+
+Preto não terá nenhum problema para capturar as pedras brancas em escada, porque, se for preciso, pode espremer com as jogadas de A a C em sente.
+
+**Variante 66** (para Branco 52)
+
+[v5-66]
+
+Branco 7 é outra maneira de resistir a uma dupla escada.
+
+Preto jogará para restaurar a dupla escada com 10, mas Branco 11 é um brilhante quebra-escada duplo.
+
+Este tesuji (Branco 11) se chama *zhen shen tou* em chinês, que significa “pressionar a cabeça divina”.
+
+Apesar do brilhante tesuji de Branco, o resultado até Preto 24 é bom para Preto. As pedras marcadas de Branco ficaram fracas e isoladas, e suas pedras do centro estão pesadas.
+
+A estratégia prevalece sobre a tática, portanto Branco não pode jogar 11.
+
+**Variante 67** (para Preto 53)
+
+[v5-67]
+
+Conectar em Preto 1 é frouxo, porque dá tempo a Branco de capturar com 2.
+
+Isso anula o aji de Preto no ponto de corte em A e, ao mesmo tempo, captura as pedras marcadas. Agora Branco responderá a A em B, e não em C.
+
+Quando Preto perde o seu ponto de apoio contra o grupo de Branco no canto inferior esquerdo, suas pedras do lado inferior se tornam pesadas e inflexíveis.
+
+## Aumente o sacrifício
+
+**Diagrama 12** (jogadas 54–60)
+
+[d5-12]
+
+Preto acrescentou mais uma pedra ao seu sacrifício com 55. Ele sabia que as duas pedras seriam capturadas, mas queria provocar Branco e fazê-lo se debater com as jogadas até 60, para fortalecer as próprias pedras do centro.
+
+A conexão sólida em Branco 60 foi uma jogada importante e merece ser notada.
+
+**Variante 68** (para Branco 60)
+
+[v5-68]
+
+O triângulo vazio em Branco 1 é a técnica normal, porque reduz mais depressa as liberdades de Preto e maximiza o território de Branco no canto.
+
+No entanto, é errado nesta situação, porque reduz também as liberdades de Branco.
+
+Agora Preto pode bloquear em 2 em sente, e a diferença é significativa. Preto pode capturar Branco A com boa forma, com as jogadas até Preto 6.
+
+**Variante 69** (para Branco 60)
+
+[v5-69]
+
+Branco gostaria de arruinar a forma de Preto com Branco 3 antes de se defender no lado inferior.
+
+Se em seguida Preto fizer atari em A, Branco espremerá em sente com as jogadas de B a E, mas Preto 4 é uma maneira simples de resistir. Preto vence a corrida de liberdades com as jogadas até 6, portanto Branco 3 é uma jogada excessiva.
+
+Como veremos daqui a pouco, isso não teria acontecido se Branco tivesse apenas conectado com 1 em 5 (como na partida).
+
+## Não pare de ler ao primeiro sinal de dificuldade
+
+**Diagrama 13** (jogadas 61–62)
+
+[d5-13]
+
+Fingir uma rede com Preto 61 foi um haengma delicado, que ocupou o ponto vital. Embora não pareça funcionar, foi mais eficaz do que fazer atari em A ou em B. Branco 62 fez miai de B e C. Não pare de ler ao primeiro sinal de dificuldade. É preciso perseverar para descobrir a verdade.
+
+**Variante 70** (para Preto 61) – 7 em a
+
+[v5-70]
+
+Preto não tem tempo de bloquear em 1, porque Branco pode espremer com as jogadas de 2 até Preto 7 (em a).
+
+Isso é possível porque as pedras marcadas têm uma liberdade a mais do que na variante anterior.
+
+Com as jogadas até Branco 12, o grupo de Preto está pesado e sob ataque. Embora Preto tenha perfurado a forma de Branco com Preto 9 e 11, ele também fez má forma para si mesmo no processo, portanto fica elas por elas.
+
+**Variante 71** (para Branco 62)
+
+[v5-71]
+
+Sair com a pedra marcada com Branco 1 e 3 é possível, mas pesado.
+
+Agora Preto tem tempo de trocar 6 por Branco 7 em sente e pode fazer a conexão sólida em Preto 8.
+
+É difícil para Branco cuidar de suas três pedras de corte no centro e, ao contrário da variante anterior, Branco tem mais uma vez dois grupos fracos (como na Variante 66).
+
+## Mantenha suas opções em aberto
+
+**Diagrama 14** (jogadas 63–66)
+
+[d5-14]
+
+Lee escolheu omitir por enquanto a jogada em Branco 66 ou em A e conectou pela borda com Preto 65. Isso deixou as opções de Preto em aberto para mais tarde, de modo que ele pudesse ver como as coisas se desenvolviam antes de escolher entre Branco 66 e A.
+
+Como Preto jogou 65, Branco 66 se tornou uma jogada razoável por motivos sutis. Veremos por quê daqui a pouco.
+
+**Variante 72** (para Preto 65)
+
+[v5-72]
+
+Se Preto trocar 1 por Branco 2 antes de jogar Preto 3, Branco fará forma com 4.
+
+Em seguida, Branco pode sair para o centro ou começar um ko com as jogadas de A a G.
+
+**Variante 73** (para Preto 65)
+
+[v5-73]
+
+Capturar a pedra de corte com Preto 1 é um pouco pesado.
+
+Branco pode fazer atari em 4 e atacar com 6 em seguida. Lee não gostou dessa perspectiva.
+
+**Variante 74** (para Branco 66)
+
+[v5-74]
+
+Se Branco jogar o salto de cavalo em 1 (depois de Preto A), Preto terá mais informações sobre a partida depois de ver Branco 1, portanto escolherá Preto 2 e 4.
+
+Como Branco já gastou uma jogada em 1, permitir a Branco uma jogada em sente em B já não é tão significativo.
+
+Se em vez disso Branco 1 for em B, Preto C faz miai de Branco 3 e D.
+
+Com as jogadas até Preto 4, o desenvolvimento de Branco é mais lento que na variante anterior.
+
+**Variante 75** (para Branco 66)
+
+[v5-75]
+
+Se Branco tentar lutar com 1, Preto pode trocar 2 por Branco 3 em sente antes de sair com as jogadas até Preto 6.
+
+Depois de Preto 6, se Branco fizer atari em A, Preto conecta em B. Se Branco cortar em B, Preto C captura.
+
+As pedras marcadas de Branco estão em apuros, portanto esta variante não é boa para Branco.
+
+**Variante 76** (para Branco 66)
+
+[v5-76]
+
+Como Branco decidiu sacrificar suas pedras marcadas (com 66 na partida), ele poderia considerar primeiro tentar criar algum aji de ko com 1.
+
+Infelizmente para Branco, isso não sairá como o planejado.
+
+Preto pode resistir trocando 2 por Branco 3 em sente. Em seguida, Preto toma o ponto vital com 6, que faz miai de Branco 7 e Preto 8. Com Preto 12, as pedras de corte de Branco são capturadas em escada.
+
+**Variante 77** (para Branco 66)
+
+[v5-77]
+
+Se Branco fizer atari em 3, Preto pode atravessar a forma de Branco em sente com Preto 4.
+
+Depois que Branco se defende em 7, Preto 8 é um golpe severo no ponto vital, e as pedras marcadas de Branco ficam flutuando depois de Preto 10.
+
+Esta variante favorece Preto.

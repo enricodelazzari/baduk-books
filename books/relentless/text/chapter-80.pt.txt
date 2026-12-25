@@ -1,0 +1,361 @@
+# Setembro (1): Chongqing
+
+**28 de setembro de 2014, Chongqing, China:** *Gu Li 9 dan (Preto) contra Lee Sedol 9 dan*
+
+**Diagrama 1** (jogadas 1–350) – 226 em 174; 227 em 188; 229, 235, 241, 247 em 223; 232, 238, 244, 258, 320 em 224; 250 em 92; 253, 332 em 1; 260 em 138; 261 em 212; 271, 277, 283, 289, 295, 301, 307, 313, 339 em 137; 274, 280, 286, 292, 298, 304, 310, 336, 341 em 252; 306 em 21; 314 em 135; 316 em 134; 317, 322 em 219; 329 em 12; 331 em 40; 334 em 239; 335 em 78; 337 em 230; 338 em 249; 340 em 299; 343 em 296
+
+[d8-1]
+
+## Chongqing
+
+A oitava partida do Jubango MLily Gu contra Lee foi disputada em 28 de setembro de 2014, em Chongqing, na China. Gu Li jogou com as pretas.
+
+Chongqing, a cidade natal de Gu, foi um dos dois locais escolhidos pelos organizadores pela ligação pessoal com os jogadores. O outro foi Jeung-do (capítulo 4, abril).
+
+Como filho da terra, Gu joga pela equipe de Chongqing na Liga A chinesa desde que o formato atual começou, em 1999. A equipe de Chongqing domina a liga, tendo vencido nove vezes até agora. Nenhuma outra equipe terminou no topo da tabela mais de três vezes.
+
+Chongqing é um importante polo econômico perto do centro da China. A área é fortemente industrializada, com uma grande base manufatureira. A região vem crescendo e se urbanizando rapidamente desde que foi designada, no final dos anos 1990, um dos quatro “municípios diretamente administrados” da China (uma cidade que equivale a uma província).
+
+O placar antes desta partida era de 5–2 a favor de Lee Sedol, o que significava que era um kadoban e que Gu precisava vencer para continuar no confronto.
+
+Na sétima partida, Gu jogou uma abertura maravilhosa e conduziu o jogo com muita tranquilidade até o meio de jogo. Tragicamente, fez uma jogada descuidada, e Lee virou a partida com um só golpe.
+
+Depois que Gu perdeu a sétima partida, o clima do confronto mudou bastante e, lamentavelmente, muitos jornalistas chineses e fãs de go perderam o interesse no Jubango. Isso porque, mesmo que Gu vencesse as três partidas restantes, o melhor resultado que poderia alcançar era um empate.
+
+Gu Li, porém, não pretendia desistir tão facilmente.
+
+## A abertura chinesa alta
+
+**Diagrama 2** (jogadas 1–6)
+
+[d8-2]
+
+Gu Li começou com a abertura chinesa alta de Preto 1, 3 e 5 (“alta” porque 5 está na quarta linha).
+
+Lee Sedol respondeu à abertura de Preto com uma formação flexível de dois pontos estrela em Branco 2 e 4 e depois jogou ao “estilo Gu Li”, com o fechamento de canto em 6. Investigamos juntos essa jogada no capítulo 5 (maio).
+
+Se, em vez disso, Branco 6 estivesse em torno de D, Preto poderia expandir a formação chinesa em torno de E, F ou G em seguida. Poderia também reduzir o moyo de Branco em torno de H. Exploramos a abertura chinesa (baixa) no capítulo 3 (março), e algumas continuações são parecidas. Abaixo, veremos algumas variações que não foram tratadas antes.
+
+Atualmente, a abertura chinesa alta raramente aparece nas partidas dos principais profissionais, porque o padrão é menos flexível e mais difícil de conduzir do que a formação chinesa padrão (em que Preto 5 está em A).
+
+Colocar três pedras na quarta linha, em relação ao centro, torna a chinesa alta parecida com a abertura das três estrelas (Sanrensei), mas a primeira é mais finamente equilibrada entre território e influência. Comparada com a abertura chinesa padrão, ela dá mais ênfase ao centro.
+
+O motivo pelo qual a formação alta é mais difícil de conduzir é que colocar Preto 5 na quarta linha torna mais difícil converter o moyo de Preto em território mais tarde.
+
+Por exemplo, se Branco invadir em torno de B ou C em algum momento (não necessariamente boas jogadas agora), Preto vai desejar que 5 estivesse em A.
+
+No entanto, o plano de jogo de Preto é criar um moyo profundo, estendendo em torno de D ou E, e acabar provocando Branco a invadir. Quando isso acontecer, Preto atacará.
+
+Atacando Branco, Preto espera manter a iniciativa e criar território naturalmente, enquanto Branco luta para estabilizar as suas pedras invasoras.
+
+Essa estratégia explora os pontos fortes da abertura de Preto, e ele se esforçará para disfarçar os pontos fracos da chinesa alta jogando de forma ampla e pressionando Branco o máximo possível.
+
+**Variante 1** (para Branco 6)
+
+[v8-1]
+
+Discutimos Branco 1 e 3 no capítulo 3 (março) e sugerimos que Preto poderia fazer tenuki para jogar 4 e 6.
+
+Depois que Preto desenvolveu uma grande estrutura dos dois lados, com Preto A e 6, é chegada a hora de Branco se aproximar em 7. Isso impede Preto de dar corpo ao seu moyo jogando ele próprio em Branco 7.
+
+O salto de cavalo em Preto 8 é uma continuação típica quando se joga a abertura chinesa padrão, mas é um pouco frouxo quando combinado com a chinesa alta.
+
+Isso porque Branco 13 faz miai de B e C, e depois Preto não tem nenhuma continuação particularmente eficaz.
+
+Branco pode invadir em D mais tarde, por isso esta variação não é tão boa para Preto quanto aquela em que ele joga Preto A em B.
+
+**Variante 2** (para Branco 6)
+
+[v8-2]
+
+Quando Preto tem uma pedra alta em Preto A, o kosumi em 8 é mais eficaz.
+
+Se Branco bloquear em B, Preto atacará em Branco 9 e Branco ficará pesado demais. Vimos uma variação parecida no capítulo 3 (março).
+
+Por causa disso, Branco 9 é uma jogada engenhosa, que visa reduzir o moyo de Preto com leveza e evitar um ataque severo.
+
+Preto 10 a 16 é natural e demonstra uma continuação possível. O resultado é parelho.
+
+Defender o ponto de corte usando uma escada, com Branco 13, é leve e flexível.
+
+Se Branco conectar em C em vez de 13, Preto trocará 14 por Branco 15 e fará peeps com D e E antes de saltar em F. Branco ficará pesado nesse caso.
+
+**Variante 3** (para Branco 6)
+
+[v8-3]
+
+Estender até o ponto-chave em Branco 1 é a maneira mais simples de lidar com as aberturas chinesas.
+
+Aproximar-se em Preto 2 para refrear o moyo nascente de Branco é natural, mas fazer pinça em 3 não é uma boa ideia.
+
+Branco perde o sente depois de 9, e Preto reduzirá o potencial de Branco em Preto 10, de modo que Preto fica satisfeito.
+
+Discutimos A em vez de Preto 8 no capítulo 7 (agosto), mas, como neste caso Preto pode reduzir com 10, ele não quer tornar a posição de Branco mais espessa empurrando em A.
+
+**Variante 4** (para Branco 6)
+
+[v8-4]
+
+Se Branco realmente quiser fazer pinça em 9, deve primeiro jogar as trocas de 3 até Preto 8.
+
+Preto joga em contato em 4 em vez de fechar o canto em A, porque Branco já tem uma pedra em 1 e essa sequência o deixa ligeiramente superconcentrado.
+
+Preto B não funciona tão bem quanto C para completar o território de Preto na parte inferior direita (Branco D será incômodo mais tarde), mas ajuda mais a reduzir o potencial do moyo central de Branco.
+
+Esta é uma abertura equilibrada para os dois jogadores.
+
+**Variante 5** (para Branco 6)
+
+[v8-5]
+
+O salto de cavalo em Branco 3 é mais calmo e flexível.
+
+Deslizar até Preto 4 costuma ser bom, e estender em torno de A ou aproximar-se do canto superior esquerdo também é concebível.
+
+Neste caso, Branco já tem uma extensão em 1, por isso pode fazer tenuki se quiser, mas Preto 4 continua sendo bom.
+
+Branco pode escolher entre continuações como B, C e D em seguida, mas talvez prefira adiar a escolha.
+
+Se Preto jogar em B depois que Branco fizer tenuki, Branco se aproximará em E e terá em vista tomar o sente outra vez.
+
+**Variante 6** (para Branco 6)
+
+[v8-6]
+
+Fazer pinça em Branco 5 é uma boa continuação para Branco.
+
+Preto entrará no canto com 6, mas Branco pode encerrá-lo com 7 e 9.
+
+O duplo hane em Preto 10 é um tesuji para deixar para trás uma fraqueza, mas Branco simplesmente alongará em 13.
+
+Como Branco tem uma extensão em Branco A, o seu grupo no lado inferior já é forte. Por isso, ele não precisa capturar Preto 10 em escada com B — fazer isso apenas permitiria a Preto jogar um quebra-escada mais tarde.
+
+**Variante 7** (para Branco 6)
+
+[v8-7]
+
+Resistir ao cerco de Branco com Preto 8 também é concebível, mas essa tática em geral não dá frutos.
+
+Branco deve responder com 9 e 11, e, se Preto capturar Branco A numa rede com Preto 14, Branco 15 a 19 formam uma esplêndida combinação para encerrar Preto e conectar.
+
+A ordem de Branco 15 e 17 é importante. Se Branco 15 estiver em 17, Preto fará a protuberância em Branco 15, e 19 já não funcionará.
+
+Jogar Preto 14 em Branco 15 não é aconselhável aqui, porque Branco alongará até Preto 14 e Branco B o ajudará a lutar.
+
+**Variante 8** (para Branco 6)
+
+[v8-8]
+
+Depois de Preto 8, conectar em Branco 11 cai na armadilha de Preto.
+
+Preto conectará pela borda com 12, e torna-se necessário curvar em Branco 13. Em seguida, bater de frente em Preto 14 visa alongar em A, por isso cortar em Branco 15 é sensato.
+
+No entanto, Preto 16 a 20 é poderoso, e Branco tem de se preocupar com Preto A, além de uma pinça no lado esquerdo.
+
+Se, em vez de Branco 13, Branco fizer atari em B, Preto C é devastador.
+
+**Variante 9** (para Branco 6)
+
+[v8-9]
+
+Branco não precisa se preocupar com o salto de Preto até 6, porque defender o canto com Branco 7 é bom o bastante.
+
+Fazer pressão em Preto 8 é natural depois de saltar até 6, mas Branco se desenvolve sem sobressaltos com as jogadas de 9 a 15.
+
+Em geral, Preto pode tomar o sente depois de Branco 15 (por exemplo, com Preto 16), mas o problema aqui é que, na prática, ele trocou Preto A por Branco 7, o que torna o seu grupo inflexível e pesado.
+
+Cortar com as jogadas de Branco 17 a 21 é poderoso, e Preto está em apuros. Na ausência de Branco B, 21 pode cortar em C em vez disso.
+
+Se Preto não tivesse trocado Preto A por Branco 7, poderia agora fazer uma troca jogando Preto em Branco 7, mas neste caso o grupo marcado de Preto está praticamente morto.
+
+Preto deveria usar o lance 16 para reforçar em Branco 17, mas fechar o canto em D dá a Branco uma partida confortável.
+
+**Variante 10** (para Branco 6)
+
+[v8-10]
+
+Saltar em Preto 6 (depois de trocar Preto A por Branco 7) só vale a pena considerar quando fazer pinça em Preto 8 é uma jogada poderosa, mas em geral não é.
+
+Nesta partida, Preto 6 e 8 acabam sendo especialmente ruins para Preto, porque Branco B controla o canto superior esquerdo.
+
+Depois de Preto 8, Branco 9 é um haengma paciente, que sai devagar ao mesmo tempo que impede Preto de conectar em C.
+
+Preto tem dois grupos fracos, enquanto Branco tem apenas um, de modo que esta luta será difícil para Preto. Atacar em D ou E é miai para Branco a seguir.
+
+Se Preto tiver uma posição forte no canto superior esquerdo, em torno de Branco B, esta variação pode ser concebível, porque Preto 8 não seria particularmente fraco nesse caso.
+
+No entanto, Preto 6 e 8 são jogadas excessivas nesta posição.
+
+**Variante 11** (para Branco 6)
+
+[v8-11]
+
+O contato em Branco 5 é uma maneira incisiva de jogar, mas saiu de moda por volta de 2012.
+
+Preto 8 raramente era jogado no passado, porque a sabedoria estabelecida era que Branco A se tornaria um tesuji rouba-olho depois de 9 e 11.
+
+No entanto, Preto 12 e 14 constituem uma resposta brilhante!
+
+Depois de Preto 16, Branco 17 e Preto 18 são miai. Em seguida, Preto 20 faz miai de Branco 21 e Preto 22. Enquanto a escada em B favorecer Preto, 8 é surpreendentemente poderoso. Se Branco jogar C, D é suficiente.
+
+**Variante 12** (para Branco 6)
+
+[v8-12]
+
+Por causa das jogadas da variação anterior, Branco defende o canto em 9 em vez disso.
+
+Simplesmente empurrar em Preto 10 é uma maneira forte de tirar proveito do tenuki de Branco no lado esquerdo, e, se Branco saltar com leveza até 11, Preto pode se estabilizar com as jogadas de 12 a 20.
+
+Se, em vez de Branco 15, Branco se agachar com 19, Preto voará para fora até A e controlará o centro. A posição de Branco fica muito baixa nesse caso.
+
+Se Branco 19 estiver em B: Preto C, Branco D, Preto em Branco 19 captura.
+
+**Variante 13** (para Branco 6)
+
+[v8-13]
+
+Recuar com o hane em Branco 15 é concebível, mas Preto 16 deixa Branco num aperto.
+
+Fazer uma troca com Branco 17 e 19 é o melhor, mas Preto ainda assim fica satisfeito em capturar Branco 11 em escada.
+
+Capturar a escada o quanto antes com Preto 20 é bom estilo quando se está à frente.
+
+Esta variação é melhor para Preto, porque a força de Preto no centro é magnífica.
+
+**Variante 14** (para Branco 6)
+
+[v8-14]
+
+Se Branco quiser estragar a forma de olho de Preto com Branco 11, o melhor momento para fazer isso é depois de Preto 10.
+
+Preto, porém, não se deixará abalar e fará uma troca com o hane em 12.
+
+Comparada com a variação anterior, esta não é tão ruim para Branco. Continua sendo considerada ligeiramente melhor para Preto, mas, na partida certa, essas jogadas poderiam ser jogáveis para Branco.
+
+Jogar Branco 11 em Preto 12 é pesado; Preto fará pressão em A.
+
+## O lado de dentro ainda pode ser o mais amplo
+
+**Diagrama 3** (jogadas 7–10)
+
+[d8-3]
+
+Depois que Branco A reduziu o potencial no lado inferior, Preto 7 desenvolveu a formação chinesa alta de Preto no lado superior.
+
+Branco respondeu com o fechamento alto em 8, porque estava consciente da influência das pedras marcadas de Preto e queria disputar o centro.
+
+A extensão de três em Preto 9 foi incomum (B e C são mais comuns). Essa jogada era uma das favoritas de Kobayashi Koichi 9 dan em seu auge no Japão, mas raramente foi vista desde então.
+
+Branco 10 se aproximou por “dentro”, mas, como Preto já tinha extensões dos dois lados, Branco 10 era também o lado mais amplo. D seria ainda mais apertado e, depois de Preto 9, era a hora de jogar Branco 10.
+
+**Variante 15** (para Branco 10)
+
+[v8-15]
+
+Preto não precisa se preocupar com a invasão de Branco em 1, porque é cedo demais para jogadas tão pequenas.
+
+Reforçar o moyo de Preto com o fechamento alto em 2 é mais valioso, e é por isso que, na partida, era a hora de Branco se aproximar em A. Preto joga 2 (e não B) em parte porque planeja expandir em C mais tarde.
+
+No capítulo 3 (março), dissemos que aproximar-se por dentro em A era ruim para Branco, mas a situação é diferente depois que Preto desenvolveu o lado superior.
+
+Se Branco consolidar o seu lucro em 3, Preto 4 faz miai de D e E em seguida, e o moyo de Preto vai ficando grande e firme.
+
+Já é difícil para Branco invadir em torno de F, porque, depois de Preto 4, Preto responderá severamente com G.
+
+## Comprima as pedras que se aproximam por dentro
+
+**Diagrama 4** (jogadas 11–16)
+
+[d8-4]
+
+Como Preto tinha uma pinça (muito) solta em Preto A, podemos considerar Branco B uma aproximação por dentro.
+
+Para usar Preto A com eficiência, dar um chute com 11 e saltar até 13 era a maneira correta de atacar.
+
+Depois que Branco fez uma pequena base com 14, a rasteira em Preto 15 foi uma jogada forte. Preto 11 a 15 é uma combinação de ataque de manual para quando Branco entra na formação chinesa alta de Preto em Branco B.
+
+Quando pedras se aproximam por dentro, você deve comprimi-las pelos dois lados, assim.
+
+O grande salto de cavalo em Branco 16 foi leve e flexível. Branco evitou ajudar Preto a consolidar o seu moyo na parte inferior direita, omitindo jogadas como C.
+
+**Variante 16** (para Preto 11)
+
+[v8-16]
+
+Fazer pinça em Preto 1 dá ênfase demais a tirar a base de Branco e não usa Preto A com eficiência.
+
+Como já vimos várias vezes, Branco pode forçar com Branco 2 uma troca que Preto não quer aceitar e viverá no canto em sente com as jogadas até Preto 7.
+
+Branco pode então reduzir imediatamente o potencial de Preto no lado superior com Branco 8, e o resultado até 10 é satisfatório para Branco.
+
+Preto A parece deslocado nesta variação, e Preto preferiria que ele tivesse sido jogado em torno de B.
+
+Se Preto deixar de conectar com 7, empurrar em C será uma jogada poderosa para Branco.
+
+**Variante 17** (para Preto 11)
+
+[v8-17]
+
+Como você sabe pelos capítulos anteriores, bloquear em Preto 3 não melhora o resultado para Preto.
+
+Preto A fica mal colocado depois de Branco 10.
+
+Se Preto já tivesse comprometido muitas pedras na parte inferior direita e 1 completasse o seu território, ou se Branco já tivesse uma posição achatada no lado superior, esta variação poderia ser jogável para Preto.
+
+No entanto, situações como essas são bem incomuns.
+
+**Variante 18** (para Preto 15)
+
+[v8-18]
+
+É cedo demais para pôr o chapéu em Preto 1, porque Branco pode deslizar até 2 e estabelecer uma base confortável com as jogadas até 8.
+
+O ataque de Preto perde o fôlego depressa demais depois que Branco estabiliza o seu grupo.
+
+Isso significa que Preto não tem nenhuma possibilidade futura de ataque pela qual esperar, e ainda não está claro se 1, 3 e 5 serão usados com eficiência.
+
+Quando você está atacando, deve fazê-lo devagar e com firmeza, para manter as pedras do adversário não estabilizadas pelo maior tempo possível.
+
+Fazendo isso, você criará mais possibilidades para si mesmo mais adiante na partida. Também limitará as escolhas do adversário mais tarde, porque ele terá de viver no medo constante de um ataque que divide.
+
+**Variante 19** (para Preto 15)
+
+[v8-19]
+
+O pilar de ferro em Preto 1 também é concebível, mas atacar com 1 e 3 exerce menos pressão sobre Branco do que a rasteira em A.
+
+Branco 2 e 4 são um bom haengma, e Branco já está quase vivo.
+
+**Variante 20** (para Preto 15)
+
+[v8-20]
+
+Dar um chute em Preto 1 também não é tão bom quanto a rasteira em A, mas ainda é jogável.
+
+Pode-se esperar a progressão até Branco 4, e Preto pode reforçar o seu moyo com 5.
+
+Se Branco jogar em B mais tarde, isso será um tanto irritante para Preto, e é por isso que a maioria dos jogadores prefere jogar 1 em A.
+
+**Variante 21** (para Branco 16)
+
+[v8-21]
+
+Depois de Preto A (15 na partida), bloquear em Branco 1 é um pouco lento.
+
+Preto pode trocar 2 e 4 em sente e pode desenvolver o seu canto inferior direito com as jogadas até 6.
+
+Preto ficará satisfeito com este resultado.
+
+O moyo da parte inferior direita ainda não está completo, mas, em comparação com a variação anterior, não há fraqueza em torno de B, por isso ele é muito mais firme.
+
+**Variante 22** (para Branco 16)
+
+[v8-22]
+
+Se Branco ignorar Preto 4, Preto pode cercá-lo com 6, criando boas relações entre 4, 6 e A.
+
+Se Branco não se libertar, Preto B será sente.
+
+O haengma veloz de Branco em C escapa, e Preto não pode cortar com D, porque as jogadas de E a K fazem miai de L e M.
+
+Porém, depois de Branco C, Preto B ainda é sente, porque visa cortar com I em seguida. Portanto, Preto 6 como por mágica torna o canto de Preto grande e seguro de um jeito ou de outro.

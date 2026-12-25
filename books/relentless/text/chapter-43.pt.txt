@@ -1,0 +1,305 @@
+# Abril (4): Quem sonda sempre alcança
+
+**Diagrama 18** (jogadas 102–120)
+
+[d4-18]
+
+Lee se arrependeu de Branco 102 e mais tarde disse que foi um erro. Branco deveria ter jogado em A, e então Preto 113 não teria sido nada de especial.
+
+A combinação de Branco 110 e 112 foi outro pequeno erro. Saltar para o ponto de Preto 119 teria sido melhor.
+
+O fio de navalha de Preto 113 reluziu quando a pedra bateu no tabuleiro. Lee não esperava essa jogada e foi obrigado a se defender às pressas. Branco 114 foi a melhor resposta, mas não ajudou muito Branco.
+
+O golpe de mestre de Preto em 113 obrigou Branco a se defender em 120, de modo que Preto conservou o sente. Tudo isso decorreu da maravilhosa sondagem em Preto B. Com um pouco de paciência, Preto pôde colher os frutos do trabalho que fizera antes.
+
+**Variante 84** (para Branco 110)
+
+[v4-84]
+
+Branco deveria saltar para 1 em vez de jogar 110 como na partida.
+
+Preto vai acossar o grupo branco na parte inferior direita com Preto 2, 4 e 6, mas a partida continua muito apertada.
+
+Depois de Preto 6, Branco pode fazer tenuki — conseguindo mais uma vez defender a parte inferior direita em sente.
+
+**Variante 85** (para Preto 113)
+
+[v4-85]
+
+Se Preto jogar em contato em 1 (em vez de 113 como na partida), Branco jogará hane em 2.
+
+Se Preto tentar agora jogar em 7, Branco pode alongar até 8 e capturar a pedra dele.
+
+Isso é bem diferente do resultado da partida.
+
+**Variante 86** (para Preto 113)
+
+[v4-86]
+
+Se Preto simplesmente puser o chapéu em 1, Branco reduzirá a área central de Preto com as jogadas até Branco 8, e a partida será um pouco melhor para Branco.
+
+**Variante 87** (para Branco 114)
+
+[v4-87]
+
+Vejamos por que Preto A (o 113 acima) foi uma jogada brilhante.
+
+Se Branco responder a Preto A com Branco 1 e 3, Preto vai desencadear uma combinação formidável com as jogadas 4 a 10.
+
+Preto 10 faz miai de B e C, e Branco está em apuros.
+
+Se Branco jogar 7 em Preto 10, Preto em Branco 7 é suficientemente bom.
+
+Se, em vez de jogar Branco 9, Branco defender o canto em Preto 10, Preto irrompe no território de Branco com 9.
+
+**Variante 88** (para Branco 114)
+
+[v4-88]
+
+Se Branco responder a Preto 4 com Branco 5, Preto ganhará um número enorme de pontos no centro com as jogadas até 10.
+
+**Variante 89** (para Branco 114)
+
+[v4-89]
+
+Alongar com Branco 1 é a tentativa de resistência mais forte de Branco, mas Preto ainda assim abrirá passagem com as jogadas até 16.
+
+Se, em vez de jogar Branco 15, Branco salvar o lado esquerdo com Branco em Preto 16, Preto alongará até o ponto de Branco 15, fazendo miai de A e B.
+
+Se Branco usar 7 para recuar em Preto 10, Preto ainda corta em 8, e Branco não consegue capturar nenhuma pedra preta.
+
+Se Branco 9 conectar em Preto 10, Preto empurrará em C, e as pedras de corte de Branco (a marcada e Branco 1) ficarão em perigo.
+
+**Variante 90** (para Branco 120)
+
+[v4-90]
+
+Depois de Preto 119 (em Preto A), Branco se defendeu com 120 em B na partida.
+
+Se em vez disso Branco empurrar em 1, Preto pode mais uma vez fazer um peep em 2, jogar o grampo em 4 e beliscar com 6.
+
+Se Branco tentar resistir, Preto capturará as pedras brancas do canto com as jogadas até Preto 12.
+
+O momento e o posicionamento de Preto 4 são muito importantes, como veremos já.
+
+**Variante 91** (para Branco 120)
+
+[v4-91]
+
+Branco pode aumentar suas liberdades abrindo caminho para fora com atari nas jogadas 11 a 17 e conectando em 19.
+
+No entanto, Preto 20 é um ponto vital, e 28 é um tesuji para corridas de liberdades. Branco 29 impede Preto de fazer dois olhos, mas Preto ganha liberdades com a troca.
+
+Preto vai acabar vencendo esta corrida de liberdades.
+
+Mesmo que Branco tente começar um ko com as jogadas de A a C, Preto ficará bem, contanto que simplesmente preencha as liberdades de Branco por fora com as jogadas de D a F.
+
+**Variante 92** (para Branco 120)
+
+[v4-92]
+
+O grampo de Preto no ponto de Branco 9 nas variantes anteriores foi muito importante, porque Preto 4 e 8 não funcionam.
+
+Se Preto continuar com 10 e 12, Branco pode capturar as pedras pretas do canto com as jogadas até Branco 23.
+
+## A espessura ainda rende no final
+
+**Diagrama 19** (jogada 121)
+
+[d4-19]
+
+A partida se inverteu quando Preto bloqueou em 121. Vamos contar e ver o tamanho da vantagem de Preto.
+
+**Preto:**
+
+Lado direito: 48, do lado inferior até o centro: 25, e o lado superior: 4.
+
+Total: *77 pontos*.
+
+**Branco:**
+
+Lado esquerdo: 54, lado superior: 6, lado inferior: 10, e komi de 7,5.
+
+Total: *77,5 pontos*.
+
+A partida ainda parece muito apertada, mas Preto tem mais potencial no centro e pode esperar ganhar mais pontos que Branco no final. Isso porque as pedras pretas são, no conjunto, mais fortes, o que trabalha a favor de Preto e lhe dá pontos invisíveis.
+
+Em outras palavras, Preto pode ameaçar e acossar Branco mais do que Branco pode acossar Preto. Assim, esses pontos invisíveis se materializarão em pontos de verdade no final.
+
+Se isso não está inteiramente claro agora, não se preocupe. Vamos observar como Preto acossa Branco durante todo o resto da partida, para ver como a espessura faz sua mágica no final.
+
+## Pegue a estrada menos percorrida, sobretudo quando estiver atrás
+
+**Diagrama 20** (jogadas 122–144)
+
+[d4-20]
+
+Lee se reforçou com Branco 124, mas já estava atrás.
+
+Preto fez atari em 125, e avançar em direção ao centro com Branco 126 foi a ideia certa para Branco.
+
+Ele escolheu continuar centro adentro com Branco 128 e 130. Esse caminho tornou o final mais complicado. Quando você está atrás, vale a pena procurar variantes interessantes, em vez de sequências fáceis de prever.
+
+Branco isolou o grupo preto do lado superior com as jogadas até Branco 142, pretendendo ganhar alguns pontos ao acossá-lo. No entanto, não era fácil fazer isso, porque Branco também tinha de se preocupar com as próprias fraquezas.
+
+**Variante 93** (para Branco 124)
+
+[v4-93]
+
+Em vez de jogar Branco 124 como na partida, Branco também poderia alongar até 1.
+
+A partida continua muito apertada, mas está um pouco melhor para Preto.
+
+**Variante 94** (para Branco 126)
+
+[v4-94]
+
+Se Branco cortar com 1 e 3, em vez de entrar na área central de Preto com A (Branco 126), Preto fará um sacrifício em sente e construirá um território enorme no centro.
+
+Preto 8 é um belo tesuji no meio dessa sequência. Ele faz miai de Branco 9 e Preto 10.
+
+**Variante 95** (para Branco 130)
+
+[v4-95]
+
+Se Branco salvar suas pedras marcadas com 1, Preto defenderá a área central com 4.
+
+Isto ainda é um pouco melhor para Preto. A diferença é de cerca de 1,5 ponto.
+
+**Variante 96** (para Branco 144)
+
+[v4-96]
+
+Localmente falando, o espaço para olhos de Preto no lado superior pode parecer não estabilizado, mas há nesta posição um aji que garante que o grupo preto já está vivo.
+
+Se Branco tentar atacar com 1, cortar em Preto 2 é um lindo tesuji. Preto 6 se torna sente, de modo que Preto pode viver facilmente com as jogadas até 8.
+
+**Variante 97** (para Branco 144)
+
+[v4-97]
+
+Se Branco tentar resistir com 3, Preto pode contra-atacar e destruir a forma de olho de Branco em sente com as jogadas até 15.
+
+Preto continua sem nenhum problema para viver, porque 14 faz meio olho em sente.
+
+Depois de Preto 16, A e B são miai para Preto, e Branco está em sérios apuros.
+
+## Até pedras mortas ainda têm valor
+
+**Diagrama 21** (jogadas 145–157)
+
+[d4-21]
+
+Branco 146 invalidou a variante anterior, de modo que Preto teve de viver com as jogadas até 149. Defender em Preto 157 também foi necessário, porque Branco A ainda tinha alguma vida. Isso significa que Branco 154 e 156 foram sente.
+
+**Variante 98** (para Preto 157) – 14 em 8
+
+[v4-98]
+
+Se Preto não defender o canto inferior direito e jogar em 1 ou em outro lugar, Branco pode mobilizar Branco A com 2, 4 e 6.
+
+A sequência até Branco 12 mostra uma boa técnica para reduzir as liberdades de Preto no canto, e Branco 14 (em 8) é um tesuji que faz miai de 10 e B.
+
+O canto preto inteiro é capturado com as jogadas até Branco 14, de modo que Preto teria de aceitar um meio-termo depois de Branco 2.
+
+## Acosse os grupos fracos e roube o dinheiro do lanche deles
+
+**Diagrama 22** (jogadas 158–173)
+
+[d4-22]
+
+O hane em Branco 162 foi uma grande jogada de final em sente reverso, no valor de cinco pontos. Branco ganhou os quatro pontos marcados dentro do seu território (ao impedir o hane em sente de Preto no ponto de Branco 164), e Preto perdeu um ponto em 163.
+
+Como regra prática, as jogadas em sente reverso têm o mesmo valor da jogada em sente que impedem.
+
+Preto acossou Branco com Preto 167. Lee não pôde salvar suas três pedras e teve de se defender em Branco 170.
+
+Branco 172 também foi inevitável, e Preto roubou o dinheiro do lanche de Branco com Preto 173 (as pedras marcadas com um quadrado).
+
+De Preto 167 a 173 vemos claramente o poder da espessura no final. Observe como o território de Branco inevitavelmente cedeu diante do assédio implacável de Preto, apoiado na espessura. A partida estava praticamente terminada.
+
+**Variante 99** (para Branco 162)
+
+[v4-99]
+
+Se em vez disso Branco jogar em 3, o hane em Preto 4 será incômodo para Branco.
+
+Recuar para Branco 5 é a jogada correta, mas Preto reduziu bastante o canto de Branco em sente.
+
+Com as jogadas até Branco 9, vemos a justificativa para os pontos marcados no diagrama acima. Nesta variante, o território de Branco é quatro pontos menor e o de Preto é um ponto maior.
+
+Preto está claramente ganhando a partida depois de 6.
+
+**Variante 100** (para Branco 162) – 9 em 4
+
+[v4-100]
+
+Se Branco jogar hane em 5 e não quiser entrar numa luta de ko, Preto pode viver no canto com as jogadas 6 a 12.
+
+Como o território de Preto no lado inferior não é grande e é bastante espesso, Branco fica com a pior parte neste negócio.
+
+Branco só pode esperar trocar A por B em sente mais tarde, e não conseguirá capturar nada com C.
+
+Se a área do lado inferior fosse um território grande e valioso, e responder a A em B não fosse possível, então uma troca como esta poderia ser aceitável para Branco.
+
+Se, em vez de Branco 11, Branco jogar em D, então Preto em Branco 11, Branco E, Preto A, Branco em Preto 8 e Preto F esmagam Branco.
+
+**Variante 101** (para Branco 162) – 10 em 4
+
+[v4-101]
+
+Branco pode resistir em 9 e começar um ko, mas para Preto este é um ko de piquenique.
+
+**Variante 102** (para Branco 170)
+
+[v4-102]
+
+Em vez de jogar Branco 170 como na partida, se Branco salvar as três pedras com 1, Preto espremerá em sente com as jogadas até Branco 9.
+
+Branco ainda terá de capturar mais tarde as duas pedras de corte, a marcada e Preto 2 (em A e B), de modo que seu território desmoronará como um saco de papel.
+
+Neste estágio, Preto está ganhando por cerca de 2,5 pontos.
+
+**Variante 103** (para Branco 172)
+
+[v4-103]
+
+Depois de Preto A (171), se Branco tentar salvar suas três pedras com 1, Preto jogará 2 e 4 em sente antes de cortar em 6.
+
+O grupo marcado de Branco tem só um olho, portanto a partida acabou.
+
+**Variante 104** (para Branco 172)
+
+[v4-104]
+
+Mesmo que Branco conecte em 5, Preto vai simplesmente capturar uma pedra com 6.
+
+Branco não consegue salvar todas as suas pedras, porque A e B são miai para Preto.
+
+## Gu Li empata o confronto
+
+**Diagrama 23** (jogadas 174–179)
+
+[d4-23]
+
+**179 jogadas: Preto venceu por desistência.**
+
+Preto estava ganhando por 3,5 pontos neste estágio, e por isso Lee desistiu. O placar geral do Jubango agora estava em 2–2, e Gu Li vinha numa sequência de vitórias.
+
+Esta partida foi bastante pacífica, para os padrões das partidas entre Gu Li e Lee Sedol, mas, se olhar com atenção, você verá que havia muitos conflitos sutis sob a superfície. Eles não foram jogados no tabuleiro porque os dois jogadores liam fundo, mas você descobrirá muitas variantes interessantes ao estudar a partida com cuidado.
+
+Os jogadores começaram com um padrão novo nas jogadas até Preto 27 (A), e a partida esteve equilibrada até 75 (B).
+
+Lee fez algumas jogadas cautelosas demais com Branco 76 (C) e 82 (D), e Gu tomou a iniciativa com Preto 83 (E) e 85 (F).
+
+Preto 113 (G) foi a jogada que ganhou a partida, e depois dela Gu não deu a Lee nenhuma chance de alcançá-lo.
+
+Foi uma partida pouco característica de Lee e Gu. Em primeiro lugar, não houve luta sem quartel. Em segundo, a abertura foi jogável para ambos, e Lee achava que estava à frente no meio de jogo (quando jogou Branco C e D). Em terceiro, Gu se distanciou perto da linha de chegada, e seu final foi excelente.
+
+Contra Gu, Lee costuma estar atrás depois da abertura e alcançá-lo de novo no final, mas desta vez Gu não deixou isso acontecer.
+
+Esta foi a quarta derrota consecutiva de Lee para Gu (contando as partidas de outros eventos). Nunca antes tinha havido quatro vitórias consecutivas entre esses dois jogadores, por isso a partida seguinte era muito importante. Se Lee não conseguisse virar a maré do confronto logo, a situação se tornaria desesperadora.
+
+Depois da partida, os jogadores a revisaram juntos por quase uma hora. Também conversaram e beberam bastante no jantar de confraternização que se seguiu, e voltaram a ser bons amigos em torno de uma cerveja.
+
+Os dois jogadores deram o melhor de si do começo ao fim de cada partida, mas continuavam se dando bem depois que o jogo terminava. Eles têm muita sorte de ser tão bons amigos, além de rivais.

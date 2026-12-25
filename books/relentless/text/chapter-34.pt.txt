@@ -1,0 +1,281 @@
+# Março (5): Jogue com cuidado, não aja com pressa
+
+**Diagrama 17** (jogadas 99–111)
+
+[d3-17]
+
+O resultado até Branco 100 foi satisfatório para Branco. Se Branco tivesse jogado 100 em A, Preto teria podido fazer boa forma com B, de modo que a conexão sólida em Branco 100 era apropriada nesta situação.
+
+Lee tomou o sente e voltou a atacar Branco no lado direito com Preto 101, mas isso não incomodou Gu.
+
+A curva em Branco 102 teve uma espessura muito satisfatória, e Branco estava claramente à frente. Como o resultado até Branco 102 foi um sucesso para Branco, Lee disse mais tarde que, com Preto 101, deveria primeiro ter empurrado em Branco 102, antes de jogar no ponto de Preto 101.
+
+Preto precisava aproveitar Preto C de alguma forma, antes que Branco o engolisse inteiro. Preto 103 e 105 foram típicos do estilo de jogo de Lee, mas o corte em Branco 106 foi uma resposta forte neste caso.
+
+Se, em vez de Preto 101, Preto jogar em B, Branco ainda assim vai empurrar para o centro em 102 e terá como objetivo atacar o grupo de Preto com o grampo em D mais tarde.
+
+**Variante 93** (para Preto 103)
+
+[v3-93]
+
+Se Preto fizer tenuki depois de Branco A, por exemplo para jogar em Preto 1, B fica praticamente capturado depois que Branco reforça o canto com 2.
+
+Mesmo que Preto tente fugir com 3, Branco pode facilmente cortar a sua fuga com 4, e Preto não conseguirá salvar o seu grupo, porque Branco é espesso demais no lado inferior.
+
+**Variante 94** (para Preto 103)
+
+[v3-94]
+
+Preto pode facilmente viver no canto depois de invadir em 1, mas Branco contra-ataca com 12, e o grupo marcado de Preto fica sob ataque.
+
+Branco não precisa se preocupar com o ponto de corte em A neste caso, porque a sua posição no lado inferior já é muito forte.
+
+**Variante 95** (para Branco 106)
+
+[v3-95]
+
+Depois do contato e do contra-hane de Preto com Preto A e B, Branco 1 e 3 são mais comuns do que o atari de Branco em Preto 2 (Branco 106 na partida), mas não são bons nesta situação.
+
+Preto pode viver no canto com as jogadas de 4 a 10, e tem mais pontos do que na variante anterior.
+
+Esta variante é insatisfatória para Branco.
+
+**Variante 96** (para Preto 111)
+
+[v3-96]
+
+Se Preto fizer atari em 1, Branco 2 é o ponto vital.
+
+Preto pode tentar cuidar da situação com 3, mas Branco ficará contente em capturar as pedras marcadas sem nenhuma dificuldade.
+
+**Variante 97** (para Preto 111)
+
+[v3-97]
+
+Capturar com Preto 3 é uma jogada letárgica, que desperta Branco para bater o pé com 4.
+
+Parece que Preto poderia ter alguma coisa contra o canto com 7 e 9, mas Branco 10 e 12 são jogadas engenhosas que defendem o canto indiretamente e, ao mesmo tempo, desferem golpes severos.
+
+Se Preto conectar em A, Branco tira uma liberdade em B, e todas as pedras de Preto na parte inferior esquerda estão mortas.
+
+**Variante 98** (para Preto 111) – 19 em 12
+
+[v3-98]
+
+Preto 11 também merece consideração, mas Branco 12 e 14 são uma combinação de tesuji para conectar pela borda.
+
+Com as jogadas até Branco 20, o grupo marcado de Preto continua capturado.
+
+Para referência: Preto espera capturar o canto de Branco com algo como as jogadas de A a E, mas 10 garante que Branco possa conectar pela borda se precisar.
+
+**Variante 99** (para Preto 111)
+
+[v3-99]
+
+Preocupar-se demais com o canto põe Branco em toda sorte de apuros.
+
+Defender em Branco 10 dá folga demais a Preto, e 13 é um ponto vital.
+
+Preto tem dois meios olhos depois de trocar em sente 15 por Branco 16, e pode formar um olho completo com as jogadas de Preto 17 a 21.
+
+Se Branco continuar tentando capturar Preto com Branco 22, o resultado até Preto 25 é um ko pela vida dos dois grupos.
+
+**Variante 100** (para Preto 111)
+
+[v3-100]
+
+Como Preto 9 é um ponto vital nesta posição, Preto deve pensar em primeiro trocar 9 por Branco 10.
+
+No entanto, Branco 12 basta para destruir a forma de olho de Preto, e Branco 14 continua funcionando.
+
+Há muitas variantes possíveis aqui, mas Preto não consegue viver depois que Branco o cerca com 4.
+
+## O caos sorri para o azarão
+
+**Diagrama 18** (jogadas 112–118)
+
+[d3-18]
+
+Preto A (111 na partida) foi jogado num momento muito sutil, e Gu recuou com Branco 112, o que foi um pouco passivo, mas ainda assim sólido. A posição favorecia Branco, por isso ele jogou com segurança aqui.
+
+Preto 113 e 115 foram inesperados. Não é fácil pensar em cortar e lutar aqui, porque a posição de Branco já é bastante forte. Lee é especialista nesse tipo de combate corpo a corpo dentro da esfera de influência do adversário.
+
+Branco 116 foi frouxo, e Lee conseguiu começar a complicar a partida. É exatamente isso que se quer fazer quando se está atrás. Uma partida caótica e imprevisível favorece o jogador que já está perdendo.
+
+Gu jogou com muita cautela para conservar a vantagem, mas estava sendo cuidadoso demais.
+
+Preto 117 era uma jogada difícil de responder. O atari no centro, em Branco 118, foi a resposta correta.
+
+**Variante 101** (para Branco 112)
+
+[v3-101]
+
+Não há nada de errado com Branco 1.
+
+Na partida, Gu talvez tenha se preocupado com que um peep em Preto 8 fosse sente.
+
+Nesse caso, Preto poderia tentar algo como as jogadas de 2 a 10 mais tarde. Parece que essa perspectiva não agradou a Gu.
+
+**Variante 102** (para Branco 116)
+
+[v3-102]
+
+Em vez de capturar com Branco 116 na partida, Branco deveria ter feito o atari em 1.
+
+Se Preto alongar até 2, Branco pode até considerar atacar o grupo marcado de Preto com Branco 5.
+
+Preto tem dois grupos fracos, e não parece possível que ele consiga cuidar dos dois.
+
+**Variante 103** (para Branco 118)
+
+[v3-103]
+
+Branco não deve responder diretamente a Preto A.
+
+Se Branco responder em 1, Preto tem o hane em 2 na manga, e o resultado até 14 é um grande sucesso para Preto.
+
+Preto reduziu a área inferior esquerda em sente e desenvolveu a sua própria força no centro.
+
+Branco não pode salvar 7 com B, porque Preto pode fazer uma rede com C.
+
+**Variante 104** (para Branco 118)
+
+[v3-104]
+
+No meio desta sequência, cortar em Branco 3 também não leva a um bom resultado.
+
+Preto pode fazer duplo atari com 4 e fugir com 6 e 8.
+
+Não há nada a ganhar aqui para Branco depois de Preto 8.
+
+## Jogar com segurança demais é arriscado
+
+**Diagrama 19** (jogadas 119–126)
+
+[d3-19]
+
+Preto 123 foi uma jogada brilhante de múltiplos propósitos, e Branco 124 deveria ter sido em A. Gu concentrou-se demais em proteger a sua vantagem e permitiu que a partida se complicasse. Como assinala Nicolau Maquiavel em *O príncipe*, nunca “... se evita um inconveniente sem cair em outro. A prudência consiste, portanto, em saber distinguir os graus de desvantagem e em aceitar um mal menor como um bem.”
+
+**Variante 105** (para Preto 123)
+
+[v3-105]
+
+Preto pode tentar resgatar as suas pedras com 1, mas Branco vai responder com 4 e 6.
+
+Todas as pedras marcadas de Preto serão capturadas, porque ele não tem para onde ir no lado inferior.
+
+**Variante 106** (para Branco 126)
+
+[v3-106]
+
+Se Branco empurrar para o centro em 1, capturar com Preto 2 é uma grande jogada em sente.
+
+Reforçar com Branco 3 é necessário, e a partida ficaria bastante apertada depois de Preto 4.
+
+Ainda há um indício de mau aji no lado esquerdo se Preto jogar em A mais adiante.
+
+## Não comemore cedo demais
+
+**Diagrama 20** (jogadas 127–135)
+
+[d3-20]
+
+Preto A, 129 e 131 formaram uma combinação delicada, e a partida de repente ficou igual. A maneira como Preto tornou a partida jogável outra vez foi inacreditável.
+
+Você pode comparar a situação em Branco 114 e em Preto 131 para ver a diferença. Só Lee Sedol seria capaz de realizar esse tipo de virada mágica contra Gu Li.
+
+Branco 132 e 134 mostraram a ordem das jogadas correta neste tipo de situação, mas o clima da partida já tinha mudado.
+
+Preto agora estava animadíssimo, porque o resultado até aqui era um grande sucesso. Além disso, Gu estava agora sob certa pressão psicológica, por causa do seu histórico de perder “partidas ganhas” para Lee.
+
+No entanto, a conexão suspensa de Preto em 135 foi um erro. No go, é de importância crítica não comemorar cedo demais. O momento em que você relaxa e se deleita com a sua vantagem é o momento em que a perde.
+
+**Variante 107** (para Branco 132) – 7 em a
+
+[v3-107]
+
+Conectar em Branco 1 sem antes empurrar em Preto 2 é errado.
+
+Preto 8 é uma boa jogada para encerrar Branco, e o resultado até Preto 10 é muito bom para Preto.
+
+Mais tarde, Branco será forçado a retirar do tabuleiro o grupo marcado de Preto numa corrida de liberdades e perderá pontos no canto, enquanto Preto fica espesso no centro.
+
+**Variante 108** (para Preto 135) – 6 em a
+
+[v3-108]
+
+Preto precisa jogar primeiro em 1.
+
+Se Branco repetir as jogadas que fez na partida, curvar com Preto 9 vai preparar uma espremida, e Preto toma o sente para jogar 15.
+
+Como você pode ver, Preto consegue selar o centro em sente e, ao mesmo tempo, apagar o aji no lado direito.
+
+Este resultado é obviamente bom para Preto.
+
+**Variante 109** (para Preto 135) – 6 em a
+
+[v3-109]
+
+Saltar em Branco 10 é a jogada certa para Branco, mas a partida continua jogável para Preto.
+
+Reforçar com Preto 15 é muito bom, e A já não funciona para Branco.
+
+## A esperança desmorona num instante
+
+**Diagrama 21** (jogadas 136–146) – 142 em a
+
+[d3-21]
+
+Agora podemos ver que, em comparação com as variantes anteriores, Preto A foi um erro. Preto deveria simplesmente ter jogado em 137 imediatamente.
+
+O empurrão em Branco 136 e o hane em 146 foram jogadas fortes. Parece que Lee não previu Branco 146.
+
+Todo o trabalho árduo de Lee Sedol foi por água abaixo quando ele tropeçou em Preto A. Ele voltou à estaca zero.
+
+Você pode ir recuperando o atraso penosamente, ponto por ponto, e agarrar uma oportunidade com as duas mãos, mas, se a sua atenção vacilar por um só instante, ela vai escorrer entre os seus dedos como pó.
+
+**Variante 110** (para Branco 146)
+
+[v3-110]
+
+Lee talvez esperasse que Branco saltasse para fora com 1. Se assim fosse, Preto poderia manter boa forma no lado esquerdo.
+
+Gu fez várias jogadas passivas na parte inferior esquerda, mas jogou com vigor com o hane em Preto 2 (Branco 146 na partida).
+
+O clima da partida mudou mais uma vez, a favor de Branco.
+
+## O go é um amigo implacável
+
+**Diagrama 22** (jogadas 147–153)
+
+[d3-22]
+
+O empurrão de Preto em 147 foi outro erro por descuido e se tornou a jogada que perdeu a partida. Parece que Lee estava cansado demais para manter a concentração nesta fase. Ele somou um erro a outro.
+
+Cortar em Branco 148 foi a resposta certa para Branco, e todo o seu mau aji desapareceu.
+
+Preto conseguiu reduzir o território de Branco com Preto 149 e 151, mas não foi o suficiente. Para piorar, Preto 153 tornou-se necessário, de modo que Branco tomou o sente.
+
+**Variante 111** (para Preto 147)
+
+[v3-111]
+
+Preto deve cortar em 1; depois ainda pode voltar para jogar 5.
+
+No entanto, a partida já volta a favorecer Branco, porque há fraquezas na posição de Preto em A e B.
+
+Podemos concluir daí que Preto C foi um grande erro.
+
+**Variante 112** (para Branco 148)
+
+[v3-112]
+
+O plano de Lee era trocar Preto A por Branco 1, antes de voltar a Preto 2.
+
+Nesta variante, Preto consegue reduzir o território de Branco em mais dois pontos com Preto A, mas essa leitura unilateral era otimista demais.
+
+**Variante 113** (para Preto 153)
+
+[v3-113]
+
+Se Preto não reforçar em Branco 4 (Preto 153 na partida), Branco vai cortar em 2, e será difícil para Preto cuidar do seu grupo no lado inferior.

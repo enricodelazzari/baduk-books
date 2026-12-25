@@ -1,0 +1,333 @@
+# Março (1): Chengdu
+
+**30 de março de 2014, Chengdu, China:** *Lee Sedol 9 dan (Preto) contra Gu Li 9 dan*
+
+**Diagrama 1** (jogadas 1–222) – 142 em 109; 195, 203 em 173; 198 em 192
+
+[d3-1]
+
+## Chengdu
+
+A terceira partida do confronto foi disputada em Chengdu, na província de Sichuan, China, em 30 de março de 2014. Lee Sedol jogou com as pretas.
+
+Chengdu é uma grande cidade do oeste da China e tem uma longa história como polo regional — mais de 2.000 anos. Marco Polo visitou a cidade no século XIII, e hoje ela abriga arranha-céus imponentes, uma culinária picante e o panda, irresistivelmente fofo.
+
+Como Lee Sedol havia vencido as duas primeiras partidas, ele deveria entrar na terceira com uma vantagem psicológica, mas o clima da série mudou bruscamente pouco antes desta partida.
+
+Uma semana antes, Gu Li e Lee Sedol tinham se enfrentado na 4ª Copa Zhaoshang (veja o capítulo 45). O jogo de Lee naquela partida indicava que ele estava em má fase, e Gu venceu.
+
+Quando não está em boa forma, Lee tende a se precipitar, fazendo jogadas finas e excessivamente territoriais em vez de jogadas sólidas que valorizem a força. Se você olhar aquela partida, vai sentir que o jogo de Lee foi diferente do que ele mostra neste confronto. A Copa Zhaoshang é um torneio por equipes, e nenhum dos dois jogadores teria se importado tanto com o resultado quanto costuma se importar. No entanto, houve outra partida pouco depois que mudou o rumo do Jubango de forma ainda mais drástica.
+
+As oitavas de final da 10ª Copa Chunlan foram disputadas apenas dois dias antes desta partida, e Gu e Lee voltaram a ser emparelhados (por sorteio). Essa partida foi diferente. Ambos deram o seu melhor, e dava para sentir a intensidade do espírito de luta dos dois do começo até o fim (veja o capítulo 46).
+
+Na Copa Chunlan, Gu Li assumiu a dianteira depois de uma grande troca no lado direito e manteve a vantagem durante quase toda a partida. Lee Sedol encostou perto do fim, como de costume, com as suas jogadas ferozes e poderosas tão características, e quase virou o jogo. Mesmo assim, Gu conseguiu se agarrar à mais estreita das vantagens em meio ao caos. Lee sabia que estava perdendo por meio ponto e que não havia como alcançar o adversário, por isso desistiu.
+
+Vencer essas duas partidas pareceu devolver a confiança a Gu Li e aliviar a pressão mental que ele sentia por enfrentar Lee Sedol neste confronto. Lee Sedol, por outro lado, sofreu um sério golpe psicológico e tinha apenas um dia para recuperar a compostura antes da retomada do Jubango.
+
+Nós, humanos, somos criaturas emocionais. Mesmo para os profissionais, pode ser difícil tirar da cabeça uma derrota anterior e estar inteiramente no momento presente, especialmente quando há pouco tempo entre as partidas. No entanto, se você não fizer isso, continuará jogando a partida anterior em algum canto da mente, drenando a sua energia e desviando a atenção do jogo que tem pela frente. Parte de ser um jogador de go forte — sobretudo um profissional — é desenvolver a resistência mental para fazer isso, mas somos todos humanos.
+
+Diante das duas derrotas recentes, alguns comentaristas afirmaram que Lee estava poupando energia e fôlego para o Jubango e que, se ele vencesse, a dor dos fracassos recentes simplesmente se desmancharia...
+
+## O que se curva nem sempre é fraco
+
+**Diagrama 2** (jogadas 1–4)
+
+[d3-2]
+
+*Ceda e vença; curve-se e fique reto; esvazie-se e fique cheio.*
+
+—Lao Zi, *Dao De Jing*
+
+No capítulo 2 (fevereiro), Preto jogou 3 em A e discutimos a possível resposta de Branco em B. Nesta partida, Preto jogou 3 de frente para o seu ponto estrela em 1, e Branco mudou de postura de acordo, com 4. Montar uma formação de dois pontos estrela com Branco 4 é a escolha mais popular nesta abertura.
+
+Depois de Preto 3, Branco já não se preocupa tanto com uma aproximação de Preto em C, e o seu foco passa para o potencial do moyo que Preto pretende construir (por exemplo, se Preto jogar a abertura chinesa em D).
+
+Tratamos das vantagens estratégicas de Branco 2 nos capítulos 1 (janeiro) e 2 (fevereiro), e, se você explorou as variantes desses capítulos, a flexibilidade de 2 talvez já esteja clara para você.
+
+O importante é entender de que maneira Branco mantém as suas opções em aberto com 2. Se Preto jogar 3, Branco 4 se ajusta bem à posição. Se, em vez disso, Preto 3 estiver em A, Branco 4 em B é uma resposta harmoniosa. É claro que outras jogadas também são possíveis. O go não é tão simples assim.
+
+Influenciar a forma da abertura é um privilégio de quem joga primeiro, mas alguns leitores podem não gostar de ver Branco dançar conforme a música de Preto. Talvez você preferisse jogar Branco 4 como uma aproximação imediata por volta de E?
+
+Há grande liberdade na abertura, de modo que você pode escolher as jogadas que mais lhe agradarem. Só entenda que se adaptar com fluidez às escolhas de Preto não é sinal de fraqueza. Essa estratégia tem um poder sutil próprio, como a água que vai desgastando a pedra.
+
+Preto raramente monta a formação de dois pontos estrela nas aberturas atuais, porque os profissionais a consideram simples demais. Para Branco, porém, é uma formação ágil, que lhe deixa as duas mãos livres para lidar com o que vier. Como Preto tem a primeira jogada e Branco recebe o komi, a tendência tem sido Branco priorizar o equilíbrio e a flexibilidade em vez do território imediato.
+
+## A abertura chinesa
+
+**Diagrama 3** (jogadas 5–6)
+
+[d3-3]
+
+Lee Sedol começou a partida com a forma clássica da abertura chinesa, em Preto A, B e 5.
+
+Essa não é a abertura favorita de Lee, mas parece que ele estava tentando espairecer jogando algo diferente. Entre as aberturas, a chinesa é relativamente direta e confiável.
+
+**Variante 1** (para Branco 6)
+
+[v3-1]
+
+Gu Li, por outro lado, gosta de jogar a formação de dois pontos estrela contra a abertura chinesa, e costuma continuar com o fechamento de canto em Branco 1.
+
+Essa é uma maneira firme de reduzir o potencial de Preto no lado inferior do tabuleiro.
+
+A partir de 2005, Gu jogou Branco 1 com frequência, e a jogada se tornou muito popular entre os profissionais. Vamos discutir essa abertura no “estilo Gu Li” no capítulo 5 (maio).
+
+**Variante 2** (para Branco 6)
+
+[v3-2]
+
+Aproximar-se pelo lado mais amplo com Branco 1 é outra estratégia popular para reduzir o potencial da abertura chinesa de Preto.
+
+Se Preto fechar o canto com 2, estender até Branco 3 é natural, e agora é a vez de Preto reduzir o moyo de Branco com Preto 4.
+
+Branco pode continuar com A ou B em seguida, e tem como objetivo invadir em C mais tarde. Em vez de Branco 1, Branco D é uma ideia parecida que leva a outra partida.
+
+**Variante 3** (para Branco 6)
+
+[v3-3]
+
+Estender imediatamente até Branco 1 é uma estratégia mais flexível, porque Branco evita trocar A por B. Isso preserva a possibilidade de entrar mais tarde em B na formação chinesa de Preto.
+
+Dependendo de como a partida se desenvolver, Branco ainda pode se aproximar em A, mas por ora a sua estratégia é esperar para ver. É claro que isso também dá a Preto a opção de se aproximar em C para expandir o seu moyo em algum momento.
+
+Voltaremos a essa jogada no capítulo 8 (setembro).
+
+**Variante 4** (para Branco 6)
+
+[v3-4]
+
+Aproximar-se por dentro com Branco 1 contraria a direção de jogo.
+
+É melhor para Branco aproximar-se pelo lado mais amplo com A (como na partida). Isso porque o potencial de Branco no lado direito já está limitado por Preto B.
+
+Depois que Preto pressiona Branco com as jogadas de Preto 2 a 6, Branco se sente apertado, e Preto vai desenvolvendo potencial dos dois lados. O grupo de Branco ainda não está estabilizado, e ele deveria defender em C ou D em seguida. Preto pretende ampliar em breve o seu moyo em E.
+
+Em conclusão, é cedo demais para jogar em Branco 1. Branco deve esperar até que as áreas em torno do lado superior e do lado inferior estejam mais definidas; a essa altura, 1 pode se tornar jogável.
+
+**Variante 5** (para Branco 6)
+
+[v3-5]
+
+A aproximação baixa em Branco 1 é a pior opção que vamos considerar nesta discussão.
+
+Preto pode tornar Branco pesado dando um chute com Preto 2, e Branco não consegue estabelecer uma base confortável, porque Preto A já está fazendo pinça nele.
+
+Preto vai desenvolver as suas posições dos dois lados enquanto Branco foge para o centro. A maioria das pedras que Branco jogar nesta área acabará ocupando dame.
+
+Você talvez se lembre de que as *Dez regras de ouro do go* nos aconselham: “Não tenha pressa de invadir”.
+
+É exatamente contra esse tipo de situação que o provérbio nos previne. Tome sempre cuidado para não entrar na esfera de influência do adversário de modo precipitado ou fundo demais.
+
+**Variante 6** (para Branco 6)
+
+[v3-6]
+
+Branco 5 e 7 formam uma técnica mais sofisticada para cuidar com flexibilidade do grupo fraco de Branco, mas Preto ainda consegue se desenvolver dos dois lados enquanto ataca.
+
+A invasão inicial de Branco em 1 revelou uma atitude invejosa, e não há brilho tático que compense um erro estratégico fundamental dessa natureza.
+
+**Variante 7** (para Branco 6)
+
+[v3-7]
+
+Aproximar-se em Branco 1 é outro exemplo de jogar no lado estreito. Preto A já funciona como pinça, de modo que o potencial de Branco aqui é muito pequeno.
+
+Preto 2 é a resposta mais comum quando Preto tem uma pedra em Preto A, e 6 mantém a pressão.
+
+Branco pode estabelecer uma pequena base com 7, e as jogadas de Preto 8 a Branco 17 formam um joseki de meio de jogo. No entanto, o resultado favorece Preto, porque, mais uma vez, é cedo demais para entrar na esfera de influência dele.
+
+Preto 18 é uma maneira firme de desenvolver a área superior direita de Preto, e o resultado favorece Preto. Preto também gostaria de estender em B, em vez de jogar 18, mas a sua vantagem será menos garantida se ele permitir que Branco se aproxime em Preto 18.
+
+**Variante 8** (para Branco 6)
+
+[v3-8]
+
+Preto 2 é outra boa ideia, porque, depois de Branco 7, Preto já fechou a porta do seu território na parte inferior direita.
+
+Isso deixa Preto de mãos livres para desenvolver um moyo na parte superior direita.
+
+Se Branco não sair com 9, Preto pode encerrá-lo em A.
+
+Repare como A conectaria frouxamente Preto 2 e 8 por meio de um salto de dois e de um grande salto de cavalo. É isso que se deve procurar quando se quer encerrar um grupo ou ameaçar fazê-lo.
+
+Há livros inteiros dedicados à abertura chinesa, por isso não vamos entrar em mais detalhes aqui.
+
+## Há muitos caminhos para o sucesso
+
+**Diagrama 4** (jogadas 7–8)
+
+[d3-4]
+
+Preto defendeu em 7, o que é comum nesta abertura, e Branco simplesmente estendeu até 8 no lado superior.
+
+A maioria dos profissionais deixou de jogar Branco 8 porque essa jogada facilita uma invasão posterior de Preto em A. Isso não significa, porém, que Branco 8 seja uma jogada ruim — os profissionais apenas tendem a dar grande valor ao dinheiro no banco.
+
+Se Preto tiver mais tarde uma pedra em torno de B, ele também poderá trocar C por D como parte de uma estratégia de moyo em grande escala. Em contrapartida, se os jogadores seguirem o joseki predominante, com Branco 8 em E, Preto F e Branco D, Preto não poderá invadir e só poderá desenvolver o centro mais tarde (por exemplo, pressionando em G). Isso limita as opções de Preto.
+
+Há muitas maneiras eficazes de jogar go, e inúmeros caminhos inexplorados. Mesmo no meio de jogo, a variedade caleidoscópica de estratégias possíveis é de tirar o fôlego, por isso você nunca deve se deixar enganar e acreditar que só existe uma jogada possível.
+
+Talvez nós, jogadores de go, sejamos excessivamente afeiçoados à expressão “a única jogada”. Na prática, as situações em que há de fato apenas uma jogada viável são muito menos numerosas do que aquelas em que há escolhas.
+
+Há muitos caminhos para o sucesso, e eles estão sempre se ramificando. Vejamos alguns exemplos concretos...
+
+**Variante 9** (para Preto 7)
+
+[v3-9]
+
+...mas primeiro tratemos de Preto 1, que não harmoniza com a abertura chinesa padrão. É difícil encontrar uma boa resposta depois que Branco invade em 2.
+
+Bloquear em Preto 3 parece ajudar Preto a desenvolver o lado direito, mas Branco poderá reduzir com A, B ou C, de modo que o moyo de Preto no lado direito parece desajeitado.
+
+Esse joseki costuma ser jogado quando Preto tem uma pedra alta no lado direito, por volta de C. Ele não funciona tão bem quando a pedra de Preto é baixa (em D ou E).
+
+**Variante 10** (para Preto 7)
+
+[v3-10]
+
+Bloquear do outro lado com Preto 3 também não é bom, e é por isso que Preto prefere jogar 1 em A.
+
+O joseki até Branco 10 é natural, mas Preto B acaba numa posição incômoda. Preto agora gostaria que Preto B estivesse em C.
+
+Embora se diga que os joseki dão um resultado igual, isso só vale no contexto local.
+
+A sua estratégia precisa ser flexível e deve levar em conta todas as pedras que já estão no tabuleiro.
+
+Ter uma abordagem rígida — talvez com um joseki favorito — não é bom, porque ele pode não se adequar à posição, e as suas pedras facilmente se tornarão ineficientes.
+
+Se você mantiver a mente aberta para a existência de muitos caminhos, terá liberdade para experimentar coisas novas. Isso é ao mesmo tempo desafiador e empolgante.
+
+**Variante 11** (para Branco 8)
+
+[v3-11]
+
+Deslizar em Branco 1 foi por muito tempo a jogada mais comum nesta abertura. Preto pode escolher mais tarde entre respostas locais como A, B e C, dependendo da situação geral.
+
+Ainda não está claro qual é a melhor resposta no canto superior direito, por isso Preto pode fazer tenuki agora e jogar por volta de D ou E. A ideia é ver como Branco responde.
+
+Este é um ponto importante e sutil: como há muitos caminhos, às vezes é melhor não se comprometer com nenhum caminho em particular, nem definir a forma, até ver como o tabuleiro se desenvolve em outros lugares.
+
+Como ignorar Branco 1 se mostrou eficaz para Preto, alguns jogadores começaram a experimentar jogar Branco 1 em A...
+
+**Variante 12** (para Branco 8)
+
+[v3-12]
+
+A invasão de Branco em 1 é muito severa, o que torna difícil ignorá-la. Dividir as pedras de Branco com Preto 2 é uma resposta de bom senso.
+
+Se Preto jogar 2 em A, Branco simplesmente conectará em Preto 2. Nesse caso, a jogada de Preto seria considerada frouxa, e Preto B acabaria ficando superconcentrado.
+
+A variante até Preto 10 é um fragmento de um joseki bem conhecido.
+
+**Variante 13** (para Branco 8)
+
+[v3-13]
+
+Branco 11 é fruto de pesquisas recentes e pode ser considerado uma espécie de protótipo de joseki.
+
+Os livros de joseki nos dizem que Branco precisa viver no canto com A agora, mas o tabuleiro é mais amplo do que apenas o canto, e desenvolver-se depressa com 11 e 13 também é concebível.
+
+Depois de Preto 14, Branco pode fazer tenuki, e o resultado é igual.
+
+Como Branco já definiu em sente a maior parte da forma do canto superior direito, ele agora tem mais informações sobre como jogar em outras partes do tabuleiro...
+
+**Variante 14** (para Branco 8)
+
+[v3-14]
+
+Por exemplo, Branco poderia usar o sente para limitar o grande moyo de Preto e desenvolver-se depressa com Branco 15 e 17.
+
+O grupo marcado de Branco é mais resistente do que parece, porque descer em A é sente; mas e se Preto quiser capturar o canto, para “punir” Branco?
+
+Um provérbio do go nos diz que “no hane está a morte”, e por isso Preto 18 parece ser o ponto vital para a vida e morte, mas Branco ainda não está completamente capturado.
+
+Branco pode ignorar Preto 18 em troca de outro ponto grande em Branco 19, e ainda tem chance de viver no canto mais tarde (veja a variante abaixo).
+
+Preto 20 captura o canto, mas Branco toma o sente outra vez e fica com a melhor posição. Até mesmo entregar cinco pedras e um canto é possível quando se obtém compensação suficiente! Há muitos caminhos para o sucesso.
+
+**Variante 15** (para Branco 8)
+
+[v3-15]
+
+É cedo demais para jogar no canto agora, mas, mais tarde, Branco ainda pode fazer um ko com as jogadas de 19 a 23.
+
+O ko é pesado para Preto; por isso, se Branco jogar 19 agora, Preto também não deve se apressar em começar o ko.
+
+Mesmo que Preto vença o ko, o resultado não será tão impressionante, porque Branco poderá fazer duas jogadas em outro lugar.
+
+Por outro lado, se Branco vencer o ko (em A), os seus grupos fracos marcados ficarão conectados e fortes.
+
+Branco também tem algumas ameaças de ko locais, começando em B.
+
+**Variante 16** (para Branco 8)
+
+[v3-16]
+
+Se Preto não quiser disputar o ko, pode jogar de 20 a 26 no final de jogo, mas não é bom fazer isso cedo demais, porque as pedras marcadas de Branco ficam fortes.
+
+Se, em vez de Branco 25, Branco conectar em Preto 26, Preto vai tirar uma liberdade em A. As liberdades de Branco serão então poucas demais para cortar em 25, e as suas pedras do canto serão capturadas.
+
+**Variante 17** (para Branco 8)
+
+[v3-17]
+
+Como jogar A para capturar o canto não funciona direito neste momento, é melhor para Preto invadir por volta de 18.
+
+A posição de Preto no canto superior direito é bastante sólida e poderosa, e Preto quer usá-la para atacar.
+
+Depois que Preto joga em 18, podemos ver que as pedras marcadas de Branco são relativamente finas e fracas. Preto planeja atacar as pedras marcadas ou (se Branco as defender) usar Preto 18 para obter lucro no canto superior esquerdo.
+
+Chamamos Preto 18 de invasão, mas, quando uma invasão conta assim com o apoio de uma força próxima, é possível virar o jogo aos poucos e tirar a iniciativa do adversário. Quando puder, procure passar da defesa ao ataque.
+
+**Variante 18** (para Branco 8)
+
+[v3-18]
+
+Se Preto descer em 12, em vez de jogar o hane em A, as variantes que acabamos de explorar já não funcionam. Isso porque B não é sente para Branco.
+
+Neste caso, Branco deve reforçar o canto com 13.
+
+Agora há muitas escolhas possíveis. Por exemplo, Preto pode fazer pinça com 14 e se preparar para lutar depois que Branco cortar em 17.
+
+As jogadas até Preto 22 são jogáveis para os dois lados.
+
+**Variante 19** (para Branco 8)
+
+[v3-19]
+
+Defender o ponto de corte com Preto 14 também é possível.
+
+Branco ficará contente em estender pelo lado superior com 15, mas Preto terá o sente para expandir o seu moyo no lado inferior.
+
+Esta variante também é jogável.
+
+**Variante 20** (para Branco 8)
+
+[v3-20]
+
+Se Preto jogar em 8 imediatamente, em vez do contato em A, Branco pode dar um chute em 9, em sente, antes de se aproximar em 11.
+
+Esta variante ainda é jogável para Preto, mas, como o lado direito fica aberto, a maioria dos jogadores não ficaria tão satisfeita com ela quanto com a Variante 12.
+
+Em vez de Preto 8, aproximar-se em B também é concebível.
+
+**Variante 21** (para Branco 8)
+
+[v3-21]
+
+Empurrar por baixo com Preto 6 também é possível.
+
+A ideia por trás de Preto 6 é impedir Branco de bloquear nesse mesmo ponto.
+
+Branco ainda vai jogar de 7 a 9, e alongar em 13 é uma jogada interessante, que expõe pontos de corte na posição de Preto.
+
+Branco toma o sente depois de Preto 16, e é outra partida.
+
+**Variante 22** (para Branco 8)
+
+[v3-22]
+
+A boca de tigre em Branco 5 parece um tanto deslocada nesta abertura, porque Preto pode jogar em sente as trocas de 6 a Branco 13 antes de estender até Preto 14.
+
+Repare que a troca de Preto 6 por Branco 7 faz com que A deixe de ser sente para Branco. Além disso, embora Branco B vá ser grande mais tarde, é lento demais jogá-lo agora.
+
+A análise acima apenas arranhou a superfície, mas esperamos que esta ilustração prática dos muitos caminhos ajude você a ampliar a percepção das incontáveis possibilidades do go.

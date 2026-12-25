@@ -1,0 +1,205 @@
+# Julho (1): Lu’an
+
+**27 de julho de 2014, Lu’an, Anhui, China:** *Gu Li 9 dan (Preto) contra Lee Sedol 9 dan*
+
+**Diagrama 1** (jogadas 1–178)
+
+[d6-1]
+
+## Lu’an
+
+A sexta partida do Jubango foi disputada em Lu’an, Anhui, China, em 27 de julho de 2014. Gu Li jogou com as pretas.
+
+A partida foi jogada nas montanhas Dabie, um parque nacional e destino de férias muito procurado nos arredores de Lu’an. Felizmente para os dois jogadores, a altitude nem de longe se comparava à de Shangri-La!
+
+Houve um intervalo de dois meses entre a quinta e a sexta partidas, por causa da Copa do Mundo FIFA de 2014. Os chineses gostam tanto de futebol quanto de go, e por isso o patrocinador decidiu não marcar nenhuma partida em junho. Sem dúvida Gu ficou grato por poder se entregar a outra de suas grandes paixões.
+
+Lee Sedol vencia o confronto por 3 a 2, depois de uma partida dramática nas montanhas de Shangri-La.
+
+Como Gu acabara de perder uma partida “ganha”, estava sob enorme pressão da imprensa e dos torcedores chineses.
+
+Vimos antes que Lee não jogou muito bem a quarta partida, disputada em sua própria casa, na Coreia. O peso das expectativas coreanas colocou Lee sob grande pressão, porque todos ali esperavam que ele vencesse.
+
+Esta partida era mais importante para Gu, porque uma vitória empataria o confronto em 3 a 3.
+
+No começo de um confronto longo, é claro que perder não é o ideal, mas dá para se dar ao luxo de deixar escapar uma ou duas partidas. À medida que a disputa se aproxima do fim, porém, a situação fica cada vez mais tensa a cada nova derrota. Psicologicamente falando, há menos chances de se recuperar, e por isso o que está em jogo aumenta.
+
+## A abertura paralela
+
+**Diagrama 2** (jogadas 1–5)
+
+[d6-2]
+
+Gu escolheu combinar um ponto estrela em Preto 1 com um fechamento de canto em 3 e 5. Essa abertura equilibrada e popular resistiu à prova do tempo, a ponto de ser chamada simplesmente de “abertura paralela”.
+
+No capítulo 5 (maio), falamos do fechamento a partir do ponto estrela, mas ainda não demos muita atenção a este fechamento clássico, que se apoia nos pontos 3-4 e 5-3 (Preto 3 e Preto 5).
+
+Ao contrário do fechamento a partir do ponto estrela, o fechamento a partir do ponto 3-4 garante o território do canto em duas jogadas.
+
+Esse fechamento de canto costuma levar a uma partida estável e territorial. É menos ativo que as aberturas de estilo chinês ou a Sanrensei, e quando Preto joga essa abertura, está prevendo uma partida mais longa e mais lenta.
+
+Quando o fechamento clássico é combinado com o ponto estrela em Preto 1, reúne o melhor das duas formações: a flexibilidade do ponto estrela e a estabilidade do fechamento de canto. É por isso que descrevemos a abertura paralela como equilibrada.
+
+A principal direção de desenvolvimento do fechamento clássico é para o lado direito (perto de A ou B), e não para o lado inferior. Isso porque o fechamento é mais “alto” no lado direito do que no lado inferior.
+
+Dá para perceber isso imaginando uma caixa esboçada por Preto 3, 5, A e C. A caixa que resulta é, no conjunto, mais alta que a esboçada por Preto 3, 5, D e E. Isso significa que, neste caso, Preto tem mais potencial no lado direito; mas, se as pedras 3 e 5 fossem deslocadas para F e G, o lado inferior passaria a ser a direção principal.
+
+Embora esse fechamento tenha mais potencial no lado direito, ele é mais poderoso em direção ao lado inferior. Isso porque a formação é sólida e compacta voltada para baixo.
+
+Pense no fechamento como se fosse uma espada. A ponta está voltada, afiada, para o lado inferior, e o punho está em Preto 3. É perigoso chegar perto demais da ponta, e é mais fácil fazer contato com o punho, perto de G ou H. A analogia vale também para o fechamento a partir do ponto estrela.
+
+Isso significa que, depois de Preto 5, o lado inferior passa a interessar menos a Branco que os outros três lados, porque não é bom jogar perto demais de posições fortes, e o potencial ali já está limitado por 5.
+
+## Controle as opções
+
+**Diagrama 3** (jogada 6)
+
+[d6-3]
+
+Até por volta de 2006, muitos jogadores consideravam que dividir o lado direito em A era praticamente a única jogada nesta formação. Surpreendentemente, essa doutrina vigorou por décadas.
+
+No entanto, desde cerca de 2008, a aproximação em Branco 6 tornou-se mais comum que A.
+
+Quando Branco joga 6, procura manter a iniciativa e controlar as opções de Preto no lado direito. Isso leva a uma abertura mais ativa e complicada para os dois jogadores (em comparação com Branco 6 em A).
+
+Preto pode escolher a carta que quiser, mas está jogando com a mão que Branco lhe deu.
+
+**Variante 1** (para Branco 6)
+
+[v6-1]
+
+Dividir o lado direito com Branco 1 continua sendo possível, e faz miai de extensões para os dois lados.
+
+Isso leva a outra partida.
+
+Jogar em Branco 1 tornou-se menos comum porque, mais tarde, Preto pode escolher entre jogadas como A, B e C, conforme o rumo da partida.
+
+Por enquanto, Preto vai fazer uma aproximação perto de 2, planejando voltar ao lado direito mais tarde, depois de ver como Branco responde no canto superior esquerdo.
+
+Essa ideia vai ficar mais clara nas variantes a seguir.
+
+**Variante 2** (para Branco 6)
+
+[v6-2]
+
+Por exemplo, uma opção é tomar o território do canto com Branco 3. É uma resposta natural no canto superior esquerdo, mas Preto está planejando trocar as jogadas iniciais do joseki da avalanche, de 4 a Branco 7, e depois fazer tenuki para pressionar Branco com Preto 8.
+
+Estender até Branco 9 também é natural, mas pressionar Branco contra a borda com Preto 10 e Preto 12 é uma técnica que Preto já planejava empregar.
+
+Pode-se esperar a continuação até Preto 18, e Preto tem boas continuações perto de A, B e C. Branco gostaria de prosseguir em B, C, D ou E, mas só pode escolher uma jogada.
+
+Como Preto tem muitas opções e um grande potencial desde o lado superior até o centro, a posição é como uma definição de manual de *amplo*.
+
+Mais do que ampla, porém, esta variante é simplesmente melhor para Preto.
+
+**Variante 3** (para Branco 6)
+
+[v6-3]
+
+Jogar em contato em Branco 9 é uma solução improvisada, que pretende responder à estratégia de Preto na variante anterior.
+
+Preto 10 é uma boa maneira de resistir, mas Branco ainda consegue cuidar da situação com as jogadas até 15.
+
+Como Preto ainda pode jogar em contato em A mais tarde — e responder a B com as jogadas de C a E —, há aqui uma sequência melhor para Branco.
+
+**Variante 4** (para Branco 6)
+
+[v6-4]
+
+Primeiro, vejamos como Branco 13 funciona.
+
+Se Preto alongar solidamente até 14, Branco tem em vista cortar em 15. O resultado depois de Branco 17 é melhor para Branco, porque a pedra marcada e Preto 16 são capturados.
+
+Em outras palavras, Branco 13 é um tesuji que faz miai de Preto 14 e Branco 15.
+
+**Variante 5** (para Branco 6)
+
+[v6-5]
+
+Jogar em contato em Branco 13 é mais leve, e é uma expressão mais sofisticada das ideias por trás de 13 na variante anterior.
+
+Se Preto ainda assim descer em 14, o resultado depois de Branco 15 é um pouco melhor para Branco, porque o aji que vimos na Variante 3 não está presente aqui.
+
+Se Preto continuar com as jogadas de A a C, Branco vai defender em D, e seu grupo fica mais forte que antes.
+
+Assim que Branco se estabilizar na parte inferior direita, a finura de Preto perto de E fica exposta.
+
+**Variante 6** (para Branco 6)
+
+[v6-6]
+
+Se Preto souber qual é o plano de Branco, deve resistir com Preto 14 e forçar com 16 em sente antes de defender o canto em 18.
+
+Depois de Branco 19, o resultado local é igual. Este é um exemplo da evolução do joseki.
+
+Se Preto iniciar a sequência de A a C mais tarde, Branco pode fazer um contra-atari em D e esmagar a incursão.
+
+Mesmo assim, a maioria dos profissionais ainda prefere fazer a aproximação em E, como no Diagrama 3, para evitar essa situação por completo.
+
+**Variante 7** (para Branco 6)
+
+[v6-7]
+
+Alongar com firmeza até Preto 10 é frouxo nesta situação.
+
+Branco vai ficar contente em fazer forma com 11, e fica mais difícil que antes para Preto pressioná-lo contra a borda.
+
+Se Preto jogar hane em A mais tarde, Branco vai adotar uma política de terra arrasada com as jogadas de Branco B a Preto E, e depois pode jogar em outro lugar.
+
+Você pode pensar nessa tática quando o adversário atacar pedras leves com jogadas prematuras como A.
+
+Se Preto fizer atari em F (depois das jogadas de Preto A a E e do tenuki de Branco), o espírito de luta exige que Branco arrase ainda mais a terra com G e faça tenuki mais uma vez.
+
+Em vez de F, Preto G é uma continuação mais forte, mas Branco está pronto para enfrentá-la com flexibilidade em H. Isso faz miai de F e I.
+
+**Variante 8** (para Branco 6)
+
+[v6-8]
+
+O hane e a conexão de Preto 10 e Preto 12 também são brandos demais com Branco.
+
+Com as jogadas até Branco 13, Branco se estabiliza com uma forma ideal no lado direito e fica muito mais espesso e poderoso que nas variantes anteriores.
+
+Como o grupo de Branco na parte inferior direita é espesso, será mais difícil para Preto cuidar da estrutura que está desenvolvendo no lado superior.
+
+**Variante 9** (para Branco 6)
+
+[v6-9]
+
+Fechar o canto superior esquerdo com Branco 1 leva a outra partida.
+
+Antigamente, era comum Preto desenvolver o lado direito perto de Branco 3 nesta situação, mas Preto 2 está mais de acordo com o estilo de jogo contemporâneo.
+
+Se Preto jogar em Branco 3 (em vez de Preto 2), Branco pode fazer uma aproximação pelo lado mais amplo em Preto 2; e, se seguirem Preto A e Branco B, Branco vai construir uma posição no lado superior para desafiar o lado direito de Preto.
+
+Este é mais um exemplo de como a ênfase do jogo passou a recair mais sobre o tabuleiro inteiro e menos sobre os desenvolvimentos locais ideais. Vamos discutir isso com mais detalhes no capítulo 7 (agosto).
+
+Continuando...
+
+**Variante 10** (para Branco 6)
+
+[v6-10]
+
+Se Preto jogar para desenvolver o quadrante inferior direito com as jogadas de 4 a 8, Branco vai deslizar para o canto com 9 e se estabilizar confortavelmente.
+
+Antigamente, era muito comum Preto se aproximar, com Preto 6, da jogada com que Branco divide o lado em A, vindo da direção do seu fechamento marcado.
+
+Esse modo de pensar procura desenvolver o potencial do fechamento de canto, mas não é necessariamente o melhor, porque o potencial de Preto no lado direito já foi reduzido por Branco A.
+
+Branco consegue estabilizar suas pedras no lado direito e, ao mesmo tempo, toma território e mina um pouco o grupo superior direito de Preto com Branco 9.
+
+Preto não consegue completar facilmente o seu moyo no lado inferior, porque Branco pode invadir em B ou em C mais tarde.
+
+**Variante 11** (para Branco 6)
+
+[v6-11]
+
+Os fechamentos de canto não apenas criam potencial: também armazenam força, ao estabelecer uma base compacta e sólida.
+
+Quando Preto faz a aproximação em 4, está pensando mais em usar a força armazenada nas pedras marcadas do que em desenvolver o potencial delas no lado direito.
+
+Branco 5 não ameaça o fechamento de canto de Preto, porque este já é forte, e por isso Preto vai desenvolver o quadrante superior direito com 6. Como Preto tem em vista pressionar Branco em seguida com as jogadas de A a C, saltar para 7 é natural.
+
+Em comparação com Branco 9 na variante anterior, 7 nesta variante é menor e mais apertado. Isso porque o fechamento clássico agarra o canto com mais firmeza que o fechamento a partir do ponto estrela (as duas pedras estão na terceira linha), de modo que é difícil para Branco se estabilizar confortavelmente no lado direito.
+
+Em vez de Branco 5, Branco deveria jogar em contato em D, mas a direção de jogo exige, mesmo assim, Preto 4 da parte de Preto.

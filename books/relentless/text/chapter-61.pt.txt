@@ -1,0 +1,405 @@
+# Julho (2): Os pontos estrela gostam da pinça firme
+
+**Diagrama 4** (jogada 7)
+
+[d6-4]
+
+Gu escolheu a pinça alta a dois pontos em Preto 7. Preto também poderia pensar em jogar em A, B ou C.
+
+Há sempre muitos caminhos, especialmente na abertura, e por isso ajuda desenvolver uma sensibilidade para aquilo que as pedras gostariam de fazer ao se desenvolverem naturalmente.
+
+O fator mais importante a considerar é o tabuleiro inteiro e o que ele pede de você. É um assunto profundo, mas tocamos nele muitas vezes ao longo deste livro. Os fatores mais importantes em seguida são os pontos fortes, os pontos fracos e as propriedades das pedras na posição local.
+
+As pedras no ponto estrela não estão tão enraizadas no canto quanto as pedras nos pontos 3-4 ou 3-3. Elas flutuam um pouco mais de leve em direção ao centro, e é isso que lhes dá flexibilidade e influência.
+
+A contrapartida é que não oferecem uma base tão firme para atacar com uma pinça. Localmente falando, o adversário sempre tem a opção de fazer a troca com Branco D, como vimos no capítulo 2 (fevereiro).
+
+Por causa dessas fraquezas, aquilo de que o ponto estrela mais gosta é responder à aproximação em Branco E com o fechamento de canto em A. Isso dá ao ponto estrela uma base mais forte e prepara um ataque um pouco mais tarde (em vez de imediato, com uma pinça). É mais um exemplo de controle das opções.
+
+Se você decidir fazer pinça por razões estratégicas mais amplas, o ponto estrela prefere que jogue uma pinça firme — a um ou dois pontos de Branco E — em vez de uma pinça solta a três pontos. Isso porque o próprio ponto estrela já é um pouco solto, e as pinças a três pontos costumam dar ao adversário mais margem tática.
+
+A preferência por uma pinça mais firme quando se joga o ponto estrela é mais um exemplo de controle das opções. Se você der margem demais a Branco, ele vai poder tomar a iniciativa com táticas engenhosas.
+
+Não se trata, de modo algum, de uma regra rígida, e haverá muitas exceções, mas, se você se lembrar de que os pontos estrela gostam de fechar o canto ou de fazer uma pinça firme, isso lhe será muito útil.
+
+Esses conceitos às vezes são difíceis de assimilar, então vamos ver alguns exemplos práticos.
+
+**Variante 12** (para Preto 7)
+
+[v6-12]
+
+Fechar o canto com Preto 1 é a jogada mais comum nesta abertura, e pode-se prever o joseki até 11.
+
+No entanto, isso é menos desejável quando a pedra branca do canto superior esquerdo está em Branco A (e não em B).
+
+Isso porque, nesta abertura, Branco pode estabelecer uma formação de estilo chinês no lado esquerdo (com 12).
+
+Esta posição é mais eficiente para Branco do que se ele tivesse começado com uma abertura de dois pontos estrela (Branco A em B), porque Branco vai acabar com uma forma melhor se Preto fizer uma aproximação perto de C ou D para expandir o seu moyo.
+
+Por isso, na partida, Gu Li fez pinça em E (Preto 7).
+
+Se Branco A estivesse em B, Preto poderia jogar em C uma jogada que pergunta ao adversário (em vez de 3).
+
+**Variante 13** (para Preto 7)
+
+[v6-13]
+
+A pinça baixa a dois pontos e o joseki que se segue (de Preto 1 a 17) foram populares entre 2008 e 2009.
+
+Branco 2, 4 e 6 são táticas flexíveis, que têm em vista estragar a forma de Preto e resistir à sua pinça em 1.
+
+Empurrar em Branco 16 é a jogada-chave, que faz miai de Preto 17 e Branco 20. Se Preto jogar 17 no ponto de Branco 20, Branco pode alongar no ponto de Preto 17, e a escada em A e o corte em B serão miai.
+
+Lee (com as pretas) e Gu seguiram esta sequência até Branco 20 na final da 13ª Copa LG, em 2009 (ver o capítulo 25).
+
+Branco C estava em D, mas as jogadas no lado direito foram as mesmas.
+
+Naquela partida, Branco jogou 18 e 20. Na época, a sondagem de Gu em Branco 18 era uma jogada nova nesta abertura.
+
+Depois de Branco 20, E e F eram miai, e os profissionais concluíram que a abertura até 18 é melhor para Branco.
+
+**Variante 14** (para Preto 7)
+
+[v6-14]
+
+Se Preto responder à sondagem de Branco com Preto 19, Branco vai jogar no lado superior com 20, porque o lado direito ficou menor para os dois jogadores.
+
+Preto vai sair com 21 e 23, mas Branco fica satisfeito em avançar para o centro com as jogadas até 24.
+
+Branco ainda pode voltar e viver dentro do canto com as jogadas de A a E mais tarde. É por isso que Branco joga 18 antes de decidir se faz tenuki.
+
+Branco não deve, porém, ter pressa de viver no canto com A, porque o canto é pequeno no quadro geral das coisas, e gastar mais uma jogada ali é gote para qualquer um dos dois.
+
+É de esperar que A só venha muito mais tarde na partida.
+
+**Variante 15** (para Preto 7)
+
+[v6-15]
+
+Tentar salvar a pedra de corte com Branco 16 é uma jogada excessiva.
+
+Preto vai atacar com 19 e 21, depois de trocar em sente 17 por Branco 18.
+
+O contato de Preto em 23 é um tesuji útil, e as quatro pedras de Branco ficam paralisadas, porque A e B são miai.
+
+É por isso que Branco propõe a troca em 18 em vez de jogar 16, como na Variante 13.
+
+**Variante 16** (para Preto 7)
+
+[v6-16]
+
+Alongar em Preto 7 também é possível.
+
+Branco tem em vista conectar Branco A e 4 com 8, e cortar em Preto 9 é a continuação correta para Preto.
+
+O resultado depois de Branco 14 é igual.
+
+**Variante 17** (para Preto 7)
+
+[v6-17]
+
+A cunha em Preto 9 não se coordena bem com a pinça baixa de Preto em 1.
+
+Como você pode ver, Preto não consegue encerrar Branco, e as pedras de Preto (1 e 13) foram separadas em duas partes por Branco 14.
+
+Se Preto 1 estiver em A, as jogadas até 13 são jogáveis, porque, depois de Branco 14, Preto pode bloquear em B, e A se torna um hane poderoso.
+
+**Variante 18** (para Preto 7)
+
+[v6-18]
+
+A pinça baixa a um ponto costumava ser a jogada mais comum de Preto nesta abertura, e ainda é jogável.
+
+No entanto, a maioria dos profissionais já não gosta de Preto 1 nesta abertura, porque Branco pode trocar pelo território do canto com as jogadas até 10 e, mais tarde, reduzir o lado direito em 14.
+
+Por exemplo, se Preto ampliar o seu moyo com 11 e 13, é um bom momento para Branco reduzir em 14.
+
+Preto empurra com 15 e 17 para impedir que Branco jogue nesses pontos e aproveite Branco A.
+
+Depois de Branco 18, Preto 19 é o ponto vital, e Branco pode escapar saltando de leve com 20. Branco não precisa salvar todas as suas pedras quando reduz desse jeito. Basta que mantenha um grupo viável nesta área.
+
+**Variante 19** (para Preto 7)
+
+[v6-19]
+
+Branco às vezes resistia à pinça de Preto saltando para Branco 2 e pressionando em 4.
+
+Quando Branco faz isso, seu plano é impedir que Preto desenvolva o lado direito num grande moyo, mas a troca em A, como na variante anterior, é melhor para Branco, e a maioria dos jogadores já não gosta de jogar 2 e 4, exceto em circunstâncias especiais.
+
+Preto está desenvolvendo um canto grande com as jogadas até 7 e pode tomar o sente com 9, de modo que está bem satisfeito.
+
+**Variante 20** (para Preto 7)
+
+[v6-20]
+
+Quando você joga uma pinça firme como Preto 1, jogar em contato em 3 e encerrar Branco A é geralmente a melhor resposta a uma contrapinça como 2.
+
+Há um provérbio do go que nos aconselha: “Jogue em contato com a pedra mais forte”, o que neste caso significaria jogar em contato com Branco 2 em B — a ideia é acumular força para atacar Branco A, mas isso não é o melhor aqui.
+
+No fundo, conectar Preto 1 e C por fora com 3 e cercar Branco A é mais importante. Cerque o adversário e continue conectado.
+
+**Variante 21** (para Preto 7)
+
+[v6-21]
+
+A pinça baixa a três pontos em Preto 1 parece eficiente para desenvolver o fechamento de canto marcado de Preto.
+
+No entanto, como discutimos antes, pinças a três pontos como Preto 1 não pressionam Branco o bastante quando combinadas com o ponto estrela.
+
+Branco pode acossar o canto de Preto com táticas de força bruta, e 3 não é bom porque Preto não consegue conectar com 1, e Branco fica mais forte com as jogadas até 10.
+
+Além disso, Preto não consegue capturar Branco 2 facilmente, e ainda há um ponto de corte em B. Branco também pode jogar assim quando Preto 1 está em A.
+
+Em circunstâncias especiais, Preto 1 ainda pode ser a melhor escolha. Por exemplo, se a posição no lado superior do tabuleiro já estiver definida e for pequena. Essas situações são raras, porém, e em geral esta pinça é solta demais.
+
+**Variante 22** (para Preto 7)
+
+[v6-22]
+
+Como Preto 1 está longe, não é realmente possível para Preto conectar Preto A e 1 jogando em contato em B.
+
+Por isso, ter em vista atacar Branco C com o ataque de apoio em Preto 3 é uma estratégia melhor do que tentar conectar com B (finja a leste, ataque a oeste).
+
+Entrar no canto em Branco 6 faz miai de Preto 7 e Branco 8, de modo que é a continuação mais fácil para Branco. Bloquear em Preto 7 funciona bem em partidas com handicap, mas numa partida sem handicap é frouxo, porque Branco ganha território demais.
+
+Curvar em Preto 13 e voar até 15 são duas jogadas importantes, que ocupam os pontos pivô da influência.
+
+No entanto, é difícil para Preto usar esse muro com eficácia, e Branco pode até jogar em 16 imediatamente.
+
+Se Preto jogar 13 ou 15 em D, Branco vai tomar imediatamente o ponto pivô, no ponto de Preto 13 ou de Preto 15, respectivamente.
+
+**Variante 23** (para Preto 7)
+
+[v6-23]
+
+Em vez de bloquear no ponto de Branco 8 (Preto 7 na variante anterior), formar uma boca de tigre com 7 é melhor estilo. Isso torna Branco 8 e Preto 9 miai.
+
+Conectar com Branco 8 é natural, e Preto pode estabilizar o seu grupo com 9.
+
+Branco toma o sente, e Preto 1 acaba no lugar errado. Seria melhor se Preto 1 estivesse em A (com B em vista em seguida).
+
+Isso significa que o resultado depois de Preto 9 é um pouco melhor para Branco. Ele ainda tem uma opção mais severa para Branco 8...
+
+**Variante 24** (para Preto 7)
+
+[v6-24]
+
+A variante anterior era boa para Branco, mas conectar em 8 é enérgico e voltado para a luta. Branco tem em vista conectar em seguida no ponto de Preto 9 ou de Branco 14.
+
+Se Preto bloquear em 9, Branco vai fazer a troca com as jogadas de 10 a 14.
+
+Preto 15 é o ponto pivô da influência, mas Branco construiu um grande território de canto em sente e agora pode jogar no lado inferior.
+
+Este resultado é ligeiramente melhor para Branco.
+
+**Variante 25** (para Preto 7)
+
+[v6-25]
+
+Resistir com Preto 11 é uma jogada ativa.
+
+Conectar com Branco 12 é uma resposta elegante, e Preto 13 é uma continuação importante.
+
+Se Branco fizer forma com 14, Preto 15 atinge o ponto vital, e 17 é um excelente tesuji para espremer Branco.
+
+O grupo de Preto no centro fica poderoso e não pode ser atacado facilmente. Este resultado é um pouco melhor para Preto, porque Branco 14 não foi a melhor jogada.
+
+Se Branco jogar 12 no ponto de Preto 13, Preto vai jogar hane em A.
+
+**Variante 26** (para Preto 7)
+
+[v6-26]
+
+Depois de Preto 13, o ponto vital de Branco fica na verdade em 14, e por isso Branco deve jogar ali sem demora.
+
+O hane de aparência simples em Preto 15 é uma jogada surpreendentemente boa, que tem em vista deixar Branco pesado. Se Branco conectar em A, Preto vai se estabilizar em sente com as jogadas de B a G.
+
+Branco não quer perder o sente na abertura, por isso deve fazer tenuki para jogar no lado inferior agora.
+
+Os livros de joseki recomendam Preto 15 em B, mas então Branco pode sacrificar de leve com D, Preto 15 e Branco C. Preto 15 é mais interessante, mas Branco ainda fica um pouco melhor.
+
+**Variante 27** (para Preto 7)
+
+[v6-27]
+
+Quando Preto tem uma pinça em 1, precisa procurar um caminho que a faça trabalhar com eficiência.
+
+Fazer um peep em Preto 11 é um tesuji interessante, e Preto consegue conectar e se estabilizar com 13, embora a forma pareça fina.
+
+Se Branco tentar cortar com as jogadas de A a C, Preto D faz miai de E e F.
+
+Depois de Branco 16, Preto 1 freia bem o grupo de Branco, e o resultado é igual. Os dois grupos estão estáveis por enquanto.
+
+Se não houvesse a pinça em Preto 1, Branco jogaria 16 em G, e o resultado seria melhor para Branco.
+
+**Variante 28** (para Preto 7)
+
+[v6-28]
+
+O kosumi em Preto 3 costuma ser considerado frouxo, exceto quando é usado para tomar o sente depois de Branco 4.
+
+No entanto, tomar o sente depois de Branco 4 não faz sentido quando Preto fez pinça em 1, porque o plano original de Preto era atacar Branco A.
+
+O canto de Branco já está vivo depois de 8, de modo que Branco não precisa jogar em B, a menos que o potencial no lado superior seja muito grande.
+
+Branco pode tomar o sente depois de Preto 9, e Branco 10 é um ponto grande nesta abertura. Essa jogada reduz o moyo de Preto no lado direito e, ao mesmo tempo, desenvolve a parte inferior esquerda.
+
+Depois de Branco 10, se Preto jogar em C, Branco pode jogar hane e conectar com as jogadas de D a F. Se Preto jogar em D, Branco pode se desenvolver com B. Esses pontos são miai para Branco.
+
+**Variante 29** (para Preto 7)
+
+[v6-29]
+
+Preto 7 faz uma tentativa mais forte de pressionar Branco contra a borda.
+
+Branco não deve trocar A por B (e assim por diante), porque isso dá a Preto a força que ele quer desenvolver.
+
+Se a escada depois de Branco C favorecer Preto, Branco pode, em vez disso, jogar hane e conectar com 10 e 12.
+
+Em seguida, Preto tem de escolher entre D e E. Preto D protege o ponto de corte em C (com uma rede), mas deixa para Branco uma grande jogada de final em F.
+
+Preto E é territorialmente mais compacto, mas deixa mau aji em C. Os profissionais não gostam desta variante para Preto, porque 5 e a pedra marcada se tornam inúteis.
+
+**Variante 30** (para Preto 7)
+
+[v6-30]
+
+Quando a escada favorece Branco, ele também pode jogar hane e lutar com 10.
+
+Pressionar com Preto 13 e alongar até Branco 14 é natural. Preto joga em 15 para impedir que Branco pressione ali.
+
+O hane de Branco em 16 parece inocente, mas é uma jogada perigosa, que tem em vista enredar Preto numa corrida de liberdades.
+
+Fazer forma com Preto 17 e capturar as pedras de corte com 19 é o correto, mas Branco, mesmo assim, fica satisfeito com 18 e 20.
+
+Preto está com pouco território, e o canto de Branco é bem grande. Capturar as duas pedras de Branco geralmente não é o bastante no começo da abertura, mas é uma estratégia plausível num estilo cósmico ou numa partida com handicap.
+
+**Variante 31** (para Preto 7) – 24, 27 em 16; 25 em 20
+
+[v6-31]
+
+Preto gostaria de bloquear em 17, mas é uma jogada excessiva. Branco controla as opções com 18, e Preto está em sérios apuros.
+
+Descer em Branco 20 dá início à espremida da lápide, e o sacrifício interno em 24 (16) é um toque importante.
+
+Com as jogadas até Branco 32, Preto é esmagado, e suas pedras do canto ficam mortas.
+
+**Variante 32** (para Preto 7)
+
+[v6-32]
+
+A pinça alta a três pontos em Preto 1 também é um pouco solta quando combinada com um canto de ponto estrela. Pode, no entanto, ser eficaz se reduzir o potencial de Branco no lado direito for o fator mais importante.
+
+As variantes são parecidas com as que examinamos para a pinça baixa a três pontos em A, e vimos essa pinça no capítulo 3 (março), por isso não vamos repassá-las.
+
+Como você pode perceber pelas últimas variantes, Preto geralmente não faz tenuki nem joga uma pinça solta (por exemplo, 1) quando Branco se aproxima do ponto estrela em Branco B, porque a contrapinça em 2 é bem contundente.
+
+## Jogar em contato com a pedra mais fraca?
+
+**Diagrama 5** (jogadas 8–11)
+
+[d6-5]
+
+Em geral, “Jogue em contato com a pedra mais forte” é o princípio correto para atacar, mas neste caso as duas pedras de Branco eram fracas, e as considerações táticas locais eram mais importantes (de modo que Preto 9 era razoável). Se Branco gastar muitas jogadas para impedir que Preto se conecte, Preto vai obter mais lucro em outro lugar.
+
+**Variante 33** (para Branco 8)
+
+[v6-33]
+
+A contrapinça em Branco 1 também é possível, e, se Branco se concentrar em separar Preto 2 e A, Preto vai ganhar o impulso para pressionar em 10.
+
+A variante até Branco 11 é jogável para os dois, mas a continuação é bem complicada.
+
+Se você achar que esta variante parece instável demais para Preto, pode jogar 6 como cunha no ponto de Branco 7 e seguir, em vez disso, as jogadas da próxima variante.
+
+**Variante 34** (para Branco 8)
+
+[v6-34]
+
+Meter uma cunha em Preto 6 é um joseki antiquado, que permite a Preto conectar com as jogadas até 12.
+
+O atari em Preto 14 é espesso, e, se Branco conectar em Preto 16, Preto vai saltar para A. A troca vai ser favorável a Preto depois que Branco for forçado a cortar em 15.
+
+Preto captura em 16 porque quer forçar Branco a conectar no ponto de Preto 18 antes de ele próprio jogar nos pontos de Branco 17 e de B, mas Branco resiste outra vez, conectando em 17.
+
+Localmente, o resultado é um pouco melhor para Branco, mas Preto toma o sente, e a partida fica equilibrada.
+
+**Variante 35** (para Branco 8)
+
+[v6-35]
+
+Trocar Branco 3 por Preto 4, antes de Branco 5, não é uma boa ideia.
+
+O padrão até Preto 8 é um joseki obsoleto e, embora tenhamos visto essas jogadas na Variante 25 do capítulo 3 (março), aquelas eram circunstâncias especiais.
+
+Depois de Preto 8, Branco 3 e Preto 4 se transformam numa má troca para Branco, porque Preto A ameaça golpear em B em seguida. Se Preto 4 não estivesse no tabuleiro, Branco poderia responder a B com C, mas, como está, C e D são miai depois de B.
+
+Branco geralmente prefere jogar 3 no ponto de 5 para ver como Preto responde.
+
+**Variante 36** (para Branco 8)
+
+[v6-36]
+
+A troca com Branco 1 também é possível, e em geral é jogável, desde que o lado direito de Preto não se torne avassalador demais depois de 8.
+
+A abertura até Preto 12 é ativa e animada para Preto, mas Branco ainda tem aji perto de A mais tarde.
+
+Por exemplo, se Preto responder a Branco A com B, Branco pode saltar de leve para C. Isso faz miai de D e E.
+
+**Variante 37** (para Preto 9)
+
+[v6-37]
+
+Se Preto quiser seguir o provérbio “Jogue em contato com a pedra mais forte”, então 1 pareceria a jogada indicada.
+
+No entanto, Branco vai trocar 2 por Preto 3 (para deixar um pouco de aji para trás), antes de entrar no canto em Branco 4.
+
+Construir um muro de Preto 5 a 11 ataca Branco A sem pensar em mais nada, mas o resultado já é melhor para Branco.
+
+Branco pode depois acossar em B e, se Preto defender perto de C, pode jogar as trocas de D a G ainda mais tarde. O território de Preto acaba sendo menor do que ele esperava.
+
+**Variante 38** (para Preto 9)
+
+[v6-38]
+
+Cortar em Preto 5 é mais forte que bloquear no ponto de Branco 6.
+
+Embora Branco se conecte a Branco A com 6, Preto pode alongar até 7, e a posição fica ampla.
+
+Esta variante é igual, mas a partida fica mais difícil de conduzir para Preto. Por isso, a maioria dos profissionais prefere não jogar esse padrão com as pretas.
+
+**Variante 39** (para Branco 10)
+
+[v6-39]
+
+Em vez de entrar no canto em A (Branco 10 na partida), o hane em 1 também é concebível.
+
+Quando Branco alonga até 3, que é um ponto vital, Preto tem de conectar com a junta de bambu em 4. Isso permite a Branco deslizar para o canto com 5.
+
+Mesmo assim, a posição de Preto depois de curvar em 6 é bem sólida e poderosa.
+
+Este resultado é favorável a Preto. Vale a pena compará-lo com o da Variante 35, em que Branco B estava em C.
+
+**Variante 40** (para Branco 10)
+
+[v6-40]
+
+Quando Branco joga a contrapinça alta em Branco A, Preto deve formar a junta de bambu no ponto de Branco 7 (como acima).
+
+Se Preto bloquear em 4, Branco pode cortar com 5 e 7. Repare que, se Branco A estivesse em B, Preto poderia esquivar-se de Branco 5 com Preto em Branco 7, Branco em Preto 6 e Preto em Branco A.
+
+Cortar em Preto 8 é pagar na mesma moeda, mas Branco 9 é uma jogada discreta, que faz miai de Preto 12 e Branco 13.
+
+Se Preto, em vez de 12, descer em 14, Branco no ponto de Preto 12 é um tesuji que embrulha o canto com bom aji (cortar em C também já é bom o bastante para Branco).
+
+**Variante 41** (para Preto 11)
+
+[v6-41]
+
+Depois que Branco joga em Branco A, Preto também pode suprimir Branco B com Preto 1.
+
+Se Preto planejar gastar mais uma jogada em C em seguida, sua forma vai ficar superconcentrada e seu desenvolvimento será lento demais nesta fase da abertura.
+
+Preto só deve jogar 1 quando planejar tomar o sente depois de Branco 2; do contrário, não vai conseguir um resultado justo.
+
+É outra partida, mas Branco vai poder jogar as trocas de C a F mais tarde. Alguns jogadores não gostam dessa perspectiva.

@@ -1,0 +1,377 @@
+# Fevereiro (5): Conte enquanto recupera o fôlego
+
+**Diagrama 27** (jogadas 135–142)
+
+[d2-27]
+
+Branco 142 foi outro erro. Lee pensava que a partida ainda estava igual, mas Branco já estava atrás.
+
+Branco deveria ter jogado 142 em A. Conectar no lado inferior é maior do que parece, e a partida ainda teria sido apertada se Branco tivesse jogado ali.
+
+Como teria sido a situação se Branco tivesse jogado em A? Vamos examiná-la juntos e fazer um balanço da partida.
+
+Imagine que os triângulos são pedras pretas, os quadrados são pedras brancas e as pedras mortas (que normalmente valem dois pontos cada) estão marcadas com círculos. Vamos contar os pontos dentro de cada área...
+
+**Variante 82** (para Branco 142)
+
+[v2-82]
+
+**Preto:**
+
+Lado direito: 32, parte inferior esquerda: 22 e centro: 8.
+
+Total: *62 pontos*.
+
+(Pedras brancas A = 4 × 50% de chance = 2 pontos.)
+
+**Branco:**
+
+Lado inferior: 23, parte superior direita: 12, parte superior esquerda: 18, lado esquerdo: 4, centro: 1 e komi de 7,5.
+
+Total: *65,5 pontos*.
+
+A partida está muito apertada, mas favorável a Preto, porque ele tem o sente.
+
+Preto também pode esperar fazer alguns pontos extras no final, porque suas pedras são mais espessas e mais fortes do que as de Branco.
+
+## Às vezes não há espaço para recuar
+
+**Diagrama 28** (jogadas 143–158) – 149 em a; 152 em 146
+
+[d2-28]
+
+Preto 143 era muito grande, e Branco 144 deu início a uma delicada sequência de final. Preto precisou começar um ko com 145, porque estava à frente por apenas alguns pontos. Às vezes, numa partida apertada, você simplesmente não pode se dar ao luxo de recuar. Branco 158 era a única resposta a Preto 157. Se Preto continuar com A, Branco vive com as jogadas de B a D.
+
+**Variante 83** (para Branco 144)
+
+[v2-83]
+
+Branco gostaria de cortar em 1 e isolar Preto A dentro do seu território, se possível.
+
+No entanto, Preto pode resistir com as jogadas de 4 a 8, e o resultado das jogadas até Branco 11 é um ko.
+
+Infelizmente para Branco, Preto tem ameaças de ko grandes e numerosas demais (começando pela parte inferior esquerda), de modo que Branco 1 é uma jogada excessiva.
+
+**Variante 84** (para Preto 145)
+
+[v2-84]
+
+É por isso que, na partida, Branco fez antes atari em Branco B.
+
+Se Preto conectar em 1, Branco pode cortar Preto em Branco 2, e Preto A ficará abandonado à própria sorte.
+
+Já não há como Preto capturar a pedra de corte de Branco em 2, e foi por isso que Preto, em vez disso, jogou 1 em C.
+
+**Variante 85** (para Preto 147)
+
+[v2-85]
+
+Se Preto recuar em 1, jogar em contato em Branco 2 continua sendo uma boa jogada de final, e 8 conecta pela borda.
+
+**Preto:**
+
+Lado direito: 32 (inclui as pedras brancas A = 2), parte inferior esquerda: 22, área central: 7 e lado inferior: 2.
+
+Total: *63 pontos*.
+
+**Branco:**
+
+Lado inferior (os dois grupos): 14, parte superior: 42, lado esquerdo: 4, centro: 2 e komi: 7,5.
+
+Total: *69,5 pontos*.
+
+Em comparação com a nossa contagem anterior, o território de Branco aumentou, enquanto o de Preto é mais ou menos o mesmo.
+
+A partida ainda está apertada, mas virou. Em conclusão, Preto não deve recuar com 1.
+
+**Variante 86** (para Branco 158)
+
+[v2-86]
+
+Se Branco defender em 1, como é habitual no canto, Preto 2 é um tesuji de ameaça dupla, e Branco se vê em grande perigo com a sequência até Preto 8.
+
+**Variante 87** (para Branco 158)
+
+[v2-87]
+
+Se Branco defender o grupo inferior direito com 3, Preto atinge o ponto vital de Branco em Preto 4, e o grupo inferior esquerdo de Branco morre.
+
+É por isso que, na partida, Preto trocou Preto A por Branco B antes de cortar em Preto C.
+
+Depois de Preto 4, D e E são miai, assim como F e G.
+
+## Jogue o duplo sente o quanto antes
+
+**Diagrama 29** (jogadas 159–170) – 165 em a
+
+[d2-29]
+
+O atari de Preto 169 foi uma jogada de final em duplo sente, e defender em Branco 170 era a melhor resposta. Em vez disso, Branco em Preto 169 levaria à sequência de A a C. Neste caso, Branco ainda pode optar por reforçar em 170 depois da troca em sente, mas não é obrigado a isso. Depois de Branco 170, Preto estava ganhando por algo entre 1,5 e 2,5 pontos.
+
+**Variante 88** (para Branco 170)
+
+[v2-88]
+
+Se Branco não defender no lado inferior, seu grupo morre com a sequência até Preto 5.
+
+**Variante 89** (para Branco 170)
+
+[v2-89]
+
+Branco poderia pensar em criar um ko com 2, mas não tem ameaças de ko suficientes para vencê-lo.
+
+Recuar para o ponto vital com Branco 2 em A também não funciona. Preto ainda vai capturar em 3, e Branco vai morrer.
+
+**Variante 90** (para Branco 170)
+
+[v2-90]
+
+Conectar em Branco 1 é descuidado. Preto 2 golpeia o ponto vital, e Branco não tem uma boa resposta.
+
+O melhor que Branco pode fazer é implorar pela vida com as jogadas até 9, mas perdeu praticamente todo o seu território no lado inferior, e Preto ainda pode acossar o seu grupo inferior direito em A.
+
+É por isso que Branco ainda pode jogar 170 no Diagrama 29, mesmo que possa jogar primeiro em Preto 169. A rigor, nesta partida Preto 169 só é duplo sente no sentido local.
+
+**Variante 91** (para Branco 170) – 12 em 8
+
+[v2-91]
+
+Se Branco fizer atari em 3, Preto vai trocar 4 por Branco 5 antes de revelar sua maravilhosa ameaça dupla em Preto 6.
+
+As jogadas até Branco 11 são forçadas, e, quando Preto recaptura o ko com 12 (em 8), Branco deve desistir.
+
+O momento de Preto 6 é importante. Preto deve esperar para ver como Branco responde a Preto 2 e 4, antes de jogar 6. Se Preto trocar 6 por Branco 7 cedo demais, pode abrir mão desnecessariamente de uma grande jogada de final em A.
+
+**Variante 92** (para Branco 170)
+
+[v2-92]
+
+Branco pode defender o grupo inferior esquerdo com 7, mas Preto 12 é outro tesuji, e Branco ainda precisa disputar um ko com a sequência até 15.
+
+Se Branco jogar 13 em A, o resultado continua sendo ko depois de Preto B, Branco C e Preto 14.
+
+Se Branco 11 ou 13 estiver em D, Branco morre depois de Preto C.
+
+**Variante 93** (para Branco 170)
+
+[v2-93]
+
+Capturar uma pedra em Branco 5 também leva a um ko, porque Preto 6 faz miai de conectar por baixo em A e começar um ko com 2.
+
+## O go é uma batalha de vontades
+
+**Diagrama 30** (jogadas 171–185)
+
+[d2-30]
+
+*O poder militar vence batalhas, mas o poder espiritual vence guerras.*
+
+—George Marshall
+
+Preto acabou tendo de defender em 173. A partida estava apertada, mas Preto ainda mantinha uma pequena vantagem.
+
+Preto 181 foi outra grande jogada de final. Esse tipo de jogada normalmente vale sete pontos, mas valia ainda mais nesta partida, porque Preto planejava acossar Branco ainda mais no canto.
+
+Preto queria que Branco vivesse em gote, mas Branco resistiu com 184. Essa jogada de contato era característica do estilo de Lee. É difícil dizer se Branco 184 é correto ou não, mas é difícil para Preto responder.
+
+As ferozes jogadas de final de Lee exercem pressão psicológica sobre os adversários e às vezes os levam a cometer erros. Branco 184 pode ser visto como uma expressão do espírito de luta de Lee no final de jogo.
+
+Era uma escolha difícil, mas Gu preferiu resistir com Preto 185.
+
+**Variante 94** (para Preto 185)
+
+[v2-94]
+
+Se Preto tentar contra-atacar com 1 e 3, Branco ainda pode viver com as jogadas até 8.
+
+Enquanto isso, Preto precisa voltar e defender em A em gote.
+
+Se Preto deixar de capturar em 3, Branco pode ele mesmo alongar para Preto 3.
+
+## Sacrifique ameixas por pêssegos
+
+**Diagrama 31** (jogadas 186–189)
+
+[d2-31]
+
+Branco viveu com 188, que fez miai de A e B, e Preto capturou Branco C (184) com Preto 189. Branco conseguiu tomar o sente, mas teve de pagar por ele com Branco C. É isso que torna o final de Lee pouco convencional.
+
+**Variante 95** (para Preto 189)
+
+[v2-95]
+
+Preto pode fazer tenuki e defender o lado esquerdo com 1, que também é grande.
+
+No entanto, Branco vai responder com as jogadas de 2 a 12, iniciando uma corrida de liberdades dentro do território de Preto.
+
+**Variante 96** (para Preto 189)
+
+[v2-96]
+
+Aqui as liberdades contam, e Preto 13 é o tesuji que salva Preto do desastre.
+
+Ainda assim, Branco consegue espremer oito pontos de Preto em sente com as jogadas até 27. Em contrapartida, Preto A vale apenas seis pontos, de modo que Preto decidiu não fazer tenuki na partida.
+
+Se, em vez disso, Preto jogar 13 em Branco 14, Branco vai vencer a corrida de liberdades depois de fazer atari em 18.
+
+## A ganância não leva ao sucesso
+
+**Diagrama 32** (jogadas 190–194)
+
+[d2-32]
+
+Preto 193 foi jogado no momento certo, e Branco 194 ajudou indiretamente o grupo marcado de Branco.
+
+A situação nesta parte do tabuleiro estava num equilíbrio delicado, de modo que Branco precisava se manter alerta e resistir à tentação de ser afoito ou ganancioso.
+
+Em partidas longas como esta, é natural se cansar, e é nessa hora que é preciso ter mais cuidado.
+
+**Variante 97** (para Branco 194)
+
+[v2-97]
+
+Pode parecer que Branco consegue saltar até 1, mas isso é ganancioso demais.
+
+Preto contra-ataca com as jogadas de 2 a 6, e o grupo marcado de Branco morre de repente.
+
+## Entre a taça e os lábios muita coisa pode acontecer
+
+**Diagrama 33** (jogadas 195–209)
+
+[d2-33]
+
+Preto 195 foi outro requintado tesuji de final. O final de Preto até aqui tinha sido excelente, e Gu ainda liderava por cerca de 1,5 ponto.
+
+A jogada de final de Branco em 208 valia oito pontos. Se Preto puder jogar aqui primeiro, vai cortar em A, seguindo-se Branco B, Preto em Branco 208, Branco C e Preto D, que captura as pedras marcadas.
+
+Nesse caso, Preto não vai precisar reforçar em E mais tarde, o que lhe rende sete pontos (incluindo as pedras marcadas). O centro de Branco também fica um ponto menor, o que nos dá oito pontos no total.
+
+Neste momento, Preto de repente jogou 209. Foi a jogada que perdeu a partida.
+
+A desgraça pode se abater sobre nós, frágeis seres humanos, a qualquer momento. No mito grego de Anceu, rei de Samos, um adivinho disse ao rei que ele não viveria para provar o vinho da sua vinha. Pouco depois, Anceu partiu numa missão com os Argonautas, mas, quando voltou são e salvo, o vinho estava pronto.
+
+Anceu mandou chamar o adivinho e, tripudiando, ergueu a taça, mas o homem apenas respondeu: “Entre a taça e os lábios muita coisa pode acontecer”. De repente, houve um alvoroço, pois havia um javali por perto. Anceu largou o vinho para enfrentar o javali, mas este acabou lhe tirando a vida.
+
+**Variante 98** (para Preto 209)
+
+[v2-98]
+
+Preto deveria ter primeiro trocado 1 por Branco 2; assim teria mantido sua posição vencedora com as jogadas até Preto 5.
+
+Vejamos como o final de jogo teria prosseguido a partir daqui e pratiquemos a contagem mais uma vez...
+
+**Variante 99** (para Preto 209)
+
+[v2-99]
+
+**Preto:**
+
+Lado direito: 34, parte inferior esquerda: 25, centro: 3 e um saldo de 1 prisioneiro.
+
+Total: *63 pontos*.
+
+**Branco:**
+
+Lado inferior (os dois grupos): 12,5, parte superior esquerda: 19, parte superior direita: 12,5, centro: 7,5, lado esquerdo: 2 e komi: 7,5.
+
+Total: *61 pontos*.
+
+É a vez de Branco, e A e Branco B são miai para Preto.
+
+Considerando o tamanho das jogadas de final restantes, Preto está à frente por meio ponto.
+
+**Variante 100** (para Preto 209)
+
+[v2-100]
+
+Branco 2 também é concebível, mas então Preto 9 se torna maior.
+
+Cortar em Preto 15 é um belo tesuji, e 19 e 21 são boas continuações. Onde quer que Branco responda, Preto pode reduzir o território de Branco em dois pontos extras com Preto 23.
+
+Depois de Preto 37, Preto está ganhando por 1,5 ponto.
+
+**Variante 101** (para Preto 209)
+
+[v2-101]
+
+Se Branco responder com 8, Preto ainda pode cortar em 9.
+
+Branco pode salvar alguns pontos na parte superior esquerda, mas Preto 11 e 13 são sente.
+
+Depois de Preto 19, Preto continua ganhando por 1,5 ponto.
+
+## Branco vira a partida
+
+**Diagrama 34** (jogadas 210–246) – 215 em a; 230 em b
+
+[d2-34]
+
+Branco 212 foi uma jogada em sente reverso de quatro pontos. A partida ainda estava muito apertada, mas Branco assumiu a dianteira. Branco 218 pode parecer estranho, mas impedia Preto A. Enquanto isso, Preto 223 impediu que Branco cortasse em B e acossasse o grupo central de Preto. Preto 229 valia apenas dois pontos, porque Branco 236 era sente.
+
+Preto não podia vencer o ko em Branco 230 (b), porque o duplo ko em C e D dava a Branco ameaças de ko ilimitadas, de modo que perdeu meio ponto com Preto 235 e Branco 236. Perdeu outros dois terços de ponto depois de Branco 238 e 240, e mais meio ponto com Preto 245. Branco 246 valia mais de dois pontos e meio, e a partida estava completamente decidida.
+
+**Variante 102** (para Branco 218)
+
+[v2-102]
+
+Bloquear em Branco 1 é um grande erro.
+
+Preto pode começar um ko com as jogadas de 2 a 6, o que seria um desastre para Branco a esta altura tão avançada da partida.
+
+Se, em vez de Branco 3, Branco capturar imediatamente em 5, Preto em Branco 3, Branco em Preto 6 e Preto A levam a um ko ainda mais confortável para Preto.
+
+**Variante 103** (para Preto 229)
+
+[v2-103]
+
+Em vez de Preto 229 na partida, 1 é sente, e fazer essa troca agora apaga o mau aji na forma de Preto.
+
+Em seguida, Preto deve conectar em 3, mas ainda está atrás por meio ponto.
+
+Podemos jogar o resto do final com as jogadas de Branco 4 a Preto 43, e vemos que Preto está à frente por sete pontos no tabuleiro. Isso significa que Branco vai vencer por meio ponto depois de somado o komi.
+
+Repare que Branco ainda precisa fazer mais uma jogada em A e Preto precisa defender em B mais tarde.
+
+**Variante 104** (para Preto 245)
+
+[v2-104]
+
+Capturar em Preto 1 é uma jogada de final de 2,5 pontos. Vamos comparar esta variante com a posição depois que Branco jogou em 246 na partida (Diagrama 34).
+
+O lado inferior de Branco é 1,5 ponto menor, porque, se Preto jogar de A a C mais tarde, Branco talvez acabe tendo de gastar mais uma jogada em E (se Preto tomar D).
+
+Preto também ganhou dois terços de ponto em F. Calculamos como ⅔ porque Branco pode fazer atari em G para capturar Preto 1 mais tarde.
+
+Se Preto jogar as trocas de G a I em sente, Branco vai ganhar mais pontos no lado inferior (ou o sente), porque 6 será atari. Não há nenhum benefício para Preto em jogar G.
+
+Na partida, Branco tem o potencial de fazer mais um ponto em H. Contamos isso como meio ponto porque H é gote para os dois lados, de modo que qualquer um dos jogadores poderia jogar ali.
+
+Portanto, o valor de Preto 1 é na verdade um pouco maior do que 2,5 pontos: 1,5 + ⅔ + 0,5 = 2 + ⅔ = 8/3.
+
+## Perder uma partida ganha
+
+**Diagrama 35** (jogadas 247–287)
+
+[d2-35]
+
+**287 jogadas: Branco venceu por meio ponto.**
+
+Lee Sedol venceu a partida numa virada chocante, no último minuto. Agora liderava o confronto por 2 a 0.
+
+Gu Li teve mais um bom começo na abertura, mas Lee virou o jogo depois de estabilizar seus grupos fracos no lado inferior e no esquerdo, sem sofrer nenhum dano significativo.
+
+Branco 90 (A) foi um erro, e Gu pôde atacar o grupo central de Branco. Além disso, Lee avaliou mal as implicações da luta de ko, e a partida virou de novo.
+
+O final de Gu foi bom, quase até o fim, mas ele cometeu vários pequenos erros e perdeu uma partida ganha.
+
+Branco venceu por apenas meio ponto, mas, com a contagem por território, teria vencido por 1,5. As regras chinesas usam a contagem por área, de modo que Preto ganha um ponto quando joga por último. É em parte por isso que o komi é de 7,5 pontos.
+
+A incerteza quanto à última jogada faz com que uma vantagem de meio ponto possa ser confortável ou desconfortável. Em geral, salvo um seki incomum, Branco vence partidas apertadas por 0,5 ou 2,5, e Preto por 1,5 ou 3,5 pontos, usando este método de contagem. Isso pode ser bastante confuso se você não estiver habituado.
+
+O final de jogo de Lee é diferente do de outros grandes profissionais. Seu jogo é feroz e se apoia numa leitura profunda. Suas jogadas pouco convencionais e suas sondagens constantes tornam o final mais difícil que o normal para os adversários. Essa intensa pressão psicológica às vezes faz com que os adversários cometam erros, e assim Lee vira muitas partidas com sua tática mágica de final.
+
+Perder a partida dessa maneira foi um duro golpe para Gu, porque ele manteve a vantagem durante quase todo o final, apenas para cometer vários erros pequenos e inacreditáveis bem no finzinho.
+
+Ele estava sob enorme pressão; não só porque disputava um jubango contra Lee, mas porque o grande contingente de fãs e repórteres chineses no local esperava que ele vencesse.
+
+Em geral, os grandes profissionais não cometem muitos erros no final de jogo, e esta partida foi uma anomalia para Gu. Seu desafio agora era deixar para trás o desespero e recuperar o equilíbrio a tempo da terceira partida.

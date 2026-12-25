@@ -1,0 +1,279 @@
+# Agosto (1): Lhasa
+
+**31 de agosto de 2014, Lhasa, Tibete:** *Lee Sedol 9 dan (Preto) contra Gu Li 9 dan*
+
+**Diagrama 1** (jogadas 1–237) – 113 em 96; 219 em 170
+
+[d7-1]
+
+## Lhasa
+
+A sétima partida do Jubango MLily Gu contra Lee foi disputada em Lhasa, Tibete, em 31 de agosto de 2014. Lee Sedol jogou com as pretas.
+
+Lee Sedol liderava por 4 a 2 antes desta partida, por isso era muito importante para Gu Li vencer. Se perdesse, Lee ampliaria a vantagem para 5 a 2, o que significaria que um empate seria o melhor resultado que Gu poderia esperar.
+
+Na sexta partida, Gu teve uma boa oportunidade bem perto do fim, depois que Lee permitiu que ele complicasse a partida. Infelizmente, ele não conseguiu aproveitá-la plenamente, e suas perspectivas caíram de um possível placar de 3 a 3 para uma desvantagem de duas partidas.
+
+Como Shangri-La, Lhasa fica a mais de 3.000 metros acima do nível do mar, de modo que os jogadores foram mais uma vez submetidos a condições extremas. Numa entrevista depois da partida anterior, perguntaram a Lee como ele se prepararia para a grande altitude. Animado com a vitória, Lee gracejou que fumaria menos nos dias antes da partida.
+
+Alguns jornalistas e fãs de go temiam que os jogadores voltassem a sofrer de mal da altitude e questionaram a escolha do local, mas os dois jogadores aprenderam com a quinta partida e viajaram para a sede vários dias antes para se aclimatar.
+
+## O fechamento alto
+
+**Diagrama 2** (jogadas 1–7)
+
+[d7-2]
+
+Preto trocou 5 por Branco 6 e formou um fechamento de canto alto com Preto 3 e 7. Em comparação com o fechamento clássico, quando Preto 7 está em A, o fechamento alto é mais espesso e mais voltado para o centro.
+
+Quando Preto fecha com A, é possível para Branco pressionar o canto para baixo com o toque de ombro em B, mas pressionar Preto 7 em C dá a Preto mais território (depois de Preto B) e geralmente é ruim para Branco.
+
+Este fechamento concentra mais força em direção ao lado direito — porque a forma é mais compacta — e menos força em direção ao lado inferior, porque o canto está aberto e Branco pode se aproximar em D. O potencial de Preto no lado direito é parecido, mas o seu potencial no lado inferior é maior depois de 7.
+
+**Variante 1** (para Preto 5)
+
+[v7-1]
+
+Lee Sedol seguiu esta sequência até Branco 14 na final da 26ª Copa Asiática de TV, contra Kono Rin, 9 dan. A partida foi cerca de duas semanas antes desta, em 19 de agosto de 2014.
+
+É outra partida, mas, como Lee jogou assim com as brancas, Gu provavelmente não quis seguir esse caminho. Ele devia imaginar que Lee tivesse pesquisado essa abertura depois da partida e preparado algumas jogadas novas.
+
+Ao que parece, Lee achou que trocar A por B antes da sequência no canto superior direito era bom para Preto. Ele provavelmente temia que, se fizesse a aproximação em A mais tarde, Branco pudesse fazer pinça em C ou D.
+
+No capítulo 6 (julho), criticamos a pinça em D quando combinada com o ponto estrela, mas esta situação é diferente, porque Branco quer principalmente dividir o lado inferior e reduzir o potencial do canto de Preto.
+
+## A pinça solta desestimula o sacrifício
+
+**Diagrama 3** (jogadas 8–9)
+
+[d7-3]
+
+Branco reduziu imediatamente o potencial de Preto no lado inferior com Branco 8. Depois de fechar o punho com Branco A, a pinça solta em 8 na verdade pressionou Preto mais do que C teria pressionado, porque tornou mais difícil sacrificar Preto B e reduziu o potencial do fechamento marcado de Preto. Se Branco 8 estivesse em C, Preto faria uma contrapinça no ponto de Branco 8 e desenvolveria o potencial do seu fechamento alto em maior escala.
+
+**Variante 2** (para Branco 8)
+
+[v7-2]
+
+A pinça alta a três pontos em Branco 1 também parece boa nesta posição.
+
+Em comparação com a pinça baixa em A (Branco 8 na partida), 1 é mais leve e avança mais depressa para o centro.
+
+No entanto, não ataca Preto B de forma tão severa, e é mais difícil para Branco mirar jogadas como C ou D mais tarde.
+
+A sequência até Preto 10 é natural, e E e F são duas boas continuações para Branco.
+
+**Variante 3** (para Branco 8)
+
+[v7-3]
+
+Depois de Branco 1, deslizar até Preto 2 é natural, e esta variante mostra a continuação mais comum.
+
+Se Branco defender o canto submissamente em A, Preto está planejando completar a sua base com B. Isso seria bom para Preto, porque deixa Branco 1 fraco e deslocado.
+
+Branco 3 e 5 são tesuji que permitem a Branco conectar suas pedras enquanto pressiona Preto para baixo. O resultado depois de Branco 9 é aceitável para os dois jogadores.
+
+**Variante 4** (para Branco 8)
+
+[v7-4]
+
+Como o tesuji do corte cruzado (Branco 5) na variante anterior ajuda Preto a fazer forma de olho, os profissionais começaram a experimentar Branco 5 em 2012.
+
+Essa jogada praticamente nunca tinha sido jogada antes, porque, em termos de forma básica, a troca de Branco 3 por Preto 4 se torna ruim para Branco depois que Preto alonga até 6.
+
+No entanto, Branco 7 a 13 constituem uma continuação forte, e o resultado é razoável para os dois jogadores.
+
+Branco pode jogar A (ou, em casos raros, B) em sente mais tarde.
+
+**Variante 5** (para Branco 8)
+
+[v7-5]
+
+Jiang Weijie, 9 dan, jogou Branco 5 contra Lee Sedol na 1ª Copa Bailing, em 2012.
+
+Na época, Lee tentou resistir empurrando para o centro com Preto 6, mas Branco 7 e 9 foram fortes.
+
+Preto 12 era uma jogada de aparência criativa e flexível, mas se mostrou fina demais depois que Branco cortou em 13.
+
+Quando Jiang tentou Branco 5 contra Lee mais uma vez, em junho de 2014, Lee jogou, em vez disso, como na variante anterior.
+
+**Variante 6** (para Branco 8)
+
+[v7-6]
+
+Em vez da pinça em Branco 8 da partida, também é possível dividir em 1. Em resposta, Preto muito provavelmente vai jogar 2, de olho numa aproximação em A mais tarde.
+
+Essa estratégia de abertura foi discutida em detalhes no capítulo 6 (julho), por isso não vamos repeti-la aqui.
+
+**Variante 7** (para Preto 9)
+
+[v7-7]
+
+Se Preto fizer uma contrapinça em 1, Branco pode dar um chute em 2 para deixar Preto pesado, e as jogadas até Branco 6 fluem naturalmente. Isso leva a outra partida.
+
+Em vez de Branco 2, o pilar de ferro em A evita ajudar Preto a avançar para o centro e também é possível, mas dá a Preto tempo para jogar o toque de ombro em B.
+
+Usar Branco 2 para pressionar em C é um pouco frouxo, especialmente quando não é fácil invadir a parte inferior direita mais tarde.
+
+## Desenvolva-se para o lado mais amplo
+
+**Diagrama 4** (jogadas 10–15)
+
+[d7-4]
+
+Branco jogou em contato em 10 para ampliar o seu território no canto, e começar o joseki da avalanche com Preto 11 e 13 seguiu a direção de jogo. Essa forma se chama “avalanche” porque as cores estavam invertidas quando foi jogada pela primeira vez, e Preto 11 e 13 (quando eram pedras brancas) lembram neve rolando montanha abaixo.
+
+O lado superior vale mais que o lado esquerdo nesta abertura, porque Preto já trocou Preto A pelo fechamento baixo em Branco B à esquerda, ao passo que o lado superior está completamente aberto e intocado. Em outras palavras, há um potencial maior no lado superior do que no lado esquerdo.
+
+O tenuki e o fechamento em Preto 15 eram típicos do estilo de jogo moderno. Preto considerou suas jogadas no canto superior esquerdo como trocas forçantes e as tratou com leveza (por enquanto), ao mesmo tempo que fazia miai de D e E.
+
+Discutimos os méritos do fechamento de canto a partir do ponto estrela (Preto 15 e C) no capítulo 5 (maio).
+
+Com respeito ao lado direito, Preto D (em vez de 15) formaria uma forma ideal com as pedras marcadas. No entanto, como já discutimos, o go moderno se concentra mais em criar equilíbrio pelo tabuleiro inteiro.
+
+Vamos investigar abaixo o que acontece se Preto jogar 15 em D.
+
+**Variante 8** (para Branco 10)
+
+[v7-8]
+
+Fazer pinça em Branco 1 (ou em A) parece combinar bem com o canto inferior esquerdo de Branco, mas não é particularmente interessante para Branco.
+
+A pressão em grande salto de cavalo em Preto 2 é elástica, e podem-se esperar as jogadas de Branco 3 a 5.
+
+Jogar em contato em Preto 6 é uma técnica flexível, que tem em vista viver no canto e tomar o sente.
+
+Embora o resultado seja igual, Preto se move com pés ligeiros nas jogadas até 16, e sua posição parece mais ativa.
+
+**Variante 9** (para Branco 10)
+
+[v7-9]
+
+O contra-hane em Branco 9 também é concebível, mas cortar em 9, como na variante anterior, é geralmente considerado melhor.
+
+Em última análise, Branco trocou 9 por Preto 12, o que é um pouco melhor para Preto.
+
+Preto conserva o sente mais uma vez e toma o ponto grande em 16, de modo que esta abertura favorece Preto.
+
+**Variante 10** (para Preto 11)
+
+[v7-10]
+
+O hane em Preto 1 não é o ideal nesta abertura.
+
+Branco já fechou o lado esquerdo com Branco H, de modo que o potencial no lado esquerdo é pequeno.
+
+No entanto, Preto 1 a 5 são razoáveis localmente falando, e os principais problemas são que Preto não está desenvolvendo o seu potencial no lado direito nem fazendo o seu fechamento incomum em Preto J trabalhar com eficiência.
+
+Branco pode dar um chute em 6 e estender até 8, o que é uma excelente jogada. Branco se estabiliza no lado inferior e se desenvolve rapidamente, ao mesmo tempo que reduz o potencial de Preto no canto e à direita.
+
+É como se a abertura tivesse sido jogada como Preto A, Branco B, Preto C, Branco D, Preto E, Branco F, Preto 1, Branco 2, Preto G, Branco H, Preto 3, Branco 4, Preto 5, Branco I e Preto J. Todas as jogadas desta sequência são boas, exceto Preto J, que se torna ruim depois de Branco 6 a 8.
+
+**Variante 11** (para Preto 15)
+
+[v7-11]
+
+O ponto-chave em Preto 1 também é jogável, e segue-se Branco 2.
+
+Embora a posição de Preto no lado direito seja ideal, fica a vaga sensação de que ele não tem nenhuma maneira particularmente eficaz de fazer pesar a sua força sobre Branco 2.
+
+Fazer pinça com Preto 3 e esquivar-se para o canto com Branco 4 são táticas que a esta altura conhecemos bem. Quando Preto já tem uma pedra em 1, pode se desenvolver para o lado mais amplo com 5, mas é de esperar Branco 8.
+
+Discutimos essa forma pela primeira vez no capítulo 3 (março), e você talvez se lembre de que Branco toma o canto em sente, deixando defeitos no moyo de Preto perto de A e B.
+
+Estender até Branco 20 é importante, porque limita o moyo de Preto no lado direito. Branco pode esperar até mais tarde na partida para invadir em A ou B.
+
+**Variante 12** (para Preto 15) – 32 em 26
+
+[v7-12]
+
+Vamos investigar o aji de Branco no lado direito.
+
+Branco 22 atinge o ponto vital e faz miai de 24 e A. Depois de Preto 23, Branco desencadeia uma combinação feroz de tesuji de 24 a 28.
+
+Branco não vai fazer essas jogadas nesta fase da partida, porque elas deixam Preto muito espesso, mas essa tática estará disponível mais adiante.
+
+Se Preto jogar 27 em B, Branco vai esmagar sua resistência com C, Preto D, Branco em Preto 27, Preto em Branco 24 e 28.
+
+Se, em vez de Preto 29, Preto descer até o ponto de Branco 30, Branco vai começar um ko no ponto de Preto 33. Na maioria dos casos, o ko é pesado demais para que Preto possa disputá-lo, de modo que Branco pode reduzir o lado direito em sente com as jogadas desta variante.
+
+**Variante 13** (para Preto 15)
+
+[v7-13]
+
+Se Preto impedir Branco de conectar pela borda, jogando o kosumi em Preto 23, Branco pode sacrificar e se estabilizar no lado direito com as jogadas de 24 a 28.
+
+Alongar em Branco 26 nesta variante faz miai de Preto 27 e Branco 28, de modo que as pedras de Branco são flexíveis.
+
+**Variante 14** (para Preto 15)
+
+[v7-14]
+
+Se a posição de Preto no canto inferior direito for espessa demais, Branco também pode fazer um corte cruzado em 26 e lançar-se para o centro sacrificando 24.
+
+O moyo de Preto no lado direito fica drasticamente reduzido depois de Branco 32, e ainda há um pouco de aji em 24.
+
+O tesuji de Branco em 22 é muito eficaz e, como você pode ver, essas táticas são flexíveis e incômodas para Preto.
+
+É por isso que muitos profissionais, incluindo Lee Sedol, pensam duas vezes antes de montar esse tipo de formação com Preto A e B (no momento em que escrevemos).
+
+**Variante 15** (para Preto 15)
+
+[v7-15]
+
+Também é possível responder a Branco 2 no ponto de Preto 3, mas Branco vai ficar contente em tomar o ponto-chave em 4.
+
+Preto improvisa uma posição provisória no canto superior esquerdo com as jogadas de 5 a 7, mas Branco 8 é uma jogada calma, que fecha a porta e protege o espaço para olhos de Branco, além de ter em vista jogar em contato em A em seguida.
+
+Reforçar em Preto 9 prepara a resistência a Branco A com as jogadas de B a D. Depois de Preto 9, Branco pode fazer um peep em E, mas Preto vai fazer forma com Preto B, Branco F e Preto A. Em vez de Preto 9, C deixa exposto um ponto vital em E.
+
+Branco toma o sente e ocupa o ponto grande em 10. Se você olhar o tabuleiro inteiro, Branco tem potencial em vários lugares, enquanto Preto está concentrado no lado direito, e Branco ainda pode invadir em G ou H mais tarde.
+
+**Variante 16** (para Preto 15)
+
+[v7-16]
+
+Se Preto tentar fazer forma com as jogadas de 5 a 7, Branco 8 atinge o ponto vital, e o grupo de Preto fica um pouco pesado.
+
+Se você rever as variantes de exemplo do joseki da grande avalanche (dadas abaixo), vai poder ver que Branco 4 acabará sendo uma pinça útil caso Preto tente prosseguir com esses padrões.
+
+Portanto, continuar com Preto 5 em A, depois que Branco jogar perto de 4, também não é uma boa ideia.
+
+**Variante 17** (para Preto 15)
+
+[v7-17]
+
+Em vez de A, prosseguir o joseki da grande avalanche com Preto 1 não é interessante nesta abertura.
+
+O resultado depois de Branco 26 é um pouco melhor para Branco, porque ele pode facilmente eliminar a forma de olho de Preto à esquerda com as jogadas de B a D.
+
+Por isso, Preto não gosta de jogar a avalanche quando Branco tem uma pedra perto de E.
+
+Este é mais um exemplo de por que você deve considerar todas as suas pedras e se esforçar para fazê-las trabalhar juntas com eficiência, em vez de apenas seguir um joseki como um sonâmbulo.
+
+Nesta sequência, Preto começou desenvolvendo-se para o lado mais amplo, mas se deixou absorver pelas táticas e acabou jogando no lado estreito com 17, 19 e 23.
+
+**Variante 18** (para Preto 15)
+
+[v7-18]
+
+A variante até Branco 24 também é um pouco melhor para Branco.
+
+Como Branco A já está no tabuleiro, Branco pode induzir 24 trocando 22 por Preto 23, e Preto acaba com dois grupos fracos.
+
+O joseki da grande avalanche foi muito popular no fim dos anos 1990 e no começo dos anos 2000, mas desde então sua popularidade caiu.
+
+Esse tipo de joseki em grande escala cobre uma parte grande demais do tabuleiro. É como se dois elefantes viessem e pisoteassem todo o lado esquerdo, esmagando os botões da abertura antes que tivessem a chance de florescer.
+
+Os jogadores contemporâneos preferem aberturas mais amplas e flexíveis, e não gostam desse tipo de forma grande e definida.
+
+**Variante 19** (para Preto 15)
+
+[v7-19]
+
+Fazer forma com Preto 1 e 3 também é possível, e é uma boa maneira de simplificar a posição no canto superior esquerdo.
+
+Se Branco se aproximar em 4, a pinça em Preto 5 é uma jogada equilibrada, e a troca com Branco 6 é natural. Com as jogadas até Branco 14, é outra partida.
+
+Se Branco jogar 4 no ponto de Preto 5, outro caminho é Preto A, Branco 4, Preto 13, Branco B e Preto C. Se, em vez disso, Branco 4 fizer pinça perto de A, Preto faz uma contrapinça perto de 5 e luta.
+
+Preto 15 na partida tinha em vista jogar 1 e 3 em seguida.

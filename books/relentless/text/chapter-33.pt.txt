@@ -1,0 +1,289 @@
+# Março (4): Use a força para conquistar terras estrangeiras
+
+**Diagrama 16** (jogadas 87–98)
+
+[d3-16]
+
+Preto não conseguiu encontrar uma boa resposta a Branco A, por isso voltou ao canto inferior direito com Preto 87 e 89. Lee deve ter sentido que era difícil demais para Preto lutar como devia no lado esquerdo enquanto o fardo do ko permanecesse no canto inferior direito.
+
+Como Preto teve de voltar ao canto dessa maneira, podemos concluir que a partida não estava boa para ele. Como corolário, também podemos inferir que a jogada de contato de Preto em Preto B (37) foi uma jogada duvidosa.
+
+Branco 90 demonstrou mais uma vez o senso delicado de jogo de Gu. Este salto foi excelente porque reduziu a influência de Preto no lado direito e, ao mesmo tempo, manteve o potencial de Branco para jogar em C mais tarde.
+
+Preto continuava com dificuldade para responder a Branco A, e o salto de cavalo em Preto 91 foi duvidoso. O monte Fuji entrou de repente em erupção com Branco 92 e 94! Esse corte cruzado desencadeou um contra-ataque severo, e era difícil para Preto reagir porque as posições marcadas de Branco no lado superior e no inferior eram muito poderosas.
+
+Depois de Branco 98, podemos ver os resultados da invasão de Branco em Branco A. Em vez de cercar território, como na Variante 67, ele usou a sua força para conquistar o monte Fuji e transformá-lo no seu próprio território.
+
+**Variante 68** (para Branco 90)
+
+[v3-68]
+
+Se, em vez de Branco 90 acima, Branco simplesmente alongar até 1, Preto vai jogar o tesuji no nariz em 2.
+
+Se Branco responder com hane em 3, Preto fará contra-hane em 4, ameaçando fazer atari em A em seguida.
+
+Como veremos abaixo, todas as pedras de Branco no lado direito correm o risco de ser engolidas em sente.
+
+Foi por impedir isso que Branco 90 da partida foi tão primoroso.
+
+**Variante 69** (para Branco 90) – 9 em a
+
+[v3-69]
+
+Mesmo depois que Preto troca Preto A e B, ainda há algum mau aji no canto inferior direito.
+
+Depois de Branco 1 e 3, Preto 4 é necessário para impedir Branco de conectar pela borda, e Branco pode criar um seki no canto com 5 e 7.
+
+Se Preto tentar capturar o grupo de Branco com Preto 8, Branco poderá começar um ko mais tarde jogando em a, o que será um pesado fardo para Preto.
+
+**Variante 70** (para Branco 90)
+
+[v3-70]
+
+Se Preto quiser evitar o seki ou o ko no canto, pode viver com 4. Isso permite que Branco conecte pela borda com 5 e 7.
+
+Se Preto tentar capturar Branco com Preto 8 e 10, a sequência até 18 flui naturalmente.
+
+Em seguida...
+
+**Variante 71** (para Branco 90)
+
+[v3-71]
+
+Cortar em Branco 21 é o tesuji decisivo, e é muito difícil para Preto continuar.
+
+No fim, Branco resgata o grupo inteiro, depois que 33 captura numa rede a pedra de corte marcada de Preto e Preto 30.
+
+Se, em vez disso, Preto alongar com 26 em Branco 27, é de esperar que Branco empurre em Preto 26 e 28, depois Branco 29, Preto em Branco 21 e o corte em 31. Preto está em sérios apuros.
+
+**Variante 72** (para Branco 90)
+
+[v3-72]
+
+Com base nas variantes anteriores, podemos concluir que, se Branco não jogar em A (90 na partida), Preto vai imediatamente fazer atari em 2 e capturar em grande escala o grupo inferior direito de Branco.
+
+Se Branco ainda tentar mobilizar o seu grupo do canto com 3 e 5, Preto agora pode jogar calmamente em 6.
+
+Com as jogadas até Preto 12, o grupo de Branco está morto, porque a pedra de Preto em 2 invalida o tesuji decisivo de Branco da variante anterior.
+
+Este é um exemplo claro do valor da leitura.
+
+Praticar problemas de vida e morte não ajuda você apenas a resgatar ou capturar pedras. Permite também colher informações que estão sob a superfície e que podem formar a base de uma estratégia coerente para o tabuleiro inteiro.
+
+**Variante 73** (para Preto 91)
+
+[v3-73]
+
+Se Preto jogar em contato em 1, com o objetivo de cortar o grupo de Branco, Branco vai jogar de 2 a 8.
+
+Branco 6 é uma jogada tranquila, que faz miai de A e 8 em seguida.
+
+Preto finalmente captura as pedras marcadas de Branco, mas o território de Preto está todo nos cantos superior direito e inferior direito, e Branco leva vantagem no lado esquerdo.
+
+Depois de investigar o aji no lado direito, voltemos a nossa atenção para Branco B e vejamos como Branco pode usar a sua poderosa influência para conquistar o monte Fuji.
+
+**Variante 74** (para Preto 91)
+
+[v3-74]
+
+Depois de Branco A, Preto normalmente tentaria conectar as suas pedras com 1, mas neste caso é difícil encontrar uma boa continuação depois que Branco mete uma cunha em 2.
+
+Às vezes jogar Preto 3 e 5 é suficiente, mas neste caso Branco vai dar uma cabeçada em 6, em vez de fazer atari em Preto 7 (se Branco 6 estiver em Preto 7, Preto joga B).
+
+Branco 6 e 8 são severos, porque a posição de Branco no lado superior é extremamente poderosa.
+
+As táticas de Branco de 2 a 12 são muito bem-sucedidas.
+
+**Variante 75** (para Preto 91) – 9 em a
+
+[v3-75]
+
+O atari em Preto 5 é de esperar. É difícil para Preto começar um ko com 9 em A, porque Branco tem mais ameaças de ko em torno de 14 e B.
+
+Se Preto apenas conectar, jogando 9 em a, Branco vai reduzir o lado esquerdo de Preto em sente com as jogadas de Branco 10 a Preto 13.
+
+Em seguida, Branco pode voltar ao lado direito com 14, e esta variante o favorece.
+
+**Variante 76** (para Preto 91)
+
+[v3-76]
+
+Se Preto empurrar para o centro com 5, Branco ainda pode jogar 6 e 8, porque as suas pedras de corte em 2 e 4 não podem ser capturadas em escada.
+
+Esta sequência é parecida com a Variante 74 e se baseia na mesma estratégia — explorar ao máximo a força de Branco no lado superior, em vez de seguir os padrões de jogo típicos.
+
+Com as jogadas até Branco 14, é muito difícil para Preto lutar, porque os seus grupos são fracos demais e a posição de Branco no lado superior é poderosa demais.
+
+**Variante 77** (para Preto 91)
+
+[v3-77]
+
+Se Preto empurrar para o centro com 5, Branco pode fazer atari em 6.
+
+Cortar em Preto 9 não leva a um bom resultado, porque todas as escadas favorecem Branco.
+
+Depois de Branco 10, A e B são miai.
+
+**Variante 78** (para Preto 91)
+
+[v3-78]
+
+Fazer atari em Preto 3 também não é bom.
+
+Branco pode facilmente estabilizar-se no lado esquerdo com as jogadas até 8, e o ponto de corte em A é um sério problema para Preto.
+
+Você consegue sentir como a poderosa influência de Branco faz notar a sua presença nestas variantes?
+
+Em algumas posições, trocar território por influência com as jogadas de Preto 1 a 7 daria a Preto um resultado razoável, mas aqui a força marcada de Branco é tão esmagadora que o muro de Preto acaba sendo fino e pesado.
+
+Esta variante ilustra o princípio de *usar a força para conquistar terras estrangeiras* com clareza ainda maior do que a própria partida.
+
+Invadir e lutar desta maneira é uma das estratégias para converter em território a força armazenada nas suas pedras.
+
+**Variante 79** (para Preto 91)
+
+[v3-79]
+
+Bloquear em Preto 5 também é concebível, mas Branco ficará contente em engolir Preto A junto com o território do canto, com as jogadas de Branco 6 a 10.
+
+Como não conseguimos encontrar uma boa continuação para Preto depois que ele joga em contato em 1, podemos entender por que Lee não jogou 1 na partida.
+
+**Variante 80** (para Preto 91)
+
+[v3-80]
+
+Criar um pilar de ferro em Preto 1 teria sido a melhor jogada para Preto neste caso.
+
+Branco vai dar um chute em 2, e Preto pode definir a posição e consolidar território com 3 e 5.
+
+Com as jogadas até Preto 13, a partida ainda está um pouco melhor para Branco, mas a diferença está diminuindo.
+
+**Variante 81** (para Branco 92)
+
+[v3-81]
+
+Talvez Lee esperasse que Branco saísse com 1.
+
+Nesse caso, Preto pode reforçar a sua posição com 2 e 4, e esse desenrolar é satisfatório para Preto.
+
+É claro que Gu não seguiu o plano de Preto na partida.
+
+Continuando...
+
+**Variante 82** (para Branco 92)
+
+[v3-82]
+
+Saltar com Preto 6 é calmo e sólido, e o resultado até 8 é aceitável.
+
+Mas talvez você sinta que Preto deveria tentar esticar as suas pedras para conseguir mais? Nesse caso...
+
+**Variante 83** (para Branco 92)
+
+[v3-83]
+
+O contato em Preto 6 e o contra-hane em 8 apareceram na Variante 80, e pode parecer que Preto ainda consegue jogar dessa maneira.
+
+Se Preto pudesse jogar assim e consolidar o seu território com as jogadas até 16, seria ainda melhor do que as variantes anteriores. Como veremos, porém, Preto 6 é uma jogada excessiva.
+
+Branco poderia conectar em A, em vez de jogar 9, mas Preto faria forma com 12 e ficaria satisfeito.
+
+**Variante 84** (para Branco 92)
+
+[v3-84]
+
+Branco não vai conectar docilmente em Preto 12. Ele vai atravessar e lutar com Branco 11.
+
+Cortar em Preto 12 é natural, mas Branco pode aumentar as suas liberdades com as jogadas de 13 a 19, em sente, antes de vencer a corrida de liberdades no canto com 21 e 23.
+
+Observe que, se Preto A estivesse em B, como na Variante 80, Preto poderia jogar 20 em C, e Branco teria uma liberdade a menos. Nesse caso, Preto venceria a corrida de liberdades.
+
+**Variante 85** (para Branco 92) – 28 em 23
+
+[v3-85]
+
+Preto ainda pode considerar o hane em 20, mas a sua posição é fina demais para que ele funcione direito.
+
+Branco 21 é uma jogada interessante, que faz miai de Preto 22 e Branco 29.
+
+Cortar em Branco 23 e espremer com as jogadas até Preto 28 é uma sequência justa, que prepara a rede em torno das pedras de corte de Preto com Branco 29 e 31.
+
+Este resultado é muito bom para Branco.
+
+**Variante 86** (para Branco 92)
+
+[v3-86]
+
+Preto pode evitar a rede da variante anterior alongando até 22.
+
+O problema é que, se Branco 21 for sente, Branco pode então descer até 23 sem conectar em A.
+
+Isso significa que Preto também tem uma liberdade a menos do que na Variante 84, de modo que 20 não ganhou nada.
+
+Branco vence a corrida de liberdades com 25.
+
+**Variante 87** (para Branco 92)
+
+[v3-87]
+
+Se Preto deixar a pressão afrouxar, agarrando uma pedra com 18, Branco pode relaxar e conectar em 19.
+
+A e B são miai para Branco.
+
+**Variante 88** (para Branco 92)
+
+[v3-88]
+
+Intercalar o atari em Preto 18 não muda nada de importante.
+
+Branco pode aumentar as suas liberdades em sente com 21 e 23, antes de salvar a sua pedra do atari com 25.
+
+Mais uma vez, Branco vence a corrida de liberdades.
+
+**Variante 89** (para Preto 95)
+
+[v3-89]
+
+Voltando à partida: se Preto tentar lutar com 1, em vez de 95 (em Branco 8), Branco planeja responder com 2 e 4.
+
+Embora Preto possa capturar Branco 2 e 4, Branco consegue sair em 12 depois de trocar 8 e 10 em sente.
+
+Preto A e as pedras marcadas foram abandonados dentro da esfera de influência de Branco.
+
+Repare como as trocas de Branco B e 6 tornam mais difícil para Preto sacrificar Preto A com eficácia. Compare isso com a Variante 81.
+
+**Variante 90** (para Preto 95)
+
+[v3-90]
+
+Se, em vez disso, Preto alongar em 1, Branco vai romper o cerco com as jogadas de 2 a 12.
+
+Preto A está isolado, e o resultado é bom para Branco.
+
+**Variante 91** (para Preto 95) – 29 em 16
+
+[v3-91]
+
+Você talvez se pergunte se Preto pode resistir com a tática extrema de 11 e 13.
+
+Preto 13 parece proteger ao mesmo tempo contra as escadas que começam tanto em A quanto em Branco 14.
+
+Branco, porém, não se abala. Ele consegue cuidar dos seus dois grupos com as jogadas de Branco 14 a 20 e conectar pela borda com 22, 24 e 26.
+
+Depois que Branco se esquiva do perigo imediato, o dango gigante de Preto se vê pré-digerido dentro do estômago de Branco. Isso graças à força de Branco no lado superior.
+
+Todas as pedras de Preto depois de 13 são capturadas.
+
+**Variante 92** (para Preto 97)
+
+[v3-92]
+
+Lutar com Preto 1, depois de trocar Preto A por Branco B, é uma tática alternativa.
+
+Branco vai jogar 2 em sente e sair com 4.
+
+Preto 5 e 7 iniciam um contra-ataque promissor. A rede em Preto 7 tecnicamente não funciona, mas com esta forma isso em geral não importa, porque, se Branco escapar, Preto pode danificar o canto dele com Preto 21.
+
+O humilde empurrão em Branco 22 é, mesmo assim, uma jogada forte.
+
+A esfera de influência de Branco marcada com quadrados é enorme, e as pedras de Preto marcadas com triângulos se veem à deriva e sem esperança, em meio a um mar de branco.
