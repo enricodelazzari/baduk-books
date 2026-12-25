@@ -1,0 +1,289 @@
+# Februar (1): Pinghu
+
+**23. Februar 2014, Pinghu, China:** *Gu Li 9 Dan (Schwarz) gegen Lee Sedol 9 Dan*
+
+**Diagramm 1** (Züge 1–287) – 108, 114, 120, 146, 152 auf 102; 111, 117, 123, 165 auf 105; 149, 166 auf 91; 160 auf 103; 162, 281 auf 100; 215, 274 auf 145; 228 auf 113; 230 auf 168; 271 auf 52; 277 auf 56; 280 auf 179
+
+[d2-1]
+
+## Pinghu
+
+Die zweite Partie fand am 23. Februar 2014 in Pinghu in der chinesischen Provinz Zhejiang statt. Gu Li spielte Schwarz.
+
+Pinghu ist ein blühendes Landwirtschafts- und Industriezentrum am Rand von Shanghai. Die Veranstalter wählten diesen etwas unbekannten Austragungsort wegen seiner historischen Bedeutung als Schauplatz der berühmten Danghu-Partien.
+
+Die Danghu-Partien waren eine Serie zwischen zwei herausragenden chinesischen Go-Meistern der Qing-Dynastie, Fan Xiping und Shi Xiangxia (westlichen Go-Spielern besser bekannt als Shi Ding’an). Offiziell steht es (nach 10 Partien) bei je fünf Siegen, doch man nimmt an, dass die beiden in Danghu mindestens 11 Partien spielten (manche sagen 13). Historiker datieren dieses Ereignis auf das Jahr 1739.
+
+Fan und Shi wurden im Abstand von einem Jahr in Familien geboren, die Go liebten, und lebten in derselben Stadt. Fan war ein Go-Wunderkind und wurde schon als Jugendlicher Guoshou (ein Titel, der damals den allerbesten Spielern vorbehalten war).
+
+Shi war ein kränkliches Kind und galt als zu zart, um es im Go zur Meisterschaft zu bringen. Sein Vater ließ ihn in den Vier Künsten und den Klassikern unterrichten, erlaubte ihm aber nach hartnäckigem Drängen, sich auf Go zu konzentrieren.
+
+Schließlich erreichte auch Shi den Rang eines Guoshou, einige Jahre nach seinem Freund Fan. Fan und Shi wurden zusammen mit Cheng Lanru und Liang Weijin als die „Vier Go-Meister der Qing-Dynastie“ bekannt.
+
+Wu Songsheng 9 Dan bemerkte einmal, Fan und Shi seien, was Lesen und Kampfkunst angeht, modernen Profis ebenbürtig gewesen, und heutige Go-Historiker zählen sie zu den größten Spielern, die damals irgendwo auf der Welt lebten.
+
+Da Lee das erste Aufeinandertreffen dieses Matchs gewonnen hatte, war es für Gu nun wichtig, mit einem Sieg in dieser Partie das Gleichgewicht wiederherzustellen.
+
+Vor Beginn des Jubango hatten viele erwartet, dass Gu Li einen gewissen Vorteil haben würde, weil die meisten Partien in China gespielt werden sollten. Doch es zeigte sich bereits, dass die Reisen, das andere Essen und die ungewohnte Umgebung Lee Sedol nicht aus der Fassung brachten.
+
+## Eine weite Eröffnung nützt Schwarz
+
+**Diagramm 2** (Züge 1–3)
+
+[d2-2]
+
+Schwarz spielte seine ersten beiden Züge, 1 und 3, erneut in benachbarten Ecken.
+
+Diagonale Eröffnungen sind heutzutage verhältnismäßig selten, denn spielt Schwarz 3 auf A, nimmt Weiß mit B die letzte freie Ecke, und der Maßstab der Partie verkleinert sich (d. h., die Partie wird enger).
+
+Oft heißt es, eine diagonale Eröffnung führe zu einer kampfbetonten Partie. Das trifft bis zu einem gewissen Grad zu, doch man kann es auch so sehen: Eine diagonale Eröffnung führt zu einer Partie mit kleineren Kämpfen, kleineren Gruppen und kleineren Gebieten. Das schmälert den Vorteil, den Schwarz aus dem ersten Zug zieht.
+
+Spielt Schwarz dagegen in benachbarten Ecken, kann er viel leichter einen großen Rahmen entwickeln, der etwa das halbe Brett umspannt. So kann Schwarz den Vorteil des ersten Zuges voll ausschöpfen und Weiß unter Druck halten.
+
+Im Japan der Edo-Zeit, lange bevor Go mit Komi unter Profis üblich wurde, waren diagonale Eröffnungen so verbreitet, dass die häufigste Variante schlicht als „Regel-Fuseki“ bekannt wurde. Diese Eröffnungen waren damals sinnvoll, weil Schwarz, der kein Komi gab und von Anfang an vorn lag, die Partie enger machen (die Möglichkeiten verringern) und seinen Vorteil bewahren wollte. Weiß hingegen wollte die Partie weiter machen, um Gelegenheiten zum Aufholen zu schaffen.
+
+Vielleicht wegen dieses frühen Einflusses blieben diagonale Eröffnungen noch viele Jahre beliebt, doch als das Komi in das moderne Turnier-Go eingeführt wurde (in Japan anfangs mit 4,5 Punkten), musste Schwarz dem mit einer weiteren Eröffnungsstrategie Rechnung tragen. In den folgenden Jahrzehnten wurde das Komi höher, und wir sahen, wie Schwarz zunehmend weitere, schnellere Formationen bevorzugte, die auf benachbarten Ecken aufbauen – etwa die Drei-Sterne-Eröffnung (Sanrensei), die Kobayashi-Eröffnung und die Eröffnungen im chinesischen Stil.
+
+Aus all dem folgt, dass sich Weiß nach dem Zug 2 wegen einer diagonalen Eröffnung nicht zu sorgen braucht. Sie kann ihm sogar willkommen sein. Für Schwarz lautet die Botschaft, dass es im Allgemeinen eine gute Strategie ist, große Rahmen zu schaffen und die Partie so weit wie möglich zu machen. So kann man den Gegner in die eigene Einflusssphäre locken und mit einem Angriff die Initiative ergreifen!
+
+## Die sofortige Annäherung
+
+**Diagramm 3** (Zug 4)
+
+[d2-3]
+
+Die sofortige Annäherung auf Weiß 4 war ein ungewöhnlicher Zug, der in letzter Zeit in den Partien der Spitzenprofis relativ selten zu sehen war.
+
+Viel üblicher ist es, dass Weiß die letzte leere Ecke auf A oder B besetzt. Weiß 4 ist jedoch keineswegs neu und auch nicht schlecht. Lee wählte Weiß 4 mit Bedacht, weil Gu den Zug wahrscheinlich nicht erwarten würde.
+
+Da Gu gern Eröffnungen im chinesischen Stil spielt, entschied sich Lee für einen anderen Weg. Die Partien des Gegners zu studieren, seine bevorzugten Eröffnungen und seinen Stil zu durchkreuzen und bestimmte Eröffnungen, die er vorbereitet haben mag, gegenstandslos zu machen – all das gehört in wichtigen Matches zum psychologischen Metaspiel.
+
+**Variante 1** (zu Weiß 4)
+
+[v2-1]
+
+Weiß 1 ist in dieser Eröffnung der häufigste Zug, auch wenn natürlich andere Züge möglich sind.
+
+Weiß spielt gern auf 1, weil der Zug mit Schwarz A und Weiß B zusammenwirkt. Nähert sich Schwarz von der rechten Seite her in der Gegend von C an, schließt Weiß die Ecke mit D ab, und (örtlich) ist der Abtausch für Weiß günstiger.
+
+Deshalb ist es meist besser, sich stattdessen in der Gegend von D anzunähern, was bedeutet, dass Weiß die Spielrichtung bis zu einem gewissen Grad vorgeben kann.
+
+Sie können dies als eine Art anti-chinesische Eröffnung für Weiß betrachten.
+
+**Variante 2** (zu Weiß 4)
+
+[v2-2]
+
+Nähert sich Schwarz als Nächstes in der Gegend von 2 an, ist Weiß 3 eine ruhige Antwort. Diese Annäherungen könnten stattdessen auch auf A und B erfolgen.
+
+Die beiden Ecken mit den 3-4-Punkten kann man in dieser Eröffnung als Miai betrachten, und da sich die Spieler beide Ecken teilen, ist diese Eröffnung gut ausbalanciert.
+
+Wenn Sie nicht wollen, dass Schwarz einen großen Rahmen entwickelt, könnte Ihnen diese Eröffnung mit Weiß liegen. Schwarz 2 auf Weiß 3 ist eine weitere Möglichkeit, die wir in Kapitel 6 (Juli) untersuchen werden.
+
+**Variante 3** (zu Weiß 4)
+
+[v2-3]
+
+Da Weiß die Unterstützung von Weiß A hat, mag er lieber mit 3 eine Zange spielen, wie wir in Kapitel 1 (Januar) besprochen haben.
+
+Mit Schwarz 4 ein Taisha-Joseki anzubieten, war früher die beliebteste Fortsetzung für Schwarz, ist aber in letzter Zeit aus der Mode gekommen.
+
+Weiß setzt gewöhnlich mit 5 bis 11 fort und gewinnt so Freiheiten, bevor er mit 13 hinausspringt; der Plan von Schwarz ist es, Kraft zu entwickeln, bevor er auf 14 die Zange spielt.
+
+Weiß 15 und Schwarz 16 sind beide natürlich, und Weiß 17 ist ein Schlüsselpunkt für Angriff und Verteidigung.
+
+Die weiße Gruppe im Zentrum ist stärker, als sie aussieht, weil Weiß später auf B ein Tesuji hat. Das hat dazu beigetragen, dass das Interesse an Schwarz 4 in dieser Eröffnung nachgelassen hat.
+
+**Variante 4** (zu Weiß 4)
+
+[v2-4]
+
+Auf Schwarz 4 zu sondieren, ist eine interessantere und aktivere Strategie. Schwarz entscheidet je nachdem, wie Weiß mit Schwarz 4 umgeht, was mit seinem Stein auf 2 geschehen soll.
+
+Spielt Weiß mit 5 eine Zange, kann Schwarz erwägen, 2 aufzugeben, um 6 und 8 in Sente zu spielen.
+
+Weiß bildet nämlich mit 3 und 5 eine stabile Zwei-Punkt-Erweiterung, was bedeutet, dass es wenig Aussicht gibt, 3 später anzugreifen, nachdem Schwarz 2 herausgezogen hat.
+
+Weiß festigt bis 9 die Ecke, doch bisher stehen alle seine Steine auf der linken Seite. Schwarz entwickelt sich unterdessen mit 6, 8 und 10 rasch.
+
+Schwarz 6 kann auch auf A und 8 auf B stehen, aber 6 auf C ist nach Weiß 9, Schwarz 8 und Weiß D schlechter für Schwarz. Spielt Weiß nach Schwarz 6 auf 9, wehrt sich Schwarz mit D.
+
+**Variante 5** (zu Weiß 4)
+
+[v2-5]
+
+Beantwortet Weiß Schwarz 4 mit Weiß 5 und 7, opfert Schwarz den Stein 2 nicht, wie er es in der vorigen Variante getan hat.
+
+Vielmehr hat Schwarz vor, Weiß mit 8 und 10 niederzudrücken, bevor er mit 12 eine Zange spielt.
+
+Weiß 5 oder 7 könnte auch auf A stehen, doch an der Strategie von Schwarz ändert das nichts Wesentliches.
+
+Sowohl diese Variante als auch die vorige sind für beide Spieler annehmbar, aber man hat das Gefühl, dass hier alles nach dem Plan von Schwarz läuft, weshalb sich viele Spieler lieber gegen diese Entwicklung wehren würden.
+
+**Variante 6** (zu Weiß 4)
+
+[v2-6]
+
+Spielt Weiß auf 3 eine enge Zange, kann Schwarz immer noch mit der Gegenzange auf 4 und der Erweiterung auf 6 tauschen. Weiß sollte die Ecke mit 7 verstärken, und Schwarz hat Sente, um einen großen Punkt wie 8 zu nehmen.
+
+Der Abtausch Schwarz 2 gegen Weiß 7 ist gut für Weiß, doch insgesamt ist es, als wäre die Zugreihenfolge Schwarz 6, Weiß 5, Schwarz 4, Weiß 3, Schwarz 2, Weiß 7, Schwarz 8 gewesen. Weiß ist sehr dick, aber ein wenig langsam.
+
+**Variante 7** (zu Weiß 4)
+
+[v2-7]
+
+Spielt Weiß Tenuki, um einen großen Punkt wie 7 zu nehmen, kann Schwarz seine Steine mobilisieren und mit 8 bis 14 sofort in der Ecke leben.
+
+Wenn sich der Staub legt, bleibt Weiß eine ramponiert aussehende Mauer, der die stabile schwarze Zwei-Punkt-Erweiterung an der unteren Seite gegenübersteht. Da die Treppe für Schwarz günstig ist, gibt auch der Schnittpunkt auf B Anlass zur Sorge.
+
+Spielt Weiß statt Weiß 9 auf Schwarz 10 Atari, sind Schwarz auf Weiß 9, Weiß auf Schwarz 12, Schwarz auf Weiß 11, Weiß A, Schwarz B, Weiß C und Schwarz in der Gegend von D zu erwarten.
+
+Schwarz wird mit beiden Ergebnissen zufrieden sein.
+
+Weitere Zangen wie E oder F bringen Weiß mehr Profit, wenn Schwarz mit 4 und 6 tauscht, was einer der Gründe dafür ist, dass Weiß 3 im heutigen Go selten gespielt wird.
+
+**Variante 8** (zu Weiß 4)
+
+[v2-8]
+
+Die hohe Annäherung auf Schwarz 2 ist in dieser Eröffnung ein weiterer guter Zug und kann leichter zu handhaben sein als die tiefe Ein-Punkt-Annäherung auf Weiß 3.
+
+Mit Weiß 3 Gebiet zu nehmen, ist natürlich, und die ersten Züge des Lawinen-Joseki mit Schwarz 4 bis Weiß 7 zu spielen, ist für beide Spieler eine übliche Fortsetzung.
+
+Leicht mit A fortzusetzen (in der Absicht, als Nächstes mit B eine Formation im chinesischen Stil aufzubauen), führt für Schwarz zu einer beweglichen und raschen Eröffnung.
+
+Schwarz kann auch mit C dem Joseki der großen Lawine folgen, was wahrscheinlich zu einem großräumigen Muster führt, das das linke untere Viertel des Bretts beherrscht.
+
+Für Schwarz wäre es auch natürlich, 4 auf Weiß 7 zu spielen, und die Entscheidung ist Geschmackssache.
+
+**Variante 9** (zu Weiß 4)
+
+[v2-9]
+
+Noch einmal: Wenn Ihnen der Gedanke nicht gefällt, dass Schwarz einen großen Rahmen entwickelt, ist es völlig in Ordnung, sich stattdessen der Ecke unten rechts anzunähern.
+
+Das bewirkt, dass das Brett (möglicherweise) in kleinere Gebiete zerfällt, was für Weiß ein wirksamer Spielplan sein kann, wenn es ein Komi gibt.
+
+Weiß 3 bis Schwarz 6 führt zu einem Tausch, und Weiß kann als Nächstes mit einem der Züge A bis D fortsetzen. Das ist eine andere Partie.
+
+**Variante 10** (zu Weiß 4)
+
+[v2-10]
+
+Eine Zange auf Weiß 3 (oder 11) ist eine weitere Möglichkeit, die Weiß A effizient nutzt. Weiß 3 zielt darauf, sich durch Anlegen auf B unten durch zu verbinden, doch Schwarz 4 durchkreuzt diesen Plan.
+
+Weiß 5 ist interessant, und Weiß entwickelt sich bis 13 rasch. Weiß 5 wurde erstmals 2005 von Sonoda Yuichi 9 Dan gespielt. Seitdem ist der Zug sehr beliebt geworden.
+
+Weiß 5 mit Schwarz auf Weiß 7 zu beantworten, scheint natürlich, doch mit dem weißen Gegen-Hane auf C ist anschließend überraschend schwer umzugehen. Ebenso erlaubt Schwarz 12 Weiß, den vitalen Punkt auf D zu treffen. Schwarz 6 ist also eine robuste Wahl.
+
+Sich auf Weiß 7 zum Rand zu strecken, ist effizienter, als auf E zu strecken, und Schwarz hat als Nächstes viele Wege zu bedenken. Zum Beispiel sind Schwarz 8, D und 10 alle möglich.
+
+Weiß 5 auf Schwarz 12 zu spielen, ist ebenfalls gut, aber Weiß 5 auf C passt nicht zur Eröffnung und führt zu einem veralteten Joseki.
+
+## Freie Ecken sind groß
+
+**Diagramm 4** (Zug 5)
+
+[d2-4]
+
+Da sich Weiß auf Weiß A angenähert hatte, statt die Ecke unten links für sich zu beanspruchen, nahm Schwarz sie sich mit 5. Freie Ecken sind in der Eröffnung oft die größten Punkte auf dem Brett.
+
+Dass Schwarz 5 auf dem 5-3-Punkt steht, Weiß A zugewandt, ist bedeutsam. Schwarz will bald eine Zange gegen Weiß A spielen, vor allem wenn Weiß als Nächstes auf B spielt, und Schwarz 5 steht gut, um eine solche Taktik zu unterstützen.
+
+**Variante 11** (zu Schwarz 5)
+
+[v2-11]
+
+Auch von unten anzulegen, um das Gebiet in der Ecke zu sichern, ist möglich.
+
+Das Hane auf Weiß 2 ist natürlich, und in einer solchen Lage ist es meist gut, auf 4 fest zu verbinden. Obwohl Weiß für seine Gruppe unten rechts noch keine Basis geschaffen hat, ist es sehr groß, die Ecke mit 6 zu nehmen.
+
+Spielt Schwarz als Nächstes mit Schwarz 7 eine Zange gegen die weiße Gruppe unten rechts, kann Weiß auf 8 eine Gegenzange spielen.
+
+Da nun beide Spieler eine nicht stabile Gruppe haben, ist ein laufender Kampf im Zentrum zu erwarten. In diesem Kampf ist keiner der beiden besonders im Nachteil. Denken Sie daran: *Weglaufen macht mit einem Freund mehr Spaß*.
+
+Das wäre eine andere Partie.
+
+**Variante 12** (zu Schwarz 5)
+
+[v2-12]
+
+Weiß 6 folgt dem grundlegenden Go-Sprichwort „Von einer Zwei-Steine-Mauer erweitere um drei“.
+
+Damit schafft sich Weiß eine Basis an der unteren Seite (und vollendet ein Joseki), doch Schwarz kann mit 7 die letzte freie Ecke nehmen.
+
+Schwarz hat in drei Ecken zuerst gespielt; da kann man kaum bestreiten, dass die weiße Eröffnung langsam ist.
+
+Schwarz 7 könnte auch auf A oder B stehen, wenn Schwarz das vorzieht. Spielt Schwarz auf 7, sagt er damit, dass ihm die linke Seite wichtiger ist als die untere.
+
+**Variante 13** (zu Schwarz 5)
+
+[v2-13]
+
+Dringt Weiß mit 8 in die Ecke ein, hat Schwarz vor, Weiß mit Schwarz 9 niederzudrücken und die weiße Stellung an der unteren Seite flach und überkonzentriert zu machen. Schwarz kann später auch B gegen E abtauschen und dann auf F Atari spielen oder auf G anlegen.
+
+Gefällt Weiß dieses Ergebnis nicht, wird er Schwarz nicht mit Weiß 8 daran hindern, die Ecke abzuschließen. Das würde Schwarz A zu einer effizienten Taktik machen, mit der er die Ecke praktisch in einem Zug beansprucht.
+
+**Variante 14** (zu Schwarz 5)
+
+[v2-14]
+
+Auch die hängende Verbindung auf Weiß 4 ist möglich. Sie ist etwas dünner als die feste Verbindung, reicht aber auch weiter zur Ecke unten links.
+
+Diese Variante spielten Choi Cheolhan 9 Dan und Chen Yaoye 9 Dan in der zweiten Partie des Titelkampfs beim 16. China-Korea-Tengen. Choi spielte in jener Partie Weiß 4, und es folgte die Zugfolge bis Schwarz 11.
+
+Schwarz 5 war ein strategischer und beweglicher Zug (A ist auch möglich). Nach Weiß 6 waren die Zwei-Punkt-Erweiterung auf 10 und das Anlegen auf Schwarz 11 Miai für Schwarz.
+
+Diese Eröffnung ist für beide Spieler annehmbar.
+
+## Wechsle nicht mitten im Strom die Pferde
+
+**Diagramm 5** (Züge 6–8)
+
+[d2-5]
+
+Da Schwarz auf Weiß A nicht (örtlich) geantwortet hatte, war es natürlich, mit dem Anlegezug auf 6 ein Stück aus der Ecke herauszubeißen. Schwarz vollendete seinen Eckabschluss auf 7, und Weiß nahm mit 8 einen großen Punkt, doch das war ein fragwürdiger Zug. Statt auf der linken Seite zu spielen, hätte Weiß fortsetzen sollen, was er unten rechts begonnen hatte. Nach Weiß 8 wurde die Eröffnung für Schwarz etwas günstiger.
+
+**Variante 15** (zu Weiß 6)
+
+[v2-15]
+
+Dringt Weiß auf 1 in die Ecke unten links ein, tauscht Schwarz mit 2 bis Weiß 5 Gebiet gegen Kraft ein. Diese Abtäusche geben dem schwarzen Zangenangriff auf 6 Rückhalt.
+
+Schwarz sollte sich nicht allzu viele Sorgen darüber machen, dass er Weiß in der Ecke unten links Bargeld überlässt, denn Weiß A liegt innerhalb der schwarzen Einflusssphäre, sodass Schwarz in diesem Teil des Bretts mit einem Ertrag aus seiner Investition rechnen kann.
+
+**Variante 16** (zu Weiß 8)
+
+[v2-16]
+
+In der Ecke unten rechts weiterzuspielen, wäre für Weiß besser.
+
+Spielt Schwarz Tenuki, wie unten rechts, kann Weiß entweder auf 1 oder auf A fortsetzen.
+
+Nach Weiß 3 kann Weiß B und C als Miai betrachten, und die Eröffnung ist ausgeglichen.
+
+## Strategie sticht immer Taktik
+
+**Diagramm 6** (Züge 9–11)
+
+[d2-6]
+
+Gu kehrte mit Schwarz 9 bis 11 in die Ecke unten rechts zurück, und die Eröffnung war schon etwas günstiger für Schwarz. Schwarz 11 ist ein relativ moderner Zug, der beide Gruppen unten rechts vorläufig in einer stabilen Lage zurücklässt.
+
+Aus der Sicht von Weiß sind seine drei Steine sicher, weil A und B Miai sind. Aus der Sicht von Schwarz provoziert ein Zug 11 auf C Weiß B, und Schwarz endet trotzdem in Gote, wenn er seine Form auf D vollendet.
+
+Dieser bewegliche, temporeiche Zug veranschaulicht das Prinzip, dass die Strategie auf dem ganzen Brett immer Vorrang vor der örtlichen Taktik haben muss. Eine Taktik, die keiner umfassenderen Strategie dient, ist hohl und womöglich verheerend.
+
+**Variante 17** (zu Schwarz 11)
+
+[v2-17]
+
+Spielt Schwarz auf 1, erweitert Weiß gern auf 2, ganz im natürlichen Spielfluss.
+
+Weiß 2 begrenzt das Potenzial des (markierten) schwarzen Eckabschlusses unten links; deshalb will Schwarz Weiß nach Möglichkeit keinen Anlass geben, dort zu spielen.
+
+Schwarz würde als Nächstes gern den großen Punkt auf 3 nehmen, doch dann kann Weiß die rechte Seite entwickeln, während er mit 4 bis 8 angreift.
+
+Bis Weiß 16 ist das Ergebnis für Weiß etwas besser.
+
+Schwarz könnte auch statt 3 mit A Form machen, doch dann würde Weiß sein Sente nutzen, um sich auf B anzunähern. Beide Ergebnisse sind für Weiß zufriedenstellend.

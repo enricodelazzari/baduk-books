@@ -1,0 +1,323 @@
+# März (2): Eine taktische Annäherung
+
+**Diagramm 5** (Züge 9–12)
+
+[d3-5]
+
+Sich unten mit Schwarz 9 auf Weiß 12 anzunähern, ist häufiger, doch Lee entschied sich, Weiß mit Schwarz 9 zu reduzieren.
+
+Schwarz 11 war eine taktische Annäherung an die Eröffnung. Schwarz könnte mit 11 auch auf A oder B fortsetzen, was einfacher wäre. Eine weitere mögliche Taktik ist es, Schwarz 11 auf Weiß 12 zu spielen, worauf Weiß auf Schwarz 11 und Schwarz C folgen.
+
+**Variante 23** (zu Weiß 10)
+
+[v3-23]
+
+Die Zange auf Weiß 1 ist eine andere Strategie.
+
+Dies ist ein bekanntes Joseki, und das Ergebnis ist für beide Spieler zufriedenstellend, doch wir können davon ausgehen, dass Lee stattdessen mit Schwarz 6 auf A zum Zentrum drücken würde.
+
+Verglichen mit der Form in der nächsten Variante ist die schwarze Stellung in der Ecke dünner, mit etwas weniger Gebiet, und Züge im Bereich von B sind eine mögliche Bedrohung für Schwarz.
+
+Allerdings ist auch die weiße Außenstellung dünner; so hat jedes der beiden Joseki sein Für und Wider.
+
+Gerät Schwarz später in der Ecke in Schwierigkeiten oder wird sein Raum auf der linken Seite eng, kann er auf C anlegen, um seinen Augenraum zu erweitern. Weiß antwortet auf C gewöhnlich auf D, denn spielt er auf E Hane, ist mit dem schwarzen Kreuzschnitt auf D schwer fertigzuwerden.
+
+**Variante 24** (zu Weiß 10)
+
+[v3-24]
+
+Nach Weiß 1 bis 5 können wir erwarten, dass Schwarz mit 6 zum Zentrum drückt. Dieser Zug ist in dieser Lage angemessener.
+
+Die Züge von Weiß 1 bis 17 bilden ein weiteres Joseki, doch das Ergebnis ist für Schwarz etwas besser als in der vorigen Variante.
+
+Das liegt daran, dass Schwarz später entweder mit A oder mit B in die obere Seite eindringen kann. A untersuchen wir in Kapitel 7 (August).
+
+Nach Weiß 17 kann Schwarz Sente nehmen und sein Moyo auf der unteren Seite entwickeln.
+
+**Variante 25** (zu Weiß 12)
+
+[v3-25]
+
+Weiß könnte auch erwägen, mit Weiß 1 eine Zange gegen Schwarz A (11 in der Partie) zu spielen.
+
+Nach den Zügen bis Schwarz 8 hat Schwarz jedoch gute Fortsetzungen auf B und 10, und die Züge bis 12 sind für Schwarz spielbar.
+
+Die Folge von Schwarz 2 bis 8 ist Teil eines veralteten Josekis, und Weiß würde das Joseki gewöhnlich vollenden, indem er 9 als Atari auf C spielt.
+
+Das örtliche Ergebnis nach C gilt als etwas besser für Weiß, weil Weiß dick ist und eine spätere Annäherung auf Weiß D kraftvoll sein wird.
+
+Bedenken Sie aber, dass das Brett groß ist: Vollendet Weiß das Joseki auf C, gleitet Schwarz gern auf B. Weiß 9 in dieser Variante verhindert das, doch Schwarz ist dennoch zufrieden.
+
+**Variante 26** (zu Weiß 12)
+
+[v3-26]
+
+Weiß 1 wird oft in Vorgabepartien gespielt, weil der Zug gleichzeitig eine Zange gegen A und B bildet und Schwarz daran hindert, auf der linken Seite eine ideale Formation aufzubauen.
+
+Das sieht zunächst wie eine ausgezeichnete Taktik aus, doch die praktische Erfahrung zeigt, dass es ihr an Schärfe fehlt.
+
+Schwarz antwortet mit 2 bis 14, und nachdem Weiß Schwarz mit Weiß 15 eingekreist hat, kann sich Schwarz mit 16 rasch entwickeln.
+
+Der schwarze Stein auf A ist noch immer leicht, und dieses Ergebnis ist gut für Schwarz.
+
+Wenn Sie die Taktiken rund um die Sternpunkt-Ecken eingehend studieren, werden Sie feststellen, dass *Sternpunkte enge Zangen mögen*, nämlich (in den meisten Fällen) eine Ein- oder Zwei-Punkt-Zange. Darauf gehen wir in Kapitel 6 (Juli) näher ein.
+
+**Variante 27** (zu Weiß 12)
+
+[v3-27]
+
+Weiß könnte erwägen, die Zange auf 13 zu spielen, um die vorige Variante zu vermeiden, doch Schwarz 14 ist ein Schlüsselpunkt der Kraft, und Schwarz kann mit 18 zum Gegenangriff übergehen.
+
+In der vorigen Variante besetzte Weiß den Schlüsselpunkt der Kraft auf Schwarz 14 und verband Weiß 1 mit dem Rest seiner Gruppe. Außerdem kreiste er Schwarz ein, was gewöhnlich künftigen Profit verspricht, selbst wenn eine Gruppe nicht gefangen werden kann.
+
+In dieser Variante steht Weiß 1 isoliert da und wird angegriffen, und Weiß hat keine ausreichende Entschädigung.
+
+**Variante 28** (zu Weiß 12)
+
+[v3-28]
+
+Wie wir in Kapitel 2 (Februar) gesehen haben, ist es oft eine einfache und wirkungsvolle Strategie, auf die weiße Zange mit 1 zu antworten, indem man mit Schwarz 2 einen Tausch anbietet.
+
+In diesem Fall ist das jedoch zu einfach und überlässt Weiß die Initiative. Das heißt, es ist in dieser Lage eine schlechte Strategie.
+
+Die Züge von Weiß 1 bis Schwarz 10 folgen dem grundlegenden Joseki, doch die schwarzen Steine auf A und B bleiben verlassen zurück.
+
+Statt das Honte auf C zu spielen, kickt Weiß mit 11 gegen Schwarz A und besetzt, falls Schwarz sich auf 12 streckt, mit Weiß 13 den vitalen Punkt. Dieses Ergebnis ist gut für Weiß.
+
+Denken Sie daran, nach Wegen zu suchen, wie Ihre Steine zusammenarbeiten, so wie es Schwarz in der vorigen Variante getan hat.
+
+**Variante 29** (zu Weiß 12)
+
+[v3-29]
+
+Auch die tiefe Zange auf Weiß 1 ist denkbar. Sie versucht etwas energischer, Schwarz den Augenraum zu nehmen, doch dafür ist es später auch schwerer, ins Zentrum zu ziehen.
+
+Die Züge bis Schwarz 10 sind zu erwarten; danach ist schwer zu sagen, wer wen angreift. Dieses Ergebnis ist für Schwarz annehmbar.
+
+Drückt Schwarz später auf A, spielt Weiß B bis F und tauscht 3 und 5 gegen Schwarz 2 und etwas Gebiet.
+
+## Der Fuji ist ein Vulkan
+
+**Diagramm 6** (Züge 13–18)
+
+[d3-6]
+
+Schwarz 13 und die markierten Steine vollendeten eine ideale Formation, die als Berg Fuji bekannt ist. Dennoch war Weiß froh, oben und unten spielen zu können, und die Eröffnung bis 16 war gut ausbalanciert.
+
+Obwohl die Fuji-Formation gefällig aussieht, ist sie in Wirklichkeit noch ziemlich schwach. Weiß kann die Form später leicht mit Zügen wie A, B, C oder D stören. Streng genommen ist der Fuji noch immer ein aktiver Vulkan.
+
+Weiß 14 auf der unteren Seite zu spielen, bewährte sich in dieser Eröffnung. Weiß könnte stattdessen auch auf E spielen, doch 14 in der Partie war praktischer und machte es Weiß leichter, das Gebiet unten zu beanspruchen.
+
+Die linke und die rechte Seite hatte Schwarz besetzt, während Weiß die obere und die untere nahm. Eine solche Eröffnung, in der die Spieler einfach alle großen Punkte nehmen, ist ziemlich langweilig. In Partien von Spitzenprofis sieht man solche Eröffnungen selten, weil diese gewöhnlich versuchen, die Pläne des anderen zu durchkreuzen, und aktiver spielen.
+
+Schwarz 17 war der erste Kontaktzug der Partie. Lee Sedol war bereit zum Kampf, und Gu Li hatte nun mehrere Möglichkeiten. Ruhig auf Weiß 18 zu strecken, war die beste Antwort.
+
+**Variante 30** (zu Weiß 18)
+
+[v3-30]
+
+Da die weiße Form an der oberen Seite ebenfalls dem Fuji ähnelt, geben Ihnen die folgenden Varianten eine Vorstellung davon, wie sich eine solche Formation stören lässt. Auf dieses Thema kommen wir später in der Partie noch einmal zurück.
+
+Spielt Weiß Hane auf 1, sind die Züge bis Schwarz 8 zu erwarten. Diese Variante ist für beide Spieler denkbar.
+
+Als Nächstes kann Weiß erwägen, auf Schwarz 2 zu verbinden oder auf A Atari zu spielen ...
+
+**Variante 31** (zu Weiß 18)
+
+[v3-31]
+
+Mit Weiß 9 zu verbinden, ist etwas passiv.
+
+Schwarz wird Weiß A gern in einer Treppe fangen.
+
+**Variante 32** (zu Weiß 18)
+
+[v3-32]
+
+Das Atari mit Weiß 9 ist in diesem Fall der richtige Zug für Weiß, und das Ergebnis bis 13 ist für beide Seiten spielbar.
+
+Allerdings ...
+
+**Variante 33** (zu Weiß 18) – 13 auf a
+
+[v3-33]
+
+Auf Schwarz 12 zu antworten, ist in dieser Partie besser für Schwarz.
+
+Spielt Schwarz so, kann er unten zwei Züge hintereinander machen, während Weiß das Ko auflöst.
+
+Diese Variante ist gut für Schwarz.
+
+**Variante 34** (zu Weiß 18)
+
+[v3-34]
+
+Auch mit Weiß 5 zum Zentrum zu drücken, ist für Weiß denkbar.
+
+Im Allgemeinen ist es gute Technik, auf der Seite zu drücken, auf der Ihr Schnittstein steht, und nicht auf A. Eine eiserne Regel ist das allerdings nicht.
+
+Schwarz kann mit 10 und 12 eine Mauer im Zentrum bauen, und das wirkt gut mit seinem vorhandenen Moyo zusammen.
+
+Dies ist in dieser Eröffnung keine gute Strategie für Weiß.
+
+**Variante 35** (zu Weiß 18) – 19 auf 12
+
+[v3-35]
+
+Das Atari mit Weiß 9 ist ein Fehler, weil Schwarz 12 ein geschicktes Opfer-Tesuji ist.
+
+Das Ergebnis nach Weiß 19 (auf Schwarz 12) ist für Weiß schrecklich, weil Schwarz im Zentrum stark und kraftvoll wird, und das in Sente.
+
+Versucht Weiß, sich statt mit 15 mit dem leeren Dreieck auf Schwarz 16 zu wehren, kommt er durch Schwarz auf Weiß 15 und 17 und durch Schwarz A in eine schwierige Lage.
+
+**Variante 36** (zu Weiß 18)
+
+[v3-36]
+
+Mit Weiß 5 zu verbinden, ist in diesem Fall keine gute Wahl.
+
+Bis Weiß 9 hat Schwarz die obere Seite wirkungsvoll und in Sente abgeriegelt und kann mit 10 ein tiefes Moyo auf der rechten Seite entwickeln.
+
+Lässt Weiß 9 aus und nimmt Sente, um die rechte Seite vorbeugend zu reduzieren, kann Schwarz jederzeit mit Schwarz A, Weiß 9 und Schwarz B ein Ko beginnen.
+
+Für Schwarz ist das ein Picknick-Ko. Der Verlust des Kos wird der schwarzen Stellung nicht ernsthaft schaden, während Weiß sehr darunter leidet, wenn er es verliert – eine sehr schlechte Nachricht für Weiß.
+
+Nach Schwarz 10 kann Schwarz es darauf absehen, später auf C zu spielen.
+
+## Nutze deine Kraft zum Eindringen
+
+**Diagramm 7** (Züge 19–35)
+
+[d3-7]
+
+Schwarz 21 war nach 19 und Weiß 20 das richtige Haengma. Streckt Schwarz einfach auf Weiß 28, spielt Weiß Hane auf A, und der Abtausch von 20 gegen Schwarz auf Weiß 28 ist gut für Weiß.
+
+Das schwarze Treib-Tesuji mit 23 ist gewöhnlich gute Technik, doch in dieser Partie wäre es besser gewesen, einfach auf 25 zu spielen. Schwarz 31 sicherte das Gebiet in der Ecke und verringerte zugleich die weiße Dicke über dem Zentrum.
+
+Das große schwarze Gebiet in der Ecke mag gut aussehen, doch das Gesamtergebnis war gut für Weiß. Weiß wurde oben sehr dick und kraftvoll, und das machte die markierten schwarzen Steine dünn.
+
+Weiß nutzte seine neu gewonnene Kraft, um mit 32 einzudringen. Nach Schwarz 33 war Weiß 34 ein gewandter Zug, und Schwarz 35 war natürlich.
+
+Die Invasion auf der linken Seite war nicht dringend, weil es sowohl auf B als auch auf C Schwächen gab, die Schwarz nicht effizient mit einem einzigen Zug beheben konnte.
+
+Der schwarze Bereich unten rechts war dagegen fast vollendet, und wie wir bereits wissen, dringt man am besten ein, kurz bevor ein Gebiet fertig ist.
+
+**Variante 37** (zu Schwarz 19)
+
+[v3-37]
+
+Das schwarze Hane auf A (19 in der Partie) war geschickt.
+
+Der Schulterzug mit Schwarz 1 ist zu gewöhnlich, und Weiß 2 und 4 werden zu einer kraftvollen Kombination.
+
+Als Nächstes sind B und C Miai für Weiß. Schwarz kann nach Weiß 4 kein anständiges Ergebnis mehr erzielen.
+
+**Variante 38** (zu Weiß 20)
+
+[v3-38]
+
+Schneidet Weiß mit 1, ist die Variante bis Schwarz 16 zu erwarten, und das Ergebnis ist ausgeglichen. Gu mag jedoch gedacht haben, dass das schwarze Gebiet in der Ecke zu groß ist.
+
+Biegt Weiß auf A, statt 11 zu spielen, spielt Schwarz auf B ein doppeltes Hane, und das Ergebnis ähnelt Variante 35 (die gut für Schwarz war).
+
+Spielt Weiß statt mit 1 das Hane auf 15, so sind Schwarz auf Weiß 1, Weiß C, Schwarz 6 und Weiß auf Schwarz 14 zu erwarten, wonach Schwarz gern auf D kickt, um Weiß E anzugreifen.
+
+**Variante 39** (zu Schwarz 23)
+
+[v3-39]
+
+Drückt Schwarz einfach mit 1 zum Rand, streckt sich Weiß auf 2, und Schwarz kann die Ecke mit dem Hane auf 3 sichern.
+
+Dieses Ergebnis ist für Schwarz besser als die tatsächliche Partie, weil Weiß oben nicht so dick wird.
+
+Statt mit Schwarz 1 einfach auf A zu verbinden, wäre *zu* simpel, weil Weiß mit einem eleganten Kosumi auf B am Rand entlang verbinden kann.
+
+**Variante 40** (zu Schwarz 35)
+
+[v3-40]
+
+Kommen wir zur weißen Invasion: Verbindet Schwarz mit 1 (statt 35 in der Partie), kann Weiß die Folge von 2 bis 10 spielen und so ein zufriedenstellendes Ergebnis erreichen.
+
+Beachten Sie unbedingt, wie die schwarze Ecke schwach wird, nachdem das weiße Kosumi mit 8 Schwarz die Basis genommen hat.
+
+Das ist für Schwarz etwas unbequem, weil es Schnittpunkte auf A und B gibt.
+
+**Variante 41** (zu Schwarz 35)
+
+[v3-41]
+
+Blockt Schwarz auf 1, schafft Weiß mit 2 Schwächen, bevor er mit 4 bis 10 lebt.
+
+Der Schnittpunkt auf A wäre für Schwarz lästig, daher wählte Lee diese Variante nicht.
+
+Statt mit 10 kann Weiß auch zuerst auf B Atari spielen, doch Schwarz C würde Schwarz unten stärker machen und Weiß im Bereich von D dünner zurücklassen.
+
+## Im Kampf gibt es keine Zwangszüge
+
+**Diagramm 8** (Züge 36–37)
+
+[d3-8]
+
+Weiß 36 war ein ungewöhnlicher und interessanter Zug. Anscheinend wollte Schwarz 37 in Sente gegen A abtauschen, bevor er auf B spielte. In Schwarz 37 lag ein Hauch von Zwangszug oder fragendem Zug.
+
+Hat ein Kampf jedoch erst richtig begonnen, kann man sich nicht auf Zwangszüge verlassen; man kann nur einen Tausch anbieten.
+
+**Variante 42** (zu Weiß 36)
+
+[v3-42]
+
+Verbindet Weiß einfach auf 1, was normal ist, kann Schwarz bis Weiß 9 Sente nehmen und seine Stellung auf der linken Seite mit Schwarz 10 verstärken.
+
+Spielt Weiß später Hane auf A, blockt Schwarz auf B und hat es dabei auf C abgesehen. Das heißt, die schwarze Ecke ist stärker und hat mehr Augenraum als in Variante 40.
+
+Gu schien diese Variante nicht zu gefallen, und so spielte er stattdessen auf D (Weiß 36 in der Partie).
+
+**Variante 43** (zu Schwarz 37)
+
+[v3-43]
+
+Antwortet Schwarz auf Weiß A mit der Verbindung auf Schwarz 1, führen die Züge bis Weiß 8 durch Zugumstellung zu der Form, die wir in Variante 40 gesehen haben.
+
+Diese Variante ist für Weiß besser, als Weiß A auf B zu spielen (wie oben), weil die schwarze Basis ausgehöhlt worden ist.
+
+Spielt Schwarz nun Hane auf C, kann Weiß auf D antworten, was schärfer ist als in der vorigen Variante.
+
+Darauf hofft Weiß.
+
+**Variante 44** (zu Schwarz 37)
+
+[v3-44]
+
+Statt auf A (Schwarz 37) hätte Lee auf 1 spielen sollen.
+
+Tauscht Weiß die Züge bis Schwarz 7 ab und legt dann mit Weiß 8 an, kann sich Schwarz mit 9 und 11 wehren.
+
+Auf diese Weise kann Schwarz mit Hilfe seines Steins auf Schwarz 1 die markierten weißen Steine fangen.
+
+**Variante 45** (zu Schwarz 37)
+
+[v3-45]
+
+Für Weiß ist es die richtige Zugreihenfolge, zuerst mit Weiß 2 zum Zentrum zu drücken.
+
+Spielt Schwarz Hane auf 3, funktioniert der Anlegezug auf Weiß 4 wieder.
+
+Weiß wird mit diesem Ergebnis zufrieden sein, das den Varianten 40 und 43 ähnelt.
+
+**Variante 46** (zu Schwarz 37)
+
+[v3-46]
+
+Wehrt sich Schwarz dennoch mit dem Hane auf 5, opfert Weiß seine Steine mit den Zügen bis 10.
+
+Dieses Ergebnis ist für Weiß spielbar, weil Weiß die schlechten Abtäusche von A bis D vermieden hat, die wir in der vorigen Variante gesehen haben.
+
+**Variante 47** (zu Schwarz 37)
+
+[v3-47]
+
+Mit Schwarz 3 zu tauschen, ist die richtige Strategie für Schwarz.
+
+Weiß zieht mit 4 und 6 ins Zentrum, doch das Gesamtergebnis ist für Schwarz nicht schlecht.
+
+Schwarz hat Sente, um die linke Seite auf A zu verstärken.

@@ -1,0 +1,273 @@
+# Januar (6): Das schlaue Kaninchen hat drei Löcher
+
+**Diagramm 28** (Züge 140–156)
+
+[d1-28]
+
+Weiß 140 sollte die Schwäche auf A decken und zugleich Schwarz oben unter Druck setzen, war aber zu dünn.
+
+Schwarz 141 und 143 bildeten eine kraftvolle Kombination. Weiß blieb nichts anderes übrig, als sich auf 142 zu verbinden.
+
+Weiß 144 war jedoch ein wunderbares Tesuji, und der weiße Drache im Zentrum entkam durch einen verborgenen Tunnel. Dieser Zug war ein Musterbeispiel für das chinesische Sprichwort „Das schlaue Kaninchen hat drei Löcher“. Mit anderen Worten: Gewöhnlich hält man das Gleichgewicht, indem man zwei etwa gleichwertige Möglichkeiten vorbereitet (zwei Pläne zu Miai macht), idealerweise aber sollte man sich auch eine Fluchtluke schaffen, um sich zu retten, falls etwas schiefgeht.
+
+Spielt Weiß stattdessen 144 auf 146, streckt Schwarz auf Weiß 144, und die weiße Gruppe verliert an Beweglichkeit.
+
+Die Sente-Verbindung auf Schwarz 151 war der Trumpf, den Schwarz noch im Ärmel hatte. Die Verteidigung auf Weiß 152 schützte den Schnittpunkt auf B und beschädigte die schwarze Ecke, aber als Ausgleich konnte Schwarz mit 155 leben. Indessen war der weiße Drache im Zentrum immer noch in Gefahr. Weiß kann auf C kein Netz spielen, weil Schwarz D die Punkte E und F zu Miai macht.
+
+Das Hane auf Weiß 156 sieht so aus, als sei es gespielt worden, um mehr Bedenkzeit zu gewinnen. Gu Li muss ungefähr in diesem Stadium ins Byo-yomi gekommen sein, aber die Partie war ohnehin praktisch vorbei.
+
+**Variante 127** (zu Weiß 140)
+
+[v1-127]
+
+Auf Weiß 3 zu erweitern, scheint immer noch das Beste zu sein, doch nun muss Weiß zuerst 1 gegen Schwarz 2 abtauschen.
+
+Wie wir gesehen haben, kann Schwarz bis 14 zwei Augen machen, und Weiß lebt mit 15. Indem er auf diese Weise lebt, versucht Weiß, das Aji von Weiß A so gut wie möglich zu bewahren.
+
+Schwarz liegt immer noch in Führung, doch diese Variante ist für Weiß besser als die Partie.
+
+**Variante 128** (zu Weiß 140)
+
+[v1-128]
+
+Streckt Weiß stattdessen auf 5, kann Schwarz immer noch bis 14 leben. Weiß 5 und Schwarz 12 sind Miai für Schwarz.
+
+Und weiter ...
+
+**Variante 129** (zu Weiß 140)
+
+[v1-129]
+
+Weiß 15 und 17 bilden eine gute Kombination, die Weiß hilft, seine Gruppe zu stabilisieren, und Weiß lebt bis 23.
+
+Auch dieses Ergebnis ist für Weiß besser als die Partie, und Weiß holt noch immer auf.
+
+Allerdings wird Weiß es bereuen, Schwarz bei der Verstärkung der Ecke oben links geholfen und dadurch Weiß A ausgelöscht zu haben.
+
+**Variante 130** (zu Weiß 140)
+
+[v1-130]
+
+Spielt Weiß auf 5 Hane von unten, tauscht Schwarz trotzdem 6 und 8 ab.
+
+Danach sind A und B Miai für Schwarz; deshalb ist Weiß 5 keine gute Idee für Weiß.
+
+**Variante 131** (zu Weiß 140) – 6 auf a
+
+[v1-131]
+
+Am liebsten würde Weiß auf alle anderen Abtäusche verzichten und sofort auf 1 spielen.
+
+Leider ist das schwarze Atari auf 2 scharf. Nachdem Schwarz auf 6 (a) verbunden hat, sind Weiß 7 und Schwarz 8 Miai.
+
+Als Nächstes macht der Schnitt auf Schwarz 8 A und B zu Miai, das heißt, die markierten weißen Steine werden gefangen.
+
+**Variante 132** (zu Schwarz 141)
+
+[v1-132]
+
+Weiß spielte auf Weiß A, damit er Schwarz 1 mit Weiß 2 und 4 beantworten konnte. Wählt Schwarz diese Variante, kann er bis 7 die markierten Steine fangen.
+
+Da jedoch die weiße Gruppe oben stärker geworden ist, kann Weiß mit 8 und 10 die Ecke oben links retten.
+
+Danach gibt es viele mögliche Varianten, doch Weiß kann als Nächstes auf C oder D abzielen und wird in der Ecke etwas zustande bringen.
+
+Genau das will Weiß.
+
+**Variante 133** (zu Weiß 142)
+
+[v1-133]
+
+Beantwortet Weiß das Peep auf Schwarz A (141) mit Weiß 1, sondiert Schwarz auf 2.
+
+Antwortet Weiß mit 3 und 5, kann Schwarz seine Freiheiten so weit vermehren, dass er mit 6 und 8 durchstoßen und schneiden kann.
+
+Die Züge bis Schwarz 24 führen zu einem Fangwettlauf zwischen den markierten Gruppen, den Schwarz gewinnt.
+
+Statt Schwarz 6 kann Schwarz auch auf Weiß B bis D spielen (wie wir in Variante 131 gesehen haben), falls er sich über den Ausgang des Fangwettlaufs nicht sicher ist.
+
+**Variante 134** (zu Weiß 142)
+
+[v1-134]
+
+Verbindet Weiß stattdessen auf 3, kann Schwarz 4 bis 10 spielen.
+
+Die Verteidigung auf Weiß 11 ist notwendig, um zu verhindern, dass Schwarz selbst auf Weiß 11 spielt. So hat Schwarz Zeit, sich auf 12 zu verstärken.
+
+Weiß 13 scheint zunächst ein starker Konter zu sein, doch Schwarz kann auf 14 schneiden.
+
+Die weißen Schnittsteine werden bis Schwarz 22 gefangen. Spielt Weiß auf A Atari, verbindet Schwarz auf B und macht C und D zu Miai.
+
+## Die Gier nach dem Sieg raubt den Sieg
+
+**Diagramm 29** (Züge 157–174)
+
+[d1-29]
+
+Weiß 162 war ein kluges Tesuji, mit dem Weiß versuchte, in Sente ein Auge zu machen, doch Schwarz 163 war die richtige Antwort.
+
+Schwarz konnte seine Stellung oben links mit 167 vollenden. Beide Spieler hatten hier spielen wollen, seit Weiß auf Weiß A angelegt hatte, doch nie hatte die Zeit gereicht. Endlich fand Schwarz eine natürliche Gelegenheit, 167 beim Angreifen in Sente zu spielen. Statt zu versuchen, die weiße Gruppe zu fangen, sicherte sich Schwarz einen klaren Gebietsvorsprung und ließ Weiß ein wenig Spielraum.
+
+Die Zugfolge von Weiß 168 bis 174 war die einzige Möglichkeit, die weiße Gruppe zu retten. Der riesige weiße Drache war endlich in Sicherheit (B und C sind Miai), aber man braucht nichts zu fangen, wenn man ohnehin klar vorn liegt.
+
+**Variante 135** (zu Schwarz 163)
+
+[v1-135]
+
+Beantwortet Schwarz Weiß A mit Schwarz 1, kann Weiß mit 2 bis 10 leben.
+
+Später wird Weiß in Sente auf B spielen können, denn der Zug droht, mit C fortzusetzen.
+
+Wenn Sie diese Variante mit der Partie vergleichen, werden Sie sehen, dass sie für Weiß besser ist.
+
+**Variante 136** (zu Schwarz 165)
+
+[v1-136]
+
+Verstärkt sich Schwarz auf 1, ohne zuvor 5 gegen A abzutauschen (165 und Weiß 166 in der Partie), kann Weiß auf 2 ein Netz bilden.
+
+Schwarz kann nicht auf A schneiden, weil Weiß auf B Atari spielt; so steckt die markierte schwarze Gruppe plötzlich in großen Schwierigkeiten, und die Partie ist gedreht.
+
+Als Nächstes ...
+
+**Variante 137** (zu Schwarz 165) – 11 auf a
+
+[v1-137]
+
+Fährt Schwarz fort, indem er auf 7 schneidet, spielt Weiß 8 bis 12.
+
+Schwarz kann auf 13 schneiden und kämpfen, doch Weiß 14 bis 18 ist eine ausgezeichnete Fortsetzung, und die markierte schwarze Gruppe wird gefangen, nachdem Weiß mit 18 lebt.
+
+Spielt Schwarz A statt 15, folgen Weiß auf Schwarz 15, Schwarz B und Weiß C. Die markierten schwarzen Steine sterben trotzdem.
+
+**Variante 138** (zu Weiß 174)
+
+[v1-138]
+
+Spielt Weiß auf 1 Atari (statt auf Schwarz 2 zu verteidigen), ist Schwarz 2 scharf, und der markierte weiße Drache stirbt bis Schwarz 6.
+
+Spielt Weiß statt Weiß 3 auf Schwarz 6, spielt Schwarz auf Weiß 5, und Weiß stirbt trotzdem.
+
+## Schmiede das Eisen, solange es heiß ist
+
+**Diagramm 30** (Züge 175–200)
+
+[d1-30]
+
+*Verschiebt nichts: Zögern nimmt ein schlimmes Ende; hinein und ruft: „Der Dauphin!“ alsobald, und dann erschlagt die Wachen.*
+
+—William Shakespeare, *Heinrich VI., Teil 1, Akt 3, Szene 2*
+
+*Anmerkung zu dieser Ausgabe: Das Originalbuch sagt nicht, um welchen der drei Teile von Heinrich VI. es sich handelt.*
+
+Schwarz 175 begann eine Endspielfolge in Sente, und Weiß zog es vor, Schwarz D zu schlagen, statt auf Weiß 188 zu blocken.
+
+Ohne Zeit zu verlieren, schlichen sich die schwarzen Verschwörer, als Bauern verkleidet, in die weiße Stadt unten ein. Dann versetzten sie mit Schwarz 183 von innen den Gnadenstoß. Weiß konnte die zwei Steine nicht schlagen, weil A und B Miai waren, sodass die Verstärkung auf 184 nötig wurde.
+
+Schwarz 187 war ein weiterer Endspielzug in Sente. Nachdem Weiß bis 190 verteidigt hatte, lag der größte Zug für Schwarz auf A, doch im Schnitt auf C steckte für Weiß noch etwas Aji, weshalb Lee sich stattdessen mit Schwarz 191 verstärkte.
+
+Weiß lebte oben rechts, weil er auf Schwarz D und E Augen hatte. Versucht Schwarz, Weiß mit F zu fangen, macht Weiß G bis I die Punkte J und K zu Miai.
+
+*Anmerkung zu dieser Ausgabe: Im Originalbuch ist der Punkt J dieses Diagramms als zweites G gedruckt, und im Text steht „Miai von G und K“.*
+
+Nach Weiß 192 musste sich Schwarz mit 195 unten durch verbinden. Er tauschte Schwarz 193 gegen Weiß 194 in Sente ab, weil er vorhatte, bald auf B Atari zu spielen und aus den markierten Steinen die letzten Tropfen herauszupressen. Wenn man Steine opfert, sollte man versuchen, so viel Nutzen wie möglich aus ihnen zu ziehen, bevor sie vom Brett genommen werden.
+
+Schwarz lag auf dem Brett um etwa 15 Punkte vorn (ohne Komi). Sicher zu spielen, war deshalb in diesem Stadium die beste Politik.
+
+**Variante 139** (zu Weiß 184)
+
+[v1-139]
+
+Spielt Weiß Tenuki (z. B. 1), statt auf 3 zu verteidigen, greift Schwarz mit 2, 4 und 6 an.
+
+Unten rechts Augen zu machen, ist schwerer, als es aussieht; deshalb stirbt die markierte weiße Gruppe nach Schwarz 8.
+
+**Variante 140** (zu Weiß 184)
+
+[v1-140]
+
+Sich mit Weiß 7 zu wehren, ändert nichts, denn Schwarz kann sich trotzdem auf 8 unten durch verbinden.
+
+Denken Sie daran, dass Schwarz in Sente auf A spielen kann!
+
+Weiß ist immer noch in Schwierigkeiten.
+
+## Kannst du nicht fangen? Denk ans Endspiel
+
+**Diagramm 31** (Züge 201–250) – 234 auf 225
+
+[d1-31]
+
+Schwarz 209 gegen Weiß 210 abzutauschen, war in diesem Stadium ungewöhnlich, doch das ist der Spielstil von Lee Sedol. Selbst im Endspiel denkt er an vitale Punkte.
+
+Weiß 222 war ein elegantes Endspiel-Tesuji. Weiß dürfte die Stellung unten rechts schon früher analysiert und geschlossen haben, dass Schwarz nicht zu fangen war.
+
+Wenn das geschieht, sollte man in Gedanken den Blick von Leben und Tod auf die Möglichkeiten im Endspiel umstellen.
+
+In diesem Fall konnte Weiß bis 237 immer noch in Sente die schwarze Ecke bedrängen und das schwarze Gebiet verkleinern. Wer immer darauf beharrt, Steine fangen zu wollen, verliert oft Punkte, wer aber auch an das Endspiel denkt, entdeckt andere Möglichkeiten.
+
+Eine Gruppe so zu schikanieren, dass sie gerade noch Augen macht, ist fast so befriedigend, wie sie zu fangen.
+
+Bevor Schwarz auf Schwarz 237 verteidigte, tauschte er 235 gegen Weiß 236 in Sente ab. Weiß musste antworten, weil Schwarz 235 drohte, zu schneiden und einen Teil der weißen Gruppe im Zentrum zu fangen.
+
+Weiß hätte 250 dazu verwenden sollen, sich auf A unten links zu verstärken. Hätte er das getan, hätte Schwarz als Nächstes auf B gespielt.
+
+Gu verteidigte jedoch nicht, weil er zurücklag und nach einer Stelle zum Aufgeben suchte.
+
+**Variante 141** (zu Schwarz 209)
+
+[v1-141]
+
+Das Sente-Hane auf Schwarz 1 wäre der übliche Endspielzug, doch in diesem Fall ist das Ergebnis unter dem Strich ungefähr dasselbe.
+
+**Variante 142** (zu Weiß 250)
+
+[v1-142]
+
+Nach Schwarz 1 (251) ist die Partie vorbei.
+
+Spielt Weiß auf 2 Hane, spielt Schwarz Hane auf 3.
+
+Nach einem weißen Einwurf auf A ist mit einem Ko zu rechnen.
+
+**Variante 143** (zu Weiß 250)
+
+[v1-143]
+
+Verteidigt Weiß auf 2, erzeugt Schwarz mit 3 und 5 ein Seki.
+
+Keiner der beiden Spieler kann auf A Atari spielen, ohne die eigenen Steine ins Atari zu bringen.
+
+**Variante 144** (zu Weiß 250)
+
+[v1-144]
+
+Statt A in der vorigen Variante hat Weiß auch auf 4 ein Tesuji. Es führt auf Schwarz 5 zu einem Ko.
+
+Weiß 2 auf B zu spielen, ändert an keiner der beiden Varianten Wesentliches. Weiß muss immer noch zwischen Ko und Seki wählen.
+
+Deshalb gab Weiß in der Partie nach Schwarz 251 auf.
+
+## Lee Sedol holt seinen ersten Sieg
+
+**Diagramm 32** (Zug 251)
+
+[d1-32]
+
+**251 Züge: Schwarz gewann durch Aufgabe.**
+
+Nach Schwarz 251 entsteht in der Ecke unten links entweder ein Ko oder ein Seki. So oder so sollte Weiß aufgeben. Einzelheiten siehe Varianten 142 bis 144 (oben).
+
+Selbst wenn Weiß die Ecke verteidigt hätte, hätte Schwarz in diesem Stadium auf dem Brett mit 16 Punkten vorn gelegen.
+
+Die Partie war faszinierend und machte Freude beim Zusehen, und sie war ein würdiger Auftakt des Jubango.
+
+In der Eröffnung wirkte die weiße Stellung etwas besser, doch mit dem Schnitt auf 31 (A) holte Schwarz wieder auf.
+
+Weiß 60 (B) war ein Sondierungszug zur Unzeit, und Lee ließ sich die Gelegenheit nicht entgehen, mit Schwarz 61 (C) den Spielfluss zu ändern. Danach ergriff Schwarz mit dem Angriff, der bei 71 (D) begann, die Initiative.
+
+Weiß wehrte sich kräftig und versuchte, die Partie mit 120 (E) zu verkomplizieren, aber es war zu spät. Lee führte die Partie nach Weiß E sehr gut, und für Weiß schien es keine Gelegenheit mehr zu geben, sich zu erholen.
+
+Die Partien dieses Matchs hatten längere Bedenkzeiten als die meisten zeitgenössischen Profiturniere. In langsameren Matches ist es ziemlich schwer, eine Partie zu drehen, wenn man einmal zurückliegt, weil der andere reichlich Zeit hat, in kritischen Momenten sorgfältig nachzudenken und seine Führung durch schwierige Lagen zu bringen.
+
+Lee Sedol war gut gestartet, und nun hatten die Spieler bis zu ihrer nächsten Partie in Pinghu einen Monat Zeit.

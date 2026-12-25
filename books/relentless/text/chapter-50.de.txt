@@ -1,0 +1,321 @@
+# Mai (1): Shangri-La
+
+**25. Mai 2014, Shangri-La, Yunnan, China:** *Lee Sedol 9 Dan (Schwarz) gegen Gu Li 9 Dan*
+
+**Diagramm 1** (Züge 1–223) – 123, 131 auf 45; 126 auf 48; 187 auf 64; 188, 194, 200, 206, 212 auf 182; 191, 197, 203, 209 auf 185
+
+[d5-1]
+
+## Shangri-La
+
+Die fünfte Partie des Jubango wurde am 25. Mai 2014 in Shangri-La in der chinesischen Provinz Yunnan gespielt. Lee Sedol hatte Schwarz.
+
+Der Charakter des Matches änderte sich dramatisch, als Gu Li vier Partien in Folge gegen Lee Sedol gewann – darunter die dritte und vierte dieses Matches – und es insgesamt 2:2 stand.
+
+Diese Partie war für Lee sehr wichtig, denn nach einer weiteren Niederlage hätte er den psychologischen Schaden von fünf verlorenen Partien am Stück nur schwer überwinden können, während er zugleich im Match zurückläge.
+
+Von Zeit zu Zeit sehen wir eine lange Siegesserie zwischen zwei ähnlich starken Profis. Je länger die Serie andauert, desto mehr wird das Selbstvertrauen des Verlierers zermalmt, und es braucht eine enorme Willenskraft, um aus einer solchen Lage auszubrechen.
+
+Obwohl es also objektiv unentschieden stand, war das Match für Lee Sedol an diesem Punkt schwieriger. Wie Go-Spieler wissen, ist die Zugreihenfolge wichtig, auf dem Brett ebenso wie im Metaspiel eines langen Matches.
+
+Shangri-La ist eine berühmte Stadt im chinesischen Hochland, auf dem Tibetischen Plateau. Die Stadt – früher Zhongdian genannt, aber 2001 zur Förderung des Tourismus umbenannt – erhielt ihren Namen nach dem erfundenen Land Shangri-La in James Hiltons Roman *Der verlorene Horizont*. Das Buch selbst soll von frühen Berichten über die tibetischen Grenzlande, Zhongdian eingeschlossen, inspiriert worden sein, sodass das Ganze auf Umwegen seine Logik hat.
+
+Der Austragungsort lag mehr als 3.000 Meter (10.000 Fuß) über dem Meeresspiegel. Im Rückblick war das nicht die beste Wahl.
+
+Die Veranstalter hatten Shangri-La vermutlich wegen der malerischen Landschaft gewählt: hoch aufragende Berggipfel, mit Schnee bestäubt und dick mit weißen Wolken überzuckert; und sie war wirklich spektakulär.
+
+Leider litten beide Spieler im Verlauf der Partie in unterschiedlichem Maß unter der Höhenkrankheit, was die fünfte Partie zu einer ebenso körperlichen wie geistigen Herausforderung machte. Wie Go nun einmal ist, werden wir allein an der Partieaufzeichnung die Momente erkennen können, in denen die Konzentration der Spieler zu bröckeln begann.
+
+In gewisser Hinsicht war das für die Go-Gemeinde enttäuschend. Es fühlte sich an, als hätte ein Passant ungeschickt Farbe über ein unvollendetes Meisterwerk gekippt. Für die Zwecke dieses Buches eröffnet es uns allerdings auch eine Chance, denn wir können sehen, wie die Spieler mit den Fehlern des jeweils anderen umgingen.
+
+Die Partien von Profis sind manchmal zu perfekt, was es schwerer machen kann, beim Studium bestimmte Fertigkeiten zu lernen. So sehen wir zum Beispiel selten einen einseitigen Angriff. In dieser Partie können wir einige ernstere Fehler analysieren und sehen, welche Folgen sie hatten. Das ist der Silberstreif in diesen weißen, flauschigen, sauerstoffarmen Wolken.
+
+## Der Sternpunkt-Abschluss
+
+**Diagramm 2** (Züge 1–8)
+
+[d5-2]
+
+Wieder einmal begann Lee Sedol die Partie mit der chinesischen Eröffnung aus Schwarz 1, 3 und 5 (in Kapitel 3, März, untersucht), und Gu Li antwortete mit dem Abschluss auf Weiß 6, seinem Lieblingszug in dieser Eröffnung.
+
+Die Sternpunkt-Ecken mit einem Rösselsprung abzuschließen, wie mit Weiß 6, Schwarz 7 und Weiß 8, mag manchen Lesern seltsam vorkommen, doch in den letzten Jahren ist das recht üblich geworden, und es hat den vollen Wert eines Zuges.
+
+In früheren Zeiten wurden Eckabschlüsse auf Sternpunkt-Basis in der frühen Eröffnung nicht sehr oft gespielt, weil die besten Spieler ihrer Zeit meinten, solche Abschlüsse seien den auf dem 3-4-Punkt gegründeten unterlegen.
+
+Diese Auffassung beruhte auf der Vorstellung, dass der Abschluss vom 3-4-Punkt aus (der in dieser Partie durch Schwarz 3 und A entstehen könnte) das Gebiet in der Ecke „vollständig“ beansprucht. Der Abschluss von Schwarz oben rechts (mit 1 und 7) dagegen beherrscht die Ecke nicht vollständig, und Schwarz muss später noch einen Zug auf B hinzufügen, wenn er die ganze Ecke zu Gebiet machen will.
+
+Deshalb galten Sternpunkt-Abschlüsse jahrhundertelang als tabu, und die meisten Bücher sagen zum Zeitpunkt der Niederschrift noch immer, man solle sie nicht spielen. Heutige Spieler halten den Sternpunkt-Abschluss jedoch für fast so gut wie einen 3-4-Abschluss; der Unterschied ist mikroskopisch.
+
+Der Rösselsprung-Abschluss von Schwarz oben rechts greift zwar nicht so fest nach dem Eckgebiet, hat aber zur rechten Seite hin ein ähnliches Potenzial und nach oben und zum Zentrum etwas mehr Kraft. Verglichen mit dem 3-4-Abschluss kann Weiß den Sternpunkt-Abschluss schwerer niederdrücken, und es ist auch schwieriger, die Ecke auf C zu sondieren und dann Tenuki zu spielen, weil das anderes Aji auslöscht und Schwarz hilft.
+
+Das bedeutet, dass der Sternpunkt-Abschluss weiter ist und Weiß stärker unter Druck setzt, bald etwas oben rechts zu unternehmen.
+
+Das moderne Go konzentriert sich mehr darauf, ein Gleichgewicht auf dem ganzen Brett zu schaffen, und weniger darauf, örtlich ideale Formationen zu bilden. Aus diesem Blickwinkel sollten Sie den Sternpunkt-Abschluss betrachten.
+
+**Variante 1** (zu Schwarz 7)
+
+[v5-1]
+
+Schwarz kann auch erwägen, sich auf 1 anzunähern, und die Ecke mit Weiß 2 zu verteidigen, ist Standard.
+
+Schwarz hat als Nächstes viele Möglichkeiten, und 3 ist eine davon.
+
+Schwarz 3 versucht, ein Gleichgewicht zwischen den Stellungen oben und auf der rechten Seite herzustellen. Örtlich kann Weiß später mit A, B oder C fortsetzen.
+
+**Variante 2** (zu Schwarz 7)
+
+[v5-2]
+
+Sich mit Schwarz 1 anzunähern und auf 3 zu gleiten, ist ebenfalls üblich.
+
+Weiß 4 ist ein Sondierungszug, der in dieser Eröffnung besonders wirksam ist. Wie wir in Kapitel 3 (März) gesehen haben, funktioniert es nicht gut, auf Weiß 4 mit einer Zange auf A zu antworten, nachdem man rechts eine chinesische Formation aufgebaut hat (mit Weiß B kommt es zum Tausch).
+
+Weiß kann bis 10 sowohl oben als auch auf der linken Seite spielen, doch Schwarz macht Gebiet in der Ecke und nimmt Sente.
+
+Das Ergebnis bis Weiß 10 ist für beide spielbar.
+
+**Variante 3** (zu Schwarz 7)
+
+[v5-3]
+
+Nimmt Schwarz mit 7 sofort die Ecke (statt auf A zu springen), verbindet Weiß mit 8 bis 10 außen herum.
+
+Die schwarze Gruppe ist auf die Ecke beschränkt, und die Eröffnung von Weiß wird weiträumig.
+
+Genau das will Weiß.
+
+**Variante 4** (zu Schwarz 7)
+
+[v5-4]
+
+Schwarz könnte erwägen, auf 9 das Hane einzuschieben und im Schnittstein etwas Aji zurückzulassen, doch Weiß ist zufrieden, sich den Abtausch von A gegen B gespart zu haben.
+
+Normalerweise spielt Weiß im Joseki 8 auf A, Schwarz B, Weiß 8, Schwarz 9, Weiß 10, Schwarz 11, und Weiß spielt C oder 12 (je nachdem, ob die Treppe für Weiß funktioniert).
+
+Weiß zieht es jedoch vor, A nicht gegen B abzutauschen, weil ihm in dieser Variante mehr Endspielpotenzial in der Ecke bleibt. Es macht Weiß nichts aus, auf 12 zu strecken, wenn er auf 4 schon Unterstützung hat.
+
+**Variante 5** (zu Weiß 8)
+
+[v5-5]
+
+Weiß 1 bis 9 ist eine Strategie, um unten ein großes Moyo zu entwickeln. Diese Spielweise war von 2010 bis 2012 recht beliebt.
+
+Es mag scheinen, dass Weiß 1 nach 2 zu nah am schwarzen Eckabschluss steht, doch weil Schwarz A schon auf dem Brett ist, besteht die Strategie von Weiß darin, mit 3 und 5 zu zwingen, bevor er auf 9 erweitert.
+
+Schwarz schmuggelt den Zwangsabtausch von 6 gegen Weiß 7 ein, bevor er mit Schwarz 8 verteidigt. Dieser schlagfertige Zug erinnert an das Go-Sprichwort „Erst zwingen, dann verteidigen“.
+
+Schwarz entwickelt das fruchtbare Land oben, und nach 10 ist das eine andere Partie.
+
+**Variante 6** (zu Weiß 8)
+
+[v5-6]
+
+Verstärkt Schwarz die rechte Seite nicht, kann Weiß auf 7 eindringen.
+
+Das Ergebnis bis Weiß 15 ist für Schwarz unangenehm, weil Weiß 15 A und B zu Miai macht.
+
+Wenn Sie entlang der Seite eine Erweiterung im riesigen Rösselsprung haben – wie die Form aus Schwarz 2 und C –, sollten Sie vor Zügen in der Umgebung von Weiß 5, D, E und so weiter auf der Hut sein. Das ist ein einfacher, aber nützlicher Tipp.
+
+**Variante 7** (zu Weiß 8) – 16 auf 8; 20 auf 11; 22 auf 7
+
+[v5-7]
+
+Manche Spieler spielen bei jeder Gelegenheit gern das Gegen-Atari mit Schwarz 12 und verbinden am Rand entlang.
+
+Diese Technik kann mitunter wirksam sein, doch ihre Anwendung hat Grenzen.
+
+Weiß kontert mit 15 und 17, presst Schwarz zu einem Kloß zusammen und fängt bis Weiß 23 die Ecke.
+
+Streckt Schwarz statt Schwarz 18 auf Weiß 19, schlägt Weiß das Ko auf 7 zurück. Zu erwarten ist, dass Schwarz auf Weiß 21 und Weiß A folgen.
+
+**Variante 8** (zu Weiß 8) – 16 auf 8; 21 auf 11
+
+[v5-8]
+
+Das Gegen-Atari mit Schwarz 20 zu wiederholen, mag so aussehen, als bewahre es das Gebiet von Schwarz, doch die schwarze Stellung wurde in Sente reduziert, und Weiß ist im Zentrum prächtig stark geworden.
+
+Weiß nutzt das Sente, um 23 zu spielen, und das Ergebnis ist für Weiß ausgezeichnet.
+
+Auf der rechten Seite gibt es eine Doppel-Ko-Form, und die weiße Form ist leicht und flexibel. Schlägt Schwarz auf 2, kann Weiß auf 7 zurückschlagen.
+
+**Variante 9** (zu Weiß 8)
+
+[v5-9]
+
+Der schwarze Abschluss auf Schwarz A macht Weiß 1 und Schwarz 2 zu Miai.
+
+Durchpflügt Weiß mit 1 die linke Seite, steckt Schwarz mit 2 und 4 seinen Anspruch auf die obere Seite ab.
+
+Weiß 5 bis 9 ist eine gängige Taktik beim Eindringen in diese Formation (wir kommen darauf zurück), doch Schwarz 10 ist ein fragender Zug, der in diesem Fall schwer zu beantworten ist.
+
+Die Eröffnung bis Schwarz 14 ist eine andere Partie, doch das Ergebnis ist für Schwarz etwas besser.
+
+**Variante 10** (zu Weiß 8)
+
+[v5-10]
+
+Örtlich betrachtet würde Weiß seine Steine gern mit 11 verbinden.
+
+Das Problem ist, dass Schwarz dann 12 gegen Weiß 13 in Sente abtauschen kann, bevor er Weiß mit Schwarz 14 einschließt.
+
+Erinnern Sie sich an das vierte Prinzip von Angriff und Verteidigung? *Lass dich nicht umzingeln*.
+
+Schwarz entwickelt bis 14 eine weiträumige Stellung, und Weiß lebt auf der rechten Seite noch nicht.
+
+## Mache beim Spalten Miai
+
+**Diagramm 3** (Züge 9–11)
+
+[d5-3]
+
+Schwarz spaltete mit 9 die linke Seite. Das hinderte Weiß daran, selbst auf Schwarz 9 zu spielen, und der Wert des Zuges war ähnlich dem eines Zuges, der den Schlüsselpunkt zwischen einem schwarzen und einem weißen Eckabschluss besetzt.
+
+Wenn Sie einen Spaltzug wie Schwarz 9 spielen, sollten Sie den Raum auf beiden Seiten bedenken, bevor Sie Ihren Stein setzen. Im Allgemeinen sollten Sie mindestens so viel Platz haben, dass A und B Miai werden.
+
+Mit Weiß 10 von unten links aus zu erweitern, folgte der Spielrichtung, denn die untere Seite verspricht Weiß später mehr Entwicklungspotenzial. Wie Sie sehen, begrenzt Schwarz C das weiße Potenzial oben.
+
+Sich mit Schwarz 11 anzunähern, statt auf A zu erweitern, war eine aktive Spielweise.
+
+**Variante 11** (zu Schwarz 11)
+
+[v5-11]
+
+Schwarz kann auch die engere Erweiterung auf 1 erwägen.
+
+Beide Züge haben Vor- und Nachteile. Schwarz 1 ist solider, kann aber von Weiß 2 aufgehalten werden, während A dünn, aber flexibler ist.
+
+Im Go wie im Leben gibt es keine Technik oder Strategie, die immer funktioniert. Alles hängt vom Zusammenhang ab.
+
+Enge Züge sind zum Beispiel stärker und verlässlicher, führen aber manchmal zu schwerem Spiel. Dünne Züge dagegen hinterlassen Schwächen, können aber auch leicht und flexibel sein.
+
+Park Junghwan 9 Dan (Schwarz) spielte die Eröffnung bis 5 gegen Gu Li 9 Dan in der zweiten Partie des Halbfinales im Samsung-Cup 2012. Gu Li gewann durch Aufgabe.
+
+## Schlage zwei Fliegen mit einem Stein
+
+**Diagramm 4** (Züge 12–15)
+
+[d5-4]
+
+Mit Weiß 12 unten zu spielen, war weiträumiger und wertvoller, als oben auf A zu erweitern. Beide Spieler hatten ihre Türen bereits mit Schwarz B und Weiß C geschlossen, und die obere Seite war dabei klein geworden.
+
+Schwarz 15 schlug zwei Fliegen mit einem Stein. Der Zug verstärkte die schwarze Gruppe auf der linken Seite und reduzierte zugleich indirekt den weißen Bereich unten links. Dringt Weiß später auf D ein, schlägt Schwarz mit E zurück.
+
+Lees typischer Spielstil ist dick und kraftvoll. Er überstürzt gewöhnlich nichts, besonders in sehr wichtigen Matches. Er bevorzugt eine gebietsorientierte und dennoch dicke Partie, und der Sprung von Schwarz auf 15 war ein Musterbeispiel dieses Stils.
+
+**Variante 12** (zu Weiß 12)
+
+[v5-12]
+
+Dringt Weiß auf 1 ein, antwortet Schwarz mit 2 bis 8. Mitten in dieser Zugfolge ist Schwarz 6 ein interessanter Zug, der Weiß 7 und Schwarz 8 zu Miai macht.
+
+Weiß hat viele andere Wege, und das Eindringen ist nicht dringend, doch wir können uns vorstellen, dass die Züge bis 7 nach dem Abtausch von Weiß A, Schwarz B und Weiß C Teil eines großen Moyos werden könnten. Wer bis hierher liest, erkennt also eine mögliche Strategie.
+
+Die Zugfolge bis Schwarz 8 wird nicht mehr sehr oft gespielt, weil Weiß einige schärfere und interessantere Taktiken zur Verfügung stehen. Die sehen wir gleich.
+
+Schlägt Weiß statt Weiß 7 auf D, kann Schwarz mit Schwarz E, Weiß 7, Schwarz F und Weiß G zwingen, bevor er auf Schwarz 8 die Ecke nimmt. Das Ergebnis ist für Schwarz besser.
+
+**Variante 13** (zu Weiß 12)
+
+[v5-13]
+
+Weiß kann auch an das Hane auf 3 denken.
+
+Das Opfer mit Schwarz 12 erinnert an ein 3-4-Punkt-Joseki und macht A oder B später für Schwarz zu Sente. Das Problem ist, dass der weiße Profit bei einer Sternpunkt-Ecke groß ist.
+
+Schwarz könnte so spielen, wenn er deutlich in der Unterzahl wäre und die Treppe auf C für Weiß günstig wäre, doch gewöhnlich ist diese Taktik der Drei-Punkt-Erweiterung von der kleineren 3-4-Punkt-Ecke vorbehalten.
+
+Schwarz hat immer noch die Schwächen auf C und D, um die er sich sorgen muss.
+
+**Variante 14** (zu Weiß 12)
+
+[v5-14]
+
+Da Weiß in der vorigen Variante zu viel Profit gemacht hat, ist bei einer Sternpunkt-Ecke der Anlegezug mit Schwarz 12 die bessere Idee.
+
+Dieser Zug lässt nicht zu, dass Weiß die Ecke so leicht nimmt: Er macht 13 und Schwarz 14 zu Miai.
+
+Mit Weiß 13 zu verbinden, ist Standard, und Schwarz kann bis 14 leicht in der Ecke leben.
+
+Das Ergebnis nach Schwarz 16 ist gut für Schwarz.
+
+**Variante 15** (zu Weiß 12)
+
+[v5-15]
+
+Angesichts der vorigen Varianten ist es eine interessante Strategie, Weiß 1 gegen Schwarz 2 abzutauschen, bevor man mit Weiß 3 eindringt.
+
+Weiß 1 macht 3 und A zu Miai, und Schwarz 2 ist örtlich eine großartige Antwort, doch der Sinn von Weiß 1 ist, dass der Stein ein Treppenbrecher ist.
+
+Macht Schwarz blind mit den Standardzügen bis 16 weiter, ist der Schnitt mit Weiß 17 (statt B) scharf. Schwarz ist Weiß in die Falle gegangen und steckt in ernsten Schwierigkeiten.
+
+Deshalb muss sich Schwarz oben links eine andere List einfallen lassen.
+
+Statt Schwarz 14 könnte Schwarz erwägen, Weiß wie in Variante 13 eine große Ecke zu überlassen (mit C), doch das Ergebnis ist für Weiß immer noch besser.
+
+Überlegen wir, wie Schwarz sonst mit Weiß 1 umgehen könnte.
+
+**Variante 16** (zu Weiß 12)
+
+[v5-16]
+
+Die weiße Annäherung auf 1 ist sehr locker, sodass Schwarz leichter Tenuki spielen und mit 2 das Problem oben links beheben kann.
+
+Mit Weiß 3 fortzusetzen, ist natürlich, und Weiß kann seine Gruppe mit der Zugfolge bis 11 in der Ecke stabilisieren.
+
+Drückt Schwarz statt Schwarz 8 auf Weiß 9, kann Weiß einfach auf B verbinden. Zu erwarten ist, dass Schwarz C und Weiß A folgen.
+
+Spielt Schwarz statt Schwarz 10 auf Weiß 11 Atari, bricht Weiß auf Schwarz 10 durch, und das Ergebnis ist gut für Weiß.
+
+Das ist eine gute Strategie für Spieler, die die chinesische Eröffnung von Schwarz aufbrechen wollen. Nach Schwarz 12 ist Weiß A als Nächstes recht groß, doch Weiß kann auch Tenuki spielen und auf D eindringen (wobei A und E Miai sind).
+
+**Variante 17** (zu Weiß 12)
+
+[v5-17]
+
+Dringt Weiß nach Schwarz 2 auf 3 ein, springt Schwarz auf 4 und macht Weiß 5 und Schwarz 6 zu Miai.
+
+Bis Weiß 7 ist das eine andere Partie. Unten rechts mit Weiß 3 auf A oder B fortzusetzen, ist jedoch aktiver und zeigt Kampfgeist.
+
+**Variante 18** (zu Schwarz 15)
+
+[v5-18]
+
+Spielt Schwarz nach dem Weiß 14 der Partie woanders (zum Beispiel auf Schwarz 1), plant Weiß, mit 2 und 4 anzugreifen.
+
+Mit Schwarz 5 anzulegen, ist der einfachste Weg, die schwarzen Steine verbunden zu halten, erlaubt es aber auch Weiß, sich mit 6 bis 10 seine Basis herauszuschnitzen.
+
+Manchmal kann es ein strenger Konter gegen die weiße Invasion auf 4 sein, Weiß mit Schwarz 5 als Diagonalzug auf 7 einzuschließen, doch in diesem Fall begegnet Weiß dem mit Weiß auf Schwarz 5, Schwarz B, Weiß C, wobei D und 8 als Miai bleiben.
+
+**Variante 19** (zu Schwarz 15)
+
+[v5-19]
+
+Mit Schwarz 5 von unten anzulegen, ist die bessere Taktik, und die Fortsetzung bis Weiß 12 ist zu erwarten.
+
+Die schwarze Gruppe ist (örtlich) nicht in Schwierigkeiten, weil 15 A und 17 zu Miai macht, doch auch Weiß 16 ist in dieser Eröffnung ein sehr guter Zug.
+
+Weiß entwickelt mit 16 unten ein tiefes Moyo und kann Schwarz 17 mit Weiß 18 beantworten. Weiß B ist Sente, deshalb spielt Weiß lieber die Drei-Punkt-Erweiterung auf 18 (falls Schwarz B ignoriert, folgt C).
+
+Da Weiß unten Treppenbrecher hat, kann er auch wie in Variante 15 spielen, doch die Züge dieser Variante sind kraftvoller und entschiedener.
+
+**Variante 20** (zu Schwarz 15)
+
+[v5-20]
+
+Verteidigt Weiß auf 16, kontert Schwarz mit 17 und 19. Der Schnitt auf A funktioniert für Weiß nicht, weil der weiße Schnittstein in der Zugfolge von A bis F gefangen wird.
+
+Diese Variante offenbart den Sinn hinter Schwarz 13 und 15. Gewöhnlich würde man solche Züge als plump kritisieren, doch in diesem Fall sind sie stark, weil sie verstohlene Blicke in zwei Richtungen zugleich werfen.
+
+Tauscht Schwarz 13 und 15 nicht in Sente ab, sondern spielt sofort 17 bis 19, wird er mit dem weißen Schnitt auf A nicht fertig.
+
+Der Sprung von Schwarz auf Weiß 18 (Schwarz 15 in der tatsächlichen Partie) wandte diese Lage ab.
+
+**Variante 21** (zu Schwarz 15)
+
+[v5-21]
+
+Streckt Schwarz auf 3 zum Rand, bilden Weiß 4 und 6 eine interessante Kombination. Nach Schwarz 7 hat Weiß gute Fortsetzungen auf A und B.
+
+In dieser Partie hilft B, ein großes Moyo zu schaffen.
+
+Lee Changho 9 Dan erfand Weiß 4 und 6. Er öffnete uns auch die Augen für die taktischen Vorteile des Kicks mit Weiß 2, wenn Weiß bereits einen Stein auf Weiß C hat.

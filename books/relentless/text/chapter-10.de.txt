@@ -1,0 +1,317 @@
+# Januar (1): Peking
+
+**26. Januar 2014, Peking, China:** *Lee Sedol 9 Dan (Schwarz) gegen Gu Li 9 Dan*
+
+**Diagramm 1** (Züge 1–251) – 234 auf 225; 235 auf 110; 239 auf 130
+
+[d1-1]
+
+## Peking
+
+Die erste Partie des MLily-Jubango Gu gegen Lee fand mitten im Winter, am 26. Januar 2014, in Peking statt.
+
+Peking ist die Hauptstadt Chinas und war es auch während des größten Teils der letzten tausend Jahre. Dank ihrer langen Rolle als Regierungssitz ist die Stadt voller alter Paläste, Tempel und weitläufiger Parks.
+
+Heute ist Peking eine Wirtschaftsmacht, in der ein großer Dienstleistungssektor vorherrscht. Außerdem beherbergt die Stadt unzählige kulturelle Einrichtungen, darunter den Sitz des Chinesischen Go-Verbandes, und so war es passend, dass die Organisatoren sich entschieden, das Match dort zu eröffnen.
+
+Von Anfang an war es sehr schwer vorherzusagen, wer das Jubango gewinnen würde, denn die Spieler waren einander ebenbürtig. Vor dieser Partie stand die direkte Bilanz zwischen Lee Sedol und Gu Li nach 36 Partien bei 18–17 zugunsten von Lee. Eine Partie zwischen den beiden endete wegen eines seltenen Vierfach-Ko ohne Ergebnis (siehe Kapitel 37).
+
+Vielen Go-Anhängern war es gleich, wer gewinnen würde. Es genügte ihnen, zusehen zu können, wie die beiden Meister gemeinsam eine Reihe hochklassiger Partien spielten.
+
+Eine förmliche Mittagspause war für diese Partien nicht vorgesehen, doch es stand Essen bereit, und die Spieler durften aufstehen und essen, wann immer sie wollten.
+
+Beide Spieler waren zweifellos auf einen frühen Sieg aus, um den Verlauf des Matches zu ihren Gunsten zu bestimmen. Lee Sedol erhielt beim Nigiri Schwarz, und danach wechselten die Spieler die Farben ab.
+
+## Der Sternpunkt
+
+**Diagramm 2** (Zug 1)
+
+[d1-2]
+
+*Das Weiße Kaninchen setzte seine Brille auf. „Wo soll ich anfangen, Eure Majestät?“, fragte es. „Fang am Anfang an“, sagte der König ernst, „und mach weiter, bis du ans Ende kommst: dann hör auf.“*
+
+—Lewis Carroll, *Alice im Wunderland*
+
+Lee Sedol eröffnete das Match mit Schwarz 1 auf dem Sternpunkt.
+
+Der Sternpunkt ist im heutigen Spiel der häufigste erste Zug von Schwarz, vor allem weil er Schwarz große Flexibilität bei der Wahl der nächsten Züge lässt, nachdem er die Eröffnungsstrategie von Weiß gesehen hat.
+
+Die Stärken des Sternpunkts sind seine Flexibilität, seine Schnelligkeit, sein Einfluss und seine Einfachheit. Seine Hauptschwäche ist, dass er das Gebiet und damit auch den Augenraum in der Ecke nicht fest in den Griff nimmt.
+
+Will Schwarz die Ecke beherrschen, ist es wirksamer, stattdessen auf A oder B zu spielen. Nach Schwarz 1 kann Weiß leicht auf A eindringen und sich das Gebiet in der Ecke sichern. Da Schwarz dabei jedoch starken Außeneinfluss entwickelt, ist es ziemlich schwierig, den richtigen Zeitpunkt für die Invasion auf A zu finden.
+
+In diesem Stadium der Partie ist es für Weiß zu früh, auf A einzudringen, und der Wert einer Invasion dürfte noch eine Weile fraglich bleiben. Deshalb ist die Schwäche auf A nicht so bedeutend, wie man meinen könnte, besonders wenn Schwarz um 1 herum einen großen Rahmen entwickelt – und so die Schwäche verdeckt.
+
+Zusammen mit der Tatsache, dass der symmetrische Sternpunktstein keine der beiden Richtungen bevorzugt und für Schwarz die örtlichen taktischen Überlegungen vereinfacht, ist das der Grund, warum der Sternpunkt so flexibel ist. Nach Schwarz 1 hat Schwarz den Plan, sich rasch und in großem Maßstab zu entwickeln und sich den wechselnden Umständen anzupassen.
+
+Schwarz kann die Ecke später mit einem Zug auf C oder D abschließen, doch er wird sich damit nicht beeilen, ehe sich die ideale Spielrichtung zeigt. Schließt man die Ecke zu früh ab, verringert das die Flexibilität von Schwarz, weil die Ecke dann in eine bestimmte Richtung ausgerichtet ist. Den Sternpunkt-Abschluss besprechen wir ausführlicher in Kapitel 5 (Mai).
+
+## Der 3-4-Punkt und die Spielrichtung
+
+**Diagramm 3** (Züge 2–4)
+
+[d1-3]
+
+Gu Li spielte Weiß 2 auf den diagonal gegenüberliegenden Sternpunkt, und Schwarz spielte 3 auf den 3-4-Punkt, Weiß 2 zugewandt.
+
+Der Sternpunkt ist in der Eröffnung auch für Weiß der häufigste Zug, doch häufiger ist es, in einer benachbarten Ecke zu spielen (z. B. auf A). Wird wie hier in der diagonal gegenüberliegenden Ecke gespielt, verringert sich für beide Spieler die Zahl der möglichen Eröffnungsformationen.
+
+Das kann eine gute Spielweise sein, wenn Weiß eine diagonale Eröffnung vermeiden will (also wenn Schwarz Steine auf Schwarz C und Weiß 2 setzt und Weiß auf A und B spielt). Viele Spieler setzen gern auf den Punkt von Weiß 2, weil sie mit Weiß diagonale Eröffnungen nicht mögen. Für Weiß gibt es allerdings keinen Grund, eine diagonale Eröffnung zu meiden, und 2 auf A zu spielen bietet andere strategische Vorteile, die wir in Kapitel 3 (März) besprechen.
+
+Schwarz bevorzugt heutzutage im Allgemeinen Eröffnungsformationen aus einer Sternpunkt-Ecke und einer 3-4-Punkt-Ecke. In der Vergangenheit sahen wir Trends zu stärker gebiets- oder zentrumsorientierten Stilen, doch das heutige Go findet ein feineres Gleichgewicht zwischen Gebiet und Einfluss.
+
+Wenn Sie auf dem 3-4-Punkt spielen, ist die Spielrichtung wichtiger, weil Ihr Stein nicht auf einer Symmetrieachse liegt. In dieser Partie spielte Schwarz auf 3, um sich gute Fortsetzungen auf D oder E zu schaffen.
+
+Schwarz 3 war früher weniger beliebt als ein Zug auf B oder F, weil manche Spieler meinten, die folgende Annäherung auf E sei gut für Weiß. Doch die Profis denken heute anders, und mit Schwarz 3 entsteht nun die häufigste Formation als Antwort auf Weiß 2.
+
+Gewöhnlich nähert sich Weiß nicht auf E an, weil er lieber mit 4 oder A die letzte freie Ecke besetzt.
+
+Anders als Schwarz 3 ist Weiß 4 auf G kein besonders guter Zug, wie wir in den folgenden Varianten sehen werden.
+
+**Variante 1** (zu Weiß 4)
+
+[v1-1]
+
+Auch die Annäherung an Schwarz A mit Weiß 1 ist möglich, doch Schwarz besetzt dann mit 2 gern die letzte freie Ecke.
+
+Weiß 3 und 5 sind aus taktischer Sicht in Ordnung, doch Schwarz verteidigt sich ganz natürlich mit 4 und 6. Das Kosumi mit Schwarz 6 verhindert, dass Weiß Schwarz einkreist, indem er selbst auf 6 spielt.
+
+Schwarz 8 macht B und C zu Miai, und diese Eröffnung fühlt sich für Schwarz etwas besser an. Weiß hat sehr früh in der Partie viele Züge auf der rechten Seite verwendet.
+
+**Variante 2** (zu Weiß 4)
+
+[v1-2]
+
+Anders ist die Lage, wenn Weiß auf 1 spielt, denn dann gibt es keine freien Ecken mehr.
+
+Schwarz nähert sich auf 2 an, und wenn Weiß in der Gegend von 3 eine Zange spielt, kommt Schwarz der Kampf mit Schwarz 4 bis 6 gelegen.
+
+Schwarz A stützt die Zange von Schwarz auf 6. Weiß wäre es daher lieber, wenn Schwarz A ein weißer Stein wäre.
+
+Anstelle von Schwarz 6 ist auch B möglich. Als Faustregel ist es gewöhnlich wirksamer, Steine auf der vierten Linie mit einer Zange auf der vierten Linie anzugreifen (wenn man angreifen will).
+
+Eine Zange auf der dritten Linie lässt sich leichter ignorieren oder niederdrücken, auch wenn es von einer so einfachen Regel natürlich Ausnahmen gibt.
+
+**Variante 3** (zu Weiß 4)
+
+[v1-3]
+
+Wenn eine Zange gegen Schwarz 2 nicht wirkungsvoll ist, ist das Kosumi mit Weiß 3 ein geduldiger und altehrwürdiger Zug.
+
+Obwohl Weiß 3 langsam aussieht, ist es ein starker Zug, der in der Ecke von Weiß in aller Stille Kraft ansammelt und noch heute oft gespielt wird.
+
+In dieser Eröffnung aber stehen die weißen Steine alle auf der linken Seite, und der Abtausch von Schwarz 2 gegen Weiß 3 wirkt etwas erzwungen.
+
+Selbst wenn ein Zug gewöhnlich wirkungsvoll ist, müssen Sie Ihre Strategie an die jeweilige Eröffnung anpassen.
+
+## Modernes Go ist weit
+
+**Diagramm 4** (Zug 5)
+
+[d1-4]
+
+Die Annäherung von Schwarz auf 5 zielt darauf, zusammen mit Schwarz A und B einen großen Rahmen zu schaffen. Verteidigt Weiß die Ecke auf C, will Schwarz mit D oder E eine weite Stellung aufbauen.
+
+„Weit“ heißt, dass man so viel vom Brett wie möglich bedenkt und ins Spiel bringt; dass man die unzähligen Möglichkeiten des Go annimmt und erkundet und seine strategischen Optionen erweitert. Die Ecke dagegen mit Schwarz 5 auf F abzuschließen, wäre enger (und kompakt), doch das macht den Zug nicht unbedingt schlecht.
+
+Es gibt auch Zeiten, in denen man vielleicht enge Züge spielen will, um die Möglichkeiten des Gegners zu kontrollieren, doch der Trend geht dahin, dass die Partien weiter werden, je weiter sich die Kunst des Go entwickelt.
+
+**Variante 4** (zu Schwarz 5)
+
+[v1-4]
+
+Auch die Annäherung auf Schwarz 1 ist denkbar. Anders als in der früheren Variante kann Weiß nun aber mit Unterstützung von Weiß A eine Zange auf 2 spielen.
+
+Auch wenn Schwarz mit 3 bis 7 fortsetzt, hat Weiß bis 8 immer noch eine bequeme Stellung. Für Schwarz ist es recht schwer, einen scharfen Gegenangriff zu führen, denn Weiß 2 ist eine weite Zange, und unten links ist die Einflusssphäre von Weiß.
+
+Weiß kann 6 auch auf B spielen, doch dann wird es für Schwarz leichter, auf C anzulegen.
+
+Weiß muss nicht sofort die Zange auf 2 spielen. Weiß 2 auf D ist eine weitere Möglichkeit.
+
+## Der hohe Eckabschluss betont die Dicke
+
+**Diagramm 5** (Zug 6)
+
+[d1-5]
+
+Der tiefe Eckabschluss auf A ist häufiger als Weiß 6, doch Gu Li spielt gern den hohen Eckabschluss auf 6, weil sein Stil Dicke und Kampf betont. Weiß 6 wirkt stärker auf Schwarz B als ein Zug auf A, allerdings um den Preis, auf C eine Schwäche zu hinterlassen. Aus Abneigung gegen diese Schwäche ziehen die meisten Profis den tiefen Eckabschluss vor. Nach Weiß 6 ist die Partie schwerer zu handhaben, doch das kümmert Gu nicht.
+
+**Variante 5** (zu Weiß 6)
+
+[v1-5]
+
+Will Weiß den großen Rahmen von Schwarz verhindern, kann er eine Zange auf Weiß 1 spielen.
+
+Schwarz 2 ist eine flexible Antwort, die gute Fortsetzungen in der Gegend von A und B schafft.
+
+Weiß 3 ist eine solide Art, die Ecke zu verteidigen, ohne allzu kompakt zu spielen.
+
+**Variante 6** (zu Weiß 6)
+
+[v1-6]
+
+Unten rechts mit einem Zug wie Weiß 1 zu spielen, ist eine andere mögliche Strategie, wenn Weiß nicht will, dass Schwarz unten einen großen Rahmen entwickelt.
+
+Schwarz hat gute Fortsetzungen auf A, B und C, und die Partie ist immer noch für beide Seiten spielbar.
+
+## Die Mikro-chinesische Eröffnung
+
+**Diagramm 6** (Züge 7–11)
+
+[d1-6]
+
+Lee entschied sich für die Mikro-chinesische Eröffnung und schuf mit Schwarz A, 7 und B unten einen Rahmen.
+
+Auch die Mini-chinesische Eröffnung (mit Schwarz 7 auf C) ist beliebt, doch 7 hat in den letzten Jahren an Beliebtheit gewonnen. Der Kürze halber nennen wir Stellungen dieser Art im ganzen Buch *Eröffnungen* (oder Formationen) *im chinesischen Stil*.
+
+Weiß kickte Schwarz A mit Weiß 8, weil er Schwarz schwer machen wollte, ehe er angriff. Mit Weiß 8 und 10 zu kicken und dann eine Zange zu spielen, ist typisch für Gu Lis Spielstil. Stünde Schwarz 7 auf C, könnte Weiß 8 stattdessen auf D liegen.
+
+Schwarz spaltete mit 11 die linke Seite, statt unmittelbar auf Weiß 10 zu antworten. Das machte E und F zu Miai.
+
+**Variante 7** (zu Weiß 8)
+
+[v1-7]
+
+Der Spaltzug auf Weiß 1 ist ein häufiges Gegenmittel gegen Eröffnungen im chinesischen Stil, und Schwarz 2 bis 4 ist eine natürliche Fortsetzung.
+
+Schwarz spielt den Schulterzug auf 4, weil die Zwei-Punkt-Erweiterung von Weiß auf der rechten Seite ohnehin schon solide ist.
+
+Schwarz schätzt, dass er unten mehr zu gewinnen hat als Weiß auf der rechten Seite (wenn die Stellungen beider Spieler durch einen Kontaktkampf gefestigt werden).
+
+Diese Strategie ist aktiver, als einfach die Ecke mit Schwarz 4 auf A zu verteidigen, und wenn Weiß tatsächlich auf der rechten Seite stark wird, kann es sich als kluge Entscheidung erweisen, mit Schwarz 2 Abstand gehalten zu haben.
+
+Anstelle von Schwarz 2 kann Schwarz auch B oder C erwägen. Die enge Annäherung auf C setzt Weiß stärker unter Druck, doch Schwarz läuft Gefahr, später dünn zu werden.
+
+**Variante 8** (zu Weiß 8)
+
+[v1-8]
+
+Die Züge bis Weiß 11 zeigen die häufigste Variante nach dem vorigen Diagramm.
+
+Stünde Weiß A auf B, würde Schwarz 12 stattdessen auf C spielen. Da Weiß aber den hohen Eckabschluss auf Weiß A gespielt hat, verteidigt sich Schwarz in diesem Fall lieber kompakt auf 12.
+
+Nachdem er sich mit Schwarz 12 verstärkt hat, kann Schwarz darauf abzielen, sich später auf D anzunähern.
+
+**Variante 9** (zu Weiß 8)
+
+[v1-9]
+
+Mit Schwarz 10 Widerstand zu leisten, zeigt Kampfgeist.
+
+So spielte Gu Li (Schwarz) in der Gruppenphase des Samsung-Cups 2012 gegen Lee Sedol. Die Partie wird in Kapitel 37 analysiert.
+
+Die Eröffnung jener Partie war etwas anders, doch die Variante bis Schwarz 16 ist auch in der vorliegenden Partie für beide Spieler annehmbar.
+
+Schwarz 14 ist möglich (und besser, als einfach 16 zu spielen), weil die Ecke von Weiß nach 13 noch nicht lebt.
+
+**Variante 10** (zu Weiß 8)
+
+[v1-10]
+
+Spielt Weiß auf 9 (statt auf Schwarz 10), so ist 10 ein starker Zug von Schwarz.
+
+Weiß kann nach dem Schnitt auf 11 kein gutes Ergebnis erwarten, denn Schwarz 14 bis 22 sind kraftvolle Züge. Schwarz A hilft Schwarz, den Fangwettlauf bis 36 zu gewinnen.
+
+Schwarz hat in dieser Lage auch andere mögliche Züge, doch diese Variante zeigt einen verhältnismäßig geradlinigen Weg, die weißen Schnittsteine zu fangen.
+
+**Variante 11** (zu Weiß 8)
+
+[v1-11]
+
+Auch Weiß 19 funktioniert nicht. Schwarz 20 ist ein starker Konter, und 26 ist ein sehr nützliches Tesuji.
+
+Weiß verliert erneut den Fangwettlauf.
+
+**Variante 12** (zu Weiß 8)
+
+[v1-12]
+
+Antwortet Weiß einfach auf 5, umschließt Schwarz bis 10 gern ein großes Gebiet.
+
+Spielt Weiß später auf A, antwortet Schwarz auf B, und innen ist für Weiß nicht genug Platz zum Leben.
+
+**Variante 13** (zu Weiß 8)
+
+[v1-13]
+
+Weiß könnte daran denken, 5 gegen Schwarz 6 abzutauschen, bevor er auf Weiß 7 spielt.
+
+Das lässt Aji in der Ecke zurück, doch das Problem ist, dass es auch die Stellung von Schwarz stärker macht. Deshalb spielt Schwarz nach Weiß 7 Tenuki.
+
+Hätte Weiß den Abtausch in der Ecke nicht gespielt, könnte er als Nächstes auf A oder B fortsetzen, doch wegen Weiß 5 und Schwarz 6 fehlt diesen Zügen die Kraft.
+
+**Variante 14** (zu Schwarz 11)
+
+[v1-14]
+
+Nach Weiß A könnte Schwarz anstelle von Schwarz 11 der Partie erwägen, mit 1 unten durch zu verbinden, doch das ist passiv.
+
+Weiß nimmt dann Sente, und weil Schwarz 1 sehr tief steht, kann Weiß den Abtausch von Weiß A gegen Schwarz 1 als Zwangszug betrachten.
+
+**Variante 15** (zu Schwarz 11)
+
+[v1-15]
+
+Schwarz könnte mit 1 herauskommen, doch dann läuft Weiß 2 neben Schwarz her, und Weiß 4 nimmt auf der linken Seite ganz natürlich Profit.
+
+Schwarz kann mit der Kappe auf 5 fortsetzen, doch nachdem Weiß mit 6 Form gemacht hat, ist es schwer, die drei weißen Steine wirkungsvoll anzugreifen.
+
+Die Form aus Weiß A, 2 und 6 nennt man den *Pferdekopf*.
+
+## Vergiss nicht, die Tür zu schließen
+
+**Diagramm 7** (Züge 12–14)
+
+[d1-7]
+
+Die Erweiterung auf Weiß 12 war für Weiß wichtiger, als die Ecke oben links auf dem Punkt von Schwarz 13 abzuschließen. Denn mit dem hohen Zug auf Weiß A hatte Weiß unten links die Tür offen gelassen (was das Gebiet angeht).
+
+Weiß 12 aber schloss die Tür, das heißt, der Zug half, das Gebiet von Weiß unten links zu festigen.
+
+Das weiße Kosumi auf B würde einem grundlegenden Joseki folgen (mit dem Ziel, als Nächstes auf C einzudringen), doch das sieht schlaff aus. Weiß wählte stattdessen die dynamische und lebhafte Annäherung auf 14!
+
+**Variante 16** (zu Weiß 12)
+
+[v1-16]
+
+Schließt Weiß die Ecke oben links ab, auf 1 (oder A), werden die mit Quadrat markierten weißen Steine viel schwächer, nachdem Schwarz auf 2 erweitert hat.
+
+Außerdem wird das mögliche Gebiet von Weiß im Bereich unten links stark verkleinert, weil die Tür dort unten noch offen steht.
+
+Schwarz 2 hilft auch indirekt den markierten schwarzen Steinen und verkleinert den Maßstab, in dem Weiß sie umzingeln kann. So fällt es Schwarz später leichter, die mit Dreieck markierten Steine nötigenfalls zu opfern.
+
+**Variante 17** (zu Schwarz 13)
+
+[v1-17]
+
+Auch die Erweiterung auf Schwarz 1 ist denkbar, doch nachdem Weiß die schwarze Gruppe mit Weiß 2 aufgehalten hat, fühlen sich die zwei Steine von Schwarz beengt an und sind noch nicht ganz stabil.
+
+Eine Linie weiter zu erweitern (auf A), gibt Schwarz in diesem Fall mehr Luft zum Atmen. Auch wenn es dünner aussieht, ist es zugleich flexibler.
+
+**Variante 18** (zu Weiß 14)
+
+[v1-18]
+
+Dringt Weiß später auf 1 ein, kann Schwarz 2 bis 4 spielen, und für Weiß ist es schwer, 1 ins Zentrum zu ziehen.
+
+Wie Sie sehen, hat Schwarz verborgene Sente-Züge gegen die weiße Ecke (etwa Schwarz 2 oder A), die seine Drei-Punkt-Erweiterung stärker machen, als sie scheinen mag.
+
+Für Schwarz ist es der bessere Stil, solche Züge in der Schwebe zu lassen, bis sie wirklich gebraucht werden, denn der Abtausch von 2 gegen Weiß 3 gibt oben Gebiet preis, und Schwarz möchte vielleicht später lieber in der Gegend von B eine Zange spielen.
+
+**Variante 19** (zu Weiß 14)
+
+[v1-19]
+
+Spielt Weiß auf 3, kann Schwarz den weißen Eckstein mit Schwarz 4 einschließen.
+
+Das Potenzial von Weiß oben ist getilgt und durch das von Schwarz ersetzt. Obendrein lebt Weiß A in der Ecke noch nicht. Für Weiß ist das daher keine gute Idee.
+
+**Variante 20** (zu Weiß 14)
+
+[v1-20]
+
+Anstelle von Schwarz 2 der vorigen Variante kann Schwarz auch mit 2 und 4 Druckzüge spielen.
+
+Schwarz kann immer noch zurückkommen und Weiß 1 mit Schwarz 6 einschließen. Das Ergebnis ist daher ähnlich.
+
+Da der Versuch, Weiß 1 zu retten, zu keinem guten Ergebnis führt, opfert Weiß, indem er 7 gegen Schwarz 8 abtauscht, bevor er anderswo spielt.

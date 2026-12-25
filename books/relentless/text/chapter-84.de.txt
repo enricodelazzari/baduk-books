@@ -1,0 +1,283 @@
+# September (5): Das Einfachste ist schwierig
+
+**Diagramm 16** (Züge 118–131)
+
+[d8-16]
+
+Der Klammerzug auf Weiß 120 war ein Fehltritt, der Schwarz erlaubte, 125 in Sente zu spielen. Weiß musste noch einmal auf 126 spielen, um zu leben. Die Verbindung mit Schwarz 131 war groß, doch auf A zu spielen, wäre ein wenig besser gewesen.
+
+Wie Clausewitz in *Vom Kriege* klagt: „Es ist alles im Kriege sehr einfach, aber das Einfachste ist schwierig.“
+
+**Variante 92** (zu Weiß 120)
+
+[v8-92]
+
+Weiß hätte mit 1 bis 3 einen Stein opfern und dann mit 5 Form machen sollen.
+
+Jetzt lebt Weiß vollständig, weil er bereits ein Auge auf A hat und ein weiteres auf B oder C machen kann.
+
+Schneidet Schwarz in dieser Variante auf D, kann Weiß Tenuki spielen. Das ist für Weiß besser als die Folge in der Partie.
+
+**Variante 93** (zu Schwarz 125)
+
+[v8-93]
+
+Statt des Schnitts auf A (Schwarz 125 in der Partie) gibt es mit 1 und 3 eine Tesuji-Kombination, die die weiße Augenform raubt.
+
+Weiß würde gern sein Auge schützen, indem er auf Schwarz 5 mit Weiß 6 antwortet, kann das aber nicht, weil Schwarz die markierten Steine mit 7 ins Atari setzt.
+
+**Variante 94** (zu Schwarz 125) – 13, 19 auf a; 16, 22 auf 10
+
+[v8-94]
+
+Folglich sollte Weiß 6 gegen Schwarz 7 abtauschen und mit Weiß 8 ein Ko herbeiführen.
+
+Haben die Spieler diesen Weg einmal eingeschlagen, ist ein Ko-Kampf unvermeidlich, doch Schwarz hat nicht genug Ko-Drohungen, um zu gewinnen.
+
+Selbst wenn Schwarz die markierten weißen Steine bis Schwarz 23 schlägt, ist das Ergebnis gut für Weiß, weil die markierten schwarzen Steine mehr wert sind.
+
+**Variante 95** (zu Schwarz 125) – 13, 19 auf a; 16, 22 auf 10; 24 auf b
+
+[v8-95]
+
+Zieht sich Schwarz auf 23 zurück, schlägt Weiß mit 24 (auf b) das Ko zurück, und Schwarz geht die Luft aus.
+
+Spielt Schwarz woanders, schlägt Weiß mit A die Ecksteine; und verbindet Schwarz auf B, kann Weiß mit C leben.
+
+**Variante 96** (zu Schwarz 125) – 13, 19 auf a; 16 auf 10
+
+[v8-96]
+
+Beendet Schwarz das Ko mit 21, schlägt Weiß mit 22 die Ecksteine.
+
+Selbst wenn Schwarz die markierten weißen Steine später mit A schlägt, gewinnt er nicht genug Profit, um aufzuholen.
+
+**Variante 97** (zu Schwarz 125)
+
+[v8-97]
+
+Das Hane mit Schwarz 3 funktioniert nicht.
+
+Weiß kann mit 4 und 6 ohne Weiteres leben.
+
+**Variante 98** (zu Weiß 126)
+
+[v8-98]
+
+Zu versuchen, die weißen Schnittsteine mit 1 zu retten, ist zu gierig.
+
+Schwarz kann einfach von 2 bis 8 strecken, und der vorhandene schwarze Stein auf Schwarz A schließt Weiß perfekt ein.
+
+Weiß kann nicht entkommen, und den Fangwettlauf zwischen den markierten Gruppen kann er auch nicht gewinnen.
+
+Falls nötig, kann Schwarz seine Freiheiten mit Zügen wie B und C vermehren.
+
+**Variante 99** (zu Schwarz 131)
+
+[v8-99]
+
+Schwarz 1 wäre etwas besser gewesen als 131 in der Partie. Bewerten wir die Stellung nach Schwarz 1 bis Weiß 10.
+
+**Schwarz:**
+
+Oben: 37, linke Seite: 27 und unten: 6.
+
+Insgesamt: *70 Punkte*.
+
+**Weiß:**
+
+Oben links: 22, unten rechts: 34, unten links: 5, oben rechts: 7 und Komi: 7,5.
+
+Insgesamt: *75,5 Punkte*.
+
+Schwarz ist am Zug und hat mehr Potenzial im Zentrum, daher ist die Partie enger, als es aussieht, doch Weiß liegt noch ganz knapp vorn.
+
+## Verwicklungen zu meiden hat seinen Preis
+
+**Diagramm 17** (Züge 132–156)
+
+[d8-17]
+
+Das Endspiel nahm von Weiß 132 bis 144 seinen Lauf, und die Verbindung mit Schwarz 145 zielte darauf, die weiße Schwäche auf Schwarz 149 auszunutzen. Der Anlegezug mit Weiß 150 war flexibel, doch das Peep mit Schwarz 151 und die Fortsetzung bis 155 waren messerscharf.
+
+Weiß wollte auf A verbinden, doch das war riskant. Das Hane mit Weiß 156 war der beste Weg, die Lage zu meistern (unter Preisgabe von A), brachte aber nur eine vorübergehende Atempause, und das um den Preis von etwa vier Punkten.
+
+Verwicklungen zu meiden ist selten umsonst. Niccolò Machiavelli bemerkt in *Der Fürst*: „Die Römer, die die Übel schon von Weitem vorhersahen, beugten ihnen deshalb stets vor ..., denn sie wussten, dass man einem Krieg so nicht entgeht, sondern dass er nur zum Vorteil der anderen Seite aufgeschoben wird.“
+
+**Variante 100** (zu Schwarz 133)
+
+[v8-100]
+
+Auf der rechten Seite gibt es schlechtes Aji.
+
+Verteidigt Schwarz nicht (z. B. auf 133 in der Partie), kann Weiß mit 4 bis 8 ein Ko beginnen.
+
+Verbindet Schwarz auf Weiß 4, schneidet Weiß auf A, und die markierten Steine werden gefangen.
+
+**Variante 101** (zu Schwarz 135)
+
+[v8-101]
+
+Statt Schwarz 135 (auf 5 in dieser Variante) hätte Schwarz in Sente 1 bis Weiß 4 abtauschen sollen.
+
+Spielt Weiß auf Schwarz 3 Hane, statt auf Weiß 2 zu spielen, kann Schwarz auf Weiß 2 über Kreuz schneiden, und der daraus entstehende Kampf kommt Schwarz sehr gelegen.
+
+Spielt Weiß wie erwartet 2 und 4, kann Schwarz nach unten zurückkehren und mit 5 einen Stein fangen.
+
+**Variante 102** (zu Schwarz 141)
+
+[v8-102]
+
+Schwarz könnte 141 auch auf 1 spielen.
+
+In diesem Fall sind Weiß 2 und 4 Sente, und Weiß vereinfacht die Partie bis 6.
+
+Weiß die Stellung vereinfachen zu lassen, ist schlecht für Schwarz, weil er zurückliegt.
+
+**Variante 103** (zu Schwarz 145)
+
+[v8-103]
+
+Schwarz 145 verband in der Partie auf Weiß 12, doch Schwarz kann auch daran denken, mit 1 bis 7 sein Gebiet im Zentrum zu vergrößern.
+
+Der Schnitt auf Weiß 12 bringt Weiß allerdings ausreichenden Ausgleich ein, und das weiße Hane auf A ist später Sente.
+
+Zieht sich Schwarz statt Schwarz 5 zurück, um auf Weiß 12 zu verbinden, fängt Weiß Schwarz 3 mit B bis D in der Treppe.
+
+Steht Schwarz 3 stattdessen auf B, schneidet Weiß dennoch auf 12.
+
+**Variante 104** (zu Schwarz 149)
+
+[v8-104]
+
+Auf Schwarz 1 zu schneiden, ist ebenfalls denkbar, aber gefährlich.
+
+Auch wenn die mit Weiß 2 beginnende Treppe für Weiß nicht ganz funktioniert, kann er die Lage dennoch bis 12 meistern.
+
+Die markierten schwarzen Steine stehen plötzlich unter Angriff.
+
+**Variante 105** (zu Weiß 150)
+
+[v8-105]
+
+Versucht Weiß, mit 1 und 3 alle seine Steine zu retten, entfesseln Schwarz 4 und 6 einen scharfen Angriff.
+
+Nach Schwarz 10 ist die gesamte weiße Gruppe in Gefahr, daher ist diese Variante für Weiß zu riskant, um sie in Betracht zu ziehen.
+
+**Variante 106** (zu Schwarz 155) – 13 auf a
+
+[v8-106]
+
+Sticht Schwarz auf 1, statt auf 3 zu verbinden (155 in der Partie), verbindet Weiß mit 2 und 4.
+
+Schwarz will immer noch mit 9 und 15 schneiden, aber Weiß kann von 6 bis 16 opfern.
+
+Nachdem Weiß auf 18 verbunden hat, sind die markierten schwarzen Steine schon wieder in Gefahr.
+
+## Im Vorbeigehen eine Ziege mitnehmen
+
+**Diagramm 18** (Züge 157–174)
+
+[d8-18]
+
+Mit Schwarz 157 bis 163 zu strecken, war unvermeidlich, und Weiß verband mit 164 und 166. Schließlich fing Schwarz die markierten Steine, während er mit Schwarz 173 Weiß trennte. Dadurch wurden A und B Miai, sodass Weiß nicht verbinden konnte.
+
+Weiß 174 war ein Musterbeispiel indirekter Verteidigung: rasch etwas Profit einstreichen, bevor man zurückkehrt, um das Zentrum fester zu verteidigen. Für Schwarz war es wegen seiner Schwäche um C und D schwierig, sich zu widersetzen.
+
+Die *Sechsunddreißig Strategeme* raten uns, „im Vorbeigehen eine Ziege mitzunehmen“. Das mag in heutigen Ohren seltsam klingen, bedeutet aber, dass wir bei der Umsetzung unserer Gesamtstrategie stets nach Gelegenheiten für kleine Gewinne Ausschau halten sollten. Weiß 174 war dafür ein ausgezeichnetes Beispiel.
+
+**Variante 107** (zu Weiß 174)
+
+[v8-107]
+
+Drückt Weiß auf 1 von hinten, legt Schwarz auf 4 an, um seinen Bereich im Zentrum zu vergrößern.
+
+Vorher kann er jedoch in Sente Schwarz 2 gegen Weiß 3 abtauschen, und das wollte Weiß vermeiden.
+
+Deshalb schob Weiß in der Partie einen raschen Stich auf A (174) ein.
+
+## Wer auf dem Tiger reitet, steigt schwer wieder ab
+
+**Diagramm 19** (Züge 175–190)
+
+[d8-19]
+
+Gu Li war zu diesem Zeitpunkt im Byo-yomi: Er hatte also fünf Byo-yomi-Perioden zu je einer Minute. Lee Sedol hatte noch etwa eine halbe Stunde auf der Uhr. Gu tauschte Schwarz 175 bis 181 in Sente ab, um sich mehr Bedenkzeit zu verschaffen. Sein nächster Zug war wichtig, daher war es vernünftig, mit Endspielzügen in Sente Zeit zu gewinnen.
+
+Gu las das Hane mit Schwarz 183 sorgfältig durch, denn hätte er woanders gespielt, wäre es für Schwarz sehr schwer geworden aufzuholen, nachdem Weiß auf 184 verstärkt hätte.
+
+Auf Weiß 188 zu strecken, war ein verblüffender und doch kraftvoller Zug. Koreanische Profis, die die Partie verfolgten, waren überrascht und besorgt, als Lee hier spielte, weil sie noch nicht so tief gelesen hatten wie Lee.
+
+Da Weiß auf 188 statt auf A gespielt hatte, musste Schwarz im weißen Bereich unten rechts etwas in Gang bringen. Sein Plan begann mit Schwarz 189.
+
+Ein chinesisches Sprichwort warnt uns: Wer auf dem Rücken eines Tigers reitet, steigt schwer wieder ab. Hat man sich einmal auf eine Aktion eingelassen, kann man es sich manchmal nicht leisten, auf halbem Weg stehen zu bleiben. An diesem Punkt der Partie klammerten sich beide Spieler auf dem Rücken des Tigers mit weißen Knöcheln um ihr Leben fest.
+
+**Variante 108** (zu Weiß 186) – 12 auf a
+
+[v8-108]
+
+Auf Weiß 1 anzulegen, statt auf 3 zu drücken (186), ist eine grobe Technik.
+
+Schwarz schneidet auf 8, und die weiße Form ist von Schwächen durchlöchert.
+
+Verstärkt Weiß mit 11 und 13, legt Schwarz auf 18 an, um die markierten weißen Schnittsteine zu fangen.
+
+**Variante 109** (zu Weiß 186) – 12 auf a
+
+[v8-109]
+
+Kümmert sich Weiß mit 13 um seine Steine im Zentrum, drückt Schwarz auf 14.
+
+Auf Weiß 15 zu verbinden, ist sinnlos, weil Schwarz 16 und 18 ohnehin alle markierten Steine fangen.
+
+Spielt Weiß auf Schwarz 16 statt auf Weiß 15, begnügt sich Schwarz damit, auf Weiß 15 zu schneiden und die vier weißen Steine unten zu fangen.
+
+**Variante 110** (zu Weiß 186)
+
+[v8-110]
+
+Selbst wenn Weiß A nicht gegen Schwarz auf Weiß B abtauscht, kann Schwarz trotzdem auf 14 schneiden und die markierten weißen Steine fangen.
+
+**Variante 111** (zu Weiß 188)
+
+[v8-111]
+
+Statt Lees kühnen Zug auf Weiß 3 zu spielen (188 in der Partie), würden die meisten Profis auf 1 schneiden, um die Partie zu vereinfachen.
+
+Das Atari mit Schwarz 2 ist der einzige Zug, und Weiß kann Weiß A mit 3 und 5 retten.
+
+Auch wenn Schwarz die markierten weißen Steine fängt, liegt Weiß bis 11 bequem mit einem halben Punkt vorn.
+
+Da die Partien dieses Matches nach chinesischen Regeln gespielt wurden, galt die Flächenzählung. Bei der Flächenzählung rechnet man etwas anders, und zu diesem Zeitpunkt sieht es danach aus, dass Weiß mit 0,5 oder 2,5 Punkten gewinnt.
+
+Der Unterschied hängt davon ab, wer den letzten Zug machen darf, denn jeder gesetzte Stein ist einen Punkt wert.
+
+Selbst wenn wir also annehmen, dass Weiß mit 1,5 Punkten führt, gewinnt er vielleicht trotzdem nur mit einem halben Punkt, aber das ist bequemer als ein bloßer Vorsprung von einem halben Punkt.
+
+**Variante 112** (zu Weiß 188) – 5 auf a
+
+[v8-112]
+
+Auf Weiß 1 Atari zu spielen, ist ein Fehler.
+
+Schwarz kann mit 2 bis 6 zu seiner Hauptgruppe verbinden, und die Partie ist gedreht.
+
+Es sieht vielleicht so aus, als könne Weiß statt mit 3 immer noch schneiden, indem er auf Schwarz 4 spielt, doch er gerät in eine Mausefalle, nachdem Schwarz auf 6 Atari gegeben hat.
+
+**Variante 113** (zu Schwarz 189)
+
+[v8-113]
+
+Spielt Schwarz nach Weiß A (188) trotzdem auf 1, spielt Weiß dieselbe Folge wie oben in Variante 111.
+
+Weiß spart gegenüber der früheren Variante zwei Punkte, weil er es vermeidet, B gegen C abzutauschen.
+
+In diesem Fall würde Weiß die Partie sicher gewinnen.
+
+**Variante 114** (zu Weiß 190)
+
+[v8-114]
+
+Weiß hat nach Schwarz A (189) keine Zeit, die markierten Steine mit 1 zu fangen, weil Schwarz bis 4 tauschen kann.
+
+Schwarz ist mit diesem Ergebnis zufrieden, und die Partie ist gedreht.

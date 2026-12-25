@@ -1,0 +1,349 @@
+# April (3): Manchmal ist der Rückzug das Beste
+
+**Diagramm 13** (Züge 61–72)
+
+[d4-13]
+
+Das Ergebnis bis Weiß 62 war für beide Spieler annehmbar, und die Partie war noch immer ausgewogen. Gleich nach der Partie sagte Lee, er bereue Weiß 64, doch der Zug scheint nicht schlecht zu sein.
+
+Schwarz 67 war die richtige Antwort auf Weiß 66, und Schwarz war mit dem zusätzlichen Eckgebiet wohl zufrieden. Zum Ausgleich konnte Weiß auf 68 verbinden, sodass die Partie weiterhin ausgeglichen war.
+
+Der Anlegezug von Schwarz auf 71 war befriedigend, und mit der folgenden Zugfolge wurde er außen stärker. Niemand spielt gern Züge wie Weiß 72, aber manchmal gibt es nichts Besseres. Es braucht eine gewisse Reife, um zu wissen, wann man sich zurückziehen und standhaft verteidigen muss, auch wenn es sich plump und einfallslos anfühlt.
+
+*Manchmal ist der Rückzug das Beste* ist das letzte und berühmteste der *Sechsunddreißig Strategeme* und der Ursprung der bekannten chinesischen Redensart „Von den sechsunddreißig Strategemen ist der Rückzug das beste“. Damit ist nicht bloß das Weglaufen gemeint, sondern auch das Wissen, wann man den Frontalzusammenstoß mit einem starken Gegner meiden sollte: Man zieht sich nur vorübergehend zurück, um sich neu zu sammeln und auf einen besseren Augenblick zum Kämpfen zu warten.
+
+Später meinte Lee, Schwarz 69 und 71 seien fragwürdig gewesen und Schwarz hätte stattdessen auf A spielen sollen, um die linke Seite von Weiß zu reduzieren. Gu allerdings war mit seinen Zügen in der Partie offenbar zufrieden.
+
+**Variante 55** (zu Weiß 64)
+
+[v4-55]
+
+Lee sagte, er hätte mit Weiß 64 auf 1 spielen sollen.
+
+Der Vorzug von Weiß 1 ist, dass der Zug hilft, die Kraft des weißen Einflusses zu bewahren. Weiß hat jetzt keine schwachen Gruppen, deshalb wird ihm das Kämpfen leichterfallen, wenn Schwarz versucht, die linke Seite auf A oder B zu reduzieren.
+
+Weiß 1 verstärkt außerdem die Drohung, später auf C oder D einzudringen, und die schwarze Gruppe oben links ist noch ein wenig schwach.
+
+**Variante 56** (zu Weiß 64)
+
+[v4-56]
+
+Mit Weiß 1 zu drücken, bevor man wie in der Partie 64 spielt, ist die falsche Zugreihenfolge.
+
+Schwarz lässt Weiß mit 3 bis 11 in der Ecke leben und kann später mit Schwarz 12 zurückschlagen.
+
+A und B sind Miai, deshalb kann Weiß nicht auf B schneiden. Spielt Weiß A bis C, kann Schwarz D gegen E abtauschen. Da F bis I für Schwarz Sente ist (es bedroht die Ecke), bleibt Weiß mit einer lästigen Schwäche auf J zurück.
+
+Verstärkt sich Schwarz während der Verhandlungen im Zentrum um K herum, geraten die markierten Steine in Gefahr.
+
+**Variante 57** (zu Schwarz 65)
+
+[v4-57]
+
+Antwortet Schwarz auf Weiß A mit Schwarz 1, verbindet Weiß gern auf 2, um bis 6 in der Ecke zu leben.
+
+Die Abtausche von Weiß 4 bis 6 hinterlassen schlechtes Aji im schwarzen Gebiet. Weiß kann zum Beispiel später auf B eine Klammer spielen.
+
+**Variante 58** (zu Schwarz 67) – 15 auf a
+
+[v4-58]
+
+Mit Schwarz 1 zu schneiden, ist ein überzogener Zug.
+
+Die Form von Schwarz bis 5 ist scheußlich, und nach Weiß 16 verliert Schwarz den Fangwettlauf in der Ecke.
+
+Die markierten Steine sind alle tot.
+
+**Variante 59** (zu Weiß 72)
+
+[v4-59]
+
+Weiß sollte nicht versuchen, mit 1 bis 5 zu kämpfen, denn Schwarz spielt auf 4 ein Gegen-Atari und isoliert bis Schwarz 6 die markierten weißen Steine.
+
+Die einst so stolze Dicke von Weiß ist jetzt in ernster Gefahr.
+
+Wenn die Stellung keinen Kampf begünstigt, ist es besser, sich zu gedulden und auf künftige Gelegenheiten zu warten.
+
+## Die Drohung ist stärker als die Ausführung
+
+**Diagramm 14** (Züge 73–76)
+
+[d4-14]
+
+Offenbar hielt Lee die Partie an diesem Punkt für günstig für Weiß und wählte deshalb den schlichten Anlegezug auf 76. Hätte er sich im Rückstand gesehen, so hätte er auf A oder B gespielt – beides hätte zu einer komplizierteren Partie geführt.
+
+Mancher Leser mag jetzt die markierte weiße Gruppe unten rechts betrachten und daraus schließen, dass der weiße Einfluss nicht viel Kraft hatte, weil er sehr klein aussieht. Man sollte aber bedenken, dass Weiß diese Gruppe in einem Teil des Bretts gebildet hat, in dem Schwarz eine Übermacht von vier zu eins hatte, und dass Weiß anschließend dreimal Sente nahm (nach Schwarz C, D und 75).
+
+Die weiße Gruppe war kraftvoll, doch der Profit wurde in anderen Teilen des Bretts eingestrichen – in Form von Punkten und dadurch, dass der Handlungsspielraum von Schwarz eingeschränkt wurde. Es ist wichtig zu verstehen, dass im Go jede Entscheidung mit irgendeiner Art von Abwägung verbunden ist.
+
+Schon die bloße Präsenz der weißen Kraft schränkte zuvor in der Partie die Wahl der Strategien für Schwarz ein und führte zur jetzigen Stellung. Wie der Schachgroßmeister Aron Nimzowitsch gern sagte: „Die Drohung ist stärker als die Ausführung.“
+
+**Variante 60** (zu Weiß 76)
+
+[v4-60]
+
+Mit Weiß 1 anzulegen, ist denkbar.
+
+Antwortet Schwarz normal mit 2 bis 6, vollendet Weiß gern bis 7 ein großes Gebiet.
+
+Diese Variante ist für Weiß etwas besser als die tatsächliche Partie.
+
+**Variante 61** (zu Weiß 76)
+
+[v4-61]
+
+Schwarz könnte auch erwägen, mit 2 bis 6 Widerstand zu leisten.
+
+Obwohl Schwarz mit 8 einen Stein schlägt, ist das Ergebnis bis Weiß 9 auch ein Erfolg für Weiß, weil er sich ein sehr großes Gebiet auf der linken Seite sichert.
+
+**Variante 62** (zu Weiß 76)
+
+[v4-62]
+
+Sich mit Weiß 1 und 3 zu verstärken, ist schlaff. Schwarz nimmt Sente und reduziert mit 4 die linke Seite.
+
+Weiß wird Schwarz 4 kaum angreifen können, denn es ist die einzige schwache Gruppe von Schwarz.
+
+Beachten Sie, wie Schwarz 4 es Weiß sehr schwer macht, die markierten Steine zu verbinden.
+
+Liegen Steine sowohl senkrecht als auch waagerecht mehr als eine Linie auseinander, kann man sie meist trennen, indem man auf einen der Punkte in der Mitte spielt (in diesem Fall Schwarz 4, A oder B). Wir nennen das eine schlechte Beziehung.
+
+Rösselsprünge und (kurze wie lange) Sprünge sind beim Entwickeln übliche Formen, weil sie sich auf diese Weise schwerer trennen lassen. Das liegt daran, dass sie sich jeweils nur in eine Richtung ausstrecken.
+
+**Variante 63** (zu Weiß 76)
+
+[v4-63]
+
+Weiß könnte auch erwägen, auf 1 zu spielen. Dieser Diagonalzug ist größer und wichtiger, als er aussieht.
+
+Er stärkt nicht nur die weiße Gruppe oben, sondern dämpft auch die Ambitionen von Schwarz, auf der linken Seite einzudringen oder sie zu reduzieren, weil er die schwarze Gruppe oben links beträchtlich schwächt.
+
+## Vorsicht ist Freund und Feind zugleich
+
+**Diagramm 15** (Züge 77–82)
+
+[d4-15]
+
+*Das Gefühl der Gefahr darf nicht schwinden: Der Weg ist gewiss kurz und steil, so sanft er von hier auch aussehen mag; schau hin, wenn du willst, doch springen wirst du müssen.*
+
+—W. H. Auden, *Leap Before You Look*
+
+Das Hane mit Schwarz 79 war ein großer Endspielzug. Daran sehen wir, dass Gu die Partie für günstig für Schwarz hielt. Hätte er Weiß im Vorteil gesehen, so hätte er nach einer aggressiveren Taktik gesucht, um die linke Seite von Weiß zu reduzieren.
+
+Weiß 82 war zu vorsichtig und ein fragwürdiger Zug. So spielt Lee normalerweise nicht, wenn er nicht klar führt. Vielleicht glaubte er, Weiß liege vorn, doch (wie wir noch sehen werden) verlieh die Dicke Schwarz ein unsichtbares Potenzial.
+
+Statt des Kosumi mit Weiß 82 wäre es aktiver, auf A oder B zu spielen.
+
+**Variante 64** (zu Schwarz 79)
+
+[v4-64]
+
+Da Weiß nicht oben gespielt hat, ist es auch eine gute Idee, sich mit Schwarz 1 und 3 zu verstärken (statt 79).
+
+Bewerten wir die Stellung zum Zeitpunkt von Weiß 82 oben ...
+
+**Variante 65** (zu Weiß 82)
+
+[v4-65]
+
+Weiß hätte auf 1 spielen sollen. Legt Schwarz auf 2 an, ist es zufriedenstellend, die linke Seite mit Weiß 3 zu sichern.
+
+**Schwarz:**
+
+Rechte Seite: 44, untere Seite: 19 und von oben bis ins Zentrum: 2.
+
+Insgesamt: *65 Punkte*.
+
+**Weiß:**
+
+Linke Seite: 48, obere Seite: 13, untere Seite: 4 und 7,5 Komi.
+
+Insgesamt: *72,5 Punkte*.
+
+Schwarz ist am Zug und hat mehr Potenzial im Zentrum, daher ist die Partie knapper, als sie aussieht. Wie wir sehen, hat Weiß jedoch mehr Gebiet und liegt leicht vorn.
+
+**Variante 66** (zu Weiß 82)
+
+[v4-66]
+
+Dringt Schwarz in die linke Seite oder die Ecke ein – zum Beispiel mit 2 bis 6 –, kann Weiß ihn klein leben lassen und mit Weiß 9 die obere schwarze Gruppe angreifen.
+
+Bis Weiß 17 gleicht Weiß den Gebietsverlust unten links aus und löscht zugleich das Potenzial von Schwarz im Zentrum aus.
+
+Das Ergebnis ist ausgeglichen.
+
+**Variante 67** (zu Weiß 82)
+
+[v4-67]
+
+Sich mit Weiß 1 zu verstärken, ist keine gute Idee.
+
+Schwarz kann mit 2 bis 6 leicht das Zentrum entwickeln, und diese Variante ist gut für Schwarz.
+
+## Gu Lis genialer Sondierungszug
+
+**Diagramm 16** (Züge 83–89)
+
+[d4-16]
+
+Der Anlegezug mit Schwarz 83 war ein genialer Sondierungszug. Dieser Abtausch half Schwarz später im Endspiel sehr. Auf einen solchen Zug kommt man nicht leicht, und der Rückzug auf Weiß 84 war unvermeidlich.
+
+Weiß 88 schützte A in Sente, doch Schwarz genügte es, dafür im natürlichen Spielfluss zu Schwarz 89 zu kommen.
+
+**Variante 68** (zu Weiß 84)
+
+[v4-68]
+
+Antwortet Weiß auf Schwarz A (83) mit Weiß 1, kann Schwarz mit den Zügen bis 16 in der Ecke leben.
+
+Beachten Sie, dass das Blocken auf B (mit der Drohung C bis E) für Weiß Sente ist.
+
+**Variante 69** (zu Weiß 84)
+
+[v4-69]
+
+Mit Weiß 13 anzulegen, ist eine Überlegung wert, aber Schwarz kann dennoch bis 20 in Seki leben.
+
+Das ist für Weiß schlechter als das vorige Diagramm, weil er Gebiet auf der linken Seite verliert, wenn Schwarz später auf A spielt.
+
+**Variante 70** (zu Weiß 84)
+
+[v4-70]
+
+Weiß kann die schwarzen Steine in der Ecke nur sehr schwer fangen.
+
+Weiß mag es mit 7 versuchen, doch Schwarz lebt mit der Zugfolge bis 14.
+
+**Variante 71** (zu Weiß 84)
+
+[v4-71]
+
+Statt wie in der vorigen Variante mit A den Schnittstein zu schlagen, könnte Weiß versuchen, mit der Klammer auf 13 die Ecke zu fangen.
+
+Schwarz kann nach Weiß 15 und 17 in der Ecke keine zwei Augen machen, doch so einfach ist die Stellung nicht, und beim Angreifen müssen wir unsere eigenen Schwächen im Blick behalten.
+
+Die Varianten sind lang, aber vergewissern wir uns, dass Weiß den Fangwettlauf nicht gewinnen kann ...
+
+**Variante 72** (zu Weiß 84)
+
+[v4-72]
+
+Der Schnitt mit Schwarz 18 ist ein kluger fragender Zug.
+
+Der Sente-Abtausch von Schwarz 20 gegen Weiß 21 verschafft Schwarz effektiv eine Freiheit im Fangwettlauf, und bis Schwarz 38 ist Weiß gefangen.
+
+Spielt Weiß 37 auf A, gewinnt Schwarz mit Schwarz auf Weiß 37 den Wettlauf. Liegt Weiß 37 stattdessen auf B, gewinnt wiederum Schwarz mit A.
+
+**Variante 73** (zu Weiß 84)
+
+[v4-73]
+
+Eine Überlegung wert ist auch das Flankenmanöver mit Weiß 33: sich umzuwenden und stattdessen die markierten schwarzen Steine anzugreifen.
+
+Schwarz schneidet auf 34 und kann mit der präzisen Kombination von 38 bis 42 den Fangwettlauf trotzdem gewinnen.
+
+Spielt man Weiß 33 auf 35, führt das nach Schwarz 36 zu einem ganz ähnlichen Ergebnis, weil danach Weiß 33 und Schwarz 34 Miai sind. Weiß landet entweder in dieser oder in der vorigen Variante, und Schwarz gewinnt den Fangwettlauf in beiden Fällen.
+
+**Variante 74** (zu Weiß 84)
+
+[v4-74]
+
+Das Strecken auf Weiß 19 verweigert Schwarz eine zusätzliche Freiheit, hinterlässt aber schlechtes Aji anderer Art.
+
+Nach Weiß 23 ist Schwarz 24 ein grober, aber kraftvoller Zug, der Weiß 25 und Schwarz 26 zu Miai macht.
+
+Da die Treppen, die auf A wie auf B beginnen, beide für Schwarz günstig sind, steckt Weiß in Schwierigkeiten.
+
+Sobald Schwarz auf 26 blockt, hat Weiß weniger Freiheiten als in den vorigen Varianten; das schwarze Atari auf C zu verhindern, bringt also nichts, und Weiß stirbt.
+
+**Variante 75** (zu Weiß 84)
+
+[v4-75]
+
+Sich mit Weiß 25 bis 27 um Freiheiten abzumühen, bewirkt nichts.
+
+Schließlich muss Weiß zurück und auf 29 verteidigen, sodass Schwarz die Sache mit 30 und 32 hübsch abschließen kann.
+
+Weiß verliert den Fangwettlauf erneut.
+
+Wie die vorangegangene Analyse zeigt, endet Weiß 1 in Variante 68 in einem Fehlschlag, das heißt, Schwarz kann in der Ecke leben.
+
+*Anmerkung zu dieser Ausgabe: Im Buch steht „Weiß A“, doch in diesem Diagramm gibt es kein A. Gemeint ist im Text vermutlich Weiß 1 in Variante 68, die Antwort auf Schwarz 83, von der all diese Varianten ausgehen.*
+
+**Variante 76** (zu Weiß 86)
+
+[v4-76]
+
+Weiß kann sich Schwarz A (85 in der Partie) nicht mit dem Hane von innen auf Weiß 1 widersetzen.
+
+Schwarz schlägt mit 4 und 6 zurück und fängt bis Schwarz 10 die markierten weißen Steine.
+
+**Variante 77** (zu Weiß 88)
+
+[v4-77]
+
+Verteidigt Weiß seine Gruppe oben nicht, nachdem Schwarz auf Schwarz A (87) gestreckt hat, kann Schwarz auf 2 schneiden und bis 5 die Form von Weiß zerstören.
+
+Weiß hat nur ein Auge, und Schwarz kann sogar seinen markierten Stein und Schwarz 2 retten, indem er später auf B spielt.
+
+**Variante 78** (zu Weiß 88)
+
+[v4-78]
+
+Besser wäre es für Weiß gewesen, auf 1 zu verteidigen.
+
+Damit bleiben Endspielmöglichkeiten für später erhalten, etwa der kleine weiße Affensprung auf A.
+
+Versucht Schwarz, seine Schnittsteine mit B zu retten, steht Weiß bereit, mit C bis G zu kontern.
+
+**Variante 79** (zu Schwarz 89) – 19 auf 6
+
+[v4-79]
+
+Das Blocken mit Schwarz 1 scheint Schwarz eine größere Ecke zu sichern, hinterlässt aber schlechtes Aji.
+
+Weiß wird mit 2, 4 und 6 in der Ecke herumstochern, bis die schwarze Stellung nachgibt – so oder so.
+
+Weiß wird zum Beispiel sehr gern mit den Zügen bis 25 das schwarze Eckgebiet in Sente reduzieren.
+
+Danach kann er das Sente nutzen, um einen großen Punkt wie Weiß 26 zu nehmen.
+
+**Variante 80** (zu Schwarz 89) – 19 auf 6
+
+[v4-80]
+
+Schwarz kann nicht mit Schwarz 21 schneiden und die weißen Steine fangen.
+
+Versucht er es, kontert Weiß mit 22, und bis Weiß 26 ist es Schwarz, der gefangen wird.
+
+**Variante 81** (zu Schwarz 89) – 13 auf 8
+
+[v4-81]
+
+Auf das Atari mit Schwarz 9 umzuschwenken, hilft Schwarz nicht.
+
+Die Zugfolge bis Weiß 16 ist scharf, und wenn Schwarz als Nächstes auf A verbindet, kann Weiß mit B die gesamte schwarze Kloßform (markiert) schlagen.
+
+**Variante 82** (zu Schwarz 89)
+
+[v4-82]
+
+Selbst wenn Schwarz auf 5 fest verbindet und mit 7 und 9 darauf spielt, die Eindringlinge zu fangen, ist Weiß 10 noch immer wirksam.
+
+Nach Weiß 10 sind Schwarz 11 und Weiß 12 Miai, und Weiß ist zufrieden.
+
+## Bleib verbunden
+
+**Diagramm 17** (Züge 90–101)
+
+[d4-17]
+
+Nachdem Weiß bis Schwarz 95 die rechte Seite in Sente reduziert hatte, bedrängte er mit Weiß 96 bis 100 wieder den schwarzen Drachen im Zentrum. Mit Schwarz 99 und 101 eine Bambusverbindung zu bilden, war guter Stil: So blieb Schwarz verbunden und stark.
+
+**Variante 83** (zu Schwarz 101)
+
+[v4-83]
+
+Schwarz sollte nicht versuchen, Weiß A mit Schwarz 1 und 3 abzuschneiden.
+
+Weiß 4 und 6 spalten die schwarze Gruppe in zwei Teile, und das Ergebnis ist schlecht für Schwarz.

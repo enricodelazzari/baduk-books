@@ -1,0 +1,231 @@
+# Mai (6): Auch ein guter Schütze trifft nicht immer
+
+**Diagramm 23** (Züge 119–123)
+
+[d5-23]
+
+Der Kreuzschnitt auf Weiß 122 war eine scharfe Drohung, aber nicht der beste Zug. Gu Lis Konzentration hatte zu schwanken begonnen. Weiß verpasste hier die Chance, die Partie zu entscheiden, und nach Schwarz 123 wurde alles komplizierter.
+
+**Variante 131** (zu Weiß 122) – 7 auf a
+
+[v5-131]
+
+Die Zugfolge von Weiß 1 bis 7 (auf a) ist der sicherste Weg zum Sieg.
+
+Schwarz schlägt die drei weißen Steine, doch das Verbinden am Rand entlang und das Reduzieren des schwarzen Gebiets lösen das Ko auf und reichen zum Sieg.
+
+Mitten in dieser Variante ist Weiß 3 ein brillantes Tesuji, das beide Spieler übersahen.
+
+**Variante 132** (zu Weiß 122) – 7 auf a
+
+[v5-132]
+
+Das Schlagen auf Schwarz 6 funktioniert auch nicht, weil Weiß mit 7 auf a die markierten Steine fängt.
+
+**Variante 133** (zu Weiß 122) – 7 auf a
+
+[v5-133]
+
+Schwarz hat keine ausreichend großen Ko-Drohungen.
+
+Schwarz 6 und 8 bringen nicht genug Entschädigung, und die markierten schwarzen Steine werden sehr schwach, wenn Weiß auf a (7) schlägt.
+
+Den weißen Stein mit Schwarz 8 zu schlagen, ist Gote, und Weiß greift mit 9 die markierten Steine an.
+
+Schlägt Schwarz statt Schwarz 4 auf A, nimmt Weiß mit a das andere Ko. Zu erwarten ist, dass Schwarz 6, Weiß 5, Schwarz 8 und Weiß 9 folgen, und das Ergebnis ist praktisch dasselbe wie in dieser Variante.
+
+Weiß hat nach 9 eine Gewinnstellung.
+
+**Variante 134** (zu Weiß 122) – 7 auf a
+
+[v5-134]
+
+Auch der Tausch mit Schwarz 6 und 8 ist nicht groß genug.
+
+Weiß kann seine Gruppe immer noch retten, indem er später A bis C spielt, und 9 greift die schwache schwarze Gruppe noch schärfer an als in der vorigen Variante.
+
+Weiß kann hier mit 9 aggressiver spielen, weil Schwarz D und E in dieser Variante die weißen Steine unten nicht geschwächt haben.
+
+**Variante 135** (zu Weiß 122) – 7 auf a; 10 auf b
+
+[v5-135]
+
+Schwarz mag daran denken, seiner markierten Gruppe mit 6 und 8 zu helfen, doch bis Weiß 11 ist das immer noch nicht gut genug.
+
+**Variante 136** (zu Schwarz 123) – 5 auf a; 8 auf 2
+
+[v5-136]
+
+Den weißen Kreuzschnitt auf Weiß A mit Schwarz 1 zu beantworten, erlaubt Weiß, den Ko-Kampf mit 2 und 4 fortzusetzen.
+
+Der Tausch bis Weiß 12 ist für Weiß ausgezeichnet.
+
+Denken Sie daran, dass Weiß auf der rechten Seite später immer noch mit B bis D leben kann.
+
+Wären die Spieler irgendeiner der Varianten dieses Abschnitts gefolgt, so wäre die Partie vorbei gewesen, und Weiß hätte gewonnen.
+
+## Zwinge deinen Gegner, Ko-Drohungen zu verbrauchen
+
+**Diagramm 24** (Züge 124–128)
+
+[d5-24]
+
+Es war ein wenig zu früh, auf Weiß 128 zu verbinden. Weiß hätte stattdessen auf A oder B spielen sollen.
+
+Hätte Weiß das Ko auf A genommen, wäre Schwarz gezwungen gewesen, seine nächste Ko-Drohung auf C zu spielen. Das Zurückschlagen des Ko verbraucht nicht nur eine Ko-Drohung, sondern zwingt den Gegner in vielen Fällen auch, Aji aufzubrauchen oder Punkte zu verlieren.
+
+In diesem Fall besetzt C die schwarzen Freiheiten so, dass später der Schnittpunkt auf D bloßliegt.
+
+**Variante 137** (zu Weiß 128) – 4, 10 auf a; 7 auf 1
+
+[v5-137]
+
+Wie oben besprochen, hätte Weiß zuerst das Ko auf 1 nehmen und Schwarz zwingen sollen, 2 gegen Weiß 3 abzutauschen.
+
+Muss Schwarz schließlich auf 8 verbinden, kann Weiß einen Zug sparen.
+
+Das ist vielleicht schwer zu verstehen, aber wenn Sie diese Variante mit dem Ergebnis in der tatsächlichen Partie vergleichen, sehen Sie: Hätte Schwarz einen Stein auf 8, so hätte sich dieser am Ende als vergeudeter Zug erwiesen.
+
+**Variante 138** (zu Weiß 128) – 5 auf a; 8 auf 2
+
+[v5-138]
+
+Einfach auf Weiß 1 das Tigermaul zu schließen, wäre ebenfalls spielbar gewesen.
+
+In diesem Fall muss Schwarz wieder 6 gegen Weiß 7 abtauschen (als Ko-Drohung), was den schwarzen Schnittpunkt auf A bloßlegt.
+
+Und weiter ...
+
+**Variante 139** (zu Weiß 128)
+
+[v5-139]
+
+Nachdem Schwarz auf A eine Freiheit verloren hat, ist der Schnitt auf Weiß 17 möglich.
+
+Verteidigt Schwarz zum Beispiel mit 14 die Ecke oben rechts, kann Weiß 15 gegen Schwarz 16 abtauschen, bevor er auf Weiß 17 schneidet.
+
+Der Fangversuch mit Schwarz 18 bis 22 funktioniert nicht mehr, weil Weiß 23 Doppel-Atari ist.
+
+Diese Variante sollte deutlicher machen, was Schwarz A wirklich kostet.
+
+Tauscht Schwarz als Nächstes B gegen C ab, ist Weiß fast überall stark, während die markierten schwarzen Steine sinnlos verstreut sind wie Sand im Wind.
+
+**Variante 140** (zu Weiß 128)
+
+[v5-140]
+
+Schneidet Schwarz auf 4, statt auf 6 zum Rand zu strecken, kann Weiß einfach mit Weiß 5 und 7 Schwarz A fangen.
+
+**Variante 141** (zu Weiß 128)
+
+[v5-141]
+
+Ignoriert Schwarz Weiß 3, um auf Schwarz 4 das Ko zu beseitigen, kann Weiß bis 10 in Sente Schwarz A fangen.
+
+Dabei bleibt für später ein Schnittpunkt auf B zurück.
+
+## Der Sieg lässt sich nicht erzwingen
+
+**Diagramm 25** (Züge 129–140)
+
+[d5-25]
+
+*Die geschickten Feldherren der Vergangenheit machten sich zuerst unbesiegbar und warteten dann auf den Augenblick der Verwundbarkeit des Feindes. Die Unbesiegbarkeit hängt von den eigenen Anstrengungen ab, der Sieg über den Feind dagegen von dessen Nachlässigkeit. ... Darum heißt es: Den Sieg kann man voraussehen, aber nicht erzwingen.*
+
+—Sun Zi, *Die Kunst des Krieges*
+
+Als Schwarz Schwarz A spielte, verpasste Gu eine goldene Gelegenheit, die Partie zu entscheiden. Lee hatte für nur einen Augenblick seine Flanke entblößt, doch Gu hatte nicht entschlossen zugeschlagen, und nun konnte alles passieren.
+
+Der Rösselsprung mit Weiß 132 war zu sanft. Weiß hätte stattdessen auf 134 eine Ko-Drohung abtauschen und dann nach Schwarz 135 auf Weiß B zurückschlagen sollen. Gu mag gedacht haben, er liege bereits vorn, und das tat er auch, doch die Stellung wurde allmählich chaotisch und schwer aufzulösen.
+
+Im Chaos liegt die Chance, besonders für den, der zurückliegt. Wie Sun Zi aber deutlich macht, kann man gegen einen gleich starken Spieler nichts erzwingen. Man kann nur dafür sorgen, dass die eigenen Stellungen stark sind, und den richtigen Augenblick abwarten. So werden Partien in Wirklichkeit gewonnen, und es erfordert große Geduld.
+
+Schwarz war erleichtert, als er mit 133 das Ko gewann. Verglichen mit Variante 131, in der Weiß das Ko gewann, betrug der Unterschied etwa 65 Punkte, und 130 bis 136 boten dafür keine angemessene Entschädigung.
+
+In Wahrheit hatte der riskante Zug auf Schwarz A viel besser funktioniert, als er es verdient hatte, und Schwarz konnte es sich nun leisten, auf eine Lücke in der weißen Stellung zu warten.
+
+Weiß 138 war ein gut getimter Sondierungszug, doch 140 war ein Fehler. Weiß hätte sofort auf C fortsetzen sollen.
+
+In der dünnen Bergluft hüllte ein Nebel der Unsicherheit beide Spieler ein und trübte ihr Urteil.
+
+**Variante 142** (zu Schwarz 135) – 6 auf 1
+
+[v5-142]
+
+Das Auspressen mit Schwarz 1 ist ebenfalls denkbar, doch Weiß kann schließlich mit 10 auf den vitalen Punkt schlagen.
+
+Da wir mit Weiß 10 rechnen können, ist es für Schwarz besser, seine eigenen Freiheiten nicht so zu besetzen.
+
+**Variante 143** (zu Weiß 140)
+
+[v5-143]
+
+Statt Weiß 140 (auf Schwarz 2 in dieser Variante) hätte Weiß mit 1 im Zentrum spielen sollen.
+
+Als Nächstes sind Schwarz 2 und Weiß 3 Miai, und die Partie ist für Gu immer noch günstig.
+
+Denken Sie daran, dass Weiß auch darauf abzielen kann, auf A zu schneiden, nachdem er mit Weiß 3 die schwarzen Freiheiten besetzt hat.
+
+## Selbst ein brillanter Zug kann verderben
+
+**Diagramm 26** (Züge 141–146)
+
+[d5-26]
+
+Das Kosumi mit Schwarz 141 war ein ausgezeichneter Mehrzweckzug, und Weiß 142 war ein vollendeter Konter. Doch Gu setzte nicht richtig nach, und Weiß 146 verdarb 142. Ohne die richtige Fortsetzung war Weiß 142 nur eine Fata Morgana.
+
+**Variante 144** (zu Weiß 142) – 11 auf 4
+
+[v5-144]
+
+Schwarz A schielt in zwei Richtungen zugleich.
+
+Verstärkt sich Weiß auf 1, kann Schwarz mit 2 bis 10 in Sente auspressen.
+
+Danach kann Schwarz mit 12 und 14 leben, und Weiß wird verzagen.
+
+Die markierten schwarzen Steine haben nach Weiß 11 (auf Schwarz 4) ihre Arbeit getan, deshalb werden sie leicht und entbehrlich.
+
+**Variante 145** (zu Weiß 142) – 17 auf 4
+
+[v5-145]
+
+Versucht Weiß, mit 1 ins Zentrum durchzubrechen, bilden Schwarz 2 bis 6 eine brillante Kombination.
+
+Schwarz kann bis 18 wundersamerweise seine beiden Gruppen oben retten, und Weiß 1 erweist sich als klein. Kommt es so, hat Schwarz einen klaren Weg zum Sieg.
+
+Als A (Weiß 142) gespielt wurde, schien es ein brillanter Konter zu sein, der diese Zugfolge verhinderte, doch Gu ging einen anderen Weg.
+
+**Variante 146** (zu Weiß 146) – 22 auf a
+
+[v5-146]
+
+Nach dem Zug auf Weiß A kann Weiß auf 1 Atari spielen.
+
+Versucht Schwarz dennoch, mit 2 bis 12 seine oberen Gruppen zu retten, stirbt bis Weiß 29 seine ganze Gruppe.
+
+Beachtenswert ist, wie wichtig Weiß 17 in dieser Zugfolge ist.
+
+Leider hat Gu diese Möglichkeit in der Partie offenbar übersehen.
+
+**Variante 147** (zu Weiß 146)
+
+[v5-147]
+
+Auf Schwarz 16 zu verbinden, hilft Schwarz nicht, weil Weiß 17 ein Auge macht und Schwarz keinen einzigen weißen Stein fangen kann.
+
+**Variante 148** (zu Weiß 146) – 20 auf a
+
+[v5-148]
+
+Auch Schwarz 14 verbessert die Lage nicht.
+
+Bis Weiß 21 ist Schwarz zerschmettert.
+
+**Variante 149** (zu Weiß 146)
+
+[v5-149]
+
+Spielt Weiß also auf 1 Atari, muss Schwarz den Kurs ändern.
+
+Schwarz kann in diesem Fall in Sente auf 2 blocken und sich mit 6 entwickeln, doch das ist für Weiß immer noch weit besser als die tatsächliche Partie.

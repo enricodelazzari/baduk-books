@@ -1,0 +1,291 @@
+# Januar (5): Die Schönheit des Weglassens
+
+**Diagramm 22** (Züge 97–99)
+
+[d1-22]
+
+Das Drücken auf Schwarz 97 war noch Sente, und Weiß musste sich auf 98 zum Rand strecken.
+
+Der Kappenzug auf Schwarz 99 folgte der Spielrichtung, denn er trieb die markierte weiße Gruppe gegen die kraftvolle schwarze Mauer im Zentrum. Die Strategie von Schwarz war es, oben Profit zu machen und sich zugleich um seine Gruppe unten links zu kümmern, während er Weiß bedrängte.
+
+Diese Art von Haengma (der Elefantenschritt, den der diagonale Sprung von Schwarz A nach 99 bildet) wird oft zum Angreifen verwendet, ist aber besonders kraftvoll, wenn Schwarz B gegen C in Sente abtauschen kann. Da B Sente ist, können Sie sich vorstellen, dass der Stein schon auf dem Brett liegt, und Schwarz 99 als eine Abstraktion des Rösselsprungs (von B nach 99) betrachten.
+
+Es ist besserer Stil, den Abtausch B gegen C wegzulassen und Schwarz 99 direkt zu spielen, denn so hält sich Schwarz seine Möglichkeiten offen, und seine Stellung bleibt beweglicher.
+
+**Variante 108** (zu Weiß 98)
+
+[v1-108]
+
+Spielt Weiß nach Schwarz A woanders, kann Schwarz 1 bis 3 spielen, und die ganze weiße Gruppe unten rechts ist in Gefahr.
+
+Der Schnitt auf Weiß 4 hätte früher funktioniert, doch wegen Schwarz A hat Weiß zu wenige Freiheiten, um auf B zu schneiden.
+
+Die markierten Steine sind gefangen, und auch der Rest der weißen Gruppe unten rechts ist in Schwierigkeiten.
+
+Ein Schnitt auf B statt Weiß 6 führt zum Ko, aber für Schwarz ist es ein Picknick-Ko.
+
+**Variante 109** (zu Schwarz 99)
+
+[v1-109]
+
+Die Kappe auf Schwarz 1 greift aus der falschen Richtung an.
+
+Schwarz kann bis 7 den Bereich oben rechts entwickeln, muss sich aber nach Weiß 8 um seinen markierten Drachen sorgen.
+
+Weiß kann später immer noch mit Zügen wie A, B und C in das schwarze Moyo oben rechts eindringen oder es reduzieren; deshalb ist diese Variante für Schwarz nicht vielversprechend.
+
+Der Unterschied zwischen den Kappenzügen auf Schwarz 1 und Weiß 2 besteht darin, dass der Elefantenschritt auf 2 (Schwarz 99 in der Partie) den markierten schwarzen Drachen vor den weißen setzt und die beherrschende Höhe besetzt, während Schwarz 1 in dieser Variante Weiß hilft, zu entkommen und Schwarz anzugreifen.
+
+Schwarz 99 in der Partie nutzt auch die schwarze Mauer besser als 1 in dieser Variante, doch am wichtigsten ist es, darauf zu achten, wie sich die Kräfteverhältnisse zwischen den beiden schwachen Gruppen verschieben.
+
+**Variante 110** (zu Schwarz 99)
+
+[v1-110]
+
+Der Rösselsprung auf Schwarz 1 ist gewöhnlich ein starkes Angriffs-Haengma, aber in dieser Lage ist er nicht der beste Zug.
+
+Weiß kann bis 8 im Zentrum Form machen, und die markierte schwarze Mauer droht zur Last zu werden, weil ihre Kraft allmählich verpufft.
+
+Wenn du eine Kraftquelle hast, die nicht aus eigener Kraft lebt (meist eine Mauer ohne Augen), musst du vor einer solchen Lage auf der Hut sein.
+
+Wenn du mit deiner Mauer angreifst, willst du in der Regel eines von zwei Dingen tun:
+
+1. Im Idealfall kreist du die Gruppe des Gegners ein und verbindest dabei deine Mauer mit anderen eigenen Steinen. Dabei verbindest du dich außen um die eingekreiste Gruppe herum, doch das ist nicht immer möglich und kann nach hinten losgehen, wenn du nicht aufpasst.
+
+2. Gelingt das nicht, entwickle deine Mauer beim Angreifen so, dass sie nicht umzingelt werden kann. Das Spiel von Schwarz in Diagramm 23 (unten) ist dafür ein gutes Beispiel.
+
+## Ein Reicher soll keinen Streit suchen
+
+**Diagramm 23** (Züge 100–103)
+
+[d1-23]
+
+Schwarz griff mit 101 und 103 auf natürliche Weise weiter an. Schwarz 103 erfüllte einen doppelten Zweck: Der Zug verteidigte die markierte schwarze Gruppe und verwehrte Weiß zugleich den Zugang zum Augenpotenzial am Brettrand. Erreicht eine schwache Gruppe den Rand, fällt es ihr im Allgemeinen leichter, Augen zu machen. Wenn du eine Gruppe im Zentrum festhalten kannst, kannst du deshalb meist mehr Profit machen, während sie langsam ihr Leben sichert.
+
+Schwarz brauchte gar nicht zu versuchen, den weißen Drachen zu fangen, denn sein maßvoller Angriff nahm einen sichereren, verlässlicheren Weg. Wer zurückliegt, muss Risiken eingehen, und oft kippt eine Partie, wenn wir uns darauf versteifen, eine Gruppe zu fangen. Wie Lao Zi im *Dao De Jing* sagt: „Wer sich des Sieges freut, der hat Lust am Töten; wer Lust am Töten hat, kann sich selbst nicht erfüllen.“
+
+**Variante 111** (zu Weiß 100)
+
+[v1-111]
+
+Kommt Weiß auf 1 heraus, kann Schwarz mit 2 weiter angreifen. Die Folge bis Schwarz 4 ist für Schwarz gut genug.
+
+Diese Strategie ist geduldig und beweglich; Schwarz muss nicht sofort mit A einen Keil setzen und schneiden, und das würde die schwarze Stellung schwerer machen.
+
+Weiß kann immer noch entweder B oder C in Sente spielen; hier bleibt also etwas schlechtes Aji, wenn Schwarz zu aggressiv spielt.
+
+Das Strecken auf D ist für Schwarz Sente, weil es darauf abzielt, als Nächstes auf A hineinzustoßen, was E und F zu Miai macht.
+
+**Variante 112** (zu Schwarz 103)
+
+[v1-112]
+
+Schwarz könnte auch erwägen, mit 1 bis 9 anzugreifen.
+
+Obwohl sie etwas dünn ist, erweist sich die von Schwarz A, 1 und 9 gebildete Form oft als nützlich, wenn man eine Gruppe angreift oder einkreist.
+
+Die Zwangsabtäusche mit Schwarz 3, 5 und 7 machen die weiße Gruppe schwerer, beseitigen aber auch Aji.
+
+Ein Spieler wie Lee Sedol würde Aji nur ungern so verbrauchen. Er täte es nur, wenn er sicher wäre, die weiße Gruppe fangen zu können.
+
+**Variante 113** (zu Schwarz 103) – 19 auf 12
+
+[v1-113]
+
+Weiß hat im Schnitt auf 10 noch etwas Aji.
+
+Nach den Abtäuschen von Weiß 10 bis 20 spielt Schwarz auf 21 Hane, um seinen Schnittpunkt zu schützen (nach 21 kann Schwarz Weiß A mit B bis H beantworten), und Weiß bekommt Sente.
+
+Bis Weiß 32 ist der weiße Drache im Zentrum längst nicht gefangen, und die Partie ist sehr kompliziert geworden.
+
+**Variante 114** (zu Schwarz 103) – 19 auf 12
+
+[v1-114]
+
+Sich sofort auf Schwarz 25 zu verbinden, statt wie in der vorigen Variante auf Weiß 28 zu spielen, funktioniert auch nicht besonders gut.
+
+Die schwarze Form knickt unter der Wucht von Weiß 26 bis 30 ein, und das Drücken auf 32 wird noch kraftvoller als zuvor.
+
+Diese Variante ist für Schwarz unnötig riskant.
+
+**Variante 115** (zu Schwarz 103)
+
+[v1-115]
+
+Der Schnitt auf Schwarz 11 ist für Schwarz ein gefährlich überzogener Zug.
+
+Das Atari auf Weiß 12 und die Züge bis 18 sind Sente, und Weiß kann mit 20 und 22 seine Freiheiten vermehren.
+
+A und B sind Miai für Weiß, sodass Schwarz wählen muss, ob er den einen oder den anderen markierten Drachen rettet. Beide kann er nicht retten.
+
+Lee erwog vermutlich, mit Schwarz C und D zu kämpfen, entschied aber wegen des schlechten Aji von Weiß 10, dass der in der Partie gespielte Zug einfacher und klarer war.
+
+**Variante 116** (zu Schwarz 103)
+
+[v1-116]
+
+Es ist für Weiß nicht leicht, Schwarz mit Weiß 10 zu trennen.
+
+Das doppelte Hane auf Schwarz 15 ist ein interessanter Gegenzug, und 19 macht A und B zu Miai, sodass die schwarzen Gruppen verbunden sind.
+
+Weiß kann jetzt kein Ko beginnen, weil seine beiden Steine im Atari stehen.
+
+Dies ist ein ungewöhnliches Beispiel, aber Schwarz 15 folgt dem Prinzip, zuerst auf der weniger wichtigen Seite zu opfern.
+
+Spielt Schwarz statt 15 sofort das Atari auf 19, kann Weiß mit C ein riesiges Ko beginnen. Schwarz kann dem immer noch mit dem Atari auf 15 ausweichen, doch mit Weiß D gewinnt Weiß mehr.
+
+Verbindet sich Weiß auf Schwarz 19, nachdem Schwarz 15 gespielt hat, verbindet sich Schwarz auf Weiß 18 unten durch, und der weiße Gewinn ist minimal.
+
+## Suche nach Schwächen
+
+**Diagramm 24** (Züge 104–110)
+
+[d1-24]
+
+Weiß streckte mit 106 den Kopf heraus, weil er zu dem Schluss kam, dass weiteres Herumschlagen auf der rechten Seite Schwarz nur erlauben würde, sein Gebiet wie geplant zu festigen.
+
+Wird eine deiner Gruppen angegriffen, solltest du in der Stellung des Gegners nach Schwächen suchen und versuchen, sie zu vergrößern oder auszunutzen. Diese Einstellung ist besser, als nur ans Weglaufen zu denken.
+
+Die schwarze Stellung war zu dünn, um mit A bis E zu schneiden (Variante 115 zeigte, wie gefährlich eine solche Taktik ist), also ging Schwarz mit 109 dazu über, sein Moyo oben rechts zu entwickeln. Den Zug 109 auf F zu spielen, war immer noch möglich, doch Lee hielt 109 in diesem Stadium für größer.
+
+Weiß 110 war ein kluges Opfer-Tesuji. Weiß wollte diesen Stein opfern, um seine möglichen Schnittpunkte in Sente auszubessern, bevor er herauskam.
+
+Nach der Partie sagte Lee, er bedauere, dass er den Abtausch A gegen B ausgelassen habe, bevor er Schwarz 109 spielte, denn dadurch wäre Weiß 110 verhindert worden. So oder so war die Stellung immer noch gut für Schwarz.
+
+**Variante 117** (zu Weiß 110)
+
+[v1-117]
+
+Drückt Weiß einfach auf 1, muss er nach Schwarz 2 zurückkommen und mit 3 verteidigen (um Schwarz A zu verhindern).
+
+Schwarz 4 bringt einen kraftvollen Anlehnungsangriff gegen die markierten Steine in Stellung, und die Partie wird für Weiß hoffnungslos.
+
+Die weiße Entwicklung ist hier zu schwer und langsam.
+
+## Opfere Steine, um Sente zu gewinnen
+
+**Diagramm 25** (Züge 111–121)
+
+[d1-25]
+
+Weiß vollendete bis 114 sein Opfer eines Steins und entkam mit 116. Weiß A zu opfern, war eine gute Idee, die Weiß im Zentrum ein Tempo einbrachte, aber auch den schwarzen Drachen stärker machte.
+
+Der schwarze Druckzug auf 117 war ein Lehrbuchbeispiel für einen Anlehnungsangriff, und Schwarz war es zufrieden, mit 119 Profit zu machen. Weiß blieb kaum etwas anderes übrig, als sich mit 118 zu verstärken und Weiß B der Gnade von Schwarz zu überlassen.
+
+Wie wir in Variante 92 gesehen haben, würde Weiß durch Drücken auf Schwarz 119, Schwarz C und so weiter nur Schwarz stärken, und zwar auf Kosten seiner verzweifelten Gruppe im Zentrum.
+
+Gu sagte später, er habe die Stellung bis Weiß 118 noch für spielbar gehalten, weil Weiß nach der Verstärkung seiner Gruppe noch eine Gelegenheit bekommen könne, die Partie zu verkomplizieren.
+
+Die letzte Hoffnung von Weiß war, oben rechts einen komplizierten Kampf zu beginnen, und 120 war dafür ein guter Anfang. Schwarz drückte mit 121, offenbar zuversichtlich, hier kämpfen zu können.
+
+**Variante 118** (zu Schwarz 121)
+
+[v1-118]
+
+Auch der Schnitt mit Schwarz 1 ist denkbar, und Weiß legt dann auf 2 an.
+
+Weiß muss schließlich zurückkommen und auf 6 verteidigen, was Schwarz Zeit gibt, mit 7 und 9 Atari zu spielen und sich zu verbinden.
+
+Bis Weiß 16 wird die Partie jedoch knapper; deshalb ist dies keine sehr gute Möglichkeit für Schwarz.
+
+## Finde das Gleichgewicht im Chaos
+
+**Diagramm 26** (Züge 122–133)
+
+[d1-26]
+
+Statt sich zurückzuziehen, schnitt Lee mit Schwarz 123 und 125. Die Verteidigung mit Weiß 124 war effizient, weil sie Weiß erlaubte, als Nächstes 128 und 130 zu spielen, und Schwarz 131 war die richtige Technik, um den schwarzen Drachen im Zentrum zu verteidigen. Manche Leser mag diese Entwicklung beunruhigen, für Lee aber war es der klarste Weg zum Erfolg. Ein solches scheinbares Chaos gehört zum Wesen des Go und besitzt seinen eigenen Gleichgewichtspunkt, den Sie entdecken können.
+
+Bemühe dich, die Beziehungen zwischen den Steinen zu verstehen, die Art, wie Stärken und Schwächen einander die Waage halten, und das natürliche Spiel von Ursache und Wirkung im Kampf. Die Stürme des Chaos mögen einschüchternd wirken, doch im Auge des Sturms wirst du Ruhe finden. Sollte dein Gegner in einem Augenblick der Gier zu weit gehen, genügt die leichteste Bewegung, um seinen Schwung gegen ihn zu wenden.
+
+**Variante 119** (zu Weiß 124)
+
+[v1-119]
+
+Verbindet Weiß auf 1, schneidet Schwarz mit 2, und die Partie wird für Schwarz viel leichter.
+
+Weiß will die Partie verkomplizieren und nach einer Gelegenheit suchen, sie zu drehen. Dies kann als Fehlschlag dieses Vorhabens gelten.
+
+**Variante 120** (zu Schwarz 131)
+
+[v1-120]
+
+Spielt Schwarz auf 1 Atari, streckt Weiß auf 2.
+
+Danach sind A und B Miai für Weiß, und der schwarze Drache im Zentrum ist in Gefahr.
+
+**Variante 121** (zu Schwarz 133)
+
+[v1-121]
+
+Schneidet Schwarz mit 133 auf 1 und 3, spielt Weiß 4 bis 8 in Sente und verbindet dann auf 10.
+
+Schwarz A ist gelähmt, und die schwarze Gruppe im Zentrum ist in Schwierigkeiten.
+
+Beachtenswert ist, wie der Zwangsabtausch Weiß 6 gegen Schwarz 7 eine Verteidigung gegen Schwarz B vorbereitet.
+
+Spielt Schwarz B, kann Weiß mit C antworten und D mit E bis I begegnen. Weiß hat hier einen Tausch im Sinn.
+
+Zwar kann Schwarz mit J drei Steine schlagen, doch wenn Weiß sofort K gegen L abtauscht, nutzt er den Freiheitsmangel aus, um den Schnittpunkt auf M in Sente zu schützen.
+
+Alles in allem rettet Schwarz mit B bis L seine markierten Steine, aber auf Kosten seiner Gruppen oben und oben rechts. Damit werden Schwarz 1 und 3 nutzlos.
+
+## Der Schein kann trügen
+
+**Diagramm 27** (Züge 134–139)
+
+[d1-27]
+
+*Die Wahrheit ist nicht immer schön, und schöne Worte sind nicht immer die Wahrheit.*
+
+—Lao Zi, *Dao De Jing*
+
+Weiß 138 sah wie ein messerscharfes Tesuji aus, doch die Partie mit Schwarz 139 zu vereinfachen, war für Schwarz gut genug.
+
+Zwar konnte Weiß als Nächstes die markierten schwarzen Steine angreifen, doch sie waren stärker, als sie aussahen.
+
+**Variante 122** (zu Schwarz 137)
+
+[v1-122]
+
+Kümmert sich Schwarz einfach mit 1 um seine Gruppe oben, kämpft Weiß mit 2 bis 8 und verwickelt die markierten Gruppen in einen Fangwettlauf.
+
+Diese Variante ist sehr kompliziert, und genau das will Weiß.
+
+**Variante 123** (zu Weiß 138)
+
+[v1-123]
+
+Als Schwarz auf Schwarz A ein Peep spielte, hätte Weiß auf 1 verbinden sollen. In diesem Fall wäre die Verstärkung auf Schwarz 2 immer noch gut für Schwarz.
+
+Bis 15 können sowohl Schwarz als auch Weiß oben leben. Das Ergebnis oben rechts ist dem der Partie recht ähnlich, aber insgesamt ist es für Weiß eine Verbesserung.
+
+Dies wäre die beste Möglichkeit für Weiß gewesen.
+
+**Variante 124** (zu Weiß 138)
+
+[v1-124]
+
+Schwarz könnte versucht sein, etwas wie 2 zu probieren.
+
+Schwarz 2 bringt die markierte weiße Gruppe aus dem Gleichgewicht und bereitet zugleich starken Widerstand gegen 3 und 5 vor.
+
+Allerdings ...
+
+**Variante 125** (zu Weiß 138)
+
+[v1-125]
+
+Weiß kann mit Weiß 3 immer noch Druck auf Schwarz ausüben und die Schnittsteine in Sente opfern (nachdem er sie zuerst mit 13 vergrößert hat).
+
+Schwarz muss sich die Zeit nehmen, die weißen Schnittsteine mit Schwarz 20 zu schlagen, um einen schwierigen Fangwettlauf zu vermeiden.
+
+Wenn Weiß mit 23 lebt, sehen wir, dass der gescheiterte schwarze Angriff Punkte verliert.
+
+**Variante 126** (zu Schwarz 139)
+
+[v1-126]
+
+Schneidet Schwarz sofort auf 1, antwortet Weiß mit 2 und 4.
+
+Die Abtäusche von Schwarz 1 bis Weiß 4 sind schlecht für Schwarz.

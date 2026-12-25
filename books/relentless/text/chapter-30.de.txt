@@ -1,0 +1,333 @@
+# März (1): Chengdu
+
+**30. März 2014, Chengdu, China:** *Lee Sedol 9 Dan (Schwarz) gegen Gu Li 9 Dan*
+
+**Diagramm 1** (Züge 1–222) – 142 auf 109; 195, 203 auf 173; 198 auf 192
+
+[d3-1]
+
+## Chengdu
+
+Die dritte Partie des Matches wurde am 30. März 2014 in Chengdu in der chinesischen Provinz Sichuan gespielt. Lee Sedol hatte Schwarz.
+
+Chengdu ist eine Großstadt im Westen Chinas und seit langer Zeit, seit mehr als 2000 Jahren, ein regionales Zentrum. Marco Polo besuchte die Stadt im 13. Jahrhundert, und heute findet man dort hoch aufragende Wolkenkratzer, eine feurige Küche und den unwiderstehlich niedlichen Panda.
+
+Da Lee Sedol die ersten beiden Partien gewonnen hatte, hätte er eigentlich mit einem psychologischen Vorteil in die dritte gehen müssen, doch kurz vor dieser Partie änderte sich die Stimmung der Serie schlagartig.
+
+Eine Woche zuvor hatten Gu Li und Lee Sedol beim 4. Zhaoshang-Cup gegeneinander gespielt (siehe Kapitel 45). Lees Spiel in jener Partie zeigte, dass er in schlechter Form war, und Gu gewann.
+
+Wenn Lee nicht in guter Verfassung ist, neigt er zur Hast: Er spielt dünne und allzu gebietsorientierte Züge statt solider Züge, die auf Kraft setzen. Wenn Sie sich jene Partie ansehen, werden Sie spüren, dass Lee anders spielte als im vorliegenden Match. Der Zhaoshang-Cup ist ein Mannschaftsturnier, und keinem der beiden Spieler dürfte das Ergebnis so wichtig gewesen sein wie sonst. Kurz darauf gab es jedoch eine weitere Partie, die den Verlauf des Jubango noch dramatischer veränderte.
+
+Das Achtelfinale des 10. Chunlan-Cups fand nur zwei Tage vor dieser Partie statt, und wieder einmal waren Gu und Lee einander zugelost worden. Diese Partie war anders. Beide Spieler gaben ihr Bestes, und man konnte die Intensität ihres Kampfgeists vom Anfang bis ganz zum Schluss spüren (siehe Kapitel 46).
+
+Im Chunlan-Cup ging Gu Li nach einem großen Tausch auf der rechten Seite in Führung und behauptete sie fast die ganze Partie über. Lee Sedol holte wie gewohnt gegen Ende mit seinen typisch wilden und kraftvollen Zügen auf und hätte die Partie beinahe noch gedreht. Trotzdem gelang es Gu, im Chaos den denkbar knappsten Vorsprung festzuhalten. Lee wusste, dass er mit einem halben Punkt zurücklag und dass er keine Möglichkeit mehr hatte aufzuholen, und gab auf.
+
+Der Gewinn dieser beiden Partien schien Gu Li sein Selbstvertrauen zurückzugeben und den seelischen Druck zu lindern, den er empfand, wenn er in diesem Match gegen Lee Sedol spielte. Lee Sedol dagegen erlitt einen schweren psychologischen Schlag und hatte nur einen Tag, um seine Fassung wiederzufinden, bevor das Jubango weiterging.
+
+Wir Menschen sind Gefühlswesen. Selbst Profis kann es schwerfallen, eine frühere Niederlage aus dem Kopf zu bekommen und ganz im Augenblick zu sein, besonders wenn zwischen den Partien wenig Zeit liegt. Gelingt es einem jedoch nicht, so spielt man in irgendeinem Winkel des Kopfes noch immer die vorige Partie, was Energie kostet und von der Partie ablenkt, die gerade ansteht. Ein starker Go-Spieler zu sein – vor allem ein Profi –, heißt auch, die mentale Stärke dafür zu entwickeln, aber wir sind alle nur Menschen.
+
+Angesichts seiner beiden jüngsten Niederlagen behaupteten manche Experten, Lee spare seine Energie und Ausdauer für das Jubango auf, und wenn er es gewänne, würde sich der Schmerz über seine letzten Misserfolge einfach in Luft auflösen ...
+
+## Was sich biegt, ist nicht immer schwach
+
+**Diagramm 2** (Züge 1–4)
+
+[d3-2]
+
+*Gib nach und siege; beuge dich und sei gerade; sei leer und werde voll.*
+
+—Lao Zi, *Dao De Jing*
+
+In Kapitel 2 (Februar) spielte Schwarz 3 auf A, und wir besprachen die mögliche Antwort von Weiß auf B. In dieser Partie spielte Schwarz 3 so, dass der Zug seinem Sternpunktstein 1 zugewandt war, und Weiß änderte mit 4 entsprechend seine Haltung. Mit Weiß 4 eine Formation aus zwei Sternpunkten aufzubauen, ist in dieser Eröffnung die beliebteste Wahl.
+
+Nach Schwarz 3 macht sich Weiß nicht mehr so viele Sorgen, dass Schwarz sich auf C annähert, und seine Aufmerksamkeit richtet sich stattdessen auf das Potenzial des zu erwartenden schwarzen Moyos (wenn Schwarz zum Beispiel auf D die chinesische Eröffnung spielt).
+
+Die strategischen Vorzüge von Weiß 2 haben wir in den Kapiteln 1 (Januar) und 2 (Februar) angesprochen, und wenn Sie sich die Varianten dieser Kapitel angesehen haben, ist Ihnen die Flexibilität von 2 vielleicht schon klar.
+
+Wichtig ist zu verstehen, wie sich Weiß mit 2 seine Möglichkeiten offenhält. Spielt Schwarz 3, passt Weiß 4 gut zur Stellung. Steht Schwarz 3 stattdessen auf A, ist Weiß 4 auf B eine harmonische Antwort. Natürlich sind auch andere Züge möglich. So einfach ist Go nicht.
+
+Die Form der Eröffnung mitzubestimmen, ist ein Vorrecht des ersten Zuges, doch manche Leser sehen es vielleicht nicht gern, dass Weiß nach der Pfeife von Schwarz tanzt. Vielleicht hätten Sie als Weiß 4 lieber eine sofortige Annäherung im Bereich von E?
+
+In der Eröffnung herrscht große Freiheit, und Sie können alle Züge wählen, die Ihnen zusagen. Nur sollten Sie wissen, dass es keine Schwäche ist, sich geschmeidig auf die Entscheidungen von Schwarz einzustellen. Eine solche Strategie hat ihre eigene stille Kraft, wie Wasser, das langsam den Stein aushöhlt.
+
+In heutigen Eröffnungen spielt Schwarz die Formation aus zwei Sternpunkten selten, weil die Profis sie für zu schlicht halten. Für Weiß ist sie dennoch eine wendige Formation, die ihm beide Hände frei lässt, um mit allem fertigzuwerden, was kommen mag. Da Schwarz den ersten Zug hat und Weiß das Komi, geht der Trend dahin, dass Weiß eher auf Ausgewogenheit und Flexibilität setzt als auf sofortiges Gebiet.
+
+## Die chinesische Eröffnung
+
+**Diagramm 3** (Züge 5–6)
+
+[d3-3]
+
+Lee Sedol begann die Partie mit der klassischen Form der chinesischen Eröffnung: Schwarz A, B und 5.
+
+Das ist nicht Lees Lieblingseröffnung, doch anscheinend versuchte er, den Kopf freizubekommen, indem er einmal etwas anderes spielte. Unter den Eröffnungen ist die chinesische vergleichsweise geradlinig und verlässlich.
+
+**Variante 1** (zu Weiß 6)
+
+[v3-1]
+
+Gu Li dagegen spielt gegen die chinesische Eröffnung gern die Formation aus zwei Sternpunkten und setzt gewöhnlich mit dem Eckabschluss auf Weiß 1 fort.
+
+Das ist ein solider Weg, das schwarze Potenzial auf der unteren Seite zu verringern.
+
+Seit 2005 spielte Gu oft Weiß 1, und der Zug wurde unter Profis recht beliebt. Diese Eröffnung im „Gu-Li-Stil“ besprechen wir in Kapitel 5 (Mai).
+
+**Variante 2** (zu Weiß 6)
+
+[v3-2]
+
+Sich mit Weiß 1 von der breiteren Seite anzunähern, ist eine weitere beliebte Strategie, um das Potenzial der chinesischen Eröffnung von Schwarz zu verringern.
+
+Schließt Schwarz mit 2 die Ecke ab, ist die Erweiterung auf Weiß 3 natürlich, und nun ist es an Schwarz, das weiße Moyo mit Schwarz 4 zu reduzieren.
+
+Weiß kann als Nächstes auf A oder B fortsetzen und hat es darauf abgesehen, später auf C einzudringen. Statt Weiß 1 ist Weiß D eine ähnliche Idee, die zu einer anderen Partie führt.
+
+**Variante 3** (zu Weiß 6)
+
+[v3-3]
+
+Sofort auf Weiß 1 zu erweitern, ist eine flexiblere Strategie, weil Weiß es vermeidet, A gegen B abzutauschen. So bleibt die Möglichkeit erhalten, später auf B in die chinesische Formation von Schwarz hineinzugehen.
+
+Je nachdem, wie sich die Partie entwickelt, kann sich Weiß noch immer auf A annähern, doch fürs Erste lautet seine Strategie: abwarten. Natürlich gibt das auch Schwarz die Möglichkeit, sich irgendwann auf C anzunähern, um sein Moyo auszudehnen.
+
+Auf diesen Zug kommen wir in Kapitel 8 (September) zurück.
+
+**Variante 4** (zu Weiß 6)
+
+[v3-4]
+
+Die Annäherung von innen mit Weiß 1 läuft der Spielrichtung zuwider.
+
+Weiß sollte sich besser von der breiteren Seite auf A annähern (wie in der Partie). Das liegt daran, dass das weiße Potenzial auf der rechten Seite durch Schwarz B bereits begrenzt ist.
+
+Nachdem Schwarz mit 2 bis 6 Druck auf Weiß ausgeübt hat, fühlt sich Weiß beengt, und Schwarz entwickelt Potenzial auf beiden Seiten. Die weiße Gruppe ist noch immer nicht stabil, und er sollte als Nächstes auf C oder D verteidigen. Schwarz hat es darauf abgesehen, bald auf E sein Moyo zu vergrößern.
+
+Fazit: Es ist zu früh, auf Weiß 1 zu spielen. Weiß sollte warten, bis die Lage an der oberen und unteren Seite des Bretts stabiler ist; dann könnte 1 spielbar werden.
+
+**Variante 5** (zu Weiß 6)
+
+[v3-5]
+
+Die tiefe Annäherung auf Weiß 1 ist die schlechteste Möglichkeit, die wir in dieser Betrachtung behandeln.
+
+Schwarz kann Weiß schwer machen, indem er mit Schwarz 2 kickt, und Weiß kann keine bequeme Basis aufbauen, weil Schwarz A bereits eine Zange gegen ihn bildet.
+
+Schwarz wird seine Stellungen auf beiden Seiten entwickeln, während Weiß ins Zentrum hinausläuft. Die meisten Steine, die Weiß in dieser Gegend spielt, werden am Ende nur Dame besetzen.
+
+Sie erinnern sich vielleicht, dass uns die *Zehn goldenen Regeln des Go* raten: „Dringe ohne Eile ein.“
+
+Genau vor einer solchen Lage warnt dieses Sprichwort. Hüten Sie sich stets davor, unbedacht oder zu tief in die Einflusssphäre Ihres Gegners vorzudringen.
+
+**Variante 6** (zu Weiß 6)
+
+[v3-6]
+
+Weiß 5 und 7 bilden eine ausgefeiltere Technik, um die schwache weiße Gruppe flexibel zu handhaben, doch Schwarz kann sich während des Angriffs immer noch auf beiden Seiten entwickeln.
+
+Schon die weiße Invasion mit 1 verriet eine neidische Haltung, und keine noch so brillante Taktik kann einen grundlegenden strategischen Fehler dieser Art wettmachen.
+
+**Variante 7** (zu Weiß 6)
+
+[v3-7]
+
+Die Annäherung auf Weiß 1 ist ein weiteres Beispiel dafür, auf der schmalen Seite zu spielen. Schwarz A wirkt bereits als Zange, daher ist das weiße Potenzial hier sehr klein.
+
+Schwarz 2 ist die häufigste Antwort, wenn Schwarz einen Stein auf A hat, und mit 6 hält er den Druck aufrecht.
+
+Weiß kann mit 7 eine kleine Basis aufbauen, und die Züge von Schwarz 8 bis Weiß 17 bilden ein Mittelspiel-Joseki. Das Ergebnis ist jedoch gut für Schwarz, denn auch hier ist es zu früh, in seine Einflusssphäre hineinzugehen.
+
+Schwarz 18 ist ein solider Weg, den schwarzen Bereich oben rechts zu entwickeln, und das Ergebnis ist gut für Schwarz. Statt Schwarz 18 möchte Schwarz auch gern auf B erweitern, doch sein Vorteil ist weniger sicher, wenn er Weiß erlaubt, sich auf Schwarz 18 anzunähern.
+
+**Variante 8** (zu Weiß 6)
+
+[v3-8]
+
+Schwarz 2 ist eine weitere gute Idee, denn nach Weiß 7 hat Schwarz die Tür zu seinem Gebiet unten rechts bereits zugemacht.
+
+Damit hat Schwarz freie Hand, oben rechts ein Moyo zu entwickeln.
+
+Zieht Weiß nicht mit 9 hinaus, kann Schwarz ihn auf A einschließen.
+
+Beachten Sie, dass A die Steine Schwarz 2 und 8 locker durch einen Zwei-Punkt-Sprung und einen großen Rösselsprung verbinden würde. Darauf sollten Sie achten, wenn Sie darauf abzielen oder damit drohen, eine Gruppe einzuschließen.
+
+Über die chinesische Eröffnung sind ganze Bücher geschrieben worden, daher gehen wir hier nicht weiter ins Detail.
+
+## Viele Wege führen zum Erfolg
+
+**Diagramm 4** (Züge 7–8)
+
+[d3-4]
+
+Schwarz verteidigte mit 7, was in dieser Eröffnung üblich ist, und Weiß erweiterte einfach oben auf 8.
+
+Die meisten Profis spielen Weiß 8 nicht mehr, weil Schwarz dann später leicht auf A eindringen kann. Das heißt aber nicht, dass Weiß 8 ein schlechter Zug ist – Profis legen nur eben großen Wert auf Geld auf der Bank.
+
+Wenn Schwarz später einen Stein im Bereich von B hat, kann er außerdem im Rahmen einer großen Moyo-Strategie C gegen D abtauschen. Folgen die Spieler dagegen dem vorherrschenden Joseki mit Weiß 8 auf E, Schwarz F und Weiß D, so kann Schwarz nicht eindringen, sondern später nur das Zentrum entwickeln (z. B. durch einen Druckzug auf G). Das schränkt die Möglichkeiten von Schwarz ein.
+
+Es gibt viele wirkungsvolle Arten, Go zu spielen, und so viele unerforschte Wege. Selbst im Mittelspiel ist die kaleidoskopische Auswahl möglicher Strategien atemberaubend, und deshalb sollten Sie sich nie weismachen lassen, es gebe nur einen möglichen Zug.
+
+Vielleicht haben wir Go-Spieler eine übertriebene Vorliebe für die Wendung „der einzige Zug“. In Wirklichkeit sind die Situationen, in denen es tatsächlich nur einen brauchbaren Zug gibt, weit seltener als jene, in denen man die Wahl hat.
+
+Viele Wege führen zum Erfolg, und sie verzweigen sich immer wieder. Sehen wir uns ein paar konkrete Beispiele an ...
+
+**Variante 9** (zu Schwarz 7)
+
+[v3-9]
+
+... aber zuerst wollen wir Schwarz 1 behandeln, das nicht mit der üblichen chinesischen Eröffnung harmoniert. Nach der weißen Invasion mit 2 ist es schwer, eine gute Antwort zu finden.
+
+Auf Schwarz 3 zu blocken, scheint Schwarz zu helfen, die rechte Seite zu entwickeln, doch Weiß kann auf A, B oder C reduzieren, sodass das schwarze Moyo auf der rechten Seite aus dem Gleichgewicht wirkt.
+
+Dieses Joseki wird gewöhnlich gespielt, wenn Schwarz auf der rechten Seite einen hohen Stein im Bereich von C hat. Es funktioniert nicht so gut, wenn der schwarze Stein tief steht (auf D oder E).
+
+**Variante 10** (zu Schwarz 7)
+
+[v3-10]
+
+Auf der anderen Seite mit Schwarz 3 zu blocken, ist auch nicht gut, und darum spielt Schwarz 1 lieber auf A.
+
+Das Joseki bis Weiß 10 ist natürlich, doch Schwarz B steht am Ende ungeschickt. Schwarz wünschte, Schwarz B stünde jetzt auf C.
+
+Zwar heißt es, dass Joseki ein ausgeglichenes Ergebnis liefern, doch das gilt nur im örtlichen Zusammenhang.
+
+Ihre Strategie muss flexibel sein und alle Steine berücksichtigen, die bereits auf dem Brett stehen.
+
+Ein starres Vorgehen – etwa mit einem Lieblings-Joseki – ist nicht gut, denn es passt vielleicht nicht zur Stellung, und Ihre Steine werden leicht ineffizient.
+
+Wenn Sie dafür offen bleiben, dass es viele Wege gibt, haben Sie die Freiheit, Neues auszuprobieren. Das ist herausfordernd und aufregend zugleich.
+
+**Variante 11** (zu Weiß 8)
+
+[v3-11]
+
+Der Gleitzug auf Weiß 1 war lange der häufigste Zug in dieser Eröffnung. Schwarz kann später je nach Gesamtlage zwischen örtlichen Antworten wie A, B und C wählen.
+
+Noch ist nicht klar, was oben rechts die beste Antwort ist, daher kann Schwarz jetzt Tenuki spielen und im Bereich von D oder E ziehen. Die Idee ist, erst einmal zu sehen, wie Weiß antwortet.
+
+Das ist ein wichtiger und feiner Punkt: Da es viele Wege gibt, ist es manchmal besser, sich auf keinen bestimmten Weg festzulegen und die Form nicht zu fixieren, bis man sieht, wie sich das Brett anderswo entwickelt.
+
+Da es sich für Schwarz als wirksam erwies, Weiß 1 zu ignorieren, begannen manche Spieler, mit Weiß 1 auf A zu experimentieren ...
+
+**Variante 12** (zu Weiß 8)
+
+[v3-12]
+
+Die weiße Invasion mit 1 ist sehr scharf und deshalb schwer zu ignorieren. Die weißen Steine mit Schwarz 2 zu spalten, ist eine Antwort, wie sie der gesunde Menschenverstand nahelegt.
+
+Spielt Schwarz 2 auf A, verbindet Weiß einfach auf Schwarz 2. In diesem Fall gälte das Spiel von Schwarz als schlaff, und Schwarz B wäre am Ende überkonzentriert.
+
+Die Variante bis Schwarz 10 ist ein Ausschnitt aus einem bekannten Joseki.
+
+**Variante 13** (zu Weiß 8)
+
+[v3-13]
+
+Weiß 11 ist das Ergebnis neuerer Forschung und kann gewissermaßen als Prototyp eines Josekis gelten.
+
+Die Joseki-Bücher sagen uns, dass Weiß jetzt mit A in der Ecke leben muss, aber das Brett ist größer als nur die Ecke, und auch eine rasche Entwicklung mit 11 und 13 ist denkbar.
+
+Nach Schwarz 14 kann Weiß Tenuki spielen, und das Ergebnis ist ausgeglichen.
+
+Da Weiß die Form der Ecke oben rechts in Sente weitgehend festgelegt hat, weiß er nun besser, wie er anderswo auf dem Brett spielen muss ...
+
+**Variante 14** (zu Weiß 8)
+
+[v3-14]
+
+Zum Beispiel kann Weiß sein Sente nutzen, um das große schwarze Moyo zu begrenzen und sich mit Weiß 15 und 17 rasch zu entwickeln.
+
+Die markierte weiße Gruppe ist widerstandsfähiger, als sie aussieht, weil das Hinunterstrecken auf A Sente ist. Aber was, wenn Schwarz die Ecke fangen will, um Weiß zu „bestrafen“?
+
+Ein Go-Sprichwort sagt uns: „Im Hane liegt der Tod“, und so scheint Schwarz 18 der vitale Punkt für Leben und Tod zu sein, doch Weiß ist damit noch nicht vollständig gefangen.
+
+Weiß kann Schwarz 18 ignorieren und dafür mit Weiß 19 einen weiteren großen Punkt nehmen, und er hat später immer noch eine Chance, in der Ecke zu leben (siehe die Variante unten).
+
+Schwarz 20 fängt die Ecke, aber Weiß nimmt erneut Sente und hat die bessere Stellung. Selbst fünf Steine und eine Ecke herzugeben, ist möglich, wenn man dafür genug Entschädigung bekommt! Viele Wege führen zum Erfolg.
+
+**Variante 15** (zu Weiß 8)
+
+[v3-15]
+
+Jetzt ist es noch zu früh, in der Ecke zu spielen, aber später kann Weiß mit 19 bis 23 immer noch ein Ko herbeiführen.
+
+Für Schwarz ist das Ko schwer. Spielt Weiß tatsächlich jetzt schon 19, sollte es daher auch Schwarz nicht eilig haben, das Ko zu beginnen.
+
+Selbst wenn Schwarz das Ko gewinnt, ist das Ergebnis nicht besonders eindrucksvoll, weil Weiß zwei Züge anderswo machen kann.
+
+Gewinnt dagegen Weiß das Ko (auf A), werden seine markierten schwachen Gruppen verbunden und stark.
+
+Weiß hat auch einige örtliche Ko-Drohungen, die mit B beginnen.
+
+**Variante 16** (zu Weiß 8)
+
+[v3-16]
+
+Will Schwarz das Ko nicht ausfechten, kann er im Endspiel 20 bis 26 spielen, aber zu früh sollte er das nicht tun, weil die markierten weißen Steine dadurch stark werden.
+
+Verbindet Weiß statt mit 25 auf Schwarz 26, so nimmt Schwarz auf A eine Freiheit weg. Dann hat Weiß zu wenige Freiheiten, um auf 25 zu schneiden, und seine Steine in der Ecke werden gefangen.
+
+**Variante 17** (zu Weiß 8)
+
+[v3-17]
+
+Da das Fangen der Ecke mit A in diesem Stadium nicht richtig funktioniert, dringt Schwarz besser im Bereich von 18 ein.
+
+Die schwarze Stellung oben rechts ist sehr solide und kraftvoll, daher will Schwarz sie zum Angreifen nutzen.
+
+Nachdem Schwarz auf 18 gespielt hat, sieht man, dass die markierten weißen Steine verhältnismäßig dünn und schwach sind. Schwarz plant, die markierten Steine anzugreifen oder (falls Weiß sie verteidigt) mit Hilfe von Schwarz 18 oben links Profit zu machen.
+
+Wir haben Schwarz 18 eine Invasion genannt, aber wenn eine Invasion wie hier von solcher Kraft in der Nähe gestützt wird, ist es möglich, den Spieß allmählich umzudrehen und dem Gegner die Initiative abzunehmen. Wenn Sie können, sollten Sie vom Verteidigen zum Angreifen übergehen.
+
+**Variante 18** (zu Weiß 8)
+
+[v3-18]
+
+Streckt Schwarz mit 12 zum Rand, statt auf A das Hane zu spielen, funktionieren die eben untersuchten Varianten nicht mehr. Das liegt daran, dass B für Weiß nicht Sente ist.
+
+In diesem Fall sollte Weiß die Ecke mit 13 verstärken.
+
+Nun gibt es viele mögliche Fortsetzungen. Zum Beispiel kann Schwarz mit 14 eine Zange spielen und sich für den Kampf wappnen, nachdem Weiß mit 17 geschnitten hat.
+
+Die Züge bis Schwarz 22 sind für beide Seiten spielbar.
+
+**Variante 19** (zu Weiß 8)
+
+[v3-19]
+
+Den Schnittpunkt mit Schwarz 14 zu verteidigen, ist ebenfalls möglich.
+
+Weiß wird gern mit 15 an der oberen Seite erweitern, doch Schwarz hat Sente, um sein Moyo auf der unteren Seite auszudehnen.
+
+Auch diese Variante ist spielbar.
+
+**Variante 20** (zu Weiß 8)
+
+[v3-20]
+
+Spielt Schwarz sofort auf 8, statt auf A anzulegen, kann Weiß in Sente mit 9 kicken, bevor er sich mit 11 annähert.
+
+Diese Variante ist für Schwarz immer noch spielbar, doch weil die rechte Seite offen bleibt, wären die meisten Spieler damit nicht so zufrieden wie mit Variante 12.
+
+Statt Schwarz 8 ist auch eine Annäherung auf B denkbar.
+
+**Variante 21** (zu Weiß 8)
+
+[v3-21]
+
+Auch von unten mit Schwarz 6 zu drücken, ist möglich.
+
+Die Idee hinter Schwarz 6 ist, dass er Weiß daran hindert, auf demselben Punkt zu blocken.
+
+Weiß spielt trotzdem 7 bis 9, und das Strecken auf 13 ist ein interessanter Zug, der Schnittpunkte in der schwarzen Stellung bloßlegt.
+
+Weiß nimmt nach Schwarz 16 Sente, und das ist eine andere Partie.
+
+**Variante 22** (zu Weiß 8)
+
+[v3-22]
+
+Das Tigermaul mit Weiß 5 wirkt in dieser Eröffnung etwas fehl am Platz, weil Schwarz in Sente 6 bis Weiß 13 abtauschen kann, bevor er auf Schwarz 14 erweitert.
+
+Beachten Sie, dass durch den Abtausch von Schwarz 6 gegen Weiß 7 A für Weiß nicht mehr Sente ist. Außerdem ist Weiß B zwar später groß, aber jetzt noch zu langsam.
+
+Mit der vorangegangenen Analyse haben wir nur an der Oberfläche gekratzt, aber hoffentlich hilft Ihnen diese praktische Veranschaulichung der vielen Wege, Ihren Blick für die unzähligen Möglichkeiten im Go zu erweitern.

@@ -1,0 +1,399 @@
+# April (2): Unterschätze nie die Dicke
+
+**Diagramm 7** (Züge 26–27)
+
+[d4-7]
+
+Weiß schuf mit 26 eine überaus dicke Form, und die schwarze Stellung auf der unteren Seite mit 27 zu verstärken, wurde notwendig. Es war ein klassischer Tausch von Gebiet gegen Kraft. Viele Go-Spieler bezweifelten dieses Ergebnis und hielten es für besser für Schwarz, doch die meisten Profis, die die Partie verfolgten (auch der Profi unter den Autoren), bewerteten es als ausgeglichen, und zwar aus folgenden Gründen:
+
+1. Schwarz muss auf 27 verteidigen, daher nimmt Weiß Sente.
+
+2. Schwarz begann in dieser Gegend mit vier Steinen, Weiß dagegen nur mit einem, daher sollten wir erwarten, dass Schwarz in diesem Teil des Bretts am Ende mehr Profit hat als Weiß.
+
+3. Selbst nach Schwarz 27 ist die schwarze Stellung unten wegen der Kraft der dicken weißen Gruppe noch immer schwach. Zum Beispiel wird es für Weiß leicht sein, später auf A einzudringen.
+
+4. Weil Schwarz unten noch immer schwach ist, ist die weiße Ecke unten links in Wirklichkeit viel größer, als sie aussieht. Schwarz kann nicht erwarten, auf B eindringen zu können, ohne einen scharfen Gegenangriff zu provozieren, und Weiß kann die Ecke in Sente vergrößern, indem er Schwarz später bedrängt (siehe Variante 27).
+
+5. Da die weiße Gruppe unten rechts ein gutes Augenpotenzial hat, ist sie viel kraftvoller, als es eine einfache Mauer wäre. Sie ist mehr als eine Mauer, sie ist Dicke. Entlang der unteren Seite zu erweitern, ist für eine solche Gruppe weniger wichtig, weil es nicht dringend ist, eine Basis (und damit Augenraum) zu schaffen.
+
+6. Obwohl Schwarz 27 das Potenzial der weißen Dicke verringert, hat auch Schwarz kein nennenswertes Potenzial. Die weiße Dicke macht die untere Seite zu einem Niemandsland, in dem keiner der beiden Spieler viele Punkte erwarten kann. Unterdessen ist die Ecke unten rechts stabil, größtenteils entlang der dritten Linie. Der schwarze Stein auf Schwarz C ist leicht überkonzentriert.
+
+7. Weiß hat auf der linken und der oberen Seite Potenzial, das er mit Sente entwickeln kann.
+
+8. Beide Spieler haben je einen Stein abgetauscht (Weiß D und Schwarz E), doch Weiß D hat noch etwas Endspiel-Aji, wie wir später sehen werden, sodass die schwarze Ecke unten rechts etwas kleiner ist, als sie aussieht.
+
+## Stille Wasser sind tief
+
+**Diagramm 8** (Zug 28)
+
+[d4-8]
+
+Lee schloss geduldig mit Weiß 28 die Ecke oben links ab. Dieser Zug war etwas langsam, aber auch solide.
+
+Da alle weißen Gruppen stark waren, würde er später in der Partie ohne Vorbehalt kämpfen können. Dennoch braucht es ein hohes Maß an Können und explosiver Kampfkraft, um eine Partie dieser Art gut zu spielen.
+
+**Variante 27** (zu Weiß 28)
+
+[v4-27]
+
+Weiß kann später in Sente 1 bis 3 spielen, weil die weiße Dicke (markiert) vorhanden ist.
+
+Das heißt, dass die weiße Ecke größer ist, als sie scheint, und dass sich die weiße Kraft bereits auszahlt.
+
+**Variante 28** (zu Weiß 28)
+
+[v4-28]
+
+Nach der Partie überlegte Lee, ob Weiß 1 und 3 besser gewesen wären. Das wäre gewiss eine aktivere Spielweise gewesen, aber wir können nicht sagen, dass A (Weiß 28 in der Partie) ein Fehler war.
+
+Schwarz kann mit 2 auf Gebiet spielen, weil die schwarze Stellung auf der rechten Seite bereits ziemlich stark ist. Ein solcher Zug fordert Weiß dazu heraus, einzudringen und ein Angriffsziel zu schaffen.
+
+Die Züge bis Weiß 3 würden zu einer anderen Partie führen.
+
+## Sichere dir das Land zwischen zwei Ecken
+
+**Diagramm 9** (Züge 29–30)
+
+[d4-9]
+
+Die Gegend um A ist ein Schlüsselpunkt, um den markierten Eckabschluss von Weiß zu entwickeln. Ebenso ist die obere Seite für Schwarz B ein Bereich von hoher Priorität, weil der Sternpunkt ein Moyo auf beiden Seiten bilden möchte. Offensichtlich war es von Vorteil, mit Schwarz 29 frühzeitig Anspruch auf ein so begehrtes Grundstück zu erheben.
+
+**Variante 29** (zu Weiß 30)
+
+[v4-29]
+
+Erst mit Weiß 1 zu sondieren, bevor man auf 3 eindringt, ist eine altmodische Spielweise.
+
+Die Logik hinter dieser Kombination ist: Nachdem Weiß auf 3 in die Ecke eingedrungen ist, baut Schwarz mit A oder mit B eine kraftvolle Mauer, und so oder so wirkt 2 am Ende etwas überkonzentriert.
+
+Dringt Weiß zuerst in die Ecke ein und versucht dann, 1 gegen Schwarz 2 abzutauschen, wird sich Schwarz wahrscheinlich wehren, indem er auf C anlegt. Nach C will Schwarz D mit einem Kreuzschnitt auf E begegnen. Es folgt ein komplizierter Kampf.
+
+**Variante 30** (zu Weiß 30)
+
+[v4-30]
+
+Die Annäherung von der rechten Seite mit Weiß 1 verrät eine neidische Haltung und ist eine schlechte Idee.
+
+Schwarz wird gern seine Stellung auf der oberen Seite entwickeln und kann es immer noch darauf absehen, später die weiße Gruppe oben rechts weiter anzugreifen.
+
+Es ist besser, nicht in der Nähe starker Stellungen zu spielen, wenn man nicht muss.
+
+**Variante 31** (zu Weiß 30)
+
+[v4-31]
+
+Auch die sofortige Invasion in die Ecke mit Weiß 1 ist denkbar.
+
+Das Ergebnis bis Schwarz 12 ist kein richtiges Joseki für Schwarz, weil Schwarz A nicht effizient arbeitet.
+
+Schwarz A stünde besser auf B, weil die Tür oben im Bereich von C offen ist; und das Zentrum und die Ecke oben links sind jetzt wichtiger als die obere Seite.
+
+**Variante 32** (zu Weiß 30)
+
+[v4-32]
+
+Schwarz 4, 6 und 8 sind gewiefte Züge.
+
+Schwarz schließt Weiß ein und nutzt Schwarz A effizient, was für Schwarz gut genug ist.
+
+Darum drang Weiß in der Partie nicht auf 1 ein.
+
+**Variante 33** (zu Weiß 30)
+
+[v4-33]
+
+Spielt Schwarz inmitten der vorigen Variante auf 6 Hane, ohne A gegen B abzutauschen, fängt Weiß Schwarz 6 mit Weiß 11.
+
+Das Ergebnis bis Weiß 15 ist für Weiß spielbar.
+
+Und weiter ...
+
+**Variante 34** (zu Weiß 30)
+
+[v4-34]
+
+Der Schnitt auf Schwarz 18 ist ein überzogener Zug, weil Weiß seine markierten Steine mit 21 wiederbeleben kann.
+
+Weiß 23 macht A und B zu Miai, sodass Schwarz die Puste ausgeht.
+
+Statt auf Schwarz 18 zu schneiden, sollte Schwarz auf C strecken und Weiß damit Zeit geben, auf Schwarz 20 zu verbinden.
+
+## Verteidigung ist kein bloßer Schild
+
+**Diagramm 10** (Züge 31–43)
+
+[d4-10]
+
+Schwarz wählte 31 und 33, weil Schwarz A bereits die weiße Entwicklung erstickte und Weiß auf der oberen Seite unter Druck setzte.
+
+Weiß 34 näherte sich Schwarz A an und errichtete eine kleine Basis für Weiß, was Schwarz dazu bewog, mit 35 eine eigene Basis zu schaffen. Das ist Ebbe und Flut von Angriff und Verteidigung, und solche Abläufe sind natürlich.
+
+Der weiße Schulterzug auf 36 hatte es darauf abgesehen, Einfluss zu entwickeln und zugleich der weißen Gruppe oben rechts zu helfen. Schwarz sondierte geschickt von 37 bis Weiß 40 und spielte mit Schwarz 41 bis 43 darauf, den weißen Einfluss im Zentrum so gering wie möglich zu halten.
+
+Wie Carl von Clausewitz in *Vom Kriege* anmerkt, ist die Verteidigung „... kein unmittelbares Schild, sondern ein Schild, gebildet durch geschickte Streiche“. In der Praxis halten sich Angriff und Verteidigung fein die Waage und werden oft miteinander verbunden.
+
+**Variante 35** (zu Schwarz 31)
+
+[v4-35]
+
+Untersuchen wir, wie die Spieler in dieser Stellung Angriff und Verteidigung verbinden sollten (und wie nicht).
+
+Mit Schwarz 1 „anzugreifen“, ist eine fragwürdige Strategie.
+
+Weiß 2 weicht flink wie eine Schwalbe in die Ecke aus, und Schwarz steht vor der Wahl zwischen 3 und Weiß 4. Er wählt Schwarz 3, weil die rechte Seite groß ist.
+
+Weiß lebt bis Schwarz 7 in Sente in der Ecke, und der Flug nach Weiß 8 verringert das schwarze Gebiet auf der rechten Seite hübsch.
+
+Schwarz A ist zu einem schlaffen Zug geworden, und diese Variante ist für Weiß bequem.
+
+Schwarz denkt ans Angreifen, geht dabei aber auf eine Weise vor, die nicht gut zu den Umständen auf dem Brett passt.
+
+**Variante 36** (zu Schwarz 31)
+
+[v4-36]
+
+Der hohe Eckabschluss auf Schwarz 1 legt zu viel Gewicht auf die Verteidigung.
+
+Weiß kann seinen Augenraum mit 2 erweitern, was Schwarz 3 und Weiß 4 zu Miai macht.
+
+Bis Weiß 4 stabilisiert sich Weiß mühelos auf der oberen Seite.
+
+Schwarz A wird in dieser Variante nicht voll ausgenutzt und wird schwächer. Da keine dieser beiden Taktiken vielversprechend war, wählte Schwarz in der Partie klugerweise B (31) anstelle von 1.
+
+**Variante 37** (zu Weiß 36)
+
+[v4-37]
+
+Nachdem Schwarz auf Schwarz A erweitert hat, ist es zu angriffslastig, ihm mit Weiß 1 und 3 die Basis zu stehlen.
+
+Obwohl Weiß 1 bis 5 Schwarz heimatlos machen und ihn zwingen, im Zentrum Leben zu finden, bringt die weiße Taktik Angriff und Verteidigung nicht richtig ins Gleichgewicht.
+
+Schwarz hat Sente, um die markierten Steine im Gegenzug anzugreifen, und kann bis 8 die beherrschende Höhe besetzen.
+
+Weiß 1 wäre möglich, wenn die markierten Steine stärker wären, doch in diesem Fall gibt der Zug die Initiative ab.
+
+**Variante 38** (zu Weiß 36)
+
+[v4-38]
+
+Der Rösselsprung auf Weiß 1 besetzt einen Punkt, der zwischen zwei Zwei-Punkt-Erweiterungen oft der Schlüsselpunkt ist, doch in dieser Partie ist er ein wenig schlaff.
+
+Schwarz dehnt seine Basis, beginnend mit 2, ins Zentrum aus, und seine Gruppe ist nach 6 praktisch stabil.
+
+Schwarz hat eine bequeme Form, und das weiße Potenzial auf der linken Seite ist verringert.
+
+**Variante 39** (zu Weiß 36)
+
+[v4-39]
+
+Weiß wählte in der Partie den Schulterzug auf A, doch die Kappe auf 1 ist eine starke alternative Strategie.
+
+Während Schwarz mit 2 ins Zentrum zieht, kann Weiß seine eigene Gruppe stärken und zugleich mit 3 angreifen.
+
+Schwarz 4 vermeidet einen Kappenzug auf demselben Punkt, und die Steine folgen bis Weiß 5 einem gefälligen Rhythmus.
+
+Das ist eine andere Partie.
+
+**Variante 40** (zu Weiß 36)
+
+[v4-40]
+
+Der andere Schulterzug, auf Weiß 1, geht in die falsche Richtung. Auch hier gelingt es Weiß nicht, die Erfordernisse von Angriff und Verteidigung richtig zu verbinden.
+
+Wenn Schwarz auf 4 biegt, wird die markierte weiße Gruppe schwächer.
+
+Nach Weiß 5 bis 13 spielt Schwarz auf 14, und der Wert der weißen Steine von 1 bis 7 ist gemindert.
+
+Weiß 11 in diesem Diagramm mag nicht groß aussehen, doch es ist der Schlüsselpunkt für Angriff und Verteidigung. Untersuchen wir, was geschieht, wenn Weiß diesen Zug auslässt ...
+
+**Variante 41** (zu Weiß 36)
+
+[v4-41]
+
+Die Grundprinzipien von Angriff und Verteidigung lauten:
+
+1. Teile die Kräfte deines Gegners,
+
+2. Umzingle deinen Gegner, und umgekehrt:
+
+3. Bleib verbunden,
+
+4. Lass dich nicht umzingeln, und schließlich:
+
+5. Kenne deine nächsten Züge.
+
+Weiß 11 ist groß, doch der Sprung nach A war dringend.
+
+Die leichte schwarze Einkreisung mit 12 sieht dünn aus, doch wenn Weiß wie ein Krake im Kessel um sein Leben zappelt, werden die umgebenden schwarzen Stellungen bis Weiß 19 hart wie Stein.
+
+Schwarz festigt ein großes Gebiet in der Ecke, und seine Steine im Zentrum werden kraftvoll, während Weiß sich abmüht. Als Nächstes macht die Verbindung mit Schwarz 20 die Punkte B und 22 zu Miai.
+
+Auch wenn Sie leben können, sollten Sie vermeiden, umzingelt zu werden, es sei denn, Sie wissen wirklich, was Sie tun.
+
+**Variante 42** (zu Schwarz 37)
+
+[v4-42]
+
+Einfach auf Schwarz 1 zu verteidigen, ist naiv. Schwarz folgt dem Plan von Weiß, ohne darüber nachzudenken, was Weiß will, und ohne nach einem Konterschlag zu suchen.
+
+Weiß kann mit 2 bis 8 in Sente seine Gruppe stärken und Kraft ansammeln.
+
+Diese Kraft kann er nutzen, um mit Weiß 12 in das schwarze Moyo oben rechts einzudringen.
+
+Unterdessen ist die schwarze Gruppe überkonzentriert, so stolz sie auch auf ihr perfektes Auge bei Weiß A ist.
+
+**Variante 43** (zu Weiß 38)
+
+[v4-43]
+
+Schwarz sondierte in der Partie auf Schwarz A, bevor er mit Schwarz auf Weiß 1 verteidigte.
+
+Wehrt sich Weiß mit 1, tauscht Schwarz gern mit den Zügen bis 6 Schwarz B gegen das Gebiet in der Ecke.
+
+Der Nettoprofit von Schwarz ist doppelt so groß, wie er aussieht, weil das weiße Gebiet in der Ecke verschwunden und zum schwarzen Gebiet in der Ecke geworden ist.
+
+Diese Variante ist besser für Schwarz.
+
+**Variante 44** (zu Weiß 38)
+
+[v4-44]
+
+Versucht Weiß, sich mit 1 zu wehren, macht das die schwarze Stellung nur stärker.
+
+Weiß wird schließlich auf 7 verteidigen müssen, und Schwarz nutzt die Gelegenheit, die markierten Steine mit 8 und 10 im Gegenzug anzugreifen.
+
+Obwohl die Züge andere sind, ähnelt das Ergebnis Variante 37.
+
+Schwarz hat die Initiative und kann später mit A im Zentrum Form machen.
+
+**Variante 45** (zu Weiß 40)
+
+[v4-45]
+
+Sich mit Weiß 1 zu wehren, ist ein schlechter Zug, weil der Abtausch von 1 gegen Schwarz 2 Schwarz stärker macht und 4 Weiß A beschädigt.
+
+Auch mit Weiß 3 auf Schwarz 4 zu blocken, funktioniert nicht gut. Schwarz wird gern auf Weiß 3 schneiden und Weiß B fangen.
+
+Spielt Weiß statt 3 auf C, provoziert das Schwarz 4, Weiß D, Schwarz E, und Weiß A ist verschwendet. Weiß A ist wertvoller als Schwarz F, und Schwarz G wird später Sente sein (weil es darauf abzielt, wieder auf Weiß 3 Atari zu spielen), daher wird Schwarz zufrieden sein.
+
+## Mache Gebiet, während du angreifst
+
+**Diagramm 11** (Züge 44–55)
+
+[d4-11]
+
+Gu bereute Schwarz 45 und sagte später, der Zug hätte stattdessen auf A gehört. In diesem Fall hätte Weiß 46 auf B gespielt, um Schwarz daran zu hindern, seinen Augenraum mit C zu erweitern. Weiß 46 war nach Schwarz 45 der richtige Zug.
+
+Die markierte schwarze Gruppe auf der oberen Seite war noch nicht stabil, und er sprang mit 47 hinaus, um den weißen Angriff auf D abzuwehren. An diesem Punkt der Partie hatte Weiß oben und unten rechts beträchtliche Kraft entwickelt, hatte aber nicht so viel Gebiet wie Schwarz.
+
+Wenn man viel Kraft und nicht viel Gebiet hat, sollte man nach einem Weg suchen, Gebiet zu machen, während man angreift. Das größte weiße Potenzial lag auf der linken Seite, daher war sein Plan nun, Gebiet zu entwickeln, indem er Schwarz oben angriff, und dabei das Gleichgewicht der Gebiete insgesamt zu wahren.
+
+Weiß 48 traf mit Nachdruck einen Schlüsselpunkt der schwarzen Form und entwickelte zugleich die linke Seite. Hätte Weiß nicht auf 48 gespielt, hätte Schwarz einen Schulterzug auf Weiß 48 gespielt, der die linke Seite reduziert und zugleich seine obere Gruppe praktisch stabilisiert hätte.
+
+Manchmal muss man langsam wirkende Züge wie Weiß 48 spielen, um den Angriff zu verlängern und kraftvolle Folgezüge vorzubereiten. Weiß 48 bereitete einen kraftvollen Angriff auf Schwarz 49 vor, daher sprang Schwarz selbst auf 49 und kam so erneut einem schärferen Angriff auf seinen Drachen oben links zuvor.
+
+Die Invasion auf Weiß 50 war ein Sondierungszug, und Schwarz 51 war die richtige Antwort. Wenn die mit Quadraten markierten Steine bereits verhältnismäßig stark sind, bietet das Hinunterstrecken auf E nicht so viel Potenzial für einen Gegenangriff, daher ist Schwarz 51 besser.
+
+Nachdem Weiß die schwarze Antwort mit 51 gesehen hatte, die auf die Ecke ausgerichtet war, nahm er mit 52 weiter Gebiet, während er angriff. Der schwarze Drache floh bis 53 in den offenen Himmel und wurde allmählich stärker.
+
+Weiß 54 vergrößerte weiter den weißen Bereich auf der linken Seite, und Gu Li bewies mit Schwarz 55 im Zentrum sein feines Gespür für das Spiel: Der Zug setzte die markierten weißen Steine oben leicht unter Druck.
+
+Das Pendel von Angriff und Verteidigung war zu Schwarz ausgeschlagen, und nun war er an der Reihe anzugreifen.
+
+**Variante 46** (zu Weiß 46)
+
+[v4-46]
+
+Verteidigt Weiß stattdessen auf 1, kann Schwarz in Sente auf 4 ein Peep spielen.
+
+Lee gefiel diese Aussicht nicht, daher streckte er in der Partie dick mit Weiß 5.
+
+**Variante 47** (zu Schwarz 51)
+
+[v4-47]
+
+Auf Schwarz 1 hinunterzustrecken, ist in dieser Partie nicht die richtige Strategie, weil die markierten weißen Steine schwer anzugreifen sind.
+
+Beachten Sie, wie Lee in der Partie auf Weiß A sondierte, bevor er B gegen C abtauschte. Besteht Schwarz trotzdem darauf, den Angriff mit 1 zu versuchen (was nicht gut ist), spielt Weiß vielleicht lieber später im Bereich von C statt auf B.
+
+Statt auf Schwarz 1 auf D zu blocken, ist fast immer schlecht, weil es Weiß erlaubt, die Ecke mit dem Hane auf Schwarz 1 zu schikanieren, und im Gegenzug wenig einbringt.
+
+**Variante 48** (zu Schwarz 55)
+
+[v4-48]
+
+Auch auf Schwarz 1 (statt 55) zu spielen, ist denkbar, doch dann bricht Weiß mit 4 bis 12 durch, und der markierte schwarze Drache ist bedroht.
+
+**Variante 49** (zu Schwarz 55) – 13 auf 5; 16 auf 4
+
+[v4-49]
+
+Schneidet Schwarz Weiß stattdessen mit Schwarz 9 und 11, beginnt Weiß mit dem Schnitt auf 12 ein Ko.
+
+Weiß hat mehr Ko-Drohungen, beginnend mit 14, daher wird er mit dieser Entwicklung zufrieden sein.
+
+## Angriff ist die beste Verteidigung
+
+**Diagramm 12** (Züge 56–60)
+
+[d4-12]
+
+Das Hinausspringen mit Weiß 56 war typisch für Lees Spielweise. Wann immer möglich, greift er lieber im Gegenzug an, statt zu verteidigen. Weiß 56 verhinderte, dass sich der markierte schwarze Drache mit der rechten Seite verbinden konnte.
+
+Da Weiß im Gegenzug angriff, statt einfach seine Gruppe auf A zu verteidigen, wehrte sich Schwarz mit 57.
+
+Das Hinunterstrecken mit Weiß 58 war effizienter, als einfach auf B zu blocken. Es warf Weiß C eine Rettungsleine zu, damit der Stein später am Rand entlang verbinden oder in der Ecke leben konnte. Schwarz schnitt auf 59, und Weiß 60 war die beste Antwort.
+
+**Variante 50** (zu Weiß 56)
+
+[v4-50]
+
+Die Verteidigung auf Weiß 1 ist geduldig, aber passiv.
+
+Schwarz nimmt Sente, und nach seinem Sprung auf 2 steht die Partie für ihn etwas besser.
+
+Der Wert von Schwarz 2 liegt darin, dass der Zug das weiße Potenzial auf der linken Seite verringert und zugleich die schwarze Gruppe unten befestigt.
+
+Denken Sie daran, dass die markierte weiße Dicke noch immer unten rechts lauert und auf den idealen Moment zum Zuschlagen wartet.
+
+**Variante 51** (zu Schwarz 57)
+
+[v4-51]
+
+Versucht Schwarz, mit 1 und 3 zu schneiden, ist es für Weiß spielbar, auf Weiß 4 zu verbinden und sich mit 6 zurückzuziehen.
+
+Schwarz A wird beschädigt, und Schwarz kann nicht erwarten, Weiß zu trennen, weil Weiß zu viele Sente-Züge wie B, C und D hat.
+
+**Variante 52** (zu Schwarz 57) – 9 auf 1
+
+[v4-52]
+
+Der Schnitt auf Schwarz 3 funktioniert nicht, weil Weiß 8 ein kluges Tesuji ist. Weiß bricht bis 12 in die rechte Seite ein.
+
+Spielt Schwarz auf Weiß 12 Atari, statt mit Schwarz 9 (1) zu schlagen, spielt Weiß auf A ein Doppel-Atari, und Schwarz ist in Schwierigkeiten.
+
+Spielt Schwarz 11 auf Weiß 12, muss er mit dem weißen Schnitt auf Schwarz 11 fertigwerden.
+
+**Variante 53** (zu Schwarz 57)
+
+[v4-53]
+
+Legt Schwarz ohne jede Vorbereitung auf 1 an, tauscht Weiß 2 gegen Schwarz 3 ab und spielt dann Weiß 4 und 6, um zu verbinden.
+
+Mit so plumpen Taktiken kann Schwarz nicht viel erwarten.
+
+Sehen wir, wie die Vorbereitung von Schwarz in der Partie dieses Hindernis anging ...
+
+**Variante 54** (zu Weiß 60)
+
+[v4-54]
+
+Die Idee hinter dem Abtausch von Schwarz A gegen Weiß B wird klarer, wenn man die vorige Variante gelesen hat.
+
+Sobald Schwarz A auf dem Brett steht, wird der Schnitt mit Schwarz C weit wirkungsvoller.
+
+Versucht Weiß dennoch, seine Steine mit 1 zu verbinden, lässt Schwarz das nicht zu.
+
+Weil Schwarz A da ist, kann Schwarz in Sente auf 4 Hane spielen und auf 8 verteidigen und so Weiß bis Schwarz 10 entzweischneiden.
+
+Weiß ist in Schwierigkeiten.

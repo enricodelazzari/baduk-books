@@ -1,0 +1,361 @@
+# September (1): Chongqing
+
+**28. September 2014, Chongqing, China:** *Gu Li 9 Dan (Schwarz) gegen Lee Sedol 9 Dan*
+
+**Diagramm 1** (Züge 1–350) – 226 auf 174; 227 auf 188; 229, 235, 241, 247 auf 223; 232, 238, 244, 258, 320 auf 224; 250 auf 92; 253, 332 auf 1; 260 auf 138; 261 auf 212; 271, 277, 283, 289, 295, 301, 307, 313, 339 auf 137; 274, 280, 286, 292, 298, 304, 310, 336, 341 auf 252; 306 auf 21; 314 auf 135; 316 auf 134; 317, 322 auf 219; 329 auf 12; 331 auf 40; 334 auf 239; 335 auf 78; 337 auf 230; 338 auf 249; 340 auf 299; 343 auf 296
+
+[d8-1]
+
+## Chongqing
+
+Die achte Partie des MLily-Jubango Gu gegen Lee wurde am 28. September 2014 in Chongqing, China, gespielt. Gu Li hatte Schwarz.
+
+Chongqing, Gus Heimatstadt, war einer von zwei Orten, die die Veranstalter wegen ihrer persönlichen Verbindung zu den Spielern ausgewählt hatten. Der andere war Jeung-do (Kapitel 4, April).
+
+Als Einheimischer spielt Gu in der Chinesischen A-Liga für das Team Chongqing, seit 1999 das heutige Format eingeführt wurde. Das Team Chongqing hat die Liga beherrscht und bisher neunmal gewonnen. Keine andere Mannschaft stand mehr als dreimal an der Spitze der Tabelle.
+
+Chongqing ist ein bedeutendes Wirtschaftszentrum nahe der Mitte Chinas. Das Gebiet ist stark industrialisiert und hat eine breite verarbeitende Industrie. Die Region wächst und verstädtert rasch, seit Chongqing Ende der 1990er-Jahre zu einer der vier „regierungsunmittelbaren Städte“ Chinas erklärt wurde (einer Stadt, die einer Provinz gleichgestellt ist).
+
+Vor dieser Partie stand es 5:2 für Lee Sedol; sie war also ein Kadoban, und Gu musste gewinnen, um im Match zu bleiben.
+
+In der siebten Partie spielte Gu eine wunderbare Eröffnung und steuerte die Partie bis ins Mittelspiel sehr geschmeidig. Tragischerweise machte er einen unachtsamen Zug, und Lee drehte die Partie mit einem einzigen Schlag.
+
+Nachdem Gu die siebte Partie verloren hatte, änderte sich die Stimmung des Matches erheblich, und bedauerlicherweise verloren viele chinesische Journalisten und Go-Fans das Interesse am Jubango. Denn selbst wenn Gu alle drei verbleibenden Partien gewann, war das beste Ergebnis, das er erreichen konnte, ein Unentschieden.
+
+Gu Li jedoch hatte nicht vor, so leicht aufzugeben.
+
+## Die hohe chinesische Eröffnung
+
+**Diagramm 2** (Züge 1–6)
+
+[d8-2]
+
+Gu Li begann mit der hohen chinesischen Eröffnung aus Schwarz 1, 3 und 5 („hoch“, weil 5 auf der vierten Linie steht).
+
+Lee Sedol begegnete der schwarzen Eröffnung mit einer flexiblen Formation auf zwei Sternpunkten mit Weiß 2 und 4 und spielte dann mit dem Eckabschluss auf 6 im „Gu-Li-Stil“. Diesen Zug haben wir gemeinsam in Kapitel 5 (Mai) untersucht.
+
+Stünde Weiß 6 stattdessen in der Gegend von D, könnte Schwarz als Nächstes die chinesische Formation in der Gegend von E, F oder G ausdehnen. Er könnte auch das weiße Moyo in der Gegend von H reduzieren. Die (tiefe) chinesische Eröffnung haben wir in Kapitel 3 (März) erkundet, und manche Fortsetzungen sind ähnlich. Unten sehen wir uns einige Varianten an, die dort nicht behandelt wurden.
+
+Heute sieht man die hohe chinesische Eröffnung selten in den Partien von Spitzenprofis, weil das Muster weniger flexibel und schwerer zu handhaben ist als die gewöhnliche chinesische Formation (bei der Schwarz 5 auf A steht).
+
+Drei Steine zum Zentrum hin auf die vierte Linie zu setzen, macht die hohe chinesische Eröffnung der Drei-Sterne-Eröffnung (Sanrensei) ähnlich, doch ist sie feiner zwischen Gebiet und Einfluss ausbalanciert. Im Vergleich zur gewöhnlichen chinesischen Eröffnung legt sie mehr Gewicht auf das Zentrum.
+
+Die hohe Formation ist deshalb schwerer zu handhaben, weil es durch Schwarz 5 auf der vierten Linie schwerer wird, das schwarze Moyo später in Gebiet zu verwandeln.
+
+Dringt Weiß zum Beispiel irgendwann in der Gegend von B oder C ein (im Augenblick nicht unbedingt gute Züge), wird Schwarz wünschen, 5 stünde auf A.
+
+Der Spielplan von Schwarz ist jedoch, ein tiefes Moyo aufzubauen, indem er in der Gegend von D oder E erweitert und Weiß schließlich zum Eindringen verleitet. Geschieht das, greift Schwarz an.
+
+Indem er Weiß angreift, hofft Schwarz, die Initiative zu behalten und auf natürliche Weise Gebiet zu schaffen, während Weiß sich abmüht, seine eingedrungenen Steine zu stabilisieren.
+
+Diese Strategie spielt die Stärken der schwarzen Eröffnung aus, und Schwarz wird versuchen, die Schwächen der hohen chinesischen Eröffnung zu verbergen, indem er eine weiträumige Partie spielt und Weiß so sehr wie möglich unter Druck setzt.
+
+**Variante 1** (zu Weiß 6)
+
+[v8-1]
+
+Weiß 1 und 3 haben wir in Kapitel 3 (März) besprochen und vorgeschlagen, dass Schwarz Tenuki spielen könnte, um auf 4 und 6 zu spielen.
+
+Sobald Schwarz mit Schwarz A und 6 auf beiden Seiten einen großen Rahmen entwickelt hat, ist für Weiß die Zeit reif, sich auf 7 anzunähern. Das hindert Schwarz daran, seinem Moyo Substanz zu geben, indem er selbst auf Weiß 7 spielt.
+
+Der Rösselsprung auf Schwarz 8 ist eine typische Fortsetzung in der gewöhnlichen chinesischen Eröffnung, doch in Verbindung mit der hohen chinesischen ist er etwas schlaff.
+
+Das liegt daran, dass Weiß 13 B und C zu Miai macht und Schwarz danach keine besonders wirksame Fortsetzung hat.
+
+Weiß kann später auf D eindringen, daher ist diese Variante für Schwarz nicht so gut, wie wenn er Schwarz A auf B spielt.
+
+**Variante 2** (zu Weiß 6)
+
+[v8-2]
+
+Hat Schwarz einen hohen Stein auf Schwarz A, ist das Kosumi auf 8 wirksamer.
+
+Blockt Weiß auf B, greift Schwarz auf Weiß 9 an, und Weiß wird zu schwer. Eine ähnliche Variante haben wir in Kapitel 3 (März) gesehen.
+
+Deshalb ist Weiß 9 ein schlauer Zug, der das schwarze Moyo leicht reduzieren und einen scharfen Angriff vermeiden will.
+
+Schwarz 10 bis 16 ist natürlich und zeigt eine mögliche Fortsetzung. Das Ergebnis ist ausgeglichen.
+
+Den Schnittpunkt mit Weiß 13 durch eine Treppe zu verteidigen, ist leicht und flexibel.
+
+Verbindet Weiß statt 13 auf C, tauscht Schwarz 14 gegen Weiß 15 ab und spielt mit D und E ein Peep, bevor er auf F springt. In diesem Fall wird Weiß schwer.
+
+**Variante 3** (zu Weiß 6)
+
+[v8-3]
+
+Auf den Schlüsselpunkt Weiß 1 zu erweitern, ist die einfachste Art, mit chinesischen Eröffnungen umzugehen.
+
+Sich auf Schwarz 2 anzunähern, um das keimende weiße Moyo zu beschneiden, ist natürlich, doch eine Zange auf 3 ist keine gute Idee.
+
+Weiß verliert nach 9 Sente, und Schwarz ist zufrieden, weil er auf Schwarz 10 das weiße Potenzial reduziert.
+
+A statt Schwarz 8 haben wir in Kapitel 7 (August) besprochen, doch da Schwarz in diesem Fall mit 10 reduzieren kann, will er die weiße Stellung nicht durch Drücken auf A dicker machen.
+
+**Variante 4** (zu Weiß 6)
+
+[v8-4]
+
+Will Weiß wirklich auf 9 eine Zange spielen, sollte er zuerst 3 gegen Schwarz 8 abtauschen.
+
+Schwarz legt auf 4 an, statt auf A die Ecke abzuschließen, weil Weiß schon einen Stein auf 1 hat und diese Zugfolge ihn etwas überkonzentriert macht.
+
+Schwarz B eignet sich nicht so gut wie C, um das schwarze Gebiet unten rechts zu vollenden (Weiß D wird später lästig sein), trägt aber mehr dazu bei, das Potenzial des weißen Moyos im Zentrum zu reduzieren.
+
+Dies ist für beide Spieler eine ausgewogene Eröffnung.
+
+**Variante 5** (zu Weiß 6)
+
+[v8-5]
+
+Der Rösselsprung auf Weiß 3 ist ruhiger und flexibler.
+
+Auf Schwarz 4 zu gleiten, ist gewöhnlich gut, und auch eine Erweiterung in der Gegend von A oder eine Annäherung oben links ist denkbar.
+
+In diesem Fall hat Weiß schon eine Erweiterung auf 1, daher kann er Tenuki spielen, wenn er will, doch Schwarz 4 ist trotzdem in Ordnung.
+
+Weiß kann als Nächstes zwischen Fortsetzungen wie B, C und D wählen, mag seine Wahl aber lieber aufschieben.
+
+Spielt Schwarz auf B, nachdem Weiß Tenuki gespielt hat, nähert sich Weiß auf E an und zielt darauf, wieder Sente zu nehmen.
+
+**Variante 6** (zu Weiß 6)
+
+[v8-6]
+
+Die Zange auf Weiß 5 ist eine gute Fortsetzung für Weiß.
+
+Schwarz zieht mit 6 in die Ecke, doch Weiß kann ihn mit 7 und 9 einschließen.
+
+Das doppelte Hane auf Schwarz 10 ist ein Tesuji, um eine Schwäche zurückzulassen, doch Weiß streckt einfach auf 13.
+
+Da Weiß auf Weiß A eine Erweiterung hat, ist seine Gruppe auf der unteren Seite schon stark. Er braucht Schwarz 10 deshalb nicht mit B in einer Treppe zu fangen – damit würde er Schwarz nur erlauben, später einen Treppenbrecher zu spielen.
+
+**Variante 7** (zu Weiß 6)
+
+[v8-7]
+
+Sich dem weißen Eckabschluss mit Schwarz 8 zu widersetzen, ist auch denkbar, doch diese Taktik trägt gewöhnlich keine Früchte.
+
+Weiß sollte mit 9 und 11 kontern, und wenn Schwarz mit Schwarz 14 Weiß A im Netz fängt, bilden Weiß 15 bis 19 eine prächtige Kombination, um Schwarz einzuschließen und zu verbinden.
+
+Die Reihenfolge von Weiß 15 und 17 ist wichtig. Steht Weiß 15 auf 17, spielt Schwarz eine Beule auf Weiß 15, und 19 funktioniert nicht mehr.
+
+Schwarz 14 auf Weiß 15 zu spielen, ist hier nicht ratsam, denn Weiß streckt auf Schwarz 14, und Weiß B hilft ihm beim Kämpfen.
+
+**Variante 8** (zu Weiß 6)
+
+[v8-8]
+
+Nach Schwarz 8 tappt man mit dem Verbinden auf Weiß 11 in die schwarze Falle.
+
+Schwarz verbindet mit 12 am Rand entlang, und es wird nötig, auf Weiß 13 zu biegen. Danach zielt der Stoßzug auf Schwarz 14 darauf, auf A zu strecken, daher ist der Schnitt auf Weiß 15 vernünftig.
+
+Allerdings ist Schwarz 16 bis 20 kraftvoll, und Weiß muss sich um Schwarz A sorgen und auch um eine Zange auf der linken Seite.
+
+Spielt Weiß statt Weiß 13 auf B Atari, ist Schwarz C verheerend.
+
+**Variante 9** (zu Weiß 6)
+
+[v8-9]
+
+Weiß braucht sich um den schwarzen Sprung auf 6 keine Sorgen zu machen, denn die Ecke mit Weiß 7 zu verteidigen, ist gut genug.
+
+Nach dem Sprung auf 6 ist der Druckzug auf Schwarz 8 natürlich, doch Weiß entwickelt sich mit 9 bis 15 geschmeidig.
+
+Gewöhnlich kann Schwarz nach Weiß 15 Sente nehmen (z. B. mit Schwarz 16), doch das Problem ist hier, dass er faktisch Schwarz A gegen Weiß 7 abgetauscht hat, was seine Gruppe unflexibel und schwer macht.
+
+Das Schneiden mit Weiß 17 bis 21 ist kraftvoll, und Schwarz ist in Schwierigkeiten. Fehlt Weiß B, kann Weiß mit 21 stattdessen auf C schneiden.
+
+Hätte Schwarz nicht Schwarz A gegen Weiß 7 abgetauscht, könnte er jetzt mit Schwarz auf Weiß 7 einen Tausch machen, doch in diesem Fall ist die markierte schwarze Gruppe so gut wie tot.
+
+Schwarz sollte 16 nutzen, um auf Weiß 17 zu verstärken, doch der Eckabschluss auf D gibt Weiß eine angenehme Partie.
+
+**Variante 10** (zu Weiß 6)
+
+[v8-10]
+
+Der Sprung auf Schwarz 6 (nach dem Abtausch von Schwarz A gegen Weiß 7) ist nur dann eine Überlegung wert, wenn die Zange auf Schwarz 8 ein kraftvoller Zug ist, doch gewöhnlich ist sie das nicht.
+
+In dieser Partie fallen Schwarz 6 und 8 für Schwarz besonders schlecht aus, weil Weiß B die Ecke oben links kontrolliert.
+
+Nach Schwarz 8 ist Weiß 9 ein geduldiges Haengma, das langsam herauskommt und Schwarz zugleich daran hindert, auf C zu verbinden.
+
+Schwarz hat zwei schwache Gruppen, Weiß nur eine, daher wird dieser Kampf für Schwarz schwierig. Als Nächstes sind die Angriffe auf D und E Miai für Weiß.
+
+Hat Schwarz oben links, in der Gegend von Weiß B, eine starke Stellung, mag diese Variante denkbar sein, weil Schwarz 8 dann nicht besonders schwach wäre.
+
+In dieser Stellung sind Schwarz 6 und 8 jedoch überzogene Züge.
+
+**Variante 11** (zu Weiß 6)
+
+[v8-11]
+
+Der Anlegezug auf Weiß 5 ist eine scharfe Spielweise, doch er kam um 2012 aus der Mode.
+
+Schwarz 8 wurde früher selten gespielt, weil man allgemein annahm, Weiß A werde nach 9 und 11 zu einem Augendieb-Tesuji.
+
+Schwarz 12 und 14 bilden jedoch einen brillanten Konter!
+
+Nach Schwarz 16 sind Weiß 17 und Schwarz 18 Miai. Danach macht Schwarz 20 Weiß 21 und Schwarz 22 zu Miai. Solange die Treppe bei B gut für Schwarz ist, ist 8 überraschend kraftvoll. Auf Weiß C genügt D.
+
+**Variante 12** (zu Weiß 6)
+
+[v8-12]
+
+Wegen der Züge in der vorigen Variante verteidigt Weiß stattdessen auf 9 die Ecke.
+
+Einfach auf Schwarz 10 zu drücken, ist eine starke Art, das weiße Tenuki auf der linken Seite auszunutzen, und springt Weiß leicht auf 11, kann sich Schwarz mit 12 bis 20 stabilisieren.
+
+Duckt sich Weiß statt Weiß 15 mit 19, fliegt Schwarz auf A hinaus und kontrolliert das Zentrum. Die weiße Stellung ist in diesem Fall sehr tief.
+
+Steht Weiß 19 auf B: Schwarz C, Weiß D, und Schwarz auf Weiß 19 schlägt.
+
+**Variante 13** (zu Weiß 6)
+
+[v8-13]
+
+Mit dem Hane auf Weiß 15 zurückzuweichen, ist denkbar, doch Schwarz 16 bringt Weiß in die Klemme.
+
+Mit Weiß 17 und 19 zu tauschen, ist das Beste, doch Schwarz ist trotzdem damit zufrieden, Weiß 11 in einer Treppe zu fangen.
+
+Die Treppe so bald wie möglich mit Schwarz 20 zu schlagen, ist guter Stil, wenn man vorn liegt.
+
+Diese Variante ist besser für Schwarz, weil die schwarze Kraft im Zentrum prächtig ist.
+
+**Variante 14** (zu Weiß 6)
+
+[v8-14]
+
+Will Weiß mit Weiß 11 die schwarze Augenform ruinieren, ist der beste Zeitpunkt dafür nach Schwarz 10.
+
+Schwarz lässt sich jedoch nicht aus der Ruhe bringen und tauscht mit dem Hane auf 12.
+
+Verglichen mit der vorigen Variante ist diese für Weiß nicht so schlecht. Sie gilt immer noch als etwas besser für Schwarz, doch in einer passenden Partie könnten diese Züge für Weiß spielbar sein.
+
+Weiß 11 auf Schwarz 12 zu spielen, ist schwer; Schwarz drückt dann auf A.
+
+## Auch die Innenseite kann die breitere sein
+
+**Diagramm 3** (Züge 7–10)
+
+[d8-3]
+
+Nachdem Weiß A das Potenzial auf der unteren Seite reduziert hatte, entwickelte Schwarz 7 die hohe chinesische Formation von Schwarz auf der oberen Seite.
+
+Weiß antwortete mit dem hohen Eckabschluss auf 8, weil er sich des Einflusses der markierten schwarzen Steine bewusst war und um das Zentrum streiten wollte.
+
+Die Drei-Punkt-Erweiterung auf Schwarz 9 war ungewöhnlich (B und C sind häufiger). Dieser Zug war während der Glanzzeit von Kobayashi Koichi 9 Dan in Japan einer seiner Lieblingszüge, doch seither sah man ihn selten.
+
+Weiß 10 näherte sich von der „Innenseite“ an, doch da Schwarz schon auf beiden Seiten Erweiterungen hatte, war Weiß 10 auch die breitere Seite. D wäre noch beengter, und nach Schwarz 9 war es an der Zeit, Weiß 10 zu spielen.
+
+**Variante 15** (zu Weiß 10)
+
+[v8-15]
+
+Schwarz braucht sich um die weiße Invasion auf 1 keine Sorgen zu machen, denn es ist zu früh, so kleine Züge zu spielen.
+
+Das schwarze Moyo mit dem hohen Eckabschluss auf 2 zu verstärken, ist wertvoller, und deshalb war es in der Partie für Weiß an der Zeit, sich auf A anzunähern. Schwarz spielt 2 (nicht B), zum Teil weil er vorhat, später auf C auszudehnen.
+
+In Kapitel 3 (März) haben wir gesagt, die Annäherung von innen auf A sei für Weiß schlecht, doch die Lage ist anders, sobald Schwarz die obere Seite entwickelt hat.
+
+Sichert Weiß auf 3 seinen Profit, macht Schwarz 4 als Nächstes D und E zu Miai, und das schwarze Moyo wird groß und fest.
+
+Es ist für Weiß bereits schwer, in der Gegend von F einzudringen, denn nach Schwarz 4 wird Schwarz scharf mit G antworten.
+
+## Presse Steine zusammen, die sich von innen annähern
+
+**Diagramm 4** (Züge 11–16)
+
+[d8-4]
+
+Da Schwarz auf Schwarz A eine (sehr) weite Zange hatte, können wir Weiß B als Annäherung von innen betrachten.
+
+Um Schwarz A effizient zu nutzen, war es die richtige Angriffsweise, mit 11 zu kicken und auf 13 zu springen.
+
+Nachdem Weiß mit 14 eine kleine Basis gebildet hatte, war der Fußfeger auf Schwarz 15 ein starker Zug. Schwarz 11 bis 15 ist eine Angriffskombination wie aus dem Lehrbuch, wenn Weiß auf Weiß B in die hohe chinesische Formation von Schwarz hineingeht.
+
+Wenn sich Steine von innen annähern, sollten Sie sie so von beiden Seiten zusammenpressen.
+
+Der große Rösselsprung auf Weiß 16 war leicht und flexibel. Indem Weiß Züge wie C wegließ, vermied er es, Schwarz beim Festigen seines Moyos unten rechts zu helfen.
+
+**Variante 16** (zu Schwarz 11)
+
+[v8-16]
+
+Die Zange auf Schwarz 1 legt zu viel Gewicht darauf, Weiß die Basis zu nehmen, und nutzt Schwarz A nicht effizient.
+
+Wie wir schon mehrmals gesehen haben, kann Weiß mit Weiß 2 einen Tausch erzwingen, den Schwarz nicht annehmen will, und wird bis Schwarz 7 in Sente in der Ecke leben.
+
+Weiß kann dann sofort mit Weiß 8 das schwarze Potenzial auf der oberen Seite reduzieren, und das Ergebnis bis 10 ist für Weiß befriedigend.
+
+Schwarz A wirkt in dieser Variante fehl am Platz, und Schwarz wäre es lieber, der Stein wäre in der Gegend von B gespielt worden.
+
+Versäumt es Schwarz, mit 7 zu verbinden, ist das Drücken auf C ein kraftvoller Zug für Weiß.
+
+**Variante 17** (zu Schwarz 11)
+
+[v8-17]
+
+Wie Sie aus den früheren Kapiteln wissen, verbessert das Blocken auf Schwarz 3 das Ergebnis für Schwarz nicht.
+
+Schwarz A steht nach Weiß 10 schlecht.
+
+Hätte Schwarz bereits viele Steine in die Ecke unten rechts gesteckt und 1 sein Gebiet vollendet, oder hätte Weiß schon eine flache Stellung auf der oberen Seite, könnte diese Variante für Schwarz spielbar sein.
+
+Solche Situationen sind jedoch recht ungewöhnlich.
+
+**Variante 18** (zu Schwarz 15)
+
+[v8-18]
+
+Es ist zu früh für einen Kappenzug auf Schwarz 1, denn Weiß kann auf 2 gleiten und bis 8 eine bequeme Basis aufbauen.
+
+Dem schwarzen Angriff geht zu schnell die Luft aus, nachdem Weiß seine Gruppe stabilisiert hat.
+
+Das heißt, Schwarz kann sich auf keine künftigen Angriffsmöglichkeiten freuen, und es ist noch nicht klar, ob 1, 3 und 5 effizient genutzt werden.
+
+Wenn Sie angreifen, wollen Sie es langsam und entschieden tun, um die Steine des Gegners so lange wie möglich ungeklärt zu halten.
+
+So schaffen Sie sich für den weiteren Verlauf der Partie mehr Möglichkeiten. Sie schränken auch die späteren Wahlmöglichkeiten Ihres Gegners ein, weil er ständig in Furcht vor einem spaltenden Angriff leben muss.
+
+**Variante 19** (zu Schwarz 15)
+
+[v8-19]
+
+Auch die Eisensäule auf Schwarz 1 ist denkbar, doch der Angriff mit 1 und 3 übt weniger Druck auf Weiß aus als der Fußfeger auf A.
+
+Weiß 2 und 4 sind gutes Haengma, und Weiß lebt schon fast.
+
+**Variante 20** (zu Schwarz 15)
+
+[v8-20]
+
+Auch der Kick auf Schwarz 1 ist nicht so gut wie der Fußfeger auf A, aber immer noch spielbar.
+
+Der Verlauf bis Weiß 4 ist zu erwarten, und Schwarz kann sein Moyo mit 5 verstärken.
+
+Spielt Weiß später auf B, ist das für Schwarz etwas lästig; deshalb spielen die meisten Spieler lieber stattdessen 1 auf A.
+
+**Variante 21** (zu Weiß 16)
+
+[v8-21]
+
+Nach Schwarz A (15 in der Partie) ist das Blocken auf Weiß 1 etwas langsam.
+
+Schwarz kann in Sente 2 und 4 abtauschen und bis 6 seine Ecke unten rechts entwickeln.
+
+Schwarz wird mit diesem Ergebnis zufrieden sein.
+
+Das Moyo unten rechts ist noch nicht vollendet, doch im Vergleich zur vorigen Variante gibt es keine Schwäche in der Gegend von B, daher ist es viel fester.
+
+**Variante 22** (zu Weiß 16)
+
+[v8-22]
+
+Ignoriert Weiß Schwarz 4, kann Schwarz ihn mit 6 einkreisen und so ein gutes Zusammenspiel zwischen 4, 6 und A schaffen.
+
+Bricht Weiß nicht aus, ist Schwarz B Sente.
+
+Das flinke weiße Haengma auf C entkommt, und Schwarz kann nicht mit D schneiden, denn E bis K machen L und M zu Miai.
+
+Nach Weiß C ist Schwarz B jedoch immer noch Sente, weil der Zug darauf zielt, als Nächstes mit I zu schneiden. Daher macht Schwarz 6 wie durch Zauberei die schwarze Ecke so oder so groß und sicher.

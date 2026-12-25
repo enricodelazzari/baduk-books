@@ -1,0 +1,279 @@
+# August (1): Lhasa
+
+**31. August 2014, Lhasa, Tibet:** *Lee Sedol 9 Dan (Schwarz) gegen Gu Li 9 Dan*
+
+**Diagramm 1** (Züge 1–237) – 113 auf 96; 219 auf 170
+
+[d7-1]
+
+## Lhasa
+
+Die siebte Partie des MLily-Jubango Gu gegen Lee wurde am 31. August 2014 in Lhasa in Tibet gespielt. Lee Sedol hatte Schwarz.
+
+Lee Sedol ging mit einer 4–2-Führung in diese Partie, deshalb war es für Gu Li sehr wichtig zu gewinnen. Verlöre er, würde Lee seinen Vorsprung auf 5–2 ausbauen, und dann könnte Gu bestenfalls noch auf ein Unentschieden hoffen.
+
+In der sechsten Partie hatte Gu ganz am Ende eine gute Chance, nachdem Lee ihm erlaubt hatte, die Partie zu verkomplizieren. Leider konnte er sie nicht voll nutzen, und seine Aussichten sanken von einem möglichen 3–3 auf einen Rückstand von zwei Partien.
+
+Wie Shangri-La liegt Lhasa mehr als 3.000 Meter über dem Meeresspiegel. Die Spieler waren daher erneut extremen Bedingungen ausgesetzt. In einem Interview nach der vorigen Partie wurde Lee gefragt, wie er sich auf die große Höhe vorbereiten werde. Vom Sieg beflügelt, witzelte Lee unbeschwert, er werde vor der Partie weniger rauchen.
+
+Einige Journalisten und Go-Fans befürchteten, die Spieler würden wieder an der Höhenkrankheit leiden, und stellten die Wahl des Austragungsorts infrage, doch beide Spieler hatten aus der fünften Partie gelernt und reisten mehrere Tage früher an, um sich zu akklimatisieren.
+
+## Der hohe Eckabschluss
+
+**Diagramm 2** (Züge 1–7)
+
+[d7-2]
+
+Schwarz tauschte 5 gegen Weiß 6 ab und bildete mit Schwarz 3 und 7 einen hohen Eckabschluss. Verglichen mit dem Standard-Abschluss, bei dem Schwarz 7 auf A steht, ist der hohe Abschluss dicker und stärker auf das Zentrum ausgerichtet.
+
+Schließt Schwarz stattdessen mit A ab, kann Weiß die Ecke mit dem Schulterzug bei B niederdrücken. Schwarz 7 bei C niederzudrücken, gibt Schwarz dagegen (nach Schwarz B) mehr Gebiet und ist für Weiß gewöhnlich schlecht.
+
+Dieser Eckabschluss richtet mehr Kraft zur rechten Seite hin – weil die Form dorthin kompakter ist – und weniger nach unten, weil die Ecke offen ist und Weiß sich bei D annähern kann. Das Potenzial von Schwarz auf der rechten Seite ist ähnlich, aber sein Potenzial unten ist nach 7 größer.
+
+**Variante 1** (zu Schwarz 5)
+
+[v7-1]
+
+Lee Sedol spielte die Züge bis Weiß 14 im Finale des 26. Asiatischen TV-Cups gegen Kono Rin 9 Dan. Die Partie fand etwa zwei Wochen vor dieser statt, am 19. August 2014.
+
+Das ist eine andere Partie, aber da Lee mit Weiß so gespielt hatte, wollte Gu diesem Weg wahrscheinlich nicht folgen. Er rechnete wohl damit, dass Lee diese Eröffnung nach der Partie untersucht und einige neue Züge vorbereitet hatte.
+
+Offenbar hielt Lee es für gut für Schwarz, A gegen B abzutauschen, bevor er die Züge oben rechts spielte. Wahrscheinlich befürchtete er, Weiß könnte bei C oder D eine Zange spielen, falls er sich später bei A annäherte.
+
+In Kapitel 6 (Juli) haben wir die Zange bei D in Verbindung mit dem Sternpunkt kritisiert, aber diese Situation ist anders, weil Weiß in erster Linie die untere Seite spalten und das Potenzial der schwarzen Ecke verringern will.
+
+## Weite Zangen verleiden das Opfer
+
+**Diagramm 3** (Züge 8–9)
+
+[d7-3]
+
+Weiß verringerte sofort mit Weiß 8 das Potenzial von Schwarz auf der unteren Seite. Nachdem Weiß mit Weiß A eine Faust gemacht hatte, übte die weite Zange bei 8 tatsächlich mehr Druck auf Schwarz aus, als C es getan hätte, weil sie es erschwerte, Schwarz B zu opfern, und das Potenzial des markierten schwarzen Eckabschlusses verringerte. Stünde Weiß 8 auf C, würde Schwarz auf Weiß 8 eine Gegenzange spielen und das Potenzial seines hohen Eckabschlusses in größerem Maßstab entwickeln.
+
+**Variante 2** (zu Weiß 8)
+
+[v7-2]
+
+Auch die hohe Drei-Punkt-Zange bei Weiß 1 fühlt sich in dieser Stellung gut an.
+
+Verglichen mit der tiefen Zange bei A (Weiß 8 in der Partie) ist 1 leichter und zieht schneller ins Zentrum.
+
+Allerdings greift sie Schwarz B nicht so scharf an, und es ist für Weiß schwerer, später auf Züge wie C oder D zu zielen.
+
+Die Zugfolge bis Schwarz 10 ist natürlich, und E und F sind beide gute Fortsetzungen für Weiß.
+
+**Variante 3** (zu Weiß 8)
+
+[v7-3]
+
+Nach Weiß 1 ist das Gleiten auf Schwarz 2 natürlich, und diese Variante zeigt die häufigste Fortsetzung.
+
+Verteidigt Weiß die Ecke unterwürfig bei A, will Schwarz mit B seine Basis vervollständigen. Das wäre gut für Schwarz, weil Weiß 1 dadurch schwach wird und fehl am Platz steht.
+
+Weiß 3 und 5 sind Tesuji, die es Weiß erlauben, seine Steine zu verbinden und dabei Schwarz niederzudrücken. Das Ergebnis bis Weiß 9 ist für beide Spieler annehmbar.
+
+**Variante 4** (zu Weiß 8)
+
+[v7-4]
+
+Da das Kreuzschnitt-Tesuji (Weiß 5) der vorigen Variante Schwarz hilft, Augenform zu machen, begannen die Profis 2012, mit Weiß 5 zu experimentieren.
+
+Dieser Zug wurde zuvor praktisch nie gespielt, denn nach den Grundregeln der Form wird der Abtausch Weiß 3 gegen Schwarz 4 für Weiß schlecht, nachdem Schwarz auf 6 gestreckt hat.
+
+Weiß 7 bis 13 bilden jedoch eine starke Fortsetzung, und das Ergebnis ist für beide Spieler vernünftig.
+
+Weiß kann später A (oder in seltenen Fällen B) in Sente spielen.
+
+**Variante 5** (zu Weiß 8)
+
+[v7-5]
+
+Jiang Weijie 9 Dan spielte Weiß 5 im Jahr 2012 beim 1. Bailing-Cup gegen Lee Sedol.
+
+Damals versuchte Lee, sich zu widersetzen, indem er mit Schwarz 6 zum Zentrum drückte, aber Weiß 7 und 9 waren stark.
+
+Schwarz 12 war ein kreativ und flexibel wirkender Zug, erwies sich aber als zu dünn, nachdem Weiß bei 13 geschnitten hatte.
+
+Als Jiang im Juni 2014 Weiß 5 erneut gegen Lee versuchte, spielte Lee stattdessen wie in der vorigen Variante.
+
+**Variante 6** (zu Weiß 8)
+
+[v7-6]
+
+Statt der Zange mit Weiß 8 in der Partie ist auch ein Spaltzug bei 1 möglich. Darauf wird Schwarz höchstwahrscheinlich 2 spielen, mit dem Gedanken, sich später bei A anzunähern.
+
+Diese Eröffnungsstrategie wurde in Kapitel 6 (Juli) ausführlich besprochen, deshalb wiederholen wir sie hier nicht.
+
+**Variante 7** (zu Schwarz 9)
+
+[v7-7]
+
+Spielt Schwarz bei 1 eine Gegenzange, kann Weiß bei 2 kicken, um Schwarz schwer zu machen, und die Züge bis Weiß 6 fließen ganz natürlich. Das führt zu einer anderen Partie.
+
+Statt Weiß 2 ist auch die Eisensäule bei A möglich, die es vermeidet, Schwarz ins Zentrum zu helfen, aber sie gibt Schwarz Zeit, den Schulterzug bei B zu spielen.
+
+Mit Weiß 2 bei C Druck zu machen, ist ein wenig schlaff, besonders wenn es nicht leicht ist, später unten rechts einzudringen.
+
+## Entwickle dich zur breiteren Seite
+
+**Diagramm 4** (Züge 10–15)
+
+[d7-4]
+
+Weiß legte mit 10 an, um sein Gebiet in der Ecke zu vergrößern, und das Lawinen-Joseki mit Schwarz 11 und 13 zu beginnen, folgte der Spielrichtung. Diese Form heißt „Lawine“, weil die Farben vertauscht waren, als sie zum ersten Mal gespielt wurde, und Schwarz 11 und 13 (als weiße Steine) an Schnee erinnern, der den Berg hinabrollt.
+
+Die obere Seite ist in dieser Eröffnung wertvoller als die linke, weil Schwarz bereits Schwarz A gegen den tiefen Eckabschluss bei Weiß B auf der linken Seite abgetauscht hat, während oben alles völlig offen und unberührt ist. Anders gesagt liegt oben mehr Potenzial als auf der linken Seite.
+
+Das Tenuki und der Eckabschluss mit Schwarz 15 waren typisch für den modernen Spielstil. Schwarz betrachtete seine Züge oben links als Zwangsabtausche und behandelte sie (vorerst) leicht, während er D und E zu Miai machte.
+
+Die Vorzüge des Sternpunkt-Abschlusses (Schwarz 15 und C) haben wir in Kapitel 5 (Mai) besprochen.
+
+Was die rechte Seite angeht, würde Schwarz D (statt 15) eine ideale Form mit den markierten Steinen bilden. Wie wir aber bereits besprochen haben, legt das moderne Go mehr Gewicht darauf, ein Gleichgewicht auf dem ganzen Brett zu schaffen.
+
+Weiter unten untersuchen wir, was geschieht, wenn Schwarz 15 auf D spielt.
+
+**Variante 8** (zu Weiß 10)
+
+[v7-8]
+
+Eine Zange bei Weiß 1 (oder A) scheint gut mit der weißen Ecke unten links zusammenzuwirken, ist aber für Weiß nicht besonders interessant.
+
+Der Druckzug mit dem großen Rösselsprung bei Schwarz 2 ist elastisch, und Weiß 3 bis 5 sind zu erwarten.
+
+Das Anlegen mit Schwarz 6 ist eine flexible Technik, die darauf zielt, in der Ecke zu leben und Sente zu nehmen.
+
+Obwohl das Ergebnis ausgeglichen ist, ist Schwarz bis 16 leichtfüßig, und seine Stellung wirkt aktiver.
+
+**Variante 9** (zu Weiß 10)
+
+[v7-9]
+
+Auch das Gegen-Hane mit Weiß 9 ist denkbar, aber der Schnitt bei 9 in der vorigen Variante gilt im Allgemeinen als besser.
+
+Letztlich hat Weiß 9 gegen Schwarz 12 abgetauscht, was für Schwarz ein wenig besser ist.
+
+Schwarz behält wiederum Sente und nimmt den großen Punkt bei 16. Daher begünstigt diese Eröffnung Schwarz.
+
+**Variante 10** (zu Schwarz 11)
+
+[v7-10]
+
+Das Hane bei Schwarz 1 ist in dieser Eröffnung nicht ideal.
+
+Weiß hat die linke Seite bereits mit Weiß H abgeriegelt, deshalb ist das Potenzial auf der linken Seite klein.
+
+Örtlich gesehen sind Schwarz 1 bis 5 jedoch vernünftig. Das Hauptproblem ist, dass Schwarz weder sein Potenzial auf der rechten Seite entwickelt noch seinen ungewöhnlichen Eckabschluss bei Schwarz J effizient zur Wirkung bringt.
+
+Weiß kann bei 6 kicken und auf 8 erweitern, was ein ausgezeichneter Zug ist. Weiß stabilisiert sich unten und entwickelt sich rasch, während er das Potenzial von Schwarz in der Ecke und rechts verringert.
+
+Es ist, als wäre die Eröffnung so gespielt worden: Schwarz A, Weiß B, Schwarz C, Weiß D, Schwarz E, Weiß F, Schwarz 1, Weiß 2, Schwarz G, Weiß H, Schwarz 3, Weiß 4, Schwarz 5, Weiß I und Schwarz J. Alle Züge dieser Folge sind gut außer Schwarz J, der nach Weiß 6 bis 8 schlecht wird.
+
+**Variante 11** (zu Schwarz 15)
+
+[v7-11]
+
+Auch der Schlüsselpunkt bei Schwarz 1 ist spielbar, und Weiß 2 folgt.
+
+Obwohl die schwarze Stellung auf der rechten Seite ideal ist, hat man das vage Gefühl, dass Schwarz keine besonders wirksame Möglichkeit hat, seine Kraft gegen Weiß 2 zur Geltung zu bringen.
+
+Die Zange mit Schwarz 3 und das Ausweichen in die Ecke mit Weiß 4 sind Taktiken, die uns inzwischen gut vertraut sind. Wenn Schwarz bereits einen Stein auf 1 hat, kann er sich mit 5 zur breiteren Seite entwickeln, aber Weiß 8 ist zu erwarten.
+
+Wir haben diese Form erstmals in Kapitel 3 (März) besprochen, und vielleicht erinnern Sie sich, dass Weiß in Sente die Ecke nimmt und dabei Mängel im schwarzen Moyo um A und B zurücklässt.
+
+Die Erweiterung auf Weiß 20 ist wichtig, weil sie das schwarze Moyo auf der rechten Seite begrenzt. Weiß kann bis später in der Partie warten, um bei A oder B einzudringen.
+
+**Variante 12** (zu Schwarz 15) – 32 auf 26
+
+[v7-12]
+
+Untersuchen wir das weiße Aji auf der rechten Seite.
+
+Weiß 22 trifft den vitalen Punkt und macht 24 und A zu Miai. Nach Schwarz 23 entfesselt Weiß eine wilde Tesuji-Kombination von 24 bis 28.
+
+Weiß wird diese Züge in diesem Stadium der Partie nicht spielen, weil sie Schwarz sehr dick machen, aber diese Taktik wird ihm später zur Verfügung stehen.
+
+Spielt Schwarz 27 auf B, zerschlägt Weiß seinen Widerstand mit C, Schwarz D, Weiß auf Schwarz 27, Schwarz auf Weiß 24 und 28.
+
+Streckt Schwarz statt Schwarz 29 auf Weiß 30 zum Rand, beginnt Weiß auf Schwarz 33 ein Ko. In den meisten Fällen ist das Ko für Schwarz zu schwer, um es auszukämpfen, deshalb kann Weiß mit den Zügen dieser Variante die rechte Seite in Sente reduzieren.
+
+**Variante 13** (zu Schwarz 15)
+
+[v7-13]
+
+Verhindert Schwarz mit dem Kosumi bei Schwarz 23, dass Weiß sich am Rand entlang verbindet, kann Weiß opfern und sich mit 24 bis 28 auf der rechten Seite stabilisieren.
+
+Das Strecken auf Weiß 26 in dieser Variante macht Schwarz 27 und Weiß 28 zu Miai, sodass die weißen Steine flexibel sind.
+
+**Variante 14** (zu Schwarz 15)
+
+[v7-14]
+
+Ist die schwarze Stellung unten rechts zu dick, kann Weiß auch bei 26 einen Kreuzschnitt spielen und sich durch das Opfer von 24 ins Zentrum katapultieren.
+
+Das schwarze Moyo auf der rechten Seite ist bis Weiß 32 drastisch geschrumpft, und in 24 steckt noch ein wenig Aji.
+
+Das weiße Tesuji bei 22 ist recht wirksam, und wie Sie sehen, ist diese Taktik flexibel und für Schwarz lästig.
+
+Deshalb überlegen viele Profis, auch Lee Sedol, es sich (zum Zeitpunkt der Niederschrift) zweimal, ob sie mit Schwarz A und B eine solche Formation aufbauen.
+
+**Variante 15** (zu Schwarz 15)
+
+[v7-15]
+
+Auf Weiß 2 mit Schwarz 3 zu antworten, ist auch möglich, aber Weiß nimmt gern den Schlüsselpunkt bei 4.
+
+Schwarz zimmert sich mit 5 bis 7 oben links notdürftig eine Stellung zusammen, aber Weiß 8 ist ein ruhiger Zug, der die Tür zum weißen Augenraum schließt und darauf zielt, als Nächstes bei A anzulegen.
+
+Die Verstärkung mit Schwarz 9 bereitet vor, sich Weiß A mit B bis D zu widersetzen. Nach Schwarz 9 kann Weiß bei E ein Peep spielen, aber Schwarz macht mit Schwarz B, Weiß F und Schwarz A Form. Spielt Schwarz statt Schwarz 9 auf C, bleibt ein vitaler Punkt bei E ungedeckt.
+
+Weiß nimmt Sente und besetzt den großen Punkt bei 10. Wenn Sie das ganze Brett betrachten, hat Weiß an mehreren Stellen Potenzial, während Schwarz auf die rechte Seite konzentriert ist, und Weiß kann später immer noch bei G oder H eindringen.
+
+**Variante 16** (zu Schwarz 15)
+
+[v7-16]
+
+Versucht Schwarz, mit 5 bis 7 Form zu machen, trifft Weiß 8 den vitalen Punkt, und die schwarze Gruppe ist ein wenig schwer.
+
+Wenn Sie die Beispielvarianten aus dem Joseki der großen Lawine (weiter unten) durchgehen, werden Sie sehen, dass Weiß 4 am Ende eine nützliche Zange sein wird, falls Schwarz versucht, mit diesen Zugfolgen fortzusetzen.
+
+Deshalb ist es auch keine gute Idee, mit Schwarz 5 bei A fortzusetzen, nachdem Weiß um 4 gespielt hat.
+
+**Variante 17** (zu Schwarz 15)
+
+[v7-17]
+
+Statt A das Joseki der großen Lawine mit Schwarz 1 fortzusetzen, ist in dieser Eröffnung nicht interessant.
+
+Das Ergebnis bis Weiß 26 ist für Weiß etwas besser, weil er die schwarze Augenform links leicht mit B bis D zerstören kann.
+
+Deshalb spielt Schwarz die Lawine nicht gern, wenn Weiß einen Stein um E hat.
+
+Auch dies ist ein Beispiel dafür, warum Sie alle Ihre Steine berücksichtigen und danach streben sollten, dass sie effizient zusammenwirken, statt schlafwandelnd ein Joseki abzuspielen.
+
+In dieser Zugfolge entwickelte sich Schwarz anfangs zur breiteren Seite, verlor sich dann aber in der Taktik und spielte am Ende mit 17, 19 und 23 auf der schmalen Seite.
+
+**Variante 18** (zu Schwarz 15)
+
+[v7-18]
+
+Die Variante bis Weiß 24 ist für Weiß ebenfalls etwas besser.
+
+Da Weiß A bereits auf dem Brett steht, kann Weiß 24 herbeiführen, indem er 22 gegen Schwarz 23 abtauscht, und Schwarz hat am Ende zwei schwache Gruppen.
+
+Das Joseki der großen Lawine war in den späten 1990er und frühen 2000er Jahren sehr beliebt, aber seine Beliebtheit hat seither nachgelassen.
+
+Solche Joseki in großem Maßstab bedecken zu viel vom Brett. Es ist, als wären zwei Elefanten gekommen und hätten die ganze linke Seite zertrampelt und die Knospen der Eröffnung zerdrückt, bevor sie blühen konnten.
+
+Heutige Spieler bevorzugen weitere und flexiblere Eröffnungen und mögen diese Art großer, festgelegter Form nicht.
+
+**Variante 19** (zu Schwarz 15)
+
+[v7-19]
+
+Mit Schwarz 1 und 3 Form zu machen, ist auch möglich und eine gute Art, die Stellung oben links zu vereinfachen.
+
+Nähert sich Weiß bei 4 an, ist die Zange bei Schwarz 5 ein ausgewogener Zug, und ein Tausch mit Weiß 6 ist natürlich. Bis Weiß 14 ist es eine andere Partie.
+
+Spielt Weiß 4 auf Schwarz 5, so ist die Folge Schwarz A, Weiß 4, Schwarz 13, Weiß B und Schwarz C ein anderer Weg. Spielt Weiß mit 4 stattdessen eine Zange um A, spielt Schwarz eine Gegenzange um 5 und kämpft.
+
+Schwarz 15 in der Partie zielte darauf, als Nächstes 1 und 3 zu spielen.

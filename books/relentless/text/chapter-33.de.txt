@@ -1,0 +1,289 @@
+# März (4): Erobere mit Kraft fremde Gebiete
+
+**Diagramm 16** (Züge 87–98)
+
+[d3-16]
+
+Schwarz fand keine gute Antwort auf Weiß A und kam daher mit Schwarz 87 und 89 in die Ecke unten rechts zurück. Lee muss gespürt haben, dass es für Schwarz zu schwer war, auf der linken Seite richtig zu kämpfen, solange die Last des Kos unten rechts blieb.
+
+Da Schwarz auf diese Weise in die Ecke zurückkommen musste, können wir schließen, dass die Partie für ihn nicht gut stand. Daraus lässt sich auch folgern, dass der schwarze Anlegezug auf Schwarz B (37) ein fragwürdiger Zug war.
+
+Weiß 90 zeigte einmal mehr Gus feines Gespür für das Spiel. Dieser Sprung war ausgezeichnet, weil er den schwarzen Einfluss auf der rechten Seite verringerte und zugleich das weiße Potenzial wahrte, später auf C zu spielen.
+
+Schwarz rang noch immer um eine Antwort auf Weiß A, und der Rösselsprung auf Schwarz 91 war fragwürdig. Mit Weiß 92 und 94 brach der Fuji plötzlich aus! Dieser Kreuzschnitt entfesselte einen scharfen Gegenangriff, und für Schwarz war es schwer, sich zu wehren, weil die markierten weißen Stellungen oben und unten so kraftvoll waren.
+
+Nach Weiß 98 sehen wir die Ergebnisse der weißen Invasion auf Weiß A. Statt Gebiet zu umzingeln wie in Variante 67, nutzte Weiß seine Kraft, um den Fuji zu erobern und in sein eigenes Gebiet zu verwandeln.
+
+**Variante 68** (zu Weiß 90)
+
+[v3-68]
+
+Streckt Weiß einfach auf 1, statt wie oben Weiß 90 zu spielen, so spielt Schwarz das Nasen-Tesuji auf 2.
+
+Spielt Weiß darauf Hane auf 3, antwortet Schwarz mit einem Gegen-Hane auf 4 und droht, als Nächstes auf A Atari zu spielen.
+
+Wie wir unten sehen werden, laufen alle weißen Steine auf der rechten Seite Gefahr, in Sente verschlungen zu werden.
+
+Dies zu verhindern, ist genau das, was Weiß 90 in der Partie so vorzüglich machte.
+
+**Variante 69** (zu Weiß 90) – 9 auf a
+
+[v3-69]
+
+Selbst nachdem Schwarz A gegen B abgetauscht hat, bleibt unten rechts noch etwas schlechtes Aji.
+
+Nach Weiß 1 und 3 ist Schwarz 4 nötig, um Weiß daran zu hindern, am Rand entlang zu verbinden, und Weiß kann mit 5 und 7 in der Ecke ein Seki herbeiführen.
+
+Versucht Schwarz, die weiße Gruppe mit Schwarz 8 zu fangen, kann Weiß später ein Ko beginnen, indem er auf a spielt, was für Schwarz eine schwere Last wäre.
+
+**Variante 70** (zu Weiß 90)
+
+[v3-70]
+
+Will Schwarz das Seki oder Ko in der Ecke vermeiden, kann er mit 4 leben. Damit kann Weiß mit 5 und 7 am Rand entlang verbinden.
+
+Versucht Schwarz, Weiß mit Schwarz 8 und 10 zu fangen, ergibt sich die Folge bis 18 ganz natürlich.
+
+Als Nächstes ...
+
+**Variante 71** (zu Weiß 90)
+
+[v3-71]
+
+Der Schnitt auf Weiß 21 ist das entscheidende Tesuji, und für Schwarz ist es sehr schwer, weiterzumachen.
+
+Schließlich rettet Weiß die ganze Gruppe, nachdem 33 den markierten schwarzen Schnittstein und Schwarz 30 im Netz gefangen hat.
+
+Streckt Schwarz stattdessen mit 26 auf Weiß 27, drückt Weiß auf Schwarz 26 und 28, es folgen Weiß 29 und Schwarz auf Weiß 21, und dann ist der Schnitt auf 31 zu erwarten. Schwarz steckt in großen Schwierigkeiten.
+
+**Variante 72** (zu Weiß 90)
+
+[v3-72]
+
+Aus den vorigen Varianten können wir schließen: Spielt Weiß nicht auf A (90 in der tatsächlichen Partie), spielt Schwarz sofort auf 2 Atari und fängt die weiße Gruppe unten rechts in großem Maßstab.
+
+Versucht Weiß dennoch, seine Gruppe in der Ecke mit 3 und 5 zu mobilisieren, kann Schwarz jetzt ruhig auf 6 spielen.
+
+Nach Schwarz 12 ist die weiße Gruppe tot, weil der schwarze Stein auf 2 das entscheidende weiße Tesuji der vorigen Variante zunichtemacht.
+
+Dies ist ein klares Beispiel für den Wert des Lesens.
+
+Das Üben von Leben-und-Tod-Problemen hilft Ihnen nicht nur, Steine zu retten oder zu fangen. Es erlaubt Ihnen, Informationen unter der Oberfläche zu gewinnen, die die Grundlage einer stimmigen Strategie auf dem ganzen Brett bilden können.
+
+**Variante 73** (zu Schwarz 91)
+
+[v3-73]
+
+Legt Schwarz auf 1 an, um die weiße Gruppe abzuschneiden, spielt Weiß 2 bis 8.
+
+Weiß 6 ist ein gelassener Zug, der als Nächstes A und 8 zu Miai macht.
+
+Schwarz fängt schließlich die markierten weißen Steine, doch das ganze schwarze Gebiet liegt in den Ecken oben rechts und unten rechts, und Weiß hat auf der linken Seite den Vorteil.
+
+Nachdem wir das Aji auf der rechten Seite untersucht haben, wenden wir uns wieder Weiß B zu und sehen, wie Weiß seinen kraftvollen Einfluss nutzen kann, um den Fuji zu erobern.
+
+**Variante 74** (zu Schwarz 91)
+
+[v3-74]
+
+Nach Weiß A würde Schwarz gewöhnlich versuchen, seine Steine mit 1 zu verbinden, doch in diesem Fall ist nach dem weißen Keil auf 2 schwer eine gute Fortsetzung zu finden.
+
+Manchmal genügt es, Schwarz 3 und 5 zu spielen, doch in diesem Fall gibt Weiß auf 6 einen Kopfstoß, statt auf Schwarz 7 Atari zu spielen (steht Weiß 6 auf Schwarz 7, spielt Schwarz B).
+
+Weiß 6 und 8 sind scharf, weil die weiße Stellung oben überaus kraftvoll ist.
+
+Die weiße Taktik von 2 bis 12 ist sehr erfolgreich.
+
+**Variante 75** (zu Schwarz 91) – 9 auf a
+
+[v3-75]
+
+Das Atari auf Schwarz 5 ist zu erwarten. Für Schwarz ist es schwer, mit 9 auf A ein Ko zu beginnen, weil Weiß im Bereich von 14 und B mehr Ko-Drohungen hat.
+
+Verbindet Schwarz einfach mit 9 auf a, reduziert Weiß die linke Seite von Schwarz in Sente mit Weiß 10 bis Schwarz 13.
+
+Als Nächstes kann Weiß mit 14 auf die rechte Seite zurückkehren, und diese Variante ist gut für ihn.
+
+**Variante 76** (zu Schwarz 91)
+
+[v3-76]
+
+Drückt Schwarz mit 5 zum Zentrum, kann Weiß immer noch 6 und 8 spielen, weil seine Schnittsteine auf 2 und 4 nicht in einer Treppe gefangen werden können.
+
+Diese Folge ähnelt Variante 74 und beruht auf derselben Strategie: die weiße Kraft auf der oberen Seite so weit wie möglich auszunutzen, statt typischen Spielmustern zu folgen.
+
+Bis Weiß 14 ist es für Schwarz sehr schwer zu kämpfen, weil seine Gruppen zu schwach sind und die weiße Stellung oben zu kraftvoll ist.
+
+**Variante 77** (zu Schwarz 91)
+
+[v3-77]
+
+Drückt Schwarz mit 5 zum Zentrum, kann Weiß auf 6 Atari spielen.
+
+Der Schnitt auf Schwarz 9 führt zu keinem guten Ergebnis, weil alle Treppen für Weiß günstig sind.
+
+Nach Weiß 10 sind A und B Miai.
+
+**Variante 78** (zu Schwarz 91)
+
+[v3-78]
+
+Auf Schwarz 3 Atari zu spielen, ist auch nicht gut.
+
+Weiß kann sich auf der linken Seite bis 8 mühelos stabilisieren, und der Schnittpunkt auf A ist für Schwarz ein ernstes Problem.
+
+Spüren Sie, wie sich der kraftvolle weiße Einfluss in diesen Varianten bemerkbar macht?
+
+In manchen Stellungen ergäbe es für Schwarz ein vernünftiges Ergebnis, mit Schwarz 1 bis 7 Gebiet gegen Einfluss zu tauschen, doch hier ist die markierte weiße Kraft so überwältigend, dass die schwarze Mauer am Ende dünn und schwer ist.
+
+Diese Variante veranschaulicht das Prinzip, *mit Kraft fremde Gebiete zu erobern*, noch deutlicher als die Partie.
+
+Auf diese Weise einzudringen und zu kämpfen, ist eine Strategie, um die in Ihren Steinen gespeicherte Kraft in Gebiet umzuwandeln.
+
+**Variante 79** (zu Schwarz 91)
+
+[v3-79]
+
+Auch das Blocken auf Schwarz 5 ist denkbar, doch Weiß verschlingt gern mit Weiß 6 bis 10 Schwarz A samt dem Gebiet in der Ecke.
+
+Da wir für Schwarz nach dem Anlegezug auf 1 keine gute Fortsetzung finden, verstehen wir, warum Lee in der Partie nicht 1 spielte.
+
+**Variante 80** (zu Schwarz 91)
+
+[v3-80]
+
+Mit Schwarz 1 eine Eisensäule zu errichten, wäre in diesem Fall der beste Zug für Schwarz gewesen.
+
+Weiß kickt auf 2, und Schwarz kann mit 3 und 5 die Stellung stabilisieren und sein Gebiet festigen.
+
+Bis Schwarz 13 steht die Partie noch immer etwas besser für Weiß, aber der Abstand verringert sich.
+
+**Variante 81** (zu Weiß 92)
+
+[v3-81]
+
+Vielleicht erwartete Lee, dass Weiß mit 1 herauskommt.
+
+In diesem Fall kann Schwarz seine Stellung mit 2 und 4 verstärken, und diese Entwicklung ist für Schwarz zufriedenstellend.
+
+Natürlich folgte Gu in der Partie nicht dem Plan von Schwarz.
+
+Und weiter ...
+
+**Variante 82** (zu Weiß 92)
+
+[v3-82]
+
+Der Sprung mit Schwarz 6 ist ruhig und solide, und das Ergebnis bis 8 ist annehmbar.
+
+Vielleicht finden Sie aber, Schwarz sollte versuchen, seine Steine weiter auszudehnen, um mehr zu erreichen? In diesem Fall ...
+
+**Variante 83** (zu Weiß 92)
+
+[v3-83]
+
+Der Anlegezug auf Schwarz 6 und das Gegen-Hane auf 8 kamen in Variante 80 vor, und es mag so aussehen, als könne Schwarz noch immer so spielen.
+
+Könnte Schwarz so spielen und sein Gebiet bis 16 festigen, wäre das sogar noch besser als die vorigen Varianten. Wie wir jedoch sehen werden, ist Schwarz 6 ein überzogener Zug.
+
+Weiß könnte auf A verbinden, statt 9 zu spielen, doch Schwarz würde mit 12 Form machen und wäre zufrieden.
+
+**Variante 84** (zu Weiß 92)
+
+[v3-84]
+
+Weiß wird nicht brav auf Schwarz 12 verbinden. Er stößt mit Weiß 11 durch und kämpft.
+
+Der Schnitt auf Schwarz 12 ist natürlich, doch Weiß kann mit 13 bis 19 in Sente seine Freiheiten vermehren, bevor er mit 21 und 23 den Fangwettlauf in der Ecke gewinnt.
+
+Beachten Sie: Stünde Schwarz A auf B wie in Variante 80, könnte Schwarz 20 auf C spielen, und Weiß hätte eine Freiheit weniger. In diesem Fall würde Schwarz den Fangwettlauf gewinnen.
+
+**Variante 85** (zu Weiß 92) – 28 auf 23
+
+[v3-85]
+
+Schwarz kann noch immer das Hane auf 20 erwägen, doch seine Stellung ist zu dünn, als dass es richtig funktionieren würde.
+
+Weiß 21 ist ein interessanter Zug, der Schwarz 22 und Weiß 29 zu Miai macht.
+
+Auf Weiß 23 zu schneiden und bis Schwarz 28 auszupressen, ist eine zwingende Folge, die darauf vorbereitet, die schwarzen Schnittsteine mit Weiß 29 und 31 im Netz zu fangen.
+
+Dieses Ergebnis ist sehr gut für Weiß.
+
+**Variante 86** (zu Weiß 92)
+
+[v3-86]
+
+Schwarz kann dem Netz der vorigen Variante entgehen, indem er auf 22 streckt.
+
+Das Problem ist: Wenn Weiß 21 Sente ist, kann Weiß dann auf 23 hinunterstrecken, ohne auf A zu verbinden.
+
+Das heißt, dass Schwarz ebenfalls eine Freiheit weniger hat als in Variante 84, sodass 20 nichts eingebracht hat.
+
+Weiß gewinnt den Fangwettlauf mit 25.
+
+**Variante 87** (zu Weiß 92)
+
+[v3-87]
+
+Lässt Schwarz den Druck nachlassen, indem er mit 18 einen Stein packt, kann Weiß in Ruhe auf 19 verbinden.
+
+A und B sind Miai für Weiß.
+
+**Variante 88** (zu Weiß 92)
+
+[v3-88]
+
+Das Atari auf Schwarz 18 einzuschieben, ändert nichts Wesentliches.
+
+Weiß kann mit 21 und 23 in Sente seine Freiheiten vermehren, bevor er seinen Stein mit 25 aus dem Atari rettet.
+
+Wieder einmal gewinnt Weiß den Fangwettlauf.
+
+**Variante 89** (zu Schwarz 95)
+
+[v3-89]
+
+Zurück zur Partie: Versucht Schwarz, mit 1 statt mit 95 (auf Weiß 8) zu kämpfen, will Weiß mit 2 und 4 kontern.
+
+Obwohl Schwarz Weiß 2 und 4 fangen kann, kann Weiß auf 12 hinausziehen, nachdem er in Sente 8 und 10 abgetauscht hat.
+
+Schwarz A und die markierten Steine sind verlassen in der weißen Einflusssphäre zurückgeblieben.
+
+Beachten Sie, wie die Abtäusche von Weiß B und 6 es Schwarz erschweren, Schwarz A wirkungsvoll zu opfern. Vergleichen Sie dies mit Variante 81.
+
+**Variante 90** (zu Schwarz 95)
+
+[v3-90]
+
+Streckt Schwarz stattdessen auf 1, bricht Weiß mit den Zügen von 2 bis 12 durch.
+
+Schwarz A ist isoliert, und das Ergebnis ist gut für Weiß.
+
+**Variante 91** (zu Schwarz 95) – 29 auf 16
+
+[v3-91]
+
+Vielleicht fragen Sie sich, ob sich Schwarz mit der extremen Taktik von 11 und 13 wehren kann.
+
+Schwarz 13 scheint sich gleichzeitig gegen die Treppen zu schützen, die auf A und auf Weiß 14 beginnen.
+
+Weiß lässt sich jedoch nicht aus der Ruhe bringen. Er kann mit Weiß 14 bis 20 mit beiden Gruppen fertigwerden und mit 22, 24 und 26 am Rand entlang verbinden.
+
+Nachdem Weiß der unmittelbaren Gefahr ausgewichen ist, findet sich der riesige schwarze Kloß vorverdaut im Magen von Weiß wieder. Das ist der weißen Kraft auf der oberen Seite zu verdanken.
+
+Alle schwarzen Steine nach 13 werden gefangen.
+
+**Variante 92** (zu Schwarz 97)
+
+[v3-92]
+
+Eine alternative Taktik ist es, mit Schwarz 1 zu kämpfen, nachdem Schwarz A gegen Weiß B abgetauscht worden ist.
+
+Weiß spielt 2 in Sente und zieht mit 4 hinaus.
+
+Schwarz 5 und 7 leiten einen vielversprechenden Gegenangriff ein. Das Netz mit Schwarz 7 funktioniert genau genommen nicht, aber darauf kommt es bei dieser Form gewöhnlich nicht an, weil Schwarz mit Schwarz 21 die weiße Ecke beschädigen kann, wenn Weiß entkommt.
+
+Das bescheidene Drücken auf Weiß 22 ist dennoch ein starker Zug.
+
+Die mit Quadraten markierte weiße Einflusssphäre ist riesig, und die mit Dreiecken markierten schwarzen Steine treiben ziellos und ohne Hoffnung in einem weißen Meer.

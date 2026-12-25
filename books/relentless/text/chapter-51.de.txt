@@ -1,0 +1,379 @@
+# Mai (2): Setze ein U-Boot gegen den Sternpunkt-Abschluss ein
+
+**Diagramm 5** (Züge 16–17)
+
+[d5-5]
+
+Die U-Boot-Annäherung mit Weiß 16 ist die gebräuchlichste Technik gegen einen Sternpunkt-Abschluss (also die markierten schwarzen Steine). Im Grunde wird Weiß sein Periskop entweder auf A oder auf B ausfahren, je nach der Antwort von Schwarz. Stünde Schwarz C nicht auf dem Brett, könnte Weiß 16 stattdessen auf D spalten.
+
+Auch Weiß 16 als Anlegezug auf Schwarz 17 kam früher regelmäßig vor, wurde aber in den letzten Jahren selten gespielt; warum, sehen wir gleich.
+
+Die Ecke mit Schwarz 17 zu schützen, ist in dieser Form eine der Standardantworten, war in dieser Eröffnung aber etwas fragwürdig. Auf E anzulegen, wäre für Schwarz besser gewesen.
+
+**Variante 22** (zu Weiß 16)
+
+[v5-22]
+
+Weiß kann das Eckgebiet in Sente vollenden, indem er auf 1 einen Stein opfert, doch dabei wird auch die schwarze Gruppe dicker.
+
+Das legt die weiße Dünne um A herum bloß, und Schwarz wird später dort eindringen können.
+
+Wenn Schwarz die Drei-Punkt-Erweiterung wie auf der linken Seite spielt (von Schwarz B nach C), ist eines seiner Ziele oft, bei Gelegenheit so dick zu werden, dass man später auf A eindringen kann.
+
+**Variante 23** (zu Schwarz 17)
+
+[v5-23]
+
+Die U-Boot-Annäherung auf Weiß A ist mitunter knifflig zu behandeln; erkunden wir deshalb einige mögliche Taktiken für Schwarz.
+
+Mit Schwarz 1 anzulegen, ist die einfachste und häufigste Antwort, und bis Weiß 8 ist die Partie noch ausgeglichen.
+
+Dasselbe Muster haben wir schon in Variante 9 gesehen und daraus geschlossen, dass es für Schwarz besser ist.
+
+Wenn Sie beide Varianten vergleichen, sehen Sie allerdings, dass das Potenzial von Schwarz oben und unten begrenzter ist, sobald die markierten Steine stehen.
+
+Das bedeutet, dass Weiß A und die folgenden Züge in diesem Stadium der Partie spielbar sind.
+
+Wieder einmal sehen wir, dass der Zeitpunkt die entscheidende Frage ist, wenn man in die Einflusssphäre des Gegners eintritt.
+
+**Variante 24** (zu Schwarz 17)
+
+[v5-24]
+
+Mit Weiß 2 einen Keil zu setzen, war bis Anfang der 2000er-Jahre recht beliebt, doch heute hält man das Ergebnis bis 22 für besser für Schwarz.
+
+Die schwarze Ecke ist ziemlich groß, und Schwarz hat auch Sente, deshalb hat man diese Variante in den letzten Jahren selten gesehen.
+
+Folgt Weiß dem veralteten Joseki bis 22, nimmt Schwarz Sente und dringt auf 23 ein.
+
+Diese Variante zeigt auch, warum der sofortige weiße Anlegezug auf 2 (statt Weiß A) aus der Mode gekommen ist: 2, Schwarz 3, Weiß A, Schwarz 1, Weiß 4 und Schwarz 5 führen durch Zugumstellung zum selben Ergebnis wie in dieser Variante.
+
+**Variante 25** (zu Schwarz 17)
+
+[v5-25]
+
+Weiß 2 ist ein Trickzug.
+
+Weiß möchte, dass Schwarz passiv auf 3 verteidigt, damit er bis Weiß 8 zwingen und mit 10 auf der rechten Seite festeren Fuß fassen kann.
+
+**Variante 26** (zu Schwarz 17)
+
+[v5-26]
+
+Der beste Gegenzug von Schwarz ist 3, der A und B für Schwarz zu Miai macht.
+
+Setzt Weiß dennoch auf 4 den Keil, kann Schwarz von hinten schneiden und mit 5 und 7 Widerstand leisten. Bis Schwarz 17 ist Weiß in der Ecke noch nicht ganz stabil, und die schwarze Stellung außen ist sehr dick geworden.
+
+Verteidigt Weiß die Ecke nicht, kann Schwarz jederzeit mit den Zügen von C bis G ein Ko beginnen.
+
+Spielt Weiß F auf H, schlägt Schwarz auf C, und das Ergebnis ist immer noch Ko.
+
+**Variante 27** (zu Schwarz 17)
+
+[v5-27]
+
+Nähert sich Weiß auf Weiß A an, ist der diagonale Anlegezug mit Schwarz 1 eine interessante Taktik.
+
+Zieht sich Weiß auf Schwarz 3 zurück, blockt Schwarz gern auf Weiß 2, deshalb verlangt der Kampfgeist gewöhnlich 2.
+
+Mit Weiß 4 anzulegen, ist eine elegante Art, sich in der Ecke zu stabilisieren, und das Ergebnis bis Schwarz 13 ist für beide spielbar.
+
+**Variante 28** (zu Schwarz 17)
+
+[v5-28]
+
+Tauscht Schwarz 9 gegen Weiß 10 ab und spielt mit Schwarz 11 das doppelte Hane, schneidet Weiß auf 12 und lebt in der Ecke.
+
+Das ist wiederum eine andere Partie.
+
+**Variante 29** (zu Schwarz 17)
+
+[v5-29]
+
+Schneidet Weiß zuerst auf 4, kann Schwarz mit 5 und 7 eine robuste Verbindung zu Schwarz A herstellen.
+
+Macht Weiß mit 8 und 10 weiter, kann Schwarz die Züge bis 13 spielen und die weiße Gruppe als Ganzes angreifen.
+
+Die weiße Gruppe ist schwer und hat noch nicht einmal ein einziges Auge. Genau das will Schwarz.
+
+Da Weiß in die Einflusssphäre von Schwarz eindringt, sollte er oben rechts nicht zu viel erwarten, aber es geht besser als so.
+
+**Variante 30** (zu Schwarz 17)
+
+[v5-30]
+
+Wenn die Treppe, die mit Schwarz A weitergeht, für Weiß günstig ist (wie in dieser Partie), ist das Gegen-Hane auf 10 ein köstliches Tesuji, mit dem Weiß die schwere Form der vorigen Variante vermeidet.
+
+Schwarz würde 11 und 13 gewöhnlich nicht spielen, wenn die Treppe nicht für ihn funktionierte.
+
+**Variante 31** (zu Schwarz 17) – 21 auf 10
+
+[v5-31]
+
+Schwarz 11 ist eine starke Art, sich dem weißen Gegen-Hane auf 10 zu widersetzen. Es folgt eine komplizierte Variante, doch das Ergebnis bis Schwarz 33 ist ausgeglichen.
+
+Schwarz kann die weiße Ko-Drohung auf 30 nicht beantworten, indem er auf 32 verbindet, weil er selbst keine große Ko-Drohung hat, nachdem Weiß das Ko auf 28 zurückgeschlagen hat.
+
+Schwarz muss auf 23 und 25 Atari spielen, bevor Weiß 32 spielt, sonst erzielt Weiß ein besseres Ergebnis.
+
+**Variante 32** (zu Schwarz 17) – 21 auf 10
+
+[v5-32]
+
+Sofort mit Schwarz 23 zu blocken, ist ein Fehler. Weiß kann das Ko gleich beginnen und hat jetzt auf 26 eine größere Ko-Drohung.
+
+Das Ergebnis bis Weiß 30 ist besser für Weiß.
+
+Wieder kann Schwarz die weiße Ko-Drohung nicht beantworten, weil er selbst keine ausreichend große Ko-Drohung hat.
+
+Auf das augenzwinkernde Go-Sprichwort „In der Eröffnung gibt es keine Ko-Drohungen“ ist gewöhnlich Verlass.
+
+**Variante 33** (zu Schwarz 17)
+
+[v5-33]
+
+Schwarz könnte auf 7 fest verbinden, um Weiß die Ko-Drohung aus Variante 31 zu verwehren, doch dann bleibt eine dünnere Verbindung zwischen Schwarz 7 und A zurück.
+
+Weiß spielt das Gegen-Hane auf B nur, wenn er sowohl eine günstige Treppe als auch eine Ko-Drohung hat. Stattdessen begnügt sich Weiß damit, bis Weiß 16 die Dünne von Schwarz bloßzulegen.
+
+Schwarz kann sein Moyo unten rechts nicht mit einem einzigen Zug vollenden, deshalb passt 7 nicht zu dieser Eröffnung. Stünde Schwarz A allerdings auf C, wäre 7 ein starker Zug.
+
+## Strebe nach mehr als nur Leben
+
+**Diagramm 6** (Züge 18–20)
+
+[d5-6]
+
+Weiß verzichtete auf den Abtausch von A gegen B (der üblich ist), erweiterte sofort auf 18 und schlug so vorsichtig Wurzeln.
+
+Weiß dachte sich: Wenn er sich später um C verstärkte, könnte er irgendwann auf B in die Ecke springen. A gegen B abzutauschen, fühlt sich in dieser Lage für Weiß auch etwas schwer an.
+
+Nachdem Schwarz auf 19 eine Kappe gespielt hatte, war der Schulterzug mit Weiß 20 eine geschmeidige Technik. Er brachte nicht nur die weiße Gruppe auf den Weg ins Zentrum, sondern trennte auch Schwarz 19 und den markierten Stein.
+
+Spielt Schwarz 19 auf A, springt Weiß einfach auf Schwarz 19, und das Ergebnis ist für Weiß zufriedenstellend.
+
+**Variante 34** (zu Weiß 20)
+
+[v5-34]
+
+Durch Gleiten auf Weiß 1 zwei Augen machen zu wollen, ist meist eine schlechte Idee, es sei denn, Ihre Fluchtwege ins Zentrum sind bereits gründlich eingeschränkt.
+
+Die Abtausche von Weiß 1 bis Schwarz 4 machen die schwarze Stellung außen stärker, während Weiß wenig gewinnt. Außerdem kann Schwarz in dieser Stellung scharf auf 6 blocken, und die weiße Form wird jämmerlich. Der Schnitt auf A funktioniert für Weiß nicht gut.
+
+Der Schulterzug mit Weiß 20 im obigen Diagramm sollte in einer solchen Stellung Ihr erster Instinkt sein.
+
+Nicht, dass Weiß seine Gruppe nicht stabilisiert, wenn sich die Gelegenheit bietet, aber 20 ist die bessere Technik und vermeidet, dass Weiß so herumgeschubst wird wie in dieser Variante.
+
+## Schütze deine vitalen Punkte
+
+**Diagramm 7** (Züge 21–30)
+
+[d5-7]
+
+Mit Schwarz 21 zum Zentrum zu drücken, war die richtige Zugreihenfolge, und Weiß 22 war ein geschickter Konter, der den vitalen Punkt von Weiß schützte und zugleich Schwarz 23 und Weiß 24 zu Miai machte. Die markierten schwarzen Steine waren bis 27 leicht überkonzentriert.
+
+Das Ergebnis bis Weiß 28 war für Weiß etwas besser, und da Schwarz keine offensichtlichen Fehler machte, kommen wir zu dem Schluss, dass Schwarz A fragwürdig war. Wie oben besprochen, war B der richtige Zug.
+
+Weiß 30 und das Beanspruchen des Bereichs oben waren Miai, und als Schwarz 29 spielte, sprang Weiß auf 30.
+
+Wie Sie sehen, hat sich Weiß bis 28 eine zweifellos bequemere Basis geschaffen als in der vorigen Variante. Es ist nicht ungewöhnlich, dass das Ziel, mit guter Form ins Zentrum zu ziehen oder die Gruppe zu stabilisieren, mehr Früchte trägt, als sich nur auf zwei Augen oder das Weglaufen zu konzentrieren.
+
+Beachten Sie, dass die markierten weißen Steine helfen, den schwarzen Einfluss unten rechts auszulöschen. Stünden diese Abtausche nicht auf dem Brett, hätte Weiß einen anderen Weg gewählt.
+
+**Variante 35** (zu Schwarz 21)
+
+[v5-35]
+
+Zuerst mit Schwarz 1 zu drücken, ist angesichts der markierten Steine meist nicht die richtige Zugreihenfolge, denn biegt Schwarz als Nächstes auf 3, kann Weiß auf 4 springen (und Schwarz 5 und Weiß 6 zu Miai machen).
+
+Zuerst mit Schwarz 3 zum Zentrum zu drücken, macht es Weiß schwerer, Form zu machen; darauf kommen wir gleich zurück.
+
+Statt Weiß 2 ist auch das Blocken auf A denkbar, und schneidet Schwarz dann auf Weiß 2, macht Weiß mit B Form.
+
+**Variante 36** (zu Schwarz 21)
+
+[v5-36]
+
+Schwarz kann mit Schwarz 3 und 5 den weißen Augenraum aushöhlen, doch für solche Züge ist es in der Partie noch etwas früh.
+
+Weiß kann bis 10 immer noch geschmeidig ins Zentrum ziehen, und die Partie ist für Weiß spielbar.
+
+Wegen der Abtausche von Schwarz 3 bis Weiß 6 kann Weiß später ohne Mühe auf A in die Ecke springen.
+
+Spielt Schwarz statt Schwarz 7 den Rösselsprung auf Weiß 8, kann Weiß auf Schwarz 7 drücken.
+
+**Variante 37** (zu Schwarz 21)
+
+[v5-37]
+
+Weiß A mit Schwarz 3 bis 9 zu fangen, ist eine weitere Technik, doch gewöhnlich sind solche Taktiken dem Mittelspiel oder dem frühen Endspiel vorbehalten.
+
+Zumindest braucht diese Taktik etwas mehr strategische Vorbereitung, um wirklich wirksam zu sein.
+
+Obwohl Schwarz bis Schwarz 9 Weiß die Basis nimmt und etwas Gebiet gewinnt, wird die weiße Form solide, und Weiß kann seine Gruppe mit 10 leicht entwickeln.
+
+Diese Variante schwächt die markierten schwarzen Steine, und Weiß will sie später mit B oder C angreifen.
+
+**Variante 38** (zu Weiß 22)
+
+[v5-38]
+
+Streckt Weiß einfach auf 1, statt auf Schwarz 2 (Weiß 22 in der Partie) zu spielen, raubt Schwarz auf 2 mit Freuden den vitalen Punkt.
+
+Schwarz 2 ist deshalb der vitale Punkt, weil der Zug Schwarz A zu einem Augendieb-Tesuji macht. Die Kombination aus Schwarz 2 und A macht das mögliche weiße Auge auf B zu einem falschen Auge.
+
+Weiß würde als Nächstes gern auf Schwarz A Form machen, kann es aber nicht, weil dort schon ein Stein liegt. Ob er nun als Nächstes auf B ein leeres Dreieck bildet oder stattdessen Weiß 1 auf C spielt, am Ende hat er eine ineffiziente Form.
+
+**Variante 39** (zu Schwarz 27)
+
+[v5-39]
+
+Verstärkt Schwarz die rechte Seite nicht mit der hängenden Verbindung auf A (27), kann Weiß mit 2 bis 8 ins Zentrum ausbrechen.
+
+Dann liegt die schwarze Außenstellung in Trümmern.
+
+Hat man sich einmal entschlossen, eine Gruppe einzuschließen und außen Einfluss zu nehmen, werden Verbindungszüge wie A wichtig, denn sie bewahren die Kraft, in deren Aufbau man bereits viele Steine investiert hat.
+
+**Variante 40** (zu Schwarz 29)
+
+[v5-40]
+
+Weiß mit Schwarz 1 einzuschließen, fühlt sich gut an, ist aber schlaff, weil Weiß 2 den schwarzen Einfluss reduziert.
+
+Das zweite Prinzip von Angriff und Verteidigung lautet *Umzingle deinen Gegner*, das fünfte aber *Kenne deine nächsten Züge*.
+
+Da Weiß auf der rechten Seite bereits stabil steht, braucht er nicht wie ein Krake mit den Armen um sich zu schlagen, und ihn einzuschließen, hat keine Kraft. Schwarz 1 ist nicht allzu schlecht, aber es gibt keine Fortsetzung, keinen nächsten Zug.
+
+**Variante 41** (zu Weiß 30)
+
+[v5-41]
+
+Sichert Weiß mit 1 die Ecke, statt wie in der Partie auf Schwarz 2 (Weiß 30) zu springen, kann Schwarz 2 spielen und einen großen Rahmen entwickeln.
+
+Obwohl Schwarz 2 die weiße Gruppe auf der rechten Seite nicht bedroht, ist es doch ein Schlüsselpunkt, der die markierten Steine effizient zusammenarbeiten lässt.
+
+Schwarz 2 verringert auch die Bedeutung des schwarzen Schnittpunkts auf A, weil die schwarzen Steine auf der rechten Seite in dieser Variante alle stark sind.
+
+## Der Sternpunkt-Abschluss ist stärker, als er aussieht
+
+**Diagramm 8** (Züge 31–33)
+
+[d5-8]
+
+Auf Schwarz 31 zu gleiten, war der richtige Zug, doch 33 war ein Fehler. Nähert sich Schwarz dem Sternpunkt-Abschluss von beiden Seiten an, auf Schwarz A und B, ist Weiß auf Schwarz 31 Standard. Das sichert eine große und stabile Ecke.
+
+Es gibt jedoch keinen dringenden Grund zu verteidigen, deshalb kann man auch Tenuki spielen und einen wichtigen Zug machen (wie Weiß C).
+
+**Variante 42** (zu Schwarz 31)
+
+[v5-42]
+
+Auf Schwarz 1 einzudringen, sieht scharf aus und ist ebenfalls denkbar, kann in dieser Partie aber nicht empfohlen werden.
+
+Schwarz kann bis 7 die Ecke nehmen, doch Weiß 8 ist ein ruhiger, solider Zug, und 10 macht 12 und A zu Miai.
+
+Gewöhnlich kann Weiß Schwarz 7 auf 9 beantworten, doch in diesem Fall würde Schwarz mit Schwarz auf Weiß 8, Weiß B und Schwarz C kontern – und dabei Schwarz D und E voll nutzen.
+
+Die markierten schwarzen Steine werden schwächer, nachdem Weiß mit 12 seine Gruppe stabilisiert hat.
+
+**Variante 43** (zu Schwarz 31)
+
+[v5-43]
+
+Blockt Schwarz auf 7, kann Weiß mit 8 die Richtung wechseln.
+
+Nach den Zügen bis Weiß 12 ist Schwarz A schwach, und man kann sich außerdem auf einen Schnittpunkt auf B freuen.
+
+Das ist für Weiß annehmbar, weil er schon einmal Tenuki gespielt hat, um den Schlüsselpunkt auf Weiß C zu besetzen.
+
+**Variante 44** (zu Schwarz 31)
+
+[v5-44]
+
+Angesichts der beiden vorigen Varianten sollte Schwarz die energische Kombination aus 7 und 9 erwägen.
+
+Diese aggressive Taktik will die weiße Gruppe aus dem Gleichgewicht bringen und legt zugleich einen Schnittpunkt auf A bloß.
+
+Dennoch ist der Anlegezug auf Weiß 12 eine elastische Antwort, die Weiß hilft, seine Stellung zu stabilisieren.
+
+Nach Weiß 14 sind das Schlagen der Ecke mit B und das Stabilisieren der weißen Gruppe mit C für Weiß Miai.
+
+**Variante 45** (zu Schwarz 31) – 25 auf 15; 26 auf 17
+
+[v5-45]
+
+Sich mit Schwarz 13 still zurückzuziehen, hilft Schwarz nicht.
+
+Weiß kann die Ecke mit 14 angreifen, und schneidet Schwarz auf 15, kann Weiß bis Weiß 18 die schwarzen Schnittsteine in einem Netz fangen (das Netz funktioniert auch, wenn Schwarz 13 auf 15 steht).
+
+Schwarz kann mit 19 bis 27 klein leben, doch für Weiß ist das kein Problem, weil das kräftige Strecken auf Schwarz 13 die markierten schwarzen Steine schwer gemacht hat.
+
+Weiß kann mit dem leichten Zug 28 zum Gegenangriff übergehen, und die Stellung ist immer noch gut für Weiß.
+
+**Variante 46** (zu Schwarz 31)
+
+[v5-46]
+
+Da es Weiß in den vorigen Varianten offenbar gelingt, dem Schlag von Schwarz auszuweichen, ist es ein Kunstgriff, den Schwarz erwägen könnte, zuerst 1 gegen Weiß 2 abzutauschen.
+
+Fügt sich Weiß gehorsam mit 2, kann Schwarz mit 3 bis 9 fortsetzen, und die Form geht wieder in das „Joseki“ über.
+
+Das Problem ist nur, dass Weiß Schwarz 1 mit Weiß 2 beantwortet hat, statt 2 auf Schwarz 9 zu spielen, wie wir es in Variante 42 gesehen haben.
+
+Der Schnitt mit Schwarz 11 ist scharf, und Weiß steckt in Schwierigkeiten.
+
+**Variante 47** (zu Schwarz 31)
+
+[v5-47]
+
+Bedenkt man all das, wird klar, dass Weiß 2 die richtige Antwort ist, wenn Schwarz 1 spielt.
+
+Spielt Schwarz 3 auf 7, geht die Stellung durch Zugumstellung in Variante 42 über. Liegt Schwarz 3 auf Weiß 6, stabilisiert sich Weiß ebenso, und zwar durch Weiß auf Schwarz 3, Schwarz A und Weiß B.
+
+Beide Möglichkeiten machen es Weiß zu einfach, deshalb ist Schwarz 3 die härteste Antwort.
+
+Allerdings verhandelt Weiß 4 gewieft und macht Schwarz 5 und Weiß 6 zu Miai, und 10 macht C und D zu Miai. Schwarz sollte als Nächstes auf E leben, doch Weiß stabilisiert sich mit C.
+
+**Variante 48** (zu Schwarz 33)
+
+[v5-48]
+
+Nach dem Abtausch von Schwarz A gegen Weiß B ist das Drücken mit Schwarz 1 eine weitere Taktik, um die weiße Ecke anzugreifen.
+
+Auf Weiß 2 zu blocken, ist eine fantasielose Antwort, die Schwarz 1 zu einem guten Zug macht. Erstens, weil damit Schwarz 1 gegen Weiß 2 zu einem profitablen Sente-Abtausch wird, und zweitens, weil so auf Schwarz 3 ein vitaler Punkt offen bleibt.
+
+Verbindet Weiß auf 4, lassen ihm Schwarz 5 und 7 nichts als das Hemd auf dem Leib. Weiß steht eine qualvolle Zukunft bevor, in der er im Zentrum um sein Leben betteln muss.
+
+**Variante 49** (zu Schwarz 33)
+
+[v5-49]
+
+Mit Weiß 4 anzulegen, ist ein schlauer Konter, und 6 ist ein großartiges Tesuji, das stärker ist, als es zunächst scheint.
+
+Der Tausch von Schwarz 7 bis 15 ist natürlich, doch in dieser Partie kommt Schwarz besser weg, weil seine markierten Steine gut arbeiten.
+
+Weiß 4 ist auf eine günstige Treppe angewiesen. Wäre die Treppe für Schwarz günstig, würde er 11 auf Weiß 12, Weiß A und Schwarz B spielen und damit 11 und eine Treppe auf C zu Miai machen.
+
+Liegt Schwarz 13 auf B, so wird Schwarz durch Weiß auf Schwarz 13 und D bis G zerschmettert.
+
+**Variante 50** (zu Schwarz 33)
+
+[v5-50]
+
+Oft begegnet man dem Raubzug von Schwarz am besten mit einer ruhigen, schnörkellosen Anlehnungsstrategie auf Weiß 2.
+
+Schwarz hält mit 5 den Druck aufrecht, doch jetzt Weiß 6 bis Schwarz 9 abzutauschen, lässt auf Weiß 8 Glut zurück und macht 6 zugleich leicht. Nach Schwarz 9 beantwortet Weiß A auf B.
+
+Weiß kann nun ungestört eine bequeme Basis festigen und mit 10 bis 14 Frieden schließen. Schwarz muss auf 15 zurückstecken, um Weiß C zu verhindern.
+
+Weiß nimmt Sente und nutzt es, um seinen Vorsprung zu festigen.
+
+**Variante 51** (zu Schwarz 33)
+
+[v5-51]
+
+Statt A (Schwarz 33 in der Partie) sollte Schwarz auf 1 springen und A und B zu Miai machen.
+
+Dieser Zug verhindert den weißen Anlegezug auf C und erhöht nach Schwarz B den Druck auf seine Ecke. So funktioniert zum Beispiel Variante 49 nach Schwarz 1 nicht mehr.
+
+Die Partie bleibt knapp, wenn Schwarz hier springt, auch wenn Weiß bereits leicht vorn liegt, weil Schwarz vorher Schwarz D gespielt hat.

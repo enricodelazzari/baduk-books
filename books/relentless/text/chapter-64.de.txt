@@ -1,0 +1,333 @@
+# Juli (5): Manchmal ist das leere Dreieck stark
+
+**Diagramm 17** (Züge 103–112)
+
+[d6-17]
+
+Es war zu früh, die drei weißen Steine mit dem Atari bei 104 zu retten. Weiß hätte stattdessen einfach auf 108 verbinden sollen. Der Sprung auf Schwarz 107 war sehr scharfsinnig und bestrafte die weißen Fehler bei 104 und 106.
+
+Das Verbinden mit Weiß 108 ist gewöhnlich eine gute Idee, denn es rettet zwei Steine, droht zugleich, auf Schwarz 109 zu schneiden, und ergibt bis 111 eine gute Form. Nach dem Abtausch von Weiß 104 bis Schwarz 107 hätte Weiß mit 108 jedoch auf 110 spielen sollen. Schwarz bekam die Gelegenheit, mit 109 auf A aufzuholen. Leider vergab er seine Chance mit Schwarz 109.
+
+Das leere Dreieck mit Weiß 112 war ein brillanter Zug, der über das ganze Brett nachhallte, und die markierten schwarzen Gruppen schaukelten hilflos in seinem Kielwasser. Weiß 112 verhinderte die Treppe, die bei B beginnt, und machte zugleich C und D zu Miai.
+
+In der Eröffnung ist gute Form gewöhnlich wichtiger für die Effizienz, aber im Mittelspiel ist die wichtigste Frage, ob ein Zug funktioniert oder nicht. Zeigt sorgfältiges Lesen einen Schlüsselpunkt, an dem sich verschiedene Zugfolgen überschneiden, sollten Sie dort spielen, allem ästhetischen Empfinden zum Trotz.
+
+**Variante 103** (zu Weiß 104)
+
+[v6-103]
+
+Statt Weiß 104 in der Partie (auf 3 in dieser Variante) hätte Weiß einfach bei 1 verbinden sollen.
+
+Schwarz hat nichts Besseres als 2, weil seine Gruppe unflexibel geworden ist.
+
+Setzt Weiß mit 3 und 5 fort, ist es für Schwarz nicht besonders schwer, seine mit Dreieck markierte Gruppe mit A zu retten, aber die schwarze Gruppe im Zentrum (mit Quadrat markiert) bleibt danach immer noch schwach.
+
+Und weiter ...
+
+**Variante 104** (zu Weiß 104)
+
+[v6-104]
+
+Das Drücken mit Weiß 7 ist scharf, und wenn Schwarz bei 8 blockt, hat er mit Weiß 11 bis Schwarz 18 alle Hände voll zu tun.
+
+Der weiße Klammerzug bei 19 fängt die markierten schwarzen Steine, was Weiß eine sichere Führung verschafft.
+
+Schneidet Schwarz bei A, gibt Weiß mit B Gegen-Atari.
+
+**Variante 105** (zu Weiß 104)
+
+[v6-105]
+
+Der Rückzug auf Schwarz 8 ist eine ausgewogenere Antwort. Beide Spieler wollen Sente nehmen, um in der Gegend von A zu spielen, aber Schwarz ist nach Weiß 11 noch nicht vollständig lebendig.
+
+Schwarz kann leben, indem er 12 auf 20 spielt, was B und C zu Miai macht, aber Weiß nimmt Sente und macht bei A Druck.
+
+Die schwarze Kombination von 12 bis 16 enthält ein Opfer-Tesuji, um Sente zu nehmen. Weiß sollte mit 13 und 15 schneiden, aber Schwarz schafft es schließlich, mit 18 eine Kappe zu setzen.
+
+Weiß nimmt sich mit 19 eine Entschädigung, und Schwarz muss mit 20 leben. Bis Weiß 21 ist das Ergebnis für Weiß ein wenig besser.
+
+Schneidet Weiß bei B, kann Schwarz mit C bis E leben. Versäumt Schwarz es jedoch, mit 20 zu verteidigen, schlägt Weiß bei F zu und fängt die schwarze Gruppe.
+
+**Variante 106** (zu Schwarz 107)
+
+[v6-106]
+
+Statt Schwarz 107 in der Partie ist auch der Schnitt bei 1 denkbar, aber Weiß kann sich mit dem Hane bei 2 widersetzen.
+
+Setzt Schwarz mit 3 und 5 fort, gerät er nach Weiß 6 in große Schwierigkeiten.
+
+**Variante 107** (zu Schwarz 107) – 9 auf a; 16 auf 8
+
+[v6-107]
+
+Sich mit Schwarz 3 bis 7 zu widersetzen, ist ebenfalls denkbar, aber mit Weiß 12 ein Ko zu beginnen, ist eine harte Verteidigung.
+
+Schwarz muss bei 15 antworten, aber das Ko ist für Schwarz immer noch eine große Last.
+
+Weiß hat in der Ecke unten rechts eine Fabrik für Ko-Drohungen, weil er drohen kann, die markierten schwarzen Steine zu fangen. Schwarz steckt immer noch in großen Schwierigkeiten.
+
+Beendet Schwarz statt Schwarz 15 das Ko, indem er auf Weiß 8 verbindet, streckt Weiß auf 15 und fängt die schwarze Gruppe unten links.
+
+**Variante 108** (zu Weiß 108)
+
+[v6-108]
+
+Weiß sollte bei 1 statt bei 3 (108 in der Partie) verbinden, und Schwarz schneidet bei 2.
+
+Das Verbinden mit Weiß 3 ist jedoch überzogen, weil Schwarz 4 A und B zu Miai macht und die Sache schwierig wird.
+
+Springt Weiß als Nächstes auf C, nimmt Schwarz mit D eine Freiheit und hilft so indirekt seinen markierten Steinen.
+
+**Variante 109** (zu Weiß 108)
+
+[v6-109]
+
+Statt wie in der vorigen Variante die markierten Steine zu retten, sollte Weiß die Partie mit 3 und 5 vereinfachen.
+
+Schwarz kann bei 4 schlagen, aber die Partie ist insgesamt immer noch gut für Weiß, weil Schwarz durch den Schnitt bei A nichts gewonnen hat.
+
+**Variante 110** (zu Schwarz 109)
+
+[v6-110]
+
+Statt fest bei A zu verbinden (Schwarz 109 in der Partie), ist es flexibler, sich mit 1 nach außen zu strecken.
+
+Versucht Weiß, sich bei 2 und 4 zu widersetzen, kann Schwarz mit 5 zum Gegenangriff übergehen.
+
+Wie Sie sehen, verliert Weiß bis Schwarz 15 den Fangwettlauf. Weiß 2 und 4 sind also überzogen.
+
+**Variante 111** (zu Schwarz 109)
+
+[v6-111]
+
+Stößt Weiß mit 6 und 8 durch und schneidet, ist das Verstärken mit Schwarz 11 der richtige Zug, und Schwarz kommt beim Tausch der markierten Steine besser weg.
+
+Verbindet Schwarz statt Schwarz 11 auf Weiß 12, schneidet Weiß bei A. Das macht Schwarz 11 und B zu Miai, sodass die ganze schwarze Gruppe stirbt.
+
+**Variante 112** (zu Schwarz 109)
+
+[v6-112]
+
+Auch der Rösselsprung mit Weiß 6 ist denkbar. Drückt Schwarz einfach bei 7, kann Weiß mit 10 und 12 schneiden.
+
+Mit Schwarz 13 zu drücken, ist besser, als auf Weiß 14 zu schneiden, aber das Ergebnis bis 14 ist gut für Weiß. Schwarz kann es besser machen.
+
+Schwarz kann erwägen, statt 7 bei A zu biegen, aber Weiß schneidet trotzdem mit 10 bis 12, und das Ergebnis ist ähnlich.
+
+**Variante 113** (zu Schwarz 109)
+
+[v6-113]
+
+Das Anlegen mit Schwarz 7 ist ein gewieftes Tesuji, das Schwarz über die Runden hilft.
+
+Schwarz ist froh, den Sturm zu überstehen und bis 13 bequem zu leben.
+
+**Variante 114** (zu Schwarz 109)
+
+[v6-114]
+
+Gibt Weiß bei 10 Atari, ist das Hane mit Schwarz 11 die richtige Antwort.
+
+Weiß kann bis Weiß 18 immer noch die sechs schwarzen Steine fangen, aber er hat im Zentrum bereits sieben Steine verloren.
+
+Außerdem hat Schwarz Sente, um auf 19 zu spielen. Das Ergebnis ist für Weiß daher sehr enttäuschend.
+
+**Variante 115** (zu Schwarz 109)
+
+[v6-115]
+
+Auch das ruhige Verbinden mit Weiß 4 ist möglich.
+
+Schwarz kann jedoch mit Schwarz 5 und 7 die markierten weißen Schnittsteine fangen, und dem weißen Angriff geht die Puste aus, ohne dass er etwas gewonnen hat.
+
+**Variante 116** (zu Schwarz 109)
+
+[v6-116]
+
+Legt Weiß bei 2 an, kann Schwarz die markierten weißen Steine mit Schwarz 3 und 5 isolieren.
+
+Diese Variante ist ebenfalls gut für Schwarz.
+
+**Variante 117** (zu Schwarz 109)
+
+[v6-117]
+
+Die beste Antwort für Weiß ist, zuerst bei 2 zu verbinden, bevor er bei 4 verbindet.
+
+Die Schnitte mit Weiß 8 und 10 leiten den Tausch der markierten Gruppen ein, und Schwarz 11 ist nötig, um nicht in einer Treppe gefangen zu werden.
+
+Weiß kann Schwarz mit Weiß 12 bis 20 in Sente auspressen und dann mit 22 einen großen Punkt nehmen.
+
+Die Partie ist bis 22 für Weiß ein wenig besser, aber Schwarz ist mit dem Verhandlungsergebnis zufrieden.
+
+Nachdem Schwarz die markierten weißen Steine gefangen hat, wird er im Zentrum recht dick und kraftvoll, das heißt, er wird Weiß bald bei A angreifen können.
+
+Weiß hält dem Angriff stand, weil er immer noch bei B in der Ecke anlegen kann, aber Schwarz macht dabei Profit.
+
+Will Weiß nach Schwarz 21 seine Gruppe auf der rechten Seite stärken, kann er in Sente C bis F abtauschen und dann A spielen. Allerdings ist Weiß A nicht ganz Sente, deshalb spielt Schwarz auf Weiß 22. Auf Weiß 22 zu springen, ist besser als C.
+
+**Variante 118** (zu Weiß 112)
+
+[v6-118]
+
+Der Sprung auf Weiß 1 bildet eine gefälligere Form als das leere Dreieck bei A (112 in der Partie).
+
+Verbindet Schwarz bei 2, kann Weiß immer noch mit 3 bis 9 schneiden und fangen, und die Partie ist praktisch vorbei.
+
+Schwarz 2 ist jedoch ein Fehler, und Schwarz kann es besser machen ...
+
+**Variante 119** (zu Weiß 112)
+
+[v6-119]
+
+Schwarz 2 und 4 bilden einen kraftvollen Konter, und die markierten weißen Steine im Zentrum sind bis Schwarz 10 gefangen.
+
+Nach Schwarz 10 sind A und B Miai.
+
+Diese Variante zeigt, warum Weiß in der Partie nicht mit 1 Form machte.
+
+## Sieger dürfen großzügig sein
+
+**Diagramm 18** (Züge 113–124)
+
+[d6-18]
+
+Der Anlegezug Schwarz 113 war ein Sondierungszug zum richtigen Zeitpunkt. Gu Li dachte in diesem Stadium lange nach und konnte den Schaden mit diesem Zug schließlich möglichst gering halten, aber die Krise ließ sich unmöglich ganz lösen.
+
+Der Tausch mit Weiß 114 war eine ausgezeichnete Antwort, und von Schwarz 115 bis Weiß 120 ging es durch eine Einbahnstraße. Nach Weiß 120 waren Schwarz 121 und Weiß 122 Miai, und Schwarz war immer noch in Schwierigkeiten.
+
+Mit Schwarz 121 und Weiß 122 tauschten die Spieler die markierten Steine, aber Weiß gewann viel mehr als Schwarz. Weiß machte mit 122 nicht nur Profit, er machte auch seine Gruppe auf der rechten Seite kraftvoll. So wurde es für ihn leichter, die schwarze Ecke unten rechts mit A zu schikanieren. Denken Sie daran, dass sich Dicke auch im Endspiel auszahlt.
+
+Das Eindringen mit Schwarz 123 war aggressiver als ein Kappenzug bei B, aber unter den Umständen angemessen. Schwarz lag zurück und musste die Partie deshalb verkomplizieren.
+
+Das Peep mit Weiß 124 war typisch für Lee Sedols Spielstil. Er zieht sich gewöhnlich nicht zurück und weicht keinem Kampf aus, außer in höchster Not.
+
+In diesem Fall hätte er die Lage jedoch ruhiger beurteilen sollen. Weiß führte vor Schwarz 123 auf dem Brett (ohne das Komi) um einige Punkte und konnte es sich daher leisten, großzügig zu sein.
+
+Als Lee Changho 9 Dan auf dem Höhepunkt seines Könnens war, verstand er es sehr gut, solche „gewonnenen“ Partien nach Hause zu bringen. Mit seinem großen Stellungsurteil und seiner Technik vereinfachte er seine Partien und hielt den Vorsprung, wenn er in Führung lag. Er gab gern Punkte her, um sich den sicheren Sieg zu holen.
+
+Deshalb verlor er fast nie eine Partie, wenn er so in Führung lag, und viele seiner Gegner gaben ihre Partien recht schnell verloren, selbst wenn sie nur knapp zurücklagen.
+
+Lee Changhos Ruf war so groß, dass andere Spieler ihren Kampfgeist verloren, wenn sie zurücklagen.
+
+Statt Weiß 124 zu spielen, hätte Weiß durch das Anlegen bei D Weiß C opfern sollen und dafür eine klarere Partie bekommen.
+
+**Variante 120** (zu Schwarz 113)
+
+[v6-120]
+
+Das Hane mit Schwarz 1 funktioniert nicht so gut wie der Anlegezug bei A (113 in der Partie).
+
+Weiß stößt mit 2 und 4 durch, und Schwarz kann es sich nicht leisten, mit 5 eine Bambusverbindung zu bilden.
+
+Das Kneifen mit Weiß 6 ist ein entscheidendes Tesuji, und Schwarz kann seine markierten Steine auf der rechten Seite nach Weiß 10 nicht retten.
+
+**Variante 121** (zu Schwarz 113)
+
+[v6-121]
+
+Versucht Schwarz, die markierten Steine mit 9 zu retten, macht Weiß 10 Schwarz 11 und Weiß 12 zu Miai.
+
+Weiß kann mit 12 und 14 herauskommen, und die schwarzen Steine im Zentrum sind in großen Schwierigkeiten.
+
+**Variante 122** (zu Schwarz 113)
+
+[v6-122]
+
+Offenbar hatte Gu die Fortsetzung falsch gelesen, als er auf Schwarz A spielte (109 in der Partie).
+
+Damals dachte er, Weiß werde mit 6 und 8 herauskommen und der Kampf sei für Schwarz bis 13 spielbar.
+
+Wie wir in der vorigen Variante gesehen haben, kann Weiß jedoch bei B kneifen, statt bei 6 zu drücken. Als Gu diesen Zug fand (nach Weiß C), war es bereits zu spät.
+
+**Variante 123** (zu Schwarz 113)
+
+[v6-123]
+
+Der Abtausch Weiß 6 gegen Schwarz 7 füllt die weißen Freiheiten, sodass Weiß nach Schwarz 7 nicht mehr auf 8 kneifen kann.
+
+Wenn die Freiheiten knapp sind, müssen Sie sehr aufpassen, sie nicht ohne guten Grund zu füllen.
+
+Schwarz gewinnt mit 11 den Fangwettlauf.
+
+**Variante 124** (zu Schwarz 113)
+
+[v6-124]
+
+Schwarz kann erwägen, bei 5 zu verbinden.
+
+Das Ergebnis bis Weiß 8 ist ein Tausch, der der tatsächlichen Partie recht ähnlich ist.
+
+Die Zugfolge in der Partie war für Schwarz allerdings etwas besser, weil der Abtausch A gegen B Schwarz nützte.
+
+**Variante 125** (zu Schwarz 113)
+
+[v6-125]
+
+Macht Schwarz einfach mit 1 (oder A oder B) Form, kann Weiß seine Steine mit 2 verbinden.
+
+Die markierte schwarze Gruppe ist nach Weiß 4 in Gefahr.
+
+**Variante 126** (zu Weiß 114)
+
+[v6-126]
+
+Wenn Schwarz bei Schwarz A sondiert, sieht das Drücken mit Weiß 1 wie ein starker Zug aus, ist aber überzogen.
+
+Schwarz kann mit 2 seinen Schnittpunkt verstärken und dabei angreifen, und er kann mit 4 bis 8 zum Gegenangriff übergehen.
+
+Die markierten weißen Steine im Zentrum sind schwer und isoliert.
+
+**Variante 127** (zu Weiß 114)
+
+[v6-127]
+
+Streckt Weiß auf 5, kann Schwarz bei 6 verbinden, und die Partie wird kompliziert.
+
+Schwarz kann Schwarz A später herausziehen, und er kann auch versuchen, die markierten Steine auf der linken Seite zu verbinden.
+
+Vor allem wird das weiße Gebiet auf der linken Seite wahrscheinlich beschädigt oder zerstört. Diese Spielweise ist daher äußerst riskant.
+
+**Variante 128** (zu Weiß 120) – 11 auf a
+
+[v6-128]
+
+Es wäre gierig, die markierten Steine mit Weiß 1 zu retten, statt auf Schwarz 2 zu strecken (Weiß 120 in der Partie).
+
+Schwarz 2 und 4 sind standhafte Züge, die die weißen Freiheiten füllen, und Schwarz kann die Partie bis 12 drehen.
+
+Weiß kann seine Gruppe im Zentrum noch retten, indem er auf A spielt, aber sein Verlust im Zentrum ist bereits erheblich.
+
+**Variante 129** (zu Weiß 124)
+
+[v6-129]
+
+Angesichts seiner Führung hätte Weiß in der Partie Weiß A durch das Anlegen bei 1 opfern sollen.
+
+Unter dem Strich kostet der Tausch bis Weiß 9 Weiß etwa 4–5 Punkte, aber Weiß kann diesen Verlust verkraften und hat mit dem Komi immer noch einen bequemen Vorsprung.
+
+Das ist ein sichererer und besserer Weg zum Sieg, als sich in einen gefährlichen Faustkampf mit Schwarz verwickeln zu lassen.
+
+Statt Weiß 1 bei B eine Kappe zu setzen, lässt Weiß ein wenig dünn zurück. Auch beim Opfern muss man solide spielen.
+
+**Variante 130** (zu Weiß 124)
+
+[v6-130]
+
+Bewerten wir die Stellung, nachdem Weiß Weiß A geopfert hat.
+
+**Schwarz:**
+
+Oben rechts: 55, unten: 24 und Zentrum: 16.
+
+Insgesamt: *95 Punkte*.
+
+**Weiß:**
+
+Linke Seite: 59, rechte Seite: 33 und Komi: 7,5.
+
+Insgesamt: *99,5 Punkte*.
+
+Weiß ist am Zug und führt daher auch nach dem Opfer recht bequem.
+
+Wenn Sie sich nach Weiß B (9 in der vorigen Variante) auf dem Brett umsehen, werden Sie erkennen, dass die weißen Gruppen alle stark sind und Schwarz nirgends Unruhe stiften oder aufholen kann. Die weiße Führung ist solide.

@@ -1,0 +1,311 @@
+# September (4): Prinzipien darf man brechen
+
+**Diagramm 13** (Züge 79–93)
+
+[d8-13]
+
+Der Tausch mit Schwarz 81 bis 89 war bemerkenswert. Die meisten Spieler würden diese Folge gar nicht erwägen, weil die Grundprinzipien der Form geradezu danach schreien, mit Schwarz 87 auf Weiß 88 zu schneiden. Örtlich betrachtet war Weiß 88 für Weiß ein hervorragender Zug.
+
+Dennoch schlug Schwarz Weiß 80, 82 und den markierten Stein, und das örtliche Ergebnis war ausgeglichen, was zeigt, wie stark Gus Intuition und Urteilsvermögen sind.
+
+In diesem ganzen Buch haben wir allgemeine Spielprinzipien und strategische Konzepte hervorgehoben, um Ihnen eine Vielfalt praktischer Muster an die Hand zu geben, die Sie in Ihren eigenen Partien anwenden können.
+
+Dennoch möchten wir noch einmal betonen: Es sind Prinzipien, keine Gesetze. Wie Carl von Clausewitz in *Vom Kriege* anmerkt: „... Prinzipien und Regeln sollen dem denkenden Menschen einen Bezugsrahmen geben.“
+
+Allerdings, fügt er hinzu, „... wirken Talent und Genie außerhalb der Regeln, und die Theorie gerät in Widerstreit mit der Praxis.“
+
+Anders gesagt: Prinzipien sind nur ein Leitfaden und dürfen nicht zum Dogma werden. Es wird immer Situationen geben, die in kein Schema passen und in denen Sie auf Lesen, Intuition und Erfahrung zurückgreifen müssen.
+
+Spieler wie Gu Li und Lee Sedol können sich leichter als die meisten außerhalb der Regeln bewegen, aber jeder Spieler muss es von Zeit zu Zeit tun. Trauen Sie niemals jemandem, der behauptet, ein vollständiges „System“ für das Go zu haben.
+
+Mit 89 holte Schwarz noch etwas mehr auf, doch mit 90 behielt Weiß einen leichten Vorsprung. Da Weiß mit 90 einen großen Endspielzug gespielt hatte, hielt Schwarz mit 91 das Gebietsgleichgewicht und schwächte die weiße Ecke.
+
+Der Anlegezug mit Weiß 92 war typisch für Lees Spielstil, und Gu leistete mit Schwarz 93 Widerstand. Während der eine Kampf zu Ende ging, begann ein neuer.
+
+**Variante 68** (zu Schwarz 81)
+
+[v8-68]
+
+Sofort auf Schwarz 1 zum Rand zu strecken, zeugt von schlechtem Gespür für den Zeitpunkt.
+
+Weiß kann mit 2, 4 und 6 zum Gegenangriff übergehen, und die markierten schwarzen Steine sind in Gefahr.
+
+**Variante 69** (zu Schwarz 81)
+
+[v8-69]
+
+Schwarz hat keine Zeit, mit 5 herauszukommen, denn die weiße Tesuji-Kombination mit 6 und 8 ist scharf.
+
+Schwarz 9 und Weiß 10 sind Miai, daher werden die markierten schwarzen Steine gefangen.
+
+**Variante 70** (zu Schwarz 81)
+
+[v8-70]
+
+Schwarz kann sein Gleichgewicht immer noch zurückgewinnen, indem er auf 3 Form macht, aber Weiß verbindet auf 4, und das Ergebnis ist für Weiß besser als in der Partie.
+
+In dieser Variante schlägt Schwarz nur zwei Steine (markiert), und seine Form ist dünner, weil Weiß A nicht gegen B abgetauscht hat.
+
+Später könnte Weiß C bis E abtauschen, und die schwarze Schwäche auf B wird lästig.
+
+**Variante 71** (zu Weiß 84)
+
+[v8-71]
+
+Spielt Schwarz auf Schwarz A (83) einen Klammerzug, ist es im Allgemeinen etwas gierig, mit Weiß 1 zu schneiden.
+
+Der Anlegezug mit Schwarz 2 arbeitet mit Schwarz A zusammen, und auf Weiß 3 zum Rand zu strecken, ist die beste Antwort von Weiß.
+
+Dieser Abtausch bringt Schwarz Profit, denn er kann später mit Zügen wie B, C oder D fortsetzen.
+
+**Variante 72** (zu Weiß 84)
+
+[v8-72]
+
+Das Hane von unten mit Weiß 3 ist überzogen, und der schwarze Anlegezug auf 4 ist ein messerscharfer Konter.
+
+Nach Schwarz 6 ist Weiß in Schwierigkeiten, weil A und B Miai sind. Spielt Weiß A bis C, drückt Schwarz auf D.
+
+**Variante 73** (zu Weiß 84)
+
+[v8-73]
+
+Sich mit Weiß 5 zu ducken, verbessert die Aussichten von Weiß nicht.
+
+Schwarz setzt bis 10 fort, wonach seine Gruppe sehr dick geworden ist.
+
+Das liegt daran, dass Schwarz später immer noch A bis C spielen und Weiß von außen auspressen kann. Dabei bröckelt das weiße Eckgebiet weg.
+
+Streckt Weiß statt Weiß 9 auf C, kann Schwarz auf B schneiden. Das macht A und Weiß 9 zu Miai.
+
+**Variante 74** (zu Weiß 86)
+
+[v8-74]
+
+Bevor Weiß auf Weiß 5 drückte (86 in der Partie), hätte er auf 1 einen Keil setzen sollen.
+
+Verteidigt Schwarz mit 2 und 4, kann Weiß in Sente 5 gegen Schwarz 6 abtauschen und dann einen großen Punkt wie Weiß 7 nehmen.
+
+Nach Schwarz 6 sind die markierten weißen Steine sicher, weil A und B Miai sind. Da B außerdem später für Weiß Sente ist, sind die markierten schwarzen Steine praktisch gefangen.
+
+Schneidet Schwarz mit 2 auf 3 von hinten, dürfen wir Weiß auf Schwarz 2 und Schwarz C erwarten. Danach kann Weiß auf A Atari spielen und in Sente am Rand entlang verbinden.
+
+Wäre Schwarz 87 in der Partie der Schnitt auf 6 gewesen, hätte Weiß auf 1 einen Keil gesetzt, und es wäre dieselbe Stellung entstanden.
+
+Deshalb spielte Gu Schwarz 87 als Bambusverbindung auf Weiß 1.
+
+**Variante 75** (zu Schwarz 91)
+
+[v8-75]
+
+Versucht Schwarz, Weiß mit Schwarz 1 zu trennen, kneift Weiß auf 2 und schneidet auf 4.
+
+Die markierten schwarzen Steine werden gefangen, daher ist Schwarz 1 unvernünftig.
+
+**Variante 76** (zu Weiß 92)
+
+[v8-76]
+
+Weiß 92 auf 1 zu spielen, ist ebenfalls denkbar. Lassen Sie uns gemeinsam zählen und sehen, wer führt, wenn Weiß hier verteidigt.
+
+**Schwarz:**
+
+Oben: 28, linke Seite: 20 und unten: 8.
+
+Insgesamt: *56 Punkte*.
+
+**Weiß:**
+
+Oben links: 22, unten rechts: 13, unten links: 11, oben rechts: 7 und Komi: 7,5.
+
+Insgesamt: *60,5 Punkte*.
+
+Weiß hat mehr Gebiet, aber Schwarz hat Sente und mehr Potenzial im Zentrum. Nach Weiß 1 ist die Partie fast ausgeglichen.
+
+Wir sehen also, dass Weiß 1 ein wenig schlaff ist und dass 92 und Schwarz 93 in der Partie genau das Angemessene waren.
+
+**Variante 77** (zu Schwarz 93)
+
+[v8-77]
+
+Nachdem Sie gezählt haben, sehen Sie, dass es zu passiv ist, sich auf Schwarz 1 zurückzuziehen.
+
+Mit Weiß 2 und 4 segelt Weiß glatt dem Sieg entgegen.
+
+Deshalb leistete Schwarz in der Partie mit 93 Widerstand.
+
+## Maulbeerfelder werden zu blauem Meer
+
+**Diagramm 14** (Züge 94–106)
+
+[d8-14]
+
+*Jahrhunderte menschlichen Daseins, Wunderkraft und Schicksal in Konflikten verflochten, Maulbeerfelder, zum offenen Meer geworden – genug hat man gesehen, dass einem das Herz zerschmilzt.*
+
+—Nguyen Du, *Das Mädchen Kieu*
+
+Das Gegen-Hane von Weiß auf 94 war sehr scharf, und für Schwarz wurde es schwierig, die Lage zu meistern. Mit Schwarz 95 bis 99 zum Gegenangriff überzugehen, war klug – Schwarz 99 war der vitale Punkt für den weißen Augenraum.
+
+Mit dem Hane auf 100 behandelte Weiß seine schwache Gruppe auf leichte Art. Er hatte unten rechts bereits drei schwarze Steine gefangen und musste deshalb nicht alle seine markierten Steine retten.
+
+Wie dabei die markierten Gruppen den Besitzer wechselten, war atemberaubend. Go-Spieler beschreiben eine solche Situation als *Maulbeerfelder, die zu blauem Meer werden*.
+
+Das bezieht sich auf eine asiatische Legende, in der ein Unsterblicher zu einem anderen sagt: „Dreimal habe ich gesehen, wie sich das Ostmeer in Maulbeerfelder verwandelte. ... Ich fürchte, es wird bald wieder zu Maulbeerfeldern werden.“ Die Geschichte spielt auf die Flüchtigkeit des Lebens und das unausweichliche Vergehen der Zeit an. Meere werden zu Maulbeerfeldern und Maulbeerfelder zu Meeren. Go-Steine leben und sterben und leben wieder. Nichts ist sicher, nichts von Dauer.
+
+Im Go beschreibt dieser Ausdruck einen Tausch in großem Maßstab wie den, der sich eben in der Partie ereignet hat. Gewöhnlich schwingt mit, dass beide Spieler weiterspielen können.
+
+Diese Partie (wie auch die siebte Partie) enthält viele Beispiele für leichtes und flexibles Spiel, die ein gründliches Studium lohnen. Wenn Sie sich in der Einflusssphäre Ihres Gegners befinden, ist es das Wichtigste, eine tragfähige Stellung aufzubauen, statt alle Ihre Steine retten zu wollen.
+
+So wahren Profis ihr Gleichgewicht: Sie sind für jede Art von Tausch offen, selbst für dramatische Abtausche. Wenn Sie sich den Möglichkeiten öffnen, gibt es mehr Wege, als Sie sich je vorstellen könnten.
+
+**Variante 78** (zu Weiß 94) – 6 auf a
+
+[v8-78]
+
+Auf Weiß 1 zu schneiden, ist normal, aber einfallslos.
+
+Wie Sie sehen, gewinnt Weiß bis Schwarz 8 wenig.
+
+**Variante 79** (zu Schwarz 95) – 7 auf 1; 10 auf A
+
+[v8-79]
+
+Schneidet Schwarz nach Weiß A auf 1, spielt Weiß auf 2 Atari.
+
+Schwarz kann mit 3 und 5 ein Ko herbeiführen, aber Weiß 8 ist eine ausgezeichnete Ko-Drohung.
+
+Schwarz muss auf 9 antworten, hat aber nach Weiß 10 (auf Weiß A) selbst keine ausreichende Drohung.
+
+**Variante 80** (zu Schwarz 95)
+
+[v8-80]
+
+Schlägt Schwarz mit Schwarz 3 einfach den weißen Stein, fängt Weiß gern bis 6 die markierten Steine.
+
+Weiß 4 macht in dieser Folge A und Schwarz 5 zu Miai, und nach Weiß 6 antwortet Weiß auf A mit B.
+
+Verglichen mit der Partie ist es für Schwarz schwer, die markierte weiße Gruppe unten links anzugreifen.
+
+**Variante 81** (zu Schwarz 97)
+
+[v8-81]
+
+Es ist für Schwarz schwierig, die markierten Steine sofort herauszuziehen.
+
+Weiß drückt Schwarz mit 2 und 4 geschmeidig nieder, und 6 macht Schwarz 7 und Weiß 8 zu Miai.
+
+Wenn Schwarz statt Schwarz 3, mit A beginnend, drückt und schneidet, kann Weiß mit B, Schwarz C, Weiß 6, Schwarz D und Weiß E antworten; das macht Schwarz 3 und 7 zu Miai.
+
+**Variante 82** (zu Schwarz 99)
+
+[v8-82]
+
+Greift Schwarz die markierten weißen Steine mit Schwarz 1 an, tauscht Weiß 2 gegen Schwarz 3 ab, wirft auf Weiß 4 ein und blockt auf 6.
+
+Die weiße Gruppe lebt praktisch schon, weil Weiß Schwarz A und 5 schlagen kann, nachdem er auf B zum Rand gestreckt hat.
+
+Deshalb drückte Schwarz auf Weiß 6 (Schwarz 99 in der Partie).
+
+**Variante 83** (zu Schwarz 99)
+
+[v8-83]
+
+Versucht Schwarz, mit 7 anzugreifen, kann Weiß auf 10 zum Rand strecken, und Schwarz kann nicht verhindern, dass Weiß einige Steine schlägt.
+
+Beharrt Schwarz hartnäckig bis 13, fängt das Nasen-Tesuji auf Weiß 14 alle markierten Steine.
+
+Beachten Sie, wie wichtig es ist, in dieser Folge zuvor Weiß A gegen Schwarz B abgetauscht zu haben.
+
+**Variante 84** (zu Weiß 100)
+
+[v8-84]
+
+Schützt Weiß sklavisch seinen Augenraum mit 1, greift Schwarz mit 2 und 4 an.
+
+Weiß hat nicht genug Platz, um zwei Augen zu machen, daher wird seine Gruppe in diesem Fall schwer, wenn er auf 1 blockt.
+
+**Variante 85** (zu Weiß 106)
+
+[v8-85]
+
+In der Partie nutzte Weiß den Zug 106, um auf Schwarz 2 zu strecken.
+
+Auf Weiß 1 zu strecken, sieht sicherer aus, ist aber schlaff und schwer.
+
+Schwarz 2 und 6 schneiden Weiß von jeder Unterstützung ab, und Schwarz 4 raubt die weiße Augenform.
+
+Bis Schwarz 8 treibt die weiße Gruppe verzweifelt umher.
+
+## Durch einen Umweg auf den Weg kommen
+
+**Diagramm 15** (Züge 107–117)
+
+[d8-15]
+
+Der Keil mit Schwarz 107 war eine unglaubliche indirekte Taktik, die auf die markierten weißen Steine zielte. Je nachdem, wie Weiß antwortete, wollte Schwarz zwischen 111 und Weiß 112 wählen. In diesem Sinne war es ein fragender Zug.
+
+„Durch einen Umweg auf den Weg zu kommen.“ —William Shakespeare, *Hamlet, Akt 2, Szene 1*
+
+**Variante 86** (zu Schwarz 107)
+
+[v8-86]
+
+Das Atari und das Drücken mit Schwarz 1 und 3 sind zu einfallslos.
+
+Weiß opfert bereitwillig zwei Steine und verbindet bis 10.
+
+Schwarz gewinnt mehr Punkte als in der Partie, aber die weiße Stellung wird verbunden und kraftvoll.
+
+Verbindet Schwarz statt Schwarz 3 auf Weiß 4, kann Weiß elegant mit A verbinden.
+
+**Variante 87** (zu Schwarz 107)
+
+[v8-87]
+
+Schneidet Schwarz dagegen einfach auf 1, ist es Sente, Schwarz mit Weiß 4 unter Druck zu setzen.
+
+Weiß kann seine Gruppe mit 8 stabilisieren, weil er A und B in Sente spielen kann.
+
+**Variante 88** (zu Weiß 108)
+
+[v8-88]
+
+Mit Weiß 1 von hinten zu schneiden, scheint die natürliche Art zu sein, Schwarz A zu bestrafen, doch 2 ist Sente und verbirgt eine geheime Absicht.
+
+Schwarz tauscht 4 bis Weiß 7 ab, bevor er mit Schwarz 8 und 10 schneidet, und Weiß kann die Schnittsteine nicht fangen!
+
+Ohne Schwarz 2 könnte Weiß auf B im Netz oder auf C in der Treppe fangen.
+
+Das ist eine Katastrophe für Weiß.
+
+**Variante 89** (zu Schwarz 117)
+
+[v8-89]
+
+Weiß A (116) in der Partie war ein findiger Zug.
+
+Antwortet Schwarz auf 1, tauscht Weiß in Sente 2 bis Schwarz 7 ab, und mit dem Kosumi auf Weiß 8 fortzusetzen, ist geschickt.
+
+Schwarz kann mit Schwarz 9 die weiße Augenform rauben, aber Weiß kann mit 10 kontern, und die markierten schwarzen Steine geraten in große Gefahr.
+
+Weiß gewinnt nach 14 den Fangwettlauf und freut sich sehr, dass Schwarz sich auf dieses einseitige Geschäft eingelassen hat.
+
+**Variante 90** (zu Schwarz 117)
+
+[v8-90]
+
+Schwarz sollte seine Schwächen bedenken, bevor er angreift, und auf 9 verteidigen.
+
+Weiß lebt allerdings gern mit 12.
+
+Die Partie ist nun für Schwarz hoffnungslos, weil Weiß zu viele Punkte hat.
+
+**Variante 91** (zu Schwarz 117)
+
+[v8-91]
+
+Weiter vorn in der Folge auf Schwarz 5 anzulegen, ist ebenfalls denkbar, aber Weiß verteidigt dann nicht auf Schwarz 7.
+
+Stattdessen verbindet Weiß auf 6 und lebt in der Ecke.
+
+Örtlich betrachtet ist der Tausch bis Schwarz 9 fair, doch Weiß nimmt Sente, und die Partie steht weiterhin zu seinen Gunsten.

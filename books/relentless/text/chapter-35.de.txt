@@ -1,0 +1,233 @@
+# März (6): Versuche es immer noch ein letztes Mal
+
+**Diagramm 23** (Züge 154–162)
+
+[d3-23]
+
+Weiß 154 und 156 waren zum richtigen Zeitpunkt gespielte Züge, und Schwarz spielte 157, um die weißen Steine unten rechts ohne Ko-Kampf oder Seki zu fangen.
+
+Schwarz 159 und 161 waren starke, beharrliche Züge, die zeigten, dass Schwarz alles gab.
+
+Konnte Schwarz die weiße Gruppe nicht fangen, war die Partie für ihn hoffnungslos, und so musste er scharf spielen. Selbst wenn eine Partie verloren scheint, sollte man es immer noch ein letztes Mal versuchen, bevor man sich geschlagen gibt.
+
+Gu spielte nicht auf der rechten Seite weiter. Er kam auf Weiß 162 zurück, um die markierten schwarzen Steine in Sente anzugreifen, und plante, später auf die rechte Seite zurückzukehren. Das war eine großartige Idee, und Lee war in Schwierigkeiten.
+
+**Variante 114** (zu Weiß 162)
+
+[v3-114]
+
+Weiß würde gern die schwarze Form in Sente verunstalten, bevor er auf A eine Klammer setzt, doch das ist zu optimistisch.
+
+Schwarz wehrt sich mit 2. Danach ist Weiß B gefangen und die schwarze Gruppe stark.
+
+Schwarz C ist nicht mehr sehr wichtig, weil Weiß die Steine gefangen hat, die auf den markierten Punkten standen.
+
+Weiß kann Weiß B nicht auf diese Weise gegen Schwarz C tauschen und sollte unverzüglich auf A die Klammer setzen.
+
+## Nutze Miai, um deine Führung zu halten
+
+**Diagramm 24** (Züge 163–174)
+
+[d3-24]
+
+Weiß 166 war ein sanfter, aber wirkungsvoller Zug, der A und B zu Miai machte. Weiß musste nichts retten oder fangen, er brauchte nur seinen Vorsprung zu halten.
+
+Schwarz 167 wurde nicht nur gespielt, um die schwarze Gruppe auf der linken Seite zu retten, sondern auch, um die Möglichkeit D am Leben zu halten. Weiß 168 und 172 waren die richtigen Antworten, und nun waren B und C Miai.
+
+Schwarz 173 war ein teuflischer Zug, typisch für Lee Sedol. Der Anlegezug auf Weiß 174 war die richtige Antwort, und B und C waren für Weiß noch immer Miai.
+
+**Variante 115** (zu Weiß 166)
+
+[v3-115]
+
+Versucht Weiß, seine Steine auf der rechten Seite mit 1 zu retten, kann Schwarz darauf spielen, sie mit 2 und 4 zu fangen.
+
+Und weiter ...
+
+**Variante 116** (zu Weiß 166)
+
+[v3-116]
+
+Es ist eine lange Folge, doch Schwarz gelingt es, bis 26 alles zusammenzuhalten.
+
+Alle markierten weißen Steine werden gefangen.
+
+**Variante 117** (zu Schwarz 173)
+
+[v3-117]
+
+Verstärkt Schwarz seine Gruppe links mit 1, kann Weiß seine Steine auf der rechten Seite mit 2 retten.
+
+Schwarz 3 funktioniert nicht mehr, und die Partie ist hier zu Ende.
+
+Diese Variante macht die Wirkung des sanften weißen Rösselsprungs auf Weiß A leichter verständlich, denn er versperrt nun den Fluchtweg von Schwarz.
+
+**Variante 118** (zu Weiß 174)
+
+[v3-118]
+
+Verteidigt Weiß das Zentrum nicht mit 174 und versucht, die schwarze Gruppe mit Weiß 1 zu fangen, kann Schwarz auf 2 schneiden, und die markierten weißen Steine im Zentrum werden gefangen.
+
+## Es gibt keinen leichten Weg zum Erfolg
+
+**Diagramm 25** (Züge 175–178)
+
+[d3-25]
+
+Weiß A (174) und 176 bildeten eine eng verzahnte Kombination, und die Partie näherte sich ihrem Ende.
+
+Der Schnitt auf Weiß 178 war jedoch ein ernster Fehler. Anscheinend wollte Gu sicherstellen, dass alles in Ordnung war, bevor er die schwarze Gruppe mit B fing, doch dieser Schnitt erwies sich als schlechter Abtausch.
+
+Wenn der Sieg naht, ist die Versuchung ungeheuer groß, alles so schnell wie möglich zum Abschluss zu bringen. In diesem Augenblick stehen alle Spieler vor einem entscheidenden Kampf gegen die Wechselfälle der menschlichen Natur. Es gibt jedoch keine Abkürzungen, und man muss mit derselben Intensität, die einen so weit gebracht hat, weiter lesen und spielen, bis der letzte Stein das Brett berührt und zur Ruhe gekommen ist.
+
+**Variante 119** (zu Schwarz 177)
+
+[v3-119]
+
+Schneidet Schwarz zuerst auf 1, ist Weiß 4 ein guter Zug, und Schwarz 7 und Weiß 8 sind noch immer Miai für Weiß.
+
+Nach Weiß 20 hat Weiß genug Freiheiten, um einen Fangwettlauf gegen die markierten Steine zu gewinnen, und so bricht Schwarz zusammen.
+
+**Variante 120** (zu Schwarz 177)
+
+[v3-120]
+
+Verstärkt Schwarz jetzt auf 1, kann Weiß immer noch auf 2 verbinden.
+
+Wie Sie an diesen Varianten sehen, kann Schwarz den Fangwettlauf unmöglich gewinnen.
+
+**Variante 121** (zu Weiß 178)
+
+[v3-121]
+
+Hätte Gu, statt auf A zu schneiden (Weiß 178), auf 1 angegriffen, hätte er die Partie leicht gewonnen.
+
+Schwarz kann keine zwei Augen bilden, und auch der Schnitt auf 6 funktioniert nicht.
+
+Spielt Schwarz 10 auf B, kann Weiß auf C biegen. Auf die schwarze Beule auf D antwortet Weiß mit dem Schnitt auf A.
+
+## Sei langsam zum Zorn
+
+**Diagramm 26** (Züge 179–185)
+
+[d3-26]
+
+*Ein guter Soldat ist nicht gewalttätig. Ein guter Kämpfer ist nicht zornig. Ein guter Sieger ist nicht rachsüchtig.*
+
+—Lao Zi, *Dao De Jing*
+
+Obwohl Gu bei Weiß A gestrauchelt war, blieb er ruhig und hielt mit 182 das Gleichgewicht. Man darf nicht nervös oder wütend werden, wenn man sich irrt, sonst häuft man Fehler auf Fehler. Obwohl Schwarz mit 183 lebte, war 185 fragwürdig. Danach gab es für Schwarz keine Chancen mehr.
+
+**Variante 122** (zu Weiß 182)
+
+[v3-122]
+
+Greift Weiß statt mit 182 auf 1 an, um die schwarze Gruppe zu fangen, ist der Schnitt auf 2 der Beginn eines ausgeklügelten Konters.
+
+Bis Weiß 9 ist es Schwarz gelungen, die markierten weißen Steine in Sente zu fangen.
+
+Danach kann Schwarz auf die linke Seite zurückkehren und mit 10 bis 14 ein Ko herbeiführen. Weiß mag immer noch vorn liegen, doch die Partie ist recht kompliziert geworden.
+
+*Anmerkung: In einer wirklichen Partie würde Weiß das Ko auf A schlagen, bevor er jeweils mit 5, 7 und 9 fortsetzt. Dadurch muss Schwarz Ko-Drohungen verbrauchen. Diese Züge sind hier nur weggelassen, um die Gesamtstrategie deutlicher zu machen.*
+
+**Variante 123** (zu Schwarz 185) – 8 auf a
+
+[v3-123]
+
+Schwarz hätte mit 1 leben sollen statt mit A (185).
+
+Die Verstärkung auf Weiß 2 ist nötig, um das schlechte Aji auf B zu beseitigen, und Schwarz kann mit 3 bis 9 auf der linken Seite ein Ko schaffen.
+
+Es ist in diesem Stadium für Schwarz immer noch sehr schwer aufzuholen, doch mit dieser Variante hätte er vielleicht eine Chance gehabt. Etwas ist besser als nichts.
+
+Ist Schwarz 5 stattdessen das Hane auf Weiß 6, trifft Weiß den vitalen Punkt auf Schwarz 5, und es entsteht ein Fangwettlauf nach dem Muster „Ein Auge gewinnt gegen kein Auge“. Einen solchen Fangwettlauf verliert Schwarz.
+
+**Variante 124** (zu Schwarz 185)
+
+[v3-124]
+
+Spielt Schwarz einfach sofort auf 7, kann Weiß auf 8 spielen, um das Ko zu vermeiden.
+
+Die schwarzen Steine werden wieder in einem Fangwettlauf „Ein Auge gewinnt gegen kein Auge“ gefangen.
+
+Dass eine Gruppe mit einem Auge einen Fangwettlauf gegen eine Gruppe ohne Auge gewöhnlich gewinnt, liegt daran, dass die Gruppe mit dem Auge alle gemeinsamen Freiheiten als ihre eigenen zählt.
+
+Das bedeutet, dass die Gruppe ohne Auge, um zu gewinnen, mehr äußere Freiheiten braucht, als die Gruppe mit dem einen Auge an äußeren und inneren (gemeinsamen) Freiheiten zusammen hat.
+
+Deshalb gewinnt ein Auge fast immer gegen kein Auge (daher das Sprichwort), aber eine eiserne Regel ist das nicht.
+
+## Ein makelloses Endspiel
+
+**Diagramm 27** (Züge 186–219) – 195, 203 auf a; 198 auf 192
+
+[d3-27]
+
+Weiß 186 und 188 beseitigten die Möglichkeit eines Kos auf der linken Seite und räumten die Ecke auf. Das Endspiel verlief für Weiß reibungslos, und 204 war die richtige Art, mit dem Ko im Zentrum umzugehen.
+
+Der Sprung auf Schwarz 207 und der Rösselsprung auf Weiß 208 waren Miai. Das weiße Hane auf 210 war ein hübsches Tesuji, das dafür sorgte, dass der Stein auf 208 verbunden war.
+
+Schwarz konnte Weiß 208 nicht fangen, und so kehrte er mit Schwarz 211 auf die untere Seite zurück. Weiß 218 war ein weiteres geschicktes Endspiel-Tesuji, und Schwarz 219 war die beste Antwort. Gu Lis Endspiel war makellos.
+
+**Variante 125** (zu Weiß 204)
+
+[v3-125]
+
+Schneidet Weiß stattdessen auf 1, kann Schwarz in Sente mit 2 und 6 blocken.
+
+Als Nächstes springt Schwarz auf A, und die Partie wird wieder recht knapp.
+
+**Variante 126** (zu Weiß 210)
+
+[v3-126]
+
+Weiß sollte sich hüten, zuerst auf 1 zu drücken.
+
+Weiß kann den Stein auf Weiß A jetzt nicht retten, denn spielt er auf B Atari, droht Schwarz auf C mit einer Mausefalle.
+
+**Variante 127** (zu Schwarz 211)
+
+[v3-127]
+
+Setzt Schwarz alles daran, Weiß A zu fangen, kann Weiß mit 2 bis 8 antworten.
+
+Schwarz kann nicht mit 9 auf Weiß 10 verbinden, weil ihm Freiheiten fehlen.
+
+Nachdem Weiß auf 10 ein Doppel-Atari gespielt hat, sind seine markierten Steine gerettet, und die Partie ist vorbei (B und Weiß C sind Miai).
+
+**Variante 128** (zu Schwarz 219)
+
+[v3-128]
+
+Spielt Schwarz nach Weiß A (218) auf 1 Atari, sind 2 und 4 Sente.
+
+Die Folge bis Weiß 10 wäre für Schwarz eine Katastrophe.
+
+## Gu Li erringt seinen ersten Sieg
+
+**Diagramm 28** (Züge 220–222)
+
+[d3-28]
+
+**222 Züge: Weiß gewann durch Aufgabe.**
+
+Weiß gewann bis 222 noch einige Punkte hinzu und lag auf dem Brett etwa fünf Punkte vorn, als Schwarz aufgab.
+
+Dies war eine faszinierende Partie, vom allerersten Anfang bis zum Schluss. Der erste Kampf begann, als Schwarz auf 17 (A) spielte, und das Ergebnis bis 31 (B) war leicht günstig für Weiß.
+
+Der schwarze Anlegezug auf 37 (C) war sehr interessant, hätte aber stattdessen auf Schwarz D erfolgen sollen. In der Folge nach Schwarz C war das Opfer mit Weiß 62 (E) eine glänzende Idee, und Weiß erarbeitete sich eine klare Führung.
+
+Schwarz 91 (F) war fragwürdig, und nach 102 (G) hatte Weiß eine Gewinnstellung. Lee bemühte sich sehr, die weiße Ecke unten links zu reduzieren, und Gu spielte zu vorsichtig. Das gab Lee eine Chance aufzuholen.
+
+Schwarz 135 (H) war jedoch ein entscheidender Fehler, und die Partie wurde für Schwarz bald wieder schwierig. Schwarz 147 (I) war ein weiterer unachtsamer Fehler und wurde zum Verlustzug. Eine weitere Chance bekam Schwarz nicht.
+
+Die Partie nach Hause zu bringen, war für Weiß noch immer nicht einfach, doch Gu konnte seine Führung bis ganz zum Schluss halten.
+
+Mit seinem ersten Sieg in der Tasche hatte Gu einen wichtigen Schritt getan, um aufzuholen. Es stand nun 2:1 für Lee.
+
+Hätte Gu auch diese Partie verloren, wäre es für ihn ein sehr schweres Match geworden, doch dieser Sieg gab ihm das Vertrauen in sein Endspiel gegen Lee zurück und nahm etwas seelischen Druck von ihm.
+
+Lees Psyche dagegen musste einiges einstecken: drei Niederlagen in Folge innerhalb einer Woche. Zum Glück war die nächste Partie erst in einem Monat, sodass Lee Zeit hatte, sich von diesem Debakel zu erholen.
+
+Anfang 2014 sagte Lee, der Turnierkalender sei zu dicht. Gu empfand vermutlich dasselbe. In den letzten Jahren sind immer mehr neue Turniere hinzugekommen, und der Profizirkus ist für Spitzenspieler ermüdend. In dieser Partie haben wir einige unachtsame Züge gesehen, was für Lee und Gu ungewöhnlich ist.
+
+Die nächste Partie sollte in Korea stattfinden, und die Atmosphäre würde eine ganz andere sein ...

@@ -1,0 +1,377 @@
+# Februar (5): Zähle, während du Atem holst
+
+**Diagramm 27** (Züge 135–142)
+
+[d2-27]
+
+Weiß 142 war ein weiterer Fehler. Lee glaubte, die Partie sei noch ausgeglichen, doch Weiß lag bereits zurück.
+
+Weiß hätte 142 auf A spielen sollen. Die Verbindung an der unteren Seite ist größer, als sie aussieht, und die Partie wäre noch eng gewesen, wenn Weiß dort gespielt hätte.
+
+Wie hätte die Lage ausgesehen, wenn Weiß auf A gespielt hätte? Sehen wir sie uns gemeinsam an und ziehen wir eine Bilanz der Partie.
+
+Stellen Sie sich vor, die Dreiecke seien schwarze Steine, die Quadrate weiße Steine, und die toten Steine (gewöhnlich je zwei Punkte wert) seien eingekreist. Zählen wir die Punkte in jedem Bereich ...
+
+**Variante 82** (zu Weiß 142)
+
+[v2-82]
+
+**Schwarz:**
+
+Rechte Seite: 32, unten links: 22 und Zentrum: 8.
+
+Insgesamt: *62 Punkte*.
+
+(Steine Weiß A = 4 × 50 % Wahrscheinlichkeit = 2 Punkte.)
+
+**Weiß:**
+
+Untere Seite: 23, oben rechts: 12, oben links: 18, linke Seite: 4, Zentrum: 1 und Komi 7,5.
+
+Insgesamt: *65,5 Punkte*.
+
+Die Partie ist sehr eng, aber günstig für Schwarz, weil er Sente hat.
+
+Schwarz kann außerdem damit rechnen, im Endspiel ein paar zusätzliche Punkte zu machen, weil seine Steine dicker und stärker sind als die von Weiß.
+
+## Manchmal gibt es kein Zurück
+
+**Diagramm 28** (Züge 143–158) – 149 auf a; 152 auf 146
+
+[d2-28]
+
+Schwarz 143 war sehr groß, und Weiß 144 begann eine heikle Endspielfolge. Schwarz musste mit 145 ein Ko beginnen, weil er nur um ein paar Punkte führte. Manchmal kann man es sich in einer engen Partie einfach nicht leisten, zurückzuweichen. Weiß 158 war die einzige Antwort auf Schwarz 157. Setzt Schwarz mit A fort, lebt Weiß mit B bis D.
+
+**Variante 83** (zu Weiß 144)
+
+[v2-83]
+
+Weiß würde gern auf 1 schneiden und Schwarz A nach Möglichkeit innerhalb seines Gebiets isolieren.
+
+Schwarz kann sich jedoch mit 4 bis 8 wehren, und das Ergebnis bis Weiß 11 ist ein Ko.
+
+Zum Unglück für Weiß hat Schwarz zu viele große Ko-Drohungen (angefangen unten links); deshalb ist Weiß 1 ein überzogener Zug.
+
+**Variante 84** (zu Schwarz 145)
+
+[v2-84]
+
+Deshalb spielte Weiß in der Partie zuerst Atari auf Weiß B.
+
+Verbindet Schwarz auf 1, kann Weiß Schwarz auf Weiß 2 abschneiden, und Schwarz A ist gestrandet.
+
+Für Schwarz gibt es nun keine Möglichkeit mehr, den weißen Schnittstein auf 2 zu fangen, weshalb Schwarz 1 stattdessen auf C spielte.
+
+**Variante 85** (zu Schwarz 147)
+
+[v2-85]
+
+Zieht sich Schwarz auf 1 zurück, ist das Anlegen auf Weiß 2 immer noch ein guter Endspielzug, und 8 verbindet unten durch.
+
+**Schwarz:**
+
+Rechte Seite: 32 (einschließlich Steine Weiß A = 2), unten links: 22, Zentrum: 7 und untere Seite: 2.
+
+Insgesamt: *63 Punkte*.
+
+**Weiß:**
+
+Untere Seite (beide Gruppen): 14, oben: 42, linke Seite: 4, Zentrum: 2 und Komi: 7,5.
+
+Insgesamt: *69,5 Punkte*.
+
+Im Vergleich zu unserer vorigen Zählung ist das weiße Gebiet gewachsen, während das schwarze ungefähr gleich geblieben ist.
+
+Die Partie ist immer noch eng, aber sie ist gedreht. Fazit: Schwarz sollte nicht mit 1 zurückweichen.
+
+**Variante 86** (zu Weiß 158)
+
+[v2-86]
+
+Verteidigt Weiß auf 1, wie es in der Ecke üblich ist, ist Schwarz 2 ein Tesuji mit doppelter Drohung, und Weiß gerät bis Schwarz 8 in große Gefahr.
+
+**Variante 87** (zu Weiß 158)
+
+[v2-87]
+
+Verteidigt Weiß die Gruppe unten rechts mit 3, trifft Schwarz mit Schwarz 4 den vitalen Punkt von Weiß, und die weiße Gruppe unten links stirbt.
+
+Deshalb tauschte Schwarz zuvor Schwarz A gegen Weiß B ab, bevor er auf Schwarz C schnitt.
+
+Nach Schwarz 4 sind D und E Miai, ebenso F und G.
+
+## Spiele doppeltes Sente so früh wie möglich
+
+**Diagramm 29** (Züge 159–170) – 165 auf a
+
+[d2-29]
+
+Das Atari auf Schwarz 169 war ein Endspielzug mit doppeltem Sente, und die Verteidigung auf Weiß 170 war die beste Antwort. Spielte stattdessen Weiß auf Schwarz 169, würde das zu A bis C führen. In diesem Fall kann sich Weiß nach dem Sente-Abtausch immer noch dafür entscheiden, sich auf 170 zu verstärken, muss es aber nicht. Bis Weiß 170 lag Schwarz um 1,5 bis 2,5 Punkte vorn.
+
+**Variante 88** (zu Weiß 170)
+
+[v2-88]
+
+Verteidigt Weiß unten nicht, stirbt seine Gruppe bis Schwarz 5.
+
+**Variante 89** (zu Weiß 170)
+
+[v2-89]
+
+Weiß könnte daran denken, mit 2 ein Ko zu erzeugen, doch er hat nicht genug Ko-Drohungen, um es zu gewinnen.
+
+Sich mit Weiß 2 auf A auf den vitalen Punkt zurückzuziehen, funktioniert auch nicht. Schwarz schlägt trotzdem auf 3, und Weiß stirbt.
+
+**Variante 90** (zu Weiß 170)
+
+[v2-90]
+
+Die Verbindung auf Weiß 1 ist unachtsam. Schwarz 2 schlägt auf den vitalen Punkt, und Weiß hat keine gute Antwort.
+
+Das Beste, was Weiß tun kann, ist, bis 9 um sein Leben zu betteln, doch er hat praktisch sein ganzes Gebiet unten verloren, und Schwarz kann immer noch auf A seine Gruppe unten rechts schikanieren.
+
+Deshalb kann Weiß in Diagramm 29 immer noch 170 spielen, selbst wenn er zuerst Schwarz 169 spielen kann. Streng genommen ist Schwarz 169 in dieser Partie nur im örtlichen Sinn doppeltes Sente.
+
+**Variante 91** (zu Weiß 170) – 12 auf 8
+
+[v2-91]
+
+Spielt Weiß auf 3 Atari, tauscht Schwarz 4 gegen Weiß 5 ab, bevor er auf Schwarz 6 seine wunderbare doppelte Drohung enthüllt.
+
+Die Züge bis Weiß 11 sind erzwungen, und wenn Schwarz das Ko mit 12 (auf 8) zurückschlägt, sollte Weiß aufgeben.
+
+Der Zeitpunkt von Schwarz 6 ist wichtig. Schwarz sollte abwarten, wie Weiß auf Schwarz 2 und 4 antwortet, bevor er 6 spielt. Tauscht Schwarz 6 zu früh gegen Weiß 7 ab, gibt er womöglich unnötig einen großen Endspielzug auf A preis.
+
+**Variante 92** (zu Weiß 170)
+
+[v2-92]
+
+Weiß kann die Gruppe unten links mit 7 verteidigen, doch Schwarz 12 ist ein weiteres Tesuji, und Weiß muss bis 15 immer noch ein Ko auskämpfen.
+
+Spielt Weiß 13 auf A, ist das Ergebnis nach Schwarz B, Weiß C und Schwarz 14 immer noch ein Ko.
+
+Steht Weiß 11 oder 13 auf D, stirbt Weiß nach Schwarz C.
+
+**Variante 93** (zu Weiß 170)
+
+[v2-93]
+
+Auch auf Weiß 5 einen Stein zu schlagen, führt zum Ko, weil nach Schwarz 6 die Verbindung unten durch auf A und der Beginn eines Ko mit 2 Miai sind.
+
+## Go ist ein Kampf der Willenskräfte
+
+**Diagramm 30** (Züge 171–185)
+
+[d2-30]
+
+*Militärische Macht gewinnt Schlachten, geistige Macht aber gewinnt Kriege.*
+
+—George Marshall
+
+Schwarz musste schließlich auf 173 verteidigen. Die Partie war eng, doch Schwarz hielt noch immer eine kleine Führung.
+
+Schwarz 181 war ein weiterer großer Endspielzug. Ein solcher Zug ist normalerweise sieben Punkte wert, doch in dieser Partie war er noch mehr wert, weil Schwarz vorhatte, Weiß in der Ecke weiter zu schikanieren.
+
+Schwarz wollte, dass Weiß in Gote lebt, doch Weiß wehrte sich mit 184. Dieser Anlegezug war charakteristisch für Lees Stil. Es ist schwer zu sagen, ob Weiß 184 richtig ist oder nicht, aber für Schwarz ist er schwer zu beantworten.
+
+Lees wilde Endspielzüge setzen seine Gegner psychologisch unter Druck und verleiten sie manchmal zu Fehlern. Weiß 184 kann man als Ausdruck von Lees Kampfgeist im Endspiel sehen.
+
+Es war eine schwere Entscheidung, doch Gu entschloss sich, sich mit Schwarz 185 zu wehren.
+
+**Variante 94** (zu Schwarz 185)
+
+[v2-94]
+
+Versucht Schwarz, mit 1 und 3 einen Gegenangriff zu führen, kann Weiß immer noch bis 8 leben.
+
+Unterdessen muss Schwarz zurück und in Gote auf A verteidigen.
+
+Versäumt es Schwarz, auf 3 zu schlagen, kann Weiß selbst auf Schwarz 3 strecken.
+
+## Opfere Pflaumen für Pfirsiche
+
+**Diagramm 31** (Züge 186–189)
+
+[d2-31]
+
+Weiß lebte mit 188, was A und B zu Miai machte, und Schwarz schlug Weiß C (184) mit Schwarz 189. Weiß konnte Sente nehmen, musste dafür aber mit Weiß C bezahlen. Das ist es, was Lees Endspiel so unkonventionell macht.
+
+**Variante 95** (zu Schwarz 189)
+
+[v2-95]
+
+Schwarz kann Tenuki spielen und mit 1 die linke Seite verteidigen, was ebenfalls groß ist.
+
+Weiß kontert jedoch mit 2 bis 12 und beginnt einen Fangwettlauf innerhalb des schwarzen Gebiets.
+
+**Variante 96** (zu Schwarz 189)
+
+[v2-96]
+
+Hier zählen die Freiheiten, und Schwarz 13 ist das Tesuji, das Schwarz vor dem Unheil bewahrt.
+
+Weiß kann jedoch bis 27 immer noch in Sente acht Punkte aus Schwarz herauspressen. Schwarz A ist dagegen nur sechs Punkte wert, also entschied sich Schwarz in der Partie, nicht Tenuki zu spielen.
+
+Spielt Schwarz stattdessen 13 auf Weiß 14, gewinnt Weiß den Fangwettlauf, nachdem er auf 18 Atari gespielt hat.
+
+## Gier führt nicht zum Erfolg
+
+**Diagramm 32** (Züge 190–194)
+
+[d2-32]
+
+Schwarz 193 kam zu einem guten Zeitpunkt, und Weiß 194 half indirekt der markierten weißen Gruppe.
+
+Die Lage in diesem Teil des Bretts stand auf Messers Schneide; Weiß musste deshalb einen kühlen Kopf bewahren und der Versuchung widerstehen, voreilig oder gierig zu sein.
+
+In langen Partien wie dieser ist es natürlich, müde zu werden, und gerade dann muss man am meisten achtgeben.
+
+**Variante 97** (zu Weiß 194)
+
+[v2-97]
+
+Es mag so aussehen, als könne Weiß ganz bis auf 1 springen, doch das ist zu gierig.
+
+Schwarz führt mit 2 bis 6 einen Gegenangriff, und die markierte weiße Gruppe stirbt jäh.
+
+## Zwischen Lipp’ und Kelchesrand schwebt der finstern Mächte Hand
+
+**Diagramm 33** (Züge 195–209)
+
+[d2-33]
+
+Schwarz 195 war ein weiteres erlesenes Endspiel-Tesuji. Das schwarze Endspiel bis hierher war ausgezeichnet, und Gu führte immer noch um etwa 1,5 Punkte.
+
+Der weiße Endspielzug auf 208 war acht Punkte wert. Kann Schwarz hier zuerst spielen, schneidet er auf A, gefolgt von Weiß B, Schwarz auf Weiß 208, Weiß C und Schwarz D, und fängt die markierten Steine.
+
+In diesem Fall braucht sich Schwarz später nicht auf E zu verstärken, was ihm sieben Punkte einbringt (einschließlich der markierten Steine). Außerdem ist das weiße Zentrum einen Punkt kleiner, was insgesamt acht Punkte ergibt.
+
+In diesem Augenblick spielte Schwarz plötzlich 209. Es war der Verlustzug.
+
+Das Unheil kann uns gebrechliche Menschen jederzeit ereilen. In der griechischen Sage von Ankaios, dem König von Samos, sagte ein Seher dem König voraus, er werde nicht mehr erleben, den Wein seines Weinbergs zu kosten. Kurz darauf zog Ankaios mit den Argonauten auf große Fahrt, doch als er wohlbehalten heimkehrte, stand der Wein bereit.
+
+Ankaios ließ den Seher rufen und triumphierte, während er den Becher hob, doch der Mann erwiderte nur: „Zwischen Lipp’ und Kelchesrand schwebt der finstern Mächte Hand.“ Plötzlich entstand ein Tumult, denn ein wilder Eber war in der Nähe. Ankaios setzte den Wein ab, um sich um den Eber zu kümmern, doch dieser nahm ihm am Ende das Leben.
+
+**Variante 98** (zu Schwarz 209)
+
+[v2-98]
+
+Schwarz hätte zuerst 1 gegen Weiß 2 abtauschen sollen, dann hätte er bis Schwarz 5 seine Gewinnstellung behauptet.
+
+Sehen wir uns an, wie das Endspiel von hier aus weitergegangen wäre, und üben wir noch einmal das Zählen ...
+
+**Variante 99** (zu Schwarz 209)
+
+[v2-99]
+
+**Schwarz:**
+
+Rechte Seite: 34, unten links: 25, Zentrum: 3 und ein Überschuss von 1 Gefangenen.
+
+Insgesamt: *63 Punkte*.
+
+**Weiß:**
+
+Untere Seite (beide Gruppen): 12,5, oben links: 19, oben rechts: 12,5, Zentrum: 7,5, linke Seite: 2 und Komi: 7,5.
+
+Insgesamt: *61 Punkte*.
+
+Weiß ist am Zug, und A und Weiß B sind Miai für Schwarz.
+
+In Anbetracht der Größe der verbleibenden Endspielzüge liegt Schwarz um einen halben Punkt vorn.
+
+**Variante 100** (zu Schwarz 209)
+
+[v2-100]
+
+Auch Weiß 2 ist denkbar, doch dann wird Schwarz 9 größer.
+
+Der Schnitt auf Schwarz 15 ist ein hübsches Tesuji, und 19 und 21 sind gute Folgezüge. Wo immer Weiß antwortet, kann Schwarz mit Schwarz 23 das weiße Gebiet um zwei zusätzliche Punkte verkleinern.
+
+Bis Schwarz 37 gewinnt Schwarz mit 1,5 Punkten.
+
+**Variante 101** (zu Schwarz 209)
+
+[v2-101]
+
+Antwortet Weiß mit 8, kann Schwarz immer noch auf 9 schneiden.
+
+Weiß kann oben links einige Punkte retten, doch Schwarz 11 und 13 sind Sente.
+
+Nach Schwarz 19 gewinnt Schwarz immer noch mit 1,5 Punkten.
+
+## Weiß dreht die Partie
+
+**Diagramm 34** (Züge 210–246) – 215 auf a; 230 auf b
+
+[d2-34]
+
+Weiß 212 war ein Zug in umgekehrtem Sente im Wert von vier Punkten. Die Partie war immer noch sehr eng, doch Weiß ging in Führung. Weiß 218 mag seltsam aussehen, aber er verhinderte Schwarz A. Schwarz 223 wiederum hinderte Weiß daran, auf B zu schneiden und die schwarze Gruppe im Zentrum zu bedrängen. Schwarz 229 war nur zwei Punkte wert, weil Weiß 236 Sente war.
+
+Schwarz konnte das Ko auf Weiß 230 (b) nicht gewinnen, weil das Doppel-Ko auf C und D Weiß unbegrenzt Ko-Drohungen gab, sodass er mit Schwarz 235 und Weiß 236 einen halben Punkt verlor. Weitere zwei Drittel verlor er nach Weiß 238 und 240, und einen halben Punkt bei Schwarz 245. Weiß 246 war mehr als zweieinhalb Punkte wert, und die Partie war endgültig entschieden.
+
+**Variante 102** (zu Weiß 218)
+
+[v2-102]
+
+Auf Weiß 1 zu blocken, ist ein großer Fehler.
+
+Schwarz kann mit 2 bis 6 ein Ko beginnen, was für Weiß so spät in der Partie eine Katastrophe wäre.
+
+Schlägt Weiß statt Weiß 3 sofort auf 5, führen Schwarz auf Weiß 3, Weiß auf Schwarz 6 und Schwarz A zu einem für Schwarz noch bequemeren Ko.
+
+**Variante 103** (zu Schwarz 229)
+
+[v2-103]
+
+Anders als Schwarz 229 in der Partie ist 1 Sente, und wird dieser Zug jetzt abgetauscht, verschwindet das schlechte Aji in der schwarzen Form.
+
+Als Nächstes sollte Schwarz auf 3 verbinden, doch er liegt immer noch um einen halben Punkt zurück.
+
+Wir können das restliche Endspiel mit Weiß 4 bis Schwarz 43 ausspielen und sehen, dass Schwarz auf dem Brett mit sieben Punkten vorn liegt. Das heißt, dass Weiß nach Hinzurechnen des Komi mit einem halben Punkt gewinnt.
+
+Beachten Sie, dass Weiß noch einen weiteren Zug auf A spielen und Schwarz später auf B verteidigen muss.
+
+**Variante 104** (zu Schwarz 245)
+
+[v2-104]
+
+Auf Schwarz 1 zu schlagen, ist ein Endspielzug im Wert von 2,5 Punkten. Vergleichen wir diese Variante mit der Stellung, nachdem Weiß in der Partie auf 246 gespielt hatte (Diagramm 34).
+
+Die untere Seite von Weiß ist um 1,5 Punkte kleiner, denn spielt Schwarz später A bis C, muss Weiß womöglich am Ende noch einen Zug auf E aufwenden (falls Schwarz D nimmt).
+
+Schwarz gewann außerdem zwei Drittel eines Punktes auf F. Wir berechnen es als ⅔, weil Weiß auf G Atari spielen kann, um später Schwarz 1 zu schlagen.
+
+Tauscht Schwarz G gegen I in Sente ab, gewinnt Weiß unten mehr Punkte (oder Sente), weil 6 ein Atari sein wird. G zu spielen, bringt Schwarz keinen Nutzen.
+
+In der Partie hat Weiß die Möglichkeit, auf H noch einen Punkt zu machen. Wir zählen dies als halben Punkt, weil H für beide Seiten Gote ist, sodass jeder der beiden Spieler dort spielen könnte.
+
+Daher ist der Wert von Schwarz 1 tatsächlich etwas größer als 2,5 Punkte: 1,5 + ⅔ + 0,5 = 2 + ⅔ = 8/3.
+
+## Eine gewonnene Partie verlieren
+
+**Diagramm 35** (Züge 247–287)
+
+[d2-35]
+
+**287 Züge: Weiß gewann mit einem halben Punkt.**
+
+Lee Sedol gewann die Partie durch eine schockierende Wende in letzter Minute. Er führte nun im Match mit 2–0.
+
+Gu Li war in der Eröffnung wieder gut gestartet, doch Lee drehte den Spieß um, nachdem er seine schwachen Gruppen unten und auf der linken Seite stabilisiert hatte, ohne nennenswerten Schaden zu nehmen.
+
+Weiß 90 (A) war ein Fehler, und Gu konnte die weiße Gruppe im Zentrum angreifen. Außerdem schätzte Lee die Folgen des Ko-Kampfs falsch ein, und die Partie war erneut gedreht.
+
+Gus Endspiel war gut, fast bis zum Schluss, doch dann machte er mehrere kleine Fehler und verlor eine gewonnene Partie.
+
+Weiß gewann nur mit einem halben Punkt, doch bei Gebietszählung hätte Weiß mit 1,5 Punkten gewonnen. Die chinesischen Regeln verwenden die Flächenzählung, sodass Schwarz einen Punkt hinzugewinnt, wenn er den letzten Zug macht. Auch deshalb beträgt das Komi 7,5 Punkte.
+
+Die Ungewissheit um den letzten Zug bedeutet, dass ein Vorsprung von einem halben Punkt bequem oder unbequem sein kann. Im Allgemeinen gewinnt bei dieser Zählweise, wenn kein ungewöhnliches Seki vorliegt, Weiß enge Partien entweder mit 0,5 oder mit 2,5 und Schwarz entweder mit 1,5 oder mit 3,5 Punkten. Das kann ziemlich verwirrend sein, wenn man nicht daran gewöhnt ist.
+
+Lees Endspiel unterscheidet sich von dem anderer Spitzenprofis. Sein Spiel ist wild und stützt sich auf tiefes Lesen. Seine unkonventionellen Züge und sein ständiges Sondieren machen das Endspiel für seine Gegner schwieriger als gewöhnlich. Dieser starke psychologische Druck verleitet seine Gegner manchmal zu Fehlern, sodass Lee mit seiner magischen Endspieltaktik viele Partien dreht.
+
+Die Partie auf diese Weise zu verlieren, war ein schwerer Schlag für Gu, denn er hatte während des größten Teils des Endspiels seine Führung behauptet, nur um ganz am Ende mehrere kleine und unglaubliche Fehler zu machen.
+
+Er stand unter großem Druck; nicht nur, weil er ein Jubango gegen Lee spielte, sondern auch, weil die große Schar chinesischer Fans und Reporter am Austragungsort erwartete, dass er gewinnen würde.
+
+Im Allgemeinen machen Spitzenprofis im Endspiel nicht viele Fehler, und diese Partie war für Gu ein Ausrutscher. Seine Aufgabe war es nun, die Verzweiflung abzuschütteln und rechtzeitig zur dritten Partie sein Gleichgewicht wiederzufinden.

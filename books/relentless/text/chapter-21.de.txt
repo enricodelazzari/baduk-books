@@ -1,0 +1,317 @@
+# Februar (2): Spiele die Zange, wenn sie deine Steine stärkt
+
+**Diagramm 7** (Züge 12–13)
+
+[d2-7]
+
+Lee nahm Sente und näherte sich auf Weiß 12 an.
+
+Schwarz 13 unterstützte die drei schwarzen Steine in der Ecke unten rechts und spielte zugleich eine Zange gegen Weiß 12.
+
+Da die rechte Seite nicht mehr besonders interessant war, hatte Schwarz vor, aus den Verhandlungen oben rechts mit Sente hervorzugehen und in einem der offeneren Bereiche des Bretts einen großen Zug zu spielen.
+
+Je weniger Steine in einem bestimmten Abschnitt des Bretts liegen, desto mehr unausgeschöpftes Potenzial hat er.
+
+**Variante 18** (zu Weiß 12)
+
+[v2-18]
+
+Mit Weiß 1 an die untere Seite zu eilen, ist jetzt Gote. Hat Schwarz auf Schwarz A gespielt, sollte Weiß also andere Ideen erwägen.
+
+Die schwarze Ecke unten links ist bereits solide, ihre Türen sind auf beiden Seiten geschlossen. Das bedeutet, dass dieser Variante der Biss fehlt, obwohl Weiß 1 ein großer Punkt ist.
+
+Schwarz kann mit 2, 4 und B oben einen Rahmen entwickeln, und die Eröffnung sieht immer noch etwas günstiger für Schwarz aus.
+
+**Variante 19** (zu Weiß 12)
+
+[v2-19]
+
+Unten rechts weitere Züge zu tauschen, ist im Augenblick unnötig. Setzt Weiß mit 1 fort, entwickelt sich Schwarz mit 2 rasch.
+
+Da Schwarz 2 schnell ist und außerdem zusammen mit dem schwarzen Sternpunkt oben rechts auf Schwarz A einen Rahmen entwickelt, gilt der Abtausch Weiß 1 gegen Schwarz 2 allgemein als günstiger für Schwarz.
+
+Dies ist ein typisches Beispiel für einen der Unterschiede zwischen der modernen und der klassischen Eröffnungstheorie. Früher war es üblich, dass Schwarz mit Schwarz B auf C Form machte. Dieser Zug ist stärker, was das Gebiet in der Ecke betrifft, aber langsamer, was die Partie als Ganzes betrifft. Schwarz B und 2 stehen für eine großräumigere Sicht der Eröffnung.
+
+Nach Weiß 1 und Schwarz 2 hat Weiß ein hübsches Tesuji auf C, doch es ist zu langsam, jetzt dort zu spielen, weil die weiße Gruppe unten rechts schon stark ist. Spielt Weiß als Nächstes auf C, spielt Schwarz Tenuki und nimmt einen weiteren großen Punkt.
+
+**Variante 20** (zu Schwarz 13)
+
+[v2-20]
+
+Die Ecke mit dem Rösselsprung auf Schwarz 1 zu verteidigen, ist die grundlegendste Antwort auf die weiße Annäherung auf Weiß A.
+
+Schwarz 1 ist gewöhnlich ein sehr vernünftiger Zug, weil er Schwarz eine Basis sichert und Weiß davon abhält, auf Schwarz 3 in die Ecke einzudringen. Außerdem speichert er still Kraft und bereitet einen Angriff auf Weiß A vor, falls Weiß Tenuki spielt. Deshalb stabilisiert Weiß seine Gruppe oft mit 2 bis 4.
+
+Das Ergebnis bis Weiß 6 wäre für Weiß allerdings recht zufriedenstellend, weil 4 die vorige Variante entkräftet und Schwarz gezwungen ist, sich mit 5 zu verstärken.
+
+Lässt Schwarz 5 aus, spielt Weiß auf B und will als Nächstes entweder mit C oder mit Weiß auf Schwarz 5 angreifen.
+
+Wie besprochen würde Schwarz lieber noch nicht 5 gegen Weiß 6 abtauschen, weil er vielleicht selbst in der Gegend von 6 spielen will.
+
+**Variante 21** (zu Schwarz 13)
+
+[v2-21]
+
+Gewöhnlich sollte Weiß nicht auf 2 eindringen, weil der Rösselsprung auf Schwarz 1 Schwarz hilft, ihn eng einzuschließen und dabei bis 13 auf beiden Seiten Kraft zu entwickeln.
+
+Mit Weiß 12 auf A zu schneiden, heißt, einen Kredit auf die Ecke aufzunehmen, die noch nicht lebt. Schwarz B bis D können folgen, doch schließlich muss Weiß seine Schuld mit 12 zurückzahlen, damit Schwarz die Ecke nicht auf E zwangsversteigert.
+
+Schwarz nimmt auf beiden Seiten Gebiet, während Weiß seine Schnittsteine versorgt (und Tenuki spielt, um 12 zu spielen). Ist der weiße Schnitt ein Problem, kann Schwarz 9 auf Weiß 10 spielen.
+
+## In der Gefahr opfere
+
+**Diagramm 8** (Züge 14–22)
+
+[d2-8]
+
+Lee wählte mit Weiß 14 die einfachste und üblichste Fortsetzung. Spielt Weiß als Antwort auf eine Zange (Schwarz B) auf den 3-3-Punkt, bietet er an, Weiß A gegen das Gebiet in der Ecke zu tauschen.
+
+Diese Taktik funktioniert, weil die Anwesenheit von Weiß A die Möglichkeiten von Schwarz beschneidet, aggressiv gegen Weiß 14 zu spielen, wie Sie in der Variante unten sehen. Das gibt Weiß in der Ecke eine angemessene Entschädigung.
+
+Statt Weiß A zu opfern, verbissen mit C wegzulaufen, würde nur den schwarzen Sprung auf D provozieren. Da die markierte schwarze Gruppe Schwarz B unterstützt, würde Schwarz wahrscheinlich auf beiden Seiten Gebiet nehmen.
+
+Die Züge bis Weiß 22 vollendeten ein grundlegendes Sternpunkt-Joseki, und Schwarz nahm wie geplant Sente.
+
+**Variante 22** (zu Schwarz 17)
+
+[v2-22]
+
+Hat Weiß einen Stein auf Weiß A, ist Schwarz 1 gewöhnlich ein überzogener Zug. Die einfachste Antwort von Weiß ist es, sich auf 2 zum Rand zu strecken, was Schwarz 3 und Weiß 4 zu Miai macht.
+
+Weiß 4 macht ebenso Schwarz 5 und Weiß 6 zu Miai. Nach Weiß 6 wird Schwarz B mit C beantwortet, und Schwarz kann seine markierten Schnittsteine nicht retten.
+
+Rettet Schwarz statt Schwarz 5 irgendwie seine markierten Steine, fangen Weiß 6 auf Schwarz 5, Schwarz D und Weiß E die schwarzen Schnittsteine oben.
+
+Statt mit Schwarz 3 das Unheil heraufzubeschwören, sollte Schwarz auf Weiß 4 verbinden und Weiß auf Schwarz 3 gegen Schwarz F abtauschen. Statt Weiß 2 wäre Weiß auf Schwarz 3 (gefolgt von Schwarz C, Weiß 2, Schwarz G und Weiß auf Schwarz 5) feiner, doch Weiß 2 ist einfacher und immer noch gut für Weiß.
+
+## Lege die Form fest, sobald der Weg klar ist
+
+**Diagramm 9** (Züge 23–25)
+
+[d2-9]
+
+Als die Verhandlungen oben rechts zu Ende gingen, war die Spielrichtung unten rechts ganz klar: An der unteren Seite zu spielen, war wertvoller, als den schwarzen Griff um die Ecke auf A zu festigen.
+
+Die schwarze Zange auf 23 war ein ungewöhnlicher, aber ausgezeichneter Zug, um die untere Seite zu entwickeln. Nachdem Schwarz Druck auf die weiße Gruppe unten rechts ausgeübt und die Form festgelegt hatte, wollte er mit B weiter expandieren.
+
+Obwohl wir in Variante 19 gesagt haben, dass Schwarz Weiß 24 ignorieren könne, wurde Schwarz 25 zu einem wichtigen Zug, nachdem Schwarz auf 23 eine Zange gespielt hatte. Indem er die weiße Gruppe instabil hielt, wirkte Schwarz 25 mit 23 zusammen und machte die Zange stärker.
+
+Oft besteht eine solche Beziehung zwischen dem Augenraum in der Ecke und einer scheinbar weit entfernten Zange, was Züge wie Schwarz 25 größer und strategisch bedeutsamer macht, als der Anschein vermuten lässt.
+
+**Variante 23** (zu Schwarz 23)
+
+[v2-23]
+
+In einer solchen Stellung ist es üblicher, mit Schwarz 1 eine Zange auf der vierten Linie zu spielen.
+
+Weiß antwortet jedoch mit 2 bis 6, und Schwarz wird sich gezwungen sehen, auf 7 zu strecken. Denn Weiß „Hane am Kopf von zwei Steinen“ (Weiß auf Schwarz 7) spielen zu lassen, ist für Schwarz sehr schmerzhaft.
+
+Infolgedessen hat Weiß Zeit, auf 8 zu erweitern, was Schwarz daran hindert, mit A die Ecke unten links zu vergrößern. Weiß wird mit diesem Ergebnis zufrieden sein.
+
+**Variante 24** (zu Schwarz 23)
+
+[v2-24]
+
+Spielt Schwarz auf 1 eine engere Zange, fällt es Weiß leichter, einen Gegenangriff zu führen und seine Gruppe beweglich zu behandeln.
+
+Mit Weiß 2 anzulegen, scheint für Weiß eine gute Art zu sein, in dieser Eröffnung fortzusetzen (allerdings gibt es so viele mögliche Fortsetzungen, dass man ein ganzes Buch darüber schreiben könnte).
+
+Sehen wir uns nur eine mögliche Fortsetzung an, damit Sie ein Gefühl für den Charakter der Stellung bekommen ...
+
+**Variante 25** (zu Schwarz 23) – 26, 29 auf 6; 27 auf 4
+
+[v2-25]
+
+Genau diese Variante hat Lee in mehreren anderen Partien gespielt, und sie passt in dieser Eröffnung gut zum übrigen Brett.
+
+Weiß entwickelt Einfluss und nimmt Sente, während Schwarz im Gegenzug Gebiet nimmt. A und B sind Miai, sodass Weiß mit 34 einen großen Punkt nehmen kann.
+
+Schwarz hätte das Gefühl, seinen Vorteil verloren zu haben.
+
+**Variante 26** (zu Weiß 24)
+
+[v2-26]
+
+Weiß könnte auch an den Rösselsprung auf 1 denken, der A und B zu Miai macht. Diese Technik setzt voraus, dass die mögliche Treppe für Weiß günstig ist.
+
+Verteidigt Schwarz seine Ecke mit A, spielt Weiß auf B einen Druckzug, und Schwarz C ist wahrscheinlich. Das ist eine andere Partie, aber die weiße Gruppe treibt immer noch im Zentrum, und anscheinend gefiel Lee diese Aussicht nicht.
+
+**Variante 27** (zu Weiß 24)
+
+[v2-27]
+
+Verteidigt Schwarz die untere Seite mit 2, bedrängt Weiß Schwarz in der Ecke.
+
+Da die Treppe für Weiß günstig ist, kann er Schwarz 6 fangen, während sich Schwarz am Rand entlang verbindet. Die weiße Gruppe wird stark und solide, und das Gebiet in der schwarzen Ecke wird stark verkleinert.
+
+Schwarz A statt Schwarz 8 würde Weiß erlauben, sich auf Schwarz 8 zum Rand zu strecken. Dieses Strecken macht Weiß 9 und B zu Miai, sodass Schwarz zusammenbricht.
+
+## Jage zwei Hasen, aber fange einen
+
+**Diagramm 10** (Züge 26–27)
+
+[d2-10]
+
+Als Weiß versuchte, seine Gruppe mit dem soliden Haengma auf 26 zu stabilisieren, überraschte der Rösselsprung auf Schwarz 27 die Zuschauer. Es war eine höchst bewegliche Technik, die A und B zu Miai machte und Gu Lis außergewöhnliches Gespür für die Eröffnung zeigte. Ein Sprichwort behauptet: „Wer zwei Hasen jagt, fängt keinen“, doch im Go jagen wir regelmäßig zwei Hasen. Sehen Sie nur zu, dass Sie einen fangen.
+
+**Variante 28** (zu Schwarz 27)
+
+[v2-28]
+
+Mit Schwarz 1 zum Zentrum zu drücken, ist die üblichste Antwort auf einen Schulterzug gegen einen Stein auf der dritten Linie.
+
+Durch Zugumstellung geht dies jedoch in Variante 23 über (wo Schwarz auf 1 eine Zange spielte). Wir wissen bereits, dass das gut für Weiß ist.
+
+Statt Schwarz 1 ist Schwarz auf Weiß 2, Weiß A, Schwarz 1, Weiß B und Schwarz C möglich, doch Weiß nimmt trotzdem Sente und erweitert auf 4.
+
+**Variante 29** (zu Schwarz 27)
+
+[v2-29]
+
+Auch Weiß mit Schwarz 1 die Basis zu nehmen, ist denkbar, doch Weiß kann sich mit 2 und 4 wehren, und die drei schwarzen Steine wirken etwas schwer und tief.
+
+Hätte Gu das Gefühl gehabt, dass dieser Kampf für Schwarz gut wäre, hätte er vielleicht so gespielt, denn es passt gut zu seinem Stil. Der Zug, den Schwarz in der Partie spielte, war jedoch besser.
+
+## Spiele dort, wo sich zwei Einflusssphären überschneiden
+
+**Diagramm 11** (Züge 28–30)
+
+[d2-11]
+
+Die Verteidigung auf Weiß 28 war notwendig, und die Eröffnung bis Schwarz 29 war für Schwarz günstiger. Man kann nur sagen, dass Gu Lis Spielgefühl in der Eröffnung dem von Lee Sedol überlegen ist.
+
+Der Sprung auf Weiß 30 verstärkte das weiße Moyo oben links, beschränkte zugleich das schwarze Potenzial unten links und schuf dort mehrere mögliche Folgezüge für Weiß (z. B. später A, B oder C). Es ist oft effizient, so wie hier dort zu spielen, wo sich zwei Einflusssphären überschneiden (beide Einflusssphären sind markiert).
+
+Statt Weiß 30 die Ecke mit D abzuschließen, scheint im linken oberen Viertel eine ideale Formation zu ergeben, doch in diesem Fall würde es Schwarz erlauben, auf E anzulegen, am Schnittpunkt der beiden Einflusssphären.
+
+**Variante 30** (zu Weiß 28)
+
+[v2-30]
+
+Ignoriert Weiß Schwarz A und nimmt den großen Punkt auf Weiß 1, macht das Gleiten auf Schwarz 2 die weiße Gruppe unten rechts heimatlos.
+
+Schwarz nimmt gern auf der rechten und an der unteren Seite Gebiet, während er Weiß angreift.
+
+Dies ist ein Beispiel dafür, wie eine schwache Gruppe dem Gegner erlaubt, Profit zu machen.
+
+Schwarz kann in Zukunft mit noch mehr Profit rechnen, weil die weiße Gruppe unten rechts immer noch nicht ganz stabil ist.
+
+## Der ideale Moment zum Sondieren
+
+**Diagramm 12** (Züge 31–33)
+
+[d2-12]
+
+Der weiße Anlegezug auf 32 war ein Sondierungszug. Nachdem Schwarz sein Moyo mit 31 verstärkt hatte, wurden andere mögliche Züge wie die Invasion auf A weniger interessant. Deshalb war es ein guter Zeitpunkt, mit Weiß 32 zu sondieren.
+
+Weiß machte sich keine Sorgen darüber, die schwarze Stellung stärker zu machen und Möglichkeiten wie A auszulöschen, weil sich Schwarz bereits auf 31 verstärkt hatte, was A zu einer stumpfen Drohung machte. Außerdem könnte sich Schwarz, wenn Weiß hier erst später sondiert, kraftvoll mit B wehren und jede Gruppe fangen, die Weiß in dieser Gegend aufzubauen versucht.
+
+Die schwarze Antwort auf 33 war das, was zu erwarten war, und bestätigte, dass der weiße Sondierungszug auf 32 zum richtigen Zeitpunkt kam.
+
+Zusammengefasst: Dies ist ein günstiger Moment zum Sondieren, weil das schwarze Moyo bereits verstärkt ist, aber noch nicht stark genug, dass Schwarz sich aggressiv wehren könnte.
+
+Das Gespür für den Zeitpunkt von Sondierungszügen entwickeln Sie am besten, indem Sie Profipartien nachspielen und in Ihren eigenen Partien mit Sondierungen experimentieren.
+
+**Variante 31** (zu Schwarz 33)
+
+[v2-31]
+
+Will sich Schwarz wehren, kann er mit 1 Hane spielen.
+
+Der weiße Kreuzschnitt auf 2 ist ein nützliches Sabaki-Tesuji, das in echten Partien häufig Anwendung findet (vor allem auf der zweiten Linie).
+
+Schwarz kann Weiß bis 8 in der Ecke einschließen, doch Weiß kann (im Ko) leben, weil A und B Miai sind.
+
+Spielt Schwarz statt Schwarz 3 auf Schwarz 7 oder Weiß 8 Atari gegen Weiß C, kann Weiß Tenuki spielen und später zurückkommen und auf Schwarz 5 Atari spielen. Das Ergebnis wäre am Ende sehr ähnlich wie das, was später in der Partie geschah; es wäre, als stünde Schwarz 1 auf 7.
+
+**Variante 32** (zu Schwarz 33)
+
+[v2-32]
+
+Das Strecken zum Rand auf Schwarz 9 ist oft eine kraftvolle Technik, wenn es um Leben und Tod geht, und Weiß 10 bis Schwarz 17 führt zum Ko.
+
+Gewinnt Schwarz dieses Ko, indem er auf Schwarz A schlägt, bleibt ihm eine starke Form und kein schlechtes Aji in der Ecke.
+
+Schwarz kann auch mit 11 auf Weiß 14, Weiß auf Schwarz 11 und Schwarz auf Weiß 16 ein Ko erzeugen, doch das lässt in Weiß B mehr Aji zurück.
+
+Vor Schwarz 11 C gegen D abzutauschen, ist manchmal für das Endspiel gut, doch in diesem Fall will Schwarz seine eigenen Freiheiten nicht verringern, weil es dadurch leichter würde, Weiß B mit E herauszuziehen (falls Weiß das Ko gewinnt).
+
+**Variante 33** (zu Schwarz 33)
+
+[v2-33]
+
+Schlägt Schwarz auf 9, kann Weiß mit 12 bis 14 leben.
+
+Schwarz hat bereits viele Steine in die Ecke unten links investiert, und nun wirkt seine äußere Stellung etwas überkonzentriert; deshalb kann Weiß damit zufrieden sein, klein in der Ecke zu leben.
+
+**Variante 34** (zu Schwarz 33)
+
+[v2-34]
+
+Die schwarze Stellung ist nicht dick genug, um Weiß mit Schwarz 13 und 15 zu fangen.
+
+Weiß kann mit 16 bis 24 ausbrechen, und obwohl auf A ein mögliches Ko bleibt, ist dieses Ergebnis gut für Weiß.
+
+**Variante 35** (zu Schwarz 33)
+
+[v2-35]
+
+Will Schwarz fangen, kann er auf 7 schlagen und kräftig auf 9 strecken. Das ist eine aggressive Strategie.
+
+Vorerst kann Weiß mit 10 bis 14 herauskommen, und Schwarz ist zu dünn, um ihn aufzuhalten. Spielt Schwarz 11 auf B, drückt Weiß auf C und kann immer noch entkommen.
+
+Hat Schwarz jedoch später Steine in der Gegend der mit Dreiecken markierten Punkte, wird es plausibel, die weiße Gruppe zu fangen. Das zeigt, warum der Zeitpunkt des weißen Sondierungszugs auf Weiß A in der Partie sehr wichtig war.
+
+## Für den Sternpunkt zählt der Zusammenhang
+
+**Diagramm 13** (Züge 34–35)
+
+[d2-13]
+
+Es ist immer schwierig, die beste Art zu wählen, eine Sternpunkt-Ecke zu verstärken, weil die Wahl weitgehend von den weiteren Umständen der gesamten Partie abhängt.
+
+Der Rösselsprung-Abschluss auf Weiß 34 war fragwürdig, weil die linke Seite schwach war und Weiß die obere Seite nur schwer entwickeln konnte. Da sowohl Weiß 34 als auch A tief standen, war das weiße Potenzial an der oberen Seite begrenzt.
+
+Sich mit einem Zug wie Schwarz 35 anzunähern, ist im Allgemeinen eine schlechte Taktik, wenn in der Gegend schon gegnerische Steine wie Weiß B und C stehen, weil man damit gleichsam in eine Zange hineinspielt. In dieser Lage war es jedoch denkbar, zum Teil deshalb, weil die markierten schwarzen Steine unten links schon ziemlich dick waren.
+
+Obwohl Schwarz 35 örtlich in der Unterzahl ist, kann Schwarz darauf abzielen, mit seiner Kraft unten links allmählich den Spieß gegen die weißen Steine auf Weiß B und C umzudrehen. Schwarz muss nur dem anfänglichen weißen Angriff lange genug standhalten, um seine Kraft zur Geltung zu bringen.
+
+**Variante 36** (zu Weiß 34)
+
+[v2-36]
+
+Auch der Ein-Punkt-Abschluss auf Weiß 1 ist möglich.
+
+Mit diesem Zug baut Weiß zusammen mit den markierten Steinen eine effiziente Formation auf, und die linke Seite ist sicherer, als wenn er auf A oder B spielt.
+
+Andererseits stehen Schwarz nun die Ecke und die obere Seite weiter offen; der Zug hat also Vor- und Nachteile.
+
+**Variante 37** (zu Weiß 34)
+
+[v2-37]
+
+Weiß könnte auch erwägen, auf 1 zu spielen, um die linke Seite fester zu sichern.
+
+Dringt Schwarz auf 2 ein, kann Weiß auf 3 eine Kappe spielen und Schwarz angreifen.
+
+Obwohl Schwarz bis 16 in Sente auf der linken Seite leben kann, wird die weiße Außenstellung sehr solide und kraftvoll, und das Potenzial der schwarzen Ecke unten links wird durch Weiß 11 und 15 erheblich verringert.
+
+**Variante 38** (zu Schwarz 35)
+
+[v2-38]
+
+Nach dem Rösselsprung-Abschluss auf Weiß A ist die U-Boot-Annäherung auf Schwarz 1 eine übliche Taktik, doch Weiß 6 und 8 sind energische Züge, die Schwarz einschließen.
+
+Schwarz wird keine Probleme haben, im Inneren zu leben, doch das Ergebnis bis Weiß 12 ist für Weiß zufriedenstellend.
+
+Weiß will bald auf B zum Zentrum drücken, um die obere Seite zu entwickeln.
+
+**Variante 39** (zu Schwarz 35)
+
+[v2-39]
+
+Auch das Anlegen auf Schwarz 1 ist denkbar, passt aber schlecht zur Gesamtstellung.
+
+Weiß entwickelt nämlich mit 2 bis 8 außen Kraft und drückt dann auf 10 zum Zentrum.
+
+Das weiße Potenzial oben ist sehr groß, und seine markierten Steine stehen in gutem Gleichgewicht mit der Ecke oben links.

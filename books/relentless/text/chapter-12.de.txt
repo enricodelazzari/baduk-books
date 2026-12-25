@@ -1,0 +1,323 @@
+# Januar (3): Erzeuge etwas aus dem Nichts
+
+**Diagramm 14** (Züge 30–40)
+
+[d1-14]
+
+Gu machte mit Weiß 30 Form für seine Gruppe. Im Allgemeinen ist ein solcher Zug effizient, weil er den weißen Schnittpunkt auf A indirekt schützt (bei A folgen B bis F) und zugleich die weiße Gruppe ins Zentrum bringt und Augenform entwickelt.
+
+In diesem Fall aber war es erneut ein fragwürdiger Zug. Der Schnitt von Schwarz auf 31 kam unerwartet und war der Beginn einer erlesenen Zugfolge. Das Drücken mit Schwarz 37 war ein weiterer fantastischer Zug. Weiß spielte die bestmöglichen Antworten, doch das Ergebnis war bereits günstig für Schwarz.
+
+Der Schnitt mit Schwarz 39 war das abschließende Tesuji dieser wunderbaren Kombination. Mit diesem Zug presste Schwarz aus seinem Opfer in der Ecke den letzten Tropfen Wert heraus.
+
+Schwarz brauchte sich keine Sorgen darüber zu machen, so fünf Steine zu opfern, denn Weiß hatte unten links schon viele Züge verwendet, und die schwarzen Steine waren alle innerhalb des weißen Gebiets gespielt worden.
+
+Da Weiß für jeden Stein, den Schwarz dort spielte, einen Stein in sein eigenes Gebiet setzen musste, verlor Schwarz keine Punkte, als seine Steine gefangen wurden. Wie wir sehen werden, gewann Schwarz für seine Mühe außen einen zusätzlichen Zug und erzeugte damit gewissermaßen etwas aus dem scheinbaren Nichts.
+
+**Variante 50** (zu Weiß 30)
+
+[v1-50]
+
+Weiß hätte sich mit 1 auf den vitalen Punkt strecken sollen, denn Schwarz hatte dort nicht geblockt. Schwarz bildet dann mit 2 und den markierten Steinen eine Bambusverbindung, und Weiß kann auf 3 springen und so auf leichte Weise Form machen.
+
+Die weiße Form ist etwas dünn, doch das ist besser als das Ergebnis in der Partie. Weiß kann später immer noch mit A unten durch verbinden.
+
+**Variante 51** (zu Weiß 34)
+
+[v1-51]
+
+Blockt Weiß auf 1, kann Schwarz seine zwei Schnittsteine opfern.
+
+Schwarz zwingt mit 2 in Sente, und Weiß sollte auf 3 verteidigen, um Schwarz A zu verhindern.
+
+Später kann Schwarz in aller Ruhe mit 4 bis 8 zwingen, und 6 und 8 haben immer noch etwas Aji. Zum Beispiel wird Schwarz B Sente sein, und Schwarz könnte auch auf C einschließen.
+
+Wir zeigen hier die ganze Folge, um das Aji zu veranschaulichen, doch in einer wirklichen Partie sollte Schwarz 4 bis 8 nicht zu früh abtauschen. Vielmehr sollte er sie als Ko-Drohungen aufsparen.
+
+**Variante 52** (zu Schwarz 37)
+
+[v1-52]
+
+Blockt Schwarz auf 1, statt 37 wie in der Partie zu spielen, verbindet Weiß einfach auf 2. Dann gibt es in der Ecke kein Aji mehr, und die Lage ist wieder so, als hätte Schwarz früher einfach Schwarz A auf 1 gespielt.
+
+Drückt Schwarz als Nächstes auf 3, kann Weiß Hane auf 4 spielen, und nicht einmal B bis D sind für Schwarz Sente. Die weißen Steine haben schon ein Auge, die schwarzen nicht, sodass Weiß jeden Fangwettlauf in dieser Ecke gewinnt.
+
+**Variante 53** (zu Weiß 38)
+
+[v1-53]
+
+Streckt sich Weiß auf 1, drückt Schwarz auf 2, und Weiß sollte mit 3 unten durch verbinden.
+
+Damit fängt er die markierten schwarzen Steine in großem Maßstab, ohne schlechtes Aji zurückzulassen.
+
+Doch auch wenn der schwarze Stein auf Schwarz A vergeudet war, treiben die markierten weißen Steine im Zentrum nun in etwas, das sich wie ein endloses schwarzes Meer anfühlt.
+
+Das ist für Weiß ziemlich entmutigend.
+
+**Variante 54** (zu Weiß 38)
+
+[v1-54]
+
+Weiß könnte versuchen, sich unten rechts zu stabilisieren und dabei den Schnittpunkt auf A im Auge zu behalten, doch Schwarz kann den weißen Plan mit Schwarz 16 vereiteln.
+
+Nach Weiß 17 schließt Schwarz Weiß mit Schwarz 18 einfach ein und entwickelt dabei noch mehr Einfluss auf das Zentrum.
+
+Der schwarze Einfluss im Zentrum ist sehr kraftvoll und solide und bildet ein eindrucksvolles Moyo, das bis hin zu Schwarz B reicht. So sollte Weiß daher nicht spielen.
+
+**Variante 55** (zu Weiß 38)
+
+[v1-55]
+
+Schwarz 16 und 18 mögen natürlich erscheinen, doch sie verraten, dass Schwarz nicht versteht, was Weiß wirklich will – nämlich auf 23 zu schneiden.
+
+Bis Weiß 25 geht der Plan von Weiß auf, und die vier schwarzen Steine sind in Schwierigkeiten.
+
+**Variante 56** (zu Weiß 38)
+
+[v1-56]
+
+Sofort mit Weiß 11 und 13 durchzustoßen und zu schneiden, führt für Weiß zu keinem guten Ergebnis.
+
+Schwarz folgt gern der Zugfolge bis 16, denn Weiß A wird dabei beschädigt.
+
+Schwarz ist auf dem besten Weg, unten rechts ein großes Gebiet zu festigen.
+
+**Variante 57** (zu Weiß 38)
+
+[v1-57]
+
+Die Klammer auf Weiß 11 mag wie ein Tesuji aussehen, funktioniert aber auch nicht.
+
+Das Ergebnis bis Schwarz 22 ist schlecht für Weiß.
+
+**Variante 58** (zu Weiß 38)
+
+[v1-58]
+
+Blockt Schwarz auf 2, kann Weiß mit 3 und 5 durchstoßen und schneiden. Schwarz hat viele mögliche Züge, doch keiner davon funktioniert.
+
+Schwarz 8 sieht wie ein Tesuji aus, aber Weiß kann auf 15 einwerfen. Weiß gewinnt den Fangwettlauf mit dem Tesuji auf 17, und die schwarzen Steine werden gefangen.
+
+Antwortet Schwarz auf Weiß 17 mit A, kann Weiß Tenuki spielen, und der markierte Stein stirbt trotzdem, samt den mit ihm verbundenen. Deshalb ist Weiß 17 die bessere Technik als Weiß A, so seltsam das auch scheinen mag.
+
+**Variante 59** (zu Weiß 38)
+
+[v1-59]
+
+Selbst wenn Schwarz zuerst mit Schwarz 10 Atari spielt, kann er keinen seiner Steine retten.
+
+**Variante 60** (zu Weiß 40)
+
+[v1-60]
+
+Widersetzt sich Weiß mit Weiß 1 dem Schnitt auf Schwarz A (39 in der Partie), fängt Schwarz mit 2 bis 6 den markierten Stein und Weiß 1.
+
+Beachtenswert ist in dieser Folge Schwarz 4, ein Tesuji, das in Fangwettläufen oft entscheidend ist.
+
+## Kraft verspricht Gebiet
+
+**Diagramm 15** (Züge 41–44)
+
+[d1-15]
+
+Es mag seltsam aussehen, doch Weiß 42 war die beste Antwort auf Schwarz 41. Schwarz konnte immer noch in Sente auf A Atari spielen, und das verschaffte Schwarz später im Kampf einen Vorteil, doch auf B zu schlagen, wäre für Weiß noch schlechter gewesen.
+
+Als die Verhandlungen unten links endlich zu Ende gingen, zog Schwarz mit 43 ins Zentrum, und Weiß verfolgte ihn mit 44.
+
+Hätte Weiß vor 44 noch Weiß C in Sente gegen D abgetauscht, so hätte das die weiße Stellung im Zentrum gestärkt, allerdings um den Preis, Weiß E zu schwächen.
+
+Zu diesem Zeitpunkt hatte Weiß immer noch mehr Gebiet auf dem Brett, doch Schwarz hatte mehr Kraft angesammelt. Obwohl die markierte schwarze Gruppe noch nicht stabil war, waren die markierten weißen Steine zu dünn, um einen starken Angriff zu tragen. Mit anderen Worten: Die Partie war gut im Gleichgewicht.
+
+Da seine Stellungen etwas stärker waren, konnte Schwarz erwarten, entweder in der Ecke unten rechts Profit zu machen oder später auf der rechten Seite, falls Weiß seinen Stein E in Bewegung setzte. Auch wenn er im Augenblick nur säte, zielte er darauf, künftig Gebiet zu ernten. Kraft führt, klug genutzt, ganz natürlich zu Gebiet.
+
+**Variante 61** (zu Weiß 42)
+
+[v1-61]
+
+Schlägt Weiß den schwarzen Stein mit Weiß 1, kann Schwarz später zwischen einem Sente-Zug auf A oder auf 6 wählen, was die schwarze Stellung noch flexibler macht, als sie in der Partie war.
+
+Nach Schwarz 6 sind es für Schwarz Miai, mit B ein Ko zu beginnen oder mit C unten durch zu verbinden. Wie diese Folge zeigt, leisten die markierten schwarzen Steine immer noch ganze Arbeit.
+
+## Wisse, wann du kämpfen musst ... und wann nicht
+
+**Diagramm 16** (Züge 45–49)
+
+[d1-16]
+
+Schwarz 45 zeigte Lee Sedols hervorragendes Spielgefühl im Zentrum. Da Schwarz 45 die weiße Gruppe schwächte, half der Zug indirekt dem markierten schwarzen Drachen unten links. „Die Hand, die schlägt, wehrt auch ab.“
+
+Zugleich drohte Schwarz 45, Weiß A in großem Maßstab zu verschlingen – damit war er ein geschickter Zug mit doppeltem Zweck.
+
+Weiß tauschte 46 gegen Schwarz 47 ab, bevor er entschied, was er mit seinen markierten Steinen anfangen sollte. Wird dieser Abtausch jetzt gemacht, ist sicher, dass Schwarz auf 47 antwortet, und Weiß behält etwas Aji auf B für später.
+
+Weiß 48 war Gu Lis Gegenangriff. Mit diesem Zug verteidigte Gu indirekt die Schwäche in der Gegend von C. Lee zog sich auf Schwarz 49 zurück, weil er nicht glaubte, dass der mit dem Hane auf D beginnende Kampf für Schwarz günstig wäre.
+
+Wenn Ihr Lesen zeigt, dass ein Kampf zu einem schlechten Ergebnis führt oder für Sie schwierig wird, sollten Sie nach einem anderen Weg suchen.
+
+Wie Sun Zi in der *Kunst des Krieges* sagt: „Siegen wird, wer weiß, wann er kämpfen soll und wann nicht.“
+
+Lee überlegte später, ob Schwarz 45 auf E besser gewesen wäre, doch beide Züge haben Vor- und Nachteile.
+
+*Anmerkung: Eine Erklärung zu Sun Zi, Sun Tzu, Sun Wu und Sun Bin steht in den Anmerkungen am Ende des Kapitels mit dem Geleitwort und dem Vorwort.*
+
+**Variante 62** (zu Schwarz 47)
+
+[v1-62]
+
+Unter anderem droht Schwarz A, Weiß mit Schwarz 1 bis 5 zu zerschneiden.
+
+Rettet Weiß seinen Schnittstein mit 6, kann Schwarz sich auf 7 strecken, und der folgende Kampf sieht für Schwarz vielversprechend aus.
+
+Allerdings sollte Schwarz zuerst die Ecke unten rechts auf B verteidigen (wie er es in der Partie tat). Diese Variante soll nur zeigen, was Schwarz im Sinn hatte.
+
+**Variante 63** (zu Schwarz 49)
+
+[v1-63]
+
+Überlegen wir, wie Schwarz auf Weiß A (48 in der Partie) antworten sollte.
+
+Spielt Schwarz Hane auf 1, schneidet Weiß mit 2, und Schwarz könnte das Atari auf 3 erwägen.
+
+Der Kampf bis Weiß 12 ist sehr kompliziert, und er verheißt nichts Gutes für Schwarz.
+
+**Variante 64** (zu Schwarz 49)
+
+[v1-64]
+
+Schwarz kann also daran denken, sich stattdessen mit 3 zu strecken, doch die weiße Form wird bis Schwarz 7 stärker.
+
+Weiß 8 ist ein Zwangszug zum richtigen Zeitpunkt, und die Beule auf 10 ist überraschend kraftvoll! Sie macht A und B zu Miai.
+
+Schwarz könnte stattdessen erwägen, 7 auf C zu spielen, doch Weiß 10 ist trotzdem ein starker Zug, mit dem Ziel, später auf B oder D fortzusetzen.
+
+Das Problem mit C ist, dass es den Druck zu sehr nachlassen lässt. Weiß lebt nach 10 praktisch.
+
+Nach dem Abtausch von C gegen Weiß 10 kann Schwarz B mit E verhindern, doch nach Weiß F steht ihm ein einseitiger Angriff bevor.
+
+Weiter von Schwarz 7 bis Weiß 10 ...
+
+**Variante 65** (zu Schwarz 49)
+
+[v1-65]
+
+Auf Schwarz 11 zu schlagen, ist natürlich, weil es das weiße Doppel-Atari auf A verhindert und Weiß zugleich ein Auge verwehrt, doch der weiße Schnitt auf 12 ist scharf.
+
+Versucht Schwarz, mit 17 zu schneiden, verwickeln sich die markierten Gruppen bis Weiß 24 ineinander.
+
+*Das* ist ein Fangwettlauf, den Weiß gewinnt.
+
+**Variante 66** (zu Schwarz 49)
+
+[v1-66]
+
+Das Ko mit Schwarz 17 zu schlagen, verbessert die Lage für Schwarz nicht.
+
+Weiß ist zufrieden, sich auf 18 zurückzuziehen und dabei seine Steine zu verbinden.
+
+Die markierten schwarzen Steine sind in großer Gefahr.
+
+**Variante 67** (zu Schwarz 49)
+
+[v1-67]
+
+Auf der anderen Seite mit Schwarz 13 Atari zu spielen, ist nicht möglich. Weiß schneidet einfach auf 14 und macht A und B zu Miai.
+
+Schwarz kann seine markierten Steine nicht retten.
+
+**Variante 68** (zu Schwarz 49)
+
+[v1-68]
+
+Auch das Atari mit Schwarz 3 funktioniert nicht, denn Schwarz kann nach Weiß 8 seine drei Schnittsteine nicht retten.
+
+**Variante 69** (zu Schwarz 49)
+
+[v1-69]
+
+Spielt Schwarz Atari auf 3, antwortet Weiß mit 4 bis 6.
+
+Zwar schafft Schwarz eine kraftvolle Blütenform, wenn er auf 5 schlägt, doch A ist isoliert, und die zuvor schwachen weißen Steine sind alle verbunden.
+
+Wieder hat Schwarz den Druck nachlassen lassen. Dieses Ergebnis ist für Schwarz unbefriedigend.
+
+## Weglaufen macht mit einem Freund mehr Spaß
+
+**Diagramm 17** (Züge 50–53)
+
+[d1-17]
+
+Schwarz war zufrieden, sich mit Schwarz 51 solide zurückzuziehen und dabei die markierten weißen Steine zu schwächen.
+
+Weiß führte endlich mit Weiß 52 seinen lange erwarteten Anlehnungsangriff gegen die schwarze Gruppe unten links aus, doch Schwarz antwortete nicht unmittelbar darauf.
+
+Stattdessen besetzte Schwarz mit 53 den vitalen Punkt. Lee vergaß nicht, nach einem Gegenschlag zu suchen, obwohl seine andere Gruppe bereits angegriffen wurde. So zu spielen, war viel interessanter und effizienter, als brav mit A, B oder C wegzulaufen.
+
+Schwarz 53 veranschaulicht das Go-Sprichwort „Wenn du weglaufen musst, nimm einen Freund mit“. Das heißt: Wird die eigene Gruppe angegriffen und muss ins Zentrum weglaufen, sollte man versuchen, zum Gegenangriff überzugehen und eine weitere schwache Gruppe zu schaffen, die mit ihr läuft.
+
+Sind beide Gruppen schwach, sodass der Kampf annähernd ausgeglichen ist, dann ist keine der beiden wirklich schwach.
+
+**Variante 70** (zu Schwarz 53)
+
+[v1-70]
+
+Sich auf Schwarz 1 zurückzuziehen, vermeidet es, Weiß beim Angriff zu helfen, und ist oft eine gute Idee, doch in diesem Fall ist der Anlegezug auf 2 kraftvoll.
+
+Spielt Schwarz Hane auf 3, setzt Weiß mit 4 einen Keil. A und B sind Miai, sodass Schwarz nicht verbinden kann.
+
+Die markierte schwarze Gruppe ist isoliert.
+
+**Variante 71** (zu Schwarz 53)
+
+[v1-71]
+
+Streckt sich Schwarz auf 3, ist der Block auf Weiß 4 gut genug. A und B sind Miai, und die schwarze Form ist zerbrochen.
+
+Im Allgemeinen ist es ziemlich schädlich, den Gegner so wie hier geradewegs durch einen Rösselsprung (oder einen Ein-Punkt-Sprung) stoßen zu lassen.
+
+**Variante 72** (zu Schwarz 53)
+
+[v1-72]
+
+Weiß könnte auch daran denken, auf 4 zu blocken, was schärfer aussieht. Schwarz kann mit Schwarz 9 die weißen Schnittsteine fangen, doch darauf hofft Weiß.
+
+Versucht Weiß, seine drei Steine mit A zu retten, opfert Schwarz einen Stein und fängt sie trotzdem mit B bis F (das nennt man ein Kranichnest).
+
+Weiß 10 und 12 sind jedoch eine kraftvolle Kombination, und Weiß schneidet dann gern mit Weiß 14 dem (markierten) schwarzen Drachen den Schwanz ab.
+
+Die drei weißen Steine mit Schwarz 9 zu fangen, war zu gierig, und Schwarz kann es besser.
+
+**Variante 73** (zu Schwarz 53)
+
+[v1-73]
+
+Einfach mit Schwarz 9 eine Beule zu spielen, ist kraftvoller, als es aussieht. Für Schwarz werden damit Weiß 10 und Schwarz 11 zu Miai.
+
+Schwarz kann bis 13 entkommen, und die markierten weißen Steine wirken nun schwach, sodass sich 4 als überzogener Zug erweist.
+
+Weiß 4 auf Schwarz 5 zu spielen, wie in Variante 71, ist besser.
+
+**Variante 74** (zu Schwarz 53)
+
+[v1-74]
+
+Mit dem Hane von innen auf Schwarz 1 Widerstand zu leisten, kann manchmal kraftvoll sein, funktioniert in diesem Fall aber nicht. Weiß kann den markierten schwarzen Drachen bis Weiß 8 einschließen, und Schwarz ist in Schwierigkeiten.
+
+Es lohnt sich, auf die Form zu achten, die Weiß A, 4, 6 und 8 bilden. Weiß 6 und 8 sind die Schlüsselzüge.
+
+Es sieht dünn aus (und ist es auch), doch das Haengma mit Weiß 8 kann manchmal eine kraftvolle Art sein, eine Gruppe einzuschließen. B und C sind Miai für Weiß, und obwohl Schwarz schneiden kann, kommt Weiß mit dem Kampf zurecht.
+
+**Variante 75** (zu Schwarz 53)
+
+[v1-75]
+
+Spielt Schwarz Hane auf 1, sind die Züge bis Weiß 4 für beide Spieler natürlich, doch das Hane ist kein guter Zug.
+
+Schwarz 3 ist in dieser Variante zumindest eine bessere Technik, als auf A zu drücken, denn Weiß 4 ist in beiden Fällen zu erwarten und wirkt auf Schwarz 3 weniger als auf A.
+
+Das Problem ist, dass Weiß reibungslos und solide herauskommt, während die schwarze Form brüchig zurückbleibt, mit einer Schwäche auf B.
+
+Außerdem ist das Zentrum wichtiger als die linke Seite, und der Abtausch von Schwarz 1 gegen Weiß 2 nimmt der Stellung alle anderen Möglichkeiten.
+
+*Anmerkung zu dieser Ausgabe: Im Buch steht „die rechte Seite“, doch der Abtausch von Schwarz 1 gegen Weiß 2 findet auf der linken Seite statt.*
+
+Wenn die taktischen Aussichten einer Stellung trüb erscheinen, wie in dieser Variante und den obigen, sollten Sie erwägen, woanders zu spielen. Deshalb spielte Schwarz in der Partie mit 53 Tenuki.

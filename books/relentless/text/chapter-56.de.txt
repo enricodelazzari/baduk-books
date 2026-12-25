@@ -1,0 +1,307 @@
+# Mai (7): Zweifle daran, dass du fangen kannst
+
+**Diagramm 27** (Züge 147–154)
+
+[d5-27]
+
+Das Blocken auf Weiß 148 war für Weiß die beste Wahl, um die schwarze Eckgruppe anzugreifen, doch in der Ecke blieb schlechtes Aji.
+
+Weder Weiß 150 noch die feste Verbindung auf A konnte das Eck-Aji vollständig beseitigen, obwohl beides spielbar war. Da Schwarz nach dem Schnitt auf B klein leben konnte, lag er an diesem Punkt vorn.
+
+Sie sollten immer daran zweifeln, dass Sie fangen können, und dreimal nach Schlupflöchern suchen, besonders in einer komplizierten Verhandlung. Wer sich auf einen Tausch einlässt, nur um dann festzustellen, dass er sich schlechtes Aji aufgehalst hat, für den gibt es im Go keinerlei Rettung.
+
+Mit B zu leben, wäre Gote gewesen und war im Moment zu klein, um es zu spielen. Schwarz zog mit 151 bis 153 seine markierte Gruppe heraus und plante, später auf B zurückzukommen.
+
+Das Peep auf Weiß 154 war ein weiterer scharfer Zug.
+
+**Variante 150** (zu Weiß 148)
+
+[v5-150]
+
+Statt A (Weiß 148) auf 1 zu schneiden, funktioniert nicht.
+
+Schwarz kann bis 8 die Schnittsteine fangen. Verbindet Weiß auf Schwarz 6, ist Schwarz B eine Mausefalle.
+
+**Variante 151** (zu Weiß 150) – 11 auf 8
+
+[v5-151]
+
+Wie oben erwähnt, ist auch die Verteidigung auf Weiß 1 denkbar, doch dann ist Schwarz 12 Sente.
+
+Deshalb kann Schwarz auch 14 bis 18 in Sente spielen, bevor er mit 20 herauskommt.
+
+Schwarz ist mit dieser Entwicklung zufrieden.
+
+**Variante 152** (zu Weiß 150) – 11 auf 8
+
+[v5-152]
+
+Widersetzt sich Weiß mit 13, kann Schwarz bis Weiß 17 einen Ko-Kampf erzeugen.
+
+Für Schwarz ist das ein Picknick-Ko, und er hat um A herum einige Ko-Drohungen.
+
+**Variante 153** (zu Weiß 150)
+
+[v5-153]
+
+Versucht Weiß, den Zeitpunkt von 3 zu ändern, kann Schwarz trotzdem bis 12 ein Picknick-Ko in der Ecke erzeugen.
+
+Weiß 9 und 11 lassen sich in dieser Variante vertauschen.
+
+**Variante 154** (zu Weiß 150) – 13 auf 10
+
+[v5-154]
+
+Auch das Strecken auf Weiß 9 funktioniert nicht, weil Schwarz auf 10 einwerfen und mit 14 den Fangwettlauf gewinnen kann.
+
+**Variante 155** (zu Weiß 150)
+
+[v5-155]
+
+Sofort auf Schwarz 2 zu schneiden, ist leichtsinnig.
+
+Weiß kann die ganze schwarze Gruppe fangen, nachdem er auf Weiß 3 geschnitten und mit 9 angegriffen hat.
+
+**Variante 156** (zu Weiß 150)
+
+[v5-156]
+
+Verbindet Weiß einfach auf 1, kann Schwarz bis Schwarz 6 die markierten weißen Steine in einer Mausefalle fangen.
+
+Schlägt Weiß Schwarz 4 auf A, spielt Schwarz wieder auf 4 und schlägt sechs Steine zurück.
+
+**Variante 157** (zu Schwarz 151)
+
+[v5-157]
+
+Nach Weiß A (150 in der Partie) kann Schwarz, wann immer er will, mit den Zügen bis 9 in der Ecke leben.
+
+Das ist für Weiß frustrierend, weil er bereits mehrere Züge darauf verwendet hat, diesen Bereich zu verstärken.
+
+**Variante 158** (zu Schwarz 151)
+
+[v5-158]
+
+Selbst wenn Weiß auf das Atari auf Schwarz 5 verzichtet, kann Schwarz bis 11 immer noch leben, weil die Verteidigung auf Weiß 8 nötig ist.
+
+Spielt Weiß 8 auf Schwarz 9, macht Schwarz A bis E A und F zu Miai, sodass Weiß am Ende doch auf 8 verteidigen muss.
+
+**Variante 159** (zu Schwarz 151)
+
+[v5-159]
+
+Weiß kann nicht auf 2 verbinden, weil Schwarz bis 7 die markierten Schnittsteine fangen kann.
+
+**Variante 160** (zu Weiß 154)
+
+[v5-160]
+
+Nachdem Schwarz auf Schwarz A gesprungen ist (153 in der Partie), könnte Weiß mit 1 darauf spielen, die markierten Steine zu fangen.
+
+Schwarz opfert sie jedoch gern in Sente und kann als Nächstes mit 8 immer noch zurückkehren und leben.
+
+Statt Schwarz 8 sind auch B und C gute Fortsetzungen.
+
+## Spiele dringende Punkte vor großen Punkten
+
+**Diagramm 28** (Züge 155–158)
+
+[d5-28]
+
+Schwarz 155 war ein weiterer Fehler. Lee wollte die weißen Freiheiten besetzen, doch das war zu viel. Gu hatte nun eine großartige Chance, wieder aufzuholen, aber er vergab sie.
+
+Der weiße Schnitt auf 158 war sehr groß, weil er die markierten schwarzen Steine vollständig fing, doch im Zentrum weiterzuspielen, war dringend. Weiß 158 wurde am Ende zum Verlustzug.
+
+Der Unterschied zwischen dringenden und großen Punkten hängt gewöhnlich an den Möglichkeiten von Angriff und Verteidigung. Oben rechts geht es in diesem Stadium nur um Gebiet, doch im Zentrum ist die relative Stärke und Schwäche der Gruppen noch ungeklärt. Das heißt, die Initiative im Zentrum zu ergreifen, ist dringend.
+
+**Variante 161** (zu Schwarz 155)
+
+[v5-161]
+
+Schwarz sollte einfach auf 1 verbinden. Dann muss er später nicht noch einmal auf A verteidigen und kann Schwarz 3 und 5 spielen.
+
+Die Partie ist bereits gekippt, und Schwarz liegt auf Siegkurs. Er braucht in diesem Stadium keine Kunststücke zu vollführen, sondern nur stetig weiterzuspielen.
+
+**Variante 162** (zu Schwarz 155)
+
+[v5-162]
+
+Drückt Schwarz stattdessen auf 1, kann Weiß auf 2 Atari spielen.
+
+Als Nächstes sind A und B Miai, daher ist diese Variante für Schwarz ein Fehlschlag.
+
+**Variante 163** (zu Weiß 158)
+
+[v5-163]
+
+Statt die schwarze Gruppe oben rechts zu fangen, sollte Weiß mit 1 die markierten Schnittsteine retten.
+
+Die weißen Schnittsteine sind im Zentrum von entscheidender Bedeutung, weil sie die relative Stärke und Schwäche der Gruppen beeinflussen.
+
+Spielt Schwarz 2 bis 8, behält Weiß Sente und kann mit 9 nach oben rechts zurückkehren.
+
+Nach dieser Variante ist die Partie sehr knapp.
+
+**Variante 164** (zu Weiß 158)
+
+[v5-164]
+
+Der Schnitt mit Schwarz 2 funktioniert nicht, weil Weiß mit 3 bis 7 durchbrechen kann.
+
+Dieses Ergebnis ist für Weiß gut genug.
+
+**Variante 165** (zu Weiß 158)
+
+[v5-165]
+
+Auch das Blocken auf Schwarz 4 funktioniert nicht.
+
+Weiß 7 fängt die schwarzen Schnittsteine in einem Netz.
+
+Obwohl sich die Stellung dünn anfühlen mag, werden Sie feststellen, dass die markierten schwarzen Steine dem weißen Netz unmöglich entkommen können.
+
+**Variante 166** (zu Weiß 158)
+
+[v5-166]
+
+Der Schnitt mit Schwarz 2 und 4 ist auch nicht besser als die vorigen Varianten.
+
+Der Schnitt und das Gegen-Atari von Weiß 5 und 7 fesseln Schwarz, und Weiß kann bis 13 im Inneren leben.
+
+Diese Variante ist ein großer Erfolg für Weiß.
+
+## Spiele dick, wenn du gewinnst
+
+**Diagramm 29** (Züge 159–164)
+
+[d5-29]
+
+Schwarz war euphorisch, als er mit 161 und 163 die Schnittsteine fing.
+
+Danach waren die schwarzen Gruppen alle stark, und es gab keine Schwächen, um die man sich sorgen musste. Schwarz hatte endlich einen klaren Kurs zum Sieg abgesteckt und die Segel gesetzt.
+
+In Gote auf Weiß 164 zu verteidigen, war schmerzhaft, aber nötig. Das war eine schlechte Nachricht für Weiß.
+
+**Variante 167** (zu Weiß 164)
+
+[v5-167]
+
+Weiß kann seine Steine im Zentrum nicht verbinden, nachdem Schwarz im Zentrum dick und kraftvoll geworden ist.
+
+Weiß 1 und 3 sind sein bester Versuch, doch Schwarz kontert kräftig mit 2 bis 8. Nach Schwarz 8 sind A und B Miai (beachten Sie, dass A auch Sente ist, weil es Atari ist).
+
+Blockt Weiß statt Weiß 5 auf Schwarz 6, kann Schwarz mit dem Einwurf auf Weiß 5 Doppel-Atari spielen (Weiß kann nicht auf C schlagen, weil das eine Mausefalle ist).
+
+## Drohe aus der Ferne
+
+**Diagramm 30** (Züge 165–182)
+
+[d5-30]
+
+Das Kosumi auf Schwarz 165 warf der schwarzen Gruppe oben eine Rettungsleine zu, doch sein Hauptziel war, die markierten weißen Steine anzugreifen. Lässt sich eine Gruppe nicht fangen, ist es effizienter, aus der Ferne zu drohen. Schwarz vollendete mit 169 sein Gebiet im Zentrum, und nach Weiß 172 führte Schwarz auf dem Brett mit 13–14 Punkten. Für Weiß war es zu spät, die Partie noch zu drehen, weil die schwarzen Stellungen überall dick waren.
+
+**Variante 168** (zu Weiß 168)
+
+[v5-168]
+
+Versucht Weiß, mit 1 seine Steine im Zentrum zu retten, fängt Schwarz sie mit 2 und 4 trotzdem.
+
+Deshalb verteidigte Weiß auf Schwarz 2 (Weiß 168 in der Partie).
+
+**Variante 169** (zu Weiß 182)
+
+[v5-169]
+
+Beantwortet Weiß Schwarz A (181) mit Weiß 1, spielt Schwarz 2 bis 6.
+
+Schwarz liegt nun auf dem Brett mit etwa 15 Punkten vorn.
+
+## Man soll den Tag nicht vor dem Abend loben
+
+**Diagramm 31** (Züge 183–196) – 188, 194 auf a; 191 auf 185
+
+[d5-31]
+
+Obwohl Schwarz auf Siegkurs lag, konnte er es sich noch nicht leisten, sich zu entspannen. Nur weil die Partie praktisch vorbei ist, heißt das nicht, dass der Gegner es gemütlich angehen lässt. Passen Sie auf! Schwarz musste mit 185 Widerstand leisten.
+
+**Variante 170** (zu Schwarz 185)
+
+[v5-170]
+
+Schwarz kann sich nicht auf 1 zurückziehen.
+
+Weiß geht bis 6 zum Gegenangriff über, und die markierten schwarzen Steine werden gefangen.
+
+Das wäre für Schwarz eine tragische Art, die Partie zu verlieren.
+
+**Variante 171** (zu Weiß 196)
+
+[v5-171]
+
+Versucht Weiß, mit 1 das Ko zu beenden, macht Schwarz 4 die Punkte 6 und A zu Miai, und bis Schwarz 6 wird die weiße Ecke dem Erdboden gleichgemacht.
+
+## Nach Luft schnappen
+
+**Diagramm 32** (Züge 197–222) – 200, 206, 212 auf a; 203, 209 auf 197
+
+[d5-32]
+
+In diesem Stadium suchte Gu nach einer Stelle zum Aufgeben. Die weißen Steine hatten keinen Kampfgeist mehr, und Gu ebenso wenig.
+
+Er wusste bereits, dass der Schnitt auf Weiß 214 keine Ko-Drohung war, doch er konnte das Ko ohnehin nicht gewinnen.
+
+Wenn Profis aufgeben wollen, warten sie oft gern auf eine passende Stelle dafür. Dieser Brauch prüft das Lesen des Gegners und hilft den Spielern, ihren Geist zu beruhigen, dient aber auch der Erbauung der Go-Spieler, die die Partie später nachspielen. Stellen Sie es sich so vor, dass die Spieler eine offene Frage beantworten.
+
+**Variante 172** (zu Schwarz 205)
+
+[v5-172]
+
+Beseitigt Schwarz mit 1 das Ko, statt auf Weiß 2 zu verbinden (Schwarz 205 in der Partie), dreht Weiß mit 2 und 4 die Partie, indem er die markierten Steine fängt.
+
+Das wäre für Schwarz eine Katastrophe.
+
+**Variante 173** (zu Weiß 222) – 6 auf 3; 14 auf a; 15 auf b
+
+[v5-173]
+
+Selbst wenn Weiß einwirft und bis 7 auspresst, funktioniert es noch immer nicht.
+
+Nach Weiß 9 kann Schwarz mit 10 schneiden und den Fangwettlauf gewinnen, deshalb gab Gu in der Partie bei 223 auf.
+
+Schlägt Weiß statt Weiß 3 einfach auf 13, kann Schwarz auf Weiß 5 verteidigen, und Weiß kann keine zwei Augen machen.
+
+**Variante 174** (zu Weiß 222)
+
+[v5-174]
+
+Verteidigt Schwarz auf 2 (statt Weiß 3), kann Weiß nach dem Verbinden auf 3 den Fangwettlauf gewinnen.
+
+Denken Sie daran: Ein Auge gewinnt gegen kein Auge (meistens).
+
+## Lee Sedol beendet seine Niederlagenserie
+
+**Diagramm 33** (Zug 223)
+
+[d5-33]
+
+**223 Züge: Schwarz gewann durch Aufgabe.**
+
+Es war eine schwierige Partie für beide Spieler, doch für Gu war sie tragisch.
+
+Die Eröffnung bis Weiß 32 (A) verlief für beide Spieler flüssig, und Gu ging mit 38 (B) früh in Führung.
+
+Mit scharfem Spiel behauptete er seine Führung eine Weile, doch die schwarzen Taktiken unten links waren vorzüglich, und bis 73 (C) war die Partie wieder ausgeglichen.
+
+Schwarz 79 (D) war stumpf, und wir konnten sehen, dass Lee allmählich von der Höhe beeinträchtigt wurde.
+
+Das schwarze Atari auf 117 (E) war eine verzweifelte Überziehung, obwohl die Lage nicht schlimm genug war, um einen Zug auf Leben und Tod zu rechtfertigen. Gu hatte nach Schwarz E mehrere goldene Gelegenheiten, ließ sie sich aber durch die Finger gleiten.
+
+Es scheint, dass Gu Lis Konzentration um Weiß 140 (F) herum wirklich nachließ, und er spielte noch eine Reihe weiterer fragwürdiger Züge. Er hatte offensichtlich mit der großen Höhe in Shangri-La zu kämpfen, was sehr schade war.
+
+Schwarz 141 (G) war ein ausgezeichneter Zug, und Lees Spiel in der zweiten Hälfte der Partie war trotz der widrigen Bedingungen zäh und kraftvoll.
+
+Lee muss vor dieser Partie großen Druck verspürt haben, weil er im Vormonat bereits vier Partien in Folge gegen Gu verloren hatte. Mit diesem Sieg ging er wieder in Führung, mit bisher 3:2 im Match.
+
+Für Gu dagegen war das Ergebnis sehr unglücklich. Sein frühes Spiel in dieser Partie war unglaublich, und er kämpfte stark, bis er etwa zur Zeit von Schwarz E begann, Fehler zu machen.
+
+Manchen Teilen dieser Partie ist vielleicht schwer zu folgen. Die Steine flossen nicht so geschmeidig und klar, wie sie es gewöhnlich tun, wenn Lee und Gu gegeneinander spielen. Beide Spieler hatten mit den körperlichen Herausforderungen des Ortes zu kämpfen, doch wir können trotzdem viel lernen, wenn wir ihre Fehler analysieren.

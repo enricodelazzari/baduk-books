@@ -1,0 +1,253 @@
+# März (3): Dem Mutigen hilft das Glück
+
+**Diagramm 9** (Zug 38)
+
+[d3-9]
+
+Als Schwarz zu Schwarz A überging, bot er stillschweigend einen Tausch an. Weiß 38 nahm das Angebot energisch an.
+
+**Variante 48** (zu Weiß 38)
+
+[v3-48]
+
+Antwortet Weiß auf 1, spielt Schwarz 2 bis 6, und der Stein auf A könnte Schwarz helfen, die weiße Gruppe auf der rechten Seite anzugreifen.
+
+Das war Lees Plan, aber Gu hatte andere Vorstellungen.
+
+**Variante 49** (zu Weiß 38)
+
+[v3-49]
+
+Sich auf Weiß 1 zurückzuziehen, ist in diesem Fall zu ruhig. Sobald Schwarz mit 2 den vitalen Punkt besetzt, wird die weiße Gruppe schwach. Mit Weiß 3 und 5 durchzustoßen und zu schneiden, funktioniert nicht, weil Schwarz die Lage bis 8 meistern kann.
+
+Stünde der Abtausch von Schwarz A gegen Weiß 1 nicht auf dem Brett, könnte Weiß jetzt mit B Schwarz 4 fangen. In diesem Fall kann Weiß das nicht, und deshalb steckt er in Schwierigkeiten.
+
+Schneidet Weiß statt 5 auf B, so verbindet Schwarz auf Weiß 5 und macht C und D zu Miai.
+
+## Kämpfe um Sente
+
+**Diagramm 10** (Züge 39–43)
+
+[d3-10]
+
+Der weiße Schnitt mit 40 war ein starker Konter, und der Kampf wurde plötzlich kompliziert und heftig.
+
+Schwarz 43 sieht wie ein überzogener Zug aus, aber Lee hielt es vermutlich für unvermeidlich, so zu kämpfen. Es war zugleich ein Kampf um Sente, weil beide Spieler als Erste auf die linke Seite zurückkehren wollten.
+
+**Variante 50** (zu Schwarz 41)
+
+[v3-50]
+
+Gibt sich Schwarz mit 1 und 3 auf einen Kompromiss ein, nimmt Weiß mit 2 gern Sente und dringt in die linke Seite ein.
+
+Das ist zu einfach für Weiß.
+
+**Variante 51** (zu Schwarz 43)
+
+[v3-51]
+
+Nach Weiß A (42) kann Schwarz noch immer keinen Kompromiss mit 1 und 3 eingehen, weil Weiß auch hier Sente nimmt und links eindringt.
+
+Weiß kann außerdem später auf B eindringen, weil seine Gruppe unten rechts stabil ist.
+
+## Schwimme mit dem Strom
+
+**Diagramm 11** (Züge 44–57)
+
+[d3-11]
+
+Mit Weiß 44 und 46 verschärfte sich der Kampf weiter, und Schwarz 47 war der einzige Zug für Schwarz.
+
+Schwarz 47 und 49 wirkten im Gespann, und bis 57 folgten die Steine einer Einbahnstraße. Es gibt Momente, um sich zu wehren oder nach neuartigen Varianten zu suchen, aber es gibt auch Momente, in denen man einfach abwartet und mit dem Strom schwimmt.
+
+**Variante 52** (zu Schwarz 47)
+
+[v3-52]
+
+Schwarz kann es sich nicht leisten, die zwei markierten Steine mit 1 und 3 zu opfern, weil er das ganze Gebiet in der Ecke verliert und zur Entschädigung nicht genug Einfluss im Zentrum gewinnt.
+
+**Variante 53** (zu Schwarz 55)
+
+[v3-53]
+
+Verbindet Schwarz auf 1, um die Ecke zu fangen, spielt Weiß 2 bis 10.
+
+Schwarz kann mit A bis C einen Ko-Kampf beginnen, aber für Weiß ist es ein Picknick-Ko.
+
+Das ist ein schlechtes Ergebnis für Schwarz, daher vermied Lee es.
+
+**Variante 54** (zu Schwarz 57)
+
+[v3-54]
+
+Tauscht Schwarz 1 gegen Weiß 2 ab und verbindet dann auf Schwarz 3, ist der Einsetzzug auf Weiß 4 ein gutes Tesuji.
+
+Nach Weiß 6 kann Schwarz nicht auf A Atari spielen, weil ihm Freiheiten fehlen, und so steckt Schwarz in Schwierigkeiten.
+
+## Wehre dich mit einem Ko
+
+**Diagramm 12** (Züge 58–61)
+
+[d3-12]
+
+Wenn Sie sich in einer schwierigen Lage befinden, kann es eine wirkungsvolle Art der Gegenwehr sein, eine Ko-Form zu schaffen. Wie Sie unten sehen, kommt es dabei auf die genaue Art des Kos an. Schwarz 61 schuf eine flexible und widerstandsfähige Form.
+
+**Variante 55** (zu Schwarz 61)
+
+[v3-55]
+
+Beeilt sich Schwarz, die Ecke mit 1 und 3 zu fangen, kann Weiß mit 4 ein etwas anderes Ko herbeiführen.
+
+Dieses zweistufige Ko ist für Schwarz schwer auszufechten, weil in dieser Variante Weiß zuerst schlägt.
+
+Manchmal liegen Welten zwischen einem Ko, in dem man zuerst schlägt, und einem Ko, in dem man die erste Drohung finden muss.
+
+## Schließe Frieden, wenn du isoliert bist
+
+**Diagramm 13** (Züge 62–68)
+
+[d3-13]
+
+Weiß 62 bis 68 waren eine glänzende Taktik. Gu witterte den stählernen Geschmack der Gefahr in der Luft und ging einen Kompromiss ein. Weiß konnte noch immer auf A oder auf B ein Ko beginnen und blieb somit flexibel. Wie es Baltasar Gracián mit trockenem Witz im *Handorakel und Kunst der Weltklugheit* nahelegt: „Nichts gar zu fest ergreifen. Jeder Dumme ist fest überzeugt, und jeder fest Überzeugte ist dumm: je irriger sein Urteil, desto größer sein Starrsinn.“
+
+**Variante 56** (zu Weiß 62)
+
+[v3-56]
+
+Spielt Weiß 1, kann Schwarz 2 bis Weiß 7 abtauschen, bevor er auf Schwarz 8 blockt.
+
+Das führt zu einem komplizierten Fangwettlauf, der für Weiß riskant ist.
+
+Spielt Weiß 7 auf Schwarz 8, fängt Schwarz A die markierten Steine sauber.
+
+**Variante 57** (zu Weiß 62)
+
+[v3-57]
+
+Weiß kann mit 1 ein Ko beginnen, aber dafür ist es jetzt noch zu früh.
+
+Weiß hat nicht genug Ko-Drohungen, und diesmal darf Schwarz das Ko zuerst schlagen (anders als in Variante 55).
+
+Außerdem ist es ein zweistufiges Ko, das Schwarz begünstigt. Das heißt, dass Weiß drei Züge aufwenden muss, um das Ko zu beseitigen.
+
+Verbindet Weiß auf A, spielt Schwarz B bis D.
+
+**Variante 58** (zu Schwarz 63)
+
+[v3-58]
+
+Zieht sich Schwarz mit 1 zurück, kann Weiß mit der Folge bis Schwarz 5 in Sente leben.
+
+Denken Sie daran, dass Schwarz Weiß das Sente nicht überlassen will, weil dieser es nutzen wird, um in den Fuji einzudringen.
+
+**Variante 59** (zu Schwarz 63)
+
+[v3-59]
+
+Manche Leser fragen sich vielleicht, ob Schwarz seine markierten Steine mit 1 retten kann.
+
+Weiß kann Schwarz mit Weiß 2 und 4 einsperren, weil 6 Sente ist. Nach Weiß 6 sind A und B Miai.
+
+Versucht Schwarz, statt mit 5 durch Hinunterstrecken auf C mehr Freiheiten zu gewinnen, nimmt ihm Weiß einfach von außen die Freiheiten, beginnend mit 5. Weiß gewinnt den Fangwettlauf um eine Freiheit.
+
+**Variante 60** (zu Schwarz 65)
+
+[v3-60]
+
+Spielt Schwarz auf 1 Atari, statt wie in der Partie 65 zu spielen, kann Weiß 2 bis 12 spielen.
+
+Weiß 6 und 8 sind eine messerscharfe Kombination, und nach Weiß 12 steckt Schwarz in großen Schwierigkeiten, weil A und B Miai für Weiß sind.
+
+**Variante 61** (zu Weiß 66)
+
+[v3-61]
+
+Auf Weiß 1 zu strecken, ist nicht möglich.
+
+Schwarz 2 und 8 sind starke Züge, und setzt Weiß den Kampf mit der Folge bis 19 fort, gerät er in eine gefährliche Lage.
+
+Die markierten weißen Steine werden gefangen, und seine Gruppe in der Ecke unten rechts gerät ebenfalls in Schwierigkeiten.
+
+Außerdem gibt es einen Schnittpunkt auf A.
+
+## Hüte dich beim Steinefressen vor Verdauungsstörungen
+
+**Diagramm 14** (Züge 69–73)
+
+[d3-14]
+
+Schwarz tauschte das Atari mit 69 gegen Weiß 70 ab, um die Stellung so gut wie möglich zu stabilisieren. Er hatte jedoch keine Möglichkeit, mit nur einem Zug alles in Ordnung zu bringen, weil auf A und B schlechtes Aji zurückblieb.
+
+Schwarz 71 war der richtige Zug, um die markierten Steine anzugreifen, und äußerlich sah es so aus, als läge Schwarz in Führung. In Wirklichkeit war die Partie jedoch bereits günstig für Weiß.
+
+Wenn Sie Steine verschlingen wollen, müssen Sie sich vor einer solchen Lage hüten. Können Sie sie nicht vollständig verdauen, bleibt Ihnen ein flaues Gefühl im Magen, das Sie belastet.
+
+Weiß 72 war ein Sondierungszug, und das ruhige Strecken auf Schwarz 73 stellte klar, dass die Ecke schwarzes Gebiet war.
+
+**Variante 62** (zu Schwarz 69)
+
+[v3-62]
+
+Spielt Schwarz auf 1 Atari, beginnt Weiß mit 2 ein Ko.
+
+Obwohl Schwarz das Ko mit 5 gewinnen kann, holt sich Weiß mit 4 und 6 Entschädigung, und in der Ecke unten rechts rumort es immer noch.
+
+Weiß kann später auf A ein weiteres Ko beginnen, daher wird Schwarz bei dieser Variante mulmig.
+
+**Variante 63** (zu Weiß 72) – 5, 11, 17 auf 1; 8, 14, 20 auf 2
+
+[v3-63]
+
+Nach Schwarz 71 in der Partie ist es noch immer verfrüht, mit Weiß 1 einen Ko-Kampf zu beginnen.
+
+Weiß hat zu wenige Ko-Drohungen, und Schwarz hat noch örtliche Drohungen im Bereich von A.
+
+**Variante 64** (zu Weiß 72) – 7 auf a; 10 auf 4
+
+[v3-64]
+
+Weiß kann auch an 1 und 3 denken, was zu einem weiteren komplizierten Ko-Kampf führt.
+
+Weiß 11 ist ein kluger Zug, der ein Doppel-Ko schafft, und Schwarz muss das erste Ko mit 12 auflösen.
+
+Am Ende gewinnt Weiß das Ko, aber Schwarz kann zur Entschädigung zwei Züge hintereinander machen.
+
+Das Ergebnis bis Schwarz 16 ist für Schwarz spielbar, denn er kann die rechte Seite mit 12 stabilisieren und seine Dünne auf der linken Seite verringern.
+
+Das heißt, dass es zu früh ist, mit Weiß 1 ein Ko zu beginnen.
+
+**Variante 65** (zu Schwarz 73)
+
+[v3-65]
+
+Antwortet Schwarz auf Weiß A mit Schwarz 1, spielt Weiß 2 und 4, und nach Zügen wie B, C und D bleibt später etwas schlechtes Aji.
+
+Mit Schwarz 5 auf E zu schneiden, käme dem Plan von Weiß entgegen. Weiß würde mit D ein Ko beginnen, was für Schwarz ein ernstes Problem wäre.
+
+Die ruhige Antwort von Schwarz auf F (73) in der Partie war besser.
+
+## Umzingle mit Kraft kein Gebiet
+
+**Diagramm 15** (Züge 74–86)
+
+[d3-15]
+
+Weiß 78 hatte es darauf abgesehen, das Aji in der Ecke auszunutzen, und Schwarz 79 war interessant. Lee wollte nicht, dass Weiß Schwarz A in Sente fangen konnte, aber es ist nicht klar, ob der Abtausch von 79 gegen Weiß 80 gut für Schwarz war, weil Weiß dadurch noch kraftvoller wurde. Die lang erwartete weiße Invasion kam mit 86. Er nutzte seinen beträchtlichen Einfluss auf der oberen Seite (markiert), um einzudringen und zu kämpfen, statt unmittelbar Gebiet zu umzingeln.
+
+**Variante 66** (zu Weiß 86)
+
+[v3-66]
+
+Streckt Weiß mit 1, wird der Sprung auf Schwarz 2 zu einem ausgezeichneten vorbeugenden Zug, und Weiß verpasst seine Chance zur Invasion.
+
+Schwarz 2 reduziert außerdem behutsam den weißen Einfluss auf der oberen Seite.
+
+**Variante 67** (zu Weiß 86)
+
+[v3-67]
+
+Die meisten Spieler machen beim Lernen eine Phase durch, in der sie sich darauf konzentrieren, direkt Gebiet zu umzingeln. Solche Spieler sind vielleicht mit dem weißen Gebiet oben nach 1 bis 5 zufrieden, doch dies ist eine ineffiziente Strategie.
+
+Weiß erzielt keinen angemessenen Ertrag aus den vielen Steinen, die er oben investiert hat, und die schwarze Verstärkung mit 2 zu provozieren, ist ein hoher Preis für Weiß 1.
+
+Falls Sie daran zweifeln, vergleichen Sie diese Variante mit dem Ergebnis später in der Partie. Siehe zum Beispiel Diagramm 17.
