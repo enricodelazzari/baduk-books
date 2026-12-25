@@ -4,13 +4,19 @@
 
 Es ist nützlich zu wissen, dass man sich das Zentrum des Bretts gewöhnlich als den Himmel vorstellt, die Seite des Bretts dagegen als die Erde oder den Boden. Diese Vorstellung steckt in vielen Go-Begriffen, und sie zu kennen, kann beim Verständnis helfen.
 
+**Abtausch:** Auf jeden Zug, den Sie spielen, kann auch der Gegner einen Zug spielen. Jedes Paar aufeinanderfolgender Züge lässt sich also als ein Abtausch von Zügen auffassen. Im Allgemeinen wollen Sie bei den meisten Abtauschen ebenso viel (oder etwas mehr) gewinnen wie Ihr Gegner; Abtausche können also gut oder schlecht sein.
+
+Abtausch kann auch so verstanden werden wie in anderen Spielen, etwa im Schach – dass man eine *Gruppe* *fangen* lässt im Austausch dafür, eine andere Gruppe zu fangen. Mit anderen Worten: ein *Tausch*.
+
+**Affensprung:** Ein großer *Rösselsprung* von der zweiten *Linie* auf die erste. Gewöhnlich dem *Endspiel* vorbehalten.
+
 **Aji:** Das verborgene Potenzial, das in einer Stellung zurückbleibt und irgendwann Varianten ermöglichen kann. Meist bezeichnet Aji Möglichkeiten in Stellungen, die (oberflächlich betrachtet) schon geklärt zu sein scheinen. Im Japanischen heißt aji wörtlich „Geschmack“.
 
-**Fragen:** „Fragen“ heißt, einen Zug zu spielen, um zu sehen, wie der Gegner darauf antwortet, und so mehr zu erfahren. Siehe *Sondierungszug*.
+**Am Rand entlang (unten durch) verbinden:** *Verbinden* am Rand des Bretts entlang.
 
-**Lebendig:** Siehe *Leben*.
+**Anlegen/Anlegezug:** Ein Zug, der *Kontakt* mit einem gegnerischen Stein herstellt, indem man unmittelbar neben ihn setzt.
 
-**Eine andere Partie:** Eine Wendung, mit der Go-Kommentatoren anzeigen, dass die Züge einer Variante für beide Seiten spielbar sind, und zugleich allzu viele lange Abschweifungen vermeiden. So sagt der Go-Spieler: „Aber das ist eine andere Geschichte und soll ein andermal erzählt werden.“ (Michael Ende möge es verzeihen)
+**Anlehnen:** Eine Taktik, die Schwung aufbaut, indem man gegen eine nahe *Gruppe* *Druckzüge* spielt oder an sie *anlegt*, gewöhnlich um eine andere Gruppe anzugreifen.
 
 **Annäherung:** Einer gegnerischen *Gruppe* nahe kommen, ohne *Kontakt* herzustellen, meist in der Ecke oder an der Seite.
 
@@ -18,73 +24,7 @@ Es ist nützlich zu wissen, dass man sich das Zentrum des Bretts gewöhnlich als
 
 **Atari:** Die Lage, in der ein Stein oder eine *Kette* von Steinen nur noch eine *Freiheit* hat. Werden solche Steine nicht verteidigt, kann man sie *schlagen*, indem man einen Zug spielt, der ihre Freiheiten auf null bringt. Im Japanischen heißt es wörtlich „treffen“.
 
-**Anlegen/Anlegezug:** Ein Zug, der *Kontakt* mit einem gegnerischen Stein herstellt, indem man unmittelbar neben ihn setzt.
-
-**Lawine:** Ein poetischer Begriff, den der berühmte japanische Go-Autor Mihori Sho geprägt hat. Er bezeichnet eine Klasse von *Joseki*, die mit den Zügen 2 bis 6 von Variante 8 in Februar (1) beginnen. Wie in August (1) erwähnt, glich die Form, als Weiß sie zum ersten Mal spielte, weißem Schnee, der eine schwarze Bergwand hinabstürzt – daher der Name.
-
-**Bambusverbindung:** Eine Form aus zwei parallelen Steinpaaren (jedes durch *festes Strecken* entstanden) mit einer Linie Abstand. Ein deutliches Beispiel zeigt Variante 50 in Januar (3). Gewöhnlich kann die Bambusverbindung nicht geschnitten werden, weil das *Verbinden* auf der einen oder der anderen Seite *Miai* ist.
-
-**Basis:** Ein kleines *Gebiet* (oder mögliches Gebiet), das einer *Gruppe* *Augenraum* verschafft und sie so stabil macht.
-
-**Beule:** Ein *Hane*, das einen Ein-Punkt-*Sprung* in ein *Tigermaul* verwandelt. Solche Züge sind meist sehr gut, sodass der Punkt, an dem eine Beule gespielt werden kann, für beide Spieler ein *vitaler Punkt* ist. Ein Beispiel ist Weiß B in Variante 64 in August (3).
-
-**Stoßzug:** Ein *festes Strecken*, das *Kontakt* mit einem gegnerischen Stein herstellt. Zug 14 in Diagramm 6 in Juli (3) ist ein gutes Beispiel für einen Stoßzug.
-
-**Byo-yomi:** Partien bei Go-Turnieren werden gewöhnlich mit der Uhr gespielt, damit beide Spieler gleich viel Bedenkzeit haben. Die zugeteilte Zeit ist in Grundbedenkzeit und Byo-yomi unterteilt. Die Uhr eines Spielers läuft, wenn er am Zug ist. Spielt er seinen Zug, bleibt sie stehen, und die des Gegners läuft an.
-
-Hat ein Spieler seine gesamte Grundbedenkzeit verbraucht, beginnt für ihn das Byo-yomi – eine Art Verlängerung. Nicht selten sind es fünf Perioden von je einer Minute, wie im Jubango. Wer im Byo-yomi ist, sollte also jeden Zug in weniger als einer Minute zu spielen versuchen.
-
-Man kann sich fünf Byo-yomi-Perioden grob wie fünf Leben in einem Computerspiel vorstellen. Jedes Mal, wenn ein Spieler im Byo-yomi für einen Zug länger als eine Minute braucht, verliert er ein Leben. Verliert er alle Leben, hat er die Partie verloren. Byo-yomi ist ein japanischer Ausdruck, der wörtlich „Sekunden vorlesen“ bedeutet. Freier übersetzt heißt er Countdown.
-
-**Kappe:** Ein Zug, der einen oder zwei Punkte von einem gegnerischen Stein entfernt auf den Punkt gespielt wird, auf den der Gegner *springen* könnte. Solche Züge liegen meist näher am Zentrum des Bretts als der Stein, den sie bedecken, sodass man den Eindruck hat, sie versperrten den Weg ins Zentrum. In Variante 32 in August (2) sind Züge auf 3 oder A beide Beispiele dafür, Weiß B mit einer Kappe zu bedecken.
-
-**Schlagen und Fangen:** Steine vom Brett nehmen, nachdem man ihnen die *Freiheiten* genommen hat, oder eine *Gruppe* so umzingeln, dass sie *tot* ist.
-
-**Bargeld:** Festes *Gebiet*, das man „auf der Bank“ hat, im Gegensatz zur Aussicht auf den Ertrag einer Investition – die sich je nach Verlauf der Partie erfüllen mag oder auch nicht. *Moyo* und *Kraft* sind hier Beispiele für Investitionen.
-
 **Aufhalten:** Eine *Gruppe* durch eine *Annäherung* mit Nachdruck daran hindern, sich weiter zu *erweitern*, und ihre *Basis* beschneiden. Vergleiche *Zange*.
-
-**Chinesische Eröffnung/chinesischer Stil:** Eine Klasse von Eröffnungen, die sich durch einen Eckstein auf dem 3-4-Punkt zusammen mit einer *Erweiterung* vier oder fünf Punkte entlang der Seite auszeichnen. Beispiele zeigen Diagramm 6 in Januar (1) und Diagramm 3 in März (1).
-
-**Klammer:** Wenn ein gegnerischer Stein schon *Kontakt* mit einem eigenen Stein hat, ist eine Klammer ein Kontaktzug auf der anderen Seite dieses gegnerischen Steins, sodass er zwischen zwei eigenen Steinen eingezwängt ist. Der gegnerische Stein befindet sich dann in der Mitte eines Ein-Punkt-*Sprungs*. Schwarz 2 in Variante 47 in Juli (3) ist ein Beispiel. Wenn ein solcher Zug funktioniert, ist er ein *Tesuji*.
-
-**Verbinden:** Ein Zug, der zwei oder mehr Steine so miteinander verknüpft, dass sie nicht *geschnitten* werden können. Im weiteren Sinne bezeichnet der Begriff auch das lockere Zusammenfügen von Steinen auf eine Weise, die sich zwar technisch schneiden (oder *trennen*) lässt, aber nicht so, dass es dem Gegner im Augenblick besonderen Vorteil brächte.
-
-**Am Rand entlang (unten durch) verbinden:** *Verbinden* am Rand des Bretts entlang.
-
-**Kontakt:** Wenn ein Stein so neben einem gegnerischen Stein liegt, dass er eine von dessen *Freiheiten* besetzt, sagt man, er hat Kontakt mit ihm. Der Begriff gilt gewöhnlich nur für Steine, die waagerecht oder senkrecht (nicht diagonal) nebeneinanderliegen.
-
-**Kreuzschnitt:** Die ursprünglichste Form des *Schnitts*, bei der zwei gegnerische Diagonalzüge einander schneiden. Weiß A und 122 in Diagramm 23 in Mai (6) zeigen ein übersichtliches Beispiel eines Kreuzschnitts. Unter den richtigen Umständen ist der Kreuzschnitt ein *Tesuji*.
-
-**Schnitt:** Ein Zug, der zwei *Gruppen* daran hindert, sich zu verbinden, und das auf so kurze Entfernung, dass er dabei *Kontakt* mit beiden Gruppen hat. In Diagramm 5 in April (1) schneidet Schwarz 19 Weiß in zwei Gruppen (eine der beiden ist ein einzelner Stein).
-
-**Dame:** Ein neutraler Punkt zwischen gegnerischen Steinen, der nicht zu *Gebiet* gemacht werden kann. Im Japanischen bedeutet das Wort „nutzlos“.
-
-**Tot:** Der Zustand einer *Gruppe*, die nicht *leben* kann.
-
-**Zum Rand strecken:** Ein *festes Strecken* in Richtung des Brettrands.
-
-**Entwickeln:** Einer *Gruppe* Steine so hinzufügen, dass es einem taktischen Zweck dient. Zum Beispiel *weglaufen*, *erweitern*, um eine *Basis* zu bilden, ein *Moyo* ausdehnen oder *Kraft* ansammeln.
-
-**Diagonalzug:** Ein Zug, der diagonal neben einen eigenen Stein gesetzt wird. Weiß 3 in Variante 3 in Januar (1) ist ein Beispiel für einen Diagonalzug im Verhältnis zu Weiß 1. Auch der japanische Ausdruck *Kosumi* wird für den Diagonalzug verwendet.
-
-**Drache:** Eine große *Gruppe*. Gewöhnlich muss ein Drache im Bereich des Zentrums *leben*, womöglich indem er andere Steine *fängt*.
-
-**Kloß:** Ein Klumpen eigener Steine, der sehr ineffizient ist. Ein Quadrat aus einer *Kette* von vier Steinen ist ein Beispiel.
-
-**Elefantenschritt:** Ein doppelter *Diagonalzug*, ähnlich einem Ein-Punkt-*Sprung* in diagonaler Richtung. Im westlichen Schach gibt es den Läufer, der diagonal zieht. Im chinesischen Schach (Xiangqi) heißt die entsprechende Figur von Schwarz „xiang“, das bedeutet Elefant. Diese Figur kann nur diagonal ziehen, immer zwei Felder weit. Wird eine Gruppe mit einer *Form* *entwickelt*, die der Zugweise des Elefanten im chinesischen Schach zu gleichen scheint, spricht man im Go von einem Elefantenschritt. In Januar (5) finden Sie bei Diagramm 22 eine Erklärung des Elefantenschritts.
-
-**Eckabschluss, Abschluss/Einkreisung:** Eine Formation, die den Raum in der Ecke beherrschen soll, oder das Umzingeln einer Gruppe.
-
-**Endspiel:** Die letzte Phase der Partie, in der die Stellungen weitgehend geklärt sind und die meisten verbleibenden Züge darin bestehen, die Grenzen des eigenen Gebiets etwas auszudehnen oder die des Gegners zurückzudrängen. Solche Züge nennt man Endspielzüge.
-
-**Entkommen:** Dem *Fangen* entgehen, indem man ins Zentrum *wegläuft*, womöglich nachdem man aus einer versuchten *Einkreisung* ausgebrochen ist.
-
-**Abtausch:** Auf jeden Zug, den Sie spielen, kann auch der Gegner einen Zug spielen. Jedes Paar aufeinanderfolgender Züge lässt sich also als ein Abtausch von Zügen auffassen. Im Allgemeinen wollen Sie bei den meisten Abtauschen ebenso viel (oder etwas mehr) gewinnen wie Ihr Gegner; Abtausche können also gut oder schlecht sein.
-
-Abtausch kann auch so verstanden werden wie in anderen Spielen, etwa im Schach – dass man eine *Gruppe* *fangen* lässt im Austausch dafür, eine andere Gruppe zu fangen. Mit anderen Worten: ein *Tausch*.
-
-**Erweitern/Erweiterung:** Ein Zug nahe dem Brettrand, der in Beziehung zu einer anderen eigenen *Gruppe* steht, die in der Nähe an der Seite oder in der Ecke liegt. Erweiterungen werden meist auf der dritten oder vierten *Linie* gespielt und dienen dazu, eine *Basis* zu sichern oder ein *Moyo* auszudehnen. Gewöhnlich reichen Erweiterungen zwischen einem und fünf Punkten von der Gruppe weg, zu der sie gehören. Erweiterungen, die weiter als fünf Punkte reichen, sind schwer zu halten, weil der Gegner oft eindringen und innerhalb Ihrer Erweiterung seine eigene bilden kann. Manche Spieler betrachten Erweiterungen von mehr als fünf Punkten gar nicht als Erweiterungen.
 
 **Auge:** Ein kleines *Gebiet*, ganz umschlossen von einer lückenlos *verbundenen* Gruppe von Steinen. Solche Gebiete bieten *Freiheiten*, die schwer zu nehmen sind. Wenn eine *Gruppe* zwei unabhängige Augen hat (oder sie bei Bedarf bilden kann), kann sie nie geschlagen werden, weil sie dort, wo ihre Augen sind, stets mindestens zwei *Freiheiten* hat, die man nicht nehmen kann. Von solchen Gruppen sagt man, sie sind *lebendig*. In Variante 42 in April (2) bildet Schwarz ein vollständiges Auge, nachdem er den weißen Stein auf A geschlagen hat.
 
@@ -92,59 +32,131 @@ Abtausch kann auch so verstanden werden wie in anderen Spielen, etwa im Schach �
 
 **Augenraum:** Ein kleiner Bereich von *Gebiet* (gewöhnlich drei Punkte oder mehr), in dem eine *Gruppe* im Idealfall zwei *Augen* bilden kann.
 
-**Falsches Auge:** Ein Punkt, der oberflächlich wie ein *Auge* aussieht, aber irgendwann gefüllt werden muss, um dem *Fangen* zu entgehen.
+**Auspressen:** Eine *Opfer*-Taktik, die eine gegnerische *Gruppe* zu einem *Kloß* zusammenpresst oder die in Sente die äußeren *Freiheiten* des Gegners füllt, indem sie einen Fangwettlauf ausnutzt. Die zweite Spielart der Taktik holt aus *toten* Steinen noch eine Entschädigung heraus.
 
-**Kampf:** Eine fein ausbalancierte (und meist komplizierte) Verhandlung in einer Stellung, die noch nicht *stabil* ist.
+**Bambusverbindung:** Eine Form aus zwei parallelen Steinpaaren (jedes durch *festes Strecken* entstanden) mit einer Linie Abstand. Ein deutliches Beispiel zeigt Variante 50 in Januar (3). Gewöhnlich kann die Bambusverbindung nicht geschnitten werden, weil das *Verbinden* auf der einen oder der anderen Seite *Miai* ist.
 
-**Fliegen:** Das Verb für das Spielen eines *Rösselsprungs*. Es stammt vom chinesischen Ausdruck „fei“, der fliegen bedeutet.
+**Bargeld:** Festes *Gebiet*, das man „auf der Bank“ hat, im Gegensatz zur Aussicht auf den Ertrag einer Investition – die sich je nach Verlauf der Partie erfüllen mag oder auch nicht. *Moyo* und *Kraft* sind hier Beispiele für Investitionen.
 
-**Fußfeger:** Ein *Rösselsprung* zum Brettrand hin, der die *Basis* des Gegners untergraben soll.
+**Basis:** Ein kleines *Gebiet* (oder mögliches Gebiet), das einer *Gruppe* *Augenraum* verschafft und sie so stabil macht.
+
+**Beule:** Ein *Hane*, das einen Ein-Punkt-*Sprung* in ein *Tigermaul* verwandelt. Solche Züge sind meist sehr gut, sodass der Punkt, an dem eine Beule gespielt werden kann, für beide Spieler ein *vitaler Punkt* ist. Ein Beispiel ist Weiß B in Variante 64 in August (3).
+
+**Biegung:** Wie ein *Hane*, aber fest *verbunden*, sodass weder ein *Schnitt* noch ein *Peep* möglich ist. Eine Biegung ist sehr *dick* und stark, schafft eigenes Potenzial und begrenzt das des Gegners. Die *Form* bilden Schwarz 14, 16 und 18 in Variante 96 in Januar (4).
 
 **Blüte:** Die *Form*, die entsteht, wenn man mit vier Steinen einen Stein schlägt. Blüten, auch Ponnuki genannt, können sehr *kraftvoll* sein.
 
-**Zwangszug:** Ein beiläufiger *Abtausch* in *Sente*, der dem Spieler, der ihn einleitet, mehr nützt.
+**Byo-yomi:** Partien bei Go-Turnieren werden gewöhnlich mit der Uhr gespielt, damit beide Spieler gleich viel Bedenkzeit haben. Die zugeteilte Zeit ist in Grundbedenkzeit und Byo-yomi unterteilt. Die Uhr eines Spielers läuft, wenn er am Zug ist. Spielt er seinen Zug, bleibt sie stehen, und die des Gegners läuft an.
 
-**Rahmen:** Ein großer Bereich mit Potenzial, in der Eröffnung mit (meist einzelnen) Steinen derselben Farbe skizziert. Viele englischsprachige Go-Spieler benutzen dafür den japanischen Ausdruck *Moyo*, obwohl Moyo auch noch andere Bedeutungen hat.
+Hat ein Spieler seine gesamte Grundbedenkzeit verbraucht, beginnt für ihn das Byo-yomi – eine Art Verlängerung. Nicht selten sind es fünf Perioden von je einer Minute, wie im Jubango. Wer im Byo-yomi ist, sollte also jeden Zug in weniger als einer Minute zu spielen versuchen.
+
+Man kann sich fünf Byo-yomi-Perioden grob wie fünf Leben in einem Computerspiel vorstellen. Jedes Mal, wenn ein Spieler im Byo-yomi für einen Zug länger als eine Minute braucht, verliert er ein Leben. Verliert er alle Leben, hat er die Partie verloren. Byo-yomi ist ein japanischer Ausdruck, der wörtlich „Sekunden vorlesen“ bedeutet. Freier übersetzt heißt er Countdown.
+
+**Chinesische Eröffnung/chinesischer Stil:** Eine Klasse von Eröffnungen, die sich durch einen Eckstein auf dem 3-4-Punkt zusammen mit einer *Erweiterung* vier oder fünf Punkte entlang der Seite auszeichnen. Beispiele zeigen Diagramm 6 in Januar (1) und Diagramm 3 in März (1).
+
+**Dame:** Ein neutraler Punkt zwischen gegnerischen Steinen, der nicht zu *Gebiet* gemacht werden kann. Im Japanischen bedeutet das Wort „nutzlos“.
+
+**Diagonalzug:** Ein Zug, der diagonal neben einen eigenen Stein gesetzt wird. Weiß 3 in Variante 3 in Januar (1) ist ein Beispiel für einen Diagonalzug im Verhältnis zu Weiß 1. Auch der japanische Ausdruck *Kosumi* wird für den Diagonalzug verwendet.
+
+**Dick/Dicke:** Dick nennt man eine Stellung, die stark und schwer (oder gar nicht) anzugreifen ist – eine Stellung mit wenigen Schwächen, die man ausnutzen könnte. Dicke *Gruppen* können weder geschnitten noch leicht bedroht werden. In dicke Gebiete kann man nicht erfolgreich *eindringen* (außer vielleicht mit einem *Ko*). Dicke ist die Eigenschaft, dick zu sein, und ein anderes Wort für *Kraft*.
+
+**Drache:** Eine große *Gruppe*. Gewöhnlich muss ein Drache im Bereich des Zentrums *leben*, womöglich indem er andere Steine *fängt*.
+
+**Drücken:** Ein *festes Strecken*, das mit gegnerischen Steinen in *Kontakt* kommt und dabei meist irgendeine Schwäche aufdeckt. „Von hinten drücken“ heißt, gegen eine andere Gruppe so zu drücken, dass sie vor einem *weiterlaufen* kann.
+
+**Druckzug:** Eine Technik, die eine gegnerische *Gruppe* in eine bestimmte Richtung zu zwingen sucht, meist zum Brettrand hin. Gewöhnlich soll ein Druckzug ein *Moyo* reduzieren, eine schwache Gruppe unterstützen, *Kraft* zur Verwendung anderswo ansammeln (*Anlehnen*) oder *fangen*. Das häufigste Beispiel ist der *Schulterzug*, wie ihn Schwarz 2 in Variante 20 in Januar (1) zeigt.
+
+**Dünn:** Das Gegenteil von *dick*. Dünne *Gruppen* lassen sich leicht trennen und ausnutzen. Dünne ist die Eigenschaft, dünn zu sein.
+
+**Eckabschluss, Abschluss/Einkreisung:** Eine Formation, die den Raum in der Ecke beherrschen soll, oder das Umzingeln einer Gruppe.
+
+**Eine andere Partie:** Eine Wendung, mit der Go-Kommentatoren anzeigen, dass die Züge einer Variante für beide Seiten spielbar sind, und zugleich allzu viele lange Abschweifungen vermeiden. So sagt der Go-Spieler: „Aber das ist eine andere Geschichte und soll ein andermal erzählt werden.“ (Michael Ende möge es verzeihen)
+
+**Eine Flagge hissen:** Das *Entwickeln* einer *Basis* im Zentrum, wie es ab Diagramm 15 in Februar (3) erklärt wird.
+
+**Einen Diagonalzug spielen:** Die Verbform zum *Diagonalzug*.
+
+**Einfluss:** Die Fähigkeit von Steinen, auf das Spiel anderswo zu wirken. Wie weit, hängt von der Stärke des Einflusses ab. Man kann sich den Einfluss als ein Feld vorstellen, das *kraftvolle* Steine über das Brett ausstrahlen und das allmählich an Stärke abnimmt.
+
+**Einflusssphäre:** Der Raum, auf den der *Einfluss* eines Spielers wirkt und in dem er seine *Kraft* ausüben kann.
+
+**Einschließen:** Eine Gruppe so umzingeln, dass sie (im Allgemeinen) am Brettrand gefangen sitzt und um ihr *Leben* ringen muss.
+
+**Einwurf:** Das *Opfer* eines einzelnen Steins, der auf den *vitalen Punkt* des Gegners gesetzt wird, um dessen *Form* zu verunstalten und (oft scharf) anzugreifen.
+
+**Eisensäule:** Ein *festes Strecken* auf der dritten und vierten *Linie* – meist mit dem Ziel, ein *Moyo* zu schützen und/oder einen *Eindringling* anzugreifen.
+
+**Elefantenschritt:** Ein doppelter *Diagonalzug*, ähnlich einem Ein-Punkt-*Sprung* in diagonaler Richtung. Im westlichen Schach gibt es den Läufer, der diagonal zieht. Im chinesischen Schach (Xiangqi) heißt die entsprechende Figur von Schwarz „xiang“, das bedeutet Elefant. Diese Figur kann nur diagonal ziehen, immer zwei Felder weit. Wird eine Gruppe mit einer *Form* *entwickelt*, die der Zugweise des Elefanten im chinesischen Schach zu gleichen scheint, spricht man im Go von einem Elefantenschritt. In Januar (5) finden Sie bei Diagramm 22 eine Erklärung des Elefantenschritts.
+
+**Endspiel:** Die letzte Phase der Partie, in der die Stellungen weitgehend geklärt sind und die meisten verbleibenden Züge darin bestehen, die Grenzen des eigenen Gebiets etwas auszudehnen oder die des Gegners zurückzudrängen. Solche Züge nennt man Endspielzüge.
+
+**Entkommen:** Dem *Fangen* entgehen, indem man ins Zentrum *wegläuft*, womöglich nachdem man aus einer versuchten *Einkreisung* ausgebrochen ist.
+
+**Entwickeln:** Einer *Gruppe* Steine so hinzufügen, dass es einem taktischen Zweck dient. Zum Beispiel *weglaufen*, *erweitern*, um eine *Basis* zu bilden, ein *Moyo* ausdehnen oder *Kraft* ansammeln.
+
+**Eröffnung:** Die Anfangsphase der Partie, in der die Spieler gewöhnlich ihre Ansprüche auf Bereiche mit großem Potenzial abstecken.
+
+**Erweitern/Erweiterung:** Ein Zug nahe dem Brettrand, der in Beziehung zu einer anderen eigenen *Gruppe* steht, die in der Nähe an der Seite oder in der Ecke liegt. Erweiterungen werden meist auf der dritten oder vierten *Linie* gespielt und dienen dazu, eine *Basis* zu sichern oder ein *Moyo* auszudehnen. Gewöhnlich reichen Erweiterungen zwischen einem und fünf Punkten von der Gruppe weg, zu der sie gehören. Erweiterungen, die weiter als fünf Punkte reichen, sind schwer zu halten, weil der Gegner oft eindringen und innerhalb Ihrer Erweiterung seine eigene bilden kann. Manche Spieler betrachten Erweiterungen von mehr als fünf Punkten gar nicht als Erweiterungen.
+
+**Falsches Auge:** Ein Punkt, der oberflächlich wie ein *Auge* aussieht, aber irgendwann gefüllt werden muss, um dem *Fangen* zu entgehen.
+
+**Fliegen:** Das Verb für das Spielen eines *Rösselsprungs*. Es stammt vom chinesischen Ausdruck „fei“, der fliegen bedeutet.
+
+**Form:** Das Muster, in dem eine *Gruppe* von Steinen angeordnet ist, wobei es sowohl auf die Beziehungen zwischen den eigenen Steinen (innerhalb der Gruppe) ankommt als auch darauf, wie nahe gegnerische Steine auf sie wirken können. Der Begriff der Form überschneidet sich mit dem *Haengma*, betrachtet Go aber auf eine statischere Weise. „Gute Form“ schützt ihre eigenen *vitalen Punkte* wirkungsvoll, hat meist Potenzial für *Augen* und ist entweder *verbunden* oder beweglich. Schlechte Form ist ineffizient, *schwer* oder brüchig (oder kann dazu gezwungen werden).
+
+**Form machen:** Die *Form* einer *Gruppe* in Ordnung bringen, als Teil des Umgangs mit dieser Gruppe.
+
+**Fragen:** „Fragen“ heißt, einen Zug zu spielen, um zu sehen, wie der Gegner darauf antwortet, und so mehr zu erfahren. Siehe *Sondierungszug*.
+
+**Freiheit:** Ein unbesetzter Punkt unmittelbar neben einem Stein oder einer *Kette* von Steinen. Vollständig *verbundene* Steine (die also nicht geschnitten werden können) teilen sich ihre Freiheiten. Steine ohne Freiheiten werden *geschlagen* und vom Brett genommen.
 
 **Fuseki:** Der japanische Name für die *Eröffnung*. Siehe Eröffnung.
 
+**Fußfeger:** Ein *Rösselsprung* zum Brettrand hin, der die *Basis* des Gegners untergraben soll.
+
+**Gebiet:** Die freien Punkte, die ein Spieler vollständig beherrscht, nachdem er sie mit Steinen umschlossen hat. Anders als das *Moyo*, das nur mögliches Gebiet ist, kann wirkliches Gebiet gewöhnlich nicht gestört werden (außer mit übernatürlichen Taktiken wie dem *Ko*).
+
+**Geradeaus weiterlaufen:** Ein bildlicher Ausdruck für das Spielen eines *festen Streckens*.
+
 **Gote:** Ein Zug, der dem Gegner das *Sente* überlässt. Gote ist nicht unbedingt schlecht und kann dazu führen, dass man später wieder Sente nimmt.
+
+**Grabstein-Auspressen:** Eine kraftvolle Taktik des *Auspressens*, die nur ganz am Brettrand möglich ist und so heißt, weil die entstehende Form einem Grabstein japanischer Art gleicht. Dabei opfert man zuerst zwei Steine und dann noch einen und bringt so die *Form* des Gegners zum Einsturz. Ein Beispiel zeigt Variante 31 in Juli (2).
 
 **Gruppe:** Eine Ansammlung von einem oder mehreren (möglicherweise locker) verbundenen Steinen derselben Farbe. Manche nennen eine *Kette* eine Gruppe, besonders beim Unterrichten von Anfängern, doch meist wird „Gruppe“ im weiteren, hier erklärten Sinne gebraucht.
 
 **Haengma:** Eine örtliche Technik, eine *Gruppe* zu *entwickeln*. Haengma ist ein koreanischer Ausdruck, der wörtlich „laufendes Pferd“ bedeutet (ein Pferd ist eine Gruppe). Diese dynamische Auffassung des Spiels stellt sich vor, dass Gruppen sich bewegen, während ihnen Steine hinzugefügt werden. Grundbeispiele für Haengma sind der *Sprung*, der *Rösselsprung* und das *Hane*. Haengma kann gut oder schlecht sein. Gutes Haengma bringt die Schnelligkeit der Bewegung und die Festigkeit der Verbindung im örtlichen Zusammenhang wirkungsvoll ins Gleichgewicht.
 
-**Vorgabe:** Sind die Spieler nicht gleich stark, so nennt man es Vorgabe, wenn der schwächere Spieler mehrere Steine setzen darf, bevor der stärkere zieht (oder wenn das *Komi* angepasst wird). Manche Regeln verlangen, dass die Vorgabesteine auf *Sternpunkte* gesetzt werden.
-
 **Hane:** Wenn eine gegnerische *Gruppe* schon *Kontakt* mit einem eigenen Stein hat, ist ein Hane ein *Diagonalzug*, der dieser gegnerischen Gruppe eine weitere Freiheit nimmt. Solche Züge scheinen sich oft vor dem Gegner herumzubiegen und hindern ihn daran, in gerader Linie *weiterzulaufen*. Beispiele: Schwarz 47 in Diagramm 16 in Januar (3) und Weiß 74 in Diagramm 20 in Februar (3).
 
 **Hängende Verbindung:** Eine Technik des *Verbindens*, die ein *Tigermaul* benutzt, um einen *Schnittpunkt* zu schützen.
 
-**Kopfstoß:** Ein anschaulicheres Synonym für *Stoßzug*.
-
-**Schwer:** Steine, die unbeweglich und schwer zu handhaben sind (z. B. durch *Stabilisieren*, *Opfern* oder *Herauskommen*). Solche Steine sind meist schwach, und der Umgang mit ihnen wird zur Last. Je mehr Steine zu einer Stellung hinzukommen, desto schwieriger wird es, sie aufzugeben. Auch andere Lagen, die eine Last darstellen, kann man als schwer bezeichnen, etwa ein wichtiges *Ko*, das schwer zu handhaben ist, oder ein allzu langsames *Haengma*.
+**Herauskommen:** Eine *Gruppe* ins Zentrum *entwickeln*, um nicht umzingelt zu werden und/oder um gegnerische Gruppen zu *trennen*.
 
 **Hoch:** Steine, die näher am Zentrum liegen. Besonders Steine auf der vierten *Linie* werden in der Eröffnung oft als hoch bezeichnet.
 
 **Honte:** Ein bodenständiger Zug, der eine Stellung vereinfacht, indem er Schwächen beseitigt, bevor sie zum Problem werden können.
 
-**Pferdekopf:** Ein Dreieck aus zwei großen *Rösselsprüngen*, dessen Grundseite ein Ein-Punkt-*Sprung* ist. Siehe Variante 15 in Januar (1).
-
-**Einfluss:** Die Fähigkeit von Steinen, auf das Spiel anderswo zu wirken. Wie weit, hängt von der Stärke des Einflusses ab. Man kann sich den Einfluss als ein Feld vorstellen, das *kraftvolle* Steine über das Brett ausstrahlen und das allmählich an Stärke abnimmt.
-
 **Invasion:** Ein Zug, der tief in das *Moyo* des Gegners vorstößt, in der Absicht, dort zu *leben* oder ins Zentrum zu *entkommen*.
-
-**Eisensäule:** Ein *festes Strecken* auf der dritten und vierten *Linie* – meist mit dem Ziel, ein *Moyo* zu schützen und/oder einen *Eindringling* anzugreifen.
 
 **Joseki:** Eine örtliche Zugfolge, die als ausgeglichen für beide Spieler gilt. Joseki-Folgen werden mit der Zeit von starken Spielern ausgearbeitet und entwickeln sich oft weiter, wenn bessere Züge entdeckt werden. Die meisten, aber nicht alle Joseki betreffen die Ecke.
 
-**Sprung:** Ein Zug, der *entwickelt*, indem er einen oder zwei Punkte von einem anderen eigenen Stein entfernt gespielt wird, waagerecht oder senkrecht, in gerader Linie. Weiß 1 und 3 in Variante 60 in August (3) bilden einen Ein-Punkt-Sprung (ebenso Schwarz 2 und 4 in derselben Variante). In Variante 2 in Januar (1) sehen Sie von Schwarz 2 zu Schwarz 4 ein Beispiel für einen Zwei-Punkt-Sprung.
-
 **Kadoban:** Eine Partie, die ein Match entscheidet, oder eine Partie, in der einem Spieler die Zurückstufung droht (mit geänderter Vorgabe als Folge).
+
+**Kampf:** Eine fein ausbalancierte (und meist komplizierte) Verhandlung in einer Stellung, die noch nicht *stabil* ist.
+
+**Kappe:** Ein Zug, der einen oder zwei Punkte von einem gegnerischen Stein entfernt auf den Punkt gespielt wird, auf den der Gegner *springen* könnte. Solche Züge liegen meist näher am Zentrum des Bretts als der Stein, den sie bedecken, sodass man den Eindruck hat, sie versperrten den Weg ins Zentrum. In Variante 32 in August (2) sind Züge auf 3 oder A beide Beispiele dafür, Weiß B mit einer Kappe zu bedecken.
+
+**Keil:** Eine Taktik, die zwischen gegnerische Steine hineinfährt, als Teil einer Zugfolge, die schneidet (oder zu schneiden droht). Ein Beispiel ist das Spielen auf den mittleren Punkt eines gegnerischen Ein-Punkt-*Sprungs*, wie es Schwarz 107 in Diagramm 15 in September (4) zeigt.
+
+**Kette:** Zwei oder mehr eigene Steine, die buchstäblich entlang den Linien des Bretts *verbunden* sind und sich ihre *Freiheiten* teilen.
 
 **Kick:** Ein *Diagonalzug*, der an einen einzelnen gegnerischen Stein *anlegt*, etwa um ihn *schwer* oder *überkonzentriert* zu machen.
 
-**Rösselsprung:** Ein Zug, der in L-Form *entwickelt*, so wie der Springer im westlichen Schach zieht. Schwarz 3 und 5 in Diagramm 2 in Juli (1) sind ein Beispiel für den gewöhnlichen Rösselsprung, der in der einen Richtung einen Punkt überspringt und in der anderen um eine Linie versetzt ist. Der große Rösselsprung überspringt zwei Punkte, der riesige Rösselsprung drei.
+**Klammer:** Wenn ein gegnerischer Stein schon *Kontakt* mit einem eigenen Stein hat, ist eine Klammer ein Kontaktzug auf der anderen Seite dieses gegnerischen Steins, sodass er zwischen zwei eigenen Steinen eingezwängt ist. Der gegnerische Stein befindet sich dann in der Mitte eines Ein-Punkt-*Sprungs*. Schwarz 2 in Variante 47 in Juli (3) ist ein Beispiel. Wenn ein solcher Zug funktioniert, ist er ein *Tesuji*.
+
+**Kloß:** Ein Klumpen eigener Steine, der sehr ineffizient ist. Ein Quadrat aus einer *Kette* von vier Steinen ist ein Beispiel.
+
+**Kneifzug:** Das Setzen eines *Keils* in die eine oder die andere Seite eines *Diagonalzugs*, mit der Drohung zu schneiden. Auch „Winkelkeil“ genannt.
 
 **Ko:** Eine Lage, in der zwei einander gegenüberliegende *Tigermäuler* (oder ähnliche Formen) abwechselnd immer wieder einen einzelnen Stein *schlagen*. Damit die Partie nicht endlos weitergeht, ist es nicht erlaubt, in einem Ko sofort zurückzuschlagen (auf eine Weise, die genau die frühere Brettstellung wiederholen würde).
 
@@ -154,148 +166,136 @@ Wenn Ihr Gegner das Ko schlägt, müssen Sie also einen Zug lang anderswo spiele
 
 **Komi:** Eine feste Zahl von Punkten, die (gewöhnlich) Weiß erhält, als Ausgleich dafür, dass Schwarz den ersten Zug hat.
 
+**Kontakt:** Wenn ein Stein so neben einem gegnerischen Stein liegt, dass er eine von dessen *Freiheiten* besetzt, sagt man, er hat Kontakt mit ihm. Der Begriff gilt gewöhnlich nur für Steine, die waagerecht oder senkrecht (nicht diagonal) nebeneinanderliegen.
+
+**Kopfstoß:** Ein anschaulicheres Synonym für *Stoßzug*.
+
 **Kosumi:** Siehe *Diagonalzug*.
 
-**Treppe:** Eine Grundtechnik zum *Fangen* von Steinen, bei der man wiederholt in einem treppenartigen Muster Atari spielt, bis die gegnerische Gruppe den Brettrand erreicht und ihr die *Freiheiten* ausgehen. Erfahrene Spieler spielen Treppen selten zu Ende.
+**Kraft:** Bezeichnet die Fähigkeit von Steinen, auf die Steine um sie herum und möglicherweise auf andere Teile des Bretts *Einfluss* auszuüben. Man kann sich Kraft auch als in den Steinen angesammelte Energie vorstellen. Diese Energie kann durch Angreifen, Eindringen und Kämpfen freigesetzt und dabei in *Gebiet* verwandelt werden. Für uns sind Steine kraftvoll, wenn sie gut verbunden sind, wenige Schwächen haben und reich an möglichen *Augen* sind. Mit anderen Worten: wenn sie stark sind.
 
-**Treppenbrecher:** Ein Zug, der eine *Treppe* stören soll, indem er einen Stein in ihren Weg setzt; oft führt das zu einem *Tausch*.
+**Kredit:** Wenn man in einer *nicht stabilen* Stellung *Tenuki* spielt, um zu *kämpfen*, aber irgendwann zurückkehren muss, um die ursprüngliche Stellung zu verteidigen, nennt man das „einen Kredit aufnehmen“. Eine solche Strategie kann berechtigt sein, ist aber oft schwer zu handhaben, denn um zurückzukehren und zu verteidigen (den Kredit zurückzuzahlen), muss man womöglich schließlich den Kampf aufgeben und dem Gegner dort zwei Züge hintereinander lassen.
 
-**Anlehnen:** Eine Taktik, die Schwung aufbaut, indem man gegen eine nahe *Gruppe* *Druckzüge* spielt oder an sie *anlegt*, gewöhnlich um eine andere Gruppe anzugreifen.
+**Kreuzschnitt:** Die ursprünglichste Form des *Schnitts*, bei der zwei gegnerische Diagonalzüge einander schneiden. Weiß A und 122 in Diagramm 23 in Mai (6) zeigen ein übersichtliches Beispiel eines Kreuzschnitts. Unter den richtigen Umständen ist der Kreuzschnitt ein *Tesuji*.
 
-**Freiheit:** Ein unbesetzter Punkt unmittelbar neben einem Stein oder einer *Kette* von Steinen. Vollständig *verbundene* Steine (die also nicht geschnitten werden können) teilen sich ihre Freiheiten. Steine ohne Freiheiten werden *geschlagen* und vom Brett genommen.
+**Lawine:** Ein poetischer Begriff, den der berühmte japanische Go-Autor Mihori Sho geprägt hat. Er bezeichnet eine Klasse von *Joseki*, die mit den Zügen 2 bis 6 von Variante 8 in Februar (1) beginnen. Wie in August (1) erwähnt, glich die Form, als Weiß sie zum ersten Mal spielte, weißem Schnee, der eine schwarze Bergwand hinabstürzt – daher der Name.
 
 **Leben:** Die Eigenschaft einer *Gruppe* mit zwei *Augen* oder mit der Fähigkeit, sie bei Bedarf zu bilden, sodass sie nicht *geschlagen* werden kann.
+
+**Lebendig:** Siehe *Leben*.
 
 **Leicht:** Das Gegenteil von *schwer*. Leichte Steine oder Stellungen sind beweglich und leicht aufzugeben – entweder indem man sie aktiv *opfert* oder einfach *Tenuki* spielt. Leichte Steine sind nicht zu sehr festgelegt und lassen sich schwer mit Gewinn angreifen.
 
 **Linie:** Natürlich eine Linie. Weniger selbstverständlich ist, dass die Linien vom Rand des Bretts aus gezählt werden. „Erste Linie“ meint die Linie entlang jeder der vier Kanten des Spielgitters. Die nächste Linie (eine Linie näher am Zentrum) heißt zweite Linie und so weiter.
 
-**Kredit:** Wenn man in einer *nicht stabilen* Stellung *Tenuki* spielt, um zu *kämpfen*, aber irgendwann zurückkehren muss, um die ursprüngliche Stellung zu verteidigen, nennt man das „einen Kredit aufnehmen“. Eine solche Strategie kann berechtigt sein, ist aber oft schwer zu handhaben, denn um zurückzukehren und zu verteidigen (den Kredit zurückzuzahlen), muss man womöglich schließlich den Kampf aufgeben und dem Gegner dort zwei Züge hintereinander lassen.
-
-**Tief:** Bezeichnet Steine auf der dritten *Linie* oder darunter. Denken Sie daran, dass der Brettrand der Boden ist.
-
-**Form machen:** Die *Form* einer *Gruppe* in Ordnung bringen, als Teil des Umgangs mit dieser Gruppe.
-
-**Miai:** Ein Paar praktisch gleichwertiger Züge oder Züge von ähnlichem Wert, sodass man, wenn der Gegner den einen nimmt, den anderen nehmen und das Gleichgewicht halten kann. Einfacher gesagt: „Miai machen“ heißt, dass man Plan A und Plan B vorbereitet hat.
+**Mausefalle:** Eine Taktik zum *Fangen* einer *Kette* von Steinen: Schlägt der Gegner Ihren einzelnen Stein, so schlagen Sie als Antwort zwei oder mehr Steine zurück. Wie die Mausefalle funktioniert, wird in Variante 156 in Mai (7) erklärt.
 
 **Metaspiel:** Der psychologische Kampf zwischen den Spielern, der jenseits des Go-Bretts ausgetragen wird, besonders in einem langen Match.
 
-**Affensprung:** Ein großer *Rösselsprung* von der zweiten *Linie* auf die erste. Gewöhnlich dem *Endspiel* vorbehalten.
-
-**Herauskommen:** Eine *Gruppe* ins Zentrum *entwickeln*, um nicht umzingelt zu werden und/oder um gegnerische Gruppen zu *trennen*.
+**Miai:** Ein Paar praktisch gleichwertiger Züge oder Züge von ähnlichem Wert, sodass man, wenn der Gegner den einen nimmt, den anderen nehmen und das Gleichgewicht halten kann. Einfacher gesagt: „Miai machen“ heißt, dass man Plan A und Plan B vorbereitet hat.
 
 **Moyo:** Ein Feld möglichen *Gebiets*, das Steine derselben Farbe schaffen. Es ist noch nicht sicher und kann vom Gegner gestört werden, lässt sich aber durch geschicktes Spiel gegen eine Entschädigung anderswo *tauschen*. Moyo ist ein japanisches Wort und bezeichnet im Englischen oft einen großen *Rahmen*, doch ein Moyo kann auch kleiner sein. Die koreanische Lesung „moyang“ bedeutet *Form*.
 
-**Netz:** Eine Technik, eine *Gruppe* von Steinen zu fangen, indem man vor sie springt und alle Fluchtwege abschneidet. Es sieht aus, als hätte man ein Netz über die Steine geworfen und sie darin gefangen. Ein Beispiel ist Weiß 31 in Variante 85 in März (4).
-
 **Nase:** Der Punkt, an dem ein *festes Strecken* möglich wäre, um eine *Kette* von Steinen in gerader Linie zu verlängern. Wenn ein gegnerischer Stein an diesem Punkt *anlegt*, nennt man das Nasenzug oder Nasen-*Tesuji*. Siehe Weiß 14, Variante 83 in September (4).
 
-**Tausend-Dollar-Biegung:** Eine *Biegung* von großem strategischem Wert. In der asiatischen Kultur werden die Vorsilben „tausend“ und „zehntausend“ oft für Dinge verwendet, die in ihrer Art herausragen. Näheres unter *Biegung*.
+**Netz:** Eine Technik, eine *Gruppe* von Steinen zu fangen, indem man vor sie springt und alle Fluchtwege abschneidet. Es sieht aus, als hätte man ein Netz über die Steine geworfen und sie darin gefangen. Ein Beispiel ist Weiß 31 in Variante 85 in März (4).
 
-**Eröffnung:** Die Anfangsphase der Partie, in der die Spieler gewöhnlich ihre Ansprüche auf Bereiche mit großem Potenzial abstecken.
-
-**Überkonzentriert:** Beschreibt eine ineffiziente Stellung mit einigen überflüssigen Steinen. Für eine bestimmte Verbindung, die Sicherung eines Gebiets usw. gibt es eine ideale Zahl von Steinen. Wird sie überschritten, entsteht Überkonzentration.
-
-**Peep:** Ein Zug, der zu *schneiden* droht, indem er neben einen schwachen Punkt des Gegners gesetzt wird und zur anderen Seite „hindurchschaut“.
-
-**Picknick-Ko:** Ein *Ko*, bei dem ein Spieler praktisch nichts zu verlieren hat und es deshalb so unbeschwert ausfechten kann, wie man ein Picknick genießt. Der ursprüngliche japanische Ausdruck Hanami-Ko bedeutet wörtlich „Blütenschau-Ko“. Er bezieht sich auf den Brauch, sich an der flüchtigen Kirschblüte zu erfreuen, oft bei einem Picknick mit Familie und Freunden.
-
-**Zange:** Ein Zug, der eine gegnerische *Gruppe* daran hindert oder dabei stört, sich zu *erweitern* und eine *Basis* zu errichten. Während man beim *Aufhalten* eine Gruppe nur bremst, meint die Zange die *Annäherung* an eine Gruppe, die weniger Aussicht hat, eine Basis zu bilden, und angegriffen werden kann.
-
-**Kneifzug:** Das Setzen eines *Keils* in die eine oder die andere Seite eines *Diagonalzugs*, mit der Drohung zu schneiden. Auch „Winkelkeil“ genannt.
-
-**Kraft:** Bezeichnet die Fähigkeit von Steinen, auf die Steine um sie herum und möglicherweise auf andere Teile des Bretts *Einfluss* auszuüben. Man kann sich Kraft auch als in den Steinen angesammelte Energie vorstellen. Diese Energie kann durch Angreifen, Eindringen und Kämpfen freigesetzt und dabei in *Gebiet* verwandelt werden. Für uns sind Steine kraftvoll, wenn sie gut verbunden sind, wenige Schwächen haben und reich an möglichen *Augen* sind. Mit anderen Worten: wenn sie stark sind.
-
-**Druckzug:** Eine Technik, die eine gegnerische *Gruppe* in eine bestimmte Richtung zu zwingen sucht, meist zum Brettrand hin. Gewöhnlich soll ein Druckzug ein *Moyo* reduzieren, eine schwache Gruppe unterstützen, *Kraft* zur Verwendung anderswo ansammeln (*Anlehnen*) oder *fangen*. Das häufigste Beispiel ist der *Schulterzug*, wie ihn Schwarz 2 in Variante 20 in Januar (1) zeigt.
-
-**Sondierungszug:** Ein Zug, der vor allem gespielt wird, um zu sehen, wie der Gegner zu einem bestimmten Zeitpunkt antwortet. Hat der Gegner auf die Sondierung geantwortet, weiß man mehr darüber, wie die Form *festgelegt* werden kann, und das hilft bei der Wahl der Strategie. Oft würde der Gegner anders antworten, wenn die Sondierung später käme. Siehe Schwarz 4 in Variante 4 in Februar (1).
-
-**Prophylaxe:** Ein Zug oder eine Strategie, die den Plan des Gegners durchkreuzen soll, was oft zu einer gemächlicheren Partie führt.
-
-**Drücken:** Ein *festes Strecken*, das mit gegnerischen Steinen in *Kontakt* kommt und dabei meist irgendeine Schwäche aufdeckt. „Von hinten drücken“ heißt, gegen eine andere Gruppe so zu drücken, dass sie vor einem *weiterlaufen* kann.
-
-**Eine Flagge hissen:** Das *Entwickeln* einer *Basis* im Zentrum, wie es ab Diagramm 15 in Februar (3) erklärt wird.
-
-**Reduzieren/Reduktion:** Reduzieren heißt, so zu spielen, dass das Potenzial des Gegners beschnitten wird. Im engeren Sinne bezeichnet *Reduktion* oft Techniken, die Potenzial nur oberflächlich tilgen (z. B. mit einem *Schulterzug*), im Gegensatz zu tieferen *Invasionen*. Wird ein *Moyo* reduziert, hilft das häufig, dass der Rest zu *Gebiet* wird. Variante 62 in Februar (4) ist ein Beispiel.
-
-**Weglaufen:** Eine nicht stabile *Gruppe* hinausziehen, damit sie nicht umzingelt wird. Ähnlich wie *Herauskommen*, nur aufregender.
-
-**Sabaki:** Die Kunst, mit schwierigen Stellungen umzugehen, mit Betonung auf *leichtem*, beweglichem Spiel und klarem Urteil über das ganze Brett.
+**Nicht stabil:** Das Gegenteil von *stabil*. Von einer *Gruppe* gesagt, bedeutet es, dass sie noch nicht *lebendig* ist und daher angegriffen werden kann.
 
 **Opfer:** Die Strategie, eine *Gruppe* absichtlich fangen zu lassen, im Allgemeinen im *Abtausch* gegen einen Vorteil anderswo.
 
+**Peep:** Ein Zug, der zu *schneiden* droht, indem er neben einen schwachen Punkt des Gegners gesetzt wird und zur anderen Seite „hindurchschaut“.
+
+**Pferdekopf:** Ein Dreieck aus zwei großen *Rösselsprüngen*, dessen Grundseite ein Ein-Punkt-*Sprung* ist. Siehe Variante 15 in Januar (1).
+
+**Picknick-Ko:** Ein *Ko*, bei dem ein Spieler praktisch nichts zu verlieren hat und es deshalb so unbeschwert ausfechten kann, wie man ein Picknick genießt. Der ursprüngliche japanische Ausdruck Hanami-Ko bedeutet wörtlich „Blütenschau-Ko“. Er bezieht sich auf den Brauch, sich an der flüchtigen Kirschblüte zu erfreuen, oft bei einem Picknick mit Familie und Freunden.
+
+**Prophylaxe:** Ein Zug oder eine Strategie, die den Plan des Gegners durchkreuzen soll, was oft zu einer gemächlicheren Partie führt.
+
+**Rahmen:** Ein großer Bereich mit Potenzial, in der Eröffnung mit (meist einzelnen) Steinen derselben Farbe skizziert. Viele englischsprachige Go-Spieler benutzen dafür den japanischen Ausdruck *Moyo*, obwohl Moyo auch noch andere Bedeutungen hat.
+
+**Reduzieren/Reduktion:** Reduzieren heißt, so zu spielen, dass das Potenzial des Gegners beschnitten wird. Im engeren Sinne bezeichnet *Reduktion* oft Techniken, die Potenzial nur oberflächlich tilgen (z. B. mit einem *Schulterzug*), im Gegensatz zu tieferen *Invasionen*. Wird ein *Moyo* reduziert, hilft das häufig, dass der Rest zu *Gebiet* wird. Variante 62 in Februar (4) ist ein Beispiel.
+
+**Rösselsprung:** Ein Zug, der in L-Form *entwickelt*, so wie der Springer im westlichen Schach zieht. Schwarz 3 und 5 in Diagramm 2 in Juli (1) sind ein Beispiel für den gewöhnlichen Rösselsprung, der in der einen Richtung einen Punkt überspringt und in der anderen um eine Linie versetzt ist. Der große Rösselsprung überspringt zwei Punkte, der riesige Rösselsprung drei.
+
+**Sabaki:** Die Kunst, mit schwierigen Stellungen umzugehen, mit Betonung auf *leichtem*, beweglichem Spiel und klarem Urteil über das ganze Brett.
+
 **Sanrensei:** Eine *Eröffnung*, bei der Steine auf drei *Sternpunkte* gesetzt werden, die eine Linie bilden. Im Japanischen heißt es wörtlich „drei verbundene Sterne“.
 
-**Einschließen:** Eine Gruppe so umzingeln, dass sie (im Allgemeinen) am Brettrand gefangen sitzt und um ihr *Leben* ringen muss.
+**Schlagen und Fangen:** Steine vom Brett nehmen, nachdem man ihnen die *Freiheiten* genommen hat, oder eine *Gruppe* so umzingeln, dass sie *tot* ist.
+
+**Schnitt:** Ein Zug, der zwei *Gruppen* daran hindert, sich zu verbinden, und das auf so kurze Entfernung, dass er dabei *Kontakt* mit beiden Gruppen hat. In Diagramm 5 in April (1) schneidet Schwarz 19 Weiß in zwei Gruppen (eine der beiden ist ein einzelner Stein).
+
+**Schulterzug:** Ein Stein, der auf einen diagonal neben einem gegnerischen Stein liegenden Punkt gesetzt wird, auf den der Gegner einen *Diagonalzug* spielen könnte. Gewöhnlich werden Schulterzüge aus der Richtung des Zentrums gespielt und zwingen den Gegner als *Druckzüge* zum Rand hin.
+
+**Schwer:** Steine, die unbeweglich und schwer zu handhaben sind (z. B. durch *Stabilisieren*, *Opfern* oder *Herauskommen*). Solche Steine sind meist schwach, und der Umgang mit ihnen wird zur Last. Je mehr Steine zu einer Stellung hinzukommen, desto schwieriger wird es, sie aufzugeben. Auch andere Lagen, die eine Last darstellen, kann man als schwer bezeichnen, etwa ein wichtiges *Ko*, das schwer zu handhaben ist, oder ein allzu langsames *Haengma*.
 
 **Seki:** Gemeinsames Leben. Eine Lage, in der gegnerische *Gruppen* sich Freiheiten teilen und keine auf diese gemeinsamen Freiheiten setzen kann, ohne selbst geschlagen zu werden. Variante 143 in Januar (6) gibt ein Beispiel, Variante 69 in April (3) ein weiteres.
 
 **Sente:** Ein Spieler hat Sente, wenn er am Zug ist und auf keine unmittelbare Drohung antworten muss, also vorerst die Initiative besitzt. Ein Zug ist Sente, wenn der Gegner darauf antworten sollte, weil er sonst einen Verlust erleidet, der zu groß ist, um ihn hinzunehmen. Der Ausdruck stammt aus dem Japanischen, wo er wörtlich „zuerst spielen“ bedeutet.
 
-**Trennen:** *Gruppen* daran hindern, sich zu *verbinden*, ohne dabei unbedingt *Kontakt* herzustellen. Ein *Schnitt* trennt auf sehr kurze Entfernung.
-
-**Stabilisieren/Festlegen:** Eine Stellung bewusst klären – auf Kosten von *Aji*, Beweglichkeit und Feinheit –, damit die örtliche Lage deutlich wird. Die *Form* festzulegen heißt, Züge *abzutauschen*, um die Stellung ihrer endgültigen Gestalt näherzubringen. Eine *Gruppe* zu stabilisieren heißt, sie *lebendig* zu machen.
-
-**Form:** Das Muster, in dem eine *Gruppe* von Steinen angeordnet ist, wobei es sowohl auf die Beziehungen zwischen den eigenen Steinen (innerhalb der Gruppe) ankommt als auch darauf, wie nahe gegnerische Steine auf sie wirken können. Der Begriff der Form überschneidet sich mit dem *Haengma*, betrachtet Go aber auf eine statischere Weise. „Gute Form“ schützt ihre eigenen *vitalen Punkte* wirkungsvoll, hat meist Potenzial für *Augen* und ist entweder *verbunden* oder beweglich. Schlechte Form ist ineffizient, *schwer* oder brüchig (oder kann dazu gezwungen werden).
-
-**Schulterzug:** Ein Stein, der auf einen diagonal neben einem gegnerischen Stein liegenden Punkt gesetzt wird, auf den der Gegner einen *Diagonalzug* spielen könnte. Gewöhnlich werden Schulterzüge aus der Richtung des Zentrums gespielt und zwingen den Gegner als *Druckzüge* zum Rand hin.
-
-**Mausefalle:** Eine Taktik zum *Fangen* einer *Kette* von Steinen: Schlägt der Gegner Ihren einzelnen Stein, so schlagen Sie als Antwort zwei oder mehr Steine zurück. Wie die Mausefalle funktioniert, wird in Variante 156 in Mai (7) erklärt.
-
-**Strecken, festes Strecken:** Eine Grundtechnik, die eine *Kette* aus zwei Steinen bildet oder eine bestehende Kette in gerader Linie verlängert, indem ein Stein unmittelbar neben einen anderen eigenen Stein gesetzt wird. Siehe Weiß 4 bis 10 in Variante 54 in Mai (3).
-
-**Einflusssphäre:** Der Raum, auf den der *Einfluss* eines Spielers wirkt und in dem er seine *Kraft* ausüben kann.
-
-**Spiraltreppe:** Eine Taktik, die eine gegnerische *Gruppe* zu einem *Kloß* zusammenrollt und schließlich verspeist (die Gruppe *fängt*).
+**Sondierungszug:** Ein Zug, der vor allem gespielt wird, um zu sehen, wie der Gegner zu einem bestimmten Zeitpunkt antwortet. Hat der Gegner auf die Sondierung geantwortet, weiß man mehr darüber, wie die Form *festgelegt* werden kann, und das hilft bei der Wahl der Strategie. Oft würde der Gegner anders antworten, wenn die Sondierung später käme. Siehe Schwarz 4 in Variante 4 in Februar (1).
 
 **Spaltender Angriff:** Die Strategie, zwei oder mehr Gruppen gleichzeitig anzugreifen, indem man sie auf kurze Entfernung *trennt*.
 
 **Spaltzug:** Ein Zug, der ein großes gegnerisches *Moyo* teilen soll, gewöhnlich indem er die eine oder die andere *Erweiterung* zu *Miai* macht.
 
-**Auspressen:** Eine *Opfer*-Taktik, die eine gegnerische *Gruppe* zu einem *Kloß* zusammenpresst oder die in Sente die äußeren *Freiheiten* des Gegners füllt, indem sie einen Fangwettlauf ausnutzt. Die zweite Spielart der Taktik holt aus *toten* Steinen noch eine Entschädigung heraus.
+**Spiraltreppe:** Eine Taktik, die eine gegnerische *Gruppe* zu einem *Kloß* zusammenrollt und schließlich verspeist (die Gruppe *fängt*).
+
+**Sprung:** Ein Zug, der *entwickelt*, indem er einen oder zwei Punkte von einem anderen eigenen Stein entfernt gespielt wird, waagerecht oder senkrecht, in gerader Linie. Weiß 1 und 3 in Variante 60 in August (3) bilden einen Ein-Punkt-Sprung (ebenso Schwarz 2 und 4 in derselben Variante). In Variante 2 in Januar (1) sehen Sie von Schwarz 2 zu Schwarz 4 ein Beispiel für einen Zwei-Punkt-Sprung.
+
+**Stabilisieren/Festlegen:** Eine Stellung bewusst klären – auf Kosten von *Aji*, Beweglichkeit und Feinheit –, damit die örtliche Lage deutlich wird. Die *Form* festzulegen heißt, Züge *abzutauschen*, um die Stellung ihrer endgültigen Gestalt näherzubringen. Eine *Gruppe* zu stabilisieren heißt, sie *lebendig* zu machen.
 
 **Sternpunkt:** Die Punkte auf dem Brett, die mit einem dicken Punkt markiert sind. Wenn das Zentrum der Himmel ist, sind diese Punkte die Sterne.
 
-**Einen Diagonalzug spielen:** Die Verbform zum *Diagonalzug*.
+**Stoßzug:** Ein *festes Strecken*, das *Kontakt* mit einem gegnerischen Stein herstellt. Zug 14 in Diagramm 6 in Juli (3) ist ein gutes Beispiel für einen Stoßzug.
 
-**Kette:** Zwei oder mehr eigene Steine, die buchstäblich entlang den Linien des Bretts *verbunden* sind und sich ihre *Freiheiten* teilen.
-
-**U-Boot-Annäherung:** Eine *Annäherung* auf der zweiten *Linie*, oft gegen Formationen mit *Sternpunkten*. Siehe Diagramm 5 in Mai (2).
+**Strecken, festes Strecken:** Eine Grundtechnik, die eine *Kette* aus zwei Steinen bildet oder eine bestehende Kette in gerader Linie verlängert, indem ein Stein unmittelbar neben einen anderen eigenen Stein gesetzt wird. Siehe Weiß 4 bis 10 in Variante 54 in Mai (3).
 
 **Taisha:** Eine Klasse von *Joseki*, die damit beginnen, von einem Eckstein auf dem 5-3-Punkt aus einen *Druckzug* mit dem großen *Rösselsprung* gegen einen gegnerischen Stein auf dem 3-4-Punkt zu spielen. Schwarz 2 und 4 in Variante 3 in Februar (1) zeigen die grundlegende *Form*.
+
+**Tausch:** Etwas hergeben und dafür etwas anderes erhalten. So können etwa *Gruppen*, *Moyos* und *Sente* getauscht werden.
+
+**Tausend-Dollar-Biegung:** Eine *Biegung* von großem strategischem Wert. In der asiatischen Kultur werden die Vorsilben „tausend“ und „zehntausend“ oft für Dinge verwendet, die in ihrer Art herausragen. Näheres unter *Biegung*.
 
 **Tempo:** Eine Zeiteinheit, gemessen in einzelnen Zügen. Wenn ein Spieler „ein Tempo gewinnt“, heißt das, dass er praktisch einen Zug gewinnt. Der Gegner spielt für jeden Ihrer Züge einen Zug, doch eine Opfertaktik kann ihn zwingen, mehrere strategisch unwichtige Züge auf das Fangen zu verwenden, während Sie wichtige Züge spielen. In der Praxis ist es, als hätten Sie einen Zug gewonnen. Das Ausnutzen eines *Ko* ist eine weitere Möglichkeit, ein Tempo zu gewinnen und ansonsten uneinnehmbare Stellungen zu erschüttern.
 
 **Tenuki:** Den letzten Zug des Gegners ignorieren und anderswo auf dem Brett spielen. Im Japanischen hat es mit dem Auslassen von Schritten zu tun.
 
-**Gebiet:** Die freien Punkte, die ein Spieler vollständig beherrscht, nachdem er sie mit Steinen umschlossen hat. Anders als das *Moyo*, das nur mögliches Gebiet ist, kann wirkliches Gebiet gewöhnlich nicht gestört werden (außer mit übernatürlichen Taktiken wie dem *Ko*).
-
 **Tesuji:** Eine höchst wirksame Taktik auf kurze Entfernung, die man erkennt, indem man bestimmte Muster und *vitale Punkte* in *Formen* wiedererkennt. Stellen wir uns Go als eine Kampfkunst des Geistes vor, so sind die Tesuji die wichtigsten Techniken des Nahkampfs. Beispiele für häufige Tesuji sind Taktiken, um wirkungsvoll zu *fangen*, zu *leben*, zu *entkommen*, zu *verbinden*, zu *schneiden*, zu *opfern*, zu *tauschen* usw.
 
-**Dick/Dicke:** Dick nennt man eine Stellung, die stark und schwer (oder gar nicht) anzugreifen ist – eine Stellung mit wenigen Schwächen, die man ausnutzen könnte. Dicke *Gruppen* können weder geschnitten noch leicht bedroht werden. In dicke Gebiete kann man nicht erfolgreich *eindringen* (außer vielleicht mit einem *Ko*). Dicke ist die Eigenschaft, dick zu sein, und ein anderes Wort für *Kraft*.
-
-**Dünn:** Das Gegenteil von *dick*. Dünne *Gruppen* lassen sich leicht trennen und ausnutzen. Dünne ist die Eigenschaft, dünn zu sein.
-
-**Einwurf:** Das *Opfer* eines einzelnen Steins, der auf den *vitalen Punkt* des Gegners gesetzt wird, um dessen *Form* zu verunstalten und (oft scharf) anzugreifen.
+**Tief:** Bezeichnet Steine auf der dritten *Linie* oder darunter. Denken Sie daran, dass der Brettrand der Boden ist.
 
 **Tigermaul:** Die *Form* aus drei Steinen, die einem Stein *Atari* geben, nur dass an der Stelle des bedrohten Steins ein freier Punkt ist. Spielt der Gegner ins Tigermaul, kann dieses den Stein fressen. Spielt er ein *Peep* am Tigermaul, kann man es schließen, indem man einen eigenen Stein in das Maul setzt. Weiß 1, 3 und 5 in Variante 22 in März (1) zeigen die Grundform.
 
-**Grabstein-Auspressen:** Eine kraftvolle Taktik des *Auspressens*, die nur ganz am Brettrand möglich ist und so heißt, weil die entstehende Form einem Grabstein japanischer Art gleicht. Dabei opfert man zuerst zwei Steine und dann noch einen und bringt so die *Form* des Gegners zum Einsturz. Ein Beispiel zeigt Variante 31 in Juli (2).
+**Tot:** Der Zustand einer *Gruppe*, die nicht *leben* kann.
 
-**Tausch:** Etwas hergeben und dafür etwas anderes erhalten. So können etwa *Gruppen*, *Moyos* und *Sente* getauscht werden.
+**Trennen:** *Gruppen* daran hindern, sich zu *verbinden*, ohne dabei unbedingt *Kontakt* herzustellen. Ein *Schnitt* trennt auf sehr kurze Entfernung.
 
-**Zugumstellung:** Wenn eine Zugfolge zu genau derselben Stellung führt wie eine andere, sagt man, dass die beiden Folgen durch Zugumstellung ineinander übergehen. Die Zugumstellung lässt sich auch als Mittel der Analyse nutzen, indem man sich eine andere Zugreihenfolge vorstellt, die zur selben Stellung führen würde. Das kann helfen, die Ursachen ineffizienter Züge zu erkennen und zu verstehen. Dieses Vorgehen nennt man auch Analyse der Zugreihenfolge oder Tewari (wobei zum Tewari noch weitere Techniken gehören).
+**Treppe:** Eine Grundtechnik zum *Fangen* von Steinen, bei der man wiederholt in einem treppenartigen Muster Atari spielt, bis die gegnerische Gruppe den Brettrand erreicht und ihr die *Freiheiten* ausgehen. Erfahrene Spieler spielen Treppen selten zu Ende.
 
-**Biegung:** Wie ein *Hane*, aber fest *verbunden*, sodass weder ein *Schnitt* noch ein *Peep* möglich ist. Eine Biegung ist sehr *dick* und stark, schafft eigenes Potenzial und begrenzt das des Gegners. Die *Form* bilden Schwarz 14, 16 und 18 in Variante 96 in Januar (4).
+**Treppenbrecher:** Ein Zug, der eine *Treppe* stören soll, indem er einen Stein in ihren Weg setzt; oft führt das zu einem *Tausch*.
 
-**Zweistufiges Ko:** Ein *Ko*, das zu einem weiteren Ko führt, nachdem ein Spieler das erste gewonnen hat. Vergleiche *Annäherungs-Ko*.
+**Überkonzentriert:** Beschreibt eine ineffiziente Stellung mit einigen überflüssigen Steinen. Für eine bestimmte Verbindung, die Sicherung eines Gebiets usw. gibt es eine ideale Zahl von Steinen. Wird sie überschritten, entsteht Überkonzentration.
 
-**Nicht stabil:** Das Gegenteil von *stabil*. Von einer *Gruppe* gesagt, bedeutet es, dass sie noch nicht *lebendig* ist und daher angegriffen werden kann.
+**U-Boot-Annäherung:** Eine *Annäherung* auf der zweiten *Linie*, oft gegen Formationen mit *Sternpunkten*. Siehe Diagramm 5 in Mai (2).
+
+**Verbinden:** Ein Zug, der zwei oder mehr Steine so miteinander verknüpft, dass sie nicht *geschnitten* werden können. Im weiteren Sinne bezeichnet der Begriff auch das lockere Zusammenfügen von Steinen auf eine Weise, die sich zwar technisch schneiden (oder *trennen*) lässt, aber nicht so, dass es dem Gegner im Augenblick besonderen Vorteil brächte.
 
 **Vitaler Punkt:** Ein Schlüsselpunkt in einer Stellung, der dem, der dort zuerst spielt, einen bedeutenden Vorteil verschafft.
 
-**Geradeaus weiterlaufen:** Ein bildlicher Ausdruck für das Spielen eines *festen Streckens*.
+**Vorgabe:** Sind die Spieler nicht gleich stark, so nennt man es Vorgabe, wenn der schwächere Spieler mehrere Steine setzen darf, bevor der stärkere zieht (oder wenn das *Komi* angepasst wird). Manche Regeln verlangen, dass die Vorgabesteine auf *Sternpunkte* gesetzt werden.
 
-**Keil:** Eine Taktik, die zwischen gegnerische Steine hineinfährt, als Teil einer Zugfolge, die schneidet (oder zu schneiden droht). Ein Beispiel ist das Spielen auf den mittleren Punkt eines gegnerischen Ein-Punkt-*Sprungs*, wie es Schwarz 107 in Diagramm 15 in September (4) zeigt.
+**Weglaufen:** Eine nicht stabile *Gruppe* hinausziehen, damit sie nicht umzingelt wird. Ähnlich wie *Herauskommen*, nur aufregender.
 
 **Weit:** Bedeutet, das ganze Brett ins Spiel zu bringen und die Möglichkeiten zu vermehren. Dies wird bei Diagramm 4 in Januar (1) besprochen.
+
+**Zange:** Ein Zug, der eine gegnerische *Gruppe* daran hindert oder dabei stört, sich zu *erweitern* und eine *Basis* zu errichten. Während man beim *Aufhalten* eine Gruppe nur bremst, meint die Zange die *Annäherung* an eine Gruppe, die weniger Aussicht hat, eine Basis zu bilden, und angegriffen werden kann.
+
+**Zugumstellung:** Wenn eine Zugfolge zu genau derselben Stellung führt wie eine andere, sagt man, dass die beiden Folgen durch Zugumstellung ineinander übergehen. Die Zugumstellung lässt sich auch als Mittel der Analyse nutzen, indem man sich eine andere Zugreihenfolge vorstellt, die zur selben Stellung führen würde. Das kann helfen, die Ursachen ineffizienter Züge zu erkennen und zu verstehen. Dieses Vorgehen nennt man auch Analyse der Zugreihenfolge oder Tewari (wobei zum Tewari noch weitere Techniken gehören).
+
+**Zum Rand strecken:** Ein *festes Strecken* in Richtung des Brettrands.
+
+**Zwangszug:** Ein beiläufiger *Abtausch* in *Sente*, der dem Spieler, der ihn einleitet, mehr nützt.
+
+**Zweistufiges Ko:** Ein *Ko*, das zu einem weiteren Ko führt, nachdem ein Spieler das erste gewonnen hat. Vergleiche *Annäherungs-Ko*.
