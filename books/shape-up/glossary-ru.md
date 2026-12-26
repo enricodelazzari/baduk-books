@@ -66,7 +66,7 @@ The terms of the Russian translation of Shape Up!
 | framework | каркас |  |
 | gain line | линия преимущества | to move across it = продвинуться за линию |
 | group | группа |  |
-| haengma | хэнма | Korean, neuter, not declined; «идущий конь» |
+| haengma | хэнма | Korean, feminine, not declined; «идущий конь» |
 | half-blocking play | полуперекрывающий ход |  |
 | hanging connection | висячее соединение |  |
 | heavy / light | тяжёлый / лёгкий |  |
