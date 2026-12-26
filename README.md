@@ -5,7 +5,7 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 
 | Book | Authors | Languages | Licence |
 |---|---|---|---|
-| [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean, Russian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean | Public domain |
 | [Relentless: Lee Sedol vs Gu Li](https://gogameguru.com/relentless/) | Younggil An, David Ormerod, Josh Hoak | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
@@ -22,7 +22,7 @@ Changes to the original:
   references to pages became references to sections;
 - a few misprints were corrected, and short notes, which start with "Note of this edition", tell where the
   text and a diagram do not agree;
-- the Italian, German, French, Spanish, Portuguese, Japanese, Chinese and Korean texts are automatic translations, checked against the English but not by a professional
+- the Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean and Russian texts are automatic translations, checked against the English but not by a professional
   translator.
 
 The authors of the book did not take part in this edition and have not approved it.
@@ -71,6 +71,7 @@ each book has a glossary with the terms of the translation ([Shape Up!](books/sh
 [in Japanese](books/shape-up/glossary-ja.md),
 [in Chinese](books/shape-up/glossary-zh.md),
 [in Korean](books/shape-up/glossary-ko.md),
+[in Russian](books/shape-up/glossary-ru.md),
 [The Game of Go](books/game-of-go/glossary.md),
 [in German](books/game-of-go/glossary-de.md),
 [in French](books/game-of-go/glossary-fr.md),
