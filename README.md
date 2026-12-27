@@ -1,6 +1,6 @@
 # Baduk books
 
-Free books about go, adapted for the app [Baduk](https://github.com/enricodelazzari/baduk-client): the
+Free books about go, adapted for the app [Kozaru](https://kozaru.enricodelazzari.com): the
 text fits a phone and the moves of the diagrams can be followed on the board.
 
 | Book | Authors | Languages | Licence |
