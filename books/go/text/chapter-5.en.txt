@@ -1,0 +1,95 @@
+# Life and Death
+
+Life and death are central concepts in go, if not the most important of all. At the beginning of a fight all the stones still have enough liberties. As it goes on, it becomes clear that mistakes in building the position can end badly.
+
+Only a group that can no longer escape can be dead: stones that can still escape are considered alive. Even for a surrounded group, life and death at first describe only the current state of affairs. The verdict is final only when all sequences lead to the same result.
+
+What is more, the verdict applies only to the local area. What happens in the rest of the game can still change it.
+
+## Unconditionally alive, unconditionally dead
+
+[bedingungslos-lebend]
+
+The basic form of life is the eyes discussed earlier. **Unconditionally alive** means that there is no sequence that can kill the group, even if the defender does nothing but pass.
+
+Here White could occupy some of the black liberties, for example A, B and C, but never all of them.
+
+[bedingungslos-tot]
+
+**Unconditionally dead** means that the attacker can do nothing but pass, and the defender still cannot save the group. Here Black could capture the two white stones with A and B, but the group would still be dead: what remains is an eye with two points.
+
+In positions like these no move changes the status of the groups any more. The better the players are, the less often such positions are played out this far, since both see the result early on.
+
+## Settled groups
+
+It is different when the life or death of a group depends on a condition. The simplest condition is that you answer the opponent’s move at once.
+
+The status of a group is **settled** if every move in the local position has an answer that maintains the status. The group is then said to be safely alive or certainly dead.
+
+[festgelegt]
+
+This black group is safely alive, although Black cannot make two eyes by playing first.
+
+[schwarz-zieht]
+
+If Black tries to capture the white stones, Black ends up with a bent three. It is White’s turn, and White can kill it.
+
+[weiss-zieht]
+
+The group lives because White cannot kill it. If White plays 1 inside the black eye, Black 2 takes four stones.
+
+[gebogene-vier]
+
+This makes the bent four, with the familiar vital points A and B.
+
+From this follows a basic rule: neither player should play in an area where the status of the groups is settled. For Black it would be a serious mistake in the example shown. White’s move makes no difference to the score, because Black gets eight points with or without it.
+
+In other situations such moves can cost points, or the player loses sente. Still, stones that are certainly dead are often a rich source of ko threats. White 1 is one of these: if Black does not answer, the black group dies.
+
+## Unsettled groups
+
+In the simplest case, a position is **unsettled** when everything depends on whose turn it is. This includes the examples in the chapter on eyes that have only one vital point.
+
+[offen]
+
+This black group is unsettled too. If it is Black’s turn, a single move at A or B is enough to live safely.
+
+[offen-ko]
+
+It gets more complicated when several conditions have to be met. If White plays at A, this prevents Black from living safely, but it is not enough to kill the group for certain. White 3 takes a stone, and a ko arises: White has to win it to kill Black. If Black wins the ko, Black lives unconditionally.
+
+Note of this edition: the original says that White can kill here only with the ko. That is not true: if White plays 1 at B instead of A, the group dies without a ko. If Black answers at A, White plays on the point to the left of B, and Black can no longer get two eyes.
+
+[schwarz-braucht-ko]
+
+There are also positions in which the first move is not enough for the defender to live safely. If it is White’s turn here, White kills the black group in the corner. If it is Black’s turn, Black can only start a ko fight with A.
+
+[schwarz-gewinnt-ko]
+
+Black 1 takes a stone and starts the ko, which Black has to win in order to live safely. White 2 is a ko threat elsewhere. If Black ignores it, Black 3 takes four stones and the group lives. In return White gets a second move elsewhere.
+
+## Seki
+
+*Seki* is the name for positions in which groups of both players face each other that are not unconditionally alive, but do not have enough liberties to capture the opponent either.
+
+[seki]
+
+The simplest case occurs when all the remaining liberties are shared liberties. Neither Black nor White can take a liberty from the enemy group without self-atari. So nobody plays here, and both groups stay on the board.
+
+The points that belong to both are called neutral points, in Japanese *dame*.
+
+[kein-seki]
+
+This position is not a seki. The liberties only seem to be shared. In fact White is unconditionally dead: even by taking the two black stones, White does not get two eyes.
+
+[seki-mit-augen]
+
+Seki positions can also include groups with eyes. Here each side has one eye, and between them there is one shared liberty. Whoever occupies it is in self-atari.
+
+This is one of the few cases in which the rules being used affect the score. Japanese territory scoring does not count any points in a seki. Under area scoring, both the living stones in the seki and the eye points count.
+
+## Tsumego
+
+*Tsumego* is the Japanese term for life-and-death problems. They show a position that is usually limited in size, and the task is to find the best local move. In most cases this means killing a group or helping it to live.
+
+By solving such problems, you recognize the vital points of a position faster and faster.

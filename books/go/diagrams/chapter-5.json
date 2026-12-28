@@ -1,0 +1,15 @@
+{
+ "bedingungslos-lebend": "(;SZ[19]AB[la][lb][mb][nb][oa][ob][oc][pa][pc][qb][ra][rb][rc][rd][sd]AW[ka][kb][kc][lc][mc][nc][od][pd][qc][qd][qe][re][se]LB[ma:A][sb:B][sc:C]VW[ja:sf])",
+ "bedingungslos-tot": "(;SZ[19]AB[pa][pb][qb][rb][rc][sc]AW[oa][ob][oc][pc][qc][qd][ra][rd][sa][sd]LB[qa:A][sb:B]VW[ma:sf])",
+ "festgelegt": "(;SZ[19]AB[cp][cq][cr][cs][dp][ep][er][es][fp][fr][gp][gq]AW[bp][bq][br][co][do][dq][dr][eo][eq][fo][fs][go][gr][gs][hp][hq][hr][hs]VW[an:js])",
+ "schwarz-zieht": "(;SZ[19]AB[cp][cq][cr][cs][dp][ep][er][es][fp][fr][gp][gq]AW[bp][bq][br][co][do][dq][dr][eo][eq][fo][fs][go][gr][gs][hp][hq][hr][hs]VW[an:js];B[fq];W[bs];B[ds])",
+ "weiss-zieht": "(;SZ[19]AB[cp][cq][cr][cs][dp][ep][er][es][fp][fr][gp][gq]AW[bp][bq][br][co][do][dq][dr][eo][eq][fo][fs][go][gr][gs][hp][hq][hr][hs]VW[an:js];W[fq];B[ds])",
+ "gebogene-vier": "(;SZ[19]AB[cp][cq][cr][cs][dp][ds][ep][er][es][fp][fr][gp][gq]AW[bp][bq][br][co][do][eo][fo][fs][go][gr][gs][hp][hq][hr][hs]LB[dq:A][eq:B]VW[an:js])",
+ "offen": "(;SZ[19]AB[pa][pb][pc][qc][rc][sb]AW[oa][ob][oc][pd][qd][rd][sc][sd]LB[ra:B][rb:A]VW[ma:sf])",
+ "offen-ko": "(;SZ[19]AB[pa][pb][pc][qc][rc][sb]AW[oa][ob][oc][pd][qd][rd][sc][sd]LB[ra:B][rb:A]VW[ma:sf];W[rb];B[ra];W[sa])",
+ "schwarz-braucht-ko": "(;SZ[19]AB[po][pp][qn][qo][qq][qr][qs][rn][rq][rs][sm][sr][ss]AW[pq][pr][ps][qp][ro][rp][so][sq]LB[sp:A]VW[ml:ss])",
+ "schwarz-gewinnt-ko": "(;SZ[19]AB[po][pp][qn][qo][qq][qr][qs][rn][rq][rs][sm][sr][ss]AW[pq][pr][ps][qp][ro][rp][so][sq]VW[ml:ss];B[sp];B[sn]MN[3])",
+ "seki": "(;SZ[19]AB[pa][pb][pc][qd][qe][rc][sa][sb][sc]AW[qa][qb][qc][rd][sd]VW[ma:sf])",
+ "kein-seki": "(;SZ[19]AB[pa][pb][pc][qd][rd][sa][sb][sd]AW[qa][qb][qc][rc][sc]VW[ma:sf])",
+ "seki-mit-augen": "(;SZ[19]AB[ar][as][br][cr][cs][dq][eq][fq][gq][hr][hs]AW[aq][bq][cq][dr][er][es][fr][gr][gs]VW[ao:js])"
+}

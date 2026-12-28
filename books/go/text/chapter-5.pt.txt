@@ -1,0 +1,95 @@
+# Vida e morte
+
+Vida e morte são conceitos centrais do go, talvez os mais importantes de todos. No começo de uma luta, todas as pedras ainda têm liberdades suficientes. Com o passar do tempo, vê-se que erros na construção da posição podem acabar mal.
+
+Só pode estar morto um grupo que não consegue mais fugir: pedras que ainda podem fugir são consideradas vivas. Mesmo para um grupo cercado, vida e morte indicam a princípio só o estado atual das coisas. O veredito só é definitivo quando todas as sequências levam ao mesmo resultado.
+
+Além disso, o veredito vale apenas para o entorno local. O que acontece no resto da partida ainda pode mudá-lo.
+
+## Incondicionalmente vivo, incondicionalmente morto
+
+[bedingungslos-lebend]
+
+A forma básica da vida são os olhos, vistos antes. **Incondicionalmente vivo** significa que não há sequência capaz de matar o grupo, mesmo que o defensor sempre passe.
+
+Branco poderia ocupar aqui uma parte das liberdades pretas, por exemplo A, B e C, mas nunca todas.
+
+[bedingungslos-tot]
+
+**Incondicionalmente morto** significa que o atacante pode sempre passar sem que o defensor consiga salvar seu grupo. Preto poderia capturar aqui as duas pedras brancas com A e B, mas ainda assim teria um grupo morto: resta um olho de dois pontos.
+
+Em posições assim, nenhuma jogada muda mais o status dos grupos. Quanto melhores os jogadores, mais raramente elas são jogadas até esse ponto, pois os dois reconhecem cedo o resultado.
+
+## Grupos definidos
+
+É diferente quando a vida ou a morte de um grupo depende de uma condição. A condição mais simples é responder logo a uma jogada do adversário.
+
+O status de um grupo está **definido** quando, na posição local, há para cada jogada uma resposta que mantém esse status. Diz-se então que o grupo está seguramente vivo ou seguramente morto.
+
+[festgelegt]
+
+Este grupo preto está seguramente vivo, embora Preto não possa construir dois olhos com suas próprias jogadas.
+
+[schwarz-zieht]
+
+Se Preto tentar capturar as pedras brancas, acaba com um três dobrado. É a vez de Branco, que pode matá-lo.
+
+[weiss-zieht]
+
+O grupo vive porque Branco não consegue matá-lo. Se Branco jogar 1 dentro do olho preto, Preto 2 captura quatro pedras.
+
+[gebogene-vier]
+
+Surge assim o quatro dobrado, com os conhecidos pontos vitais A e B.
+
+Daí se tira uma regra básica: nenhum jogador deve jogar numa região em que o status dos grupos está definido. Para Preto, no exemplo mostrado, seria um erro grave. A jogada de Branco não altera a contagem, pois Preto recebe oito pontos com ou sem ela.
+
+Em outras situações, jogadas assim podem custar pontos, ou o jogador perde a iniciativa. Mas pedras seguramente mortas são muitas vezes uma rica fonte de ameaças de ko. Branco 1 é uma delas: se Preto não responder, seu grupo morre.
+
+## Grupos não definidos
+
+No caso mais simples, uma posição é **não definida** quando tudo depende de quem é a vez. É o caso dos exemplos do capítulo sobre os olhos que têm um único ponto vital.
+
+[offen]
+
+Também este grupo preto não está definido. Se for a vez de Preto, basta-lhe uma jogada em A ou B para viver com segurança.
+
+[offen-ko]
+
+Fica mais complicado quando várias condições precisam ser cumpridas. Se Branco jogar em A, impede a vida segura, mas isso não basta para matar o grupo com certeza. Branco 3 captura uma pedra, e surge um ko: Branco precisa ganhá-lo para matar Preto. Se Preto ganhar o ko, vive incondicionalmente.
+
+Nota desta edição: o original diz que aqui Branco só pode matar com o ko. Não é verdade: se Branco jogar 1 em B, em vez de A, o grupo morre sem ko. Se Preto responder em A, Branco joga no ponto à esquerda de B, e Preto não consegue mais dois olhos.
+
+[schwarz-braucht-ko]
+
+Há também posições em que a primeira jogada não basta ao defensor para viver com segurança. Se aqui for a vez de Branco, ele mata o grupo preto no canto. Se for a vez de Preto, com A ele só pode começar uma luta de ko.
+
+[schwarz-gewinnt-ko]
+
+Preto 1 captura uma pedra e começa o ko, que Preto precisa ganhar para viver com segurança. Branco 2 é uma ameaça de ko em outro lugar. Se Preto a ignorar, captura quatro pedras com 3 e vive. Em troca, Branco recebe uma segunda jogada em outro lugar.
+
+## Seki
+
+Chamam-se *seki* as posições em que se defrontam grupos dos dois jogadores que não vivem incondicionalmente, mas que também não têm liberdades suficientes para capturar o adversário.
+
+[seki]
+
+O caso mais simples ocorre quando todas as liberdades que restam são liberdades compartilhadas. Nem Preto nem Branco pode tirar uma liberdade do grupo adversário sem se pôr a si mesmo em atari. Por isso ninguém joga aqui, e os dois grupos ficam no tabuleiro.
+
+Os pontos que pertencem aos dois chamam-se pontos neutros, em japonês *dame*.
+
+[kein-seki]
+
+Esta posição não é um seki. As liberdades só parecem compartilhadas. Na verdade, Branco está incondicionalmente morto: mesmo que capture as duas pedras pretas, não consegue dois olhos.
+
+[seki-mit-augen]
+
+Posições de seki também podem incluir grupos com olhos. Aqui cada lado tem um olho, e entre eles há uma liberdade compartilhada. Quem a ocupa põe a si mesmo em atari.
+
+Este é um dos poucos casos em que as regras usadas influem na contagem. A contagem japonesa, por território, não dá nenhum ponto num seki. Na contagem por área, valem tanto as pedras vivas no seki quanto os pontos dos olhos.
+
+## Tsumego
+
+*Tsumego* é o termo japonês para os problemas de vida e morte. Mostra-se uma posição, em geral limitada, e é preciso encontrar a melhor jogada local. Na maioria das vezes, isso significa matar um grupo ou ajudá-lo a viver.
+
+Quem resolve esses problemas reconhece cada vez mais depressa os pontos vitais de uma posição.

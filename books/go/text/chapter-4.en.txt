@@ -1,0 +1,163 @@
+# Eyes
+
+Eyes are empty points completely surrounded by stones of the same color. They are probably the most important shape in go, because they usually decide the question: is the group alive, or is it dead?
+
+## Groups with one eye
+
+[ein-auge]
+
+Here a black group has one eye at A. Can White capture this group? For now White may not play directly into the eye, since that would be suicide.
+
+[ein-auge-umstellt]
+
+The situation changes when White has occupied all the outside liberties of the black group. The black group then has only one liberty left, the one in the eye.
+
+[ein-auge-geschlagen]
+
+Now White can play into the eye. This takes away all the liberties of the black group, and its stones are removed from the board.
+
+[auge-zwei]
+
+What happens if the eye consists of several points?
+
+[auge-zwei-weiss]
+
+White can play into the eye. Black then has only one liberty left, but can take the white stone in the eye.
+
+[auge-zwei-schwarz]
+
+The result is a black group that again has only one liberty. White can capture it on the next move.
+
+Conclusion: groups with only one eye can be captured if the player does not manage to turn the one eye into two.
+
+## Groups with two eyes
+
+[zwei-augen]
+
+This black group has two eyes. White cannot capture it, because the two eyes give it two liberties that cannot be occupied at the same time. As a general rule, groups with two eyes can no longer be captured.
+
+Building groups with at least two eyes is therefore one of the decisive goals in go.
+
+[zwei-augen-ecke-1]
+
+[zwei-augen-ecke-2]
+
+These are two more examples of living groups with two eyes, this time in the corner. With only six stones, they are among the smallest living groups possible.
+
+## False eyes
+
+[unechtes-auge]
+
+Besides real eyes there are also false eyes. At first sight this group looks very similar to the previous example. But the eye at A is not a real eye.
+
+If White plays at A, White can capture the three black stones. You can recognize a false eye by the fact that part of the group has liberties only in this eye, and none in the second one. That is why this part can be captured.
+
+Put simply: for a real eye, at least three of the four diagonally adjacent points must be occupied by stones of your own. This does not apply on the edge and in the corner, and there are some exceptions.
+
+False eyes hold dangers for the attacker too, however. If the attacker feels safe and does not attack the false eye, in many other cases the defender can connect and then has a real eye.
+
+## Eye points
+
+It is often difficult to see whether one eye can be turned into two or not. That is why you should know the typical basic shapes. The selection here is limited to the most common ones, and looks above all at the points inside the eye.
+
+In each of the following examples we assume that the opponent has occupied all the outside liberties of the group. To keep the diagrams clear, these stones are not always shown.
+
+## An eye with two points
+
+[zwei-punkte]
+
+Groups with one eye that encloses only two points are always dead.
+
+## An eye with three points
+
+Three connected points can be arranged in only two different ways.
+
+[gestreckte-drei]
+
+In the **straight three**, the three points lie in a row. This group lives only if it is Black’s turn and Black plays at A in the middle, making two eyes. If White plays at A, the black group is dead. Point A is thus essential for survival, and is therefore called a **vital point**.
+
+[gebogene-drei]
+
+The other possibility is the **bent three**. This group too lives only if it is Black’s turn and Black plays at A. If it is White’s turn, it is dead.
+
+## An eye with four points
+
+There are five different shapes for an eye with four points: the straight four, the bent four, the zigzag four, the square and the pyramid four.
+
+[gestreckte-vier]
+
+This is the **straight four**, once in the middle and once in the corner.
+
+[gebogene-vier]
+
+And this is the **bent four**. Both shapes live no matter whose turn it is, because they have two vital points. We say that A and B are *miai*: if White plays at A, Black plays at B, and vice versa.
+
+[gebogene-vier-ecke]
+
+There is a special case when the bent four lies with its bend in the corner. If it is Black’s turn, Black plays at A and lives with two eyes. Black can also live with B, but only if White has not already played at A. So here the two points are not miai.
+
+[ecke-ko]
+
+If it is White’s turn, a white stone on the vital point prevents Black from living unconditionally. Now everything depends on a ko: after White 3, Black may not retake at once because of the ko rule.
+
+[ecke-tot]
+
+Black 4 is a ko threat here. If it is not big enough, or if White simply ignores it, White can capture the black group with 5.
+
+[ecke-freiheit]
+
+This does not change even if Black has an extra outside liberty at A. White then only has to be careful to choose the right continuation.
+
+[ecke-freiheit-fehler]
+
+This is the position after the ko threat, with White to play. If White plays at A, a new ko arises. If White plays at B, Black lives unconditionally in the corner.
+
+[ecke-freiheit-richtig]
+
+The right move is White 5 in the corner. Black 6 does take three stones, but what remains is a bent three, and White 7 occupies its vital point.
+
+Only with two or more outside liberties does the bent four in the corner live. Some go books say that it is always dead. That refers to a special situation that is not covered here.
+
+[verschobene-vier]
+
+The **zigzag four** has two vital points, and so it lives no matter whose turn it is. Only in the corner can there be limitations.
+
+[quadrat]
+
+The **square** is always dead, no matter whose turn it is. You should therefore avoid forming a group with a square.
+
+[pyramide]
+
+The **pyramid four** has one vital point. If it is Black’s turn, the group lives. If it is White’s turn and White plays at A, it is dead.
+
+## An eye with five points
+
+[kreuz-fuenf]
+
+[sperrige-fuenf]
+
+Eyes with five points live, no matter whose turn it is. The exceptions are the **crossed five** and the **bulky five**: they have only one vital point A, and so they live only if it is their owner’s turn.
+
+Note of this edition: the original gives all other eyes with five points two vital points. But most of them have none at all.
+
+With the crossed five you can see at once that two eyes are no longer possible after White has occupied the center.
+
+[sperrige-fuenf-1]
+
+The bulky five is a little more complicated. What happens after White has played on the vital point? Next to the white stone, Black now has the three possibilities A, B and C.
+
+[sperrige-fuenf-2]
+
+Black 2 at A should be answered with White 3.
+
+[sperrige-fuenf-3]
+
+If White plays 3 elsewhere instead, Black 4 can make two eyes. That would be a big mistake by White.
+
+## An eye with six points
+
+[rechteckige-sechs]
+
+[blumensechs]
+
+Almost all eyes with six points live unconditionally. The most important exceptions are the **rectangular six in the corner** and the **rabbity six**. They live only if it is their owner’s turn; if the opponent plays at A first, they are dead.

@@ -1,0 +1,163 @@
+# Gli occhi
+
+Gli occhi sono punti liberi completamente circondati da pietre dello stesso colore. Sono probabilmente la forma più importante del go, perché quasi sempre sono loro a rispondere alla domanda: il gruppo vive o è morto?
+
+## Gruppi con un occhio
+
+[ein-auge]
+
+Qui un gruppo nero ha un occhio in A. Bianco può catturare questo gruppo? Per ora non può giocare direttamente nell'occhio, perché sarebbe un suicidio.
+
+[ein-auge-umstellt]
+
+La situazione cambia quando Bianco ha occupato tutte le libertà esterne del gruppo nero. Al gruppo resta allora solo la libertà dentro l'occhio.
+
+[ein-auge-geschlagen]
+
+Adesso Bianco può giocare nell'occhio. Così toglie al gruppo nero tutte le libertà, e le sue pietre vengono tolte dal goban.
+
+[auge-zwei]
+
+E se l'occhio comprende più punti?
+
+[auge-zwei-weiss]
+
+Bianco può giocare nell'occhio. A Nero resta una sola libertà, ma può catturare la pietra bianca nell'occhio.
+
+[auge-zwei-schwarz]
+
+Ne risulta un gruppo nero che ha di nuovo una sola libertà. Alla mossa successiva Bianco può catturarlo.
+
+In conclusione: un gruppo con un solo occhio può essere catturato, se non si riesce a ricavare due occhi da quell'unico occhio.
+
+## Gruppi con due occhi
+
+[zwei-augen]
+
+Questo gruppo nero ha due occhi. Bianco non può catturarlo, perché i due occhi gli danno due libertà che non si possono occupare nello stesso momento. In generale, un gruppo con due occhi non può più essere catturato.
+
+Perciò uno degli obiettivi decisivi del go è costruire gruppi con almeno due occhi.
+
+[zwei-augen-ecke-1]
+
+[zwei-augen-ecke-2]
+
+Ecco altri due esempi di gruppi vivi con due occhi, questa volta nell'angolo. Con sole sei pietre, sono tra i gruppi vivi più piccoli possibili.
+
+## Falsi occhi
+
+[unechtes-auge]
+
+Oltre agli occhi veri ci sono anche i falsi occhi. A prima vista questo gruppo somiglia molto all'esempio precedente. L'occhio in A però non è un occhio vero.
+
+Se Bianco gioca in A, può catturare le tre pietre nere. Un falso occhio si riconosce perché una parte del gruppo ha libertà solo in quell'occhio e nessuna nell'altro. Per questo quella parte può essere catturata.
+
+Semplificando: per avere un occhio vero, almeno tre dei quattro punti vicini in diagonale devono essere occupati da pietre proprie. Sul bordo e nell'angolo questa regola non vale, e ci sono alcune eccezioni.
+
+I falsi occhi però nascondono pericoli anche per chi attacca. Se si sente al sicuro e non attacca il falso occhio, in molti altri casi chi difende può connettere, e allora ha un occhio vero.
+
+## I punti di un occhio
+
+Spesso è difficile capire se da un occhio se ne possono ricavare due. Per questo conviene conoscere le forme tipiche. Qui ci limitiamo alle più comuni, e guardiamo soprattutto i punti dentro l'occhio.
+
+Negli esempi che seguono si suppone sempre che l'avversario abbia occupato tutte le libertà esterne del gruppo. Per chiarezza, le sue pietre non sono sempre disegnate.
+
+## Un occhio di due punti
+
+[zwei-punkte]
+
+I gruppi con un solo occhio di due punti sono sempre morti.
+
+## Un occhio di tre punti
+
+Per tre punti vicini ci sono solo due possibilità.
+
+[gestreckte-drei]
+
+Nel **tre in linea** i tre punti sono in fila. Questo gruppo vive solo se tocca a Nero, che gioca in A, al centro, e ottiene due occhi. Se in A gioca Bianco, il gruppo nero è morto. Il punto A è quindi indispensabile per sopravvivere, e per questo si chiama **punto vitale**.
+
+[gebogene-drei]
+
+L'altra possibilità è il **tre piegato**. Anche questo gruppo vive solo se tocca a Nero, che gioca in A. Se tocca a Bianco, è morto.
+
+## Un occhio di quattro punti
+
+Per un occhio di quattro punti ci sono cinque forme diverse: il quattro in linea, il quattro piegato, il quattro sfalsato, il quadrato e la piramide di quattro.
+
+[gestreckte-vier]
+
+Questo è il **quattro in linea**, una volta al centro e una volta nell'angolo.
+
+[gebogene-vier]
+
+E questo è il **quattro piegato**. Tutte e due le forme vivono chiunque abbia la mossa, perché hanno due punti vitali. Si dice che A e B sono *miai*: se Bianco gioca in A, Nero gioca in B, e viceversa.
+
+[gebogene-vier-ecke]
+
+C'è un caso particolare: il quattro piegato con la piega nell'angolo. Se tocca a Nero, gioca in A e vive con due occhi. Può vivere anche giocando in B, ma solo se prima Bianco non ha giocato in A. Qui dunque i due punti non sono miai.
+
+[ecke-ko]
+
+Se tocca a Bianco, la sua pietra sul punto vitale impedisce a Nero di vivere senza condizioni. Ora tutto dipende da un *ko*: dopo Bianco 3, per la regola del ko Nero non può ricatturare subito.
+
+[ecke-tot]
+
+Qui Nero 4 è una minaccia di ko. Se non è abbastanza grande, o se Bianco semplicemente la ignora, con 5 può catturare il gruppo nero.
+
+[ecke-freiheit]
+
+Non cambia nulla nemmeno se Nero ha ancora una libertà in più all'esterno, in A. Bianco deve solo fare attenzione a scegliere il seguito giusto.
+
+[ecke-freiheit-fehler]
+
+Questa è la posizione dopo la minaccia di ko, e tocca a Bianco. Se gioca in A, nasce un nuovo ko. Se gioca in B, Nero vive nell'angolo senza condizioni.
+
+[ecke-freiheit-richtig]
+
+La mossa giusta è Bianco 5 nell'angolo. Nero 6 cattura tre pietre, ma quello che resta è un tre piegato, e Bianco 7 ne occupa il punto vitale.
+
+Solo con due o più libertà esterne il quattro piegato nell'angolo vive. In alcuni libri di go si legge che è sempre morto. Ci si riferisce a una situazione particolare, di cui qui non parliamo.
+
+[verschobene-vier]
+
+Il **quattro sfalsato** ha due punti vitali, e quindi vive chiunque abbia la mossa. Solo nell'angolo ci possono essere delle limitazioni.
+
+[quadrat]
+
+Il **quadrato** è sempre morto, chiunque abbia la mossa. Conviene quindi evitare di formare un gruppo con un quadrato.
+
+[pyramide]
+
+La **piramide di quattro** ha un solo punto vitale. Se tocca a Nero, il gruppo vive. Se tocca a Bianco e gioca in A, è morto.
+
+## Un occhio di cinque punti
+
+[kreuz-fuenf]
+
+[sperrige-fuenf]
+
+Gli occhi di cinque punti vivono, chiunque abbia la mossa. Fanno eccezione il **cinque a croce** e il **cinque compatto**: hanno un solo punto vitale, A, e quindi vivono solo se la mossa tocca a chi li possiede.
+
+Nota di questa edizione: il testo originale assegna due punti vitali a tutti gli altri occhi di cinque punti. La maggior parte però non ne ha nessuno.
+
+Nel cinque a croce si vede subito che, dopo che Bianco ha occupato il centro, non si possono più fare due occhi.
+
+[sperrige-fuenf-1]
+
+Nel cinque compatto è un po' più complicato. Che cosa succede dopo che Bianco ha giocato sul punto vitale? Accanto alla pietra bianca Nero ha ora tre possibilità: A, B e C.
+
+[sperrige-fuenf-2]
+
+A Nero 2 in A si deve rispondere con Bianco 3.
+
+[sperrige-fuenf-3]
+
+Se invece Bianco 3 gioca altrove, Nero 4 può formare due occhi. Per Bianco sarebbe un grave errore.
+
+## Un occhio di sei punti
+
+[rechteckige-sechs]
+
+[blumensechs]
+
+Gli occhi di sei punti vivono quasi tutti senza condizioni. Le eccezioni più importanti sono il **sei rettangolare nell'angolo** e il **sei a fiore**. Vivono solo se la mossa tocca a chi li possiede; se l'avversario gioca per primo in A, sono morti.

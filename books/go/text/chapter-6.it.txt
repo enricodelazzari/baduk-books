@@ -1,0 +1,55 @@
+# Ko
+
+Il *ko* (in giapponese, più o meno “eternità”) è una posizione in cui una singola pietra che ha appena catturato può essere subito catturata dall'avversario, la cui pietra può a sua volta essere ricatturata, e così via.
+
+[ko]
+
+Questa è la posizione di ko più semplice. Nero può catturare la pietra bianca contrassegnata.
+
+[ko-1]
+
+Nero cattura la pietra con la mossa 1.
+
+[ko-2]
+
+Con la mossa 2 Bianco potrebbe ricatturare la pietra nera, e si tornerebbe alla posizione di ko iniziale. Per questo la mossa 2 del diagramma è vietata. Bianco deve prima giocare altrove, e può ricatturare al più presto con la sua mossa successiva.
+
+## La minaccia di ko
+
+Se Bianco vuole vincere il ko, gioca in un'altra zona del goban una mossa a cui pensa che Nero debba rispondere: una minaccia di ko. Nero ha ora due possibilità.
+
+Se risponde alla minaccia di ko, Bianco può ricatturare la pietra nera. Ora è Nero che deve trovare una minaccia di ko, prima di poter ricatturare il ko.
+
+Se non risponde alla minaccia di ko, ma connette la sua pietra (*chiude il ko*), la lotta di ko è decisa. Bianco però, con la minaccia, ha ottenuto una mossa nell'altra zona del goban, e ora può realizzare la minaccia con una seconda mossa.
+
+La semplice regola del ko di solito evita che le posizioni si ripetano. Solo il raro triplo ko e alcune sequenze cicliche, in cui si cattura più di una pietra, possono portare lo stesso a ripetizioni. Secondo le regole giapponesi la partita finisce allora *senza risultato*. Altri regolamenti vietano espressamente anche queste ripetizioni.
+
+## Non è un ko
+
+Si può invece ricatturare subito la pietra che ha catturato, se la cattura ha cambiato la situazione sul goban.
+
+[kein-ko]
+
+Se Bianco gioca in A, le due pietre nere B e C sul bordo sinistro vengono tolte. La pietra bianca in A è in atari, e Nero può catturarla giocando in B. Poiché C ora è vuoto, la situazione sul goban è cambiata. Qui non si può catturare all'infinito, quindi non è un ko.
+
+## Gli effetti della regola del ko
+
+A prima vista si potrebbe pensare che la regola del ko serva solo a impedire ripetizioni infinite. Ha invece grandi effetti pratici e può decidere della vita e della morte.
+
+[gruppe-1]
+
+Se non ci fosse la regola del ko, qui Nero sarebbe al sicuro: a ogni cattura di Bianco in C1 risponderebbe ricatturando in D1. Così invece non può difendersi dall'entrata in C1 e dalla mossa successiva in A1, che distrugge tutto il gruppo. La regola del ko causa quindi la morte di un gruppo che senza di essa potrebbe vivere.
+
+[gruppe-2]
+
+Anche l'esito di una lotta di ko può decidere della vita e della morte di un gruppo, come in questa posizione. Se Nero vince il ko, ha una pietra sul punto 2-2, qui B2, e quindi due occhi. Se vince Bianco, ha occupato il punto 2-2 e impedisce così a Nero di fare il secondo occhio nell'angolo.
+
+## La regola del super-ko
+
+Secondo la regola del super-ko non è permesso giocare una mossa che crea una posizione già comparsa in precedenza. La regola del super-ko non è riconosciuta da tutti. Alcune federazioni di go l'hanno nel loro regolamento, altre no.
+
+## Considerazioni tattiche
+
+Per quasi tutte le situazioni di ko vale che chi vince il ko ha bisogno di due mosse, e quindi l'avversario ottiene due mosse altrove. Perciò decidere se catturare un ko o no dipende dalla situazione su tutto il goban, perché per l'esito bisogna tenere conto di tutte le minacce di ko.
+
+Una minaccia di ko è davvero tale solo se vale più punti del ko stesso. È importante anche giocare le minacce di ko nell'ordine giusto: una minaccia può farne svanire un'altra nella stessa zona del goban.

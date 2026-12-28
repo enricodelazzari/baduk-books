@@ -1,0 +1,107 @@
+# Liberdades e atari
+
+## Liberdade
+
+[stein]
+
+Uma pedra que não está na borda nem num canto do tabuleiro tem, no início, quatro liberdades: os pontos com círculo.
+
+[stein-2]
+
+Quando uma pedra adversária é colocada ao lado da preta, as liberdades se reduzem a três.
+
+[gefangen]
+
+Depois que Branco joga de 1 a 4, a pedra preta é capturada, pois não tem mais nenhuma liberdade.
+
+[freiheiten]
+
+As pedras que se tocam compartilham suas liberdades. Enquanto a pedra preta de cima, à esquerda, tem quatro liberdades, as duas pedras pretas vizinhas, embaixo, têm seis. Quanto mais liberdades um grupo de pedras tem, mais tempo o adversário leva para capturá-lo.
+
+[diagonal]
+
+As pedras em diagonal também compartilham liberdades, mas num outro sentido, mais negativo. Uma pedra adversária num desses pontos tira uma liberdade das duas pedras. Se o adversário ocupar os dois pontos, as pedras ficam separadas: é o que se chama corte (em japonês *kiri*).
+
+Nota desta edição: no original, já a primeira pedra adversária num desses pontos é chamada de corte. Mas as duas pedras só ficam separadas quando o adversário tem os dois pontos.
+
+## Contato
+
+[kontakt]
+
+Numa jogada de contato, colocamos nossa pedra encostada na pedra adversária, sem que ela tenha ligação direta com outra pedra nossa. Com isso, as duas pedras perdem uma liberdade.
+
+[kein-kontakt]
+
+Esta, ao contrário, não é uma jogada de contato: Preto 1 está ligado diretamente a uma pedra preta.
+
+Quem joga em contato fica muitas vezes em desvantagem, porque o defensor pode logo apoiar sua pedra ameaçada.
+
+Entre jogadores de mesma força, não é possível ameaçar seriamente uma pedra que está em campo aberto tirando-lhe apenas duas liberdades. Na prática, porém, a borda ou outras pedras muitas vezes estão perto o bastante para influenciar a luta em torno dessa pedra.
+
+Até o meio de jogo, os jogadores experientes costumam preferir destruir possibilidades e olhos a certa distância, em vez de jogar em contato e pôr em perigo a própria pedra. Na defesa, as jogadas de contato às vezes fazem sentido; para o ataque, raramente servem.
+
+## Atari
+
+[atari]
+
+*Atari*, que se pode traduzir mais ou menos por “ameaçado” ou “tiro de advertência”, é a situação em que uma pedra ou um grupo de pedras só tem mais uma liberdade. As pedras pretas marcadas estão em atari. Se for a vez de Branco, ele pode capturar qualquer um desses grupos com uma jogada no círculo ao lado dele.
+
+Se for a vez de Preto, ele tem duas maneiras de salvar suas pedras. A primeira é jogar na última liberdade, para aumentar de novo o número de liberdades. Isso funciona com as pedras marcadas com triângulo.
+
+[atari-schlagen]
+
+A segunda maneira é capturar um grupo adversário vizinho. Aqui, com uma jogada em X, Preto captura duas pedras brancas e assim salva as suas.
+
+[atari-tot]
+
+Se nenhuma das duas jogadas for possível, as pedras não estão apenas em atari, mas já mortas, como aqui e como as pedras com quadrado no primeiro diagrama desta seção. A terminologia confunde: as pedras capturadas estão perdidas para sempre, enquanto “morto” se refere sempre só à posição atual. Mais adiante na partida, pedras mortas às vezes podem voltar à vida.
+
+Nota desta edição: o original diz que, “a rigor, essas pedras não estão em atari, mas já mortas”. Elas estão as duas coisas, pois está em atari todo grupo com uma única liberdade.
+
+Os iniciantes, em especial, tendem a fazer um atari só porque ele é possível, sem que a jogada traga vantagem. Vale aqui a regra geral: “Não faça nada só porque pode fazer.” Capturar uma única pedra não é razão suficiente para uma jogada.
+
+[schlechtes-atari]
+
+Um mau atari aparece com frequência no começo da partida. Aqui a pedra branca tem duas liberdades, e as pedras pretas têm um ponto de corte em A.
+
+[schlechtes-atari-2]
+
+Preto 1 põe Branco em atari, mas, depois de Branco 2, as pedras brancas têm três liberdades. Preto tem agora dois pontos de corte, A e B. No conjunto, isso é ruim para Preto.
+
+Muitas vezes é melhor guardar um atari possível como ameaça para mais tarde.
+
+## Autoatari
+
+[selbst-atari]
+
+Outro erro de iniciante, que acontece no calor da luta, é o autoatari. Preto joga em 1 e assim se põe a si mesmo em atari.
+
+[erste-linie]
+
+Numa partida, isso acontece quando um jogador tenta escapar pela primeira linha, como mostra esta sequência. Depois de Preto 3, as três pedras pretas só têm mais uma liberdade, e Branco pode capturá-las.
+
+## Duplo atari
+
+[doppel-atari]
+
+O duplo atari é uma jogada tática que põe em atari ao mesmo tempo duas pedras ou dois grupos do adversário. Em geral, quem é atacado só pode salvar um dos dois grupos, alongando-o ou conectando-o. O duplo atari aparece com frequência onde há pedras em diagonal, como aqui.
+
+## Pedra de sacrifício
+
+Chamam-se pedras de sacrifício as que são deixadas ao adversário para obter uma vantagem. Trata-se, portanto, de um autoatari intencional.
+
+## Snapback
+
+[konterschlag]
+
+Este é o *snapback* simples (em japonês *uttegaeshi*), também chamado de ratoeira. As duas pedras pretas na borda esquerda correm grande perigo. Preto pode salvá-las? Sim, com a ajuda da ratoeira.
+
+Para isso, Preto ataca as duas pedras brancas do meio. Preto 1 impede que Branco conecte e, ao mesmo tempo, põe as pedras brancas em atari.
+
+[konterschlag-2]
+
+Branco 2 captura a pedra preta atacante. Com isso, o grupo branco, agora de três pedras, fica com uma única liberdade.
+
+[konterschlag-3]
+
+Com Preto 3, as três pedras brancas são capturadas.

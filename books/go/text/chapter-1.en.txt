@@ -1,0 +1,107 @@
+# Liberties and Atari
+
+## Liberties
+
+[stein]
+
+A stone that is not on the edge or in a corner of the board starts out with four liberties: the points marked with a circle.
+
+[stein-2]
+
+If an enemy stone is now placed next to the black one, its liberties are reduced to three.
+
+[gefangen]
+
+After White has played moves 1 to 4, the black stone is captured, because it has no liberties left.
+
+[freiheiten]
+
+Stones that touch share their liberties. The black stone at the top left has four liberties, while the two adjacent black stones below have six. The more liberties a group of stones has, the longer it takes the opponent to capture it.
+
+[diagonal]
+
+Stones that lie diagonally share liberties too, but in a different, more negative sense. An enemy stone on one of these points takes a liberty from both stones. If the opponent occupies both points, the stones are separated: this is called a cut (in Japanese *kiri*).
+
+Note of this edition: the original already calls the first enemy stone on one of these points a cut. But the two stones are only separated once the opponent has both points.
+
+## Contact
+
+[kontakt]
+
+To make a contact play, you place your stone directly against an enemy stone, without a direct connection to a stone of your own. Both stones lose a liberty.
+
+[kein-kontakt]
+
+This, on the other hand, is not a contact play: Black 1 is directly connected to a black stone.
+
+The player who makes contact is often at a disadvantage, since the defender can immediately support the threatened stone.
+
+Between players of equal strength, it is true, a stone standing in the middle of an open area cannot be seriously threatened by taking away just two of its liberties. In practice, though, the edge or other stones are often close enough to influence the play around it.
+
+Until the middlegame, experienced players often prefer to destroy possibilities and eyes from some distance, rather than make a contact play and put their own stone in danger. Contact plays can sometimes make sense in defense; they are rarely suitable for attack.
+
+## Atari
+
+[atari]
+
+*Atari*, which can be translated roughly as “threatened” or “warning shot”, describes a situation in which a stone or a group of stones has only one liberty left. The marked black stones are in atari. If it is White’s turn, White can capture any one of these groups by playing on the circle next to it.
+
+If it is Black’s turn, there are two ways to save the stones. The first is to play on the last liberty, to increase the number of liberties again. This works for the stones marked with a triangle.
+
+[atari-schlagen]
+
+The second way is to capture an adjacent enemy group. Here Black takes two white stones by playing at X, and so saves the black ones.
+
+[atari-tot]
+
+If neither of these moves is possible, the stones are not only in atari but already dead, as here, and as with the stones marked with a square in the first diagram of this section. The terminology is confusing: captured stones are lost for good, whereas “dead” only ever refers to the current position. Dead stones can sometimes be brought back to life later in the game.
+
+Note of this edition: the original says that such stones are “strictly speaking not atari, but already dead”. They are both, because any group with only one liberty is in atari.
+
+Beginners in particular tend to play an atari just because it is possible, even when the move brings no advantage. The general rule here is: “Don’t do something just because you can.” Capturing a single stone is not in itself a good enough reason for a move.
+
+[schlechtes-atari]
+
+A bad atari is a common sight at the beginning of the game. Here the white stone has two liberties, and the black stones have a cutting point at A.
+
+[schlechtes-atari-2]
+
+Black 1 puts White in atari, but after White 2 the white stones have three liberties. Black now has two cutting points, A and B. All in all, this is bad for Black.
+
+It is often better to keep a possible atari in reserve as a threat.
+
+## Self-atari
+
+[selbst-atari]
+
+Another beginner’s mistake that happens in the heat of battle is self-atari. Black plays at 1 and so puts the stone into atari.
+
+[erste-linie]
+
+In a game this happens when a player tries to escape along the first line, as this sequence shows. After Black 3 the three black stones have only one liberty left, and White can capture them.
+
+## Double atari
+
+[doppel-atari]
+
+A double atari is a tactical move that puts two enemy stones or groups in atari at the same time with a single play. As a rule the player under attack can save only one of the two groups, by extending or connecting it. Double ataris often occur where stones lie diagonally, as here.
+
+## Sacrifice stones
+
+Sacrifice stones are stones that are left to the opponent in order to gain an advantage. So this is deliberate self-atari.
+
+## Snapback
+
+[konterschlag]
+
+This is the simple snapback (in Japanese *uttegaeshi*), also called the mousetrap. The two black stones on the left edge are in acute danger. Can Black save them? Yes, with the help of the mousetrap.
+
+To do so, Black attacks the two white stones in the middle. Black 1 stops White from connecting and at the same time puts the white stones in atari.
+
+[konterschlag-2]
+
+White 2 takes the attacking black stone. This reduces the liberties of the white three-stone group to one.
+
+[konterschlag-3]
+
+With Black 3 the white three-stone group is captured.

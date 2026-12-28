@@ -1,0 +1,289 @@
+# Conexiones y grupos
+
+Entre las estrategias fundamentales del go están conectar las piedras propias y cortar, es decir, separar, las del rival. La vida y la muerte de piedras sueltas y de grupos dependen a menudo de si están conectados a un grupo vivo. Si quedan cortados de él, pueden morir en el curso de la partida.
+
+Por eso, para mejorar el propio juego, es muy importante estudiar las distintas maneras de conectar y de separar.
+
+## Propiedades generales
+
+[ueberblick]
+
+Conexión no significa solo piedras colocadas una junto a otra, sino también el camino imaginario entre dos piedras propias, que son sus extremos. El camino es una frontera provisional, que más adelante puede convertirse en una cadena. El diagrama ofrece una visión de conjunto; los puntos de paso están marcados con círculos.
+
+Al mismo tiempo, los puntos de paso son posibles puntos de ataque para el rival. Por lo general, las conexiones amenazadas o atacadas deben defenderse enseguida. Si el rival amenaza un punto de paso jugando justo a su lado o en diagonal, la respuesta adecuada es ocupar precisamente ese punto. Si amenaza más de un punto de paso, por regla general se ocupa el que está justo al lado de la piedra atacante.
+
+La excepción es una amenaza al *kosumi*, la conexión en diagonal de arriba en el centro: no hace falta responderla.
+
+Nota de esta edición: el original dice que las conexiones amenazadas deben defenderse siempre de inmediato. No siempre es así: a veces hay una jugada más grande en otra parte, o se puede prescindir de esas piedras.
+
+Si se consideran las piedras conectadas como grupos, o al menos como posibles grupos, se pueden atribuir a su forma distintas propiedades. Estas son las más importantes:
+
+**directa/indirecta**: si una piedra se coloca o no justo al lado de otra propia.
+
+**segura/insegura**: qué posibilidades de ataque tiene el rival.
+
+**rápida/lenta**: cuánta influencia se gana con la jugada.
+
+**ligera**: una piedra o un grupo que no es seguro, pero que a cambio es flexible en lo táctico, y que en caso de necesidad se puede sacrificar.
+
+Otros términos describen más bien grupos más grandes:
+
+**pesado**: un grupo que es difícil de sacrificar, pero cuya defensa también sale cara.
+
+**grueso**: bien conectado, con buen potencial de ojos o buena influencia. **Delgado** es lo contrario.
+
+A continuación se presentan las seis conexiones fundamentales de dos piedras, con sus nombres japoneses habituales. La elección de la jugada es a menudo un equilibrio entre seguridad y rapidez. El orden corresponde más o menos a la seguridad de la conexión, de mayor a menor.
+
+## Nobi
+
+[nobi]
+
+El *nobi* consiste en añadir una piedra pegada directamente a la propia. Las piedras rivales ya no pueden cortar esta conexión. Además, aquí las libertades aumentan de cuatro a seis.
+
+La desventaja es que el nobi es lento y que con la jugada se controla poco territorio nuevo. Por eso, en las zonas del tablero sin influencia rival, un nobi no tiene sentido.
+
+[nobi-2]
+
+Las prolongaciones directas A van en direcciones opuestas, una de las cuales a menudo no vale nada. Así, el jugador se quita a sí mismo flexibilidad, por ejemplo cuando tiene que huir.
+
+## Kosumi
+
+[kosumi]
+
+El *kosumi* consiste en añadir una piedra propia en diagonal. Es algo más rápido que el nobi, pero en teoría puede ser atacado en los puntos de paso.
+
+[kosumi-schnitt]
+
+Sin embargo, si Blanco intenta cortar, Negro puede conectar sólidamente en el otro punto de paso, que sigue libre.
+
+[kosumi-schlecht]
+
+Esta respuesta se debe evitar en general, porque la ganancia que cabe esperar es escasa.
+
+[kosumi-punkte]
+
+El kosumi es, pues, casi tan seguro como el nobi. Por eso, en general se ataca primero desde los puntos marcados con círculos. Son los puntos vitales (en japonés *kyūsho*) del kosumi.
+
+[kosumi-diagonale]
+
+El kosumi es malo como aproximación o como jugada de contacto si Blanco ya tiene de antes una piedra en uno de estos puntos, como la marcada. Aquí Negro crea él mismo una mala forma, la «diagonal débil»: si conecta en el círculo, resulta un triángulo vacío, una forma que se explica más abajo.
+
+[kosumi-2]
+
+A diferencia de las del nobi, las prolongaciones directas A del kosumi van en direcciones cercanas entre sí, lo que da más movilidad al jugador.
+
+## Ikken tobi
+
+[ikken]
+
+El *ikken tobi* es un salto de uno a lo largo de una línea. Se dice: «El ikken tobi nunca es una mala jugada». Eso significa que esta jugada ofrece buenas posibilidades y que el rival solo puede atacarla corriendo riesgos.
+
+Cuando a uno no se le ocurre nada, juega un ikken tobi.
+
+[ikken-drohung]
+
+[ikken-drohung-2]
+
+A amenazas contra el punto de paso como estas dos se puede responder simplemente cerrando el hueco.
+
+[ikken-schnitt]
+
+Para cortar un ikken tobi, el atacante tiene que jugar justo entre las dos piedras. Negro puede entonces iniciar un contraataque con un atari. Blanco debe responder con 3 para salvar su piedra atacante. Los círculos son ahora dos posibles puntos de corte, en los que Blanco puede continuar el ataque.
+
+[ikken-schnitt-2]
+
+Con 4 Negro cierra uno de los dos puntos de corte, mientras que Blanco continúa el ataque en el otro con 5. A Negro le conviene entonces proteger la piedra de la izquierda de un ataque directo con el nobi 6. Ahora Blanco puede alargar en A, y así ha cortado el ikken tobi.
+
+No obstante, las piedras blancas atacantes corren peligro si hay más piedras negras en los alrededores.
+
+[ikken-kosumi]
+
+Se obtiene una forma muy buena cuando a un ikken tobi se le añade un kosumi.
+
+[ikken-kosumi-2]
+
+Si ahora Blanco intenta un ataque como el de antes, fracasará estrepitosamente.
+
+## Niken tobi
+
+[niken]
+
+El *niken tobi* es un salto de dos a lo largo de una línea. Se puede cortar de muchas maneras. A menudo se juega en la apertura a lo largo del lado, como extensión de dos (en japonés *niken biraki*), porque es rápido y ligero y da más influencia que el ikken tobi.
+
+[niken-drohung]
+
+[niken-drohung-2]
+
+A amenazas como estas dos se responde con un alargamiento.
+
+[niken-schnitt]
+
+Un ataque directo lleva inevitablemente a un corte. Pero también el atacante se queda con dos grupos.
+
+## Keima
+
+[keima]
+
+El *keima* es el salto de caballo y une un nobi y un kosumi en una sola jugada. Por lo tanto, es más rápido que ambos, pero naturalmente también menos seguro.
+
+[keima-drohung-1]
+
+A las amenazas contra el keima se responde normalmente como en este diagrama y los tres siguientes. Aquí están amenazados los dos puntos de paso: Negro defiende el que está justo al lado de la piedra atacante.
+
+[keima-drohung-2]
+
+[keima-drohung-3]
+
+[keima-drohung-4]
+
+En estos casos, Negro ocupa el punto de paso que está amenazado.
+
+[keima-angriff-1]
+
+[keima-angriff-2]
+
+Si se ataca directamente el keima, la respuesta consiste en ocupar el punto de paso que sigue libre.
+
+[keima-treppe]
+
+Sin apoyo, sin embargo, no conviene atacar un keima. Después del corte cruzado de Blanco 3 le toca a Negro, que puede, por ejemplo, capturar en escalera con X la primera piedra de corte.
+
+[keima-stuetze]
+
+Si el atacante tiene piedras propias cerca, es más ventajoso cortar por el lado opuesto, es decir, en X. Si, en cambio, Blanco corta en el círculo, Negro puede esquivarlo en X y sigue fuerte.
+
+[keima-stuetze-2]
+
+Si Negro responde por dentro y empuja en medio, Blanco puede separar dos piedras.
+
+[keima-stuetze-3]
+
+Por eso Negro jugará más bien un *hane* por fuera, es decir, una jugada en diagonal que rodea la piedra rival. Eso lo compensa por la separación de la piedra marcada.
+
+[keima-verteidigung]
+
+El keima es también una buena jugada defensiva, flexible. Aquí Negro puede proteger sus piedras con una de las dos jugadas A.
+
+[keima-verteidigung-2]
+
+[keima-verteidigung-3]
+
+Si ahora Blanco corta en B, Negro puede empujarlo hacia arriba. Como resultado, Negro tiene gran influencia hacia fuera y Blanco una forma pesada.
+
+## Ogeima
+
+[ogeima]
+
+El *ogeima* es el gran salto de caballo: un salto de dos puntos en una dirección y además un paso hacia un lado.
+
+[ogeima-drohung-1]
+
+[ogeima-drohung-2]
+
+[ogeima-drohung-3]
+
+[ogeima-drohung-4]
+
+A amenazas como estas cuatro se responde normalmente como se muestra.
+
+[ogeima-schnitt]
+
+Sin otras piedras cerca, Blanco suele empezar el corte con un contacto en uno de los dos puntos A.
+
+[ogeima-schnitt-2]
+
+Negro alarga la piedra atacada. Para continuar el ataque, Blanco debe tener en cuenta si Negro puede jugar una escalera.
+
+[ogeima-schnitt-3]
+
+Si la escalera no es posible, Blanco 3 es una continuación.
+
+[ogeima-schnitt-4]
+
+En caso contrario, antes del corte con 5, Blanco tiene que alargar primero con 3.
+
+[ogeima-stuetze]
+
+[ogeima-stuetze-2]
+
+Si el atacante tiene apoyo, aquí la piedra marcada, vale algo parecido a lo del keima: se ataca por el lado opuesto.
+
+## Otras jugadas con dos piedras
+
+[diagonalsprung]
+
+[drei-punkt-sprung]
+
+[riesen-roesselsprung]
+
+El salto diagonal (en japonés *hazama tobi*), el salto de tres (*sangen biraki*) y el salto de caballo gigante (*daidaigeima*) ya no son conexiones, porque el rival puede separar las piedras de inmediato jugando en un círculo.
+
+El salto diagonal se llama también, por influencia del chino, salto del elefante. Igual que las otras dos jugadas, se juega como extensión cuando la posición local lo permite. Las dos jugadas a distancia tres son más seguras si en X hay otra piedra propia.
+
+## Conexiones con el borde
+
+[rand]
+
+Las piedras también pueden formar una conexión con el borde, aquí a distancia 1, 2 y 3. Estas conexiones tienen gran importancia al principio de la partida, porque para ellas basta una sola piedra. A diferencia de un salto de tres entre dos piedras, la conexión con el borde a distancia 3 se puede defender bien.
+
+Las piedras conectadas con el borde a distancia 1 o 2, antes del final de partida, solo deberían atacarse desde dentro.
+
+## El diamante
+
+[diamant]
+
+El diamante (en japonés *ponnuki*) es la forma típica que queda cuando se ha capturado una sola piedra rival en medio del tablero. Aunque las cuatro piedras rodean una libertad, ¡esto todavía no es un ojo seguro!
+
+## La boca de tigre
+
+[tigerrachen]
+
+Con una boca de tigre (en japonés *kaketsugi*), todo atacante directo se pondría enseguida a sí mismo en atari. Por eso esta conexión está bien protegida contra ataques directos.
+
+## El nudo de bambú
+
+[bambus]
+
+El nudo de bambú (en japonés *takefu*) es una conexión indirecta y segura entre dos grupos. A veces puede ser la salvación en el último segundo.
+
+## La tortuga
+
+[schildkroete]
+
+La tortuga (en japonés *kame no kō*) es una forma con potencial de ojos, que aparece a menudo cuando se capturan dos piedras rivales.
+
+## Triángulo vacío y triángulo lleno
+
+[dreieck-leer]
+
+El triángulo vacío se considera en general una mala forma, pero en raros casos también puede ser una buena jugada. Sobre todo los principiantes son muy propensos a jugarlo. Quien lo evita puede notar pronto una mejora asombrosa en su juego.
+
+[dreieck-voll]
+
+Aquí el triángulo está lleno: Blanco está en el cuarto punto.
+
+[vergleich]
+
+Si se compara con tres piedras en fila, se ve que el triángulo vacío tiene una libertad menos, siete en vez de ocho, y además controla menos territorio. Dos piedras en kosumi, a la derecha del todo, controlan un territorio casi igual de grande, y el jugador ha ahorrado una piedra, que puede colocar en otra parte con más eficacia.
+
+La conexión de las piedras en diagonal es casi tan fuerte como la del triángulo vacío, porque en caso de ataque se pueden conectar formando un triángulo lleno. Además, se pueden sacrificar las piedras de una en una, sin perder tres de golpe.
+
+## La barra
+
+[stange]
+
+Una barra (en japonés *bōtsugi*) es una fila de tres o más piedras del mismo color. Por sí sola, esta forma tiene poco sentido: es segura, pero su influencia es escasa. En la partida surge de manera natural del ikken tobi, cuando el rival ataca, y entonces se convierte a menudo en un muro.
+
+## La masa apelmazada
+
+[klumpen]
+
+La masa apelmazada (en japonés *dango*) es el ejemplo perfecto de una forma pesada. Apenas tiene influencia, no tiene ningún ojo y tiene pocas libertades. Para colmo, también es difícil de extender, y si se sacrifica, el rival gana mucho.
+
+Si uno mira el tablero y descubre muchas masas apelmazadas propias, el abandono no está lejos.
+
+## Haengma
+
+El juego táctico local de conectar y cortar se llama *haengma*. El término viene del coreano y significa más o menos «el movimiento de las piedras». Así, algunas conexiones se consideran fuertes pero lentas, y otras débiles pero rápidas.
+
+Un buen haengma consolida la propia posición y al mismo tiempo emplea las piedras con eficiencia. Es, por tanto, la base para controlar territorio más adelante.

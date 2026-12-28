@@ -1,0 +1,121 @@
+# Semeai: la corsa alle libertà
+
+## Semeai senza seki
+
+[beispiel]
+
+Si chiama *semeai* una situazione in cui due gruppi avversari si fronteggiano e sono entrambi insicuri. I gruppi sono circondati e non possono più fuggire.
+
+In questo semplice esempio i due gruppi contrassegnati hanno tre libertà ciascuno. Il giocatore che muove per primo vince il semeai, se comincia correttamente da “fuori”. Fuori vuol dire qui: vicino alle proprie pietre che circondano l'avversario.
+
+Per giudicare bene una corsa alle libertà bisogna innanzitutto contare le libertà in gioco. Per farlo si devono distinguere diversi tipi di libertà.
+
+Le libertà di questo esempio sono **libertà esterne**, che il gruppo avversario non tocca. Contano sempre per un solo giocatore. Insieme alle libertà dell'occhio, spiegate più avanti, si chiamano *libertà proprie*.
+
+[beispiel-innen]
+
+Le **libertà interne** si trovano tra i due gruppi, come qui il punto X. Se contano davvero per entrambi i gruppi minacciati, si chiamano *libertà condivise*.
+
+Se i due gruppi hanno lo stesso numero di libertà proprie e c'è una sola libertà condivisa, uccide chi ha la mossa. Non deve però occupare per prima la libertà condivisa: in quel caso l'avversario avrebbe la prima mossa in una situazione con lo stesso numero di libertà proprie.
+
+[innenfreiheiten]
+
+Non tutte le libertà interne sono condivise, ma tutte le libertà esterne sono libertà proprie. Qui ci sono quattro libertà interne, e solo le due segnate con X sono condivise.
+
+Nota di questa edizione: l'originale dice che qui chi ha la mossa può catturare l'avversario. Non è così: giocando bene nessuno cattura l'altro e nasce un seki, spiegato più avanti.
+
+[selbst-atari]
+
+Può ingannare una posizione in cui non conta solo il numero delle libertà. Questa sembra a prima vista favorevole a chi ha la mossa. Nero invece è morto, anche se comincia.
+
+Se Nero occupa la libertà bianca sul bordo superiore, si mette da solo in atari. Deve quindi prima connettere in A, e questo costa una mossa. Per questo spesso A si conta come una libertà di Bianco, anche se alla lettera non è esatto.
+
+[auge]
+
+Le libertà più preziose in una corsa sono i punti dentro un occhio, come qui la libertà di Nero sul bordo superiore. Si chiamano **libertà dell'occhio**. Si parla, beninteso, di un occhio solo: un gruppo con due occhi non si può più catturare.
+
+A prima vista Bianco sembra avere una libertà in più. Ma l'occhio trasforma le libertà interne in libertà proprie. Il motivo: Bianco può giocare nell'occhio solo quando quel punto è l'ultima libertà, e quindi deve prima occupare lui tutte le libertà interne.
+
+Nero ha quindi in realtà tre libertà contro due, e vince anche se muove Bianco.
+
+[auge-gleich]
+
+Per arrivare alla parità, a Bianco serve una libertà esterna in più. Ora vince chi ha la mossa.
+
+[reiches-auge]
+
+In modo simile si giudica e si conta questa posizione. Qui un *occhio ricco* sta contro un *occhio povero*. Negli occhi poveri, che racchiudono tre punti o meno, le libertà dell'occhio sono tante quanti i punti liberi. Negli occhi ricchi sono di più, perché chi attacca li deve riempire più volte: un occhio di quattro punti conta cinque libertà.
+
+La libertà interna conta per Nero, che ha quindi 6 libertà: 5 per l'occhio ricco e 1 libertà interna. Bianco ha 5 libertà: 4 esterne e 1 dell'occhio. Nero vince anche se comincia Bianco. Con una libertà bianca in più vince chi ha la mossa.
+
+Nota di questa edizione: anche nell'originale Nero dovrebbe vincere se comincia Bianco, ma lì Bianco può farsi un secondo occhio. Perciò la posizione è stata leggermente modificata.
+
+[reiches-auge-2]
+
+Ecco come va la corsa se comincia Bianco. Bianco riempie l'occhio, mentre Nero occupa le libertà esterne di Bianco. Con 2 Nero deve prima connettere, per poter poi giocare in 4.
+
+[reiches-auge-3]
+
+Ora Bianco deve occupare con 1 anche la libertà interna. Nero 2 cattura le tre pietre bianche nell'occhio, e Bianco deve ricominciare a riempirlo. Nero è più veloce: con 6 cattura il gruppo bianco.
+
+Nelle corse viste finora valeva il motto “vincere o morire”. Quando la situazione è decisa, il giocatore che perde gioca altrove e tiene in serbo le mosse successive in questa zona come minacce di ko.
+
+Con gruppi grandi al vincitore può convenire decidere la posizione in modo netto con un'altra mossa, anche se così cede l'iniziativa. Questo vale tanto più quanto più la posizione è complessa e i gruppi che circondano sono insicuri.
+
+## Semeai con seki
+
+L'ancora di salvezza per chi non può vincere la corsa si chiama seki. La condizione di base c'è in due casi:
+
+**Senza occhi:** nessun gruppo ha un occhio, ma ci sono almeno due libertà condivise.
+
+**Con un occhio:** entrambi i gruppi hanno un occhio della stessa qualità, povero o ricco, non necessariamente con lo stesso numero di libertà, e c'è almeno una libertà condivisa.
+
+## Gruppi senza occhi
+
+[ohne-auge]
+
+Nero ha quattro libertà esterne, Bianco due. Con due libertà esterne in meno, Bianco non può più vincere.
+
+[ohne-auge-seki]
+
+Se ha la mossa, però, Bianco può ottenere un seki. Alla fine restano due libertà condivise, e chi ne occupa una si mette da solo in atari.
+
+[ohne-auge-fang]
+
+Viceversa, se ha la mossa Nero uccide. Dopo Nero 7 Bianco è in atari, mentre Nero ha ancora due libertà.
+
+Nota di questa edizione: anche nell'originale Bianco, se ha la mossa, dovrebbe ottenere un seki, ma lì Nero può farsi un occhio e vince. Perciò la posizione è stata leggermente modificata.
+
+L'attaccante è il giocatore con più libertà esterne. Deve occupare le libertà condivise per mettere in atari il difensore, e nel farlo non deve perdere la sua ultima libertà esterna. Per questo gli serve un'eccedenza di libertà esterne.
+
+Senza occhi deve occupare tutte le libertà condivise tranne una. Questo numero si confronta con l'eccedenza, cioè le libertà esterne dell'attaccante meno quelle del difensore.
+
+[angreifer-gewinnt]
+
+**L'eccedenza è maggiore: vince l'attaccante.** Nero ha quattro libertà esterne, Bianco una. L'eccedenza è 3, e delle 3 libertà condivise se ne devono occupare 2. Nero vince anche se comincia Bianco.
+
+[erster-zug-entscheidet]
+
+**I due numeri sono uguali: decide la prima mossa.** Ora Nero ha tre libertà esterne e l'eccedenza è 2. Se comincia Nero, vince; se comincia Bianco, è seki.
+
+[seki]
+
+**L'eccedenza è minore: seki.** Nero ha solo due libertà esterne e l'eccedenza è 1. Nessuno può catturare l'altro, chiunque cominci.
+
+## Gruppi con un occhio
+
+Gli occhi devono avere la stessa qualità. Se la qualità è diversa vale “vincere o morire”, e tutte le libertà interne appartengono all'occhio più ricco.
+
+Il ragionamento è in fondo lo stesso dei gruppi senza occhi. L'attaccante è il giocatore con più libertà proprie, cioè libertà esterne e dell'occhio insieme. In caso di parità è quello che ha la mossa.
+
+Questa volta però l'attaccante deve occupare tutte le libertà condivise, perché il difensore può aggrapparsi fino in fondo all'ultimo punto del suo occhio. Se l'eccedenza è maggiore del numero di libertà condivise, vince l'attaccante. Se è uguale, decide la prima mossa. Se è minore, è seki.
+
+[mit-auge]
+
+Con questi strumenti si possono giudicare le posizioni senza dover giocare a mente tutte le pietre. Nelle situazioni complesse si risparmia molto tempo. Come stanno le cose qui? Entrambi i gruppi hanno un occhio piccolo, cioè povero.
+
+[mit-auge-freiheiten]
+
+Bianco ha 6 libertà proprie, Nero 4: l'attaccante è Bianco. L'eccedenza è 2 e le libertà condivise sono 2. Decide la prima mossa: se comincia Bianco, Nero muore; se comincia Nero e occupa una libertà propria di Bianco, è seki.
+
+Quando la posizione è decisa, entrambi giocano altrove. Secondo le regole giapponesi, in un seki i punti degli occhi non contano come territorio.

@@ -1,0 +1,55 @@
+# Ko
+
+Le *ko* (en japonais, à peu près « éternité ») est une position où une pierre isolée qui vient de capturer peut être aussitôt capturée par l’adversaire, dont la pierre peut à son tour être reprise par l’autre joueur, et ainsi de suite.
+
+[ko]
+
+Voici la position de ko la plus simple. Noir peut capturer la pierre blanche marquée.
+
+[ko-1]
+
+Noir capture la pierre avec le coup 1.
+
+[ko-2]
+
+Avec le coup 2, Blanc pourrait reprendre la pierre noire, ce qui rétablirait la position de ko initiale. C’est pourquoi le coup 2 montré ici est interdit. Blanc doit d’abord jouer ailleurs et ne peut reprendre, au plus tôt, qu’à son coup suivant.
+
+## La menace de ko
+
+Si Blanc veut gagner le ko, il joue dans une autre zone du goban un coup auquel, pense-t-il, Noir doit répondre : une menace de ko. Noir a maintenant deux possibilités.
+
+S’il répond à la menace de ko, Blanc peut reprendre la pierre noire. C’est alors à Noir de trouver une menace de ko avant de pouvoir reprendre le ko.
+
+S’il ne répond pas à la menace de ko, mais connecte sa pierre (*ferme le ko*), le combat de ko est décidé. Mais avec sa menace de ko, Blanc a obtenu un coup dans l’autre zone du goban et peut maintenant réaliser la menace par un coup de plus.
+
+En règle générale, la simple règle du ko évite les répétitions de position. Seuls le rare triple ko et quelques séquences cycliques, où l’on capture plus d’une pierre, peuvent tout de même mener à des répétitions. Selon les règles japonaises, la partie se termine alors *sans résultat*. D’autres règles interdisent expressément ces répétitions aussi.
+
+## Ce qui n’est pas un ko
+
+Il est en revanche possible de reprendre immédiatement la pierre qui a capturé, si la capture a changé la situation sur le goban.
+
+[kein-ko]
+
+Si Blanc joue en A, les deux pierres noires B et C au bord gauche sont retirées. La pierre blanche en A est en atari et peut être capturée par Noir en B. Comme C est maintenant vide, la situation sur le goban a changé. Il n’est pas possible ici de capturer sans fin ; il ne s’agit donc pas d’un ko.
+
+## Les effets de la règle du ko
+
+À première vue, on pourrait croire que la règle du ko ne sert qu’à empêcher des répétitions sans fin. Mais elle a de grands effets pratiques et peut décider de la vie et de la mort.
+
+[gruppe-1]
+
+Si la règle du ko n’existait pas, Noir serait ici en sécurité : à chaque capture de Blanc en C1, il riposterait en reprenant en D1. Mais avec elle, il ne peut pas se défendre contre l’intrusion en C1, puis la destruction de tout le groupe par un coup en A1. La règle du ko provoque donc la mort d’un groupe qui, sans elle, serait viable.
+
+[gruppe-2]
+
+L’issue d’un combat de ko peut aussi décider de la vie et de la mort d’un groupe, comme dans cette position. Si Noir gagne le ko, il a une pierre sur le point 2-2, ici B2, et donc deux yeux. Si Blanc gagne le ko, il a occupé le point 2-2 et empêche ainsi Noir d’obtenir le second œil dans le coin.
+
+## La règle du super-ko
+
+Selon la règle du super-ko, il n’est pas permis de jouer un coup qui crée une position ayant déjà existé auparavant. La règle du super-ko n’est pas reconnue partout. Certaines fédérations de go l’ont dans leur règlement, d’autres non.
+
+## Considérations tactiques
+
+Dans presque toutes les situations de ko, le gagnant du ko a besoin de deux coups, et l’adversaire obtient donc deux coups ailleurs. C’est pourquoi la décision de prendre un ko ou non dépend de la situation sur tout le goban, car pour l’issue il faut tenir compte de toutes les menaces de ko.
+
+Une menace de ko n’en est une que si elle vaut plus de points que le ko lui-même. Il est important aussi de jouer les menaces de ko dans le bon ordre : une menace peut en réduire à néant une autre dans la même zone du goban.

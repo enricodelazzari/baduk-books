@@ -1,0 +1,95 @@
+# Vita e morte
+
+Vita e morte sono concetti centrali nel go, se non addirittura i più importanti. All'inizio di un combattimento tutte le pietre hanno ancora abbastanza libertà. Con il passare delle mosse si vede che gli errori nella costruzione della posizione possono finire male.
+
+Può essere morto solo un gruppo che non può più fuggire: le pietre che possono ancora fuggire si considerano vive. Anche per un gruppo circondato, vita e morte descrivono all'inizio solo la situazione del momento. Il giudizio è definitivo solo quando tutte le sequenze portano allo stesso risultato.
+
+Inoltre il giudizio vale solo per quella zona del goban. Quello che succede nel resto della partita può ancora cambiarlo.
+
+## Vivo o morto senza condizioni
+
+[bedingungslos-lebend]
+
+La forma base della vita sono gli occhi, di cui abbiamo già parlato. **Vivo senza condizioni** significa che nessuna sequenza può uccidere il gruppo, nemmeno se chi difende passa sempre.
+
+Qui Bianco potrebbe occupare una parte delle libertà di Nero, per esempio A, B e C, ma mai tutte.
+
+[bedingungslos-tot]
+
+**Morto senza condizioni** significa che chi attacca può sempre passare, e chi difende non riesce comunque a salvare il gruppo. Qui Nero potrebbe catturare le due pietre bianche giocando in A e B, ma il suo gruppo sarebbe ancora morto: resta un occhio di due punti.
+
+In posizioni come queste nessuna mossa cambia più lo stato dei gruppi. Più i giocatori sono forti, più di rado le giocano fino in fondo, perché entrambi vedono presto il risultato.
+
+## Gruppi decisi
+
+Le cose cambiano quando la vita o la morte di un gruppo dipende da una condizione. La condizione più semplice è rispondere subito a una mossa dell'avversario.
+
+Lo stato di un gruppo è **deciso** quando, in quella zona, per ogni mossa esiste una risposta che lo mantiene. Il gruppo si dice allora sicuramente vivo o sicuramente morto.
+
+[festgelegt]
+
+Questo gruppo nero è sicuramente vivo, anche se Nero non può costruire due occhi con le proprie mosse.
+
+[schwarz-zieht]
+
+Se Nero prova a catturare le pietre bianche, si ritrova con un tre piegato. Tocca a Bianco, che può ucciderlo.
+
+[weiss-zieht]
+
+Il gruppo vive perché Bianco non può ucciderlo. Se Bianco gioca 1 dentro l'occhio nero, Nero 2 cattura quattro pietre.
+
+[gebogene-vier]
+
+Nasce così il quattro piegato, con i punti vitali A e B che già conoscete.
+
+Ne segue una regola di base: nessuno dovrebbe giocare in una zona dove lo stato dei gruppi è già deciso. In questo esempio, per Nero sarebbe un grave errore. La mossa di Bianco invece non cambia il punteggio, perché con o senza di essa Nero ottiene otto punti.
+
+In altre situazioni mosse del genere possono costare punti, oppure far perdere l'iniziativa. Le pietre sicuramente morte sono però spesso una ricca fonte di minacce di ko. Bianco 1 è una di queste: se Nero non risponde, il suo gruppo muore.
+
+## Gruppi non decisi
+
+Nel caso più semplice, una posizione è **non decisa** quando tutto dipende da chi ha la mossa. È il caso degli esempi del capitolo sugli occhi che hanno un solo punto vitale.
+
+[offen]
+
+Anche questo gruppo nero non è deciso. Se tocca a Nero, gli basta una mossa in A o in B per vivere con sicurezza.
+
+[offen-ko]
+
+Diventa più complicato quando le condizioni sono più di una. Se Bianco gioca in A, impedisce a Nero di vivere con sicurezza, ma non basta per ucciderlo con sicurezza. Bianco 3 cattura una pietra e nasce un ko: Bianco deve vincerlo per uccidere Nero. Se il ko lo vince Nero, il gruppo vive senza condizioni.
+
+Nota di questa edizione: il testo originale dice che qui Bianco può uccidere solo con il ko. Non è così: se gioca 1 in B invece che in A, il gruppo muore senza ko. Se Nero risponde in A, Bianco gioca nel punto a sinistra di B, e Nero non può più fare due occhi.
+
+[schwarz-braucht-ko]
+
+Ci sono anche posizioni in cui a chi difende non basta avere la prima mossa per vivere con sicurezza. Se qui tocca a Bianco, uccide il gruppo nero nell'angolo. Se tocca a Nero, con A può solo iniziare un combattimento di ko.
+
+[schwarz-gewinnt-ko]
+
+Nero 1 cattura una pietra e inizia il ko, che Nero deve vincere per vivere con sicurezza. Bianco 2 è una minaccia di ko in un altro punto del goban. Se Nero la ignora, con 3 cattura quattro pietre e vive. In cambio Bianco ottiene una seconda mossa altrove.
+
+## Seki
+
+Si chiamano *seki* le posizioni in cui si fronteggiano gruppi dei due giocatori che non vivono senza condizioni, ma che non hanno nemmeno abbastanza libertà per catturare l'avversario.
+
+[seki]
+
+Il caso più semplice si ha quando tutte le libertà rimaste sono in comune. Né Nero né Bianco può togliere una libertà al gruppo avversario senza mettersi da solo in atari. Perciò qui nessuno gioca, e i due gruppi restano sul goban.
+
+I punti che appartengono a entrambi si chiamano punti neutri, in giapponese *dame*.
+
+[kein-seki]
+
+Questa posizione non è un seki. Le libertà sono in comune solo in apparenza. In realtà Bianco è morto senza condizioni: anche se cattura le due pietre nere, non ottiene due occhi.
+
+[seki-mit-augen]
+
+In un seki ci possono essere anche gruppi con occhi. Qui ogni parte ha un occhio, e in mezzo c'è una libertà in comune. Chi la occupa si mette da solo in atari.
+
+È uno dei pochi casi in cui le regole usate influiscono sul punteggio. Il conteggio giapponese del territorio non assegna alcun punto in un seki. Con il conteggio dell'area contano sia le pietre vive nel seki sia i punti degli occhi.
+
+## Tsumego
+
+*Tsumego* è la parola giapponese per i problemi di vita e morte. Si mostra una posizione, di solito limitata a una zona, e bisogna trovare la mossa migliore in quel punto. Quasi sempre si tratta di uccidere un gruppo o di farlo vivere.
+
+Chi risolve questi problemi riconosce sempre più in fretta i punti vitali di una posizione.

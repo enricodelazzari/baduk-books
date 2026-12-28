@@ -1,0 +1,157 @@
+# Capturar
+
+El verdadero objetivo de capturar es retirar del tablero piedras rivales. Pero en la partida capturar también puede significar perseguir las piedras solo hasta que estén muertas con seguridad, y luego jugar en otra parte.
+
+A veces es mejor dejarlas todavía con vida, o separar solo la parte más débil del grupo. La presa sigue siendo siempre peligrosa: en su desesperación puede volverse contra el cazador.
+
+Un buen jugador de go persigue más de un objetivo cuando ataca. Si no puede capturar todas las piedras, debería al menos ahuyentarlas, o asegurar mientras tanto un territorio propio.
+
+## Rodear
+
+El objetivo de un ataque se elige con cuidado: la posición rival debe ser lo más débil posible, y la propia, fuerte. Por eso es malo jugar enseguida en contacto, pues permite al defensor reforzar su posición a lo largo de la piedra atacante. El primer paso es rodear.
+
+[umstellen-fest]
+
+Para un cercado firme pero a la vez económico, los postes tienen que estar bien colocados. Vale lo mismo que al delimitar territorio: para conexiones directas como estas no hay tiempo, y son ineficientes.
+
+[umstellen-locker]
+
+Este cercado es igual de seguro, como se puede comprobar jugando los intentos de fuga. Sea cual sea la dirección en la que Blanco quiera huir, Negro siempre puede bloquear las piedras que huyen.
+
+[fluchtwege]
+
+Las posibles vías de escape son en general conexiones directas o en diagonal. También las piedras que forman los postes del cercado deben estar conectadas, aunque no necesariamente con un *nobi* o un *kosumi*.
+
+Para elegir la jugada correcta valen tres reglas, en este orden.
+
+**1. ¡Ninguna conexión nueva debe estar ya atacada!**
+
+[regel-1-falsch]
+
+Si Negro juega aquí un nobi, el gran salto de caballo que se forma con la piedra marcada ya está atacado por las dos piedras blancas. Blanco 2 destruye definitivamente esta conexión. Es cierto que Blanco no ha escapado todavía, pero Negro no ha avanzado nada.
+
+[regel-1]
+
+Lo correcto aquí es el salto de uno, que crea dos conexiones no atacadas. Estas conexiones están amenazadas, pero eso es aceptable. La gran excepción a esta regla es la escalera, que se explica más abajo.
+
+**2. ¡Elige la conexión más cercana a la presa!**
+
+[regel-2]
+
+Si hay varias maneras de formar un cercado no atacado, se elige el más estrecho. En este ejemplo Negro también podría jugar así. Como es fuerte en esta zona del tablero, lo tienta esta jugada aparentemente más eficaz, que promete mayor influencia.
+
+En contra pesa de forma decisiva la inseguridad. Con ayuda de fuera, Blanco puede lograr huir, o algo todavía peor. Negro debería matar rápido.
+
+**3. ¡Juega la piedra que tenga más libertades!**
+
+[regel-3]
+
+Si varias jugadas son equivalentes según las dos primeras reglas, se juega la que tiene más libertades. Aquí la jugada B forma dos saltos de caballo, mientras que la jugada A forma un kosumi y un gran salto de caballo. En conjunto, estas distancias son más o menos equivalentes.
+
+Pero la jugada A tiene cuatro libertades, no solo tres como B, y por eso es preferible. Más libertades significan más protección ante los contraataques.
+
+## La escalera
+
+La escalera (en japonés *shichō*) es una técnica de captura en la que las libertades de un grupo rival se reducen a una sola una y otra vez. Toda secuencia que lo cumpla se llama escalera, aunque el dibujo que resulta no parezca una escalera.
+
+Al final, el grupo perseguido queda capturado si choca contra el borde o contra un muro del perseguidor. O puede huir, si en su camino hay un *rompeescaleras*.
+
+## La escalera típica
+
+[treppe]
+
+Esta es la típica posición de partida de una escalera, como se da con frecuencia. Una piedra blanca se encuentra en el punto de corte de las piedras negras. ¿Puede capturarla Negro?
+
+[treppe-2]
+
+Con Negro 1 se pone primero en atari la piedra blanca. Blanco 2 vuelve a aumentar sus libertades a dos. Negro 3 pone otra vez en atari el grupo blanco, ahora desde la derecha. Aquí hay que jugar por el lado derecho; de lo contrario, Blanco escapa.
+
+[treppe-3]
+
+Así se continúa hasta que la escalera llega al borde: después de la última jugada negra, Blanco ya no tiene salvación. En una partida, naturalmente, no se jugaría esto hasta el final. Ya después de Negro 1, Blanco debería hacer *tenuki*, es decir, jugar en otra parte.
+
+## Rompeescaleras
+
+Se llaman rompeescaleras (en japonés *shichō-atari*) las piedras que permiten huir al defensor.
+
+[treppenbrecher]
+
+El caso más sencillo se da cuando Negro no juega 5 en A, para ganar más influencia hacia fuera. Blanco en A es entonces el rompeescaleras: después las piedras blancas tienen tres libertades, en lugar de las dos del principio.
+
+[defensiv]
+
+Aquí hay dos posibles **rompeescaleras defensivos**, las dos piedras blancas marcadas. Basta con una de ellas.
+
+[defensiv-2]
+
+Como muestra la secuencia, Blanco 10 conecta con la piedra marcada y puede escapar.
+
+[offensiv]
+
+Estos son dos posibles **rompeescaleras ofensivos**. Una piedra así sirve para atacar las piedras perseguidoras.
+
+[offensiv-2]
+
+Blanco 8 pone en atari a Negro 5 y puede escapar.
+
+## Leer escaleras
+
+«Si no sabes leer la escalera, no juegues al go». Este proverbio refleja lo importante que es saber leer escaleras. Leer por completo todas las piedras cuesta mucho tiempo de reflexión. Los trucos para ahorrar tiempo, en cambio, llevan fácilmente a errores.
+
+Los casos sencillos, con un solo rompeescaleras y el camino libre por lo demás, se leen bien. Es más difícil cuando la escalera va a dar a un grupo de piedras propias y ajenas. Lo más difícil es cuando se la puede desviar, o cuando se capturan piedras atacantes y la escalera continúa a pesar de todo.
+
+## La escalera: consideraciones estratégicas
+
+Para el defensor la decisión es relativamente sencilla: si duda de su propia lectura, sacrifica la piedra suelta para evitar males mayores. Una escalera mal leída muchas veces casi decide la partida. El defensor pierde entonces todas las piedras, y el rival hace al mismo tiempo un buen territorio, que le sirve de base para seguir expandiéndose.
+
+Un buen tenuki después del primer atari es a menudo un posible rompeescaleras que cumple a la vez otra función, por ejemplo una extensión o una aproximación a una esquina.
+
+Las consideraciones del atacante son más complejas. Si el rival hace tenuki, necesita al menos otra jugada para capturar la piedra, y con ello suele perder la iniciativa.
+
+[doppel-atari]
+
+Si el atacante juega la escalera, obtiene influencia hacia fuera, pero la forma de sus piedras es fea: en los puntos marcados Blanco tiene varias buenas ocasiones de doble atari. Cuanto más larga es la escalera, más crecen estas desventajas. Por eso muchas veces la mejor alternativa es una *red*, que captura la piedra en el sitio.
+
+## La red
+
+Un método eficaz para capturar son las llamadas redes (en japonés *geta*). El principio básico es siempre el mismo: las piedras atacantes sobresalen por delante de la presa, lo que ya limita las posibilidades de fuga en dos direcciones.
+
+La buena jugada (en japonés *tesuji*) consiste entonces en no jugar en contacto, lo que permitiría la huida en una dirección. En su lugar se coloca una piedra de bloqueo, después de la cual las dos vías de escape son equivalentes: si el rival toma una, se le cierra el paso allí. Estos puntos equivalentes se llaman *miai*.
+
+[netz]
+
+Esta es una típica posición de partida para una red: una piedra blanca en un ángulo de piedras negras.
+
+[netz-2]
+
+Negro 1 captura la piedra. A Blanco solo le quedan las dos libertades A y B. Si Blanco juega en A, Negro puede simplemente bloquear, de modo que a Blanco le queda una sola libertad y puede ser capturado en la jugada siguiente. En B ocurre lo mismo: no hay escapatoria.
+
+La red también se puede tender más amplia.
+
+## Redes para dos piedras
+
+[netz-zwei]
+
+En las mismas condiciones, la red funciona también con dos piedras blancas atenazadas por las negras.
+
+[netz-zwei-2]
+
+Tampoco aquí hay escapatoria. Después de Blanco 2, Negro bloquea con 3, y al grupo blanco solo le quedan dos libertades, que Negro puede ocupar en las jugadas siguientes.
+
+## Redes para tres piedras: el nido de la grulla
+
+En general, una red para tres o más piedras no funciona según este esquema. Sin embargo, puede haber posiciones en las que sea posible. Es conocido el *nido de la grulla*.
+
+[kraehennest]
+
+Aquí parece que Negro podría salvar sus tres piedras uniéndolas con la piedra exterior.
+
+[kraehennest-2]
+
+Pero, como muestra la secuencia, Blanco puede formar una doble red. Negro 4 captura Blanco 1, pero Blanco 5 hace atari. Si Negro conecta con 6 en el punto de 1, Blanco 7 captura todas las piedras negras.
+
+## La red: consideraciones estratégicas
+
+La hermana de la red es la escalera. Con una o dos piedras casi siempre se puede elegir entre los dos métodos de captura. La situación surge a menudo cuando el rival corta sin pensar. Si la piedra blanca no es una piedra de corte, capturarla cuesta demasiado, y se juega en otra parte.
+
+Un principio dice que hay que capturar la piedra de cerca y no de lejos. Para una escalera se necesitan dos jugadas; para una red, solo una. Las escaleras se pueden romper, y el defensor conserva entonces buenas posibilidades. Además, con la red las piedras atacantes suelen tener mejor forma.

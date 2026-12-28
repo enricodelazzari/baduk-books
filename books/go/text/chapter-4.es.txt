@@ -1,0 +1,163 @@
+# Los ojos
+
+Los ojos son puntos libres completamente rodeados por piedras del mismo color. Son probablemente la forma más importante del go, pues casi siempre deciden la cuestión: ¿el grupo vive o está muerto?
+
+## Grupos con un ojo
+
+[ein-auge]
+
+Aquí un grupo negro tiene un ojo en A. ¿Puede Blanco capturar este grupo? De momento, Blanco no puede jugar directamente en el ojo, porque sería un suicidio.
+
+[ein-auge-umstellt]
+
+La situación cambia cuando Blanco ha ocupado todas las libertades exteriores del grupo negro. Al grupo negro solo le queda entonces la libertad del ojo.
+
+[ein-auge-geschlagen]
+
+Ahora Blanco puede jugar en el ojo. Con ello le quita al grupo negro todas las libertades, y sus piedras se retiran del tablero.
+
+[auge-zwei]
+
+¿Y qué pasa si el ojo abarca varios puntos?
+
+[auge-zwei-weiss]
+
+Blanco puede jugar en el ojo. A Negro le queda entonces una sola libertad, pero puede capturar la piedra blanca que está en el ojo.
+
+[auge-zwei-schwarz]
+
+Resulta un grupo negro que vuelve a tener una sola libertad. En la jugada siguiente Blanco puede capturarlo.
+
+En conclusión: los grupos con un solo ojo pueden ser capturados si no se consigue formar dos ojos a partir de ese único ojo.
+
+## Grupos con dos ojos
+
+[zwei-augen]
+
+Este grupo negro tiene dos ojos. Blanco no puede capturarlo, porque los dos ojos le dan dos libertades que no se pueden ocupar al mismo tiempo. En general, los grupos con dos ojos ya no pueden ser capturados.
+
+Por eso, construir grupos con al menos dos ojos es uno de los objetivos decisivos del go.
+
+[zwei-augen-ecke-1]
+
+[zwei-augen-ecke-2]
+
+Estos son otros dos ejemplos de grupos vivos con dos ojos, esta vez en la esquina. Con solo seis piedras, están entre los grupos vivos más pequeños posibles.
+
+## Los ojos falsos
+
+[unechtes-auge]
+
+Además de los ojos verdaderos, hay también ojos falsos. A primera vista este grupo se parece mucho al ejemplo anterior. Sin embargo, el ojo en A no es un ojo verdadero.
+
+Si Blanco juega en A, puede capturar las tres piedras negras. Un ojo falso se reconoce porque una parte del grupo solo tiene libertades en ese ojo, y ninguna en el segundo. Por eso esa parte puede ser capturada.
+
+Simplificando: para un ojo verdadero, al menos tres de los cuatro puntos vecinos en diagonal deben estar ocupados por piedras propias. En el borde y en la esquina esto no vale, y hay algunas excepciones.
+
+No obstante, los ojos falsos también encierran peligros para el atacante. Si se siente seguro y no ataca el ojo falso, en muchos otros casos el defensor puede conectar, y entonces tiene un ojo verdadero.
+
+## Los puntos de un ojo
+
+A menudo es difícil ver si de un ojo se pueden formar dos o no. Por eso conviene conocer las formas básicas típicas. La selección se limita aquí a las más frecuentes y considera sobre todo los puntos del interior del ojo.
+
+En los ejemplos siguientes se supone siempre que el rival ha ocupado todas las libertades exteriores del grupo. Para mayor claridad, sus piedras no siempre están dibujadas.
+
+## Un ojo de dos puntos
+
+[zwei-punkte]
+
+Los grupos con un solo ojo que rodea únicamente dos puntos están siempre muertos.
+
+## Un ojo de tres puntos
+
+Para tres puntos contiguos solo hay dos posibilidades distintas.
+
+[gestreckte-drei]
+
+En el **tres en línea** los tres puntos están en fila. Este grupo solo vive si le toca a Negro y juega en A, en el centro, con lo que se forman dos ojos. Si Blanco juega en A, el grupo negro está muerto. El punto A es, pues, indispensable para sobrevivir, y por eso se llama **punto vital**.
+
+[gebogene-drei]
+
+La otra posibilidad es el **tres doblado**. También este grupo vive solo si le toca a Negro y juega en A. Si le toca a Blanco, está muerto.
+
+## Un ojo de cuatro puntos
+
+Para un ojo de cuatro puntos hay cinco formas distintas: el cuatro en línea, el cuatro doblado, el cuatro desplazado, el cuadrado y la pirámide de cuatro.
+
+[gestreckte-vier]
+
+Este es el **cuatro en línea**, una vez en el centro y otra en la esquina.
+
+[gebogene-vier]
+
+Y este es el **cuatro doblado**. Las dos formas viven sin importar a quién le toque jugar, porque tienen dos puntos vitales. Se dice que A y B son *miai*: si Blanco juega en A, Negro juega en B, y viceversa.
+
+[gebogene-vier-ecke]
+
+Hay un caso especial: cuando el cuatro doblado tiene el doblez en la esquina. Si le toca a Negro, juega en A y vive con dos ojos. También puede vivir con B, pero solo si Blanco no ha jugado antes en A. Aquí, por tanto, los dos puntos no son miai.
+
+[ecke-ko]
+
+Si le toca a Blanco, su piedra en el punto vital impide que Negro viva incondicionalmente. Ahora todo depende de un ko: después de Blanco 3, Negro no puede volver a capturar de inmediato, por la regla del ko.
+
+[ecke-tot]
+
+Negro 4 es aquí una amenaza de ko. Si no es lo bastante grande, o si Blanco simplemente la ignora, puede capturar con 5 el grupo negro.
+
+[ecke-freiheit]
+
+Tampoco cambia nada si Negro tiene además una libertad exterior en A. Blanco solo debe tener cuidado de elegir la continuación correcta.
+
+[ecke-freiheit-fehler]
+
+Esta es la posición después de la amenaza de ko, y le toca a Blanco. Si juega en A, surge un nuevo ko. Si juega en B, Negro vive incondicionalmente en la esquina.
+
+[ecke-freiheit-richtig]
+
+Lo correcto es Blanco 5 en la esquina. Negro 6 captura tres piedras, pero lo que queda es un tres doblado, y Blanco 7 ocupa su punto vital.
+
+Solo con dos o más libertades exteriores vive el cuatro doblado en la esquina. En algunos libros de go se lee que está siempre muerto. Eso se refiere a una situación especial, que aquí no se trata.
+
+[verschobene-vier]
+
+El **cuatro desplazado** tiene dos puntos vitales y, por tanto, vive sin importar a quién le toque jugar. Solo en la esquina puede haber limitaciones.
+
+[quadrat]
+
+El **cuadrado** está siempre muerto, sin importar a quién le toque jugar. Conviene, pues, evitar formar un grupo con un cuadrado.
+
+[pyramide]
+
+La **pirámide de cuatro** tiene un punto vital. Si le toca a Negro, el grupo vive. Si le toca a Blanco y juega en A, está muerto.
+
+## Un ojo de cinco puntos
+
+[kreuz-fuenf]
+
+[sperrige-fuenf]
+
+Los ojos de cinco puntos viven, sin importar a quién le toque jugar. Las excepciones son el **cinco en cruz** y el **cinco compacto**: solo tienen un punto vital, A, y por tanto viven solo si le toca jugar a su dueño.
+
+Nota de esta edición: el texto original atribuye dos puntos vitales a todos los demás ojos de cinco puntos. Pero la mayoría no tiene ninguno.
+
+En el cinco en cruz se ve enseguida que ya no es posible hacer dos ojos una vez que Blanco ha ocupado el centro.
+
+[sperrige-fuenf-1]
+
+Algo más complicado es el cinco compacto. ¿Qué ocurre después de que Blanco haya jugado en el punto vital? Junto a la piedra blanca, Negro tiene ahora las tres posibilidades A, B y C.
+
+[sperrige-fuenf-2]
+
+A Negro 2 en A se debe responder con Blanco 3.
+
+[sperrige-fuenf-3]
+
+Si, en cambio, Blanco juega 3 en otra parte, Negro 4 puede formar dos ojos. Sería un gran error de Blanco.
+
+## Un ojo de seis puntos
+
+[rechteckige-sechs]
+
+[blumensechs]
+
+Los ojos de seis puntos viven casi todos incondicionalmente. Las excepciones más importantes son el **seis rectangular en la esquina** y el **seis en flor**. Viven solo si le toca jugar a su dueño; si el rival juega primero en A, están muertos.

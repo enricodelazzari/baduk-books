@@ -1,0 +1,95 @@
+# Vida y muerte
+
+La vida y la muerte son conceptos centrales del go, si no los más importantes de todos. Al principio de un combate, todas las piedras tienen todavía suficientes libertades. A medida que avanza, se ve que los errores en la construcción de la posición pueden acabar mal.
+
+Solo puede estar muerto un grupo que ya no puede huir: las piedras que todavía pueden huir se consideran vivas. También en un grupo rodeado, vida y muerte designan al principio solo el estado actual de las cosas. El juicio es definitivo solo cuando todas las secuencias llevan al mismo resultado.
+
+Además, el juicio vale solo para esa zona del tablero. Lo que ocurra en el resto de la partida todavía puede cambiarlo.
+
+## Vivo incondicionalmente, muerto incondicionalmente
+
+[bedingungslos-lebend]
+
+La forma básica de la vida son los ojos, de los que ya se ha hablado. **Vivo incondicionalmente** significa que no hay ninguna secuencia que pueda matar al grupo, ni siquiera si el defensor pasa siempre.
+
+Aquí Blanco podría ocupar una parte de las libertades de Negro, por ejemplo A, B y C, pero nunca todas.
+
+[bedingungslos-tot]
+
+**Muerto incondicionalmente** significa que el atacante puede pasar siempre sin que el defensor pueda salvar su grupo. Aquí Negro podría capturar las dos piedras blancas con A y B, pero seguiría teniendo un grupo muerto: queda un ojo de dos puntos.
+
+En posiciones así, ninguna jugada cambia ya el estado de los grupos. Cuanto mejores son los jugadores, más raro es que las jueguen hasta ese punto, porque ambos ven pronto el resultado.
+
+## Grupos definidos
+
+Es distinto cuando la vida o la muerte de un grupo depende de una condición. La condición más sencilla es responder de inmediato a una jugada del rival.
+
+El estado de un grupo está **definido** cuando en la posición local hay para cada jugada una respuesta que mantiene ese estado. Se dice entonces que el grupo está vivo con seguridad o muerto con seguridad.
+
+[festgelegt]
+
+Este grupo negro está vivo con seguridad, aunque Negro no puede construir dos ojos con sus propias jugadas.
+
+[schwarz-zieht]
+
+Si Negro intenta capturar las piedras blancas, acaba con un tres doblado. Le toca a Blanco, que puede matarlo.
+
+[weiss-zieht]
+
+El grupo vive porque Blanco no puede matarlo. Si Blanco juega 1 dentro del ojo negro, Negro 2 captura cuatro piedras.
+
+[gebogene-vier]
+
+Así surge el cuatro doblado, con los ya conocidos puntos vitales A y B.
+
+De ahí se deduce una regla básica: ningún jugador debería jugar en una zona en la que el estado de los grupos esté definido. Para Negro, en el ejemplo mostrado, sería un error grave. La jugada blanca es indiferente para la puntuación, pues Negro obtiene ocho puntos con ella y sin ella.
+
+En otras situaciones, tales jugadas pueden costar puntos, o el jugador pierde la iniciativa. Sin embargo, las piedras muertas con seguridad son a menudo una fuente abundante de amenazas de ko. Blanco 1 es una de ellas: si Negro no responde, su grupo muere.
+
+## Grupos sin definir
+
+En el caso más sencillo, una posición está **sin definir** cuando todo depende de a quién le toca jugar. Es el caso de los ejemplos del capítulo sobre los ojos que tienen un solo punto vital.
+
+[offen]
+
+También este grupo negro está sin definir. Si le toca a Negro, le basta una jugada en A o en B para vivir con seguridad.
+
+[offen-ko]
+
+Se complica cuando tienen que cumplirse varias condiciones. Si Blanco juega en A, impide que el grupo viva con seguridad, pero eso no basta para matarlo con seguridad. Blanco 3 captura una piedra y surge un ko: Blanco tiene que ganarlo para matar a Negro. Si Negro gana el ko, vive incondicionalmente.
+
+Nota de esta edición: el texto original dice que aquí Blanco solo puede matar con el ko. No es así: si Blanco juega 1 en B en lugar de en A, el grupo muere sin ko. Si Negro responde en A, Blanco juega en el punto a la izquierda de B, y Negro ya no consigue dos ojos.
+
+[schwarz-braucht-ko]
+
+También hay posiciones en las que al defensor no le basta la primera jugada para vivir con seguridad. Si aquí le toca a Blanco, mata al grupo negro de la esquina. Si le toca a Negro, con A solo puede iniciar un combate de ko.
+
+[schwarz-gewinnt-ko]
+
+Negro 1 captura una piedra e inicia el ko, que Negro tiene que ganar para vivir con seguridad. Blanco 2 es una amenaza de ko en otro lugar. Si Negro la ignora, captura con 3 cuatro piedras y vive. A cambio, Blanco consigue una segunda jugada en otra parte.
+
+## Seki
+
+Se llaman *seki* las posiciones en las que se enfrentan grupos de los dos jugadores que no viven incondicionalmente, pero que tampoco tienen suficientes libertades para capturar al rival.
+
+[seki]
+
+El caso más sencillo se da cuando todas las libertades que quedan son compartidas. Ni Negro ni Blanco puede quitarle una libertad al grupo rival sin ponerse a sí mismo en atari. Así que aquí no juega nadie, y los dos grupos se quedan en el tablero.
+
+Los puntos que pertenecen a ambos se llaman puntos neutros, en japonés *dame*.
+
+[kein-seki]
+
+Esta posición no es un seki. Las libertades son compartidas solo en apariencia. En realidad, Blanco está muerto incondicionalmente: aunque capture las dos piedras negras, no consigue dos ojos.
+
+[seki-mit-augen]
+
+Las posiciones de seki también pueden incluir grupos con ojos. Aquí cada bando tiene un ojo, y en medio hay una libertad compartida. Quien la ocupa se pone a sí mismo en atari.
+
+Este es uno de los pocos casos en los que las reglas utilizadas influyen en la puntuación. El recuento japonés por territorio no cuenta ningún punto en un seki. En el recuento por área cuentan tanto las piedras vivas del seki como los puntos de los ojos.
+
+## Tsumego
+
+*Tsumego* es el término japonés para los problemas de vida y muerte. Se muestra una posición, casi siempre limitada, y hay que encontrar la mejor jugada local. Por lo general, se trata de matar a un grupo o de ayudarlo a vivir.
+
+Quien resuelve estos problemas reconoce cada vez más rápido los puntos vitales de una posición.

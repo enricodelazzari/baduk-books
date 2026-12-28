@@ -1,0 +1,163 @@
+# Augen
+
+Augen sind freie Punkte, die vollständig von Steinen der gleichen Farbe umschlossen sind. Sie sind die wohl wichtigste Form im Go, denn meist entscheiden sie die Frage: Lebt die Gruppe, oder ist sie tot?
+
+## Gruppen mit einem Auge
+
+[ein-auge]
+
+Hier hat eine schwarze Gruppe ein Auge auf A. Kann Weiß diese Gruppe fangen? Direkt in das Auge darf Weiß zunächst nicht setzen, da dies Selbstmord wäre.
+
+[ein-auge-umstellt]
+
+Die Situation ändert sich, wenn Weiß die äußeren Freiheiten der schwarzen Gruppe komplett besetzt hat. Die schwarze Gruppe hat dann nur noch die eine Freiheit im Auge.
+
+[ein-auge-geschlagen]
+
+Nun kann Weiß in das Auge setzen. Damit sind der schwarzen Gruppe alle Freiheiten genommen, und ihre Steine werden vom Brett entfernt.
+
+[auge-zwei]
+
+Wie sieht es aus, wenn das Auge mehrere Punkte umfasst?
+
+[auge-zwei-weiss]
+
+Weiß kann in das Auge setzen. Schwarz hat danach nur noch eine Freiheit, kann aber den weißen Stein im Auge schlagen.
+
+[auge-zwei-schwarz]
+
+Es entsteht eine schwarze Gruppe, die wieder nur eine Freiheit besitzt. Beim nächsten Zug kann Weiß sie schlagen.
+
+Fazit: Gruppen mit nur einem Auge können gefangen werden, wenn es nicht gelingt, aus dem einen Auge zwei zu bilden.
+
+## Gruppen mit zwei Augen
+
+[zwei-augen]
+
+Diese schwarze Gruppe hat zwei Augen. Weiß kann sie nicht schlagen, da sie durch die beiden Augen zwei Freiheiten besitzt, die nicht gleichzeitig besetzt werden können. Allgemein gilt: Gruppen mit zwei Augen können nicht mehr geschlagen werden.
+
+Somit gehört es zu den entscheidenden Zielen beim Go, Gruppen mit mindestens zwei Augen zu bauen.
+
+[zwei-augen-ecke-1]
+
+[zwei-augen-ecke-2]
+
+Dies sind zwei weitere Beispiele für lebende Gruppen mit zwei Augen, diesmal in der Ecke. Mit nur sechs Steinen gehören sie zu den kleinsten lebenden Gruppen, die überhaupt möglich sind.
+
+## Unechte Augen
+
+[unechtes-auge]
+
+Neben den echten Augen gibt es auch unechte Augen. Diese Gruppe sieht dem vorigen Beispiel auf den ersten Blick sehr ähnlich. Allerdings ist das Auge auf A kein echtes Auge.
+
+Wenn Weiß auf A setzt, kann er die drei schwarzen Steine fangen. Ein unechtes Auge erkennt man daran, dass ein Teil der Gruppe nur in diesem Auge Freiheiten hat, aber keine in dem zweiten. Deshalb kann dieser Teil gefangen werden.
+
+Vereinfacht gilt: Für ein echtes Auge müssen mindestens drei der vier diagonal benachbarten Punkte mit eigenen Steinen besetzt sein. Am Rand und in der Ecke gilt dies nicht, und es gibt einige Ausnahmen.
+
+Unechte Augen bergen allerdings auch Gefahren für den Angreifer. Wenn er sich in Sicherheit wiegt und das unechte Auge nicht angreift, kann der Verteidiger in vielen anderen Fällen verbinden und hat dann ein echtes Auge.
+
+## Augenpunkte
+
+Oft ist es schwierig zu erkennen, ob aus einem Auge zwei gebildet werden können oder nicht. Deshalb sollte man die typischen Grundformen kennen. Die Auswahl hier beschränkt sich auf die häufigsten und betrachtet vor allem die Punkte innerhalb des Auges.
+
+Bei den folgenden Beispielen wird jeweils davon ausgegangen, dass der Gegner alle äußeren Freiheiten der Gruppe besetzt hat. Der Übersicht halber sind seine Steine nicht immer eingezeichnet.
+
+## Ein Auge mit zwei Punkten
+
+[zwei-punkte]
+
+Gruppen mit einem Auge, das nur zwei Punkte umschließt, sind immer tot.
+
+## Ein Auge mit drei Punkten
+
+Für drei zusammenhängende Punkte gibt es nur zwei verschiedene Möglichkeiten.
+
+[gestreckte-drei]
+
+Bei der **Gestreckten Drei** liegen die drei Punkte in einer Reihe. Diese Gruppe lebt nur dann, wenn Schwarz am Zug ist und auf A in der Mitte setzt, so dass zwei Augen entstehen. Setzt Weiß auf A, ist die schwarze Gruppe tot. Der Punkt A ist also überlebenswichtig und heißt deshalb **vitaler Punkt**.
+
+[gebogene-drei]
+
+Die andere Möglichkeit ist die **Gebogene Drei**. Auch diese Gruppe lebt nur, wenn Schwarz am Zug ist und auf A setzt. Ist Weiß am Zug, ist sie tot.
+
+## Ein Auge mit vier Punkten
+
+Für ein Auge mit vier Punkten gibt es fünf verschiedene Formen: die Gestreckte Vier, die Gebogene Vier, die Verschobene Vier, das Quadrat und die Vierer-Pyramide.
+
+[gestreckte-vier]
+
+Dies ist die **Gestreckte Vier**, einmal in der Mitte und einmal in der Ecke.
+
+[gebogene-vier]
+
+Und dies ist die **Gebogene Vier**. Beide Formen leben unabhängig davon, wer am Zug ist, da sie zwei vitale Punkte besitzen. Man sagt, A und B sind *Miai*: Spielt Weiß auf A, spielt Schwarz auf B, und umgekehrt.
+
+[gebogene-vier-ecke]
+
+Eine Besonderheit gilt, wenn die Gebogene Vier mit dem Knick in der Ecke liegt. Ist Schwarz am Zug, setzt er auf A und lebt mit zwei Augen. Auch mit B kann er leben, aber nur, wenn Weiß nicht vorher auf A gespielt hat. Die beiden Punkte sind hier also nicht Miai.
+
+[ecke-ko]
+
+Ist Weiß am Zug, verhindert sein Stein auf dem vitalen Punkt, dass Schwarz bedingungslos lebt. Nun hängt alles von einem Ko ab: Nach Weiß 3 darf Schwarz wegen der Ko-Regel nicht sofort zurückschlagen.
+
+[ecke-tot]
+
+Schwarz 4 ist hier eine Ko-Drohung. Ist sie nicht groß genug oder ignoriert Weiß sie einfach, kann er mit 5 die schwarze Gruppe schlagen.
+
+[ecke-freiheit]
+
+Daran ändert sich auch nichts, wenn Schwarz auf A noch eine zusätzliche Freiheit außen hat. Weiß muss dann nur aufpassen, die richtige Fortsetzung zu wählen.
+
+[ecke-freiheit-fehler]
+
+Dies ist die Stellung nach der Ko-Drohung, mit Weiß am Zug. Spielt er auf A, entsteht ein neues Ko. Spielt er auf B, lebt Schwarz bedingungslos in der Ecke.
+
+[ecke-freiheit-richtig]
+
+Richtig ist Weiß 5 in der Ecke. Schwarz 6 schlägt zwar drei Steine, aber übrig bleibt eine Gebogene Drei, und Weiß 7 besetzt ihren vitalen Punkt.
+
+Erst mit zwei oder mehr Freiheiten außen lebt die Gebogene Vier in der Ecke. In manchen Go-Büchern steht, dass sie immer tot ist. Das bezieht sich auf eine spezielle Spielsituation, die hier nicht behandelt wird.
+
+[verschobene-vier]
+
+Die **Verschobene Vier** hat zwei vitale Punkte und lebt somit unabhängig davon, wer am Zug ist. Nur in der Ecke kann es Einschränkungen geben.
+
+[quadrat]
+
+Das **Quadrat** ist immer tot, unabhängig davon, wer am Zug ist. Man sollte es also vermeiden, eine Gruppe mit einem Quadrat zu bilden.
+
+[pyramide]
+
+Die **Vierer-Pyramide** hat einen vitalen Punkt. Ist Schwarz am Zug, lebt die Gruppe. Ist Weiß am Zug und setzt auf A, ist sie tot.
+
+## Ein Auge mit fünf Punkten
+
+[kreuz-fuenf]
+
+[sperrige-fuenf]
+
+Augen mit fünf Punkten leben, egal wer am Zug ist. Ausnahmen sind die **Kreuz-Fünf** und die **Sperrige Fünf**: Sie haben nur einen vitalen Punkt A und leben somit nur, wenn der Besitzer am Zug ist.
+
+Anmerkung dieser Ausgabe: Die Vorlage gibt allen anderen Augen mit fünf Punkten zwei vitale Punkte. Die meisten haben aber gar keinen.
+
+Bei der Kreuz-Fünf sieht man sofort, dass keine zwei Augen mehr möglich sind, nachdem Weiß die Mitte besetzt hat.
+
+[sperrige-fuenf-1]
+
+Etwas komplizierter ist es bei der Sperrigen Fünf. Was passiert, nachdem Weiß auf den vitalen Punkt gesetzt hat? Neben dem weißen Stein hat Schwarz nun die drei Möglichkeiten A, B und C.
+
+[sperrige-fuenf-2]
+
+Schwarz 2 auf A sollte mit Weiß 3 beantwortet werden.
+
+[sperrige-fuenf-3]
+
+Spielt Weiß 3 stattdessen woanders, kann Schwarz 4 zwei Augen bilden. Das wäre ein großer Fehler von Weiß.
+
+## Ein Auge mit sechs Punkten
+
+[rechteckige-sechs]
+
+[blumensechs]
+
+Augen mit sechs Punkten leben fast alle bedingungslos. Die wichtigsten Ausnahmen sind die **Rechteckige Sechs in der Ecke** und die **Blumensechs**. Sie leben nur, wenn der Besitzer am Zug ist; spielt der Gegner zuerst auf A, sind sie tot.

@@ -1,0 +1,107 @@
+# Libertades y atari
+
+## Las libertades
+
+[stein]
+
+Una piedra que no está en el borde ni en una esquina del tablero tiene al principio cuatro libertades: los puntos marcados con un círculo.
+
+[stein-2]
+
+Si ahora se coloca una piedra rival en contacto con la negra, las libertades se reducen a tres.
+
+[gefangen]
+
+Después de que Blanco haya hecho las jugadas 1 a 4, la piedra negra queda capturada, pues ya no tiene ninguna libertad.
+
+[freiheiten]
+
+Las piedras que se tocan comparten sus libertades. La piedra negra de arriba a la izquierda tiene cuatro libertades, mientras que las dos piedras negras contiguas, abajo, tienen seis. Cuantas más libertades tiene un grupo de piedras, más tarda el rival en capturarlo.
+
+[diagonal]
+
+También las piedras en diagonal comparten libertades, pero en otro sentido, más negativo. Una piedra rival en uno de estos puntos les quita una libertad a las dos. Si el rival ocupa ambos puntos, las piedras quedan separadas: a eso se le llama corte (en japonés *kiri*).
+
+Nota de esta edición: en el original se llama corte ya a la primera piedra rival en uno de estos puntos. Pero las dos piedras solo están separadas cuando el rival tiene ambos puntos.
+
+## El contacto
+
+[kontakt]
+
+Cuando se juega en contacto, se coloca la piedra justo al lado de una piedra rival, sin que esté unida directamente a otra piedra propia. Así, las dos piedras pierden una libertad.
+
+[kein-kontakt]
+
+Esta, en cambio, no es una jugada de contacto: Negro 1 está unida directamente a una piedra negra.
+
+Quien juega en contacto suele estar en desventaja, porque el defensor puede apoyar enseguida su piedra amenazada.
+
+Entre jugadores de la misma fuerza no es posible amenazar en serio una piedra situada en campo abierto quitándole solo dos libertades. Pero en la práctica el borde u otras piedras suelen estar lo bastante cerca para influir en el juego alrededor de esa piedra.
+
+Hasta el medio juego, los jugadores con experiencia prefieren a menudo destruir posibilidades y ojos desde cierta distancia, en lugar de jugar en contacto y poner así en peligro su propia piedra. Para defenderse, las jugadas de contacto pueden tener sentido a veces; para atacar, rara vez son adecuadas.
+
+## Atari
+
+[atari]
+
+*Atari*, que se puede traducir más o menos por «amenazado» o «disparo de advertencia», designa una situación en la que a una piedra o a un grupo de piedras le queda una sola libertad. Las piedras negras marcadas están en atari. Si le toca a Blanco, puede capturar cada uno de estos grupos jugando en el círculo que tiene al lado.
+
+Si le toca a Negro, tiene dos maneras de salvar sus piedras. La primera es jugar en la última libertad, para aumentar de nuevo el número de libertades. Eso funciona con las piedras marcadas con un triángulo.
+
+[atari-schlagen]
+
+La segunda manera es capturar un grupo rival contiguo. Aquí Negro juega en X, captura dos piedras blancas y salva así las suyas.
+
+[atari-tot]
+
+Si ninguna de las dos jugadas es posible, las piedras no solo están en atari, sino que ya están muertas, como aquí y como las piedras marcadas con un cuadrado en el primer diagrama de esta sección. Los términos se prestan a confusión: las piedras capturadas están perdidas para siempre, mientras que «muerto» se refiere siempre solo a la posición actual. A veces, en el curso de la partida, las piedras muertas pueden volver a la vida.
+
+Nota de esta edición: el original dice que estas piedras «en rigor no están en atari, sino ya muertas». Son las dos cosas a la vez, porque todo grupo con una sola libertad está en atari.
+
+Sobre todo los principiantes tienden a jugar un atari en cuanto es posible, aunque la jugada no dé ninguna ventaja. Aquí vale la regla general: «No hagas algo solo porque puedas hacerlo». Capturar una sola piedra no es razón suficiente para una jugada.
+
+[schlechtes-atari]
+
+Un mal atari se ve con frecuencia al principio de la partida. Aquí la piedra blanca tiene dos libertades, y las piedras negras tienen un punto de corte en A.
+
+[schlechtes-atari-2]
+
+Negro 1 pone a Blanco en atari, pero después de Blanco 2 las piedras blancas tienen tres libertades. Ahora Negro tiene dos puntos de corte, A y B. En conjunto, esto es malo para Negro.
+
+Muchas veces es mejor guardar un posible atari en reserva, como amenaza.
+
+## El auto-atari
+
+[selbst-atari]
+
+Otro error de principiante, que se comete en el ardor del combate, es el auto-atari. Negro juega 1 y se pone así a sí mismo en atari.
+
+[erste-linie]
+
+En la partida esto ocurre cuando un jugador intenta escapar por la primera línea, como muestra esta secuencia. Después de Negro 3, a las tres piedras negras les queda una sola libertad, y Blanco puede capturarlas.
+
+## El doble atari
+
+[doppel-atari]
+
+El doble atari es una jugada táctica que pone en atari a la vez dos piedras o dos grupos rivales. En general, el jugador atacado solo puede salvar uno de los dos grupos, alargándolo o conectándolo. El doble atari se da a menudo donde hay piedras en diagonal, como aquí.
+
+## Las piedras sacrificadas
+
+Se llaman piedras sacrificadas las que se dejan al rival para obtener una ventaja. Se trata, por tanto, de un auto-atari intencionado.
+
+## El snapback
+
+[konterschlag]
+
+Este es el *snapback* sencillo (en japonés *uttegaeshi*). Las dos piedras negras del borde izquierdo están en grave peligro. ¿Puede salvarlas Negro? Sí, con ayuda del snapback.
+
+Para ello, Negro ataca las dos piedras blancas del medio. Negro 1 impide que Blanco conecte y, al mismo tiempo, pone en atari las piedras blancas.
+
+[konterschlag-2]
+
+Blanco 2 captura la piedra negra atacante. Pero así las libertades del grupo blanco de tres piedras se reducen a una.
+
+[konterschlag-3]
+
+Con Negro 3 se captura el grupo blanco de tres piedras.

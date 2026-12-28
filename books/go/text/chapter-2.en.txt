@@ -1,0 +1,289 @@
+# Connections and Groups
+
+Connecting your own stones and cutting, that is separating, the opponent’s stones are among the basic strategies of go. The life and death of single stones and groups often depends on whether they are connected to a living group. If they are cut off from it, they can be killed later in the game.
+
+That is why it is very important to study the different ways of connecting and separating if you want to become a stronger player.
+
+## General properties
+
+[ueberblick]
+
+A connection is not only stones placed directly next to each other, but also the imaginary path between two of your own stones, which are then its end points. The path is a provisional boundary that can become a chain later in the game. The diagram gives an overview; the points of the paths are marked with circles.
+
+At the same time, the points of the path are possible points of attack for the opponent. Connections that are threatened or attacked should usually be defended at once. If the opponent threatens a point of the path by playing diagonally or directly next to it, the right answer is to occupy exactly that point. If more than one point of the path is threatened, you normally occupy the one directly next to the attacking stone.
+
+The exception is a threat against the *kosumi*, the diagonal connection at the top in the middle: it does not need an answer.
+
+Note of this edition: the original says that threatened connections should generally be defended immediately. This is not always true: sometimes there is a bigger move elsewhere, or the stones can be spared.
+
+If you look at the connected stones as groups, or at least as possible groups, you can describe their shape by various properties. These are the most important ones:
+
+**direct/indirect**: whether or not a stone is placed directly next to one of your own.
+
+**safe/unsafe**: what possibilities of attack the opponent has.
+
+**fast/slow**: how much influence is gained with the move.
+
+**light**: a stone or a group that is not safe, but is tactically flexible instead, and that can be sacrificed if necessary.
+
+Other terms tend to describe larger groups:
+
+**heavy**: a group that is hard to sacrifice, but is also costly to defend.
+
+**thick**: well connected, with good eye potential or good influence. **Thin** is the opposite.
+
+The following sections present the six basic connections made of two stones, with their usual Japanese names. Deciding which move to play is often a matter of weighing safety against speed. The order goes roughly from the safest connection to the least safe.
+
+## Nobi
+
+[nobi]
+
+*Nobi* means adding a stone directly next to one of your own. This connection can no longer be cut by enemy stones. Here the liberties also increase from four to six.
+
+The drawback is that a nobi is slow, and the move brings only a little new territory under control. In parts of the board where the opponent has no influence, a nobi is therefore pointless.
+
+[nobi-2]
+
+The direct extensions A point in opposite directions, one of which is often worthless. The player gives up flexibility this way, for example when the stones have to run.
+
+## Kosumi
+
+[kosumi]
+
+*Kosumi* means adding a stone diagonally to one of your own. It is a little faster than a nobi, but in theory it can be attacked at the points of the path.
+
+[kosumi-schnitt]
+
+If White does try to cut, however, Black can connect solidly at the other point of the path, which is still free.
+
+[kosumi-schlecht]
+
+This answer should generally be avoided, since there is little to be gained from it.
+
+[kosumi-punkte]
+
+A kosumi is therefore almost as safe as a nobi. This is why an attack generally starts from the points marked with circles. They are the vital points (in Japanese *kyūsho*) of the kosumi.
+
+[kosumi-diagonale]
+
+A kosumi is bad as an approach or as a contact play if White already has a stone on one of these points, like the marked one. Here Black creates a bad shape, the “weak diagonal”: connecting on the circle makes an empty triangle, a shape that is explained further on.
+
+[kosumi-2]
+
+Unlike those of the nobi, the direct extensions A of the kosumi point in related directions, which makes the player more mobile.
+
+## Ikken-tobi
+
+[ikken]
+
+*Ikken-tobi* is a jump over one point along a line. The saying goes: “Ikken-tobi is never a bad move.” This means that the move has good possibilities of its own, and that the opponent can attack it only at some risk.
+
+If you can’t think of anything, play an ikken-tobi.
+
+[ikken-drohung]
+
+[ikken-drohung-2]
+
+Threats against the point of the path, like these two, can be answered by simply closing the gap.
+
+[ikken-schnitt]
+
+To cut an ikken-tobi, the attacker has to play directly between the two stones. Black can then launch a counterattack with an atari. White must answer with 3 to save the attacking stone. The circles are now two possible cutting points, where White can continue the attack.
+
+[ikken-schnitt-2]
+
+With 4 Black closes one of the two cutting points, while with 5 White continues the attack at the other. Black is then advised to protect the stone on the left from a direct attack with the nobi 6. White can now extend to A, and so has cut the ikken-tobi.
+
+The attacking white stones are in danger themselves, however, if there are more black stones in the area.
+
+[ikken-kosumi]
+
+A very good shape results when an ikken-tobi is extended with a kosumi.
+
+[ikken-kosumi-2]
+
+If White now tries an attack like the one above, it will fail miserably.
+
+## Niken-tobi
+
+[niken]
+
+*Niken-tobi* is a jump over two points along a line. It can be cut in many ways. It is often played in the opening along the side, as a two-point extension (in Japanese *niken-biraki*), because it is fast and light and gives more influence than an ikken-tobi.
+
+[niken-drohung]
+
+[niken-drohung-2]
+
+Threats like these two are answered with an extension.
+
+[niken-schnitt]
+
+A direct attack inevitably leads to a cut. But the attacker is left with two groups as well.
+
+## Keima
+
+[keima]
+
+*Keima* is the knight’s move, and it combines a nobi and a kosumi in a single move. It is therefore faster than either of them, but of course also less safe.
+
+[keima-drohung-1]
+
+The standard answers to threats against a keima are shown in this diagram and the next three. Here both points of the path are threatened: Black defends the one directly next to the attacking stone.
+
+[keima-drohung-2]
+
+[keima-drohung-3]
+
+[keima-drohung-4]
+
+In these cases Black occupies the point of the path that is threatened.
+
+[keima-angriff-1]
+
+[keima-angriff-2]
+
+If the keima is attacked directly, the answer is to occupy the point of the path that is still free.
+
+[keima-treppe]
+
+Without support, however, a keima should not be attacked. After the crosscut of White 3 it is Black’s turn, and Black can, for example, play X to capture the original cutting stone in a ladder.
+
+[keima-stuetze]
+
+If the attacker has stones nearby, it is better to cut on the opposite side, that is at X. If White cuts on the circle instead, Black can sidestep to X and stays strong.
+
+[keima-stuetze-2]
+
+If Black answers on the inside and pushes in between, White can cut off two stones.
+
+[keima-stuetze-3]
+
+Black will therefore rather play a *hane* on the outside, a move that goes diagonally around the enemy stone. This makes up for the loss of the marked stone, which is cut off.
+
+[keima-verteidigung]
+
+The keima is also a good, flexible defensive move. Here Black can protect the stones with either of the two moves A.
+
+[keima-verteidigung-2]
+
+[keima-verteidigung-3]
+
+If White now cuts at B, Black can drive the white stones upwards. As a result Black has great influence towards the outside, and White has a heavy shape.
+
+## Ogeima
+
+[ogeima]
+
+*Ogeima* is the large knight’s move: a jump over two points in one direction and then one step to the side.
+
+[ogeima-drohung-1]
+
+[ogeima-drohung-2]
+
+[ogeima-drohung-3]
+
+[ogeima-drohung-4]
+
+The standard answers to threats like these four are as shown.
+
+[ogeima-schnitt]
+
+Without other stones nearby, White normally begins the cut with a contact play at one of the two points A.
+
+[ogeima-schnitt-2]
+
+Black extends from the attacked stone. Before continuing the attack, White has to consider whether Black can play a ladder.
+
+[ogeima-schnitt-3]
+
+If no ladder is possible, White 3 is one way to continue.
+
+[ogeima-schnitt-4]
+
+Otherwise White has to extend with 3 first, before cutting with 5.
+
+[ogeima-stuetze]
+
+[ogeima-stuetze-2]
+
+If the attacker has support, here the marked stone, much the same applies as with the keima: the attack comes from the opposite side.
+
+## Other moves with two stones
+
+[diagonalsprung]
+
+[drei-punkt-sprung]
+
+[riesen-roesselsprung]
+
+The diagonal jump (in Japanese *hazama-tobi*), the three-point jump (in Japanese *sangen-biraki*) and the giant knight’s move (in Japanese *daidaigeima*) are no longer connections, since the opponent can separate the stones at once by playing on a circle.
+
+The diagonal jump is also called the elephant’s step, after the Chinese name. Like the other two moves, it is played as an extension when the local position allows it. The two moves at a distance of three are safer if there is another stone of your own at X.
+
+## Connections to the edge
+
+[rand]
+
+Stones can also form a connection with the edge, here at a distance of 1, 2 and 3. These connections are very important at the beginning of the game, because they need only one stone. Unlike a three-point jump between two stones, the connection to the edge at a distance of 3 can be defended well.
+
+Stones that are connected to the edge at a distance of 1 or 2 should only be attacked from the inside before the endgame.
+
+## Diamond
+
+[diamant]
+
+The diamond (in Japanese *ponnuki*) is the typical shape that remains when a single enemy stone has been captured in the middle of the board. Although the four stones surround a liberty, this is not yet a secure eye!
+
+## Tiger’s mouth
+
+[tigerrachen]
+
+With a tiger’s mouth (in Japanese *kaketsugi*), any direct attacker would immediately be in self-atari. This connection is therefore well protected against direct attacks.
+
+## Bamboo joint
+
+[bambus]
+
+The bamboo joint (in Japanese *takefu*) is a safe indirect connection between two groups. Sometimes it can come to the rescue at the last second.
+
+## Turtle shell
+
+[schildkroete]
+
+The turtle shell (in Japanese *kame no kō*) is a shape with eye potential that often results when two enemy stones are captured.
+
+## Empty and full triangle
+
+[dreieck-leer]
+
+The empty triangle is generally considered a bad shape, although in rare cases it can also be a good move. Beginners in particular are very prone to playing it. If you avoid it, you can quickly see an astonishing improvement in your game.
+
+[dreieck-voll]
+
+Here the triangle is full: White is on the fourth point.
+
+[vergleich]
+
+A comparison with three stones in a row shows that the empty triangle has one liberty less, seven instead of eight, and also controls less territory. Two stones in a kosumi, on the far right, control almost as much territory, and the player has saved a stone that can be used more effectively elsewhere.
+
+The connection of the diagonal stones is about as strong as in the empty triangle, because if they are attacked you can connect them into a full triangle. Besides, you can sacrifice the stones one by one, and don’t lose three at once.
+
+## Pole
+
+[stange]
+
+A pole (in Japanese *bōtsugi*) is a row of three or more stones of the same color. On its own this shape is rather pointless: it is safe, but it has little influence. In a game it arises naturally from the ikken-tobi when the opponent attacks, and then often becomes a wall.
+
+## Dumpling
+
+[klumpen]
+
+The dumpling (in Japanese *dango*) is the prime example of a heavy shape. It has hardly any influence, no eye and few liberties. To make matters worse, it is also hard to extend, and if you sacrifice it, the opponent gains a lot.
+
+If you look at the board and discover many dumplings of your own, it will soon be time to resign.
+
+## Haengma
+
+Connecting and cutting in local tactics is known as *haengma*. The term comes from Korean and means something like “the movement of the stones”. Some connections, for example, are considered strong but slow, others weak but fast.
+
+A good haengma strengthens your own position and at the same time uses the stones efficiently. It is thus the basis for controlling territory later on.

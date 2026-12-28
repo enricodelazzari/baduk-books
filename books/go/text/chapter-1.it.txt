@@ -1,0 +1,107 @@
+# Libertà e atari
+
+## Le libertà
+
+[stein]
+
+Una pietra che non si trova sul bordo o in un angolo del goban ha all'inizio quattro libertà: i punti con il cerchio.
+
+[stein-2]
+
+Se ora si mette una pietra avversaria a contatto con quella nera, le libertà si riducono a tre.
+
+[gefangen]
+
+Dopo che Bianco ha giocato le mosse da 1 a 4, la pietra nera è catturata, perché non ha più nessuna libertà.
+
+[freiheiten]
+
+Le pietre che si toccano condividono le loro libertà. La pietra nera in alto a sinistra ha quattro libertà, mentre le due pietre nere vicine, in basso, ne hanno sei. Più libertà ha un gruppo di pietre, più tempo serve all'avversario per catturarlo.
+
+[diagonal]
+
+Anche le pietre in diagonale condividono delle libertà, ma in un altro senso, più negativo. Una pietra avversaria su uno di questi punti toglie una libertà a tutte e due. Se l'avversario occupa entrambi i punti, le pietre sono separate: questo si chiama taglio (in giapponese *kiri*).
+
+Nota di questa edizione: nell'originale si chiama taglio già la prima pietra avversaria su uno di questi punti. Le due pietre però sono separate solo quando l'avversario ha entrambi i punti.
+
+## Il contatto
+
+[kontakt]
+
+Quando si gioca a contatto, si mette la propria pietra direttamente accanto a quella avversaria, senza che sia connessa direttamente a un'altra pietra propria. Così tutte e due le pietre perdono una libertà.
+
+[kein-kontakt]
+
+Questa invece non è una mossa a contatto: Nero 1 è connessa direttamente a una pietra nera.
+
+Chi gioca a contatto è spesso in svantaggio, perché chi difende può subito sostenere la pietra minacciata.
+
+Tra giocatori di pari forza non è possibile minacciare sul serio una pietra in campo aperto togliendole solo due libertà. In pratica, però, il bordo o altre pietre sono spesso abbastanza vicini da influenzare il gioco intorno a quella pietra.
+
+Fino al mediogioco i giocatori esperti preferiscono spesso distruggere possibilità e occhi da una certa distanza, invece di giocare a contatto e mettere così in pericolo la propria pietra. Per difendersi le mosse a contatto possono avere senso, per attaccare sono adatte solo di rado.
+
+## Atari
+
+[atari]
+
+*Atari*, che si può tradurre più o meno con “minacciato” o “colpo di avvertimento”, indica una situazione in cui una pietra o un gruppo di pietre ha una sola libertà. Le pietre nere contrassegnate sono in atari. Se tocca a Bianco, può catturare ognuno di questi gruppi giocando sul cerchio accanto.
+
+Se tocca a Nero, ha due modi per salvare le sue pietre. Il primo è giocare sull'ultima libertà, per aumentare di nuovo il numero delle libertà. Con le pietre con il triangolo funziona.
+
+[atari-schlagen]
+
+Il secondo modo è catturare un gruppo avversario vicino. Qui Nero gioca in X, cattura due pietre bianche e salva così le proprie.
+
+[atari-tot]
+
+Se nessuna delle due mosse è possibile, le pietre non sono solo in atari, ma già morte, come qui e come le pietre con il quadrato nel primo diagramma di questa sezione. I termini possono confondere: le pietre catturate sono perse per sempre, mentre “morto” si riferisce sempre e solo alla posizione attuale. A volte, nel seguito della partita, le pietre morte possono tornare in vita.
+
+Nota di questa edizione: l'originale dice che queste pietre “a rigore non sono in atari, ma già morte”. Sono tutte e due le cose, perché è in atari ogni gruppo con una sola libertà.
+
+Soprattutto i principianti tendono a giocare un atari appena è possibile, anche se la mossa non porta vantaggi. Vale la regola generale: “Non fare una cosa solo perché puoi farla.” Catturare una sola pietra non è un motivo sufficiente per una mossa.
+
+[schlechtes-atari]
+
+Un cattivo atari capita spesso all'inizio della partita. Qui la pietra bianca ha due libertà, e le pietre nere hanno un punto di taglio in A.
+
+[schlechtes-atari-2]
+
+Nero 1 mette Bianco in atari, ma dopo Bianco 2 le pietre bianche hanno tre libertà. Nero ha ora due punti di taglio, A e B. Nel complesso è un cattivo risultato per Nero.
+
+Spesso è meglio tenere in serbo un possibile atari come minaccia.
+
+## Auto-atari
+
+[selbst-atari]
+
+Un altro errore da principianti, che capita nella foga del combattimento, è l'auto-atari. Nero gioca 1 e così si mette in atari da solo.
+
+[erste-linie]
+
+In partita succede quando si cerca di scappare lungo la prima linea, come mostra questa sequenza. Dopo Nero 3 le tre pietre nere hanno una sola libertà, e Bianco può catturarle.
+
+## Doppio atari
+
+[doppel-atari]
+
+Il doppio atari è una mossa tattica che mette in atari due pietre o due gruppi avversari allo stesso tempo. In generale chi è attaccato può salvare solo uno dei due, estendendolo o connettendolo. Il doppio atari capita spesso dove ci sono pietre in diagonale, come qui.
+
+## Le pietre sacrificate
+
+Si chiamano pietre sacrificate quelle che si lasciano all'avversario per ottenere un vantaggio. Si tratta quindi di un auto-atari intenzionale.
+
+## Lo snapback
+
+[konterschlag]
+
+Questo è lo *snapback* semplice (in giapponese *uttegaeshi*). Le due pietre nere sul bordo sinistro sono in grave pericolo. Nero può salvarle? Sì, con l'aiuto dello snapback.
+
+Per farlo Nero attacca le due pietre bianche in mezzo. Nero 1 impedisce a Bianco di connettersi e allo stesso tempo mette in atari le pietre bianche.
+
+[konterschlag-2]
+
+Bianco 2 cattura la pietra nera che attacca. Così però le libertà del gruppo bianco di tre pietre si riducono a una.
+
+[konterschlag-3]
+
+Con Nero 3 il gruppo bianco di tre pietre viene catturato.

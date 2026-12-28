@@ -1,0 +1,163 @@
+# Les yeux
+
+Les yeux sont des points libres entièrement entourés de pierres de la même couleur. C’est sans doute la forme la plus importante du go, car ce sont le plus souvent eux qui décident de la question : le groupe est-il vivant ou mort ?
+
+## Groupes avec un œil
+
+[ein-auge]
+
+Ici, un groupe noir a un œil en A. Blanc peut-il capturer ce groupe ? Pour l’instant, Blanc n’a pas le droit de jouer directement dans l’œil, car ce serait un suicide.
+
+[ein-auge-umstellt]
+
+La situation change quand Blanc a occupé toutes les libertés extérieures du groupe noir. Celui-ci n’a alors plus que la liberté de l’œil.
+
+[ein-auge-geschlagen]
+
+Blanc peut maintenant jouer dans l’œil. Toutes les libertés du groupe noir lui sont ainsi enlevées, et ses pierres sont retirées du goban.
+
+[auge-zwei]
+
+Et si l’œil comprend plusieurs points ?
+
+[auge-zwei-weiss]
+
+Blanc peut jouer dans l’œil. Noir n’a ensuite plus qu’une liberté, mais il peut capturer la pierre blanche dans l’œil.
+
+[auge-zwei-schwarz]
+
+Il en résulte un groupe noir qui n’a de nouveau qu’une liberté. Au coup suivant, Blanc peut le capturer.
+
+En conclusion : les groupes qui n’ont qu’un œil peuvent être capturés, si l’on ne réussit pas à faire deux yeux de cet œil unique.
+
+## Groupes avec deux yeux
+
+[zwei-augen]
+
+Ce groupe noir a deux yeux. Blanc ne peut pas le capturer, car ses deux yeux lui donnent deux libertés qui ne peuvent pas être occupées en même temps. De façon générale, les groupes qui ont deux yeux ne peuvent plus être capturés.
+
+Construire des groupes avec au moins deux yeux fait donc partie des buts décisifs du go.
+
+[zwei-augen-ecke-1]
+
+[zwei-augen-ecke-2]
+
+Voici deux autres exemples de groupes vivants avec deux yeux, cette fois dans le coin. Avec six pierres seulement, ils sont parmi les plus petits groupes vivants possibles.
+
+## Les faux yeux
+
+[unechtes-auge]
+
+À côté des vrais yeux, il y a aussi de faux yeux. À première vue, ce groupe ressemble beaucoup à l’exemple précédent. Mais l’œil en A n’est pas un vrai œil.
+
+Si Blanc joue en A, il peut capturer les trois pierres noires. On reconnaît un faux œil à ce qu’une partie du groupe n’a de libertés que dans cet œil, et aucune dans le second. C’est pourquoi cette partie peut être capturée.
+
+En simplifiant : pour un vrai œil, au moins trois des quatre points voisins en diagonale doivent être occupés par des pierres du même joueur. Au bord et dans le coin, cette règle ne vaut pas, et il y a quelques exceptions.
+
+Les faux yeux cachent cependant aussi des dangers pour l’attaquant. S’il se croit en sécurité et n’attaque pas le faux œil, le défenseur peut, dans bien d’autres cas, connecter et obtenir alors un vrai œil.
+
+## Les points d’un œil
+
+Il est souvent difficile de voir si l’on peut faire deux yeux à partir d’un seul. C’est pourquoi il faut connaître les formes de base typiques. Le choix présenté ici se limite aux plus fréquentes et s’intéresse surtout aux points à l’intérieur de l’œil.
+
+Dans les exemples qui suivent, on suppose toujours que l’adversaire a occupé toutes les libertés extérieures du groupe. Pour plus de clarté, ses pierres ne sont pas toujours dessinées.
+
+## Un œil de deux points
+
+[zwei-punkte]
+
+Les groupes dont l’unique œil n’entoure que deux points sont toujours morts.
+
+## Un œil de trois points
+
+Pour trois points voisins, il n’y a que deux possibilités.
+
+[gestreckte-drei]
+
+Dans le **trois en ligne**, les trois points sont alignés. Ce groupe ne vit que si c’est à Noir de jouer et qu’il joue en A, au milieu, ce qui donne deux yeux. Si Blanc joue en A, le groupe noir est mort. Le point A est donc indispensable à la survie, et c’est pourquoi il s’appelle **point vital**.
+
+[gebogene-drei]
+
+L’autre possibilité est le **trois coudé**. Ce groupe ne vit lui aussi que si c’est à Noir de jouer et qu’il joue en A. Si c’est à Blanc de jouer, il est mort.
+
+## Un œil de quatre points
+
+Pour un œil de quatre points, il y a cinq formes différentes : le quatre en ligne, le quatre coudé, le quatre décalé, le carré et la pyramide de quatre.
+
+[gestreckte-vier]
+
+Voici le **quatre en ligne**, une fois au centre et une fois dans le coin.
+
+[gebogene-vier]
+
+Et voici le **quatre coudé**. Les deux formes vivent quel que soit le joueur qui a le trait, car elles ont deux points vitaux. On dit que A et B sont *miai* : si Blanc joue en A, Noir joue en B, et inversement.
+
+[gebogene-vier-ecke]
+
+Il y a un cas particulier : le quatre coudé dont le coude se trouve dans le coin. Si c’est à Noir de jouer, il joue en A et vit avec deux yeux. Il peut vivre aussi avec B, mais seulement si Blanc n’a pas joué en A auparavant. Ici, les deux points ne sont donc pas miai.
+
+[ecke-ko]
+
+Si c’est à Blanc de jouer, sa pierre sur le point vital empêche Noir de vivre sans condition. Tout dépend maintenant d’un ko : après Blanc 3, la règle du ko interdit à Noir de reprendre aussitôt.
+
+[ecke-tot]
+
+Noir 4 est ici une menace de ko. Si elle n’est pas assez grande, ou si Blanc l’ignore tout simplement, il peut capturer le groupe noir avec 5.
+
+[ecke-freiheit]
+
+Cela ne change rien non plus si Noir a encore une liberté extérieure de plus en A. Blanc doit seulement veiller à choisir la bonne suite.
+
+[ecke-freiheit-fehler]
+
+Voici la position après la menace de ko, et c’est à Blanc de jouer. S’il joue en A, un nouveau ko apparaît. S’il joue en B, Noir vit sans condition dans le coin.
+
+[ecke-freiheit-richtig]
+
+Le bon coup est Blanc 5 dans le coin. Noir 6 capture certes trois pierres, mais il reste un trois coudé, et Blanc 7 en occupe le point vital.
+
+Ce n’est qu’avec deux libertés extérieures ou plus que le quatre coudé dans le coin vit. Dans certains livres de go, on lit qu’il est toujours mort. Cela se rapporte à une situation particulière, qui n’est pas traitée ici.
+
+[verschobene-vier]
+
+Le **quatre décalé** a deux points vitaux et vit donc quel que soit le joueur qui a le trait. Il ne peut y avoir de restrictions que dans le coin.
+
+[quadrat]
+
+Le **carré** est toujours mort, quel que soit le joueur qui a le trait. Il faut donc éviter de former un groupe avec un carré.
+
+[pyramide]
+
+La **pyramide de quatre** a un point vital. Si c’est à Noir de jouer, le groupe vit. Si c’est à Blanc de jouer et qu’il joue en A, il est mort.
+
+## Un œil de cinq points
+
+[kreuz-fuenf]
+
+[sperrige-fuenf]
+
+Les yeux de cinq points vivent, quel que soit le joueur qui a le trait. Les exceptions sont le **cinq en croix** et le **cinq compact** : ils n’ont qu’un point vital, A, et ne vivent donc que si c’est à leur propriétaire de jouer.
+
+Note de cette édition : le texte d’origine attribue deux points vitaux à tous les autres yeux de cinq points. Mais la plupart n’en ont aucun.
+
+Pour le cinq en croix, on voit tout de suite qu’il n’est plus possible de faire deux yeux une fois que Blanc a occupé le centre.
+
+[sperrige-fuenf-1]
+
+C’est un peu plus compliqué pour le cinq compact. Que se passe-t-il après que Blanc a joué au point vital ? À côté de la pierre blanche, Noir a maintenant les trois possibilités A, B et C.
+
+[sperrige-fuenf-2]
+
+À Noir 2 en A, il faut répondre par Blanc 3.
+
+[sperrige-fuenf-3]
+
+Si Blanc joue plutôt 3 ailleurs, Noir 4 peut faire deux yeux. Ce serait une grosse erreur de Blanc.
+
+## Un œil de six points
+
+[rechteckige-sechs]
+
+[blumensechs]
+
+Les yeux de six points vivent presque tous sans condition. Les principales exceptions sont le **six rectangulaire dans le coin** et le **six en fleur**. Ils ne vivent que si c’est à leur propriétaire de jouer ; si l’adversaire joue le premier en A, ils sont morts.

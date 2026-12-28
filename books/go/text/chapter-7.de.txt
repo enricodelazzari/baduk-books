@@ -1,0 +1,121 @@
+# Semeai: der Fangwettlauf
+
+## Semeai ohne Seki
+
+[beispiel]
+
+Als *Semeai* wird eine Spielsituation bezeichnet, bei der sich zwei gegnerische Gruppen gegenüberstehen und beide unsicher sind. Die Gruppen sind umstellt und können nicht mehr fliehen.
+
+In diesem einfachen Beispiel haben die beiden markierten Gruppen jeweils drei Freiheiten. Der Spieler mit dem ersten Zug wird das Semeai gewinnen, wenn er richtigerweise zuerst „außen“ spielt. Außen heißt hier: nah an den eigenen Steinen, die den Gegner umschließen.
+
+Für die richtige Beurteilung eines Fangwettlaufs gilt es zunächst, die beteiligten Freiheiten zu zählen. Dabei muss man verschiedene Arten von Freiheiten unterscheiden.
+
+Die Freiheiten in diesem Beispiel sind **Außenfreiheiten**, auf die die gegnerische Gruppe keinen Zugriff hat. Sie zählen immer nur für einen Spieler. Zusammen mit den unten erklärten Augenfreiheiten heißen sie *Eigenfreiheiten*.
+
+[beispiel-innen]
+
+**Innenfreiheiten** liegen zwischen den beiden Gruppen, wie hier der Punkt X. Zählen sie tatsächlich für beide bedrohten Gruppen, heißen sie *geteilte Freiheiten*.
+
+Haben beide Gruppen gleich viele Eigenfreiheiten und gibt es nur eine geteilte Freiheit, tötet der Spieler, der am Zug ist. Er darf aber nicht als Erstes die geteilte Freiheit besetzen: Dann hätte der Gegner den ersten Zug in einer Situation mit gleicher Anzahl von Eigenfreiheiten.
+
+[innenfreiheiten]
+
+Nicht alle Innenfreiheiten sind geteilte Freiheiten, aber alle Außenfreiheiten sind Eigenfreiheiten. Hier gibt es vier Innenfreiheiten, von denen nur die zwei mit X markierten geteilt sind.
+
+Anmerkung dieser Ausgabe: Im Original heißt es, wer am Zug ist, könne hier den Gegner fangen. Das stimmt nicht: Bei richtigem Spiel fängt keiner den anderen, und es entsteht ein Seki, das weiter unten erklärt wird.
+
+[selbst-atari]
+
+Trügerisch kann eine Stellung sein, bei der nicht nur die Anzahl der Freiheiten zu berücksichtigen ist. Diese scheint auf den ersten Blick zu Gunsten des Spielers auszufallen, der am Zug ist. Schwarz ist jedoch tot, auch wenn er beginnt.
+
+Wenn Schwarz die weiße Freiheit am oberen Rand besetzt, setzt er sich selbst in Atari. Er muss daher zunächst auf A verbinden, und das kostet einen Zug. Deshalb wird A oft als weiße Freiheit mitgezählt, obwohl das wörtlich nicht richtig ist.
+
+[auge]
+
+Die wertvollsten Freiheiten in einem Fangwettlauf sind Punkte in einem Auge, wie hier die Freiheit von Schwarz am oberen Rand. Sie heißen **Augenfreiheiten**. Gemeint ist wohlgemerkt nur ein Auge: Besitzt eine Gruppe zwei Augen, kann sie nicht mehr gefangen werden.
+
+Auf den ersten Blick scheint Weiß hier eine Freiheit mehr zu besitzen. Aber das Auge verwandelt Innenfreiheiten in Eigenfreiheiten. Der Grund: Weiß kann erst dann in das Auge spielen, wenn der Augenpunkt die letzte Freiheit ist, und muss deshalb vorher alle Innenfreiheiten selbst besetzen.
+
+Somit hat Schwarz hier tatsächlich drei Freiheiten gegen zwei und gewinnt auch, wenn Weiß am Zug ist.
+
+[auge-gleich]
+
+Um einen Gleichstand zu erzielen, benötigt Weiß eine Außenfreiheit mehr. Jetzt gewinnt der Spieler, der am Zug ist.
+
+[reiches-auge]
+
+Ähnlich zu beurteilen und zu zählen ist diese Stellung. Hier steht ein *reiches Auge* gegen ein *armes*. Bei armen Augen, die drei oder weniger Punkte umschließen, entspricht die Anzahl der Augenfreiheiten den freien Punkten. Bei reichen Augen ist sie größer, weil der Angreifer sie mehrmals auffüllen muss: Ein Auge mit vier Punkten zählt fünf Freiheiten.
+
+Die Innenfreiheit zählt für Schwarz. Er hat also 6 Freiheiten: 5 für das reiche Auge und 1 Innenfreiheit. Weiß hat 5 Freiheiten: 4 Außenfreiheiten und 1 Augenfreiheit. Schwarz gewinnt, auch wenn Weiß beginnt. Mit einer weißen Freiheit mehr gewinnt der Spieler, der am Zug ist.
+
+Anmerkung dieser Ausgabe: Auch im Original soll Schwarz gewinnen, wenn Weiß beginnt, aber dort kann Weiß ein zweites Auge bauen. Die Stellung wurde deshalb leicht geändert.
+
+[reiches-auge-2]
+
+So verläuft der Kampf, wenn Weiß beginnt. Weiß füllt das Auge auf, während Schwarz die weißen Außenfreiheiten besetzt. Mit 2 muss Schwarz zuerst verbinden, bevor er auf 4 spielen kann.
+
+[reiches-auge-3]
+
+Weiß muss nun mit 1 auch die Innenfreiheit besetzen. Schwarz 2 schlägt die drei weißen Steine im Auge, und Weiß muss mit dem Auffüllen von vorn beginnen. Schwarz ist schneller: Mit 6 fängt er die weiße Gruppe.
+
+Bei den bisherigen Fangwettläufen hieß es „siegen oder sterben“. Ist die Lage entschieden, spielt der unterlegene Spieler woanders und behält die Folgezüge in diesem Brettbereich als Ko-Drohungen in der Hinterhand.
+
+Bei großen Gruppen kann es für den Gewinner von Vorteil sein, die Stellung mit einem weiteren Zug klar zu entscheiden, auch wenn er dadurch die Vorhand abgibt. Dies gilt umso mehr, je komplexer die Stellung ist und je unsicherer die umschließenden Gruppen sind.
+
+## Semeai mit Seki
+
+Der Rettungsanker für den Spieler, der den Fangwettlauf nicht gewinnen kann, heißt Seki. Die Grundvoraussetzung dafür ist in zwei Fällen gegeben:
+
+**Ohne Auge:** Keine Gruppe hat ein Auge, aber es gibt mindestens zwei geteilte Freiheiten.
+
+**Mit Auge:** Beide Gruppen haben jeweils ein Auge von gleicher Qualität, arm oder reich, nicht unbedingt mit gleich vielen Augenfreiheiten, und es gibt mindestens eine geteilte Freiheit.
+
+## Gruppen ohne Auge
+
+[ohne-auge]
+
+Schwarz hat vier Außenfreiheiten, Weiß zwei. Mit zwei Außenfreiheiten weniger kann Weiß nicht mehr gewinnen.
+
+[ohne-auge-seki]
+
+Ist Weiß am Zug, kann er allerdings ein Seki erreichen. Am Ende bleiben zwei geteilte Freiheiten, und wer eine davon besetzt, setzt sich selbst in Atari.
+
+[ohne-auge-fang]
+
+Umgekehrt tötet Schwarz, wenn er am Zug ist. Nach Schwarz 7 steht Weiß in Atari, während Schwarz noch zwei Freiheiten hat.
+
+Anmerkung dieser Ausgabe: Auch im Original soll Weiß am Zug ein Seki erreichen, aber dort kann Schwarz ein Auge bauen und gewinnt. Die Stellung wurde deshalb leicht geändert.
+
+Der Angreifer ist der Spieler mit mehr Außenfreiheiten. Er muss die geteilten Freiheiten besetzen, um den Verteidiger in Atari zu setzen, und darf dabei nicht seine letzte Außenfreiheit verlieren. Dafür benötigt er einen Überschuss an Außenfreiheiten.
+
+Ohne Augen muss er alle geteilten Freiheiten bis auf eine besetzen. Diese Zahl vergleicht man mit dem Überschuss, also den Außenfreiheiten des Angreifers minus denen des Verteidigers.
+
+[angreifer-gewinnt]
+
+**Der Überschuss ist größer: Der Angreifer gewinnt.** Schwarz hat vier Außenfreiheiten, Weiß eine. Der Überschuss ist 3, zu besetzen sind 2 der 3 geteilten Freiheiten. Schwarz gewinnt, auch wenn Weiß beginnt.
+
+[erster-zug-entscheidet]
+
+**Beide Zahlen sind gleich: Der erste Zug entscheidet.** Schwarz hat jetzt drei Außenfreiheiten, der Überschuss ist 2. Beginnt Schwarz, gewinnt er; beginnt Weiß, wird es ein Seki.
+
+[seki]
+
+**Der Überschuss ist kleiner: Seki.** Schwarz hat nur zwei Außenfreiheiten, der Überschuss ist 1. Keiner kann den anderen fangen, egal wer beginnt.
+
+## Gruppen mit Auge
+
+Die Augen müssen jeweils die gleiche Qualität haben. Sind sie von unterschiedlicher Qualität, heißt es „siegen oder sterben“, wobei sämtliche Innenfreiheiten dem reicheren Auge gehören.
+
+Die Überlegung ist im Prinzip die gleiche wie bei Gruppen ohne Auge. Der Angreifer ist der Spieler mit mehr Eigenfreiheiten, also Außen- und Augenfreiheiten zusammen. Bei Gleichstand ist es derjenige, der am Zug ist.
+
+Nur muss der Angreifer diesmal alle geteilten Freiheiten besetzen, da sich der Verteidiger bis zuletzt an seinen letzten Augenpunkt klammern kann. Ist der Überschuss größer als die Zahl der geteilten Freiheiten, gewinnt der Angreifer. Ist er gleich, entscheidet der erste Zug. Ist er kleiner, wird es ein Seki.
+
+[mit-auge]
+
+Mit diesem Rüstzeug kann man Stellungen beurteilen, ohne in Gedanken alle Steine setzen zu müssen. In komplexen Spielsituationen spart das viel Zeit. Wie steht es hier? Beide Gruppen haben ein kleines, also armes Auge.
+
+[mit-auge-freiheiten]
+
+Weiß hat 6 Eigenfreiheiten, Schwarz 4: Weiß ist der Angreifer. Der Überschuss ist 2, und es gibt 2 geteilte Freiheiten. Der erste Zug entscheidet: Beginnt Weiß, stirbt Schwarz; beginnt Schwarz und besetzt eine weiße Eigenfreiheit, wird es ein Seki.
+
+Ist die Stellung entschieden, spielen beide woanders. Nach japanischen Regeln zählen Augenpunkte in einem Seki nicht als Gebiet.

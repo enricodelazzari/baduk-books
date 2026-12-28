@@ -1,0 +1,19 @@
+{
+ "beispiel": "(;SZ[19]AB[qa][qb][qc][rd][re]AW[ob][oc][pd][qd][ra][rb][rc]TR[ra][rb][rc]LB[pa:○][qa:□][sa:○][pb:○][qb:□][sb:○][pc:○][qc:□][sc:○]VW[na:sf])",
+ "beispiel-innen": "(;SZ[19]AB[mb][nb][oa][ob][pc][qc][rc][sb]AW[la][lb][lc][mc][nc][oc][pb][qa][qb]TR[qa][pb][qb]LB[ma:○][na:○][oa:□][pa:X][ra:○][mb:□][nb:□][ob:□][rb:○]VW[ka:se])",
+ "innenfreiheiten": "(;SZ[19]AB[fa][fb][fc][fd][fe][ge][he][ie][jc][jd][ka][kb][kc]AW[ha][hb][hc][hd][ia][id][je][ke][ld][le][ma][mb][mc][md]TR[ha][ia][hb][hc][hd][id]LB[ga:○][ja:X][ka:□][la:○][gb:○][ib:○][jb:○][kb:□][lb:○][gc:○][ic:X][jc:□][kc:□][lc:○][gd:○][jd:□][kd:○]VW[ea:nf])",
+ "selbst-atari": "(;SZ[19]AB[gb][ha][hc][hd][ie][jd][kd][la][lb][lc]AW[hb][ib][ja][jb][kb][kc][ld][me][na][nb][nc][nd]TR[ja][hb][ib][jb][kb][kc]LB[ga:A][ia:○][ka:X][la:□][ma:○][lb:□][mb:○][ic:○][jc:○][lc:□][mc:○]VW[ea:of])",
+ "auge": "(;SZ[19]AB[ga][gb][hb][ia][ib][ic][jd][kd][lc][ma][mb][mc]AW[fa][fb][fc][gc][hc][hd][id][jc][ka][kb][kc]LB[ha:○][ja:X][la:○][jb:X][lb:○]VW[ea:ne])",
+ "auge-gleich": "(;SZ[19]AB[ga][gb][hb][ia][ib][ic][jd][kd][ld][ma][mb][mc][md]AW[fa][fb][fc][gc][hc][hd][id][jc][ka][kb][kc]LB[ha:○][ja:X][la:○][jb:X][lb:○][lc:○]VW[ea:ne])",
+ "reiches-auge": "(;SZ[19]AB[ea][eb][ec][fc][gc][ha][hb][hc][hd][ie][je][ke][le][ma][mc][md][me][nb]AW[da][db][dc][dd][ed][fd][gd][he][ib][ic][id][ja][jb][jd][ka][kb][kc][kd][lb][mb]LB[fa:○][ga:○][ia:X][la:○][na:○][fb:○][gb:○][jc:○][lc:○][ld:○]VW[da:nf])",
+ "reiches-auge-2": "(;SZ[19]AB[ea][eb][ec][fc][gc][ha][hb][hc][hd][ie][je][ke][le][ma][mc][md][me][nb]AW[da][db][dc][dd][ed][fd][gd][he][ib][ic][id][ja][jb][jd][ka][kb][kc][kd][lb][mb]VW[da:nf];W[gb];B[na];W[fb];B[la];W[ga];B[lc])",
+ "reiches-auge-3": "(;SZ[19]AB[ea][eb][ec][fc][gc][ha][hb][hc][hd][ie][je][ke][la][lc][le][ma][mc][md][me][na][nb]AW[da][db][dc][dd][ed][fb][fd][ga][gb][gd][he][ib][ic][id][ja][jb][jd][ka][kb][kc][kd][lb][mb]VW[da:nf];W[ia];B[fa];W[gb];B[ld];W[fb];B[jc])",
+ "ohne-auge": "(;SZ[19]AB[fp][fq][fr][fs][go][gp][gq][ho][io][jp][jq][jr][js][kr][lr]AW[hp][hq][hr][hs][ip][jo][ko][kp][lo][lp][ls][mq][ms][nr]LB[iq:X][kq:○][lq:○][gr:○][ir:X][mr:○][gs:○][is:X][ks:○]VW[en:os])",
+ "ohne-auge-seki": "(;SZ[19]AB[fp][fq][fr][fs][go][gp][gq][ho][io][jp][jq][jr][js][kr][lr]AW[hp][hq][hr][hs][ip][jo][ko][kp][lo][lp][ls][mq][ms][nr]VW[en:os];W[mr];B[gr];W[lq];B[gs];W[kq];B[iq];W[ks])",
+ "ohne-auge-fang": "(;SZ[19]AB[fp][fq][fr][fs][go][gp][gq][ho][io][jp][jq][jr][js][kr][lr]AW[hp][hq][hr][hs][ip][jo][ko][kp][lo][lp][ls][mq][ms][nr]VW[en:os];B[gr];W[mr];B[gs];W[lq];B[iq];W[kq];B[ir])",
+ "angreifer-gewinnt": "(;SZ[19]AB[fr][fs][gp][gq][gs][ho][io][jp][jq][jr][js][kq][lq]AW[hp][hq][hr][hs][ip][jo][ko][lp][ls][mo][mq][mr][ms]VW[en:os])",
+ "erster-zug-entscheidet": "(;SZ[19]AB[fr][fs][gp][gq][gs][ho][io][jp][jq][jr][js][kq][lq]AW[hp][hq][hr][hs][ip][jo][ko][kp][lp][ls][mo][mq][mr][ms]VW[en:os])",
+ "seki": "(;SZ[19]AB[fr][fs][gp][gq][gs][ho][io][jp][jq][jr][js][kq][lq]AW[hp][hq][hr][hs][ip][jo][ko][kp][lp][lr][ls][mo][mq][mr][ms]VW[en:os])",
+ "mit-auge": "(;SZ[19]AB[ap][aq][cn][co][cp][cq][cr][cs][dm][dn][dq][em][en][eo][ep][eq][fn][gn][hn][im][ir][is][jm][jo][jp][jq]AW[an][ar][as][bl][bo][bp][bq][br][cl][cm][dl][ds][el][es][fl][fm][fo][fp][fq][fr][fs][gm][go][gp][gs][hm][ho][hp][hq][hr][in][io]VW[ak:ks])",
+ "mit-auge-freiheiten": "(;SZ[19]AB[ap][aq][cn][co][cp][cq][cr][cs][dm][dn][dq][em][en][eo][ep][eq][fn][gn][hn][im][ir][is][jm][jo][jp][jq]AW[an][ar][as][bl][bo][bp][bq][br][cl][cm][dl][ds][el][es][fl][fm][fo][fp][fq][fr][fs][gm][go][gp][gs][hm][ho][hp][hq][hr][in][io]LB[bn:○][jn:○][do:○][dp:○][ip:○][gq:○][iq:○][dr:X][er:X][gr:○][bs:○][hs:○]VW[ak:ks])"
+}

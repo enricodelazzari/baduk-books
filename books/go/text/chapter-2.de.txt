@@ -1,0 +1,289 @@
+# Verbindungen und Gruppen
+
+Zu den grundlegenden Strategien beim Go gehören das Verbinden der eigenen Steine und das Schneiden, also das Trennen, der gegnerischen Steine. Leben und Tod einzelner Steine und Gruppen hängen oft davon ab, ob sie mit einer lebenden Gruppe verbunden sind. Werden sie von ihr abgeschnitten, so können sie im weiteren Spielverlauf getötet werden.
+
+Deshalb ist es sehr wichtig, die verschiedenen Möglichkeiten zum Verbinden und zum Trennen zu studieren, um die eigene Spielstärke zu erhöhen.
+
+## Allgemeine Eigenschaften
+
+[ueberblick]
+
+Verbindung bezeichnet nicht nur direkt angelegte Steine, sondern auch den gedachten Weg zwischen zwei eigenen Steinen, die dann die Endpunkte sind. Der Weg ist eine vorläufige Grenzlinie, die im weiteren Verlauf zu einer Kette werden kann. Das Diagramm gibt einen Überblick; die Wegpunkte sind mit Kreisen markiert.
+
+Gleichzeitig sind die Wegpunkte mögliche Angriffspunkte für den Gegner. Bedrohte oder angegriffene Verbindungen sind meist gleich zu verteidigen. Bedroht der Gegner einen Wegpunkt durch diagonales oder gerades Anlegen, ist die passende Antwort, genau diesen Wegpunkt zu besetzen. Wird mehr als ein Wegpunkt bedroht, besetzt man in der Regel denjenigen, der direkt neben dem Angriffsstein liegt.
+
+Die Ausnahme ist eine Bedrohung des *Kosumi*, der diagonalen Verbindung oben in der Mitte: Sie muss nicht beantwortet werden.
+
+Anmerkung dieser Ausgabe: Im Original heißt es, bedrohte Verbindungen seien generell unmittelbar zu verteidigen. Das gilt nicht immer: Manchmal gibt es anderswo einen größeren Zug, oder die Steine sind entbehrlich.
+
+Betrachtet man die verbundenen Steine als Gruppen, oder zumindest als mögliche Gruppen, kann man ihrer Form verschiedene Eigenschaften zuschreiben. Dies sind die wichtigsten:
+
+**direkt/indirekt**: ob ein Stein direkt an einen eigenen gelegt wird oder nicht.
+
+**sicher/unsicher**: welche Angriffsmöglichkeiten der Gegner hat.
+
+**schnell/langsam**: wie viel Einfluss durch den Zug gewonnen wird.
+
+**leicht**: ein Stein oder eine Gruppe, die nicht sicher ist, aber dafür taktisch flexibel, und die im Notfall geopfert werden kann.
+
+Andere Begriffe beschreiben eher größere Gruppen:
+
+**schwer**: eine Gruppe, die man schlecht opfern kann, deren Verteidigung aber ebenfalls kostspielig ist.
+
+**dick**: gut verbunden, mit gutem Augenpotential oder gutem Einfluss. **Dünn** ist das Gegenteil.
+
+Im Folgenden werden die sechs grundlegenden Verbindungen aus zwei Steinen vorgestellt, mit ihren üblichen japanischen Bezeichnungen. Die Entscheidung, welcher Zug zu spielen ist, liegt oft im Spannungsfeld zwischen sicher und schnell. Die Reihenfolge entspricht ungefähr der abnehmenden Sicherheit der Verbindung.
+
+## Nobi
+
+[nobi]
+
+*Nobi* ist ein direktes Anfügen eines eigenen Steins. Diese Verbindung kann nicht mehr von gegnerischen Steinen geschnitten werden. Außerdem erhöhen sich hier die Freiheiten von vier auf sechs.
+
+Der Nachteil ist, dass Nobi langsam ist und durch den Zug nur wenig neues Gebiet kontrolliert wird. In Brettbereichen ohne gegnerischen Einfluss ist ein Nobi daher sinnlos.
+
+[nobi-2]
+
+Die direkten Erweiterungen A zeigen in entgegengesetzte Richtungen, von denen eine oftmals wertlos ist. Damit nimmt sich der Spieler selbst Flexibilität, wenn er beispielsweise fliehen muss.
+
+## Kosumi
+
+[kosumi]
+
+*Kosumi* ist ein diagonales Anfügen eines eigenen Steins. Er ist etwas schneller als Nobi, kann aber theoretisch an den Wegpunkten angegriffen werden.
+
+[kosumi-schnitt]
+
+Wenn allerdings Weiß versucht zu schneiden, kann Schwarz auf dem anderen, noch freien Wegpunkt fest verbinden.
+
+[kosumi-schlecht]
+
+Diese Antwort ist im Allgemeinen zu vermeiden, da der zu erwartende Gewinn niedrig ist.
+
+[kosumi-punkte]
+
+Kosumi ist somit fast genauso sicher wie Nobi. Ein Angriff erfolgt deshalb allgemein zunächst über die mit Kreisen markierten Punkte. Sie sind die vitalen Punkte (jap. *Kyūsho*) des Kosumi.
+
+[kosumi-diagonale]
+
+Schlecht ist Kosumi als Annäherung oder Kontaktspiel, wenn Weiß schon vorher einen Stein auf einem dieser Punkte hat, wie den markierten. Schwarz erzeugt hier selbst eine schlechte Form, die „schwache Diagonale“: Verbindet er auf dem Kreis, entsteht ein leeres Dreieck, eine Form, die weiter unten erklärt wird.
+
+[kosumi-2]
+
+Im Gegensatz zum Nobi zeigen die direkten Erweiterungen A des Kosumi in verwandte Richtungen, was den Spieler beweglicher macht.
+
+## Ikken-Tobi
+
+[ikken]
+
+*Ikken-Tobi* ist ein Sprung über einen Punkt entlang einer Linie. Es heißt: „Ikken-Tobi ist nie ein schlechter Zug.“ Das bedeutet, dass dieser Zug gute eigene Möglichkeiten hat und der Gegner nur unter Gefahr angreifen kann.
+
+Wenn einem nichts einfällt, dann spielt man einen Ikken-Tobi.
+
+[ikken-drohung]
+
+[ikken-drohung-2]
+
+Bedrohungen des Wegpunkts wie diese beiden können durch einfaches Schließen der Lücke beantwortet werden.
+
+[ikken-schnitt]
+
+Um Ikken-Tobi zu schneiden, muss der Angreifer direkt zwischen die beiden Steine setzen. Darauf kann Schwarz mit einem Atari einen Gegenangriff starten. Weiß muss mit 3 antworten, um seinen angreifenden Stein zu retten. Die Kreise sind nun zwei mögliche Schnittpunkte, an denen Weiß den Angriff fortsetzen kann.
+
+[ikken-schnitt-2]
+
+Schwarz schließt mit 4 einen der beiden Schnittpunkte, während Weiß mit 5 den Angriff an dem anderen fortsetzt. Für Schwarz empfiehlt es sich daraufhin, den Stein links mit dem Nobi 6 vor einem direkten Angriff zu schützen. Weiß kann nun auf A verlängern und hat so den Ikken-Tobi geschnitten.
+
+Allerdings drohen den angreifenden weißen Steinen Gefahren, sollten sich weitere schwarze Steine in der Umgebung befinden.
+
+[ikken-kosumi]
+
+Eine sehr gute Form entsteht, wenn ein Ikken-Tobi durch einen Kosumi erweitert wird.
+
+[ikken-kosumi-2]
+
+Versucht Weiß nun einen Angriff wie oben, wird er kläglich scheitern.
+
+## Niken-Tobi
+
+[niken]
+
+*Niken-Tobi* ist ein Sprung über zwei Punkte entlang einer Linie. Er kann auf viele Arten geschnitten werden. Häufig wird er als Zwei-Punkt-Erweiterung (jap. *Niken-biraki*) in der Eröffnung entlang der Seite gespielt, da er schnell und leicht ist und größeren Einfluss als Ikken-Tobi gibt.
+
+[niken-drohung]
+
+[niken-drohung-2]
+
+Drohungen wie diese beiden werden mit einer Verlängerung beantwortet.
+
+[niken-schnitt]
+
+Ein direkter Angriff führt zwangsläufig zu einem Schnitt. Allerdings bleibt auch der Angreifer mit zwei Gruppen zurück.
+
+## Keima
+
+[keima]
+
+*Keima* ist der Rösselsprung und verbindet einen Nobi und einen Kosumi in einem einzigen Zug. Folglich ist er schneller als diese beiden, aber natürlich auch unsicherer.
+
+[keima-drohung-1]
+
+Drohungen gegen den Keima werden standardmäßig wie in diesem und den nächsten drei Diagrammen beantwortet. Hier werden beide Wegpunkte bedroht: Schwarz verteidigt den, der direkt am Angriffsstein liegt.
+
+[keima-drohung-2]
+
+[keima-drohung-3]
+
+[keima-drohung-4]
+
+In diesen Fällen besetzt Schwarz den Wegpunkt, der bedroht wird.
+
+[keima-angriff-1]
+
+[keima-angriff-2]
+
+Wird der Keima direkt angegriffen, besteht die Antwort in der Besetzung des noch freien Wegpunkts.
+
+[keima-treppe]
+
+Ohne Unterstützung sollte ein Keima allerdings nicht angegriffen werden. Nach dem Kreuzschnitt Weiß 3 ist Schwarz am Zug und kann beispielsweise mit X den ursprünglichen Schnittstein in einer Treppe fangen.
+
+[keima-stuetze]
+
+Hat der Angreifer eigene Steine in der Nähe, ist der Schnitt auf der Gegenseite vorteilhafter, also auf X. Schneidet Weiß dagegen auf dem Kreis, kann Schwarz auf X ausweichen und bleibt stark.
+
+[keima-stuetze-2]
+
+Spielt Schwarz als Antwort innen und stößt dazwischen, kann Weiß zwei Steine abtrennen.
+
+[keima-stuetze-3]
+
+Daher wird Schwarz eher außen ein *Hane* spielen, einen Zug diagonal um den gegnerischen Stein herum. Das entschädigt ihn für die Abtrennung des markierten Steins.
+
+[keima-verteidigung]
+
+Der Keima ist auch ein guter, flexibler Verteidigungszug. Hier kann Schwarz seine Steine mit einem der beiden Züge A schützen.
+
+[keima-verteidigung-2]
+
+[keima-verteidigung-3]
+
+Schneidet Weiß nun auf B, kann Schwarz ihn nach oben treiben. Als Resultat hat Schwarz großen Einfluss nach außen und Weiß eine schwere Form.
+
+## Ogeima
+
+[ogeima]
+
+*Ogeima* ist der große Rösselsprung: ein Sprung über zwei Punkte in eine Richtung und dazu ein Schritt zur Seite.
+
+[ogeima-drohung-1]
+
+[ogeima-drohung-2]
+
+[ogeima-drohung-3]
+
+[ogeima-drohung-4]
+
+Drohungen wie diese vier werden standardmäßig wie gezeigt beantwortet.
+
+[ogeima-schnitt]
+
+Ohne weitere Steine in der Nähe beginnt Weiß den Schnitt in der Regel mit einem Kontakt auf einem der beiden Punkte A.
+
+[ogeima-schnitt-2]
+
+Schwarz verlängert den angegriffenen Stein. Für die Fortsetzung des Angriffs muss Weiß berücksichtigen, ob Schwarz eine Treppe spielen kann.
+
+[ogeima-schnitt-3]
+
+Ist keine Treppe möglich, ist Weiß 3 eine Fortsetzung.
+
+[ogeima-schnitt-4]
+
+Ansonsten muss Weiß vor dem Schnitt mit 5 zunächst mit 3 verlängern.
+
+[ogeima-stuetze]
+
+[ogeima-stuetze-2]
+
+Hat der Angreifer Unterstützung, hier den markierten Stein, gilt Ähnliches wie beim Keima: Der Angriff erfolgt auf der Gegenseite.
+
+## Weitere Züge mit zwei Steinen
+
+[diagonalsprung]
+
+[drei-punkt-sprung]
+
+[riesen-roesselsprung]
+
+Der Diagonalsprung (jap. *Hazama-Tobi*), der Drei-Punkt-Sprung (jap. *Sangen-biraki*) und der riesige Rösselsprung (jap. *Daidaigeima*) sind keine Verbindungen mehr, da der Gegner die Steine durch den Zug auf einen Kreis sofort trennen kann.
+
+Der Diagonalsprung wird nach dem Chinesischen auch Elefantensprung genannt. Er wird ebenso wie die beiden anderen Züge als Erweiterung gespielt, wenn die lokale Stellung es zulässt. Die beiden Züge im Abstand drei sind sicherer, wenn auf X ein weiterer eigener Stein steht.
+
+## Rand-Verbindungen
+
+[rand]
+
+Steine können auch eine Verbindung mit dem Rand bilden, hier im Abstand 1, 2 und 3. Von großer Bedeutung sind diese Verbindungen zu Beginn des Spiels, da dafür nur ein Stein notwendig ist. Im Gegensatz zu einem Drei-Punkt-Sprung zwischen zwei Steinen kann die Verbindung zum Rand im Abstand 3 gut verteidigt werden.
+
+Steine, die eine Randverbindung im Abstand 1 oder 2 haben, sollten vor dem Endspiel nur von innen angegriffen werden.
+
+## Diamant
+
+[diamant]
+
+Der Diamant (jap. *Ponnuki*) ist die typische Form, die verbleibt, wenn ein einzelner gegnerischer Stein in der Brettmitte geschlagen wurde. Auch wenn die vier Steine eine Freiheit umgeben, ein sicheres Auge ist dies noch nicht!
+
+## Tigerrachen
+
+[tigerrachen]
+
+Bei einem Tigerrachen (jap. *Kaketsugi*) würde sich jeder direkte Angreifer sofort selbst Atari setzen. Daher ist diese Verbindung gegen direkte Angriffe gut gesichert.
+
+## Bambusverbindung
+
+[bambus]
+
+Die Bambusverbindung (jap. *Takefu*) ist eine sichere indirekte Verbindung zweier Gruppen. Mitunter kann sie die Rettung in letzter Sekunde sein.
+
+## Schildkröte
+
+[schildkroete]
+
+Die Schildkröte (jap. *Kame no kō*) ist eine Form mit Augenpotential, die häufig entsteht, wenn zwei gegnerische Steine gefangen werden.
+
+## Leeres und volles Dreieck
+
+[dreieck-leer]
+
+Das leere Dreieck wird allgemein als schlechte Form angesehen, kann aber in seltenen Fällen auch ein guter Zug sein. Gerade Anfänger sind sehr anfällig dafür, es zu spielen. Wer es vermeidet, kann schnell eine erstaunliche Verbesserung des eigenen Spiels beobachten.
+
+[dreieck-voll]
+
+Hier ist das Dreieck voll: Weiß steht auf dem vierten Punkt.
+
+[vergleich]
+
+Im Vergleich mit drei Steinen in einer Reihe sieht man, dass das leere Dreieck eine Freiheit weniger hat, sieben statt acht, und zusätzlich weniger Gebiet kontrolliert. Zwei Steine im Kosumi, ganz rechts, kontrollieren ein fast gleich großes Gebiet, und der Spieler hat einen Stein gespart, den er woanders effektiver setzen kann.
+
+Die Verbindung der Diagonalsteine ist ähnlich stark wie im leeren Dreieck, da man die Steine im Falle eines Angriffs zu einem vollen Dreieck verbinden kann. Außerdem kann man die Steine einzeln opfern und verliert nicht sofort drei.
+
+## Stange
+
+[stange]
+
+Eine Stange (jap. *Bōtsugi*) bezeichnet eine Reihe aus drei oder mehr Steinen derselben Farbe. Alleinstehend ist diese Form relativ sinnlos: Sie ist zwar sicher, aber ihr Einfluss ist gering. Im Spiel entsteht sie natürlicherweise aus dem Ikken-Tobi, wenn der Gegner angreift, und wird dann häufig zu einer Mauer.
+
+## Klumpen
+
+[klumpen]
+
+Der Klumpen (jap. *Dango*) ist das Paradebeispiel für eine schwere Form. Er hat kaum Einfluss, kein Auge und wenig Freiheiten. Zu allem Überfluss kann man ihn auch schlecht erweitern, und wenn man ihn opfert, gewinnt der Gegner viel.
+
+Wenn man auf das Brett sieht und viele eigene Klumpen entdeckt, ist die Aufgabe nicht weit.
+
+## Haengma
+
+Das lokale taktische Verbinden und Schneiden wird als *Haengma* bezeichnet. Der Begriff kommt aus dem Koreanischen und bedeutet so viel wie „die Bewegung der Steine“. So gelten manche Verbindungen als stark, aber langsam, andere als schwach, aber schnell.
+
+Ein gutes Haengma festigt die eigene Stellung und setzt die Steine zugleich effizient ein. Es ist damit die Grundlage für die spätere Kontrolle von Gebiet.

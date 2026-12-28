@@ -5,9 +5,25 @@ text fits a phone and the moves of the diagrams can be followed on the board.
 
 | Book | Authors | Languages | Licence |
 |---|---|---|---|
+| [Go](https://de.wikibooks.org/wiki/Go) | [The authors of Wikibooks](https://de.wikibooks.org/wiki/Go/_Autorenliste) | German, English, Italian, French, Spanish, Portuguese, Japanese, Chinese, Korean, Russian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [Shape Up!](https://cdn.online-go.com/shape_up_v1.2.pdf) | Charles Matthews, Seong-June Kim | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean, Russian | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [The Game of Go](https://www.gutenberg.org/ebooks/66632) | Arthur Smith | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean, Russian | Public domain |
 | [Relentless: Lee Sedol vs Gu Li](https://gogameguru.com/relentless/) | Younggil An, David Ormerod, Josh Hoak | English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean, Russian | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+
+## Go
+
+The basics from the book "Go" of the German Wikibooks, as it was in December 2026: liberties, connections, capturing, eyes, life and death, ko and
+capturing races. The other chapters, such as the rules, the history and the openings, are left out, and so are the parts for stronger players.
+
+Changes to the original:
+
+- the text is shorter, and the chapters on capturing and on races, which are one in the original, are two;
+- the diagrams are SGF files. Those that the original has as pictures were drawn again from the text, and some of them may be different;
+- some mistakes were corrected, also in a few positions. Notes, which start with "Note of this edition", tell the important ones;
+- the English, Italian, French, Spanish, Portuguese, Japanese, Chinese, Korean and Russian texts are automatic translations, checked against the German but not by a
+  professional translator.
+
+The authors did not take part in this edition and have not approved it.
 
 ## Shape Up!
 

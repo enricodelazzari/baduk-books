@@ -1,0 +1,157 @@
+# Captura
+
+O verdadeiro objetivo da captura é tirar do tabuleiro pedras adversárias. Na partida, porém, capturar também pode significar apenas perseguir as pedras até que estejam mortas com certeza e então jogar em outro lugar.
+
+Às vezes é melhor deixá-las vivas por enquanto, ou isolar só a parte mais fraca do grupo. Mas a presa continua sempre perigosa: em seu desespero, pode se voltar contra o caçador.
+
+Um bom jogador de go persegue mais de um objetivo com seu ataque. Se não pode capturar todas as pedras, deve pelo menos expulsá-las ou, ao atacar, assegurar um território próprio.
+
+## Cercar
+
+O alvo de um ataque deve ser escolhido com cuidado: a posição adversária deve ser o mais fraca possível, e a própria, forte. Por isso uma jogada de contato imediata é ruim, pois permite ao defensor reforçar sua posição ao longo da pedra atacante. O primeiro passo é cercar.
+
+[umstellen-fest]
+
+Para uma cerca firme, mas ao mesmo tempo barata, os postes precisam estar no lugar certo. Vale o mesmo que ao demarcar território: não há tempo para conexões diretas como estas, e elas são ineficientes.
+
+[umstellen-locker]
+
+Esta cerca é igualmente segura, como se pode verificar jogando as tentativas de fuga. Não importa em que direção Branco queira fugir, Preto sempre pode bloquear as pedras em fuga.
+
+[fluchtwege]
+
+Os possíveis caminhos de fuga são, em geral, conexões diretas ou diagonais. Também as pedras que formam os postes da cerca precisam estar conectadas, embora não necessariamente como *nobi* ou *kosumi*.
+
+Para escolher a jogada certa, valem três regras, nesta ordem.
+
+**1. Nenhuma conexão nova pode já estar atacada!**
+
+[regel-1-falsch]
+
+Se Preto jogar aqui um nobi, o grande salto de cavalo que se forma com a pedra marcada já está atacado pelas duas pedras brancas. Branco 2 destrói essa conexão de vez. É verdade que Branco ainda não escapou com isso, mas Preto não fez nenhum progresso.
+
+[regel-1]
+
+O certo aqui é o salto de um, que cria duas conexões não atacadas. Essas conexões estão ameaçadas, mas isso é aceitável. A grande exceção a esta regra é a escada, explicada mais adiante.
+
+**2. Escolha a conexão mais próxima da vítima!**
+
+[regel-2]
+
+Se há várias maneiras de formar uma cerca não atacada, escolhe-se a mais apertada. Neste exemplo, Preto também poderia jogar assim. Como ele é forte nesta região do tabuleiro, fica tentado por esta jogada aparentemente mais eficaz, que promete mais influência.
+
+O que pesa decisivamente contra ela é a insegurança. Com ajuda de fora, Branco pode conseguir fugir, ou coisa pior. Preto deve matar depressa.
+
+**3. Jogue a pedra que tem mais liberdades!**
+
+[regel-3]
+
+Se várias jogadas são equivalentes pelas duas primeiras regras, joga-se a que tem mais liberdades. Aqui a jogada B forma dois saltos de cavalo, enquanto a jogada A constrói um kosumi e um grande salto de cavalo. Somadas, essas distâncias são mais ou menos equivalentes.
+
+Mas a jogada A tem quatro liberdades, e não só três como B, e por isso é preferível. Mais liberdades significam mais proteção contra contra-ataques.
+
+## Escada
+
+A escada (em japonês *shichō*) é uma técnica de captura em que as liberdades de um grupo adversário são reduzidas a uma a cada jogada. Toda sequência que faz isso se chama escada, mesmo que o desenho formado não pareça uma escada.
+
+No fim, o grupo perseguido é capturado quando bate na borda ou num muro do caçador. Ou então consegue fugir, se em seu caminho houver um *quebra-escada*.
+
+## Escada típica
+
+[treppe]
+
+Esta é a típica posição inicial de uma escada, que aparece com frequência. Uma pedra branca está no ponto de corte das pedras pretas. Preto pode capturá-la?
+
+[treppe-2]
+
+Preto 1 põe primeiro a pedra branca em atari. Branco 2 aumenta de novo suas liberdades para duas. Preto 3 põe outra vez o grupo branco em atari, desta vez pela direita. A jogada precisa ser feita do lado direito, senão Branco escapa.
+
+[treppe-3]
+
+E assim continua, até a escada chegar à borda: depois da última jogada de Preto, Branco não tem mais salvação. Numa partida, é claro, ninguém jogaria isto até o fim. Já depois de Preto 1, Branco deveria jogar *tenuki*, isto é, em outro lugar.
+
+## Quebra-escada
+
+Chamam-se quebra-escada (em japonês *shichō-atari*) as pedras que tornam possível a fuga do defensor.
+
+[treppenbrecher]
+
+O caso mais simples surge quando Preto não joga 5 em A, para ganhar mais influência para fora. Branco em A é então o quebra-escada: as pedras brancas têm depois disso três liberdades, em vez das duas do início.
+
+[defensiv]
+
+Aqui há dois possíveis **quebra-escadas defensivos**, as duas pedras brancas marcadas. Basta uma delas.
+
+[defensiv-2]
+
+Como mostra a sequência, Branco 10 conecta com a pedra marcada, e Branco pode escapar.
+
+[offensiv]
+
+Estes são dois possíveis **quebra-escadas ofensivos**. Uma pedra assim serve para atacar as pedras que perseguem.
+
+[offensiv-2]
+
+Branco 8 põe Preto 5 em atari, e Branco pode escapar.
+
+## Ler escadas
+
+“Se você não reconhece a escada, não jogue go.” Este provérbio mostra como é importante saber ler escadas. Ler por completo todas as pedras custa muito tempo de reflexão. Já os truques para poupar tempo levam facilmente a erros.
+
+Casos simples, com um único quebra-escada e o resto do caminho livre, são fáceis de ler. Fica mais difícil quando a escada corre em direção a um grupo de pedras das duas cores. O mais difícil é quando ela pode ser desviada, ou quando pedras atacantes são capturadas e mesmo assim a escada continua.
+
+## Escada: considerações estratégicas
+
+Para o defensor, a decisão é relativamente simples: se duvida da própria leitura, sacrifica a pedra única para evitar coisa pior. Uma escada mal lida muitas vezes já decide a partida. Ele perde então todas as pedras, e ao mesmo tempo o adversário faz um bom território, que serve de base para se expandir ainda mais.
+
+Um bom tenuki depois do primeiro atari é muitas vezes um possível quebra-escada que cumpre ao mesmo tempo outra função, por exemplo, uma extensão ou uma aproximação a um canto.
+
+As considerações do atacante são mais complexas. Se o adversário joga tenuki, ele precisa de pelo menos mais uma jogada para capturar a pedra e com isso perde, na maioria das vezes, a iniciativa.
+
+[doppel-atari]
+
+Se o atacante joga a escada, ganha influência para fora, mas a forma de suas pedras é feia: nos pontos marcados, Branco tem logo vários bons pontos de ataque para um duplo atari. Quanto mais longa a escada, maiores essas desvantagens. Por isso uma *rede*, que captura a pedra ali mesmo, é muitas vezes a melhor alternativa.
+
+## Rede
+
+Um método eficaz de capturar são as chamadas redes (em japonês *geta*). O princípio básico é sempre o mesmo: as pedras atacantes avançam além das adversárias e já limitam as possibilidades de fuga em duas direções.
+
+A boa jogada (em japonês *tesuji*) consiste então em não jogar em contato, o que permitiria a fuga numa direção. Em vez disso, coloca-se uma pedra de bloqueio que torna equivalentes os dois caminhos de fuga: se o adversário toma um, é barrado ali. Pontos equivalentes assim chamam-se *miai*.
+
+[netz]
+
+Esta é uma típica posição inicial para uma rede: uma pedra branca num ângulo de pedras pretas.
+
+[netz-2]
+
+Preto 1 captura a pedra. Branco só tem as duas liberdades A e B. Se Branco jogar em A, Preto pode simplesmente bloquear, de modo que Branco fica com uma única liberdade e pode ser capturado na jogada seguinte. Em B acontece o mesmo: não há como escapar.
+
+A rede também pode ser lançada mais longe.
+
+## Redes para duas pedras
+
+[netz-zwei]
+
+Nas mesmas condições, a rede funciona também com duas pedras brancas abraçadas por pedras pretas.
+
+[netz-zwei-2]
+
+Também aqui não há como escapar. Depois de Branco 2, Preto bloqueia com 3, e o grupo branco só tem mais duas liberdades, que Preto pode ocupar nas jogadas seguintes.
+
+## Redes para três pedras: o ninho do grou
+
+Em geral, uma rede para três ou mais pedras não funciona segundo este modelo. Mas há posições em que ela é possível. É conhecido o *ninho do grou*.
+
+[kraehennest]
+
+Aqui parece que Preto pode salvar suas três pedras conectando-as com a pedra de fora.
+
+[kraehennest-2]
+
+Mas, como mostra a sequência, Branco pode formar uma rede dupla. Preto 4 captura Branco 1, mas Branco 5 faz atari. Se Preto conectar com 6 no ponto de 1, Branco 7 captura todas as pedras pretas.
+
+## Rede: considerações estratégicas
+
+A irmã da rede é a escada. Com uma ou duas pedras, quase sempre se pode escolher entre os dois métodos de captura. A situação surge com frequência quando o adversário corta sem refletir. Se a pedra branca não for uma pedra de corte, o esforço para capturá-la é grande demais, e joga-se em outro lugar.
+
+Um princípio diz que se deve capturar a pedra perto, e não longe. Para uma escada são necessárias duas jogadas; para uma rede, só uma. As escadas podem ser quebradas, e nelas o defensor conserva boas possibilidades. Além disso, na rede as pedras atacantes têm em regra a melhor forma.

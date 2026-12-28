@@ -1,0 +1,157 @@
+# Capturing
+
+The real aim of capturing is to take enemy stones off the board. But in a game, capturing can also mean just chasing the stones until they are certain to be dead, and then playing elsewhere.
+
+Sometimes it is better to leave them alive for now, or to cut off only the weakest part of the group. The hunted player always remains dangerous: in desperation the prey can turn on the hunter.
+
+A good go player pursues more than one goal when attacking. If it is not possible to capture all the stones, you should at least drive them away, or secure some territory of your own in the process.
+
+## Surrounding
+
+A target is chosen with care: the enemy position should be as weak as possible, and your own strong. An immediate contact play is therefore bad, because it lets the defender strengthen the position along the attacking stone. The first step is to surround the target.
+
+[umstellen-fest]
+
+For a pen that is solid but cheap, the posts have to be placed correctly. The same applies here as when staking out territory: there is no time for direct connections like these, and they are inefficient.
+
+[umstellen-locker]
+
+This pen is just as secure, as you can see for yourself by playing through attempts to escape. No matter in which direction White tries to run, Black can always block the fleeing stones.
+
+[fluchtwege]
+
+The possible escape routes are generally direct or diagonal connections. The stones that form the posts of the pen must be connected too, although not necessarily as a *nobi* or a *kosumi*.
+
+There are three rules for choosing the right move, in this order.
+
+**1. No new connection may already be under attack!**
+
+[regel-1-falsch]
+
+If Black plays a nobi here, the large knight’s move that it forms with the marked stone is already under attack from both white stones. White 2 destroys this connection for good. White has not escaped yet, but Black has made no progress at all.
+
+[regel-1]
+
+The right move here is the one-point jump, which creates two connections that are not under attack. These connections are threatened, but that is acceptable. The big exception to this rule is the ladder, which is explained further on.
+
+**2. Choose the connection that is closest to the victim!**
+
+[regel-2]
+
+If there are several ways to build a pen that is not under attack, you choose the tightest. In this example Black could also play like this. Black is strong in this part of the board, and so this apparently more effective move, which promises greater influence, is tempting.
+
+The decisive argument against it is that it is not safe. With help from outside, White may manage to escape, or worse. Black should kill quickly.
+
+**3. Play the stone that has the most liberties!**
+
+[regel-3]
+
+If moves are equally good by the first two rules, you play the one with the most liberties. Here move B forms two knight’s moves, while move A makes a kosumi and a large knight’s move. Taken together, these distances are about equal.
+
+But move A has four liberties, not just three like B, and is therefore preferable. More liberties mean more protection against counterattacks.
+
+## Ladder
+
+The ladder (in Japanese *shichō*) is a capturing technique in which the liberties of an enemy group are reduced to one again and again. Any sequence that does this is called a ladder, even if the resulting pattern does not look like one.
+
+In the end the hunted group is captured when it runs into the edge or into a wall of the hunter. Or it can escape, if there is a *ladder breaker* in its path.
+
+## Typical ladder
+
+[treppe]
+
+This is the typical starting position for a ladder, as it often occurs. A white stone sits at the cutting point of the black stones. Can Black capture it?
+
+[treppe-2]
+
+First Black 1 puts the white stone in atari. White 2 increases its liberties to two again. Black 3 puts the white group in atari once more, this time from the right. The move has to come from the right side here, otherwise White escapes.
+
+[treppe-3]
+
+It goes on like this until the ladder reaches the edge: after Black’s last move there is no way left to save White. In a real game, of course, you would not play this out to the end. White should already play *tenuki*, that is elsewhere, after Black 1.
+
+## Ladder breaker
+
+Stones that allow the defender to escape are called ladder breakers (in Japanese *shichō-atari*).
+
+[treppenbrecher]
+
+The simplest case arises when Black does not play move 5 at A, in order to gain more influence towards the outside. White at A is then the ladder breaker: after it the white stones have three liberties, instead of the two they had at the beginning.
+
+[defensiv]
+
+Here there are two possible **defensive ladder breakers**, the two marked white stones. Just one of them is enough.
+
+[defensiv-2]
+
+As the sequence shows, White 10 connects to the marked stone, and White can escape.
+
+[offensiv]
+
+These are two possible **offensive ladder breakers**. A stone like this serves to attack the stones that are doing the chasing.
+
+[offensiv-2]
+
+White 8 puts Black 5 in atari, and White can escape.
+
+## Reading ladders
+
+“If you can’t read a ladder, don’t play go.” This proverb shows how important it is to be able to read ladders. Reading out all the stones completely takes a lot of thinking time. Tricks to save time, on the other hand, easily lead to mistakes.
+
+Simple cases, with only one ladder breaker and an otherwise clear path, are easy to read. It gets harder when the ladder runs into a group made up of stones of both colors. It is hardest when the ladder can be diverted, or when attacking stones are captured and the ladder still goes on.
+
+## Ladder: strategic considerations
+
+For the defender the decision is relatively simple: if you doubt your own reading, you sacrifice the single stone to prevent something worse. A misread ladder often goes a long way to deciding the game. The defender then loses all the stones, and at the same time the opponent makes good territory, which serves as a base for further expansion.
+
+A good tenuki after the first atari is often a possible ladder breaker that does another job at the same time, for example an extension or an approach to a corner.
+
+The attacker’s considerations are more complex. If the opponent plays tenuki, the attacker needs at least one more move to capture the stone, and so usually loses sente.
+
+[doppel-atari]
+
+If the attacker plays out the ladder, it does bring influence towards the outside, but the shape of the attacking stones is ugly: at the marked points White has several good places to attack with a double atari. These drawbacks grow with the length of the ladder. A *net*, which captures the stone on the spot, is therefore often the better alternative.
+
+## Net
+
+One effective method of capturing is the so-called net (in Japanese *geta*). The basic principle is always the same: the attacking stones have an overhang, which already limits the possibilities of escape in two directions.
+
+The good move (in Japanese *tesuji*) then consists in not making a contact play, which would allow an escape in one direction. Instead you play a blocking stone, after which both escape routes are equivalent: if the opponent takes one, you block it there. Equivalent points like these are called *miai*.
+
+[netz]
+
+This is a typical starting position for a net: a white stone in a black corner.
+
+[netz-2]
+
+Black 1 captures the stone. White has only the two liberties A and B left. If White plays at A, Black can simply block, so that White has only one liberty left and can be captured on the next move. At B it works the same way: there is no escape.
+
+The net can also be cast wider.
+
+## Nets for two stones
+
+[netz-zwei]
+
+Under the same conditions, the net also works with two white stones caught in a black clasp.
+
+[netz-zwei-2]
+
+Here too there is no escape. After White 2 Black blocks with 3, and the white group has only two liberties left, which Black can occupy in the following moves.
+
+## Nets for three stones: the crane’s nest
+
+In general, a net for three or more stones does not work according to this pattern. But there are positions in which it is possible. A well-known one is the *crane’s nest*.
+
+[kraehennest]
+
+Here it looks as if Black could save the three stones by connecting them to the stone outside.
+
+[kraehennest-2]
+
+But as the sequence shows, White can form a double net. Black 4 does take White 1, but White 5 gives atari. If Black connects with 6 on the point of 1, White 7 captures all the black stones.
+
+## Net: strategic considerations
+
+The net’s sister is the ladder. With one or two stones you can usually choose between the two methods of capturing. The situation often arises when the opponent cuts without thinking. If the white stone is not a cutting stone, capturing it takes too much effort, and you play elsewhere.
+
+One principle is to capture the stone close by and not far away. A ladder takes two moves, a net only one. Ladders can be broken, and they leave the defender with good possibilities. Besides, the attacking stones usually have the better shape with a net.

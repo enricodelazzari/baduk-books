@@ -1,0 +1,55 @@
+# Ko
+
+*Ko* (jap., etwa „Ewigkeit“) bezeichnet eine Stellung, in der ein einzelner schlagender Stein vom Gegner sogleich wieder geschlagen werden kann, der vom anderen Spieler abermals zurückgeschlagen werden kann, und so weiter.
+
+[ko]
+
+Dies ist die einfachste Ko-Stellung. Schwarz kann den markierten weißen Stein fangen.
+
+[ko-1]
+
+Schwarz fängt den Stein mit Zug 1.
+
+[ko-2]
+
+Mit Zug 2 könnte Weiß den schwarzen Stein zurückschlagen, was wieder die ursprüngliche Ko-Stellung herstellt. Daher ist der gezeigte Zug 2 verboten. Weiß muss zuerst woanders spielen und kann frühestens mit seinem nächsten Zug zurückschlagen.
+
+## Ko-Drohung
+
+Wenn Weiß das Ko gewinnen will, spielt er dafür in einem anderen Bereich des Brettes einen Zug, von dem er denkt, Schwarz müsse ihn beantworten: eine Ko-Drohung. Schwarz hat nun zwei Möglichkeiten.
+
+Wenn er auf die Ko-Drohung reagiert, kann Weiß den schwarzen Stein zurückschlagen. Nun muss Schwarz eine Ko-Drohung finden, bevor er das Ko zurückschlagen kann.
+
+Wenn er nicht auf die Ko-Drohung reagiert, sondern seinen Stein verbindet (*das Ko deckt*), ist der Ko-Kampf entschieden. Weiß hat aber mit der Ko-Drohung einen Zug im anderen Bereich des Brettes bekommen und kann jetzt die Drohung durch einen weiteren Zug verwirklichen.
+
+Durch die einfache Ko-Regel werden Stellungswiederholungen in der Regel vermieden. Lediglich das seltene Dreifach-Ko und einige zyklische Zugfolgen, bei denen mehr als ein Stein geschlagen wird, können trotzdem zu Wiederholungen führen. Nach den japanischen Regeln endet die Partie dann *ohne Ergebnis*. Andere Regelsysteme verbieten auch solche Wiederholungen ausdrücklich.
+
+## Kein Ko
+
+Ein sofortiges Rückschlagen des schlagenden Steines ist jedoch möglich, wenn sich die Brettsituation durch das Schlagen verändert hat.
+
+[kein-ko]
+
+Wenn Weiß auf A spielt, werden die zwei schwarzen Steine B und C am linken Rand entfernt. Der weiße Stein auf A steht Atari und darf mit Schwarz auf B geschlagen werden. Da C nun leer ist, hat sich die Brettsituation verändert. Endloses Schlagen ist hier nicht möglich, es handelt sich also nicht um ein Ko.
+
+## Auswirkungen der Ko-Regel
+
+Auf den ersten Blick könnte man meinen, die Ko-Regel sei nur dazu da, endlose Wiederholungen zu verhindern. Sie hat aber große praktische Auswirkungen und kann über Leben und Tod entscheiden.
+
+[gruppe-1]
+
+Gäbe es die Ko-Regel nicht, so wäre Schwarz hier sicher: Er würde jedes Schlagen von Weiß auf C1 durch Rückschlagen auf D1 kontern. So aber kann er sich nicht gegen das Eindringen auf C1 und die anschließende Vernichtung der ganzen Gruppe auf A1 wehren. Die Ko-Regel bewirkt also den Tod einer Gruppe, die ohne sie lebensfähig wäre.
+
+[gruppe-2]
+
+Der Ausgang eines Ko-Kampfes kann auch über Leben und Tod einer Gruppe entscheiden, wie in dieser Stellung. Wenn Schwarz das Ko gewinnt, hat er auf dem 2-2-Punkt, hier B2, einen Stein und daher zwei Augen. Wenn Weiß das Ko gewinnt, hat er den 2-2-Punkt besetzt und verhindert damit, dass Schwarz in der Ecke das zweite Auge bekommt.
+
+## Super-Ko-Regel
+
+Nach der Super-Ko-Regel ist es nicht gestattet, einen Zug auszuführen, durch den eine Stellung entsteht, die vorher schon einmal bestand. Die Super-Ko-Regel ist nicht allgemein anerkannt. Einige Go-Verbände haben sie in ihrem Regelwerk, andere nicht.
+
+## Taktische Überlegungen
+
+Für fast alle Ko-Situationen gilt, dass der Gewinner des Ko zwei Züge benötigt und daher der Gegner zwei Züge woanders bekommt. Ob ein Ko geschlagen werden soll oder nicht, hängt deshalb von der Situation auf dem ganzen Brett ab, denn für den Ausgang müssen alle Ko-Drohungen berücksichtigt werden.
+
+Eine Ko-Drohung ist nur dann eine, wenn sie mehr Punkte wert ist als das Ko selbst. Wichtig ist auch, die Ko-Drohungen in der richtigen Reihenfolge zu spielen: Eine Drohung kann eine weitere Drohung in derselben Brettregion zunichtemachen.

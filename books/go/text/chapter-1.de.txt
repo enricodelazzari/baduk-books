@@ -1,0 +1,107 @@
+# Freiheiten und Atari
+
+## Freiheit
+
+[stein]
+
+Ein Stein, der sich nicht am Rand oder in einer Ecke des Bretts befindet, hat zunächst vier Freiheiten: die Punkte mit Kreis.
+
+[stein-2]
+
+Wird nun ein gegnerischer Stein an den schwarzen gelegt, so reduzieren sich die Freiheiten auf drei.
+
+[gefangen]
+
+Nachdem Weiß die Züge 1 bis 4 gesetzt hat, wird der schwarze Stein gefangen, da er dann über keine Freiheiten mehr verfügt.
+
+[freiheiten]
+
+Steine, die sich berühren, teilen ihre Freiheiten. Während der schwarze Stein oben links vier Freiheiten hat, haben die zwei aneinanderliegenden schwarzen Steine unten sechs Freiheiten. Je mehr Freiheiten eine Gruppe von Steinen hat, desto länger dauert es für den Gegner, sie zu fangen.
+
+[diagonal]
+
+Auch Steine, die diagonal liegen, teilen sich Freiheiten, aber in einem anderen, negativeren Sinn. Ein gegnerischer Stein auf einem dieser Punkte nimmt beiden Steinen eine Freiheit. Besetzt der Gegner beide Punkte, so sind die Steine getrennt: Das wird Schnitt genannt (jap. *Kiri*).
+
+Anmerkung dieser Ausgabe: Im Original heißt schon der erste gegnerische Stein auf einem dieser Punkte Schnitt. Getrennt sind die beiden Steine aber erst, wenn der Gegner beide Punkte hat.
+
+## Kontakt
+
+[kontakt]
+
+Wenn man Kontakt spielt, wird der eigene Stein direkt an den gegnerischen Stein angelegt, ohne dass er zu einem eigenen Stein eine direkte Verbindung hat. Dabei verlieren beide Steine eine Freiheit.
+
+[kein-kontakt]
+
+Dies ist dagegen kein Kontaktspiel: Schwarz 1 ist direkt mit einem schwarzen Stein verbunden.
+
+Wer Kontakt spielt, ist oft im Nachteil, da der Verteidiger sofort seinen bedrohten Stein unterstützen kann.
+
+Bei gleich starken Spielern ist es zwar nicht möglich, einen Stein, der mitten auf freiem Feld steht, mit nur zwei genommenen Freiheiten ernsthaft zu bedrohen. In der Praxis sind aber der Rand oder andere Steine oft nahe genug, um das Spiel um diesen Stein zu beeinflussen.
+
+Erfahrene Spieler ziehen es bis zum Mittelspiel oft vor, aus einiger Entfernung Möglichkeiten und Augen zu zerstören, anstatt Kontakt zu spielen und den eigenen Stein damit in Gefahr zu bringen. Als Verteidigung können Kontaktzüge mitunter sinnvoll sein, für einen Angriff sind sie nur selten geeignet.
+
+## Atari
+
+[atari]
+
+*Atari*, ungefähr zu übersetzen mit „bedroht“ oder „Warnschuss“, bezeichnet eine Situation, in der ein Stein oder eine Steingruppe nur noch eine Freiheit besitzt. Die markierten schwarzen Steine sind Atari. Weiß am Zug kann jede dieser Gruppen durch einen Zug auf den Kreis neben ihr fangen.
+
+Ist Schwarz am Zug, hat er zwei Möglichkeiten, seine Steine zu retten. Die erste ist ein Zug auf die letzte Freiheit, um die Zahl der Freiheiten wieder zu erhöhen. Das gelingt bei den Steinen mit Dreieck.
+
+[atari-schlagen]
+
+Die zweite Möglichkeit ist, eine angrenzende gegnerische Gruppe zu fangen. Hier schlägt Schwarz mit einem Zug auf X zwei weiße Steine und rettet damit seine eigenen.
+
+[atari-tot]
+
+Ist keiner der beiden Züge möglich, sind die Steine nicht nur Atari, sondern bereits tot, wie hier und bei den Steinen mit Quadrat im ersten Diagramm dieses Abschnitts. Die Terminologie ist verwirrend: Während gefangene Steine unwiederbringlich verloren sind, bezieht sich „tot“ immer nur auf die aktuelle Stellung. Tote Steine können im weiteren Verlauf manchmal wieder zum Leben erweckt werden.
+
+Anmerkung dieser Ausgabe: Das Original sagt, solche Steine seien „strenggenommen nicht atari, sondern bereits tot“. Sie sind beides, denn Atari ist jede Gruppe mit nur einer Freiheit.
+
+Gerade Anfänger neigen dazu, ein mögliches Atari zu spielen, ohne dass der Zug von Vorteil ist. Hier gilt die generelle Regel: „Tue nichts, nur weil du es kannst.“ Nur einen Stein zu fangen ist kein ausreichender Grund für einen Zug.
+
+[schlechtes-atari]
+
+Ein schlechtes Atari kommt häufig zu Beginn des Spiels vor. Hier hat der weiße Stein zwei Freiheiten, und die schwarzen Steine haben eine Schnittstelle auf A.
+
+[schlechtes-atari-2]
+
+Schwarz 1 setzt Weiß Atari, aber nach Weiß 2 haben die weißen Steine drei Freiheiten. Schwarz hat jetzt zwei Schnittstellen, A und B. Insgesamt ist das schlecht für Schwarz.
+
+Oftmals ist es besser, ein mögliches Atari als Drohung in der Hinterhand zu halten.
+
+## Selbst-Atari
+
+[selbst-atari]
+
+Ein anderer Anfängerfehler, der im Eifer des Gefechts vorkommt, ist das Selbst-Atari. Schwarz spielt auf 1 und setzt sich damit selbst ins Atari.
+
+[erste-linie]
+
+Im Spiel ereignet sich dieser Fall, wenn ein Spieler versucht, über die erste Linie zu entkommen, wie diese Sequenz zeigt. Nach Schwarz 3 haben die drei schwarzen Steine nur noch eine Freiheit, und Weiß kann sie fangen.
+
+## Doppel-Atari
+
+[doppel-atari]
+
+Ein Doppel-Atari ist ein taktischer Zug, bei dem zwei gegnerische Steine oder Steingruppen gleichzeitig mit einem einzigen Zug Atari gesetzt werden. Allgemein kann der Angegriffene nur eine der beiden Gruppen retten, indem er sie verlängert oder verbindet. Doppel-Atari-Angriffe kommen häufig dort vor, wo Steine diagonal liegen, so wie hier.
+
+## Opferstein
+
+Als Opfersteine bezeichnet man Steine, die dem Gegner überlassen werden, um einen Vorteil zu gewinnen. Es handelt sich also um beabsichtigtes Selbst-Atari.
+
+## Konterschlag
+
+[konterschlag]
+
+Dies ist der einfache Konterschlag (jap. *Uttegaeshi*, engl. *snapback*), auch Mausefalle genannt. Die beiden schwarzen Steine am linken Rand sind akut gefährdet. Kann Schwarz sie retten? Ja, mit Hilfe der Mausefalle.
+
+Dazu greift Schwarz die beiden weißen Steine in der Mitte an. Mit Schwarz 1 wird Weiß gehindert zu verbinden, und gleichzeitig werden die weißen Steine Atari gesetzt.
+
+[konterschlag-2]
+
+Weiß 2 schlägt den angreifenden schwarzen Stein. Dadurch reduziert sich die Zahl der Freiheiten der weißen Dreiergruppe auf eins.
+
+[konterschlag-3]
+
+Mit Schwarz 3 wird die weiße Dreiergruppe gefangen.

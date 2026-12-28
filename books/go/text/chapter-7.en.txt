@@ -1,0 +1,121 @@
+# Semeai: The Capturing Race
+
+## Semeai without seki
+
+[beispiel]
+
+*Semeai* is the name for a situation in which two enemy groups face each other and both are unsafe. The groups are surrounded and can no longer escape.
+
+In this simple example the two marked groups have three liberties each. The player with the first move will win the semeai by correctly playing on the “outside” first. Outside here means: close to your own stones that surround the opponent.
+
+To judge a capturing race correctly, you first have to count the liberties involved. In doing so you have to distinguish between different kinds of liberties.
+
+The liberties in this example are **outside liberties**, which the enemy group cannot get at. They only ever count for one player. Together with the eye liberties explained below, they are called *exclusive liberties*.
+
+[beispiel-innen]
+
+**Inside liberties** lie between the two groups, like the point X here. If they really count for both of the threatened groups, they are called *shared liberties*.
+
+If both groups have the same number of exclusive liberties and there is only one shared liberty, the player whose turn it is kills. But that player must not occupy the shared liberty first: then the opponent would have the first move in a situation with the same number of exclusive liberties.
+
+[innenfreiheiten]
+
+Not all inside liberties are shared liberties, but all outside liberties are exclusive liberties. Here there are four inside liberties, of which only the two marked with X are shared.
+
+Note of this edition: the original says that the player whose turn it is can capture the opponent here. That is not true: with correct play neither captures the other, and the result is a seki, which is explained further on.
+
+[selbst-atari]
+
+A position can be deceptive when the number of liberties is not the only thing to consider. At first sight this one seems to favor the player whose turn it is. But Black is dead, even when playing first.
+
+If Black occupies the white liberty at the top edge, this is self-atari. Black therefore has to connect at A first, and that costs a move. This is why A is often counted as a white liberty, although strictly speaking that is not correct.
+
+[auge]
+
+The most valuable liberties in a capturing race are points in an eye, like Black’s liberty at the top edge here. They are called **eye liberties**. Mind you, this means only a single eye: if a group has two eyes, it can no longer be captured.
+
+At first sight White seems to have one liberty more here. But the eye turns inside liberties into exclusive liberties. The reason is that White can only play into the eye when the eye point is the last liberty, and so has to occupy all the inside liberties first.
+
+So Black actually has three liberties against two here, and wins even if it is White’s turn.
+
+[auge-gleich]
+
+To draw level, White needs one more outside liberty. Now the player whose turn it is wins.
+
+[reiches-auge]
+
+This position is judged and counted in a similar way. Here a *big eye* faces a *small* one. With small eyes, which enclose three points or fewer, the number of eye liberties is the number of empty points. With big eyes it is higher, because the attacker has to fill them several times: an eye with four points counts as five liberties.
+
+The inside liberty counts for Black. So Black has 6 liberties: 5 for the big eye and 1 inside liberty. White has 5 liberties: 4 outside liberties and 1 eye liberty. Black wins even if White starts. With one more white liberty, the player whose turn it is wins.
+
+Note of this edition: in the original too Black is supposed to win if White starts, but there White can make a second eye. The position has therefore been changed slightly.
+
+[reiches-auge-2]
+
+This is how the fight goes if White starts. White fills the eye, while Black occupies the white outside liberties. With 2 Black has to connect first, before being able to play at 4.
+
+[reiches-auge-3]
+
+White now has to occupy the inside liberty too, with 1. Black 2 takes the three white stones in the eye, and White has to start filling all over again. Black is faster: Black 6 captures the white group.
+
+In the capturing races so far it was “win or die”. Once the situation is decided, the losing player plays elsewhere and keeps the follow-up moves in this part of the board in reserve as ko threats.
+
+With large groups it can be an advantage for the winner to decide the position clearly with one more move, even if this gives up sente. This is all the more true the more complex the position is, and the less safe the surrounding groups are.
+
+## Semeai with seki
+
+The lifeline for the player who cannot win the capturing race is called seki. The basic condition for it is met in two cases:
+
+**Without an eye:** neither group has an eye, but there are at least two shared liberties.
+
+**With an eye:** both groups have one eye of the same kind, small or big, not necessarily with the same number of eye liberties, and there is at least one shared liberty.
+
+## Groups without an eye
+
+[ohne-auge]
+
+Black has four outside liberties, White two. With two outside liberties fewer, White can no longer win.
+
+[ohne-auge-seki]
+
+If it is White’s turn, however, White can get a seki. In the end two shared liberties remain, and whoever occupies one of them is in self-atari.
+
+[ohne-auge-fang]
+
+Conversely, Black kills if it is Black’s turn. After Black 7 White is in atari, while Black still has two liberties.
+
+Note of this edition: in the original too White is supposed to get a seki when playing first, but there Black can make an eye and wins. The position has therefore been changed slightly.
+
+The attacker is the player with more outside liberties. The attacker has to occupy the shared liberties to put the defender in atari, and must not lose the last outside liberty in the process. This takes a surplus of outside liberties.
+
+Without eyes, the attacker has to occupy all the shared liberties but one. You compare this number with the surplus, that is the attacker’s outside liberties minus the defender’s.
+
+[angreifer-gewinnt]
+
+**The surplus is larger: the attacker wins.** Black has four outside liberties, White one. The surplus is 3, and 2 of the 3 shared liberties have to be occupied. Black wins, even if White starts.
+
+[erster-zug-entscheidet]
+
+**Both numbers are equal: the first move decides.** Black now has three outside liberties, and the surplus is 2. If Black starts, Black wins; if White starts, it becomes a seki.
+
+[seki]
+
+**The surplus is smaller: seki.** Black has only two outside liberties, and the surplus is 1. Neither can capture the other, no matter who starts.
+
+## Groups with an eye
+
+The eyes must be of the same kind. If they are of different kinds, it is “win or die”, and all the inside liberties belong to the bigger eye.
+
+The reasoning is in principle the same as for groups without an eye. The attacker is the player with more exclusive liberties, that is outside and eye liberties together. If they are level, it is the player whose turn it is.
+
+Only this time the attacker has to occupy all the shared liberties, because the defender can cling to the last eye point until the very end. If the surplus is larger than the number of shared liberties, the attacker wins. If it is equal, the first move decides. If it is smaller, it becomes a seki.
+
+[mit-auge]
+
+With these tools you can judge positions without having to place all the stones in your head. In complex situations this saves a lot of time. What about this one? Both groups have an eye with few points, that is a small eye.
+
+[mit-auge-freiheiten]
+
+White has 6 exclusive liberties, Black 4: White is the attacker. The surplus is 2, and there are 2 shared liberties. The first move decides: if White starts, Black dies; if Black starts and occupies a white exclusive liberty, it becomes a seki.
+
+Once the position is decided, both play elsewhere. Under Japanese rules, eye points in a seki do not count as territory.

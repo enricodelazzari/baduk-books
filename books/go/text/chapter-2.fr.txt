@@ -1,0 +1,289 @@
+# Connexions et groupes
+
+Parmi les stratégies fondamentales du go, il y a connecter ses propres pierres et couper, c’est-à-dire séparer, celles de l’adversaire. La vie et la mort de pierres isolées et de groupes dépendent souvent de leur connexion à un groupe vivant. S’ils en sont coupés, ils peuvent être tués dans la suite de la partie.
+
+C’est pourquoi il est très important d’étudier les différentes façons de connecter et de séparer, si l’on veut progresser.
+
+## Propriétés générales
+
+[ueberblick]
+
+Le mot connexion ne désigne pas seulement des pierres posées l’une contre l’autre, mais aussi le chemin imaginaire entre deux pierres d’un même joueur, qui en sont les extrémités. Ce chemin est une frontière provisoire, qui peut devenir une chaîne par la suite. Le diagramme en donne un aperçu ; les points de passage sont marqués d’un cercle.
+
+En même temps, les points de passage sont des points d’attaque possibles pour l’adversaire. En général, il faut défendre tout de suite les connexions menacées ou attaquées. Si l’adversaire menace un point de passage en jouant juste à côté ou en diagonale, la bonne réponse est d’occuper précisément ce point. S’il menace plus d’un point de passage, on occupe en règle générale celui qui touche la pierre attaquante.
+
+L’exception est une menace contre le *kosumi*, la connexion en diagonale en haut au milieu : il n’est pas nécessaire d’y répondre.
+
+Note de cette édition : l’original dit qu’il faut toujours défendre immédiatement les connexions menacées. Ce n’est pas toujours vrai : parfois il y a un coup plus grand ailleurs, ou l’on peut se passer de ces pierres.
+
+Si l’on considère les pierres connectées comme des groupes, ou du moins comme des groupes possibles, on peut attribuer à leur forme diverses propriétés. Voici les plus importantes :
+
+**directe/indirecte** : selon qu’une pierre est posée ou non juste à côté d’une pierre de même couleur.
+
+**sûre/peu sûre** : les possibilités d’attaque qu’a l’adversaire.
+
+**rapide/lente** : l’influence que l’on gagne avec le coup.
+
+**légère** : une pierre ou un groupe qui n’est pas sûr, mais qui est en revanche souple sur le plan tactique, et que l’on peut sacrifier en cas de besoin.
+
+D’autres termes décrivent plutôt des groupes plus grands :
+
+**lourd** : un groupe qu’il est difficile de sacrifier, mais qui coûte cher à défendre aussi.
+
+**épais** : bien connecté, avec un bon potentiel d’yeux ou une bonne influence. **Mince** est le contraire.
+
+Nous présentons ci-dessous les six connexions fondamentales de deux pierres, avec leurs noms japonais habituels. Le choix du coup est souvent un compromis entre sûreté et vitesse. L’ordre correspond à peu près à la sûreté de la connexion, de la plus sûre à la moins sûre.
+
+## Nobi
+
+[nobi]
+
+Le *nobi* consiste à ajouter une pierre directement contre la sienne. Les pierres adverses ne peuvent plus couper cette connexion. De plus, le nombre de libertés passe ici de quatre à six.
+
+L’inconvénient est que le nobi est lent et que le coup ne contrôle que peu de territoire nouveau. Dans les zones du goban sans influence adverse, un nobi n’a donc pas de sens.
+
+[nobi-2]
+
+Les prolongements directs A vont dans des directions opposées, dont l’une ne vaut souvent rien. Le joueur se prive ainsi de souplesse, par exemple quand il doit fuir.
+
+## Kosumi
+
+[kosumi]
+
+Le *kosumi* consiste à ajouter une pierre en diagonale de la sienne. Il est un peu plus rapide que le nobi, mais peut en théorie être attaqué aux points de passage.
+
+[kosumi-schnitt]
+
+Toutefois, si Blanc essaie de couper, Noir peut se connecter solidement sur l’autre point de passage, encore libre.
+
+[kosumi-schlecht]
+
+Cette réponse est en général à éviter, car le gain à en attendre est faible.
+
+[kosumi-punkte]
+
+Le kosumi est donc presque aussi sûr que le nobi. C’est pourquoi on l’attaque en général d’abord par les points marqués d’un cercle. Ce sont les points vitaux (en japonais *kyūsho*) du kosumi.
+
+[kosumi-diagonale]
+
+Le kosumi est mauvais comme approche ou comme coup au contact si Blanc a déjà auparavant une pierre sur l’un de ces points, comme la pierre marquée. Noir crée ici lui-même une mauvaise forme, la « diagonale faible » : s’il connecte sur le cercle, il en résulte un triangle vide, une forme expliquée plus loin.
+
+[kosumi-2]
+
+Contrairement à ceux du nobi, les prolongements directs A du kosumi vont dans des directions voisines, ce qui rend le joueur plus mobile.
+
+## Ikken tobi
+
+[ikken]
+
+L’*ikken tobi* est un saut d’un point le long d’une ligne. On dit : « L’ikken tobi n’est jamais un mauvais coup. » Cela signifie que ce coup offre de bonnes possibilités et que l’adversaire ne peut l’attaquer qu’en prenant des risques.
+
+Quand on n’a pas d’idée, on joue un ikken tobi.
+
+[ikken-drohung]
+
+[ikken-drohung-2]
+
+À des menaces contre le point de passage comme ces deux-là, on peut répondre simplement en bouchant le trou.
+
+[ikken-schnitt]
+
+Pour couper un ikken tobi, l’attaquant doit jouer juste entre les deux pierres. Noir peut alors lancer une contre-attaque avec un atari. Blanc doit répondre avec 3 pour sauver sa pierre attaquante. Les cercles sont maintenant deux points de coupe possibles, où Blanc peut poursuivre l’attaque.
+
+[ikken-schnitt-2]
+
+Avec 4, Noir ferme l’un des deux points de coupe, tandis que Blanc poursuit l’attaque sur l’autre avec 5. Il est alors conseillé à Noir de protéger la pierre de gauche contre une attaque directe avec le nobi 6. Blanc peut maintenant s’allonger en A, et il a ainsi coupé l’ikken tobi.
+
+Les pierres blanches qui attaquent courent toutefois des dangers si d’autres pierres noires se trouvent dans les environs.
+
+[ikken-kosumi]
+
+On obtient une très bonne forme en ajoutant un kosumi à un ikken tobi.
+
+[ikken-kosumi-2]
+
+Si Blanc tente maintenant une attaque comme ci-dessus, il échoue lamentablement.
+
+## Niken tobi
+
+[niken]
+
+Le *niken tobi* est un saut de deux points le long d’une ligne. On peut le couper de bien des façons. On le joue souvent dans l’ouverture, le long du côté, comme extension de deux points (en japonais *niken biraki*), car il est rapide et léger et donne plus d’influence que l’ikken tobi.
+
+[niken-drohung]
+
+[niken-drohung-2]
+
+À des menaces comme ces deux-là, on répond par un allongement.
+
+[niken-schnitt]
+
+Une attaque directe mène inévitablement à une coupe. Mais l’attaquant se retrouve lui aussi avec deux groupes.
+
+## Keima
+
+[keima]
+
+Le *keima* est le saut de cheval : il réunit un nobi et un kosumi en un seul coup. Il est donc plus rapide que ces deux-là, mais naturellement aussi moins sûr.
+
+[keima-drohung-1]
+
+Aux menaces contre le keima, on répond normalement comme dans ce diagramme et les trois suivants. Ici, les deux points de passage sont menacés : Noir défend celui qui touche la pierre attaquante.
+
+[keima-drohung-2]
+
+[keima-drohung-3]
+
+[keima-drohung-4]
+
+Dans ces cas, Noir occupe le point de passage qui est menacé.
+
+[keima-angriff-1]
+
+[keima-angriff-2]
+
+Si le keima est attaqué directement, la réponse consiste à occuper le point de passage encore libre.
+
+[keima-treppe]
+
+Sans soutien, il vaut cependant mieux ne pas attaquer un keima. Après la coupe croisée de Blanc 3, c’est à Noir de jouer, et il peut par exemple capturer en escalier, avec X, la pierre qui a coupé en premier.
+
+[keima-stuetze]
+
+Si l’attaquant a des pierres à proximité, il est plus avantageux de couper du côté opposé, donc en X. Si en revanche Blanc coupe sur le cercle, Noir peut se dérober en X et reste fort.
+
+[keima-stuetze-2]
+
+Si Noir répond à l’intérieur et pousse entre les pierres, Blanc peut isoler deux pierres.
+
+[keima-stuetze-3]
+
+C’est pourquoi Noir jouera plutôt un *hane* à l’extérieur, c’est-à-dire un coup en diagonale qui contourne la pierre adverse. Cela le dédommage de la perte de la pierre marquée, coupée des autres.
+
+[keima-verteidigung]
+
+Le keima est aussi un bon coup de défense, souple. Ici, Noir peut protéger ses pierres avec l’un des deux coups A.
+
+[keima-verteidigung-2]
+
+[keima-verteidigung-3]
+
+Si Blanc coupe maintenant en B, Noir peut le pousser vers le haut. En fin de compte, Noir a une grande influence vers l’extérieur et Blanc une forme lourde.
+
+## Ogeima
+
+[ogeima]
+
+L’*ogeima* est le grand saut de cheval : un saut de deux points dans une direction, plus un pas de côté.
+
+[ogeima-drohung-1]
+
+[ogeima-drohung-2]
+
+[ogeima-drohung-3]
+
+[ogeima-drohung-4]
+
+À des menaces comme ces quatre-là, on répond normalement de la manière indiquée.
+
+[ogeima-schnitt]
+
+Sans autres pierres à proximité, Blanc commence en règle générale la coupe par un contact sur l’un des deux points A.
+
+[ogeima-schnitt-2]
+
+Noir allonge la pierre attaquée. Pour poursuivre l’attaque, Blanc doit tenir compte de la possibilité pour Noir de jouer un escalier.
+
+[ogeima-schnitt-3]
+
+Si l’escalier n’est pas possible, Blanc 3 est une manière de continuer.
+
+[ogeima-schnitt-4]
+
+Sinon, avant de couper avec 5, Blanc doit d’abord s’allonger avec 3.
+
+[ogeima-stuetze]
+
+[ogeima-stuetze-2]
+
+Si l’attaquant a un soutien, ici la pierre marquée, c’est à peu près comme pour le keima : on attaque du côté opposé.
+
+## Autres coups avec deux pierres
+
+[diagonalsprung]
+
+[drei-punkt-sprung]
+
+[riesen-roesselsprung]
+
+Le saut en diagonale (en japonais *hazama tobi*), le saut de trois points (*sangen biraki*) et le saut de cheval géant (*daidaigeima*) ne sont plus des connexions, car l’adversaire peut séparer immédiatement les pierres en jouant sur un cercle.
+
+Le saut en diagonale s’appelle aussi, d’après le chinois, saut de l’éléphant. Comme les deux autres coups, on le joue comme extension, quand la position locale le permet. Les deux coups à distance trois sont plus sûrs si une autre pierre du même joueur se trouve en X.
+
+## Connexions avec le bord
+
+[rand]
+
+Les pierres peuvent aussi former une connexion avec le bord, ici à distance 1, 2 et 3. Ces connexions sont très importantes au début de la partie, car une seule pierre y suffit. Contrairement à un saut de trois points entre deux pierres, la connexion avec le bord à distance 3 se défend bien.
+
+Les pierres connectées au bord à distance 1 ou 2 ne devraient être attaquées, avant la fin de partie, que de l’intérieur.
+
+## Le diamant
+
+[diamant]
+
+Le diamant (en japonais *ponnuki*) est la forme typique qui reste quand une seule pierre adverse a été capturée au milieu du goban. Même si les quatre pierres entourent une liberté, ce n’est pas encore un œil sûr !
+
+## La gueule du tigre
+
+[tigerrachen]
+
+Avec une gueule du tigre (en japonais *kaketsugi*), tout attaquant direct se mettrait aussitôt lui-même en atari. Cette connexion est donc bien protégée contre les attaques directes.
+
+## Le nœud de bambou
+
+[bambus]
+
+Le nœud de bambou (en japonais *takefu*) est une connexion indirecte et sûre entre deux groupes. Il peut parfois apporter le salut à la dernière seconde.
+
+## La tortue
+
+[schildkroete]
+
+La tortue (en japonais *kame no kō*) est une forme avec un bon potentiel d’yeux, qui apparaît souvent quand on capture deux pierres adverses.
+
+## Triangle vide et triangle plein
+
+[dreieck-leer]
+
+Le triangle vide est généralement considéré comme une mauvaise forme, mais il peut aussi être, dans de rares cas, un bon coup. Les débutants, surtout, sont très tentés de le jouer. Celui qui l’évite peut vite constater une amélioration étonnante de son jeu.
+
+[dreieck-voll]
+
+Ici, le triangle est plein : Blanc occupe le quatrième point.
+
+[vergleich]
+
+Si on le compare à trois pierres en ligne, on voit que le triangle vide a une liberté de moins, sept au lieu de huit, et qu’il contrôle en outre moins de territoire. Deux pierres en kosumi, tout à droite, contrôlent un territoire presque aussi grand, et le joueur a économisé une pierre, qu’il peut placer ailleurs plus efficacement.
+
+La connexion des pierres en diagonale est à peu près aussi forte que dans le triangle vide, car en cas d’attaque on peut les connecter pour former un triangle plein. De plus, on peut sacrifier les pierres une par une, sans en perdre trois d’un coup.
+
+## La barre
+
+[stange]
+
+La barre (en japonais *bōtsugi*) est une ligne de trois pierres ou plus de la même couleur. Isolée, cette forme n’a pas beaucoup de sens : elle est certes sûre, mais son influence est faible. En partie, elle naît naturellement de l’ikken tobi quand l’adversaire attaque, et devient alors souvent un mur.
+
+## La boulette
+
+[klumpen]
+
+La boulette (en japonais *dango*) est l’exemple parfait de la forme lourde. Elle n’a guère d’influence, pas d’œil et peu de libertés. Pour comble, il est difficile de l’étendre, et si on la sacrifie, l’adversaire gagne beaucoup.
+
+Quand on regarde le goban et qu’on y découvre beaucoup de ses propres boulettes, l’abandon n’est pas loin.
+
+## Haengma
+
+Le jeu tactique local des connexions et des coupes s’appelle *haengma*. Le terme vient du coréen et signifie à peu près « le mouvement des pierres ». Ainsi, certaines connexions sont considérées comme fortes mais lentes, d’autres comme faibles mais rapides.
+
+Un bon haengma consolide sa propre position tout en employant les pierres efficacement. Il est ainsi la base du contrôle ultérieur du territoire.

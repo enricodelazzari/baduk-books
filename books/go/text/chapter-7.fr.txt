@@ -1,0 +1,121 @@
+# Semeai : la course aux libertés
+
+## Semeai sans seki
+
+[beispiel]
+
+On appelle *semeai* une situation de jeu où deux groupes adverses se font face et où aucun des deux n’est en sécurité. Les groupes sont encerclés et ne peuvent plus fuir.
+
+Dans cet exemple simple, les deux groupes marqués ont chacun trois libertés. Le joueur qui joue le premier gagnera le semeai s’il commence, comme il se doit, par « l’extérieur ». Extérieur veut dire ici : près de ses propres pierres, celles qui encerclent l’adversaire.
+
+Pour bien juger une course aux libertés, il faut d’abord compter les libertés en jeu. Il faut pour cela distinguer plusieurs sortes de libertés.
+
+Les libertés de cet exemple sont des **libertés extérieures**, auxquelles le groupe adverse n’a pas accès. Elles ne comptent jamais que pour un seul joueur. Avec les libertés de l’œil, expliquées plus loin, elles s’appellent *libertés propres*.
+
+[beispiel-innen]
+
+Les **libertés intérieures** se trouvent entre les deux groupes, comme ici le point X. Si elles comptent réellement pour les deux groupes menacés, elles s’appellent *libertés partagées*.
+
+Si les deux groupes ont autant de libertés propres et qu’il n’y a qu’une liberté partagée, c’est le joueur qui a le trait qui tue. Mais il ne doit pas occuper en premier la liberté partagée : l’adversaire aurait alors le premier coup dans une situation avec le même nombre de libertés propres.
+
+[innenfreiheiten]
+
+Toutes les libertés intérieures ne sont pas des libertés partagées, mais toutes les libertés extérieures sont des libertés propres. Il y a ici quatre libertés intérieures, dont seules les deux marquées X sont partagées.
+
+Note de cette édition : l’original dit qu’ici, celui qui a le trait peut capturer l’adversaire. Ce n’est pas exact : si les deux jouent bien, aucun ne capture l’autre, et il se produit un seki, expliqué plus loin.
+
+[selbst-atari]
+
+Une position peut être trompeuse quand il ne faut pas seulement tenir compte du nombre de libertés. Celle-ci semble à première vue favorable au joueur qui a le trait. Noir est pourtant mort, même s’il commence.
+
+Si Noir occupe la liberté blanche au bord supérieur, il se met lui-même en atari. Il doit donc d’abord connecter en A, et cela coûte un coup. C’est pourquoi on compte souvent A comme une liberté blanche, bien que ce ne soit pas exact au sens strict.
+
+[auge]
+
+Les libertés les plus précieuses dans une course aux libertés sont les points d’un œil, comme ici la liberté de Noir au bord supérieur. Elles s’appellent **libertés de l’œil**. Il s’agit bien entendu d’un seul œil : si un groupe a deux yeux, il ne peut plus être capturé.
+
+À première vue, Blanc semble avoir ici une liberté de plus. Mais l’œil transforme les libertés intérieures en libertés propres. La raison : Blanc ne peut jouer dans l’œil que lorsque ce point est la dernière liberté, et il doit donc occuper lui-même auparavant toutes les libertés intérieures.
+
+Noir a donc ici en réalité trois libertés contre deux, et il gagne même si c’est à Blanc de jouer.
+
+[auge-gleich]
+
+Pour arriver à l’égalité, Blanc a besoin d’une liberté extérieure de plus. Maintenant, c’est le joueur qui a le trait qui gagne.
+
+[reiches-auge]
+
+Cette position se juge et se compte de façon semblable. Ici, un *œil riche* affronte un *œil pauvre*. Pour les yeux pauvres, qui entourent trois points ou moins, le nombre de libertés de l’œil correspond aux points libres. Pour les yeux riches, il est plus grand, parce que l’attaquant doit les remplir plusieurs fois : un œil de quatre points compte cinq libertés.
+
+La liberté intérieure compte pour Noir. Il a donc 6 libertés : 5 pour l’œil riche et 1 liberté intérieure. Blanc a 5 libertés : 4 libertés extérieures et 1 liberté de l’œil. Noir gagne, même si Blanc commence. Avec une liberté blanche de plus, c’est le joueur qui a le trait qui gagne.
+
+Note de cette édition : dans l’original aussi, Noir est censé gagner si Blanc commence, mais là, Blanc peut construire un second œil. La position a donc été légèrement modifiée.
+
+[reiches-auge-2]
+
+Voici comment se déroule la course si Blanc commence. Blanc remplit l’œil pendant que Noir occupe les libertés extérieures de Blanc. Avec 2, Noir doit d’abord connecter avant de pouvoir jouer en 4.
+
+[reiches-auge-3]
+
+Avec 1, Blanc doit maintenant occuper aussi la liberté intérieure. Noir 2 capture les trois pierres blanches dans l’œil, et Blanc doit recommencer à le remplir depuis le début. Noir est plus rapide : avec 6, il capture le groupe blanc.
+
+Dans les courses vues jusqu’ici, c’était « vaincre ou mourir ». Quand la situation est décidée, le joueur qui a le dessous joue ailleurs et garde les coups suivants dans cette zone du goban en réserve, comme menaces de ko.
+
+Avec de grands groupes, il peut être avantageux pour le gagnant de trancher clairement la position par un coup de plus, même s’il cède ainsi l’initiative. C’est d’autant plus vrai que la position est complexe et que les groupes qui encerclent sont peu sûrs.
+
+## Semeai avec seki
+
+La planche de salut du joueur qui ne peut pas gagner la course aux libertés s’appelle le seki. La condition de base en est remplie dans deux cas :
+
+**Sans œil :** aucun groupe n’a d’œil, mais il y a au moins deux libertés partagées.
+
+**Avec œil :** les deux groupes ont chacun un œil de même qualité, pauvre ou riche, pas forcément avec le même nombre de libertés de l’œil, et il y a au moins une liberté partagée.
+
+## Groupes sans œil
+
+[ohne-auge]
+
+Noir a quatre libertés extérieures, Blanc deux. Avec deux libertés extérieures de moins, Blanc ne peut plus gagner.
+
+[ohne-auge-seki]
+
+Si c’est à Blanc de jouer, il peut toutefois obtenir un seki. À la fin, il reste deux libertés partagées, et celui qui en occupe une se met lui-même en atari.
+
+[ohne-auge-fang]
+
+Inversement, Noir tue si c’est à lui de jouer. Après Noir 7, Blanc est en atari, tandis que Noir a encore deux libertés.
+
+Note de cette édition : dans l’original aussi, Blanc est censé obtenir un seki si c’est à lui de jouer, mais là, Noir peut construire un œil et gagne. La position a donc été légèrement modifiée.
+
+L’attaquant est le joueur qui a le plus de libertés extérieures. Il doit occuper les libertés partagées pour mettre le défenseur en atari, et ne doit pas y perdre sa dernière liberté extérieure. Il a besoin pour cela d’un excédent de libertés extérieures.
+
+Sans yeux, il doit occuper toutes les libertés partagées sauf une. On compare ce nombre à l’excédent, c’est-à-dire aux libertés extérieures de l’attaquant moins celles du défenseur.
+
+[angreifer-gewinnt]
+
+**L’excédent est plus grand : l’attaquant gagne.** Noir a quatre libertés extérieures, Blanc une. L’excédent est de 3, et il faut occuper 2 des 3 libertés partagées. Noir gagne, même si Blanc commence.
+
+[erster-zug-entscheidet]
+
+**Les deux nombres sont égaux : le premier coup décide.** Noir a maintenant trois libertés extérieures, l’excédent est de 2. Si Noir commence, il gagne ; si Blanc commence, c’est un seki.
+
+[seki]
+
+**L’excédent est plus petit : seki.** Noir n’a que deux libertés extérieures, l’excédent est de 1. Aucun ne peut capturer l’autre, quel que soit celui qui commence.
+
+## Groupes avec œil
+
+Les yeux doivent avoir la même qualité. S’ils sont de qualité différente, c’est « vaincre ou mourir », et toutes les libertés intérieures appartiennent à l’œil le plus riche.
+
+Le raisonnement est en principe le même que pour les groupes sans œil. L’attaquant est le joueur qui a le plus de libertés propres, c’est-à-dire de libertés extérieures et de libertés de l’œil réunies. En cas d’égalité, c’est celui qui a le trait.
+
+Mais cette fois, l’attaquant doit occuper toutes les libertés partagées, car le défenseur peut se cramponner jusqu’au bout au dernier point de son œil. Si l’excédent est plus grand que le nombre de libertés partagées, l’attaquant gagne. S’il est égal, le premier coup décide. S’il est plus petit, c’est un seki.
+
+[mit-auge]
+
+Avec ces outils, on peut juger des positions sans avoir à jouer toutes les pierres dans sa tête. Dans les situations complexes, cela fait gagner beaucoup de temps. Qu’en est-il ici ? Les deux groupes ont un petit œil, donc un œil pauvre.
+
+[mit-auge-freiheiten]
+
+Blanc a 6 libertés propres, Noir 4 : Blanc est l’attaquant. L’excédent est de 2, et il y a 2 libertés partagées. Le premier coup décide : si Blanc commence, Noir meurt ; si Noir commence et occupe une liberté propre de Blanc, c’est un seki.
+
+Quand la position est décidée, tous deux jouent ailleurs. Selon les règles japonaises, les points des yeux dans un seki ne comptent pas comme territoire.

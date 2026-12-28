@@ -1,0 +1,55 @@
+# Ko
+
+El *ko* (en japonés, más o menos «eternidad») es una posición en la que una sola piedra que captura puede ser capturada enseguida por el rival, cuya piedra puede ser capturada de nuevo por el otro jugador, y así sucesivamente.
+
+[ko]
+
+Esta es la posición de ko más sencilla. Negro puede capturar la piedra blanca marcada.
+
+[ko-1]
+
+Negro captura la piedra con la jugada 1.
+
+[ko-2]
+
+Con la jugada 2 Blanco podría volver a capturar la piedra negra, lo que restablecería la posición de ko inicial. Por eso la jugada 2 que se muestra está prohibida. Blanco tiene que jugar primero en otra parte y no puede volver a capturar hasta su jugada siguiente, como muy pronto.
+
+## La amenaza de ko
+
+Si Blanco quiere ganar el ko, hace en otra zona del tablero una jugada a la que cree que Negro debe responder: una amenaza de ko. Negro tiene ahora dos posibilidades.
+
+Si responde a la amenaza de ko, Blanco puede volver a capturar la piedra negra. Ahora es Negro quien tiene que encontrar una amenaza de ko antes de poder recapturar el ko.
+
+Si no responde a la amenaza de ko, sino que conecta su piedra (*cierra el ko*), el combate de ko queda decidido. Pero con la amenaza de ko Blanco ha conseguido una jugada en la otra zona del tablero, y ahora puede cumplir la amenaza con otra jugada.
+
+Por regla general, la sencilla regla del ko evita que se repitan las posiciones. Solo el raro triple ko y algunas secuencias cíclicas en las que se captura más de una piedra pueden llevar pese a todo a repeticiones. Según las reglas japonesas, la partida termina entonces *sin resultado*. Otros reglamentos prohíben expresamente también estas repeticiones.
+
+## Lo que no es ko
+
+Sin embargo, sí es posible capturar de inmediato la piedra que ha capturado si la captura ha cambiado la situación en el tablero.
+
+[kein-ko]
+
+Si Blanco juega en A, se retiran las dos piedras negras B y C del borde izquierdo. La piedra blanca en A está en atari, y Negro puede capturarla en B. Como C está ahora vacío, la situación en el tablero ha cambiado. Aquí no es posible capturar sin fin, así que no se trata de un ko.
+
+## Efectos de la regla del ko
+
+A primera vista se podría pensar que la regla del ko solo sirve para impedir repeticiones interminables. Pero tiene grandes efectos prácticos y puede decidir sobre la vida y la muerte.
+
+[gruppe-1]
+
+Si no existiera la regla del ko, Negro estaría seguro aquí: a cada captura de Blanco en C1 respondería recapturando en D1. Pero, tal como es, no puede defenderse de la entrada en C1 y de la posterior destrucción de todo el grupo con una jugada en A1. La regla del ko causa, pues, la muerte de un grupo que sin ella podría vivir.
+
+[gruppe-2]
+
+El resultado de un combate de ko también puede decidir sobre la vida y la muerte de un grupo, como en esta posición. Si Negro gana el ko, tiene una piedra en el punto 2-2, aquí B2, y por tanto dos ojos. Si Blanco gana el ko, ha ocupado el punto 2-2 e impide así que Negro consiga el segundo ojo en la esquina.
+
+## La regla del superko
+
+Según la regla del superko, no está permitido hacer una jugada con la que surja una posición que ya haya existido antes. La regla del superko no está reconocida por todos. Algunas federaciones de go la tienen en su reglamento, otras no.
+
+## Consideraciones tácticas
+
+En casi todas las situaciones de ko, el ganador del ko necesita dos jugadas y, por tanto, el rival consigue dos jugadas en otra parte. Por eso, capturar o no un ko depende de la situación en todo el tablero, pues para el resultado hay que tener en cuenta todas las amenazas de ko.
+
+Una amenaza de ko solo lo es si vale más puntos que el propio ko. También es importante jugar las amenazas de ko en el orden correcto: una amenaza puede anular otra en la misma zona del tablero.

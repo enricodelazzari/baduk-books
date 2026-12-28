@@ -1,0 +1,157 @@
+# Capturer
+
+Le but premier de la capture est de retirer du goban des pierres adverses. Mais dans une partie, capturer peut aussi vouloir dire ne pourchasser les pierres que jusqu’à ce qu’elles soient mortes à coup sûr, puis jouer ailleurs.
+
+Il vaut parfois mieux les laisser encore en vie, ou n’isoler que la partie la plus faible du groupe. La proie reste cependant toujours dangereuse : dans son désespoir, elle peut se retourner contre le chasseur.
+
+Quand il attaque, un bon joueur de go poursuit plus d’un but. S’il ne peut pas capturer toutes les pierres, il devrait au moins les chasser, ou mettre en sûreté au passage un territoire à lui.
+
+## Encercler
+
+On choisit soigneusement la cible d’une attaque : la position adverse doit être aussi faible que possible, et la sienne forte. Jouer tout de suite au contact est donc mauvais, car cela permet au défenseur de renforcer sa position le long de la pierre attaquante. La première étape est l’encerclement.
+
+[umstellen-fest]
+
+Pour un enclos solide mais en même temps économique, il faut bien placer les poteaux. C’est la même chose que pour délimiter un territoire : on n’a pas le temps de faire des connexions directes comme ici, et elles sont inefficaces.
+
+[umstellen-locker]
+
+Cet enclos est tout aussi sûr, comme on peut s’en rendre compte en jouant les tentatives de fuite. Quelle que soit la direction dans laquelle Blanc veut fuir, Noir peut toujours bloquer les pierres en fuite.
+
+[fluchtwege]
+
+Les chemins de fuite possibles sont en général des connexions directes ou en diagonale. Les pierres qui forment les poteaux de l’enclos doivent elles aussi être connectées, mais pas forcément par un *nobi* ou un *kosumi*.
+
+Pour choisir le bon coup, il y a trois règles, dans cet ordre.
+
+**1. Aucune nouvelle connexion ne doit être déjà attaquée !**
+
+[regel-1-falsch]
+
+Si Noir joue ici un nobi, le grand saut de cheval qui se forme avec la pierre marquée est déjà attaqué par les deux pierres blanches. Blanc 2 détruit définitivement cette connexion. Blanc ne s’est certes pas encore échappé, mais Noir n’a fait aucun progrès.
+
+[regel-1]
+
+Le bon coup est ici le saut d’un point, qui crée deux connexions non attaquées. Ces connexions sont certes menacées, mais c’est acceptable. La grande exception à cette règle est l’escalier, expliqué plus loin.
+
+**2. Choisissez la connexion la plus proche de la proie !**
+
+[regel-2]
+
+S’il y a plusieurs façons de former un enclos non attaqué, on choisit le plus étroit. Dans cet exemple, Noir pourrait aussi jouer ainsi. Comme il est fort dans cette zone du goban, il est attiré par ce coup en apparence plus efficace, qui promet une plus grande influence.
+
+L’argument décisif contre ce coup est l’incertitude. Avec une aide extérieure, Blanc peut réussir à fuir, ou pire encore. Noir devrait tuer rapidement.
+
+**3. Jouez la pierre qui a le plus de libertés !**
+
+[regel-3]
+
+Si des coups se valent selon les deux premières règles, on joue celui qui a le plus de libertés. Ici, le coup B forme deux sauts de cheval, tandis que le coup A forme un kosumi et un grand saut de cheval. Au total, ces distances se valent à peu près.
+
+Mais le coup A a quatre libertés, et non trois seulement comme B ; il est donc préférable. Plus de libertés, c’est plus de protection en cas de contre-attaque.
+
+## L’escalier
+
+L’escalier (en japonais *shichō*) est une technique de capture où les libertés d’un groupe adverse sont sans cesse ramenées à une seule. Toute séquence qui remplit cette condition s’appelle un escalier, même si le motif obtenu ne ressemble pas à un escalier.
+
+À la fin, le groupe poursuivi est capturé s’il se heurte au bord ou à un mur du poursuivant. Ou bien il peut s’enfuir, s’il y a un *brise-escalier* sur son chemin.
+
+## L’escalier typique
+
+[treppe]
+
+Voici la position de départ typique d’un escalier, telle qu’elle se présente souvent. Une pierre blanche se trouve au point de coupe des pierres noires. Noir peut-il la capturer ?
+
+[treppe-2]
+
+Avec Noir 1, la pierre blanche est d’abord mise en atari. Blanc 2 ramène ses libertés à deux. Noir 3 met de nouveau le groupe blanc en atari, cette fois par la droite. Il faut ici jouer du côté droit, sinon Blanc s’échappe.
+
+[treppe-3]
+
+On continue ainsi jusqu’à ce que l’escalier atteigne le bord : après le dernier coup noir, Blanc n’a plus aucun salut. Dans une partie, on ne jouerait bien sûr pas cela jusqu’au bout. Dès Noir 1, Blanc devrait jouer *tenuki*, c’est-à-dire ailleurs.
+
+## Les brise-escaliers
+
+On appelle brise-escaliers (en japonais *shichō-atari*) les pierres qui permettent au défenseur de s’enfuir.
+
+[treppenbrecher]
+
+Le cas le plus simple se produit quand Noir ne joue pas le coup 5 en A, pour gagner plus d’influence vers l’extérieur. Blanc en A est alors le brise-escalier : les pierres blanches ont ensuite trois libertés, au lieu des deux du début.
+
+[defensiv]
+
+Voici deux **brise-escaliers défensifs** possibles, les deux pierres blanches marquées. Une seule d’entre elles suffit déjà.
+
+[defensiv-2]
+
+Comme le montre la séquence, Blanc 10 se connecte à la pierre marquée et peut s’échapper.
+
+[offensiv]
+
+Voici deux **brise-escaliers offensifs** possibles. Une telle pierre sert à attaquer les pierres qui poursuivent.
+
+[offensiv-2]
+
+Blanc 8 met Noir 5 en atari et peut s’échapper.
+
+## Lire les escaliers
+
+« Si vous ne savez pas lire l’escalier, ne jouez pas au go. » Ce proverbe montre combien il est important de savoir lire les escaliers. Lire entièrement toutes les pierres coûte beaucoup de temps de réflexion. Les astuces pour gagner du temps, elles, mènent facilement à des erreurs.
+
+Les cas simples, avec un seul brise-escalier et la voie libre pour le reste, se lisent bien. Cela devient plus difficile quand l’escalier arrive sur un groupe de pierres des deux couleurs. Le plus difficile, c’est quand il peut être dévié, ou quand des pierres attaquantes sont capturées et que l’escalier continue malgré tout.
+
+## L’escalier : considérations stratégiques
+
+Pour le défenseur, la décision est assez simple : s’il doute de sa propre lecture, il sacrifie la pierre isolée, pour éviter le pire. Un escalier mal lu décide souvent presque de la partie. Le défenseur perd alors toutes les pierres, et l’adversaire fait en même temps un bon territoire, qui sert de base pour s’étendre encore.
+
+Un bon tenuki après le premier atari est souvent un brise-escalier possible qui remplit en même temps une autre fonction, par exemple une extension ou une approche de coin.
+
+Les réflexions de l’attaquant sont plus complexes. Si l’adversaire joue tenuki, il lui faut au moins un coup de plus pour capturer la pierre, et il perd ainsi le plus souvent l’initiative.
+
+[doppel-atari]
+
+Si l’attaquant joue l’escalier, il obtient certes de l’influence vers l’extérieur, mais la forme de ses pierres est laide : aux points marqués, Blanc a plusieurs bonnes occasions de double atari. Plus l’escalier est long, plus ces inconvénients augmentent. C’est pourquoi un *filet*, qui capture la pierre sur place, est souvent une meilleure solution.
+
+## Le filet
+
+Une méthode de capture efficace est ce qu’on appelle le filet (en japonais *geta*). Le principe de base est toujours le même : les pierres attaquantes débordent la proie, ce qui limite déjà ses possibilités de fuite dans deux directions.
+
+Le bon coup (en japonais *tesuji*) consiste alors à ne pas jouer au contact, ce qui permettrait une fuite dans une direction. On pose plutôt une pierre de blocage, après laquelle les deux chemins de fuite se valent : si l’adversaire prend l’un, on lui barre la route de ce côté. De tels points équivalents s’appellent *miai*.
+
+[netz]
+
+Voici une position de départ typique pour un filet : une pierre blanche dans un angle de pierres noires.
+
+[netz-2]
+
+Noir 1 capture la pierre. Blanc n’a plus que les deux libertés A et B. Si Blanc joue en A, Noir peut simplement bloquer, de sorte que Blanc n’a plus qu’une liberté et peut être capturé au coup suivant. En B, c’est exactement pareil : il n’y a pas d’échappatoire.
+
+On peut aussi tendre le filet plus largement.
+
+## Filets pour deux pierres
+
+[netz-zwei]
+
+Dans les mêmes conditions, le filet fonctionne aussi avec deux pierres blanches prises dans l’étau des pierres noires.
+
+[netz-zwei-2]
+
+Ici non plus, il n’y a pas d’échappatoire. Après Blanc 2, Noir bloque avec 3, et le groupe blanc n’a plus que deux libertés, que Noir peut occuper aux coups suivants.
+
+## Filets pour trois pierres : le nid de grue
+
+En général, un filet pour trois pierres ou plus ne fonctionne pas selon ce modèle. Il peut toutefois y avoir des positions où c’est possible. Le *nid de grue* est bien connu.
+
+[kraehennest]
+
+Ici, on dirait que Noir peut sauver ses trois pierres en les reliant à la pierre extérieure.
+
+[kraehennest-2]
+
+Mais comme le montre la séquence, Blanc peut former un double filet. Noir 4 capture certes Blanc 1, mais Blanc 5 fait atari. Si Noir connecte avec 6 au point de 1, Blanc 7 capture toutes les pierres noires.
+
+## Le filet : considérations stratégiques
+
+La sœur du filet est l’escalier. Avec une ou deux pierres, on a le plus souvent le choix entre les deux méthodes de capture. La situation se produit souvent quand l’adversaire coupe sans réfléchir. Si la pierre blanche n’est pas une pierre de coupe, la capturer coûte trop cher, et on joue ailleurs.
+
+Un principe dit de capturer la pierre de près et non de loin. Pour un escalier il faut deux coups, pour un filet un seul. Les escaliers peuvent être brisés, et le défenseur garde alors de bonnes possibilités. De plus, avec le filet, les pierres attaquantes ont en règle générale une meilleure forme.

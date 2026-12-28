@@ -1,0 +1,95 @@
+# Vie et mort
+
+La vie et la mort sont des notions centrales du go, si ce n’est les plus importantes de toutes. Au début d’un combat, toutes les pierres ont encore assez de libertés. Plus il dure, plus on voit que les erreurs dans la construction de la position peuvent mal finir.
+
+Seul un groupe qui ne peut plus fuir peut être mort : les pierres qui peuvent encore fuir sont considérées comme vivantes. Même pour un groupe encerclé, vie et mort ne désignent d’abord que l’état actuel des choses. Le jugement n’est définitif que lorsque toutes les séquences mènent au même résultat.
+
+De plus, ce jugement ne vaut que pour la zone concernée. Ce qui se passe dans le reste de la partie peut encore le changer.
+
+## Vivant sans condition, mort sans condition
+
+[bedingungslos-lebend]
+
+La forme de base de la vie, ce sont les yeux, dont nous avons déjà parlé. **Vivant sans condition** signifie qu’il n’existe aucune séquence capable de tuer le groupe, même si le défenseur passe à chaque fois.
+
+Ici, Blanc pourrait certes occuper une partie des libertés de Noir, par exemple A, B et C, mais jamais toutes.
+
+[bedingungslos-tot]
+
+**Mort sans condition** signifie que l’attaquant peut passer à chaque fois sans que le défenseur puisse sauver son groupe. Ici, Noir pourrait capturer les deux pierres blanches avec A et B, mais son groupe serait toujours mort : il reste un œil de deux points.
+
+Dans de telles positions, aucun coup ne change plus rien au statut des groupes. Plus les joueurs sont forts, plus il est rare qu’ils les jouent jusque-là, car tous deux voient tôt le résultat.
+
+## Groupes au statut fixé
+
+Il en va autrement quand la vie ou la mort d’un groupe dépend d’une condition. La condition la plus simple est de répondre tout de suite à un coup de l’adversaire.
+
+Le statut d’un groupe est **fixé** si, dans la position locale, il existe pour chaque coup une réponse qui maintient ce statut. On dit alors que le groupe est vivant à coup sûr ou mort à coup sûr.
+
+[festgelegt]
+
+Ce groupe noir est vivant à coup sûr, bien que Noir ne puisse pas construire deux yeux par ses propres coups.
+
+[schwarz-zieht]
+
+Si Noir essaie de capturer les pierres blanches, il finit avec un trois coudé. C’est à Blanc de jouer, et il peut le tuer.
+
+[weiss-zieht]
+
+Le groupe vit parce que Blanc ne peut pas le tuer. Si Blanc joue 1 à l’intérieur de l’œil noir, Noir 2 capture quatre pierres.
+
+[gebogene-vier]
+
+On obtient ainsi le quatre coudé, avec les points vitaux A et B que nous connaissons.
+
+Il en découle une règle de base : aucun joueur ne devrait jouer dans une zone où le statut des groupes est fixé. Pour Noir, dans l’exemple montré, ce serait une erreur grossière. Le coup blanc est sans effet sur le score, car avec ou sans lui Noir obtient huit points.
+
+Dans d’autres situations, de tels coups peuvent coûter des points, ou le joueur perd l’initiative. Les pierres mortes à coup sûr sont cependant souvent une riche source de menaces de ko. Blanc 1 en est une : si Noir ne répond pas, son groupe meurt.
+
+## Groupes au statut non fixé
+
+Dans le cas le plus simple, une position est **non fixée** quand tout dépend de celui qui a le trait. C’est le cas des exemples du chapitre sur les yeux qui n’ont qu’un point vital.
+
+[offen]
+
+Le statut de ce groupe noir n’est pas fixé non plus. Si c’est à Noir de jouer, un coup en A ou en B lui suffit pour vivre à coup sûr.
+
+[offen-ko]
+
+Cela se complique quand plusieurs conditions doivent être remplies. Si Blanc joue en A, il empêche certes la vie assurée, mais cela ne suffit pas pour tuer le groupe à coup sûr. Blanc 3 capture une pierre, et il se produit un ko : Blanc doit le gagner pour tuer Noir. Si Noir gagne le ko, il vit sans condition.
+
+Note de cette édition : le texte d’origine dit que Blanc ne peut tuer ici que par le ko. Ce n’est pas exact : si Blanc joue 1 en B au lieu de A, le groupe meurt sans ko. Si Noir répond en A, Blanc joue au point à gauche de B, et Noir ne peut plus faire deux yeux.
+
+[schwarz-braucht-ko]
+
+Il y a aussi des positions où le premier coup ne suffit pas au défenseur pour vivre à coup sûr. Si c’est ici à Blanc de jouer, il tue le groupe noir dans le coin. Si c’est à Noir de jouer, il ne peut, avec A, que commencer un combat de ko.
+
+[schwarz-gewinnt-ko]
+
+Noir 1 capture une pierre et commence le ko, que Noir doit gagner pour vivre à coup sûr. Blanc 2 est une menace de ko à un autre endroit. Si Noir l’ignore, il capture quatre pierres avec 3 et vit. En échange, Blanc obtient un second coup ailleurs.
+
+## Seki
+
+On appelle *seki* les positions où se font face des groupes des deux joueurs qui ne vivent pas sans condition, mais qui n’ont pas non plus assez de libertés pour capturer l’adversaire.
+
+[seki]
+
+Le cas le plus simple se présente quand toutes les libertés restantes sont des libertés partagées. Ni Noir ni Blanc ne peut enlever une liberté au groupe adverse sans se mettre lui-même en atari. Personne ne joue donc ici, et les deux groupes restent sur le goban.
+
+Les points qui appartiennent aux deux s’appellent points neutres, en japonais *dame*.
+
+[kein-seki]
+
+Cette position n’est pas un seki. Les libertés ne sont partagées qu’en apparence. En réalité, Blanc est mort sans condition : même s’il capture les deux pierres noires, il n’obtient pas deux yeux.
+
+[seki-mit-augen]
+
+Il peut aussi y avoir dans un seki des groupes avec des yeux. Ici, chaque camp a un œil, et entre les deux se trouve une liberté partagée. Celui qui l’occupe se met lui-même en atari.
+
+C’est l’un des rares cas où les règles utilisées ont un effet sur le score. Le comptage japonais par territoire ne compte aucun point dans un seki. Dans le comptage par surface, on compte aussi bien les pierres vivantes du seki que les points des yeux.
+
+## Tsumego
+
+*Tsumego* est le terme japonais pour les problèmes de vie et de mort. On y montre une position, le plus souvent limitée à une zone, et il s’agit de trouver le meilleur coup local. La plupart du temps, cela consiste à tuer un groupe ou à le faire vivre.
+
+Celui qui résout de tels problèmes reconnaît de plus en plus vite les points vitaux d’une position.

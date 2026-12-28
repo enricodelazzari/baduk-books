@@ -1,0 +1,157 @@
+# Fangen
+
+Fangen hat als eigentliches Ziel, gegnerische Steine vom Brett zu nehmen. Im Spiel kann Fangen aber auch bedeuten, die Steine nur zu jagen, bis sie sicher tot sind, und dann woanders zu spielen.
+
+Manchmal ist es besser, sie noch am Leben zu lassen oder nur den schwächsten Teil der Gruppe abzutrennen. Der Gejagte bleibt dabei immer gefährlich: In seiner Verzweiflung kann er sich gegen den Jäger wenden.
+
+Ein guter Go-Spieler verfolgt bei seinem Angriff mehr als ein Ziel. Kann er nicht alle Steine fangen, sollte er sie zumindest vertreiben oder dabei ein eigenes Gebiet absichern.
+
+## Umstellen
+
+Ein Angriffsziel wählt man sorgfältig aus: Die gegnerische Position soll möglichst schwach sein und die eigene stark. Ein sofortiges Kontaktspiel ist daher schlecht, denn es ermöglicht dem Verteidiger, entlang des Angriffssteins seine Stellung zu verstärken. Der erste Schritt ist zunächst das Umstellen.
+
+[umstellen-fest]
+
+Für ein festes, aber gleichzeitig kostengünstiges Gatter müssen die Pfosten richtig gesetzt sein. Dabei gilt das Gleiche wie beim Abstecken von Gebiet: Für direkte Verbindungen wie hier ist keine Zeit, und sie sind ineffizient.
+
+[umstellen-locker]
+
+Ebenso sicher ist dieses Gatter, wie man sich durch nachgespielte Fluchtversuche klarmachen kann. Egal in welche Richtung Weiß fliehen will, Schwarz kann die fliehenden Steine immer blocken.
+
+[fluchtwege]
+
+Die möglichen Fluchtwege sind im Allgemeinen direkte oder diagonale Verbindungen. Auch die Steine, die die Pfosten des Gatters bilden, müssen verbunden sein, wenn auch nicht unbedingt als *Nobi* oder *Kosumi*.
+
+Für die Auswahl des richtigen Zugs gelten drei Regeln, in dieser Reihenfolge.
+
+**1. Keine neue Verbindung darf bereits angegriffen sein!**
+
+[regel-1-falsch]
+
+Spielt Schwarz hier ein Nobi, ist der neu entstandene große Rösselsprung zu dem markierten Stein bereits von beiden weißen Steinen angegriffen. Weiß 2 zerstört diese Verbindung endgültig. Zwar ist Weiß damit noch nicht entkommen, aber Schwarz hat keinerlei Fortschritt erzielt.
+
+[regel-1]
+
+Richtig ist hier der Ein-Punkt-Sprung, der zwei nicht angegriffene Verbindungen schafft. Diese Verbindungen sind zwar bedroht, aber das ist hinnehmbar. Die große Ausnahme von dieser Regel ist die Treppe, die weiter unten erklärt wird.
+
+**2. Wähle die Verbindung, die dem Opfer am nächsten ist!**
+
+[regel-2]
+
+Gibt es mehrere Möglichkeiten, ein nicht angegriffenes Gatter zu bilden, wählt man das engste. Schwarz könnte in diesem Beispiel auch so spielen. Weil er in diesem Brettbereich stark ist, lockt ihn dieser scheinbar wirkungsvollere Zug, der größeren Einfluss verspricht.
+
+Entscheidend dagegen spricht die Unsicherheit. Mit Hilfe von außen kann Weiß eine Flucht gelingen, oder noch Schlimmeres. Schwarz sollte schnell töten.
+
+**3. Setze den Stein, der die meisten Freiheiten hat!**
+
+[regel-3]
+
+Sind Züge nach den ersten beiden Regeln gleichwertig, spielt man den mit den meisten Freiheiten. Hier bildet Zug B zwei Rösselsprünge, während Zug A einen Kosumi und einen großen Rösselsprung baut. In der Summe sind diese Abstände etwa gleichwertig.
+
+Zug A hat aber vier Freiheiten, nicht nur drei wie B, und ist damit zu bevorzugen. Mehr Freiheiten bedeuten mehr Schutz bei Gegenangriffen.
+
+## Treppe
+
+Die Treppe (japanisch *shichō*) ist eine Fangtechnik, bei der die Freiheiten einer gegnerischen Gruppe fortlaufend auf eine reduziert werden. Jede Zugfolge, die das erfüllt, wird Treppe genannt, auch wenn das entstehende Muster nicht wie eine Treppe aussieht.
+
+Am Ende wird die gejagte Gruppe gefangen, wenn sie gegen den Rand oder eine Mauer des Jägers stößt. Oder sie kann fliehen, wenn auf ihrem Weg ein *Treppenbrecher* liegt.
+
+## Typische Treppe
+
+[treppe]
+
+Dies ist die typische Ausgangssituation für eine Treppe, wie sie häufig auftritt. Ein weißer Stein befindet sich am Schnittpunkt der schwarzen Steine. Kann Schwarz ihn fangen?
+
+[treppe-2]
+
+Mit Schwarz 1 wird der weiße Stein zunächst in Atari gesetzt. Weiß 2 erhöht seine Freiheiten wieder auf zwei. Schwarz 3 setzt die weiße Gruppe erneut in Atari, dieses Mal von rechts. Der Zug muss hier von der rechten Seite erfolgen, da Weiß sonst entkommt.
+
+[treppe-3]
+
+So geht es weiter, bis die Treppe an den Rand stößt: Nach dem letzten schwarzen Zug hat Weiß keine Rettung mehr. In einem Spiel würde man das natürlich nicht zu Ende spielen. Weiß sollte schon nach Schwarz 1 *Tenuki* spielen, also woanders.
+
+## Treppenbrecher
+
+Als Treppenbrecher (japanisch *shichō-atari*) werden Steine bezeichnet, die dem Verteidiger eine Flucht ermöglichen.
+
+[treppenbrecher]
+
+Der einfachste Fall entsteht, wenn Schwarz Zug 5 nicht auf A setzt, um mehr Einfluss nach außen zu gewinnen. Weiß auf A ist dann der Treppenbrecher: Die weißen Steine haben danach drei Freiheiten statt der zwei am Anfang.
+
+[defensiv]
+
+Hier stehen zwei mögliche **defensive Treppenbrecher**, die beiden markierten weißen Steine. Schon einer von ihnen genügt.
+
+[defensiv-2]
+
+Wie der Verlauf zeigt, verbindet Weiß 10 mit dem markierten Stein und kann entkommen.
+
+[offensiv]
+
+Dies sind zwei mögliche **offensive Treppenbrecher**. Ein solcher Stein dient als Angriffsstein gegen die jagenden Steine.
+
+[offensiv-2]
+
+Weiß 8 setzt Schwarz 5 in Atari und kann entkommen.
+
+## Treppen lesen
+
+„Wenn du die Treppe nicht erkennst, dann spiele kein Go.“ In diesem Sprichwort spiegelt sich, wie wichtig es ist, Treppen lesen zu können. Alle Steine komplett zu lesen kostet viel Bedenkzeit. Zeitsparende Tricks führen dagegen leicht zu Fehlern.
+
+Einfache Fälle mit nur einem Treppenbrecher und ansonsten freier Bahn sind gut zu lesen. Schwieriger wird es, wenn die Treppe auf eine Gruppe aus eigenen und fremden Steinen läuft. Am schwersten ist es, wenn sie umgelenkt werden kann oder angreifende Steine geschlagen werden und die Treppe trotzdem weitergeht.
+
+## Treppe: strategische Überlegungen
+
+Für den Verteidiger ist die Entscheidung relativ einfach: Zweifelt er an der eigenen Lesefähigkeit, opfert er den einzelnen Stein, um Schlimmeres zu verhindern. Eine falsch gelesene Treppe ist oft vorentscheidend. Er verliert dann alle Steine, und der Gegner macht gleichzeitig gutes Gebiet, das als Basis für weitere Ausdehnung dient.
+
+Ein gutes Tenuki nach dem ersten Atari ist oft ein möglicher Treppenbrecher, der gleichzeitig eine weitere Aufgabe erfüllt, zum Beispiel eine Erweiterung oder eine Annäherung an eine Ecke.
+
+Die Überlegungen des Angreifers sind komplexer. Spielt der Gegner Tenuki, benötigt er mindestens einen weiteren Zug, um den Stein zu fangen, und verliert damit meistens die Vorhand.
+
+[doppel-atari]
+
+Spielt der Angreifer die Treppe, erlangt er zwar Einfluss nach außen, aber die Form seiner Steine ist unschön: Weiß hat an den markierten Punkten gleich mehrere gute Angriffspunkte für ein Doppel-Atari. Mit zunehmender Treppenlänge wachsen diese Nachteile. Daher ist oftmals ein *Netz*, das den Stein an Ort und Stelle fängt, die bessere Alternative.
+
+## Netz
+
+Eine effektive Methode zum Fangen sind die sogenannten Netze (japanisch *geta*). Das Grundprinzip ist immer gleich: Die angreifenden Steine haben einen Überhang, der die Fluchtmöglichkeiten bereits in zwei Richtungen einschränkt.
+
+Der gute Zug (japanisch *tesuji*) besteht dann darin, nicht auf Kontakt zu spielen, was eine Flucht in eine Richtung ermöglichen würde. Stattdessen setzt man einen Blockstein, nach dem beide Fluchtwege gleichwertig sind: Nimmt der Gegner den einen, sperrt man ihn dort. Solche gleichwertigen Punkte heißen *miai*.
+
+[netz]
+
+Dies ist eine typische Ausgangssituation für ein Netz: ein weißer Stein in einer schwarzen Ecke.
+
+[netz-2]
+
+Schwarz 1 fängt den Stein. Weiß hat nur noch die beiden Freiheiten A und B. Setzt Weiß auf A, kann Schwarz einfach blocken, so dass Weiß nur noch eine Freiheit hat und im nächsten Zug gefangen werden kann. Auf B geht es genauso: Es gibt kein Entkommen.
+
+Das Netz kann auch weiter gespannt werden.
+
+## Netze für zwei Steine
+
+[netz-zwei]
+
+Das Netz funktioniert unter gleichen Voraussetzungen auch mit zwei weißen Steinen, die sich in einer schwarzen Umklammerung befinden.
+
+[netz-zwei-2]
+
+Auch hier gibt es kein Entkommen. Nach Weiß 2 blockt Schwarz mit 3, und die weiße Gruppe hat nur noch zwei Freiheiten, die Schwarz in den nachfolgenden Zügen besetzen kann.
+
+## Netze für drei Steine: das Kranichnest
+
+Im Allgemeinen funktioniert ein Netz für drei oder mehr Steine nicht nach diesem Muster. Allerdings kann es Stellungen geben, in denen es möglich ist. Bekannt ist das *Kranichnest*.
+
+[kraehennest]
+
+Hier sieht es so aus, als könnte Schwarz seine drei Steine retten, indem er sie mit dem Außenstein verbindet.
+
+[kraehennest-2]
+
+Wie der Verlauf zeigt, kann Weiß aber ein doppeltes Netz bilden. Schwarz 4 schlägt zwar Weiß 1, doch Weiß 5 gibt Atari. Verbindet Schwarz mit 6 auf dem Punkt von 1, fängt Weiß 7 alle schwarzen Steine.
+
+## Netz: strategische Überlegungen
+
+Die Schwester des Netzes ist die Treppe. Bei einem oder zwei Steinen hat man meistens die Wahl zwischen den beiden Fangmethoden. Die Lage entsteht häufig, wenn der Gegner unüberlegt schneidet. Ist der weiße Stein kein Schnittstein, ist der Aufwand, ihn zu fangen, zu hoch, und man spielt woanders.
+
+Ein Grundsatz lautet, den Stein in der Nähe zu fangen und nicht in der Ferne. Für eine Treppe benötigt man zwei Züge, für ein Netz nur einen. Treppen können gebrochen werden, und der Verteidiger behält dabei gute Möglichkeiten. Außerdem haben die Angriffssteine beim Netz in der Regel die bessere Form.

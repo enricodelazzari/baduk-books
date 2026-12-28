@@ -1,0 +1,20 @@
+{
+ "stein": "(;SZ[19]AB[ji]LB[jh:○][ii:○][ki:○][jj:○]VW[gg:mk])",
+ "stein-2": "(;SZ[19]AB[ji]AW[ki]LB[jh:○][ii:○][jj:○]VW[gg:mk])",
+ "gefangen": "(;SZ[19]AB[ji]VW[gg:mk];W[jh];W[ki];W[jj];W[ii])",
+ "freiheiten": "(;SZ[19]AB[ii][lk][mk]LB[ih:○][hi:○][ji:○][ij:○][lj:○][mj:○][kk:○][nk:○][ll:○][ml:○]VW[gg:om])",
+ "diagonal": "(;SZ[19]AB[ji][kh]LB[jh:○][ki:○]VW[gg:mk])",
+ "kontakt": "(;SZ[19]AW[ki]VW[gg:mk];B[ji])",
+ "kein-kontakt": "(;SZ[19]AB[ii]AW[ki]VW[gg:mk];B[ji])",
+ "atari": "(;SZ[19]AB[aa][ba][cg][db][ea][ed][ee]AW[ab][bb][cf][ch][dd][de][dg][eb][ef][fc][fd][fe]TR[aa][ba][cg]LB[ca:○][ec:○][ed:□][ee:□][bg:○]VW[aa:gi])",
+ "atari-schlagen": "(;SZ[19]AB[qr][qs][rq][sr]AW[pr][qp][qq][rr][rs]TR[qr][qs]LB[ps:○][ss:X]VW[lm:ss])",
+ "atari-tot": "(;SZ[19]AB[ra][rb][sb]AW[qa][qb][rc][sc]LB[ra:□][sa:○][rb:□][sb:□]VW[ma:sf])",
+ "schlechtes-atari": "(;SZ[19]AB[ij][ji]AW[jj]LB[ii:A]VW[gg:ml])",
+ "schlechtes-atari-2": "(;SZ[19]AB[ij][ji]AW[jj]LB[ii:A][ki:B]VW[gg:mm];B[kj];W[jk])",
+ "selbst-atari": "(;SZ[19]AW[ij][ji][kj]VW[gg:mm];B[jj])",
+ "erste-linie": "(;SZ[19]AB[cr]AW[br][cq][dr]VW[an:gs];B[cs];W[bs];B[ds])",
+ "doppel-atari": "(;SZ[19]AB[hj][ii][ki]AW[ij][ji]VW[gg:mm];B[jj])",
+ "konterschlag": "(;SZ[19]AB[ai][bi][bl][cj][ck][cl]AW[ag][aj][al][am][bg][bj][bm][ch][ci][cm]VW[af:gn];B[ak])",
+ "konterschlag-2": "(;SZ[19]AB[ai][ak][bi][bl][cj][ck][cl]AW[ag][aj][al][am][bg][bj][bm][ch][ci][cm]VW[af:gn];W[bk]MN[2])",
+ "konterschlag-3": "(;SZ[19]AB[ai][bi][bl][cj][ck][cl]AW[ag][aj][al][am][bg][bj][bk][bm][ch][ci][cm]VW[af:gn];B[ak]MN[3])"
+}

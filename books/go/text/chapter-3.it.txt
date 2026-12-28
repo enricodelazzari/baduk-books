@@ -1,0 +1,157 @@
+# Catturare
+
+Lo scopo vero e proprio della cattura è togliere dal goban le pietre avversarie. In partita però catturare può anche voler dire dare la caccia alle pietre solo finché sono sicuramente morte, e poi giocare altrove.
+
+A volte è meglio lasciarle ancora in vita, o staccare solo la parte più debole del gruppo. La preda resta comunque sempre pericolosa: per disperazione può rivoltarsi contro il cacciatore.
+
+Un buon giocatore di go attacca con più di uno scopo. Se non può catturare tutte le pietre, dovrebbe almeno scacciarle, o mettere intanto al sicuro un proprio territorio.
+
+## Circondare
+
+Il bersaglio di un attacco va scelto con cura: la posizione avversaria dev'essere il più possibile debole, la propria forte. Per questo giocare subito a contatto è un male, perché permette al difensore di rinforzarsi lungo la pietra che attacca. Il primo passo è circondare.
+
+[umstellen-fest]
+
+Per un recinto solido ma allo stesso tempo economico bisogna piantare bene i pali. Vale lo stesso che per delimitare un territorio: per connessioni dirette come queste non c'è tempo, e sono inefficienti.
+
+[umstellen-locker]
+
+Questo recinto è altrettanto sicuro, come si può vedere provando a giocare i tentativi di fuga. In qualunque direzione Bianco voglia scappare, Nero può sempre bloccare le pietre in fuga.
+
+[fluchtwege]
+
+Le possibili vie di fuga sono in generale connessioni dirette o in diagonale. Anche le pietre che fanno da pali del recinto devono essere connesse, ma non per forza con un *nobi* o un *kosumi*.
+
+Per scegliere la mossa giusta valgono tre regole, in quest'ordine.
+
+**1. Nessuna nuova connessione deve essere già sotto attacco!**
+
+[regel-1-falsch]
+
+Se Nero gioca qui un nobi, la grande mossa del cavallo che si forma con la pietra contrassegnata è già attaccata da entrambe le pietre bianche. Bianco 2 distrugge del tutto questa connessione. Bianco non è ancora scappato, ma Nero non ha fatto alcun progresso.
+
+[regel-1]
+
+Qui è giusto il salto di uno, che crea due connessioni non ancora attaccate. Sono sì minacciate, ma questo si può accettare. La grande eccezione a questa regola è la scala, spiegata più avanti.
+
+**2. Scegli la connessione più vicina alla preda!**
+
+[regel-2]
+
+Se ci sono più modi di fare un recinto non attaccato, si sceglie il più stretto. In questo esempio Nero potrebbe anche giocare così. Dato che in questa zona è forte, lo tenta questa mossa all'apparenza più efficace, che promette maggiore influenza.
+
+Contro di essa parla in modo decisivo l'incertezza. Con un aiuto dall'esterno Bianco potrebbe riuscire a fuggire, o anche peggio. Nero dovrebbe uccidere in fretta.
+
+**3. Gioca la pietra che ha più libertà!**
+
+[regel-3]
+
+Se per le prime due regole più mosse si equivalgono, si gioca quella con più libertà. Qui la mossa B forma due mosse del cavallo, mentre A forma un kosumi e una grande mossa del cavallo. Nel complesso queste distanze si equivalgono, più o meno.
+
+A però ha quattro libertà, e non solo tre come B, quindi è da preferire. Più libertà vogliono dire più protezione contro i contrattacchi.
+
+## Scala
+
+La scala (in giapponese *shichō*) è una tecnica di cattura in cui le libertà di un gruppo avversario vengono ridotte a una, di continuo. Ogni sequenza di questo tipo si chiama scala, anche se il disegno che ne risulta non somiglia a una scala.
+
+Alla fine il gruppo inseguito è catturato, se va a sbattere contro il bordo o contro un muro di chi insegue. Oppure riesce a fuggire, se sulla sua strada c'è un *rompiscala*.
+
+## La scala tipica
+
+[treppe]
+
+Questa è la tipica posizione di partenza di una scala, e capita spesso. Una pietra bianca si trova sul punto di taglio delle pietre nere. Nero può catturarla?
+
+[treppe-2]
+
+Con Nero 1 la pietra bianca viene messa in atari. Bianco 2 riporta a due le sue libertà. Nero 3 mette di nuovo in atari il gruppo bianco, questa volta da destra. Qui bisogna giocare da destra, altrimenti Bianco scappa.
+
+[treppe-3]
+
+Si va avanti così finché la scala arriva al bordo: dopo l'ultima mossa nera Bianco non ha più scampo. In partita naturalmente non la si giocherebbe fino in fondo. Già dopo Nero 1 Bianco dovrebbe fare *tenuki*, cioè giocare altrove.
+
+## Rompiscala
+
+Si chiamano rompiscala (in giapponese *shichō-atari*) le pietre che permettono al difensore di fuggire.
+
+[treppenbrecher]
+
+Il caso più semplice nasce quando Nero non gioca 5 in A, per avere più influenza verso l'esterno. Bianco in A è allora il rompiscala: dopo, le pietre bianche hanno tre libertà, invece delle due iniziali.
+
+[defensiv]
+
+Qui ci sono due possibili **rompiscala difensivi**, le due pietre bianche contrassegnate. Ne basta anche una sola.
+
+[defensiv-2]
+
+Come mostra la sequenza, Bianco 10 si collega alla pietra contrassegnata e riesce a fuggire.
+
+[offensiv]
+
+Questi sono due possibili **rompiscala offensivi**. Una pietra così serve ad attaccare le pietre che inseguono.
+
+[offensiv-2]
+
+Bianco 8 mette in atari Nero 5 e riesce a fuggire.
+
+## Leggere le scale
+
+“Se non sai leggere la scala, non giocare a go.” Questo proverbio dice quanto è importante saper leggere le scale. Leggere per intero tutte le pietre costa molto tempo. I trucchi per risparmiare tempo, invece, portano facilmente a errori.
+
+I casi semplici, con un solo rompiscala e per il resto la strada libera, si leggono bene. Diventa più difficile quando la scala arriva a un gruppo di pietre di entrambi i colori. Il caso più difficile è quando la si può deviare, o quando alcune pietre che attaccano vengono catturate e la scala continua lo stesso.
+
+## Scala: considerazioni strategiche
+
+Per il difensore la decisione è piuttosto semplice: se ha dubbi sulla propria lettura sacrifica la pietra singola, per evitare il peggio. Una scala letta male spesso decide quasi la partita. Si perdono tutte le pietre, e intanto l'avversario fa un buon territorio, base per espandersi ancora.
+
+Un buon tenuki dopo il primo atari è spesso un possibile rompiscala che allo stesso tempo svolge un altro compito, per esempio un'estensione o un avvicinamento a un angolo.
+
+Le considerazioni dell'attaccante sono più complesse. Se l'avversario fa tenuki, gli serve almeno un'altra mossa per catturare la pietra, e così di solito perde l'iniziativa.
+
+[doppel-atari]
+
+Se l'attaccante gioca la scala, ottiene sì influenza verso l'esterno, ma la forma delle sue pietre è brutta: nei punti segnati Bianco ha diverse buone occasioni di doppio atari. Più la scala è lunga, più questi svantaggi crescono. Perciò spesso è meglio una *rete*, che cattura la pietra sul posto.
+
+## Rete
+
+Un metodo efficace per catturare sono le cosiddette reti (in giapponese *geta*). Il principio di base è sempre lo stesso: le pietre che attaccano sporgono oltre la preda, e questo limita già le vie di fuga in due direzioni.
+
+La buona mossa (in giapponese *tesuji*) consiste allora nel non giocare a contatto, cosa che permetterebbe la fuga in una direzione. Si mette invece una pietra di blocco che rende equivalenti le due vie di fuga: se l'avversario ne prende una, lo si ferma lì. Punti equivalenti come questi si chiamano *miai*.
+
+[netz]
+
+Questa è una tipica posizione di partenza per una rete: una pietra bianca in un angolo di pietre nere.
+
+[netz-2]
+
+Nero 1 cattura la pietra. A Bianco restano solo le due libertà A e B. Se Bianco gioca in A, Nero può semplicemente bloccare: a Bianco rimane una sola libertà, e alla mossa successiva può essere catturato. In B è lo stesso: non c'è scampo.
+
+La rete si può anche tendere più larga.
+
+## Reti per due pietre
+
+[netz-zwei]
+
+Nelle stesse condizioni la rete funziona anche con due pietre bianche chiuse tra le pietre nere.
+
+[netz-zwei-2]
+
+Anche qui non c'è scampo. Dopo Bianco 2 Nero blocca con 3, e al gruppo bianco restano solo due libertà, che Nero può occupare con le mosse successive.
+
+## Reti per tre pietre: il nido della gru
+
+In generale una rete per tre o più pietre non funziona secondo questo schema. Ci sono però posizioni in cui è possibile. Una è famosa: il *nido della gru*.
+
+[kraehennest]
+
+Qui sembra che Nero possa salvare le sue tre pietre collegandole a quella esterna.
+
+[kraehennest-2]
+
+Come mostra la sequenza, Bianco può però formare una doppia rete. Nero 4 cattura sì Bianco 1, ma Bianco 5 dà atari. Se Nero si connette con 6 nel punto di 1, Bianco 7 cattura tutte le pietre nere.
+
+## Rete: considerazioni strategiche
+
+La sorella della rete è la scala. Con una o due pietre di solito si può scegliere tra i due metodi. La situazione nasce spesso quando l'avversario taglia senza riflettere. Se la pietra bianca non è una pietra di taglio, catturarla costa troppo e si gioca altrove.
+
+Un principio dice di catturare la pietra da vicino e non da lontano. Per una scala servono due mosse, per una rete una sola. Le scale si possono rompere, e al difensore restano buone possibilità. Inoltre con la rete le pietre che attaccano hanno di regola una forma migliore.

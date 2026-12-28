@@ -1,0 +1,163 @@
+# Olhos
+
+Olhos são pontos livres completamente cercados por pedras da mesma cor. São talvez a forma mais importante do go, pois em geral decidem a questão: o grupo vive ou está morto?
+
+## Grupos com um olho
+
+[ein-auge]
+
+Aqui um grupo preto tem um olho em A. Branco pode capturar esse grupo? Por enquanto Branco não pode jogar diretamente no olho, pois isso seria suicídio.
+
+[ein-auge-umstellt]
+
+A situação muda quando Branco ocupou por completo as liberdades externas do grupo preto. O grupo preto só tem então a única liberdade no olho.
+
+[ein-auge-geschlagen]
+
+Agora Branco pode jogar no olho. Com isso o grupo preto perde todas as liberdades, e suas pedras são retiradas do tabuleiro.
+
+[auge-zwei]
+
+E o que acontece quando o olho tem mais de um ponto?
+
+[auge-zwei-weiss]
+
+Branco pode jogar no olho. Preto fica então com uma única liberdade, mas pode capturar a pedra branca dentro do olho.
+
+[auge-zwei-schwarz]
+
+Surge um grupo preto que, de novo, só tem uma liberdade. Na jogada seguinte, Branco pode capturá-lo.
+
+Conclusão: grupos com um único olho podem ser capturados, se não conseguirem formar dois olhos a partir dele.
+
+## Grupos com dois olhos
+
+[zwei-augen]
+
+Este grupo preto tem dois olhos. Branco não pode capturá-lo, pois os dois olhos lhe dão duas liberdades que não podem ser ocupadas ao mesmo tempo. Em geral, vale: grupos com dois olhos não podem mais ser capturados.
+
+Construir grupos com pelo menos dois olhos é, portanto, um dos objetivos decisivos do go.
+
+[zwei-augen-ecke-1]
+
+[zwei-augen-ecke-2]
+
+Estes são mais dois exemplos de grupos vivos com dois olhos, desta vez no canto. Com apenas seis pedras, estão entre os menores grupos vivos possíveis.
+
+## Olhos falsos
+
+[unechtes-auge]
+
+Além dos olhos verdadeiros, há também olhos falsos. À primeira vista, este grupo é muito parecido com o do exemplo anterior. Mas o olho em A não é um olho verdadeiro.
+
+Se Branco jogar em A, pode capturar as três pedras pretas. Reconhece-se um olho falso porque uma parte do grupo só tem liberdades nesse olho, e nenhuma no segundo. Por isso essa parte pode ser capturada.
+
+De modo simplificado: para um olho verdadeiro, pelo menos três dos quatro pontos vizinhos em diagonal precisam estar ocupados por pedras próprias. Na borda e no canto isso não vale, e há algumas exceções.
+
+Mas os olhos falsos também trazem perigos para o atacante. Se ele se sentir seguro e não atacar o olho falso, em muitos outros casos o defensor pode conectar e passa a ter um olho verdadeiro.
+
+## Pontos do olho
+
+Muitas vezes é difícil ver se de um olho se podem ou não formar dois. Por isso é bom conhecer as formas básicas típicas. A seleção apresentada aqui se limita às mais frequentes e considera sobretudo os pontos dentro do olho.
+
+Nos exemplos a seguir, supõe-se sempre que o adversário ocupou todas as liberdades externas do grupo. Para maior clareza, nem sempre suas pedras estão desenhadas.
+
+## Um olho de dois pontos
+
+[zwei-punkte]
+
+Grupos com um olho que cerca apenas dois pontos estão sempre mortos.
+
+## Um olho de três pontos
+
+Para três pontos ligados há só duas possibilidades diferentes.
+
+[gestreckte-drei]
+
+No **três em linha**, os três pontos estão numa fila. Este grupo só vive se for a vez de Preto e ele jogar em A, no meio, de modo que se formem dois olhos. Se Branco jogar em A, o grupo preto está morto. O ponto A é, portanto, essencial para viver e por isso se chama **ponto vital**.
+
+[gebogene-drei]
+
+A outra possibilidade é o **três dobrado**. Também este grupo só vive se for a vez de Preto e ele jogar em A. Se for a vez de Branco, está morto.
+
+## Um olho de quatro pontos
+
+Para um olho de quatro pontos há cinco formas diferentes: o quatro em linha, o quatro dobrado, o quatro em zigue-zague, o quadrado e a pirâmide de quatro.
+
+[gestreckte-vier]
+
+Este é o **quatro em linha**, uma vez no meio e uma vez no canto.
+
+[gebogene-vier]
+
+E este é o **quatro dobrado**. As duas formas vivem, seja de quem for a vez, porque têm dois pontos vitais. Diz-se que A e B são *miai*: se Branco joga em A, Preto joga em B, e vice-versa.
+
+[gebogene-vier-ecke]
+
+Há um caso especial quando o quatro dobrado tem a dobra no canto. Se for a vez de Preto, ele joga em A e vive com dois olhos. Também com B ele pode viver, mas só se Branco não tiver jogado antes em A. Aqui, portanto, os dois pontos não são miai.
+
+[ecke-ko]
+
+Se for a vez de Branco, sua pedra no ponto vital impede que Preto viva incondicionalmente. Agora tudo depende de um ko: depois de Branco 3, a regra do ko não deixa Preto recapturar de imediato.
+
+[ecke-tot]
+
+Preto 4 é aqui uma ameaça de ko. Se ela não for grande o bastante, ou se Branco simplesmente a ignorar, ele pode capturar o grupo preto com 5.
+
+[ecke-freiheit]
+
+Nada muda se Preto tem ainda uma liberdade externa adicional em A. Branco só precisa então ter o cuidado de escolher a continuação certa.
+
+[ecke-freiheit-fehler]
+
+Esta é a posição depois da ameaça de ko, e é a vez de Branco. Se ele jogar em A, surge um novo ko. Se jogar em B, Preto vive incondicionalmente no canto.
+
+[ecke-freiheit-richtig]
+
+O certo é Branco 5 no canto. Preto 6 captura três pedras, mas o que sobra é um três dobrado, e Branco 7 ocupa seu ponto vital.
+
+Só com duas ou mais liberdades externas o quatro dobrado no canto vive. Em alguns livros de go se lê que ele está sempre morto. Isso se refere a uma situação especial, que não é tratada aqui.
+
+[verschobene-vier]
+
+O **quatro em zigue-zague** tem dois pontos vitais e, portanto, vive, seja de quem for a vez. Só no canto pode haver restrições.
+
+[quadrat]
+
+O **quadrado** está sempre morto, seja de quem for a vez. Deve-se, portanto, evitar formar um grupo com um quadrado.
+
+[pyramide]
+
+A **pirâmide de quatro** tem um ponto vital. Se for a vez de Preto, o grupo vive. Se for a vez de Branco e ele jogar em A, está morto.
+
+## Um olho de cinco pontos
+
+[kreuz-fuenf]
+
+[sperrige-fuenf]
+
+Olhos de cinco pontos vivem, seja de quem for a vez. As exceções são o **cinco em cruz** e o **cinco volumoso**: eles têm um único ponto vital A e, portanto, só vivem se for a vez do dono.
+
+Nota desta edição: o original atribui a todos os outros olhos de cinco pontos dois pontos vitais. Mas a maioria deles não tem nenhum.
+
+No cinco em cruz vê-se logo que não é mais possível fazer dois olhos depois que Branco ocupou o centro.
+
+[sperrige-fuenf-1]
+
+Com o cinco volumoso é um pouco mais complicado. O que acontece depois que Branco jogou no ponto vital? Ao lado da pedra branca, Preto tem agora as três possibilidades A, B e C.
+
+[sperrige-fuenf-2]
+
+Preto 2 em A deve ser respondido com Branco 3.
+
+[sperrige-fuenf-3]
+
+Se, em vez disso, Branco jogar 3 em outro lugar, Preto 4 pode formar dois olhos. Seria um grande erro de Branco.
+
+## Um olho de seis pontos
+
+[rechteckige-sechs]
+
+[blumensechs]
+
+Quase todos os olhos de seis pontos vivem incondicionalmente. As exceções mais importantes são o **seis retangular no canto** e o **seis em flor**. Eles só vivem se for a vez do dono; se o adversário jogar primeiro em A, estão mortos.

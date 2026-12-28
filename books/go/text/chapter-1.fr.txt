@@ -1,0 +1,107 @@
+# Libertés et atari
+
+## Les libertés
+
+[stein]
+
+Une pierre qui ne se trouve ni au bord ni dans un coin du goban a au départ quatre libertés : les points marqués d’un cercle.
+
+[stein-2]
+
+Si l’on pose maintenant une pierre adverse au contact de la pierre noire, il ne lui reste que trois libertés.
+
+[gefangen]
+
+Une fois que Blanc a joué les coups 1 à 4, la pierre noire est capturée, car elle n’a plus aucune liberté.
+
+[freiheiten]
+
+Les pierres qui se touchent partagent leurs libertés. La pierre noire en haut à gauche a quatre libertés, tandis que les deux pierres noires côte à côte, en bas, en ont six. Plus un groupe de pierres a de libertés, plus il faut de temps à l’adversaire pour le capturer.
+
+[diagonal]
+
+Les pierres placées en diagonale partagent elles aussi des libertés, mais dans un autre sens, plus négatif. Une pierre adverse sur l’un de ces points enlève une liberté aux deux pierres. Si l’adversaire occupe les deux points, les pierres sont séparées : c’est ce qu’on appelle une coupe (en japonais *kiri*).
+
+Note de cette édition : dans l’original, la première pierre adverse sur l’un de ces points s’appelle déjà une coupe. Mais les deux pierres ne sont séparées que lorsque l’adversaire a les deux points.
+
+## Le contact
+
+[kontakt]
+
+Quand on joue au contact, on pose sa pierre juste à côté d’une pierre adverse, sans qu’elle soit reliée directement à l’une de ses propres pierres. Les deux pierres perdent alors une liberté.
+
+[kein-kontakt]
+
+Ceci, en revanche, n’est pas un coup au contact : Noir 1 est relié directement à une pierre noire.
+
+Celui qui joue au contact est souvent désavantagé, car le défenseur peut aussitôt soutenir sa pierre menacée.
+
+Entre joueurs de même force, il n’est pas possible de menacer sérieusement une pierre isolée en terrain libre en ne lui prenant que deux libertés. Mais en pratique, le bord ou d’autres pierres sont souvent assez proches pour influencer le jeu autour de cette pierre.
+
+Jusqu’au milieu de partie, les joueurs expérimentés préfèrent souvent détruire des possibilités et des yeux à une certaine distance, plutôt que de jouer au contact et de mettre ainsi leur propre pierre en danger. En défense, les coups au contact peuvent parfois être judicieux ; pour attaquer, ils conviennent rarement.
+
+## Atari
+
+[atari]
+
+*Atari*, que l’on peut traduire à peu près par « menacé » ou « coup de semonce », désigne une situation où une pierre ou un groupe de pierres n’a plus qu’une seule liberté. Les pierres noires marquées sont en atari. Si c’est à Blanc de jouer, il peut capturer chacun de ces groupes en jouant sur le cercle voisin.
+
+Si c’est à Noir de jouer, il a deux moyens de sauver ses pierres. Le premier est de jouer sur la dernière liberté, pour augmenter de nouveau le nombre de libertés. Cela réussit avec les pierres marquées d’un triangle.
+
+[atari-schlagen]
+
+Le second moyen est de capturer un groupe adverse voisin. Ici, en jouant en X, Noir prend deux pierres blanches et sauve ainsi les siennes.
+
+[atari-tot]
+
+Si aucun de ces deux coups n’est possible, les pierres ne sont pas seulement en atari, elles sont déjà mortes, comme ici et comme les pierres marquées d’un carré dans le premier diagramme de cette section. Les termes prêtent à confusion : les pierres capturées sont perdues pour de bon, alors que « mort » ne se rapporte jamais qu’à la position actuelle. Des pierres mortes peuvent parfois revenir à la vie dans la suite de la partie.
+
+Note de cette édition : l’original dit que ces pierres ne sont « à strictement parler pas en atari, mais déjà mortes ». Elles sont les deux à la fois, car tout groupe qui n’a qu’une liberté est en atari.
+
+Les débutants, surtout, ont tendance à jouer un atari dès qu’il est possible, même si le coup n’apporte aucun avantage. La règle générale est ici : « Ne faites pas une chose seulement parce que vous pouvez la faire. » Capturer une seule pierre n’est pas une raison suffisante pour jouer un coup.
+
+[schlechtes-atari]
+
+Un mauvais atari se rencontre souvent en début de partie. Ici, la pierre blanche a deux libertés, et les pierres noires ont un point de coupe en A.
+
+[schlechtes-atari-2]
+
+Noir 1 met Blanc en atari, mais après Blanc 2, les pierres blanches ont trois libertés. Noir a maintenant deux points de coupe, A et B. Au total, c’est mauvais pour Noir.
+
+Il vaut souvent mieux garder un atari possible en réserve, comme menace.
+
+## L’auto-atari
+
+[selbst-atari]
+
+Une autre erreur de débutant, commise dans le feu de l’action, est l’auto-atari. Noir joue 1 et se met ainsi lui-même en atari.
+
+[erste-linie]
+
+En partie, cela arrive quand un joueur essaie de s’échapper le long de la première ligne, comme le montre cette séquence. Après Noir 3, les trois pierres noires n’ont plus qu’une liberté, et Blanc peut les capturer.
+
+## Le double atari
+
+[doppel-atari]
+
+Le double atari est un coup tactique qui met en atari deux pierres ou deux groupes adverses à la fois. En général, le joueur attaqué ne peut sauver que l’un des deux groupes, en l’allongeant ou en le connectant. Le double atari se présente souvent là où des pierres sont en diagonale, comme ici.
+
+## Les pierres sacrifiées
+
+On appelle pierres sacrifiées celles qu’on abandonne à l’adversaire pour en tirer un avantage. Il s’agit donc d’un auto-atari volontaire.
+
+## Le snap-back
+
+[konterschlag]
+
+Voici le *snap-back* simple (en japonais *uttegaeshi*). Les deux pierres noires au bord gauche sont en grand danger. Noir peut-il les sauver ? Oui, grâce au snap-back.
+
+Pour cela, Noir attaque les deux pierres blanches du milieu. Noir 1 empêche Blanc de se connecter et met en même temps les pierres blanches en atari.
+
+[konterschlag-2]
+
+Blanc 2 capture la pierre noire qui attaque. Mais le groupe blanc de trois pierres n’a alors plus qu’une liberté.
+
+[konterschlag-3]
+
+Avec Noir 3, le groupe blanc de trois pierres est capturé.

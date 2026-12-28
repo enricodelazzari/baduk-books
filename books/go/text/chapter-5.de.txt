@@ -1,0 +1,95 @@
+# Leben und Tod
+
+Leben und Tod sind zentrale Begriffe im Go, wenn nicht die wichtigsten überhaupt. Zu Beginn eines Kampfes haben noch alle Steine genügend Freiheiten. Mit zunehmender Dauer zeigt sich, dass Fehler im Aufbau der Stellung böse enden können.
+
+Tot kann nur eine Gruppe sein, die nicht mehr fliehen kann: Steine, die noch fliehen können, gelten als lebend. Auch bei einer umschlossenen Gruppe bezeichnen Leben und Tod zunächst nur den aktuellen Stand der Dinge. Endgültig ist das Urteil erst, wenn alle Zugfolgen zum gleichen Ergebnis führen.
+
+Außerdem gilt das Urteil nur für die lokale Umgebung. Was im Rest der Partie geschieht, kann es noch ändern.
+
+## Bedingungslos lebend, bedingungslos tot
+
+[bedingungslos-lebend]
+
+Die Grundform des Lebens sind die zuvor besprochenen Augen. **Bedingungslos lebend** bedeutet, dass es keine Zugfolge gibt, die die Gruppe töten kann, selbst wenn der Verteidiger immer nur passt.
+
+Weiß könnte hier zwar einen Teil der schwarzen Freiheiten besetzen, zum Beispiel A, B und C, aber niemals alle.
+
+[bedingungslos-tot]
+
+**Bedingungslos tot** bedeutet, dass der Angreifer immer nur passen kann, ohne dass der Verteidiger seine Gruppe retten kann. Schwarz könnte hier mit A und B die beiden weißen Steine fangen, hätte aber dann immer noch eine tote Gruppe: Es bleibt ein Auge mit zwei Punkten.
+
+In solchen Stellungen ändert kein Zug mehr etwas am Status der Gruppen. Je besser die Spieler sind, desto seltener werden sie so weit ausgespielt, da beide das Ergebnis früh erkennen.
+
+## Festgelegte Gruppen
+
+Anders ist es, wenn Leben oder Tod einer Gruppe von einer Bedingung abhängt. Die einfachste Bedingung ist, dass man auf einen Zug des Gegners sofort antwortet.
+
+Der Status einer Gruppe ist **festgelegt**, wenn es in der lokalen Stellung auf jeden Zug eine Antwort gibt, die den Status aufrechterhält. Die Gruppe nennt man dann sicher lebend oder sicher tot.
+
+[festgelegt]
+
+Diese schwarze Gruppe lebt sicher, obwohl Schwarz mit eigenen Zügen keine zwei Augen bauen kann.
+
+[schwarz-zieht]
+
+Versucht Schwarz, die weißen Steine zu fangen, endet er mit einer Gebogenen Drei. Weiß ist am Zug und kann sie töten.
+
+[weiss-zieht]
+
+Die Gruppe lebt, weil Weiß sie nicht töten kann. Spielt Weiß mit 1 innerhalb des schwarzen Auges, schlägt Schwarz 2 vier Steine.
+
+[gebogene-vier]
+
+So entsteht die Gebogene Vier mit den bekannten vitalen Punkten A und B.
+
+Daraus folgt eine Grundregel: Kein Spieler sollte in einem Bereich spielen, in dem der Status der Gruppen feststeht. Für Schwarz wäre es im gezeigten Beispiel ein grober Fehler. Der weiße Zug ist für die Punktzahl egal, denn Schwarz erhält mit und ohne ihn acht Punkte.
+
+In anderen Situationen können solche Züge Punkte kosten, oder der Spieler verliert die Vorhand. Allerdings sind sicher tote Steine oft eine ergiebige Quelle für Ko-Drohungen. Weiß 1 ist eine solche: Antwortet Schwarz nicht, stirbt seine Gruppe.
+
+## Nicht festgelegte Gruppen
+
+**Nicht festgelegt** ist eine Stellung im einfachsten Fall dann, wenn alles davon abhängt, wer am Zug ist. Dazu gehören die Beispiele aus dem Kapitel über Augen, die nur einen vitalen Punkt haben.
+
+[offen]
+
+Auch diese schwarze Gruppe ist nicht festgelegt. Ist Schwarz am Zug, genügt ihm ein Zug auf A oder B, um sicher zu leben.
+
+[offen-ko]
+
+Komplizierter wird es, wenn mehrere Bedingungen erfüllt sein müssen. Spielt Weiß auf A, verhindert er zwar das sichere Leben, aber das reicht nicht, um die Gruppe sicher zu töten. Weiß 3 schlägt einen Stein, und es entsteht ein Ko: Weiß muss es gewinnen, um Schwarz zu töten. Gewinnt Schwarz das Ko, lebt er bedingungslos.
+
+Anmerkung dieser Ausgabe: In der Vorlage heißt es, dass Weiß hier nur mit dem Ko töten kann. Das stimmt nicht: Spielt Weiß 1 auf B statt auf A, stirbt die Gruppe ohne Ko. Antwortet Schwarz auf A, setzt Weiß auf den Punkt links von B, und Schwarz bekommt keine zwei Augen mehr.
+
+[schwarz-braucht-ko]
+
+Es gibt auch Stellungen, in denen dem Verteidiger der erste Zug nicht genügt, um sicher zu leben. Ist hier Weiß am Zug, tötet er die schwarze Gruppe in der Ecke. Ist Schwarz am Zug, kann er mit A nur einen Ko-Kampf beginnen.
+
+[schwarz-gewinnt-ko]
+
+Schwarz 1 schlägt einen Stein und beginnt das Ko, das Schwarz für sicheres Leben gewinnen muss. Weiß 2 ist eine Ko-Drohung an anderer Stelle. Ignoriert Schwarz sie, schlägt er mit 3 vier Steine und lebt. Dafür bekommt Weiß einen zweiten Zug woanders.
+
+## Seki
+
+Als *Seki* werden Stellungen bezeichnet, in denen sich Gruppen beider Spieler gegenüberstehen, die nicht bedingungslos leben, aber auch nicht genügend Freiheiten haben, um den Gegner zu fangen.
+
+[seki]
+
+Der einfachste Fall tritt ein, wenn alle vorhandenen Freiheiten geteilte Freiheiten sind. Weder Schwarz noch Weiß kann der gegnerischen Gruppe eine Freiheit nehmen, ohne sich selbst ins Atari zu setzen. Also spielt hier keiner, und beide Gruppen bleiben stehen.
+
+Die Punkte, die beiden gehören, werden neutrale Punkte genannt, japanisch *Dame*.
+
+[kein-seki]
+
+Diese Stellung ist kein Seki. Die Freiheiten sind nur scheinbar geteilt. Tatsächlich ist Weiß bedingungslos tot: Auch wenn er die zwei schwarzen Steine schlägt, bekommt er keine zwei Augen.
+
+[seki-mit-augen]
+
+Seki-Stellungen können auch Gruppen mit Augen beinhalten. Hier hat jede Seite ein Auge, und dazwischen liegt eine geteilte Freiheit. Wer sie besetzt, setzt sich selbst ins Atari.
+
+Dies ist einer der wenigen Fälle, in denen sich die verwendeten Regeln auf die Punktzahl auswirken. Die japanische Gebietszählung wertet keinerlei Punkte in einem Seki. Bei der Flächenbewertung zählen sowohl die lebenden Steine im Seki als auch die Augenpunkte.
+
+## Tsumego
+
+*Tsumego* ist der japanische Ausdruck für Leben-und-Tod-Probleme. Dabei wird eine meist begrenzte Stellung gezeigt, und es gilt, den lokal besten Zug zu finden. Zumeist bedeutet dies, eine Gruppe zu töten oder ihr zum Leben zu verhelfen.
+
+Wer solche Probleme löst, erkennt die lebenswichtigen Punkte einer Stellung immer schneller.

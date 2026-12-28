@@ -1,0 +1,55 @@
+# Ko
+
+*Ko* (Japanese for something like “eternity”) is a position in which a single stone that has just made a capture can immediately be captured in turn by the opponent, then the other player can take back again, and so on.
+
+[ko]
+
+This is the simplest ko position. Black can capture the marked white stone.
+
+[ko-1]
+
+Black captures the stone with move 1.
+
+[ko-2]
+
+With move 2 White could take back the black stone, which would restore the original ko position. The move 2 shown here is therefore forbidden. White must first play elsewhere, and can retake with the next move at the earliest.
+
+## Ko threat
+
+A player who wants to win the ko, say White, plays a move in another part of the board that Black, in White’s opinion, has to answer: a ko threat. Black now has two options.
+
+If Black responds to the ko threat, White can take back the black stone. Now Black has to find a ko threat before retaking the ko.
+
+If Black does not respond to the ko threat but connects the stone (*fills the ko*), the ko fight is decided. But with the ko threat White has gained a move in the other part of the board, and can now carry out the threat with a further move.
+
+The simple ko rule normally prevents positions from being repeated. Only the rare triple ko, and some cyclic sequences in which more than one stone is captured, can still lead to repetition. Under Japanese rules the game then ends with *no result*. Other rule sets explicitly forbid such repetitions as well.
+
+## Not a ko
+
+It is possible, however, to retake the capturing stone at once if the capture has changed the situation on the board.
+
+[kein-ko]
+
+If White plays at A, the two black stones B and C on the left edge are removed. The white stone at A is in atari and may be captured by Black at B. Since C is now empty, the situation on the board has changed. Endless capturing is not possible here, so this is not a ko.
+
+## Effects of the ko rule
+
+At first sight you might think that the ko rule is only there to prevent endless repetition. But it has great practical effects and can decide over life and death.
+
+[gruppe-1]
+
+If there were no ko rule, Black would be safe here: every capture by White at C1 would be countered by retaking at D1. As it is, however, Black has no defense against White’s intrusion at C1 and the subsequent destruction of the whole group at A1. So the ko rule causes the death of a group that would be able to live without it.
+
+[gruppe-2]
+
+The outcome of a ko fight can also decide over the life and death of a group, as in this position. If Black wins the ko, Black has a stone on the 2-2 point, here B2, and therefore two eyes. If White wins the ko, White has occupied the 2-2 point and so prevents Black from getting the second eye in the corner.
+
+## Superko rule
+
+Under the superko rule it is not allowed to make a move that creates a position that has already existed before. The superko rule is not universally accepted. Some go associations have it in their rules, others do not.
+
+## Tactical considerations
+
+In almost all ko situations the winner of the ko needs two moves, and so the opponent gets two moves elsewhere. Whether a ko should be taken or not therefore depends on the situation on the whole board, because all the ko threats have to be considered to judge the outcome.
+
+A ko threat is only a threat if it is worth more points than the ko itself. It is also important to play the ko threats in the right order: one threat can destroy another threat in the same part of the board.

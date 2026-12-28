@@ -1,0 +1,121 @@
+# Semeai: la carrera de libertades
+
+## Semeai sin seki
+
+[beispiel]
+
+Se llama *semeai* una situación de juego en la que se enfrentan dos grupos rivales y ninguno de los dos está seguro. Los grupos están rodeados y ya no pueden huir.
+
+En este ejemplo sencillo, los dos grupos marcados tienen tres libertades cada uno. El jugador que haga la primera jugada ganará el semeai si empieza, como es debido, por «fuera». Fuera significa aquí: cerca de las piedras propias que rodean al rival.
+
+Para evaluar bien una carrera de libertades hay que contar primero las libertades que intervienen. Para ello hay que distinguir varios tipos de libertades.
+
+Las libertades de este ejemplo son **libertades exteriores**, a las que el grupo rival no tiene acceso. Cuentan siempre para un solo jugador. Junto con las libertades del ojo, que se explican más abajo, se llaman *libertades propias*.
+
+[beispiel-innen]
+
+Las **libertades interiores** están entre los dos grupos, como aquí el punto X. Si cuentan realmente para los dos grupos amenazados, se llaman *libertades compartidas*.
+
+Si los dos grupos tienen el mismo número de libertades propias y hay una sola libertad compartida, mata el jugador al que le toca. Pero no debe ocupar primero la libertad compartida: entonces el rival tendría la primera jugada en una situación con el mismo número de libertades propias.
+
+[innenfreiheiten]
+
+No todas las libertades interiores son compartidas, pero todas las libertades exteriores son propias. Aquí hay cuatro libertades interiores, de las que solo las dos marcadas con X son compartidas.
+
+Nota de esta edición: el original dice que aquí el jugador al que le toca puede capturar al rival. No es así: si se juega bien, ninguno captura al otro y surge un seki, que se explica más abajo.
+
+[selbst-atari]
+
+Puede engañar una posición en la que no solo hay que tener en cuenta el número de libertades. Esta parece a primera vista favorable al jugador al que le toca. Sin embargo, Negro está muerto, aunque empiece.
+
+Si Negro ocupa la libertad blanca del borde superior, se pone a sí mismo en atari. Por eso tiene que conectar primero en A, y eso cuesta una jugada. De ahí que A se cuente a menudo como una libertad blanca, aunque en sentido literal no sea correcto.
+
+[auge]
+
+Las libertades más valiosas en una carrera de libertades son los puntos de un ojo, como aquí la libertad de Negro en el borde superior. Se llaman **libertades del ojo**. Se trata, claro está, de un solo ojo: si un grupo tiene dos ojos, ya no puede ser capturado.
+
+A primera vista parece que Blanco tiene aquí una libertad más. Pero el ojo convierte las libertades interiores en libertades propias. La razón: Blanco solo puede jugar en el ojo cuando ese punto es la última libertad, y por eso tiene que ocupar antes él mismo todas las libertades interiores.
+
+Así pues, Negro tiene aquí en realidad tres libertades contra dos, y gana aunque le toque a Blanco.
+
+[auge-gleich]
+
+Para lograr la igualdad, Blanco necesita una libertad exterior más. Ahora gana el jugador al que le toca.
+
+[reiches-auge]
+
+Esta posición se evalúa y se cuenta de manera parecida. Aquí un *ojo rico* se enfrenta a un *ojo pobre*. En los ojos pobres, que rodean tres puntos o menos, el número de libertades del ojo corresponde a los puntos libres. En los ojos ricos es mayor, porque el atacante tiene que llenarlos varias veces: un ojo de cuatro puntos cuenta cinco libertades.
+
+La libertad interior cuenta para Negro. Tiene, pues, 6 libertades: 5 por el ojo rico y 1 libertad interior. Blanco tiene 5 libertades: 4 libertades exteriores y 1 libertad del ojo. Negro gana aunque empiece Blanco. Con una libertad blanca más, gana el jugador al que le toca.
+
+Nota de esta edición: también en el original se supone que Negro gana si empieza Blanco, pero allí Blanco puede construir un segundo ojo. Por eso la posición se ha modificado ligeramente.
+
+[reiches-auge-2]
+
+Así transcurre la carrera si empieza Blanco. Blanco llena el ojo mientras Negro ocupa las libertades exteriores de Blanco. Con 2 Negro tiene que conectar primero, antes de poder jugar en 4.
+
+[reiches-auge-3]
+
+Ahora Blanco tiene que ocupar con 1 también la libertad interior. Negro 2 captura las tres piedras blancas del ojo, y Blanco tiene que empezar a llenarlo desde el principio. Negro es más rápido: con 6 captura el grupo blanco.
+
+En las carreras vistas hasta ahora se trataba de «vencer o morir». Cuando la situación está decidida, el jugador que pierde juega en otra parte y guarda en reserva las jugadas siguientes en esta zona del tablero como amenazas de ko.
+
+Con grupos grandes, al ganador le puede convenir decidir la posición claramente con una jugada más, aunque con ello ceda la iniciativa. Esto vale tanto más cuanto más compleja es la posición y más inseguros son los grupos que rodean.
+
+## Semeai con seki
+
+La tabla de salvación del jugador que no puede ganar la carrera de libertades se llama seki. La condición básica se da en dos casos:
+
+**Sin ojo:** ningún grupo tiene un ojo, pero hay al menos dos libertades compartidas.
+
+**Con ojo:** los dos grupos tienen cada uno un ojo de la misma calidad, pobre o rico, no necesariamente con el mismo número de libertades del ojo, y hay al menos una libertad compartida.
+
+## Grupos sin ojo
+
+[ohne-auge]
+
+Negro tiene cuatro libertades exteriores, Blanco dos. Con dos libertades exteriores menos, Blanco ya no puede ganar.
+
+[ohne-auge-seki]
+
+Si le toca a Blanco, sin embargo, puede conseguir un seki. Al final quedan dos libertades compartidas, y quien ocupa una de ellas se pone a sí mismo en atari.
+
+[ohne-auge-fang]
+
+A la inversa, Negro mata si le toca a él. Después de Negro 7, Blanco está en atari, mientras que a Negro le quedan todavía dos libertades.
+
+Nota de esta edición: también en el original se supone que Blanco consigue un seki si le toca, pero allí Negro puede construir un ojo y gana. Por eso la posición se ha modificado ligeramente.
+
+El atacante es el jugador con más libertades exteriores. Tiene que ocupar las libertades compartidas para poner en atari al defensor, y al hacerlo no debe perder su última libertad exterior. Para eso necesita un excedente de libertades exteriores.
+
+Sin ojos, tiene que ocupar todas las libertades compartidas menos una. Este número se compara con el excedente, es decir, las libertades exteriores del atacante menos las del defensor.
+
+[angreifer-gewinnt]
+
+**El excedente es mayor: gana el atacante.** Negro tiene cuatro libertades exteriores, Blanco una. El excedente es 3, y hay que ocupar 2 de las 3 libertades compartidas. Negro gana aunque empiece Blanco.
+
+[erster-zug-entscheidet]
+
+**Los dos números son iguales: decide la primera jugada.** Negro tiene ahora tres libertades exteriores; el excedente es 2. Si empieza Negro, gana; si empieza Blanco, hay seki.
+
+[seki]
+
+**El excedente es menor: seki.** Negro tiene solo dos libertades exteriores; el excedente es 1. Ninguno puede capturar al otro, empiece quien empiece.
+
+## Grupos con ojo
+
+Los ojos deben tener la misma calidad. Si son de distinta calidad, se trata de «vencer o morir», y todas las libertades interiores pertenecen al ojo más rico.
+
+El razonamiento es en principio el mismo que en los grupos sin ojo. El atacante es el jugador con más libertades propias, es decir, libertades exteriores y del ojo juntas. En caso de igualdad, es aquel al que le toca.
+
+Pero esta vez el atacante tiene que ocupar todas las libertades compartidas, porque el defensor puede aferrarse hasta el final al último punto de su ojo. Si el excedente es mayor que el número de libertades compartidas, gana el atacante. Si es igual, decide la primera jugada. Si es menor, hay seki.
+
+[mit-auge]
+
+Con estas herramientas se pueden evaluar posiciones sin tener que jugar mentalmente todas las piedras. En situaciones complejas, eso ahorra mucho tiempo. ¿Cómo están las cosas aquí? Los dos grupos tienen un ojo pequeño, es decir, pobre.
+
+[mit-auge-freiheiten]
+
+Blanco tiene 6 libertades propias, Negro 4: Blanco es el atacante. El excedente es 2, y hay 2 libertades compartidas. Decide la primera jugada: si empieza Blanco, Negro muere; si empieza Negro y ocupa una libertad propia de Blanco, hay seki.
+
+Cuando la posición está decidida, ambos juegan en otra parte. Según las reglas japonesas, los puntos de los ojos en un seki no cuentan como territorio.
